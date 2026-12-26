@@ -6,6 +6,7 @@ import {VAI} from './dan-vai.js';
 import {SV} from './con-vat.js';
 import * as NV from './nhan-vat.js';
 import {BK} from './bo-khung.js';
+import {BC,BK2,HU} from './canh-quay.js';
 const {THREE}=L;
 export const DM=await fetch(new URL('../danh-muc.json',import.meta.url)).then(r=>r.ok?r.json():fetch('./danh-muc.json').then(q=>q.json()));
 const theoMa=new Map(DM.map(d=>[d.ma,d]));
@@ -14,7 +15,7 @@ export function doVat(ten){const f=vat[ten];if(!f)throw Error('chưa có: '+ten)
 export function thongSo(o){let tg=0,luoi=0,nan=0;o.traverse(m=>{if(m.isMesh){luoi++;const p=m.geometry.attributes.position;tg+=(m.geometry.index?m.geometry.index.count:p.count)/3*(m.isInstancedMesh?m.count:1);for(let i=0;i<p.array.length;i+=97)if(!isFinite(p.array[i]))nan++;}});const b=new THREE.Box3().setFromObject(o),s=b.getSize(new THREE.Vector3());return{tg:Math.round(tg),luoi,nan,co:[s.x,s.y,s.z].map(v=>+v.toFixed(2)),day:+b.min.y.toFixed(3),b};}
 // dựng một tài sản khối bất kỳ theo tên trong danh mục
 export function duNg(d){const n=d.ma.slice(0,2);if(n==='NV'){const f=VAI[d.ten];if(!f)throw Error('chưa có vai: '+d.ten);const p=f();p.g.userData.J=p.J;return p.g;}if(n==='SV'){const f=SV[d.ten];if(!f)throw Error('chưa có con: '+d.ten);return f().g;}return doVat(d.ten);}
-export const BANG=Object.fromEntries(Object.entries(BK).map(([k,f])=>['BK|'+k,f]));
+export const BANG={BC,HU,...Object.fromEntries(Object.entries({...BK,...BK2}).map(([k,f])=>['BK|'+k,f]))};
 const cam=new THREE.PerspectiveCamera(26,1,.05,200);
 const NENMAU={DO:'#bfe3ea',DC:'#ffe2b8',NV:'#cfe6c6',SV:'#d9d6f2'};
 export async function anhMau(ma,M,o={}){const d=theoMa.get(ma),n=ma.slice(0,2);if(BANG[n+'|'+d.con]||BANG[n])return(BANG[n+'|'+d.con]||BANG[n])(d,M,o);const obj=duNg(d);const t=thongSo(obj);const roi=obj.userData.hop?L.cumRoi(obj.userData.hop):null;
