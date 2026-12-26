@@ -7,9 +7,6 @@ on:
     paths: [xuong/hang-doi.txt]
 permissions:
   contents: read
-concurrency:
-  group: quay-phim
-  cancel-in-progress: false
 jobs:
   hang-doi:
     runs-on: ubuntu-24.04
@@ -31,7 +28,7 @@ jobs:
     timeout-minutes: 120
     strategy:
       fail-fast: false
-      max-parallel: 20
+      max-parallel: 10
       matrix:
         tap: ${{ fromJSON(needs.hang-doi.outputs.tap) }}
     env:
@@ -48,8 +45,8 @@ jobs:
           package-manager-cache: false
       - name: Cài FFmpeg, thư viện hình và trình duyệt
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
-          pip install -q --break-system-packages numpy==2.5.3 scipy==1.18.1 soundfile==0.14.0 pillow==13.0.0.post1 opencv-python-headless==5.0.0.93
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg python3-venv >/dev/null
+          pip install -q --break-system-packages numpy==2.5.3 scipy==1.18.1 soundfile==0.14.0 opencv-python-headless==5.0.0.93
           (cd tai-san/kho && npm install --no-save --no-package-lock --no-audit --no-fund three@0.187.0 @fontsource/baloo-2@6.0.0 @fontsource/be-vietnam-pro@6.0.0)
           mkdir -p "$RUNNER_TEMP/pw" && cd "$RUNNER_TEMP/pw" && npm init -y >/dev/null && PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm install --no-audit --no-fund playwright@1.63.0
           echo "PLAYWRIGHT=$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" >> "$GITHUB_ENV"

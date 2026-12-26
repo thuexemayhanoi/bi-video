@@ -89,4 +89,4 @@ Luật lạ → vài ví dụ buồn cười → chỗ dở của Bi → rắc r
 
 ### Quay bằng máy GitHub
 
-Ghi số tập vào `xuong/hang-doi.txt` rồi đẩy lên nhánh `lo-1`: mỗi tập một máy, tối đa 20 máy cùng lúc (`.github/workflows/quay-phim.yml`). Mỗi máy chạy `xuong/lam-mot.sh`: đọc giọng, quay, ghép, kiểm. Phim, phụ đề, ảnh bìa và bảng kiểm nằm trong Artifacts của lượt chạy, giữ 7 ngày. Máy chỉ đọc repo.
+Ghi số tập vào `xuong/hang-doi.txt` rồi đẩy lên nhánh `lo-1`: mỗi tập một máy, tối đa 10 máy cùng lúc (`.github/workflows/quay-phim.yml`). Mỗi máy chạy `xuong/lam-mot.sh`: đọc giọng, quay, ghép, kiểm. Phim, phụ đề, ảnh bìa và bảng kiểm nằm trong Artifacts của lượt chạy, giữ 7 ngày. Máy chỉ đọc repo.
