@@ -28,11 +28,11 @@ def mon(tk):
         elif k == 'd2': v = DIEN[v]
         elif k == 'm2': v = MAT[v]
         elif k == 'chu': v = v.replace('_', ' ').replace('~', '\n')
-        elif k in ('mau', 'sang', 'khoi') and v.startswith('#'): pass
+        elif k in ('mau', 'sang', 'khoi', 'son') and v.startswith('#'): pass
         elif v: v = float(v)
         else: v = True
         if k == 'phu': o['phu'] = 1
-        elif k not in ('to', 'nho', 'no', 'bien', 'nang', 'roi', 'nhay', 'run', 'lac', 'xoay', 'quay', 'nghieng', 'lo', 'bay', 'nam', 'di', 'toi', 'sang', 'mau', 'song', 'not', 'tim', 'hoi', 'than', 'bong', 'zz', 'ngu', 'khoi', 'lua', 'dien', 'gio', 'cam', 'doi', 'cocam', 'codoi', 'd2', 'm2', 'chu', 'ghe', 'bet', 'toc', 'tocbay', 'moc', 'khet', 'bitmui', 'co'): raise Loi(f'thuộc tính lạ ^{k}')
+        elif k not in ('to', 'nho', 'no', 'bien', 'nang', 'roi', 'nhay', 'run', 'lac', 'xoay', 'quay', 'nghieng', 'lo', 'bay', 'nam', 'di', 'toi', 'sang', 'mau', 'song', 'not', 'tim', 'hoi', 'than', 'bong', 'zz', 'ngu', 'khoi', 'lua', 'dien', 'gio', 'cam', 'doi', 'cocam', 'codoi', 'd2', 'm2', 'chu', 'ghe', 'bet', 'toc', 'tocbay', 'moc', 'khet', 'bitmui', 'co', 'rang', 'son'): raise Loi(f'thuộc tính lạ ^{k}')
         else: f.append([k, v])
     dm = con.split('^')[0].split('.')[1:]
     if yy: o['y'] = float(yy[1])
@@ -172,8 +172,8 @@ def phu_de(C, dai):
     for a, b in zip(R, R[1:]): a['het'] = round(min(b['t'], a['t'] + a['d'] + .45), 3)
     if R: R[-1]['het'] = round(min(dai, R[-1]['t'] + R[-1]['d'] + .5), 3)
     return R
-TIENG = {'to': ('AT017', .22, -5), 'nho': ('AT065', .2, -5), 'bay': ('AT031', .12, -6), 'nam': ('AT031', .05, -9), 'nang': ('AT048', .22, -2), 'roi': ('AT139', .33, -2), 'no': ('CH11', .12, -2), 'bien': ('AT072', .5, -6), 'sang': ('AT002', .1, -8), 'mau': ('AT025', .2, -6), 'song': ('AT008', .05, -9), 'bong': ('AT056', .15, -7), 'zz': ('AT033', .05, -9), 'lua': ('AT035', .1, -4), 'dien': ('AT019', .1, -5), 'hoi': ('CH24', .12, -5), 'than': ('CH12', .12, -5), 'tim': ('CH35', .1, -7), 'nhay': ('AT137', .05, -10), 'lac': ('AT060', .1, -9), 'khoi': ('AT024', .1, -10), 'khet': ('AT024', .1, -10)}
-PHU = {'mua': ('AT014', -10), 'la': ('AT034', -10), 'laxanh': ('AT034', -10), 'tuyet': ('AT053', -10), 'keo': ('AT052', -8), 'hoa': ('AT083', -9), 'giay': ('AT037', -8), 'xu': ('AT030', -7), 'gio': ('AT021', -8), 'phao': ('AT037', -5), 'set': ('AT074', -4), 'sao': ('AT061', -9), 'lapl': ('CH35', -7), 'bong': ('AT056', -8), 'suong': ('AT022', -10), 'cauvong': ('AT051', -8), 'da': ('AT090', -7), 'bui': ('AT085', -7), 'rung': ('AT044', -4), 'ngap': ('AT021', -14), 'tat': None, 'chop': None, 'vuc': None}
+TIENG = {'to': ('AT017', .22, -5), 'nho': ('AT065', .2, -5), 'bay': ('AT031', .12, -6), 'nam': ('AT031', .05, -9), 'nang': ('AT048', .22, -2), 'roi': ('AT139', .33, -2), 'no': ('CH11', .12, -2), 'bien': ('AT072', .5, -6), 'sang': ('AT002', .1, -8), 'rang': ('AT002', .1, -8), 'mau': ('AT025', .2, -6), 'song': ('AT008', .05, -9), 'bong': ('AT056', .15, -7), 'zz': ('AT033', .05, -9), 'lua': ('AT035', .1, -4), 'dien': ('AT019', .1, -5), 'hoi': ('CH24', .12, -5), 'than': ('CH12', .12, -5), 'tim': ('CH35', .1, -7), 'nhay': ('AT137', .05, -10), 'lac': ('AT060', .1, -9), 'khoi': ('AT024', .1, -10), 'khet': ('AT024', .1, -10)}
+PHU = {'mua': ('AT014', -10), 'la': ('AT034', -10), 'laxanh': ('AT034', -10), 'tuyet': ('AT053', -10), 'keo': ('AT052', -8), 'hoa': ('AT083', -9), 'giay': ('AT037', -8), 'xu': ('AT030', -7), 'gio': ('AT021', -8), 'phao': ('AT037', -5), 'set': ('AT074', -4), 'sao': ('AT061', -9), 'lapl': ('CH35', -7), 'bong': ('AT056', -8), 'suong': ('AT022', -10), 'cauvong': ('AT051', -8), 'da': ('AT090', -7), 'bui': ('AT085', -7), 'rung': ('AT044', -4), 'ngap': ('AT021', -14), 'tat': None, 'chop': None, 'vuc': None, 'khuya': None, 'bung': None}
 DT = {'vỗ tay': ('AT145', -8), 'khóc': ('AT146', -9), 'cười ôm bụng': ('AT143', -10), 'ngã': ('AT140', -6), 'gõ cửa': ('AT151', -5), 'đánh trống': ('AT154', -6), 'huýt sáo': None, 'ngủ': ('AT142', -9), 'chạy': ('AT148', -10), 'quét nhà': None, 'ngạc nhiên lùi lại': ('AT144', -12)}
 CON = {'Mèo mướp': 'AT028', 'Đàn chuột': 'AT050', 'Tương, chó của Bi': 'AT062', 'Chim sẻ': 'AT067', 'Gà trống và gà mái': 'AT076', 'Vịt': 'AT081', 'Mèo đen': 'AT087', 'Vẹt': 'AT089', 'Trâu và nghé': 'AT097', 'Quạ': 'AT101', 'Chim lớn kỳ lạ': 'AT077'}
 def tieng(C, tap):
