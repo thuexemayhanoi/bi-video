@@ -6,7 +6,7 @@ tukhoa: tên gọi theo tuần, bi đến rồi, phim hoạt hình 3d, truyện 
 hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #BoVaCon #Shorts
 ghim: Tuần này bạn làm việc gì nhiều nhất? Tên mới của bạn đây 👉
 bia: BỐ BỊ/MẤT TÊN
-bia_canh: 4
+bia_canh: 43
 # mo
 PC rong+ | TI.vay.ct@-.5 =Bảng_tên_phát_sáng@.45,.1*1.5^chu=TÊN_GÌ? | Bạn ơi, bạn tên gì?
 trung | BI.noi.ct | Ở phố của Bi, câu đó phải hỏi lại *mỗi sáng thứ hai*.
