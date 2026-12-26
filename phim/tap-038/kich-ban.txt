@@ -6,21 +6,21 @@ tukhoa: bóng làm thay, bi đến rồi, phim hoạt hình 3d, truyện giả t
 hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #CaiBong #Shorts
 ghim: Cái bóng của bạn hôm nay than gì? Bóng của tôi: Sếp ơi, đi ngủ đi! 👤😂
 bia: CÁI BÓNG/BỎ ĐI RỒI
-bia_canh: 2
+bia_canh: 24
 # mo
-SN~trua rong+ | BO.quet.ct@-.5 BD.quet.bt@.5 | Nhìn xuống chân bạn xem. Cái bóng của bạn đang *làm gì*?
+SN~trua rong+ | BO.quet.ct@-.5 BO.quet.bt@.5^hoabong | Nhìn xuống chân bạn xem. Cái bóng của bạn đang *làm gì*?
 trung | BI.dung.ct@-.4 BD.dung.bt@.45 | Ở làng của Bi, cái bóng nó không nằm không. Nó làm *giúp bạn một nửa*!
 can | BI.noi.ct | Bạn quét nửa sân, bóng quét *nửa kia*! !!MỘT NỬA!
 # vd
-BE trung | ME.cam.cm@-.45^cam=Chồng_bát BD.cam.bt@.45^cam=Chồng_bát | Mẹ rửa năm cái bát, bóng của mẹ rửa năm cái.
-DR rong | NO.dung.ct@-.6 BD.dung.bt@.3*1.5 | Bác nông dân thích đi làm buổi chiều. Vì chiều xuống, bóng *dài gấp ba*, làm khỏe như trâu.
-trung | NO.dung.xiu@0^doi=Mũ_rơm BD.ngu.nguu@.6*.45 | Giữa trưa thì chịu. Bóng *bé tí*, trốn dưới chân ngủ mất.
+BE trung | ME.cam.cm@-.45^cam=Chồng_bát ME.cam.bt@.45^cam=Chồng_bát^hoabong | Mẹ rửa năm cái bát, bóng của mẹ rửa năm cái.
+DR rong | NO.dung.ct@-.6 NO.dung.bt@.3*1.5^hoabong | Bác nông dân thích đi làm buổi chiều. Vì chiều xuống, bóng *dài gấp ba*, làm khỏe như trâu.
+trung | NO.dung.xiu@0^doi=Mũ_rơm NO.ngu.nguu@.6*.45^hoabong | Giữa trưa thì chịu. Bóng *bé tí*, trốn dưới chân ngủ mất.
 PC~u trung | XO.dung.xiu@0 | Hôm trời âm u, bóng nghỉ. Cả làng làm việc *mệt gấp đôi*.
-trung | HX.dung.gi@-.45 BD.dung.bt@.45 | Bóng của ông hàng xóm khó tính thì cũng khó tính. Hai thầy trò *cãi nhau suốt*.
-trung | HX.chi.gi@-.45 BD.chi.bt@.45 | Ông chỉ nó, nó *chỉ lại ông*.
-SK trung | CS.mua.ct@-.45 BD.mua.bt@.45 | Cô ca sĩ thì sướng, đi diễn lúc nào cũng có sẵn *người múa phụ họa*.
-LH trung | TEH.viet.cg@-.45 BD.viet.bt@.45 | Tèo thì bắt bóng *làm bài kiểm tra*. Bóng làm đúng một nửa. Năm điểm.
-PK~toi trung | BO.ngu.nguu@-.45^zz BD.an.bt@.45 | Còn bóng của bố, ban đêm nó *tự dậy ăn vụng*. Bố thề là như thế.
+trung | HX.dung.gi@-.45 HX.dung.gi@.45^hoabong | Bóng của ông hàng xóm khó tính thì cũng khó tính. Hai thầy trò *cãi nhau suốt*.
+trung | HX.chi.gi@-.45 HX.chi.gi@.45^hoabong | Ông chỉ nó, nó *chỉ lại ông*.
+SK trung | CS.mua.ct@-.45 CS.mua.bt@.45^hoabong | Cô ca sĩ thì sướng, đi diễn lúc nào cũng có sẵn *người múa phụ họa*.
+LH trung | TEH.viet.cg@-.45 TEH.viet.bt@.45^hoabong | Tèo thì bắt bóng *làm bài kiểm tra*. Bóng làm đúng một nửa. Năm điểm.
+PK~toi trung | BO.ngu.nguu@-.45^zz BO.an.bt@.45^hoabong | Còn bóng của bố, ban đêm nó *tự dậy ăn vụng*. Bố thề là như thế.
 # bi
 SN can | BI.dung.cg | Còn Bi, Bi thấy: có bóng làm rồi, thì *mình làm chi nữa*?
 trung | BI.ngoi.cg@-.45^cam=Que_kem BD.quet.bt@.45 | Bi ngồi ăn kem. Bóng quét sân.
@@ -34,7 +34,7 @@ can | BI.dung.cg | Bi nói: Nó có biết mệt đâu mẹ!
 # rac
 SN~sang rong | BI.dung.ngap@0 | Rồi một buổi sáng, Bi thức dậy, bước ra sân.
 trung | BI.nhin.nt@0 | Nắng chói chang. Bi nhìn xuống chân. *Trống trơn*.
-trung | =Tấm_bảng_viết_tay@0,-.1*1.3^chu=TÔI_NGHỈ_VIỆC~KÝ_TÊN_BÓNG | Trên tường, có dòng chữ nguệch ngoạc: *Tôi nghỉ việc. Ký tên: Bóng.* !!NGHỈ VIỆC!
+trung | BI.dung.nn@-.6,.1 =Tấm_bảng_viết_tay@.45,-.1*1.3^chu=TÔI_NGHỈ_VIỆC~KÝ_TÊN_BÓNG | Trên tường, có dòng chữ nguệch ngoạc: *Tôi nghỉ việc. Ký tên: Bóng.* !!NGHỈ VIỆC!
 can | BI.dung.cg | Bi cười: Đi thì đi, *ai cần*!
 trung | BI.dung.nn@0 | Bi mặc áo. Áo chỉ lên *được một tay*.
 BE trung | BI.an.nn@-.3 =Đĩa_bánh@.5,.3*1.7 | Bi ăn bánh. Nhai nửa miếng, nửa miếng kia *không chịu xuống*.
@@ -50,26 +50,26 @@ rong *gio | BO.dung.da@-.9 ME.dung.da@-.2,-.2 NO.dung.da@.5 N5.dung.da@1.2 | C�
 trung *gio | NO.dung.so@0 | Không có nắng, thì *không có bóng*. Chỉ còn có một nửa sức.
 rong *gio | ME.cui.da@-.7 BO.cui.da@.1 N8.cui.da@.9 =Khóm_lúa@-.2,-.5*1.3 | Gặt mãi, gặt mãi, mới được *một góc ruộng*.
 DR~dem trung *gio | ME.quy.xiu@0 | Mẹ thở không ra hơi, tay rớm máu.
-trung *gio | MI.cam.da@0^cam=Bình_nước | Mít chạy đi chạy lại, rót nước cho từng người.
-trung *gio | NO.quy.kh@0 | Bác nông dân nhìn đám mây đen: *Không kịp rồi bà con ơi*.
-trung *gio | BI.cui.da@0 | Bi cũng gặt. Bi gặt được nửa bó, rồi *tay cứng lại*.
+trung *gio | MI.cam.da@0^cam=Ấm_trà | Mít chạy đi chạy lại, rót nước cho từng người.
+trung *gio *khuya | NO.quy.kh@0 | Bác nông dân nhìn đám mây đen: *Không kịp rồi bà con ơi*.
+trung *gio *khuya | BI.cui.da@0 | Bi cũng gặt. Bi gặt được nửa bó, rồi *tay cứng lại*.
 # lang
-trung *gio | BI.ngoi.kh@0 | Bi ngồi bệt xuống ruộng, thở hổn hển.
-can | BI.dung.buon | Mới gặt có nửa bó, mà đã mệt thế này. Vậy mà mỗi ngày, nó làm *phần của cả hai*.
+trung *gio *khuya | BI.ngoi.kh@0 | Bi ngồi bệt xuống ruộng, thở hổn hển.
+can *khuya | BI.dung.buon | Mới gặt có nửa bó, mà đã mệt thế này. Vậy mà mỗi ngày, nó làm *phần của cả hai*.
 # nghi
-trung | BI.noi.kh@0 =Đèn_dầu@.5,.1*1.4^sang | Bi nói khẽ: Bóng ơi... *tớ xin lỗi*. Hôm đó, cậu quét sạch lắm.
-trung | =Đèn_dầu@0,.1*2^sang^run | Ngọn đèn dầu bên cạnh Bi, bỗng *lung lay*.
-can | BI.dung.nn | Trên đám lúa sau lưng, có một cái bóng... *cao bằng ngọn cây*!
-can | BI.dung.tinh^than | Khoan! Có đèn, là có bóng! Mà đèn đặt càng *thấp*, bóng càng *to*!
+trung *khuya | BI.noi.kh@0 =Đèn_dầu@.5,.1*1.4^sang | Bi nói khẽ: Bóng ơi... *tớ xin lỗi*. Hôm đó, cậu quét sạch lắm.
+trung *khuya | =Đèn_dầu@0,.1*2^sang^run | Ngọn đèn dầu bên cạnh Bi, bỗng *lung lay*.
+rong *khuya | BI.dung.nn@-.75,.4*.8 BD.dung.bt@.3,-.5*2.1 | Trên đám lúa sau lưng, có một cái bóng... *cao bằng ngọn cây*!
+can *khuya | BI.dung.tinh^than | Khoan! Có đèn, là có bóng! Mà đèn đặt càng *thấp*, bóng càng *to*!
 # giai
-DR~dem rong! | BI.chay.gao@-.7^cam=Đèn_dầu^di1 NO.dung.nn@.7 | Mọi người ơi! *Đặt đèn xuống đất!*
-rong *lapl | =Đèn_dầu@-.8,.3*1.2^sang =Đèn_dầu@0,.3*1.2^sang =Đèn_dầu@.8,.3*1.2^sang | Mười ngọn đèn. Năm mươi ngọn đèn. *Đặt sát mặt ruộng*.
-xa! *lapl | BD.dung.bt@-.9,-.6*2.4^to1.3 BD.dung.bt@0,-.8*2.8^to1.3 BD.dung.bt@.9,-.6*2.4^to1.3 | *Vút!* Trăm cái bóng vươn lên, *cao như tòa nhà*! !!VÚT!
+DR~dem rong! *khuya | BI.chay.gao@-.7^cam=Đèn_dầu^di1 NO.dung.nn@.7 | Mọi người ơi! *Đặt đèn xuống đất!*
+rong *lapl *bung | =Đèn_dầu@-.8,.3*1.2^sang =Đèn_dầu@0,.3*1.2^sang =Đèn_dầu@.8,.3*1.2^sang | Mười ngọn đèn. Năm mươi ngọn đèn. *Đặt sát mặt ruộng*.
+xa! *lapl | NO.dung.bt@-1.15,-.6*2.0^to1.3^hoabong BD.dung.bt@0,-.9*2.4^to1.3 ME.dung.bt@1.15,-.6*2.0^to1.3^hoabong | *Vút!* Trăm cái bóng vươn lên, *cao như tòa nhà*! !!VÚT!
 trung *lapl | BI.dung.nn@-.6*.8 BD.dung.bt@.3,-.3*1.9 | Cái bóng to nhất, đứng ngay sau lưng Bi. Nó khoanh tay, nhìn Bi.
 trung | BI.noi.kh@-.6*.8 BD.dung.bt@.3,-.3*1.9 | Bi nói: Cậu ngồi nghỉ đi. *Hôm nay tớ làm trước*.
 trung | BI.cui.da@0 | Rồi Bi cúi xuống, gặt. Một bó. Hai bó.
 trung! *lapl | BI.cui.ct@-.5 BD.cui.bt@.4*1.6 | Bên cạnh Bi, có cái liềm khổng lồ *khẽ hạ xuống*. Soạt!
-rong! *lapl *gio | BO.cui.ct@-.9 BD.cui.bt@-.3,-.5*2.2 ME.cui.ct@.4 BD.cui.bt@1,-.5*2.2 | Người gặt một bó, bóng *gặt cả thửa*! Soạt! Soạt! Soạt! !!SOẠT!
+rong! *lapl *gio | BO.cui.ct@-.75,.5 BO.cui.bt@-.6,-.7*2.0^hoabong ME.cui.ct@.75,.5 ME.cui.bt@.75,-.7*2.0^hoabong | Người gặt một bó, bóng *gặt cả thửa*! Soạt! Soạt! Soạt! !!SOẠT!
 rong *mua *gio | NO.nhay.ct@-.7^nhay ME.nhay.ct@.1^nhay BO.nhay.ct@.9^nhay =Đống_rơm@0,-.8*1.3 | Hạt lúa cuối cùng vừa vào kho, *mưa đổ ập xuống*!
 trung | BI.dung.ct@-.4 BD.dung.bt@.45 | Bi giơ tay ra. Cái bóng cũng giơ tay ra. *Đập một cái*.
 # ket
