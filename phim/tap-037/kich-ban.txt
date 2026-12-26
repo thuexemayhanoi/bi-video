@@ -7,6 +7,7 @@ hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #GiaDinh #Shorts
 ghim: Viết một câu thật lòng ở đây để sưởi ấm tay nhé 🤝 Tôi trước: hôm nay tôi chưa gấp chăn.
 bia: NÓI THẬT/TAY PHÁT SÁNG
 bia_canh: 54
+bia_nang: 0.13
 # mo
 PC~u rong+ *tuyet | N1.dung.da@-.6^run^lanh N8.dung.da@.5^run^lanh | Mùa đông ở phố của Bi, lạnh *cắt da cắt thịt*.
 trung *tuyet | N1.dung.nt@0 | Mà chẳng ai đeo găng tay. Vì muốn ấm, thì chỉ cần...

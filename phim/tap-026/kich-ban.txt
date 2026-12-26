@@ -7,6 +7,7 @@ hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #HocTro #Shorts
 ghim: Điểm toán hồi đi học của bạn mọc được bao nhiêu phân tóc? 💇😂
 bia: ĐIỂM CAO/TÓC DÀI
 bia_canh: 4
+bia_nang: 0.14
 # mo
 LH rong+ | TN.noi.th@0^cam=Bài_kiểm_tra =Bảng_đen@0,-.9 | Trả bài kiểm tra! Tim đập thình thịch chưa?
 trung | H2.dung.ct@-.3^cam=Bài_kiểm_tra^chu=10 | Ở trường của Bi, khỏi cần nhìn điểm. Chỉ cần nhìn *cái đầu*.

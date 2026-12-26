@@ -7,6 +7,7 @@ hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #VeTranh #Shorts
 ghim: Mỗi ngày được vẽ 1 thứ thành thật, bạn vẽ gì? Coi chừng vẽ xấu nhé ✏️😂
 bia: VẼ GÌ/THÀNH NẤY
 bia_canh: 5
+bia_nang: 0.14
 # mo
 PC rong+ | HOS.chi.th@-.4^cam=Bút_chì =Bánh_sinh_nhật@.5,.2*1.4^no | Ước gì vẽ cái bánh ra, là *ăn được luôn* nhỉ?
 trung | BI.chi.ct@0^sang | Ở phố của Bi, *được thật*!

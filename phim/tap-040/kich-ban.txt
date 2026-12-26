@@ -7,6 +7,7 @@ hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #BiMat #Shorts
 ghim: Bạn đang giữ mấy bí mật? Không cần kể, chỉ cần báo số ký 🤫⚖️
 bia: GIỮ BÍ MẬT/NẶNG THÊM KÝ
 bia_canh: 53
+bia_nang: 0.15
 # mo
 PC rong+ | N4.noi.cg@-.4 N8.dung.nn@.4 | Tớ kể cậu nghe cái này, *đừng nói ai* nhé!
 trung | N8.dung.cg@0 | Ở chỗ khác, bạn gật đầu là xong.
