@@ -1,0 +1,13 @@
+// Đo từng khâu vẽ (mili giây mỗi khung): node xuong/do-may.mjs <phim.json> 3,10,20
+import http from 'node:http';import fs from 'node:fs';import path from 'node:path';
+const {chromium}=await import(process.env.PLAYWRIGHT||'/opt/npm-tools/node_modules/playwright/index.mjs');const goc=path.resolve(import.meta.dirname,'..'),pj=process.argv[2],canh=process.argv[3].split(',').map(Number);
+const ty={'.html':'text/html','.js':'text/javascript','.json':'application/json','.woff2':'font/woff2'};
+const s=http.createServer((r,e)=>{const u=decodeURIComponent(r.url.split('?')[0]);fs.readFile(u==='/phim.json'?pj:path.join(goc,u),(x,d)=>{e.writeHead(x?404:200,{'content-type':ty[path.extname(u)]||'x/y'});e.end(d);});}).listen(0);await new Promise(r=>s.once('listening',r));
+const b=await chromium.launch({executablePath:process.env.CHROME||'/usr/bin/google-chrome',args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist','--disable-dev-shm-usage']});
+const p=await b.newPage();p.on('pageerror',e=>console.log('LOI',e.message));await p.goto(`http://localhost:${s.address().port}/xuong/quay.html?phim=/phim.json`);await p.waitForFunction('window.xong',null,{timeout:90000});
+const R=await p.evaluate(async canh=>{const{dungCanh}=await import('/xuong/dien.js'),{MayNhanh}=await import('/xuong/may-nhanh.js');const P=await(await fetch('/phim.json')).json();const M=new MayNhanh(720,1280,1536);M.co(720,1280);const r=M.R,gl=r.getContext(),x=new Uint8Array(4);let T={};
+ const dong=()=>{const f=gl.getParameter(gl.DRAW_FRAMEBUFFER_BINDING),q=gl.getParameter(gl.READ_FRAMEBUFFER_BINDING);gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.readPixels(0,0,1,1,gl.RGBA,gl.UNSIGNED_BYTE,x);gl.bindFramebuffer(gl.DRAW_FRAMEBUFFER,f);gl.bindFramebuffer(gl.READ_FRAMEBUFFER,q);};
+ const g=r.render.bind(r);let long=0;r.render=(sc,cam)=>{const k=sc===M.qs?'q:'+['hop','fx','soi'].find(n=>M[n]===M.qm.material):sc===M.cs?'che':(sc.overrideMaterial?'sau':'mau')+cam.layers.mask;dong();const a=performance.now();g(sc,cam);dong();T[k]=(T[k]||0)+performance.now()-a;};
+ const sm=r.shadowMap,o=sm.render;sm.render=(...a)=>{dong();const t=performance.now();o.apply(sm,a);dong();T.bong=(T.bong||0)+performance.now()-t;};
+ const ra=[];for(const i of canh){const s=dungCanh({...P.canh[i],i});s.ve(0);s.c.xoa();s.ve(0);M.khung(s.c,'c'+i,{N:2},s.c.san);T={};const a=performance.now();for(let k=1;k<=5;k++){s.c.xoa();s.ve(k/15);M.khung(s.c,'c'+i,{N:2},s.c.san);dong();}ra.push({i,tong:((performance.now()-a)/5)|0,...Object.fromEntries(Object.entries(T).map(([k,v])=>[k,(v/5)|0])),ti:+M.ti.toFixed(2)});}return ra;},canh);
+console.table(R);await b.close();s.close();
