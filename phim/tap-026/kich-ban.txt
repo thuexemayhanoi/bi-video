@@ -10,20 +10,20 @@ bia_canh: 4
 # mo
 LH rong+ | TN.noi.th@0^cam=Bài_kiểm_tra =Bảng_đen@0,-.9 | Trả bài kiểm tra! Tim đập thình thịch chưa?
 trung | H2.dung.ct@-.3^cam=Bài_kiểm_tra^chu=10 | Ở trường của Bi, khỏi cần nhìn điểm. Chỉ cần nhìn *cái đầu*.
-trung! | H2.dung.nn@0 =Tóc_siêu_dài@0,-.12/.55*1.2^sang | Vì điểm càng cao, *tóc càng dài*! !!VÈO!
+rong! | H2.dung.nn@0^toc1^moc | Vì điểm càng cao, *tóc càng dài*! !!VÈO!
 # vd
-LH trung | H2.dung.th@0 =Tóc_siêu_dài@0,-.12/.55*1.3 | Bạn lớp trưởng được mười điểm. Tóc dài từ bàn đầu xuống tới *bàn cuối*.
-rong | H1.dung.xiu@-.9 H3.dung.xiu@0,-.2 H5.dung.xiu@.9 | Cả lớp ngồi trong tóc của bạn ấy.
-trung | BV.quet.xiu@0 =Tóc_siêu_dài@.6,-.05/.4*.9 | Bác bảo vệ quét sân, tưởng đâu là *cỏ khô*.
-trung | H4.viet.xiu@0 | Có bạn được chín điểm, tóc che mất mắt, nên lần sau *không đọc được đề*.
+LH rong | H2.dung.th@0^toc1.1 | Bạn lớp trưởng được mười điểm. Tóc dài từ bàn đầu xuống tới *bàn cuối*.
+rong | H2.dung.ng@0,-.4^toc1.5 H1.dung.xiu@-.85,.2 H5.dung.xiu@.85,.2 | Cả lớp ngồi trong tóc của bạn ấy.
+ST trung | BV.quet.xiu@-.5,.2 H2.dung.ng@.35,-.3^toc1.2 | Bác bảo vệ quét sân, tưởng đâu là *cỏ khô*.
+LH trung | H4.viet.xiu@0^toc.9 | Có bạn được chín điểm, tóc che mất mắt, nên lần sau *không đọc được đề*.
 trung | H4.dung.xiu@0^cam=Bài_kiểm_tra^chu=2 | Được hai điểm. Tóc ngắn lại. Đọc được đề. Lại chín điểm.
 PC trung | N4.dung.nt@-.4 N8.dung.th@.45 | Ở ngoài phố, phụ huynh gặp nhau, không hỏi điểm. Chỉ hỏi: Nhà chị *một tháng mấy chai dầu gội*?
 trung | N8.dung.th@0 =Lọ_nước_hoa@.6,.2*2 | Tháng này nhà tôi *mười hai chai* chị ạ!
 can | N4.dung.ng | Chị kia giả vờ nhìn trời.
-trung | EB.dung.ct@-.3 =Tóc_siêu_dài@-.3,-.12/.3*.5 N7.dung.nn@.6 | Có em bé mới đếm được tới ba, tóc đã *mọc ba sợi*.
+trung | EB.dung.ct@-.3 N7.dung.nn@.6 | Có em bé mới đếm được tới ba, tóc đã *mọc ba sợi*.
 LH trung | TN.noi.cm@0 | Thầy Nghiêm ngày xưa học giỏi lắm. Giờ thầy đội mũ.
 can | TN.dung.ng | Thầy bảo: Đừng hỏi. *Thầy đi dạy lâu quá rồi*.
-ST trung | HP.dung.th@0 =Tóc_siêu_dài@0,-.12/.55*.8 | Riêng thầy hiệu trưởng, có hôm tóc mọc dài bất thường. Hóa ra thầy *đội tóc giả*.
+ST rong | HP.dung.th@0^toc.9^moc | Riêng thầy hiệu trưởng, có hôm tóc mọc dài bất thường. Hóa ra thầy *đội tóc giả*.
 # bi
 LH can | BIH.dung.ng | Còn Bi, tóc Bi quanh năm *ngắn cũn*.
 trung | BIH.viet.xiu@0 =Bài_kiểm_tra@.5,.3*2^chu=? | Không phải Bi lười. Bi học tới khuya, mà vào phòng thi là *quên sạch*.
@@ -32,44 +32,44 @@ trung | TEH.noi.cg@-.45 BIH.dung.buon@.45 | Bọn trong lớp trêu: Nhìn cái 
 SN trung | BI.dung.nt@-.3 =Xô_nước@.45,.1*1.3 | Bi về nhà, lấy nước tưới cây, *tưới lên đầu*.
 trung | BI.dung.xiu@0^cam=Bình_tưới_cây | Không mọc. Chỉ bị cảm.
 trung | BO.noi.cm@-.45 BI.dung.buon@.45 | Bố an ủi: Tóc ngắn mát mà con. Bố ngày xưa... *cũng mát lắm*.
-trung | BI.gat.cm@-.3 =Dây_kéo_co@.5,.2*1.6 | Nhưng Bi có một thứ giỏi. Đó là *thắt nút dây*.
+trung | BI.gat.cm@-.3 =Dây_kéo_co@.1,.45*.7 | Nhưng Bi có một thứ giỏi. Đó là *thắt nút dây*.
 trung | BI.dung.th@0 =Cuộn_dây_điện@.6,.2*1.5 | Nút thuyền, nút diều, nút giày. Nút nào Bi thắt, *mười người gỡ không ra*.
 can | BI.dung.buon | Mà cái đó, đâu có ai cho điểm.
 trung | MI.noi.sm@-.45 BI.dung.cm@.45 | Mít thắt mãi không xong dây giày, chỉ có anh Bi là cứu được.
 # rac
-SC rong | TN.noi.ct@0 =Dây_kéo_co@0,.4*2 | Rồi tới hội thao. Môn cuối cùng là *kéo co*.
+SC rong | TN.noi.ct@0 =Dây_kéo_co@0,.4*1.1 | Rồi tới hội thao. Môn cuối cùng là *kéo co*.
 trung | DT.dung.th@-.4 HP.dung.so@.45 | Đối thủ là trường bên cạnh. Bên đó ai cũng to như *cái tủ*.
 trung | TIH.noi.so@-.45 H1.dung.so@.45 | Tí lo lắng: Lớp mình toàn học giỏi, tóc dài quét đất, kéo kiểu gì?
-trung | H2.noi.th@0 =Tóc_siêu_dài@0,-.12/.55*1.3 | Lớp trưởng nói: Tớ khỏe lắm, để tớ đứng đầu!
-trung | BIH.noi.ng@-.45 H2.dung.th@.45 | Bi giơ tay: Cho tớ tham gia với. Cả lớp nói: Cậu đi *lấy nước* nhé.
-trung | BIH.cam.buon@0^cam=Bình_nước | Bi ôm bình nước, ra ngồi cạnh cái cột.
+rong | H2.noi.th@0^toc1.1 | Lớp trưởng nói: Tớ khỏe lắm, để tớ đứng đầu!
+trung | BIH.noi.ng@-.45 H2.dung.th@.45^toc.7 | Bi giơ tay: Cho tớ tham gia với. Cả lớp nói: Cậu đi *lấy nước* nhé.
+trung | BIH.cam.buon@0^cam=Xô_nước | Bi ôm xô nước, ra ngồi cạnh cái cột.
 can | BIH.ngoi.buon | Lấy nước thì cũng... *gần được tham gia*.
 # khung
-SC rong | H1.day.da@-1.1 H2.day.da@-.4 DT.day.da@.5 N10.day.da@1.2 =Dây_kéo_co@0,.3*2.4 | Tuýt! Hai bên cùng kéo. *Một, hai, ba!* !!HÂY DÔ!
-trung | H2.day.da@-.2 =Tóc_siêu_dài@-.2,-.12/.55*1.3^lac | Đang kéo hăng, một cơn gió thổi qua.
-trung! *gio | H2.dung.nn@0 =Tóc_siêu_dài@.3,-.1/.6*1.5^xoay2 | Tóc lớp trưởng *bay tung lên*!
-NU rong! *gio | =Tóc_siêu_dài@0,0/.9*1.6^xoay3 =Cối_xay_gió@.7,-.8*1.1 | Nó cuốn vào cái *cối xay gió* trên đồi!
-trung! *gio | H2.dung.gao@0,0/.8^bay1.6^run =Tóc_siêu_dài@0,-.1/1.9*1.1 | Kéo lớp trưởng *lơ lửng* trên vách đá! !!CỨU TỚ!
+SC rong | H1.day.da@-1.1 H2.day.da@-.4^toc.6 DT.day.da@.5 N10.day.da@1.2 =Dây_kéo_co@0,.3*1.3 | Tuýt! Hai bên cùng kéo. *Một, hai, ba!* !!HÂY DÔ!
+trung *gio | H2.day.da@-.2^toc1.1 =Dây_kéo_co@.4,.3*.8 | Đang kéo hăng, một cơn gió thổi qua.
+rong! *gio | H2.dung.nn@0^tocbay.7^moc | Tóc lớp trưởng *bay tung lên*!
+NU rong! *gio | H2.dung.gao@-.3,.1^tocbay.8 =Cối_xay_gió@.55,-1*1.2 | Nó cuốn vào cái *cối xay gió* trên đồi!
+rong! *gio | H2.dung.gao@0,0/.5^run^tocbay1 | Kéo lớp trưởng *lơ lửng* trên vách đá! !!CỨU TỚ!
 rong | TN.chay.so@-.8^di.5 TIH.chay.so@.2^di.5 H1.chay.so@1^di.3 | Cả sân náo loạn.
 trung | DT.dung.nn@-.4 N10.dung.nn@.45 | Đội bạn ngơ ngác: Ủa, vậy là *mình thắng* hả?
 trung | TN.noi.so@0^song | Thầy Nghiêm hét: Đem thang lại đây! Mà thang ngắn, *không tới*.
 trung | HP.cam.so@0^cam=Cưa^cocam.8 | Thầy hiệu trưởng định cắt tóc. Mà cắt, thì bạn ấy *rơi xuống*.
-trung *gio | H2.dung.kh@0,0/.7^bay1.6^run | Cối xay cứ quay, tóc cứ ngắn dần. Lớp trưởng khóc: Tớ *sợ độ cao*!
+trung *gio | H2.dung.kh@-.2,0/.5^run^tocbay.6 =Cối_xay_gió@.6,-1 | Cối xay cứ quay, tóc cứ ngắn dần. Lớp trưởng khóc: Tớ *sợ độ cao*!
 rong | H3.dung.kh H4.dung.kh H5.dung.kh | Toàn học sinh giỏi, mà đứa nào cũng đứng chết trân.
 can | TIH.dung.so | Vì chuyện này, *không có trong sách*.
 trung | H1.dung.so@-.4 =Chồng_sách@.5,.1*1.4 | Có đứa lật sách loạn xạ: Chương mấy, *chương mấy*?
 # lang
-SC trung | BIH.dung.buon@0^cam=Bình_nước | Bi nhìn lên vách đá. Bi có biết gì đâu.
+SC trung | BIH.dung.buon@0^cam=Xô_nước | Bi nhìn lên vách đá. Bi có biết gì đâu.
 can | BIH.dung.buon | Bi chỉ biết... *thắt nút dây*.
 # nghi
 can | BIH.dung.tinh^than | Khoan! *Thắt nút dây*!
-trung | BIH.dung.ct^sang@-.3 =Dây_kéo_co@.5,.2*1.8 | Có sẵn sợi dây kéo co, dài *ba mươi mét*!
+trung | BIH.dung.ct^sang@-.2 =Dây_kéo_co@.1,.4*.8 | Có sẵn sợi dây kéo co, dài *ba mươi mét*!
 # giai
-rong | BIH.chay.ct@-.8^di1.2 =Dây_kéo_co@.6,.2*2 | Bi chộp lấy sợi dây, tay thoăn thoắt.
-trung | BIH.quy.tinh@0 =Dây_kéo_co@.4,.2*1.8 | Một nút thòng lọng. Hai nút chân. Ba nút *cái ghế ngồi*!
+rong | BIH.chay.ct@-.8^di1.2 =Dây_kéo_co@.2,.4*.9 | Bi chộp lấy sợi dây, tay thoăn thoắt.
+trung | BIH.quy.tinh@0 =Dây_kéo_co@.1,.5*.7 | Một nút thòng lọng. Hai nút chân. Ba nút *cái ghế ngồi*!
 trung | TN.dung.nn@-.45 BIH.noi.th@.45 | Thầy ơi, ném đầu này lên cho bạn ấy! Còn đầu kia, *cả hai trường cùng giữ*!
-NU trung *gio | H2.dung.nn@0,0/.7^bay1.3 =Dây_kéo_co@0,.1/1.0*1.5 | Lớp trưởng chui vào cái nút. Vừa khít. *Chắc như đinh*.
-SC rong! | H1.day.da@-1.2 BIH.day.da@-.6,.2 DT.day.da@0 N10.day.da@.6,.2 TN.day.da@1.2 | Trường này, trường kia, nắm chung một sợi dây: *Một, hai, ba!*
+NU trung *gio | H2.dung.nn@0,0/.5^tocbay.6 =Dây_kéo_co@0,.25/.95*.5 | Lớp trưởng chui vào cái nút. Vừa khít. *Chắc như đinh*.
+SC rong! | H1.day.da@-1.2 BIH.day.da@-.6,.2 DT.day.da@0 N10.day.da@.6,.2 TN.day.da@1.2 =Dây_kéo_co@0,.45*1.3 | Trường này, trường kia, nắm chung một sợi dây: *Một, hai, ba!*
 NU trung! *gio | =Cưa@-.5,.1/1.0*1.4 H2.dung.gao@.2,0/.9^bay1.2 | Xoẹt! Thầy cắt tóc. Lớp trưởng *trượt xuống*, từ từ, êm như đi thang máy.
 SC trung | H2.dung.kh@-.25 BIH.dung.ng@.35 | *Tới đất rồi!* Lớp trưởng ôm chầm lấy Bi.
 trung | H2.noi.nn@0 | Bạn ấy sờ lên đầu. Tóc giờ... *ngắn bằng Bi*.
@@ -78,10 +78,10 @@ rong *giay | HP.votay.ct@-1 DT.votay.ct@-.3 TN.votay.ct@.4 H1.votay.ct@1.1 | Hai
 trung | TEH.noi.ng@-.45 BIH.dung.cm@.45 | Tèo gãi đầu: Ừ thì... trong đầu cậu *cũng có gì* thật.
 # ket
 LH trung | TN.noi.cm@0 =Bảng_đen@0,-.9 | Hôm sau, thầy Nghiêm mở *môn thi mới*: Thắt nút dây.
-can | BIH.dung.nn^cam=Bài_kiểm_tra^chu=10 | Bi được... *mười điểm*. !!10 ĐIỂM!
-trung! *lapl | BIH.dung.ct@0 =Tóc_siêu_dài@0,-.12/.55*1.3^sang^to1.2 | *Vèo!* Tóc Bi mọc dài thượt, lần đầu tiên trong đời!
-rong | BIH.di.th@0^di.6 =Tóc_siêu_dài@-.3,-.12/.55*1.4^di.6 | Bi sướng quá, đi khắp phố khoe tóc.
-trung | HX.dung.gi@-.4 BIH.dung.ng@.45 | Tóc Bi quét lá sạch bong từ đầu phố tới cuối phố. Ông hàng xóm khen: *Tiện!*
-BE trung | ME.dung.cg@-.35^cam=Chổi BI.dung.nt@.45 =Tóc_siêu_dài@.45,-.12/.55*1.1 | Về tới nhà, mẹ đứng chờ sẵn, nhìn cái đầu Bi, *cười rất tươi*.
+trung | BIH.dung.nn@0^cam=Bài_kiểm_tra^chu=10 | Bi được... *mười điểm*. !!10 ĐIỂM!
+rong! *lapl | BIH.dung.ct@0^toc1.2^moc | *Vèo!* Tóc Bi mọc dài thượt, lần đầu tiên trong đời!
+PC rong | BIH.di.th@0^di.6^toc1.3 | Bi sướng quá, đi khắp phố khoe tóc.
+trung | HX.dung.gi@-.4 BIH.dung.ng@.45^toc | Tóc Bi quét lá sạch bong từ đầu phố tới cuối phố. Ông hàng xóm khen: *Tiện!*
+BE trung | ME.dung.cg@-.35^cam=Chổi BI.dung.nt@.45^toc | Về tới nhà, mẹ đứng chờ sẵn, nhìn cái đầu Bi, *cười rất tươi*.
 can | ME.noi.ct | Con ngoan, đứng yên đó nhé...
-trung! | BI.dung.xiu@0,0/.7^nghieng180^lac =Tóc_siêu_dài@0,-.1/.3*1.2 | Mẹ dốc ngược Bi lên, *lau luôn cái nhà*! !!SẠCH BONG! +.5s
+trung! | ME.dung.ct@-.55,-.2 BI.dung.xiu@.3,0/1.9^nghieng180^tocbay.35 | Mẹ dốc ngược Bi lên, *lau luôn cái nhà*! !!SẠCH BONG! +.5s
