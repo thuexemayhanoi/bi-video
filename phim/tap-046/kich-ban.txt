@@ -44,7 +44,7 @@ trung | ME.dung.th@0 =Chùm_ớt@.5,.3*1.8 | May sao, trong bếp còn *chùm �
 BE:cui rong | BO.dung.th@-.6 =Nồi_đất_biết_nói@.4,-.1*1.4 ME.dung.so@1.1 | Bố xắn tay áo: Để đó cho anh!
 trung | ME.cam.cm@-.3 =Bao_muối@.5,.1*1.2 | Mẹ vo gạo. Gạo nhà bà, chỉ đủ nấu *ba nồi cháo*.
 trung! | BO.dung.gao@-.4^lua =Nồi_đất_biết_nói@.5,.0*1.4 | Bố nhai năm quả. *PHỪNG!* !!PHỪNG!
-trung | =Nồi_đất_biết_nói@0*1.8^khoi^toi | Nồi cháo... *cháy đen thui*.
+trung | =Nồi_đất_biết_nói@0*1.8^khoi | Nồi cháo... *cháy đen thui*.
 trung! | ME.dung.gao@-.4^lua =Nồi_đất_biết_nói@.5,.0*1.4^khoi | Mẹ nấu nồi khác. Mẹ cố thổi nhỏ. *Phừng!* Lại khét.
 can | BO.dung.ng | Bố gãi đầu: Hay là... *nấu cơm cháy* cho mẹ ăn?
 trung | BO.noi.so@-.45 ME.dung.xiu@.45 | Lửa của nhà mình mạnh quá. Cháo thì phải *liu riu*, suốt một tiếng đồng hồ.

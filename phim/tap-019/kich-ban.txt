@@ -6,7 +6,7 @@ tukhoa: nhại giọng bị dính, bi đến rồi, phim hoạt hình 3d, truy�
 hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #OngNoi #Shorts
 ghim: Bạn nhại giọng ai giống nhất? Coi chừng dính luôn cả ngày đấy nhé 😆🎤
 bia: NHẠI GIỌNG/LÀ DÍNH
-bia_canh: 5
+bia_canh: 14
 # mo
 LH rong+ | TEH.noi.cg@-.5 H1.omb.ct@.5 | Nhại giọng người khác vui lắm, đúng không?
 trung | TEH.noi.cg@0 | Ở trường của Bi cũng vui. Vui được đúng *năm giây*.
@@ -84,4 +84,4 @@ can | BI.dung.ng^tim | Bi đỏ cả mặt.
 LH~sang rong | TN.noi.bt@0 =Bảng_đen@0,-.9 | Nhưng mà, dính là dính *đủ một ngày*. Sáng hôm sau, thầy điểm danh.
 trung | TN.noi.bt@-.4 | Bi!
 trung | BIH.dung.ng@0 | Bi đứng dậy, giọng trầm trầm, run run: *Ừ, tôi đây.*
-can! | TN.cui.so | Thầy bật dậy, khoanh tay: *Dạ, cháu chào cụ ạ!* !!CHÀO CỤ! +.5s
+trung! | TN.cui.so | Thầy bật dậy, khoanh tay: *Dạ, cháu chào cụ ạ!* !!CHÀO CỤ! +.5s

@@ -42,7 +42,7 @@ CV~u trung *tuyet | BO.ngoi.buon@0 =Ghế_đá@0,-.1 | Bố ngồi một mình �
 can | BI.dung.so | Bi biết rồi. Mà Bi cũng *không dám nói*.
 trung | BI.dung.buon@-.45 TI.dung.nt@.45 | Tí hỏi: Cậu sao thế? Bi nói: *Không sao*. Lạnh.
 # khung
-PC~bao rong *tuyet *gio | =Đèn_đường@-.7,-.3^toi N6.chay.so@.5^di.6 | Đúng đêm rét nhất năm, bão tuyết kéo tới. *Mất điện* cả phố. !!PHỤT!
+PC~bao rong *tuyet *gio *tat | =Đèn_đường@-.7,-.3 N6.chay.so@.5^di.6 | Đúng đêm rét nhất năm, bão tuyết kéo tới. *Mất điện* cả phố. !!PHỤT!
 PK~toi rong *gio | ME.om.da@-.3^run MI.om.da@.3^run BO.dung.so@1 | Gió lùa qua khe cửa. Nước trong ấm *đóng thành đá*.
 trung | MI.dung.xiu@0^run =Chăn_bông@0,-.2*1.2 | Mít run lập cập, môi tím ngắt.
 trung | ME.noi.so@0 =Đèn_dầu@.5,.2*1.4^sang | Mẹ gọi: Cả nhà nắm tay lại! *Nói thật đi*, nói gì cũng được!
@@ -51,7 +51,7 @@ trung | ME.noi.cm@0^sang | Mẹ nói trước: Em ghét rửa bát. Ấm lên m�
 trung | MI.noi.xiu@0^sang | Mít thều thào: Em lấy cục tẩy của anh Bi. Ấm thêm chút nữa.
 trung | BI.noi.ng@0^sang | Bi nói: Con mèo em vẽ... *giống củ khoai*. Mít cười. Ấm hơn nữa.
 trung | BO.dung.so@0 | Tới lượt bố. Bố nói: Anh... anh *vẫn ổn*.
-trung! *gio | BO.dung.da@0^run =Đèn_dầu@.6,.2*1.4^toi | *Lạnh toát!* Cả vòng tròn lạnh toát. Ngọn đèn phụt tắt! !!LẠNH!
+trung! *gio *tat | BO.dung.da@0^run =Đèn_dầu@.6,.2*1.4 | *Lạnh toát!* Cả vòng tròn lạnh toát. Ngọn đèn phụt tắt! !!LẠNH!
 can | MI.dung.xiu | Mắt Mít díp lại. Tay Mít *buông ra*.
 # lang
 trung | BI.dung.kh@0 | Bi nắm tay Mít một bên. Bên kia, là bàn tay lạnh ngắt của bố.

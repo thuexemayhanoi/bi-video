@@ -8,7 +8,7 @@ ghim: Thả một mặt cười 😁 để thắp sáng khu bình luận này n�
 bia: CƯỜI LÊN/LÀ SÁNG ĐÈN
 bia_canh: 2
 # mo
-PC~dem rong+ | N1.dung.bt@-.6 =Đèn_đường@.6,-.3^toi | Phố của Bi, buổi tối, *không có đèn đường*.
+PC~dem rong+ *tat | N1.dung.bt@-.6 =Đèn_đường@.6,-.3 | Phố của Bi, buổi tối, *không có đèn đường*.
 trung! | N1.omb.ct@0^sang | Vì ở đây, ai *cười*, là răng người đó... sáng như đèn pin! !!TÁCH!
 can | N1.dung.ct^sang | Cười mỉm thì sáng như đom đóm. Cười to thì sáng *như đèn pha*!
 # vd
@@ -51,7 +51,7 @@ trung | TI.dung.kh@0^run | Tí cố nhếch miệng. Mà môi run bần bật, *
 PC~dem rong | N4.noi.so@-.8^song BV.noi.so@0^song N5.noi.so@.8^song | Ngoài phố, mẹ Tí gọi khản cổ: *Tí ơi! Tí ơi!*
 RU~dem rong | BV.di.so@-.8^di.6 N5.di.so@0,-.2^di.6 HX.di.gi@.8^cam=Đèn_dầu^di.5 | Người ta kéo vào rừng tìm. Mà ai cũng đang sợ. *Chẳng ai cười được*.
 trung *gio | HX.dung.so@0^cam=Đèn_dầu | Chỉ có cái đèn dầu của ông hàng xóm. *Phụt*. Gió thổi tắt. !!PHỤT!
-rong | BV.dung.so@-.7^toi N5.dung.so@0^toi HX.dung.so@.7^toi | Mười mấy người lớn, đứng giữa rừng, *không thấy cả bàn tay mình*.
+rong *tat | BV.dung.so@-.7 N5.dung.so@0 HX.dung.so@.7 | Mười mấy người lớn, đứng giữa rừng, *không thấy cả bàn tay mình*.
 trung | BV.noi.ct@0^run | Bác bảo vệ kể thử chuyện cười: Ngày xưa có con gà... Rồi bác *khóc*.
 can | N4.khoc.kh | Mẹ Tí ngồi bệt xuống đất: Con tôi *sợ bóng tối* lắm!
 # lang

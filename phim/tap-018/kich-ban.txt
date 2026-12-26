@@ -6,7 +6,7 @@ tukhoa: vỗ tay sinh điện, bi đến rồi, phim hoạt hình 3d, truyện g
 hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #VoTay #Shorts
 ghim: Xem xong nhớ vỗ tay một cái, nhà tôi đang tối quá 👏💡
 bia: VỖ TAY/RA ĐIỆN
-bia_canh: 3
+bia_canh: 51
 # mo
 PC~dem rong+ | N1.votay.ct@-1 N4.votay.ct@-.2,-.2 N6.votay.ct@.7 | Bạn vỗ tay một cái xem nào.
 trung | =Đèn_đường@0,-.3^sang BI.votay.ct@-.6,.3 | Ở phố của Bi, vỗ tay một cái, là *đèn sáng*!
@@ -14,7 +14,7 @@ can | BI.noi.ct | Vì điện ở đây, làm từ *tiếng vỗ tay*. !!BỐP!
 # vd
 BE~toi trung | ME.votay.ct@-.4 =Nồi_cơm@.45,0*1.5 | Muốn nồi cơm chín, mẹ phải vỗ tay *hai mươi phút*.
 trung | BO.votay.da@-.4^run =Tivi@.5,-.3 | Bố xem bóng đá, tới phút chín mươi thì mỏi tay.
-can! | BO.dung.gao^toi | Phụt! Tối thui. Bên kia, cả sân đang hô: *Vàooo!* !!PHỤT!
+can! *tat | BO.dung.gao | Phụt! Tối thui. Bên kia, cả sân đang hô: *Vàooo!* !!PHỤT!
 trung | BO.khoc.kh | Vào lưới của ai, tới giờ bố vẫn chưa biết.
 PC~dem trung | HX.votay.gi@0 | Ông hàng xóm keo kiệt, mỗi tối vỗ đúng *một cái*.
 can | HX.ngoi.th^sang | Bóng đèn nhà ông sáng bằng con đom đóm. Ông khen: Vừa đủ *tìm cái dép*.
@@ -26,9 +26,9 @@ trung | TN.noi.nt@-.45 H1.votay.ct@.45 | Tới lớp, thầy giảng xong cũng 
 # bi
 SN can | BI.dung.ng | Còn Bi, Bi vỗ tay... *lệch nhịp*.
 trung | BI.votay.ct^run | Người ta vỗ: Bốp, bốp, bốp. Bi vỗ: Bốp... bốp bốp... bốp.
-PK~toi rong | BI.votay.ng@-.4 =Đèn_bàn@.5,.1*1.6^sang | Đèn nhà Bi cứ chớp, tắt, chớp, tắt, như *sàn nhảy*.
+PK~toi rong *chop | BI.votay.ng@-.4 =Đèn_bàn@.5,.1*1.6^sang | Đèn nhà Bi cứ chớp, tắt, chớp, tắt, như *sàn nhảy*.
 trung | BO.dung.xiu@0 | Bố đang cạo râu, mà cạo nhầm luôn *lông mày*.
-trung | ME.dung.xiu@-.45 =Tủ_lạnh@.5,-.3^lac | Cái tủ lạnh nhà Bi tưởng có tiệc, đêm nào cũng *lắc*.
+trung *chop | ME.dung.xiu@-.45 =Tủ_lạnh@.5,-.3^lac | Cái tủ lạnh nhà Bi tưởng có tiệc, đêm nào cũng *lắc*.
 ST trung | H2.noi.gi@-.45 BIH.dung.buon@.45 | Lễ chào cờ, bạn bè dặn: Bi ơi, cậu *đút tay vào túi* giùm.
 trung | HP.dung.th@0 =Loa_karaoke@.7,-.2^dien | Tại lần trước Bi vỗ, cái loa của thầy hiệu trưởng nói thành: Kính... kính... *thưa... thưa*...
 can | BIH.dung.buon | Nên trong đám đông, Bi là người duy nhất *không được vỗ tay*.
@@ -40,22 +40,22 @@ trung | TR.noi.buon@0/.35 =Bục_phát_biểu@0,.35 | Bác trưởng thôn phát
 trung | BV.quet.buon@0 | Bác bảo vệ quét sân cả buổi, cũng chẳng ai vỗ tay.
 can | CS.dung.buon | Người ta quên mất, là *lâu rồi chưa khen nhau*.
 PC~dem rong | =Đèn_đường@-.8,-.3 =Đèn_đường@.8,-.3 N8.nhin.nt@0 | Rồi một tối, đèn đường mờ dần. Mờ dần...
-xa | =Đèn_đường@-.6,-.4 =Đèn_đường@.6,-.4 | *Phụt*. Cả phố tối đen như mực. !!PHỤT!
+xa *tat | =Đèn_đường@-.6,-.4 =Đèn_đường@.6,-.4 | *Phụt*. Cả phố tối đen như mực. !!PHỤT!
 # khung
-PC~dem trung | N1.votay.so@-.8 N4.votay.so@0 N6.votay.so@.8 | Người ta vội vàng vỗ tay. Mà tay ai cũng *cứng đờ* vì lạnh.
-trung | N1.dung.da | Vỗ được ba cái, sưng vù.
-BE~toi trung | BO.dung.so@-.4 =Bếp_ga@.5,-.2 | Bếp tắt, quạt sưởi tắt, nước ngừng chảy.
-trung | CG.chay.so@0^di.5 | Đúng lúc đó, mẹ của Tí hốt hoảng chạy tới:
-trung | N4.noi.so^song@-.4 ME.dung.so@.45 | Xe buýt chở lớp hợp xướng, *chưa về tới*!
-DL:dem~dem rong *gio | =Xe_buýt@0,-.5 | Ngoài kia, đường đèo quanh co, sương xuống dày đặc.
+PC~dem trung *tat | N1.votay.so@-.8 N4.votay.so@0 N6.votay.so@.8 | Người ta vội vàng vỗ tay. Mà tay ai cũng *cứng đờ* vì lạnh.
+trung *tat | N1.dung.da | Vỗ được ba cái, sưng vù.
+BE~toi trung *tat | BO.dung.so@-.4 =Bếp_ga@.5,-.2 | Bếp tắt, quạt sưởi tắt, nước ngừng chảy.
+trung *tat | N4.chay.so@-.4^di.4 | Đúng lúc đó, mẹ của Tí hốt hoảng chạy tới:
+trung *tat | N4.noi.so^song@-.4 ME.dung.so@.45 | Xe buýt chở lớp hợp xướng, *chưa về tới*!
+DL:dem~dem rong *gio | =Xe_buýt@.1,-1.2*.5 | Ngoài kia, đường đèo quanh co, sương xuống dày đặc.
 XB trung | TIH.ngoi.so@-.6 H1.ngoi.so@0 H3.ngoi.so@.6 | Trên xe có *hai mươi đứa trẻ*, ngồi ôm nhau.
 trung | TA.nhin.so | Bác tài dừng xe, căng mắt nhìn. Đường nào cũng tối, không biết *phố ở phía nào*.
 can | TA.dung.so | Đi sai một khúc cua, là xuống ruộng.
-PC~dem rong | BO.votay.da@-.9 ME.votay.da@0 HX.votay.da@.9 | Dưới phố, ai còn vỗ nổi thì vỗ. Đèn hực lên một cái, rồi *lại tắt*.
-trung | TR.quy.kh | Bác trưởng thôn khản giọng: Vỗ nữa đi bà con ơi!
+PC~dem rong *tat | BO.votay.da@-.9 ME.votay.da@0 HX.votay.da@.9 | Dưới phố, ai còn vỗ nổi thì vỗ. Đèn hực lên một cái, rồi *lại tắt*.
+trung *tat | TR.quy.kh | Bác trưởng thôn khản giọng: Vỗ nữa đi bà con ơi!
 can | ME.dung.kh | Mà hết nổi rồi.
 # lang
-PC~dem trung | BI.dung.buon | Bi đứng ở góc phố. Hai tay vẫn *đút trong túi*.
+PC~dem trung *tat | BI.dung.buon | Bi đứng ở góc phố. Hai tay vẫn *đút trong túi*.
 trung | H2.dung.nt@-.45 BI.dung.buon@.45 | Có đứa liếc sang: Bi ơi, *đừng vỗ* nhé, đang rối lắm rồi.
 can | BI.dung.buon | Tay của Bi ấm lắm, vì có ai cho dùng đâu.
 # nghi
@@ -63,16 +63,16 @@ can | BI.dung.nt | Đèn sáng đều, thì từ xa nhìn như *ngôi sao*. Bác
 can | BI.dung.tinh^than | Mà đèn chớp tắt, chớp tắt...
 trung | BI.dung.ct^sang | Thì chỉ có thể là *phố của Bi*!
 # giai
-MN~dem rong | BI.treo.th@0 | Bố cõng Bi lên sân thượng cao nhất.
+MN~dem rong | BO.treo.da@-.4 BI.treo.th@.45 | Bố cõng Bi lên sân thượng cao nhất.
 trung | BI.dung.tinh@0 | Bi rút hai tay ra, thổi phù phù.
 trung! | BI.votay.gao@0 | *Bốp... bốp bốp... bốp!* !!BỐP BỐP!
-PC~dem rong! | =Đèn_đường@-.8,-.3^sang =Đèn_đường@.8,-.3^sang | Cả dãy đèn đường chớp lên. Tắt. *Chớp lên*. Tắt.
-xa! | =Đèn_đường@-.6,-.5^sang =Nhà_mọc_tầng@.4,-1^sang =Đèn_đường@.9,-.3^sang | Nhà nào cũng chớp. Cái tủ lạnh nhà Bi *lắc điên cuồng*.
+PC~dem rong! *chop | =Đèn_đường@-.8,-.3^sang =Đèn_đường@.8,-.3^sang | Cả dãy đèn đường chớp lên. Tắt. *Chớp lên*. Tắt.
+xa! *chop | =Đèn_đường@-.6,-.5^sang =Nhà_mọc_tầng@.4,-1^sang =Đèn_đường@.9,-.3^sang | Nhà nào cũng chớp. Cái tủ lạnh nhà Bi *lắc điên cuồng*.
 XB trung | TIH.noi.gao@-.4^song TA.dung.nn@.45 | Trên xe, Tí nhảy dựng lên: Bác ơi! Đèn lệch nhịp kìa! *Đó là thằng Bi!*
 can | TA.dung.ct^sang | Bác tài cười: Bám chắc nhé, mình *về nhà*!
-MN~dem trung | BI.votay.da@0^run | Tay Bi đỏ ửng, Bi vẫn vỗ. Vỗ lệch *từng cái một*.
+MN~dem trung *chop | BI.votay.da@0^run | Tay Bi đỏ ửng, Bi vẫn vỗ. Vỗ lệch *từng cái một*.
 trung | BO.dung.kh@-.45 BI.votay.da@.45^run | Bố bọc tay Bi lại bằng khăn: Con *nghỉ một chút* nhé? Bi lắc đầu.
-PC~dem rong | =Xe_buýt@.2,-.6 N4.chay.kh@-.9,.3^di.4 | Rồi ánh đèn xe ló ra ở đầu phố!
+PC~dem rong | =Xe_buýt@.45,-1.0*.5 N4.chay.kh@-1.2,.3^di-.5 | Rồi ánh đèn xe ló ra ở đầu phố!
 trung | TIH.om.kh@-.25 N4.om.kh@.3 | Từng đứa nhảy xuống, ôm lấy bố mẹ.
 trung | TA.cui.kh@-.4 BI.dung.ng@.45 | Bác tài ngả mũ: Cảm ơn cháu, *ngọn hải đăng* của bác.
 rong | N1.votay.ct@-1 ME.votay.ct@-.35,-.2 HX.votay.ct@.35 N6.votay.ct@1,-.2 | Rồi chẳng ai bảo ai, cả phố quay lên sân thượng, và *vỗ tay*.

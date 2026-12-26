@@ -50,7 +50,7 @@ HL trung | CG.di.buon@-.5^di.6 H4.lui.so@.9 H5.lui.so@1.3,-.3 | Ra hành lang, b
 trung | H4.cam.cg@-.3^cam=Hộp_quà H5.cam.cg@.4^cam=Bánh_sinh_nhật | Tại vì trong tay đang giấu quà mà.
 can | CG.dung.buon | Nhưng cô đâu có biết.
 LH~toi trung | CG.ngoi.buon =Bàn_giáo_viên@0,.5 | Chiều thứ năm, cô ngồi lại một mình.
-can | CG.dung.kh "MÌNH_LÀM_ĐƯỢC"@0,.1/1.95*.5^toi | Dòng chữ trên đầu cô nhấp nháy, rồi *tắt*.
+can | CG.dung.kh "MÌNH_LÀM_ĐƯỢC"@0,.1/1.95*.5 | Dòng chữ trên đầu cô nhấp nháy, rồi *tắt*.
 trung | CG.viet.kh@-.3 =Lá_thư@.45,.4*2^chu=ĐƠN~XIN_NGHỈ_DẠY | Cô viết một tờ đơn: *xin nghỉ dạy*.
 HL trung | HP.dung.buon@-.45^cam=Lá_thư CG.cui.buon@.45 | Cô nói: Thưa thầy, chắc các em không thích em.
 ST~chieu trung | BV.noi.so@-.45 TIH.dung.so@.45 | Bác bảo vệ chạy tới báo: Mai là cô *đi rồi đấy*!

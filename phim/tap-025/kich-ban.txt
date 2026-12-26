@@ -38,7 +38,7 @@ can | BI.dung.buon | Bi buồn. Hay là mình *phiền* thật?
 NX:hoa rong | BI.di.nt@-.6^di.6 =Cửa_gỗ@.7,-.4 | Cuối phố, có một căn nhà nhỏ, trồng đầy hoa giấy.
 trung | OC.ngoi.buon@0 | Trong nhà có ông cụ, *sống một mình*.
 trung | =Chuông_cửa@0*2.4^run | Lạ lắm nhé. Ngày nào, đúng sáu giờ chiều, chuông nhà ông cũng reo.
-can | =Chuông_cửa@0*2.4^toi | Mà nó reo như thế này: *Hu... hu... hu...*
+can | =Chuông_cửa@0*2.4 | Mà nó reo như thế này: *Hu... hu... hu...*
 trung | N2.nhin.nt@-.4 =Cửa_gỗ@.5,-.2 | Hàng xóm chạy ra xem. Ngoài cửa, *không có ai hết*.
 trung | N2.noi.so@-.45 N6.dung.so@.45 | Người ta đồn: Nhà đó *có ma*! Thế là chẳng ai dám tới gần.
 rong | N1.chay.so@-.8^di1 N4.chay.so@.2^di1 | Đi ngang, ai cũng rảo bước thật nhanh.

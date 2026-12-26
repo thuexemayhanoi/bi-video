@@ -43,7 +43,7 @@ LH trung | TN.viet.cg@0 =Bảng_đen@0,-.9 | Thầy Nghiêm dạy cả tiết kh
 trung | H1.viet.nt H3.dung.nt H5.dung.nt | Cuối giờ, cả lớp chẳng hiểu gì, nhưng thầy được *bốn trăm rưỡi*.
 PK~toi rong | BO.ngoi.cg@-.8 ME.ngoi.cg@0,-.2 MI.ngoi.buon@.8 | Tối tối, cả nhà ngồi ăn cơm. Chỉ nghe tiếng *leng keng*, leng keng.
 trung *xu | BO.dung.ct@-.4 ME.dung.ct@.4 | Bố mẹ giàu lên thật. Mua được cả cái tivi to.
-trung | MI.ngoi.buon@-.3 =Tivi@.5,-.3^toi | Mà cũng chẳng ai dám bật.
+trung | MI.ngoi.buon@-.3 =Tivi@.5,-.3 | Mà cũng chẳng ai dám bật.
 can | MI.dung.buon | Mít kéo áo mẹ, muốn kể chuyện ở lớp. Mẹ đưa tay lên môi: *Suỵt*.
 # khung
 SN~chieu trung | BI.noi.ct@-.45 TI.dung.cg@.45 | Bi sang rủ Tí chơi. Tí lắc đầu, chỉ vào hũ tiền.

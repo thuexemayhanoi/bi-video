@@ -55,7 +55,7 @@ trung | HX.ngoi.so@-.3 =Cây_cảnh@.5,-.1 | Ông hàng xóm nghe thấy. Mà ô
 SN trung | ME.dung.xiu@0 | Ngoài kia, tiếng mẹ nhỏ dần: *Không sao... mẹ... mẹ tự làm được*...
 can | BO.khoc.kh | Lúc nào mẹ cũng nói câu đó.
 # lang
-PK trung | BI.dung.kh@-.3 =Tivi@.5,-.3^toi | Trên tivi, siêu nhân đang bay đi cứu người. Bi nhìn, mà *mắt nhòe đi*.
+PK trung | BI.dung.kh@-.3 =Tivi@.5,-.3 | Trên tivi, siêu nhân đang bay đi cứu người. Bi nhìn, mà *mắt nhòe đi*.
 can | BI.dung.buon | Mẹ có cần siêu nhân đâu. Mẹ chỉ cần có người... *đứng lên*.
 # nghi
 trung | BI.dung.nt@0 | Bi nhúc nhích ngón chân cái. Một cái rễ con... *phựt*.

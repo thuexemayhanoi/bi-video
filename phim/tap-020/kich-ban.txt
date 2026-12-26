@@ -6,7 +6,7 @@ tukhoa: lời nặng hóa hoa héo, bi đến rồi, phim hoạt hình 3d, truy�
 hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #HangXom #Shorts
 ghim: Để lại một bông hoa tươi 🌷 cho người bạn lỡ nói nặng lời nhé!
 bia: MẮNG NHAU/RA HOA HÉO
-bia_canh: 4
+bia_canh: 1
 # mo
 SN rong+ | N1.noi.gi@-.5 N8.noi.gi@.5 =Hoa_héo@0,.3*1.4 | Nghe cãi nhau ở đâu, xóm Bi không chạy ra xem.
 trung | N7.cam.nt@0^cam=Chổi | Mà chạy ra... *quét*!
@@ -44,14 +44,14 @@ can | BI.dung.nt | Mà có điều lạ. Hoa của hai người này, bông nào
 SN~u rong *gio | HX.noi.gao@-.8^song BR.noi.gao@.8^song =Hoa_héo@0,.3*1.8 | Rồi một hôm, trời oi bức, hai người cãi trận *to nhất đời*.
 trung *gio | BR.noi.gao^song | Ông là người *xấu bụng nhất* tôi từng biết!
 trung *gio | HX.noi.gao^song | Còn bà, bà *dọn đi* cho khuất mắt tôi!
-rong! *la | =Hoa_héo@-.7,0*2.4 =Hoa_héo@0,-.2*3 =Hoa_héo@.7,0*2.4 | *Rào rào rào!* Hoa héo đổ xuống như thác! !!RÀO RÀO!
+rong! *la | =Hoa_héo@-.7,0*2.4^roi3 =Hoa_héo@0,-.2*3^roi4 =Hoa_héo@.7,0*2.4^roi3.4 =Hoa_héo@-.4,.3*1.4^roi2.6 =Hoa_héo@.45,.35*1.4^roi3.8 | *Rào rào rào!* Hoa héo đổ xuống như thác! !!RÀO RÀO!
 rong | N1.chay.so@-.8^di.5 N7.chay.so@.2^di.8 =Hoa_héo@1,-.3*2.8 | Hoa chất cao tới cửa sổ. Cao tới *mái nhà*.
 trung | BR.lui.so@0 =Hoa_héo@.6,0*2 | Bà bán rau chạy ra ngoài kịp.
 can | BR.dung.so | Còn ông thì... *kẹt trong nhà* rồi.
 trung | BV.day.da@-.4 =Hoa_héo@.6,-.1*2.4 | Người ta xúc. Xúc một xẻng, rơi xuống hai xẻng.
 trung | TR.noi.gao@0^cam=Loa_cầm_tay^cocam.62^song =Hoa_héo@.7,-.1*2 | Bác trưởng thôn quát: *Đừng cãi nữa!* Bốn bông rơi trúng chân bác.
 trung | N1.noi.gi@-.45 N8.noi.gi@.45 =Hoa_héo@0,.3*1.4 | Vì vừa xúc, vừa *cãi nhau* xem lỗi tại ai!
-PK~toi trung | HX.ngoi.so@0 | Bên trong tối om. Ông ngồi một mình, nghe tim đập thình thịch.
+PK~toi trung *tat | HX.ngoi.so@0 | Bên trong tối om. Ông ngồi một mình, nghe tim đập thình thịch.
 can | HX.dung.buon | Ông nói khẽ: Biết thế... hồi đó mình *hỏi* cho đàng hoàng.
 SN~chieu trung | BR.dung.kh@0 | Bên ngoài, bà bán rau đứng khóc: *Ông ơi, ông có sao không?*
 # lang
@@ -82,4 +82,4 @@ trung | %Gà_trống_và_gà_mái@0*1.7^di.4 | Cục tác! Từ bụi cây, con 
 trung | HX.dung.nn@-.45 BR.dung.nn@.45 | Thì ra mười năm nay, sáng nó ăn nhà ông,
 can | BR.dung.nn | chiều nó *sang ăn nhà bà*!
 rong | HX.noi.gi@-.8 BR.noi.gi@.8 %Gà_trống_và_gà_mái@0*1.5^run | Hai người cùng chỉ vào nó: *Đồ con gà hai mang*!
-can! | %Gà_trống_và_gà_mái@0*2.2 =Hoa_héo@.6,.2*1.5 | Cộp! Một bông hoa héo, rơi trúng đầu con gà. !!CỘP! +.5s
+can! | %Gà_trống_và_gà_mái@0*2.2 =Hoa_héo@-.3,.45/.02*1.6^roi2.2 | Cộp! Một bông hoa héo, rơi trúng đầu con gà. !!CỘP! +.5s
