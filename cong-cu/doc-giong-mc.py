@@ -50,19 +50,25 @@ def rut_nghi(x):
 
 def doc_cau(may, giong, mau, asr, lex, chu):
     """Đọc một câu, đổi seed tới khi đạt chuẩn; không đạt thì lấy bản tốt nhất."""
-    chuan_hoa = may.norm(chu); tot = None
+    chuan_hoa = may.norm(chu); tot = None; cho = []
+    def xet(re, x, seed, f0, giong_mau):   # nghe lại lời: bước tốn nhất nên chỉ làm khi bản này còn cơ hội thắng
+        nonlocal tot
+        sai = aq.cer(chuan_hoa, may.norm(tp.to_spoken(asr.transcribe(x, SR), lex))); diem = re + max(0, sai / CH['sai_loi_toi_da'] - 1)
+        if tot is None or diem < tot[0]:
+            tot = (diem, x, dict(seed=seed, f0=round(f0), giong_mau=round(giong_mau, 2), sai_loi=round(sai, 2), dat=bool(diem == 0)))
     for seed in N['seed']:
         np.random.seed(seed)
         x = np.asarray(may.tts.infer(chu, voice=giong, apply_watermark=False, temperature=N['temperature'],
                                      **({'phoneme_dict': lex.phoneme} if lex.phoneme else {})), np.float32)
         f0 = cao_do(x); lech = abs(12 * np.log2(f0 / CH['f0_hz'])) if f0 else 99
         giong_mau = float(mau @ may.speaker_embedding(x))
-        sai = aq.cer(chuan_hoa, may.norm(tp.to_spoken(asr.transcribe(x, SR), lex)))
-        vuot = [lech / CH['lech_f0_toi_da_nua_cung'], sai / CH['sai_loi_toi_da'], CH['giong_mau_toi_thieu'] / max(giong_mau, .01)]
-        diem = sum(max(0, v - 1) for v in vuot)
-        if tot is None or diem < tot[0]:
-            tot = (diem, x, dict(seed=seed, f0=round(f0), giong_mau=round(giong_mau, 2), sai_loi=round(sai, 2), dat=bool(diem == 0)))
-        if diem == 0: break
+        re = sum(max(0, v - 1) for v in (lech / CH['lech_f0_toi_da_nua_cung'], CH['giong_mau_toi_thieu'] / max(giong_mau, .01)))
+        if re: cho.append((re, len(cho), x, seed, f0, giong_mau)); continue
+        xet(re, x, seed, f0, giong_mau)
+        if tot[0] == 0: break
+    else:
+        for re, _, *q in sorted(cho, key=lambda v: v[:2]):
+            if tot is None or re < tot[0]: xet(re, *q)
     x = rut_nghi(tot[1]); so = tp.count_syllables(chuan_hoa)
     x = aq.stretch(x, SR, float(np.clip(CH['chu_moi_giay'] * len(x) / SR / so, 1.09, 1.25)))   # nhanh hơn giọng gốc trung bình 15%
     return np.asarray(x, np.float32), tot[2]
