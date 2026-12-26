@@ -6,27 +6,27 @@ tukhoa: chạy nhanh khi ngại, bi đến rồi, phim hoạt hình 3d, truyện
 hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #XauHo #Shorts
 ghim: Chuyện xấu hổ nhất của bạn đủ để chạy nhanh cỡ nào? Kể nhỏ thôi 🏃💨
 bia: XẤU HỔ LÀ/CHẠY SIÊU NHANH
-bia_canh: 17
+bia_canh: 51
 # mo
 PC rong+ | N3.vay.ct@-.5 N4.vay.ct@.5 | Bạn đã bao giờ vẫy tay chào người ta, mà người ta *chào người đứng sau bạn* chưa?
 trung | N3.dung.ng@0 | Ngại quá, muốn chạy đi thật xa đúng không?
-rong! *bui | N3.chay.gao@-.6^di2 | Ở phố của Bi, bạn *chạy thật*! Càng ngại, chạy càng nhanh! !!VÙ!
+rong! *bui *gio | N3.chay.gao@-.6^di2 | Ở phố của Bi, bạn *chạy thật*! Càng ngại, chạy càng nhanh! !!VÙ!
 # vd
 PC trung | N3.quy.sm@-.4^tim N4.dung.nt@.45 | Anh kia tỏ tình, bị từ chối.
-rong! *bui | N3.chay.kh@-.6^di2 | *Vù!* Ba mươi giây sau, anh ở *tỉnh khác*.
+rong! *bui *gio | N3.chay.kh@-.6^di2 | *Vù!* Ba mươi giây sau, anh ở *tỉnh khác*.
 trung | SH.noi.ng@-.45 N8.dung.nt@.45 | Anh giao hàng gọi nhầm cô thành bà. Từ đó, hàng của anh *tới nơi trong một phút*.
 CH trung | BC.noi.gao@0 =Sạp_cá@.6,-.3 | Bà bán cá thì chẳng ngại gì hết. Nên bà chạy *thua con ốc sên*.
 PC trung | N1.vay.ct@-.45 N6.dung.nt@.45 | Đi làm trễ thì dễ thôi. Cứ nhớ lại *mái tóc hồi cấp hai* của mình.
 SC rong | LS.dung.th@-.7 DT.dung.th@0 N10.dung.th@.7 | Vận động viên ở đây không cần tập chạy.
 trung | TN.noi.cg@0^cam=Loa_cầm_tay^cocam.62 | Trước giờ xuất phát, huấn luyện viên chỉ cần cầm loa, đọc: *Hồi lớp bảy, em viết thư tình*...
-rong! *bui | LS.chay.gao@-1^di2 DT.chay.gao@-.4,-.2^di2 N10.chay.gao@.2^di2 | Đọc chưa hết câu, đã *về đích*. !!VÙ VÙ!
-trung | HX.dung.gi@0 | Ông hàng xóm khó tính bảo: Tôi có làm gì sai đâu mà ngại.
+rong! *bui *gio | LS.chay.gao@-1^di2 DT.chay.gao@-.4,-.2^di2 N10.chay.gao@.2^di2 | Đọc chưa hết câu, đã *về đích*. !!VÙ VÙ!
+PC trung | HX.dung.gi@0 | Ông hàng xóm khó tính bảo: Tôi có làm gì sai đâu mà ngại.
 trung | HX.dung.ng@0^quay | Rồi ông quay lưng lại. Quần ông *rách một đường*.
-rong! *bui | HX.chay.gao@-.6^di2 | *Vù!* !!VÙ!
+rong! *bui *gio | HX.chay.gao@-.6^di2 | *Vù!* !!VÙ!
 # bi
 SN can | BI.dung.ng | Còn Bi, Bi *ngại nhất phố*.
 trung | N7.noi.ct@-.45 BI.dung.ng@.45 | Có người khen: Bi hôm nay dễ thương thế!
-rong! *bui | =Đôi_dép_tổ_ong@0,.2*1.6 BI.chay.ng@.6^di2 | Vù! Chỉ còn lại *đôi dép*.
+rong! *bui *gio | =Đôi_dép_tổ_ong@0,.2*1.6 BI.chay.ng@.6^di2 | Vù! Chỉ còn lại *đôi dép*.
 LH trung | TN.noi.bt@-.45 BIH.dung.so@.45 | Thầy gọi lên bảng. Vù! Bi chạy ra tới *cổng trường*.
 PC trung | BI.dung.ng@-.45 BV.dung.nt@.45 | Bác bảo vệ quen rồi, cứ nghe *vù*, là mở sẵn cổng.
 BI rong | BI.dung.ng@0 | Có lần cả nhà hát mừng sinh nhật, Bi ngại quá, *chạy ra tới biển*.
@@ -63,9 +63,9 @@ can | TI.dung.tinh^than | Khoan. Không ngại nổi, thì để *tớ giúp c�
 # giai
 trung! | TI.noi.gao@0^cam=Loa_cầm_tay^cocam.62^song | Tí chộp lấy cái loa phường: *BI TÈ DẦM TỚI NĂM LỚP HAI!* !!TÈ DẦM!
 can! | BI.dung.nn | Hả?!
-rong! *bui | BI.chay.ng@-.8^cam=Túi_thuốc^di2 | *Vù!* !!VÙ!
+rong! *bui *gio | BI.chay.ng@-.8^cam=Túi_thuốc^di2 | *Vù!* !!VÙ!
 trung | MI.noi.gao@0^song | Mít hiểu ra liền, Mít hét: *Anh Bi ôm gấu bông đi ngủ!*
-rong! *bui | BI.chay.gao@-.8^cam=Túi_thuốc^di2 N1.lui.nn@.8,-.4 | *Vù vù!*
+rong! *bui *gio | BI.chay.gao@-.8^cam=Túi_thuốc^di2 N1.lui.nn@.8,-.4 | *Vù vù!*
 trung | ME.noi.gao@0^song | Mẹ thò đầu ra cửa sổ: *Bi hay nhảy múa trước gương, mặc áo dài của mẹ!* !!ÁO DÀI!
 rong! *bui *gio | BI.chay.gao@-.8^cam=Túi_thuốc^di2.2 N4.lui.nn@.9,-.4^gio | *VÙÙÙ!* Lá cây hai bên đường bay rào rào!
 rong | N8.noi.gao@-.9^song N5.noi.gao@0,-.2^song BR.noi.gao@.9^song | Cả phố thò đầu ra, mỗi người một câu. *Hai bên đường, toàn chuyện xấu hổ của Bi*.

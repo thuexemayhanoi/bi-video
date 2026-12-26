@@ -6,7 +6,7 @@ tukhoa: mắt nhìn xuyên vỏ, bi đến rồi, phim hoạt hình 3d, truyện
 hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #BanhChung #Shorts
 ghim: Nhìn xuyên được đúng 1 thứ, bạn chọn: phong bao lì xì, đề thi hay tủ lạnh? 👀
 bia: NHÌN XUYÊN/BÁNH CHƯNG
-bia_canh: 21
+bia_canh: 47
 # mo
 NB rong+ | BI.nhin.ct@-.4 =Dưa_hấu@.5,.1*1.5 | Nếu mắt bạn nhìn xuyên được đồ vật, thì vui nhỉ?
 trung | BI.dung.nt@0 | Ở quê Bi, ai cũng làm được. Có điều...
@@ -61,7 +61,7 @@ can | BI.dung.buon | Chứ nhìn xuyên bánh chưng thì...
 can | BI.dung.nn | Bi ngẩng đầu lên. Từ từ thôi...
 can | BI.dung.tinh^than | Khoan. *BÁNH CHƯNG!* !!BÁNH CHƯNG!
 # giai
-BE:cui trung | BI.nhin.tinh@-.35^sang =Bánh_chưng@.4,.0*1.7^sang | Bi chạy vào bếp, trợn mắt lên nhìn.
+BE:cui trung | BI.nhin.tinh@-.35 =Bánh_chưng@.4,.0*1.7^sang | Bi chạy vào bếp, trợn mắt lên nhìn.
 trung | =Bánh_chưng@-.6,0*1.4 =Bánh_chưng@0,0*1.4^sang =Bánh_chưng@.6,0*1.4 | Cái này: thịt, đậu, gạo. Cái này: thịt, đậu, gạo. *Không có*!
 PC:tet rong! | BI.chay.gao@-.8^di1.3 | Vậy là nó đã được *mang đi*! Bi phóng ra đường.
 trung | BI.noi.gao@-.4 N8.lui.nn@.45^cam=Bánh_chưng | Cô ơi, giơ bánh lên! *Không có*! Cảm ơn cô!
@@ -82,6 +82,6 @@ NB rong | TI.dung.ct@-.9^cam=Bánh_chưng BI.dung.th@0 H2.dung.ct@.9^cam=Bánh_c
 trung | TEH.noi.ng@-.45 BI.dung.cm@.45 | Tèo đứng đầu hàng.
 NB~toi trung | BO.cam.cg@-.3^cam=Bánh_chưng =Mâm_cỗ_Tết@.5,.1*1.2 | Tối giao thừa, bố bưng ra cái bánh to nhất, cười hiền lành.
 trung | BO.noi.ct@0 | Bố nói: Cái này bố *để dành cho cả nhà* đấy!
-can | BI.nhin.nt^sang | Bi nhìn cái bánh. Bi nhìn bố. Bi nhìn cái bánh.
+can | BI.nhin.nt | Bi nhìn cái bánh. Bi nhìn bố. Bi nhìn cái bánh.
 can! | BI.noi.nn | Bố ơi... sao trong này *không có miếng thịt nào* hết vậy? !!BỐ ƠI?
 can | BO.dung.xiu | *Ợ*. +.5s
