@@ -45,8 +45,8 @@ trung | BIH.noi.ng@-.45 H2.dung.th@.45^toc.7 | Bi giơ tay: Cho tớ tham gia v�
 trung | BIH.cam.buon@0^cam=Xô_nước | Bi ôm xô nước, ra ngồi cạnh cái cột.
 can | BIH.ngoi.buon | Lấy nước thì cũng... *gần được tham gia*.
 # khung
-SC rong | H1.day.da@-1.1 H2.day.da@-.4^toc.6 DT.day.da@.5 N10.day.da@1.2 =Dây_kéo_co@0,.3*1.3 | Tuýt! Hai bên cùng kéo. *Một, hai, ba!* !!HÂY DÔ!
-trung *gio | H2.day.da@-.2^toc1.1 =Dây_kéo_co@.4,.3*.8 | Đang kéo hăng, một cơn gió thổi qua.
+SC rong | H1.day.da@-1.1 H2.day.da@-.4^toc.6 DT.day.da@.5 N10.day.da@1.2 =Dây_kéo_co@0,.45/.42*1.3 | Tuýt! Hai bên cùng kéo. *Một, hai, ba!* !!HÂY DÔ!
+trung *gio | H2.day.da@-.2^toc1.1 =Dây_kéo_co@.2,.42/.42*.8 | Đang kéo hăng, một cơn gió thổi qua.
 rong! *gio | H2.dung.nn@0^tocbay.7^moc | Tóc lớp trưởng *bay tung lên*!
 NU rong! *gio | H2.dung.gao@-.3,.1^tocbay.8 =Cối_xay_gió@.55,-1*1.2 | Nó cuốn vào cái *cối xay gió* trên đồi!
 rong! *gio | H2.dung.gao@0,0/.5^run^tocbay1 | Kéo lớp trưởng *lơ lửng* trên vách đá! !!CỨU TỚ!
@@ -69,7 +69,7 @@ rong | BIH.chay.ct@-.8^di1.2 =Dây_kéo_co@.2,.4*.9 | Bi chộp lấy sợi dây
 trung | BIH.quy.tinh@0 =Dây_kéo_co@.1,.5*.7 | Một nút thòng lọng. Hai nút chân. Ba nút *cái ghế ngồi*!
 trung | TN.dung.nn@-.45 BIH.noi.th@.45 | Thầy ơi, ném đầu này lên cho bạn ấy! Còn đầu kia, *cả hai trường cùng giữ*!
 NU trung *gio | H2.dung.nn@0,0/.5^tocbay.6 =Dây_kéo_co@0,.25/.95*.5 | Lớp trưởng chui vào cái nút. Vừa khít. *Chắc như đinh*.
-SC rong! | H1.day.da@-1.2 BIH.day.da@-.6,.2 DT.day.da@0 N10.day.da@.6,.2 TN.day.da@1.2 =Dây_kéo_co@0,.45*1.3 | Trường này, trường kia, nắm chung một sợi dây: *Một, hai, ba!*
+SC rong! | H1.day.da@-1.2 BIH.day.da@-.6,.2 DT.day.da@0 N10.day.da@.6,.2 TN.day.da@1.2 =Dây_kéo_co@0,.55/.42*1.3 | Trường này, trường kia, nắm chung một sợi dây: *Một, hai, ba!*
 NU trung! *gio | =Cưa@-.5,.1/1.0*1.4 H2.dung.gao@.2,0/.9^bay1.2 | Xoẹt! Thầy cắt tóc. Lớp trưởng *trượt xuống*, từ từ, êm như đi thang máy.
 SC trung | H2.dung.kh@-.25 BIH.dung.ng@.35 | *Tới đất rồi!* Lớp trưởng ôm chầm lấy Bi.
 trung | H2.noi.nn@0 | Bạn ấy sờ lên đầu. Tóc giờ... *ngắn bằng Bi*.

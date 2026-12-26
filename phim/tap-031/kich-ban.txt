@@ -6,20 +6,20 @@ tukhoa: cơ bắp từ việc nhà, bi đến rồi, phim hoạt hình 3d, truy�
 hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #MeLaSoMot #Shorts
 ghim: Theo luật này thì ai trong nhà bạn khỏe nhất? Tag người đó vào 💪😂
 bia: RỬA BÁT/LÊN CƠ BẮP
-bia_canh: 38
+bia_canh: 47
 # mo
-PC rong+ | LS.dung.th@-.4 =Bảng_giá@.6,-.2 | Muốn có cơ bắp, bạn nghĩ tới phòng tập đúng không?
+PC rong+ | LS.dung.th@-.4 =Lốp_xe@.55,-.1*1.2 | Muốn có cơ bắp, bạn nghĩ tới phòng tập đúng không?
 trung | LS.day.da@-.3 =Lốp_xe@.5,.0*1.5 | Ở phố của Bi, tập cả năm, tay vẫn *như cọng bún*.
-trung! | ME.cam.ct@-.2^to1.25 =Chồng_bát@.6,.0*1.6 | Vì ở đây, chỉ có *rửa bát, quét nhà* mới lên cơ! !!CƠ BẮP!
+trung! | ME.dung.ct@-.25^co1.1 =Chồng_bát@.6,.0*1.6 | Vì ở đây, chỉ có *rửa bát, quét nhà* mới lên cơ! !!CƠ BẮP!
 # vd
-BE trung | N8.cam.th@-.3^to1.2 =Chồng_bát@.5,.0*1.8 | Cô nhà bên rửa bát cho bảy người. Bắp tay to bằng *quả bưởi*.
-PC trung | N8.day.ct@-.35*1.2 =Xe_máy@.4,-.2^nghieng20 | Cô nhấc xe máy lên, tìm *đôi dép* rơi ở dưới.
-SN trung | N7.day.ct@0*1.2 =Dây_phơi@.6,-.4 | Có cô phơi đồ cho mười hai người, vỗ vai chồng một cái, chồng *lún xuống đất*.
-trung | HX.quet.th@0 | Ông hàng xóm khó tính ngày nào cũng quét sân, nên vai ông *rộng một mét rưỡi*.
-rong | HX.dung.ng@0*1.3 =Cửa_gỗ@0,-.4 | Ông đi qua cửa, phải đi *nghiêng*.
+BE trung | N8.dung.th@-.3^co1.2 =Chồng_bát@.5,.0*1.8 | Cô nhà bên rửa bát cho bảy người. Bắp tay to bằng *quả bưởi*.
+PC trung | N8.day.ct@-.35*1.2^co1 =Xe_máy@.4,-.2^nghieng20 | Cô nhấc xe máy lên, tìm *đôi dép* rơi ở dưới.
+SN trung | N7.dung.ct@-.1*1.2^co1.1 =Dây_phơi@.6,-.4 | Có cô phơi đồ cho mười hai người, vỗ vai chồng một cái, chồng *lún xuống đất*.
+trung | HX.quet.th@0*1.1^co.9 | Ông hàng xóm khó tính ngày nào cũng quét sân, nên vai ông *rộng một mét rưỡi*.
+rong | HX.dung.ng@0*1.3^co1.1 =Cửa_gỗ@0,-.4 | Ông đi qua cửa, phải đi *nghiêng*.
 VP trung | GD.dung.buon@0 | Còn ông giám đốc, nhà có ba người giúp việc.
 trung | GD.day.da@-.3^run =Bút_chì@.5,.2*2.4 | Ông nhấc *cây bút chì*, mà run cả hai tay.
-PC rong | LS.quy.nt@-.6 BR.quet.ct@.6^cam=Bát_đũa | Cái phòng gym đầu phố, giờ đổi biển: Phòng tập *Rửa Bát Chuyên Nghiệp*.
+PC rong | LS.dung.nt@-1.0,-.2 BR.dung.ct@-.1^co1 =Tấm_bảng_viết_tay@.95,.1*1.3^chu=PHÒNG_TẬP~RỬA_BÁT | Cái phòng gym đầu phố, giờ đổi biển: Phòng tập *Rửa Bát Chuyên Nghiệp*.
 trung | LS.cam.da@0^cam=Chảo_muối | Đóng hai trăm nghìn, được rửa *ba trăm cái chảo*.
 can | LS.dung.th | Ai cũng khen: Đáng đồng tiền!
 # bi
@@ -38,49 +38,49 @@ trung | TR.noi.so@0^cam=Loa_cầm_tay^cocam.62 | Ai thua, phải *rửa bát cho
 can | BO.dung.so | Bố nghe tới đó, tái mặt.
 SC rong | DT.dung.th@-.8*1.4 N10.dung.th@0*1.4 N5.dung.th@.8*1.4 | Làng bên tới. Mười người, người nào cũng to như *cái tủ lạnh*.
 trung | DT.noi.cg@0*1.3 | Họ khoe: Làng tôi, đàn ông *tranh nhau* rửa bát đấy!
-trung | BO.dung.so@-.8^run N1.dung.so@0^run TN.dung.so@.8^run | Bên phố Bi thì: bố, thầy Nghiêm, anh giao hàng... tay ai cũng *như cọng bún*.
+trung | BO.dung.so@-.8^run SH.dung.so@0^run TN.dung.so@.8^run | Bên phố Bi thì: bố, thầy Nghiêm, anh giao hàng... tay ai cũng *như cọng bún*.
 trung | HX.dung.ng@0*1.2 | Ông hàng xóm vai rộng thì có. Mà ông *kẹt ở cửa nhà*, chưa ra được.
-trung | ME.cam.cm@-.4^cam=Bình_nước BI.dung.nt@.45 | Mẹ đứng ngoài sân, cầm bình nước. Mẹ nói: Hay để *em kéo thử*?
+trung | ME.cam.cm@-.4^cam=Ấm_trà BI.dung.nt@.45 | Mẹ đứng ngoài sân, cầm bình nước. Mẹ nói: Hay để *em kéo thử*?
 trung | BO.noi.ct@-.4 ME.dung.cm@.45 | Bố xua tay: Thôi em, việc nặng, *để đàn ông*!
 # khung
-SC rong! | DT.day.ct@-.9*1.3 N10.day.ct@-.3*1.3 BO.day.da@.5 TN.day.da@1.1 =Dây_kéo_co@0,.3*2.4 | Tuýt! Kéo! !!TUÝT!
-rong! *bui | BO.nga.xiu@-.2^di-1 TN.nga.xiu@.5^di-1 N1.nga.xiu@1.1^di-1 | *Ba giây*. Cả đội phố Bi bay qua vạch, cắm đầu xuống cát.
+SC rong! | DT.day.ct@-.9*1.3 N10.day.ct@-.3*1.3 BO.day.da@.5 TN.day.da@1.1 =Dây_kéo_co@0,.45/.42*1.3 | Tuýt! Kéo! !!TUÝT!
+rong! *bui | BO.nga.xiu@-.2^di-1 TN.nga.xiu@.5^di-1 SH.nga.xiu@1.1^di-1 | *Ba giây*. Cả đội phố Bi bay qua vạch, cắm đầu xuống cát.
 trung | TR.noi.so@0 | Bác trưởng thôn lau mồ hôi: Còn... còn *hai hiệp nữa*!
 trung | BO.quy.da@-.4 XO.quy.da@.45 | Hiệp hai, thêm bác xe ôm, thêm bác bảo vệ. Vẫn bị kéo lê như *kéo bao gạo*.
 can | DT.dung.cg | Làng bên bắt đầu *đếm bát*.
-trung! | BO.nga.xiu@0^run =Dây_kéo_co@0,.3*1.8 | Bố trượt chân, dây quấn vào tay. Bố *bị lôi đi*!
+trung! | BO.nga.xiu@0^run =Dây_kéo_co@0,.5*.9 | Bố trượt chân, dây quấn vào tay. Bố *bị lôi đi*!
 trung | MI.khoc.kh@-.4 BI.dung.so@.45 | Mít khóc thét: *Bố ơi!*
-rong! | DT.day.ct@-.7*1.3 N10.day.ct@-.1*1.3 BO.dung.gao@.9^run | Bên kia đang kéo hăng, ồn quá, *không ai nghe thấy*.
-trung! | BI.day.da@-.2^run =Dây_kéo_co@.3,.3*1.8 | Bi nhào vào, ôm lấy sợi dây. Mà hai cái tay que tăm, *giữ sao nổi*.
+rong! | DT.day.ct@-.7*1.3 N10.day.ct@-.1*1.3 BO.dung.gao@.9^run =Dây_kéo_co@0,.5/.42*1.2 | Bên kia đang kéo hăng, ồn quá, *không ai nghe thấy*.
+trung! | BI.day.da@-.2^run =Dây_kéo_co@.1,.4/.40*.75 | Bi nhào vào, ôm lấy sợi dây. Mà hai cái tay que tăm, *giữ sao nổi*.
 can | BI.dung.kh | Bi kêu lên: *Có ai không! Kéo giùm với!*
 # lang
 trung | BI.dung.nn@0 | Bỗng sợi dây... *đứng yên*.
-can | =Dây_kéo_co@0,.2*2.4^run | Căng như dây đàn. Không nhúc nhích một phân.
+trung | =Dây_kéo_co@0,.2*1^run | Căng như dây đàn. Không nhúc nhích một phân.
 # nghi
 trung | BI.nhin.nn@0^d2=lui | Bi quay lại. Phía sau Bi, có *một bàn tay*, đang nắm đuôi dây.
 can | BI.dung.tinh^than | Bàn tay đó, Bi *biết* mà. Bàn tay rửa bát mỗi tối!
 # giai
 thap! *bui | ME.dung.tinh@0^to1.35 | *Mẹ!* Mẹ xắn tay áo lên. Lần đầu tiên, cả nhà nhìn thấy... !!MẸ!!!
-thap! | ME.dung.th@0*1.4^sang | *Bắp tay to bằng quả dưa hấu!* !!DƯA HẤU!
+rong! | ME.dung.th@0*1.4^co1.7 | *Bắp tay to bằng quả dưa hấu!* !!DƯA HẤU!
 can | BO.dung.nn | Bố há hốc miệng: Em... em có cái đó *từ bao giờ*?
-trung | ME.noi.cm@0*1.35 | Mẹ nói: Mười hai năm. Mỗi ngày *ba bữa bát*.
+trung | ME.noi.cm@0*1.35^co1.5 | Mẹ nói: Mười hai năm. Mỗi ngày *ba bữa bát*.
 rong | BO.dung.ng@-.6 BI.dung.ng@.1 MI.dung.ng@.7 | Ba bố con nhìn nhau. *Không ai nói được câu nào*.
-trung! | ME.day.tinh@-.1*1.4 =Dây_kéo_co@.4,.2*2 | Rồi mẹ kéo. *Một tay*.
+trung! | ME.day.tinh@-.1*1.4^co1.6 =Dây_kéo_co@.2,.5/.62*.9 | Rồi mẹ kéo. *Một tay*.
 rong! | DT.nhay.gao@-.8,0/.6*1.2^bay1.4 N10.nhay.gao@0,-.2/.9*1.2^bay1.4 N5.nhay.gao@.8,0/.6*1.2^bay1.4 | *Vèo!* Mười cái tủ lạnh bay lên trời như *phơi áo*! !!VÈO!
-rong *giay | BR.nhay.ct^nhay N8.nhay.ct^nhay BA.nhay.ct^nhay | Các bà, các cô ngoài sân nhảy cẫng lên. Ai cũng xắn tay áo.
-rong! | N8.dung.th@-.9*1.3 ME.dung.th@0*1.4 BR.dung.th@.9*1.3 | Trời đất ơi! Bắp tay nào cũng *như quả bưởi*!
+rong *giay | BR.nhay.ct^nhay^co N8.nhay.ct^nhay^co BA.nhay.ct^nhay^co | Các bà, các cô ngoài sân nhảy cẫng lên. Ai cũng xắn tay áo.
+rong! | N8.dung.th@-1.05*1.1^co1.2 ME.dung.th@0,.3*1.2^co1.4 BR.dung.th@1.05*1.1^co1.2 | Trời đất ơi! Bắp tay nào cũng *như quả bưởi*!
 trung | ME.quy.cm@-.3*1.2 BO.dung.kh@.45 | Mẹ gỡ dây cho bố. Bố cầm tay mẹ, lật lòng bàn tay ra.
 can | BO.dung.kh | *Chai sần*. Mà mười hai năm, bố chưa từng hỏi.
 trung | BO.om.kh@-.2 ME.om.sm@.25 BI.om.kh@-.8,.1 MI.om.kh@.8,.1 | Bố ôm mẹ. Bi ôm mẹ. Mít ôm mẹ. *Anh xin lỗi em*.
-trung | DT.cui.xiu@-.4*1.2 ME.dung.ct@.45*1.2 | Làng bên lồm cồm bò dậy, cúi đầu: Chị ơi, chị *nhận đệ tử* không?
+trung | DT.cui.xiu@-.4*1.2 ME.dung.ct@.5*1.2^co1.3 | Làng bên lồm cồm bò dậy, cúi đầu: Chị ơi, chị *nhận đệ tử* không?
 # ket
 BE~toi rong | BO.cam.ct@-.8^cam=Chồng_bát BI.cam.ct@0^cam=Bát_đũa MI.quet.ct@.8 | Tối đó, chẳng ai đau bụng, đau chân, đau lông mày nữa.
 trung | BO.dung.xiu@-.3^cam=Chảo_muối =Chồng_bát@.5,.1*1.3 | Bố rửa được bốn cái, vỡ hai cái, mà *mồ hôi như tắm*.
 PK trung | ME.ngoi.sm@0 =Tivi@.7,-.5*.8 | Mẹ được ngồi xem phim, *từ đầu tới cuối*. Lần đầu tiên.
-PC rong | BO.dung.th@0*1.15 BI.dung.th@.9*1.1 | Ba tháng sau, tay Bi bằng cái bắp ngô, tay bố bằng quả xoài.
-trung | BO.dung.th@-.3 =Gương@.5,-.2 | Sáng nào bố cũng đứng trước gương, *gồng* một cái.
+PC rong | BO.dung.th@-.5*1.1^co.85 BI.dung.th@.55*1.05^co.7 | Ba tháng sau, tay Bi bằng cái bắp ngô, tay bố bằng quả xoài.
+trung | BO.dung.th@-.35^co.9 =Gương@.6,-.4 | Sáng nào bố cũng đứng trước gương, *gồng* một cái.
 trung | LS.dung.xiu@0 | Phòng gym đóng cửa. Vì ai cũng *về nhà tập*.
 BE trung | BO.day.gi@-.4 BI.day.gi@.45 =Chồng_bát@0,.2*1.2 | Chỉ có điều, tối nào nhà Bi cũng *ầm ĩ*.
 trung | BO.noi.gi@-.4 BI.noi.gi@.45 | Bố giành: Hôm nay *tới lượt bố rửa*! Bi giành: Không, *của con*!
 trung | ME.dung.nt@0 | Mẹ thở dài, giơ tay lên: *Oẳn tù tì đi*.
-can! | MI.dung.cg@0*1.2 =Chồng_bát@.6,.1*1.4^sang | Quay lại, Mít đã *rửa xong từ lâu* rồi. !!CƠ BẮP MÍT! +.5s
+trung! | MI.dung.cg@-.2*1.2^co1.5 =Chồng_bát@.6,.1*1.2 | Quay lại, Mít đã *rửa xong từ lâu* rồi. !!CƠ BẮP MÍT! +.5s

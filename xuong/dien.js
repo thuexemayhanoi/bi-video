@@ -54,6 +54,7 @@ class Mon{
   if(o.loai==='nv'){this.a=c.nv(o.ten,0,0,0);this.g=this.a.g;const h=this.a.J.banP;   // cất đồ cầm sẵn khi không hợp cảnh hoặc đã cầm món khác
    if(this.a.p.o?.cam2&&h.children.length&&(this.f.cam||/áo mưa/.test(o.ten)||(o.ten==='Bố'&&!o.tiem)||(BUON.has(o.m)||BUON.has(this.f.m2)||NGHI.has(o.d))))h.remove(h.children[h.children.length-1]);
    doDi(this.a.p,o,this.f);if(this.a.p.xe)this.g.add(this.a.p.xe);
+   if(this.f.co){const K=+this.f.co||1,m=new THREE.MeshStandardMaterial({color:this.a.p.o?.da||'#efae7c',roughness:.62});this.coBap=[];for(const[v,s]of[['vaiP',1],['vaiT',-1]]){const G=new THREE.Group();[[0,-.13,.0,.155,.15,.155],[s*.05,-.15,.02,.115,.12,.13],[0,.0,0,.13,.115,.13]].forEach(([x,y,z,a,b,c],i)=>{const e=new THREE.Mesh(cau,m);e.position.set(x,y,z);e.scale.set(a*(i<2?K:1+(K-1)*.4),b*(i<2?1+(K-1)*.7:1),c*(i<2?K:1+(K-1)*.4));e.castShadow=true;G.add(e);});this.a.J[v].add(G);this.coBap.push(G);}}
    if(this.f.bitmui)this.a.J.dau.add(dung('b .70,.21,.66,.07@0,.05,.0:#e8503a%;b .16,.26,.10,.04@.20,-.02,-.36/0,0,-14:#c93f2c%;b .14,.22,.10,.04@.02,-.03,-.37/0,0,10:#e8503a%'));
    for(const k of['toc','tocbay'])if(this.f[k]){this.tocG=tocDai(this.a,+this.f[k]||1,k==='tocbay');this.g.add(this.tocG);}
    if(o.cho){const A=this.a;A.dien('ngồi',0,true);A.g.updateWorldMatrix(true,true);const y=A.J.hong.getWorldPosition(V()).y,R=y/HONG;if(o.cho==='ghe'){const e=dung(GHE);e.scale.setScalar(R);A.g.add(e);}else this.bet=y-.17*R;}}
@@ -86,6 +87,7 @@ class Mon{
    else{A.g.position.y=0;A.dien(di||'đứng thở',t+(o.i||0)*.37,true);if(this.bet&&di==='ngồi'){A.the({chanP:[-1.42,0,-.20],chanT:[-1.42,0,.20],goiP:[.12,0,0],goiT:[.18,0,0]});A.g.position.y=-this.bet;}}
    if(m)A.mat(m);else A.mat('bình thường');
    A.g.position.y+=y;A.g.position.x=x;A.g.rotation.z=rz;A.g.scale.set(k*sx,k*sy,k*sx);
+   if(this.coBap){const u=nay(doan(t,.10*d,.10*d+.3));this.coBap.forEach((e,i)=>e.scale.setScalar(max(.001,u*(1+.05*sin(t*6+i)))));if(di==='đứng thở'&&!this.vatTay)A.the({vaiP:[0,0,-1.42-.10*sin(t*3)],vaiT:[0,0,1.42+.10*sin(t*3)],khuyuP:[0,0,-1.95-.12*sin(t*3)],khuyuT:[0,0,1.95+.12*sin(t*3)]});}
    if(this.vatTay&&di==='đứng thở'){A.the({vaiP:[-.75,0,-.18],khuyuP:[-.95,0,0]});}
    if(this.vatTay){A.J.banP.updateWorldMatrix(true,false);const q=new THREE.Quaternion();A.J.banP.getWorldQuaternion(q);this.vatTay.quaternion.copy(q.invert()).multiply(new THREE.Quaternion().setFromAxisAngle(V(0,1,0),ry+.25));}
    if('gio'in f){A.J.than.rotation.z-=.16+.05*sin(t*17);A.J.toc&&(A.J.toc.rotation.z=-.10+.03*sin(t*21));}
