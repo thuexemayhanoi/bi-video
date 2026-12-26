@@ -6,9 +6,9 @@ tukhoa: tên bị mượn, bi đến rồi, phim hoạt hình 3d, truyện giả
 hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #ConCho #Shorts
 ghim: Cho mượn tên một ngày, bạn đổi tên với ai? Tôi thì đổi với con mèo: ngủ cả ngày 😽
 bia: CHO MƯỢN TÊN/MẤT LUÔN
-bia_canh: 41
+bia_canh: 53
 # mo
-PC rong+ | TI.noi.ct@-.45 TEH.noi.ct@.45 =Bảng_tên_phát_sáng@0,-.2^chu=TÊN_TỚ | Cho tớ mượn cục tẩy nhé! Ừ. Cho tớ mượn cái tên nhé! *Ừ*.
+PC rong+ | TI.noi.ct@-.45 TEH.noi.ct@.45 =Bảng_tên_phát_sáng@0,.42*1.0^chu=TÊN_TỚ | Cho tớ mượn cục tẩy nhé! Ừ. Cho tớ mượn cái tên nhé! *Ừ*.
 can | =Bảng_tên_phát_sáng@0^sang^chu=BI | Bạn không nghe nhầm đâu. Ở phố của Bi, *tên cũng cho mượn được*!
 trung | BI.noi.ct@0 | Tháo ra, đeo vào, dùng *đúng một ngày*.
 # vd
@@ -26,10 +26,10 @@ trung | HX.dung.buon@0 | Tới giờ chưa ai thuê.
 # bi
 SN can | BI.dung.ct | Còn Bi, ai mượn gì, Bi cũng cho.
 LH trung | BIH.dung.ct@-.45 TIH.dung.ct@.45 | Mượn bút, cho. Mượn dép, cho. Mượn *phần bánh*, cũng cho.
-trung | BIH.di.ng@0^di.5 | Có hôm Bi đi học về, chỉ còn mỗi cái áo với *một chiếc dép*.
-trung | TIS.noi.ct@-.45 BIH.dung.ng@.45 =Bảng_tên_phát_sáng@0,.3^chu=BI | Tí mượn tên Bi, để được đá trận thứ hai.
+PC trung | BIH.di.ng@0^di.5 | Có hôm Bi đi học về, chỉ còn mỗi cái áo với *một chiếc dép*.
+LH trung | TIS.noi.ct@-.45 BIH.dung.ng@.45 =Bảng_tên_phát_sáng@0,.3^chu=BI | Tí mượn tên Bi, để được đá trận thứ hai.
 trung | H4.noi.cg@-.45 BIH.dung.ng@.45 =Bảng_tên_phát_sáng@0,.3^chu=BI | Thằng khác mượn tên Bi, để bị phạt thay cho nó.
-trung | ME.noi.nt@-.45 BI.dung.ct@.45 | Mẹ dặn: Cái gì cho mượn, *nhớ đòi về* nghe con.
+SN trung | ME.noi.nt@-.45 BI.dung.ct@.45 | Mẹ dặn: Cái gì cho mượn, *nhớ đòi về* nghe con.
 can | BI.gat.ng | Bi gật đầu, rồi quên luôn mẹ vừa dặn gì.
 # rac
 SN trung | %Tương,_chó_của_Bi@0*1.6 | Nhà Bi có con *Tương*. Nó già rồi, mười hai tuổi.
@@ -67,9 +67,9 @@ can | BI.dung.buon | Ở đây lạnh thật. Hóa ra đêm nào, nó cũng nằ
 trung | BI.dung.buon@-.3 =Vòng_cổ_chó@.45,.3*1.8 | Bên cạnh Bi, còn cái vòng cổ cũ, ghi chữ *Tương*.
 can | BI.dung.tinh^than | Khoan. Tên của Bi nó mượn. Vậy tên của nó... *đang bỏ trống*!
 # giai
-trung | BI.dung.th@0 =Vòng_cổ_chó@0,.3*1.2 | Bi đeo cái vòng vào cổ mình.
-trung *lapl | BI.dung.nn@0^sang | Bụp! Bây giờ, Bi tên là *Tương*!
-thap! | BI.noi.gao^song | *GÂU! GÂU GÂU!* !!GÂU GÂU!
+trung | BI.dung.th@0 =Vòng_cổ_chó@0,.02/.80*1.15 | Bi đeo cái vòng vào cổ mình.
+trung *lapl | BI.dung.nn@0^sang =Vòng_cổ_chó@0,.02/.80*1.15 | Bụp! Bây giờ, Bi tên là *Tương*!
+thap! | BI.noi.gao^song =Vòng_cổ_chó@0,.02/.80*1.15 | *GÂU! GÂU GÂU!* !!GÂU GÂU!
 PN~dem trung! | %Tương,_chó_của_Bi@0,0/.3*1.6^nhay =Giường@.2,-.5 | Trong nhà, con chó *bật dậy*!
 rong! | %Tương,_chó_của_Bi@-.6*1.3^di1.2 BO.chay.so@-1.4,-.3^di.6 | Nó nhận ra tiếng chủ. Nó phóng xuống giường, cào cửa, sủa vang nhà.
 SN~dem rong | BO.dung.nn@.9 ME.dung.nn@1.3,-.3 %Tương,_chó_của_Bi@-.1*1.3^nhay BI.dung.kh@-.7 | Bố mở cửa. Con chó lao ra, *liếm khắp mặt* Bi.

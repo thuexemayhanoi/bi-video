@@ -2,7 +2,7 @@
 import {L,THREE,dung,rng,vat,hat,chu3D,quang,SV,Nv,Canh,V,kep,em,doan,nay,tron,MAT,sin,cos,PI,min,max,abs} from '../phim/may-phim.js';
 import {VAI} from '../tai-san/kho/dan-vai.js';
 import {vaiDien} from '../tai-san/kho/nhan-vat.js';
-import {DOCU} from '../tai-san/kho/bo-khung.js';
+import {DOCU,doiMat} from '../tai-san/kho/bo-khung.js';
 const HONG=.50,D2=PI/180,cau=new THREE.SphereGeometry(1,14,10),hop=new THREE.BoxGeometry(1,1,1),la=new THREE.SphereGeometry(1,8,6),dong=new THREE.CylinderGeometry(1,1,.16,18);
 // người qua đường N1-N10, học sinh H1-H6
 const DAN=[['nguoiLon','tóc ngắn rẽ ngôi','#2a1a12','#eab083','áo phông quần soóc'],['nguoiLon','tóc búi','#1c1210','#f0b88a','đồ bộ ở nhà'],['nguoiLon','tóc xoăn','#3a2114','#c98a5a','sơ mi quần tây'],['nguoiLon','tóc dài thẳng','#17131a','#f3c39a','váy xòe'],['nguoiLon','đầu đinh','#17131a','#d99a68','đồ công nhân'],['già','tóc bạc ngắn','#d8d8d8','#e0a878','áo bà ba'],['nguoiLon','tóc đuôi ngựa','#3a2114','#efae7c','tạp dề người bán hàng'],['nguoiLon','tóc dài thẳng','#6b3a1c','#efae7c',{ao:'#38a39a',quan:'#2f6f8a',vay:true,tayDai:true}],['già','tóc bạc búi','#e4e4e4','#eab48a','áo dài'],['nguoiLon','tóc xù','#5a2f16','#efae7c','đồ thể thao']];
@@ -40,7 +40,7 @@ const DKEM={'lái xe máy':'xe','đạp xe':'xe','quét nhà':'choi','đánh tr�
 const TRONG_NHA=/^(Lớp học|Hành lang|Hội trường|Thư viện|Phòng|Bếp|Quán|Tiệm|Văn phòng|Ngân hàng|Trạm xá|Trong xe buýt|Toa tàu|Nhà phú hộ|Phủ quan|Cung vua|Căn nhà|Lò bánh)/,CHO_NGOI=/ghế|sofa|giường|võng|đá tảng|thúng|thuyền|xe rùa|luống|bậc|gốc|xích đu/i;
 const doDi=(p,o,f)=>{const k=DKEM[o.d];if(!k)return;if(k==='xe'){const q=vat(o.d==='đạp xe'?'Xe đạp trẻ em':'Xe máy'),b=new THREE.Box3().setFromObject(q);q.position.y-=b.min.y;p.xe=q;return;}
  if(k==='choi'){if(f.cam)return;const h=p.J.banP;if(p.o?.cam2&&h.children.length)h.remove(h.children[h.children.length-1]);const n=h.children.length;DOCU.choi(p);if(/^Cái bóng/.test(o.ten)){const m=new THREE.MeshStandardMaterial({color:'#23252e',roughness:.9});h.children.slice(n).forEach(e=>e.traverse(x=>{if(x.isMesh)x.material=m;}));}}
- else if(k==='be'){const b=VAI['Em bé']?.(),e=b||vaiDien({khung:'em bé',toc:null,da:'#ffd0a8',phuc:{ao:'#fff3c9',quan:'#fff3c9',tayDai:true,dai:true},mat:{matKieu:'cung',mieng:'cuoi'}});e.g.scale.multiplyScalar(.62);e.g.rotation.set(.1,.25,1.18);e.g.position.set(.27,.02,.34);const q=new THREE.Group();q.add(e.g,dung('e .30,.24,.20,3@.10,.06,.36:#8fd0f0%'));p.J.than.add(q);}
+ else if(k==='be'){const b=VAI['Em bé']?.(),e=b||vaiDien({khung:'em bé',toc:null,da:'#ffd0a8',phuc:{ao:'#fff3c9',quan:'#fff3c9',tayDai:true,dai:true},mat:{matKieu:'cung',mieng:'cuoi'}});if('zz'in f)doiMat(e,{mat:0,matKieu:null,mieng:'cuoi'});e.g.scale.multiplyScalar(.62);e.g.rotation.set(.1,.25,1.18);e.g.position.set(.27,.02,.34);const q=new THREE.Group();q.add(e.g,dung('e .30,.24,.20,3@.10,.06,.36:#8fd0f0%'));p.J.than.add(q);}
  else DOCU[k](p);};
 class Mon{
  constructor(c,o){this.o=o;this.c=c;this.k0=o.k||1;this.x=o.x;this.z=o.z;this.ry=(o.r||0)*D2;this.y=o.y||0;this.f=Object.fromEntries(o.f||[]);
@@ -80,7 +80,7 @@ class Mon{
    if(this.vatTay&&di==='đứng thở'){A.the({vaiP:[-.75,0,-.18],khuyuP:[-.95,0,0]});}
    if(this.vatTay){A.J.banP.updateWorldMatrix(true,false);const q=new THREE.Quaternion();A.J.banP.getWorldQuaternion(q);this.vatTay.quaternion.copy(q.invert()).multiply(new THREE.Quaternion().setFromAxisAngle(V(0,1,0),ry+.25));}
    if('gio'in f){A.J.than.rotation.z-=.16+.05*sin(t*17);A.J.toc&&(A.J.toc.rotation.z=-.10+.03*sin(t*21));}
-   if('ngu'in f||'zz'in f)A.mui(.05+.045*sin(t*3.2));
+   if('ngu'in f||('zz'in f&&di!=='bế em bé'))A.mui(.05+.045*sin(t*3.2));
   }else{if(treo!==null)y+=treo+.07*sin(t*2.1+(o.i||0));g.position.set(x,y,z);g.rotation.set(rx,ry,rz+(treo!==null?.06*sin(t*1.7):0));g.scale.set(k*sx,k*sy,k*sx);if(o.loai==='con'&&!('di'in f)&&!('lac'in f))g.rotation.z+=.02*sin(t*5);if(o.loai==='chu'){const u=nay(doan(t,.05,.3));g.scale.setScalar(max(.001,k*u*(1+.02*sin(t*30)*(t<.8))));g.position.y=y+(this.y?0:1);}}
   g.updateWorldMatrix(true,true);
   if(this.nh){const u='mau'in f?U(.2,.7):1,C=new THREE.Color(f.mau||f.sang||'#ffd76a'),s='sang'in f?(.20+.10*sin(t*5))*U(.05,.35):0;for(const[b,c0,e0,i0]of this.nh){if('mau'in f){b.color.copy(c0).lerp(C,.86*u);if(b.map&&b.emissive){b.color.copy(c0).lerp(new THREE.Color(C.r*.5,C.g*.5,C.b*.5),.9*u);b.emissive.copy(C);b.emissiveIntensity=.42*u;}}if('sang'in f&&b.emissive){b.emissive.set(f.sang===true?'#ffd76a':f.sang);b.emissiveIntensity=e0&&e0.r+e0.g+e0.b>.02?i0:s;}}}

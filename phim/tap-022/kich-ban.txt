@@ -6,7 +6,7 @@ tukhoa: hát ru gọi mưa, bi đến rồi, phim hoạt hình 3d, truyện gi�
 hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #HatRu #Shorts
 ghim: Hồi nhỏ ai hát ru bạn ngủ? Kể ở đây nhé 🌙
 bia: HÁT RU/RA MƯA
-bia_canh: 4
+bia_canh: 57
 # mo
 DL rong+ | BI.noi.ct@-.5 =Luống_rau@.6,-.4 | Làng của Bi không có vòi tưới, không có máy bơm.
 trung | N8.mua.cm@-.3^not =Nôi_em_bé@.5,.1*1.1 | Muốn tưới rau, người ta đi tìm một em bé, rồi... *hát ru*!
@@ -17,7 +17,7 @@ CH trung *mua | BR.mua.ct@-.4^not =Sạp_rau@.5,-.3 | Bà bán rau vừa bán v�
 trung *mua | ME.dung.xiu@0 =Dây_phơi@.5,-.35 | Có điều hôm nào ru Mít ngủ, là hôm đó đồ *không bao giờ khô*.
 DR rong *mua | BA.mua.cm@-.5^not %Trâu_và_nghé@.7,-.5 | Bà ngoại hát ru, mưa đều đều, vừa một ruộng lúa.
 trung *mua *gio | BO.mua.gao@0^not^song | Bố hát ru thì *mưa đá*.
-can | HX.dung.gi^doi=Xô_nước | Ông hàng xóm đang phơi thóc, phải đội cái xô lên đầu.
+rong | HX.dung.gi@0^doi=Xô_nước =Đống_rơm@.8,-.5*.8 | Ông hàng xóm đang phơi thóc, phải đội cái xô lên đầu.
 can | BO.dung.ng^doi=Mũ_bảo_hiểm | Từ đó, bố bị cấm bế con ngoài trời.
 QT trung *mua | CS.mua.ct^not | Cô ca sĩ hát ru theo điệu nhạc trẻ, mưa rơi cũng *nhún nhảy*.
 PC trung | XO.dung.nt@-.4 N3.dung.nt@.45 | Còn ở quán nước, hễ nghe đâu có tiếng: À ơi...
@@ -61,23 +61,23 @@ can | BI.dung.nn | Bi chợt nhìn kỹ. Em đâu có *không chịu ngủ*.
 can | BI.dung.tinh^than | Em buồn ngủ lắm. Nhưng ai cũng hát *cho mưa*, chẳng ai hát *cho em* cả!
 # giai
 trung | BI.be.cm@0 | Bi bế em lên, áp vào vai, y như bà ngày xưa.
-trung | BI.mua.cm@0 | Bi không nhìn trời nữa. Bi chỉ nhìn em, rồi hát khe khẽ.
-can | BI.mua.cm^not | Bài hát cũ rích của bà. *Sai nhạc từ đầu tới cuối*.
+trung | BI.be.cm@0^not | Bi không nhìn trời nữa. Bi chỉ nhìn em, rồi hát khe khẽ.
+can | BI.be.ng^not | Bài hát cũ rích của bà. *Sai nhạc từ đầu tới cuối*.
 can | EB.dung.bn | Mắt em bé chớp chớp. Chớp chớp.
-can | BI.mua.sm | Bi vỗ nhè nhẹ vào lưng em: Ngủ ngoan, *ngủ ngoan nhé*.
-can- | EB.dung.nguu^zz | Rồi em gục đầu vào vai Bi, *ngủ khì*.
-trung | MI.dung.nt@0 | Mít thì thầm: Anh Bi... *nghe kìa*.
-SN~dem rong *mua | =Mái_ngói@0,-.4 | Tách. Tách tách. *Lộp độp... lộp độp...* !!LỘP ĐỘP!
+can | BI.be.sm | Bi vỗ nhè nhẹ vào lưng em: Ngủ ngoan, *ngủ ngoan nhé*.
+can- | BI.be.cm^zz | Rồi em gục đầu vào vai Bi, *ngủ khì*.
+trung | MI.dung.tinh@0 | Mít thì thầm: Anh Bi... *nghe kìa*.
+SN~dem rong *mua | =Xô_nước@0,0*2.2 | Tách. Tách tách. *Lộp độp... lộp độp...* !!LỘP ĐỘP!
 DR~mua rong *mua | NO.nhay.ct@-.8^nhay TR.nhay.ct@0,-.2^nhay ME.nhay.ct@.8^nhay | *Mưa rồi! Mưa rồi!* Cả làng chạy ra ruộng!
 trung *mua | %Trâu_và_nghé@0,-.3*1.1^nhay | Con nghé con đứng dậy, há miệng ra hứng.
-trung *mua | N8.dung.kh@-.4 BI.be.cm@.45 | Mẹ em bé đứng ở cửa, khóc mà không dám khóc to, sợ em thức.
-trung *mua | BA.dung.sm@-.4 BI.be.ng@.45 | Bà ngoại xoa đầu Bi: Cháu hát *y như bà hồi trẻ*. Bà cũng sai nhạc đấy!
+SN~mua trung *mua | N8.dung.kh@-.4 BI.be.cm@.45^zz | Mẹ em bé đứng ở cửa, khóc mà không dám khóc to, sợ em thức.
+trung *mua | BA.dung.sm@-.4 BI.be.ng@.45^zz | Bà ngoại xoa đầu Bi: Cháu hát *y như bà hồi trẻ*. Bà cũng sai nhạc đấy!
 trung! *mua | %Cá@-.4,0/1.0*1.4^nhay %Cá@.4,0/1.3*1.3^nhay BI.dung.ng@0,-.3 | Mà vì Bi hát, nên trong mưa, có lẫn *vài con cá rô*. !!CÁ RÔ!
 BE rong | ME.cam.ct@-.5^cam=Nồi_canh BO.votay.ct@.5 | Thế là vừa có nước, vừa có *canh chua*.
 # ket
 DR rong | NO.vay.ct@-.5 =Khóm_lúa@.5,-.3*1.3 | Mùa đó lúa trổ bông vàng óng.
 SB rong | ND.vay.ct@.1,0/.45 =Thuyền_gỗ@0,-.2 | Sông đầy nước, ghe thuyền lại ra vào nườm nượp.
-SN trung | N4.be.nt@-.4 BI.dung.th@.45 | Từ đó, nhà nào có em bé khó ngủ, cũng bế sang nhờ Bi.
+SN trung | N4.be.ct@-.4 BI.dung.th@.45 | Từ đó, nhà nào có em bé khó ngủ, cũng bế sang nhờ Bi.
 trung | BI.noi.cm@0 | Bi dặn: Đừng hát cho mưa. *Hát cho em* thôi.
 PN trung | BO.mua.sm@-.35 =Gối@.5,.1*1.2 | Bố nghe vậy cảm động, tối đó, bố xung phong ru Mít ngủ.
 trung | ME.dung.nt@0 | Mẹ dặn: Hát nhỏ thôi anh nhé.
