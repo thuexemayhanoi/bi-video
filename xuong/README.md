@@ -59,7 +59,7 @@ Luật lạ → vài ví dụ buồn cười → chỗ dở của Bi → rắc r
 - Đồ đi liền với động tác được tự thêm: `xemay` có xe máy, `dapxe` có xe đạp, `quet` có chổi (trừ khi đã `^cam=` món khác), `trong` có trống, `be` có em bé.
 - `ngoi`: trong nhà tự có ghế, ngoài trời tự ngồi bệt; đặt cạnh ghế, sofa, giường, võng, thuyền… thì ngồi lên món đó. Ép bằng `^ghe` hoặc `^bet`.
 - Thuyền, thúng chai, phao, cảnh bơi: sân khấu tự dời ra mặt nước.
-- `may-nhanh.js`: trong một cảnh máy quay đứng yên, nên nền và bóng của nền chỉ vẽ một lần (bốn lượt lệch nhẹ cho mịn nét), mỗi khung chỉ tô lại vùng có vật động. Bản nhanh và bản vẽ đủ lệch nhau tối đa 1/255.
+- `may-nhanh.js`: máy quay đứng yên trong một cảnh nên nền chỉ vẽ một lần, bốn lượt lệch nhẹ cho mịn nét. Mỗi khung vẽ nhân vật trước, rồi đọc bản đồ bóng để biết ô nào của nền bị che nắng và chỉ tô lại đúng các ô đó. Khớp với bản vẽ đủ (`khung(..., true)`): vài điểm ảnh lệch quá 8/255 trên cả khung. Một khung khoảng 0,35 giây trên máy 2 nhân, bản trước 0,6 giây.
 - `bia_canh`: đếm từ 1 (cảnh đầu tiên là 1).
 
 ### Biến đổi trên người

@@ -6,7 +6,7 @@ tukhoa: lời hứa thành dây, bi đến rồi, phim hoạt hình 3d, truyện
 hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #AnhEm #Shorts
 ghim: Bạn đang nợ ai một lời hứa? Nhắc tên người đó ở đây, coi như giật dây một cái 🧵
 bia: HỨA LÀ/BỊ TRÓI
-bia_canh: 17
+bia_canh: 41
 # mo
 PC rong+ | BI.noi.ct@-.5 N4.dung.nt@.5 =Cuộn_dây_phát_sáng@0,.2*1.8 | Hứa với ai cái gì, thì từ nay nhớ *suy nghĩ cho kỹ*.
 can | =Cuộn_dây_phát_sáng@0^sang | Vì ở phố của Bi, mỗi lời hứa là một *sợi dây*.
