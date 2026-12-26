@@ -6,31 +6,31 @@ tukhoa: mặt đổi theo món ăn, bi đến rồi, phim hoạt hình 3d, truy�
 hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #MonAn #Shorts
 ghim: Bữa vừa rồi bạn ăn gì? Đừng nói là mì gói, mặt xoăn lắm đó 🍜😂
 bia: ĂN GÌ/MẶT GIỐNG NẤY
-bia_canh: 3
+bia_canh: 63
 # mo
 QB rong+ | N3.an.sm@-.5 =Bánh_bao@.5,.2*1.8 | Người ta nói: Ăn gì, *người thế nấy*.
 trung | N3.an.sm@-.4^cam=Bánh_bao =Gương@.5,-.1 | Ở phố của Bi, câu đó đúng *hơi quá*.
-can! | N3.dung.nn@0^to1.15^mau#fff1dc | Vì ăn món gì xong, là *cái mặt giống món đó*! !!TRÒN QUAY!
+rong! | N3.dung.nn@0^mon=bao | Vì ăn món gì xong, là *cái mặt giống món đó*! !!TRÒN QUAY!
 # vd
-QB trung | N8.dung.ng@0^mau#ffd9a0 | Ăn bún, tóc *xoăn tít*, rủ xuống từng sợi.
-trung | N6.dung.da@0^mau#ff5a3c^khoi | Ăn ớt, mặt đỏ gay, *đầu bốc khói*.
-VP trung | GD.dung.xiu@0^mau#ffe14a | Ông giám đốc ăn chanh trước giờ họp. Cả buổi, mặt ông *nhăn như bị*.
-trung | N1.dung.so@-.45 GD.dung.da@.45^mau#ffe14a | Nhân viên tưởng ông giận, *làm việc gấp ba*.
-CH trung | BR.dung.th@0^mau#7ed957 | Bà bán rau ăn chay trường, da xanh mơn mởn. Có con bò *đi theo bà* suốt.
-trung | BR.lui.so@-.5^mau#7ed957 %Trâu_và_nghé@.6,-.4 | Đi theo, mà nhìn thèm lắm.
+QB trung | N8.dung.ng@0^mon=bun | Ăn bún, tóc *xoăn tít*, rủ xuống từng sợi.
+rong | N6.dung.da@0^mon=ot^khoi | Ăn ớt, mặt đỏ gay, *đầu bốc khói*.
+VP trung | GD.dung.xiu@0^mon=chanh | Ông giám đốc ăn chanh trước giờ họp. Cả buổi, mặt ông *nhăn như bị*.
+trung | N1.dung.so@-.45 GD.dung.da@.45^mon=chanh | Nhân viên tưởng ông giận, *làm việc gấp ba*.
+CH trung | BR.dung.th@0^mon=rau | Bà bán rau ăn chay trường, da xanh mơn mởn. Có con bò *đi theo bà* suốt.
+trung | BR.lui.so@-.5^mon=rau %Trâu_và_nghé@.6,-.4 | Đi theo, mà nhìn thèm lắm.
 trung | EB.dung.cm@0^mau#fffdf5 | Em bé uống sữa, trắng tinh, tối ngủ *khỏi cần đèn*.
 PC trung | HX.dung.gi@0^mau#a86a3a | Ông hàng xóm khó tính chỉ ăn cơm với *cá khô*.
 can | HX.dung.gi@0^mau#a86a3a | Thôi, khỏi tả nữa.
-TX trung | BS.dung.nt@-.45 N7.dung.xiu@.45^mau#ffb3c8 | Tới trạm xá, bác sĩ nhìn mặt là biết: Hôm qua chị ăn *bảy cây kem*.
+TX trung | BS.dung.nt@-.45 N7.dung.xiu@.45^mon=kem | Tới trạm xá, bác sĩ nhìn mặt là biết: Hôm qua chị ăn *bảy cây kem*.
 # bi
-BE can | BI.dung.ct@0^to1.1^mau#fff1dc | Còn Bi, mặt Bi quanh năm *tròn vo, trắng bóc*.
-trung | BI.an.ct@-.35^cam=Bánh_bao =Bánh_bao@.5,.2*1.8 | Vì Bi chỉ chịu ăn đúng một món: *bánh bao*.
-trung | ME.noi.gi@-.45 BI.dung.gi@.45 =Đĩa_rau@0,.4*1.5 | Rau không ăn. Cá không ăn. Canh, *ngửi thấy là chạy*.
-rong | BI.chay.gao@-.6^di1.2 ME.chay.gi@.8^cam=Đĩa_rau^di-.6 | Mẹ bưng đĩa rau đuổi theo Bi *ba vòng quanh nhà*.
+BE trung | BI.dung.ct@0^mon=bao | Còn Bi, mặt Bi quanh năm *tròn vo, trắng bóc*.
+trung | BI.an.ct@-.35^mon=bao^cam=Bánh_bao =Bánh_bao@.5,.2*1.8 | Vì Bi chỉ chịu ăn đúng một món: *bánh bao*.
+trung | ME.noi.gi@-.45 BI.dung.gi@.45^mon=bao =Đĩa_rau@0,.4*1.5 | Rau không ăn. Cá không ăn. Canh, *ngửi thấy là chạy*.
+rong | BI.chay.gao@-.6^di1.2^mon=bao ME.chay.gi@.8^cam=Đĩa_rau^di-.6 | Mẹ bưng đĩa rau đuổi theo Bi *ba vòng quanh nhà*.
 trung | ME.dung.xiu@0^cam=Đĩa_rau | Mẹ năn nỉ: Ăn một miếng thôi con! Bi mím môi: *Không là không*!
-LH trung | TIH.noi.cg@-.45 BIH.dung.ng@.45^mau#fff1dc | Ở lớp, bạn bè gọi Bi là *Bao*. Có đứa còn hỏi: Nhân gì đấy?
-trung | TEH.dung.cg@-.4^mau#c88a4a BIH.dung.cm@.45^mau#fff1dc | Tèo thì mê xúc xích. Hai đứa đi cạnh nhau, y như *cái biển quảng cáo* quán ăn sáng.
-can | BIH.dung.ct | Bi kệ. Mặt tròn *dễ thương* mà.
+LH trung | TIH.noi.cg@-.45 BIH.dung.ng@.45^mon=bao | Ở lớp, bạn bè gọi Bi là *Bao*. Có đứa còn hỏi: Nhân gì đấy?
+trung | TEH.dung.cg@-.4^mon=xucxich BIH.dung.cm@.45^mon=bao | Tèo thì mê xúc xích. Hai đứa đi cạnh nhau, y như *cái biển quảng cáo* quán ăn sáng.
+can | BIH.dung.ct^mon=bao | Bi kệ. Mặt tròn *dễ thương* mà.
 # rac
 PK rong | ME.noi.ct@-.5 BO.dung.ct@.2 MI.nhay.ct@.9^nhay | Rồi có tin vui: *Ông nội* ở quê sắp lên chơi!
 trung | ON.di.cm@0^cam=Gậy_tre^di.4 | Ông đi xa về, bảy năm rồi *chưa gặp cháu*.
@@ -38,49 +38,49 @@ NB trung | ON.nhin.sm@-.35 =Khung_ảnh@.45,.2*1.7 | Ngày nào ông cũng ngắ
 can | ON.noi.sm | Ông nói: Cháu tôi *giống tôi hồi nhỏ* như đúc.
 trung | ON.cam.sm@0^cam=Túi_vải_to | Ông gói theo mớ rau vườn, hũ tương, con cá kho. Toàn món *ngày xưa Bi mê*.
 BE trung | ME.cam.ct@0^cam=Bánh_bao | Sáng hôm đó, mẹ bận quá, mua luôn *hai mươi cái bánh bao* cho cả nhà.
-rong | BO.an.ct@-.9^mau#fff1dc ME.an.ct@-.3^mau#fff1dc BI.an.ct@.3^mau#fff1dc MI.an.ct@.9^mau#fff1dc | Cả nhà ăn no nê.
-rong! | BO.dung.nn@-.9^to1.15^mau#fff1dc ME.dung.nn@-.3^to1.15^mau#fff1dc BI.dung.nn@.3^to1.15^mau#fff1dc MI.dung.nn@.9^to1.15^mau#fff1dc | Rồi nhìn nhau. *Bốn cái bánh bao*! !!BỐN CÁI BÁNH!
+rong | BO.an.ct@-.9^mon=bao ME.an.ct@-.3^mon=bao BI.an.ct@.3^mon=bao MI.an.ct@.9^mon=bao | Cả nhà ăn no nê.
+rong! | BO.dung.nn@-.9^to1.15^mon=bao ME.dung.nn@-.3^to1.15^mon=bao BI.dung.nn@.3^to1.15^mon=bao MI.dung.nn@.9^to1.15^mon=bao | Rồi nhìn nhau. *Bốn cái bánh bao*! !!BỐN CÁI BÁNH!
 # khung
 SN trung | ON.gocua.sm@-.35 =Cửa_gỗ@.5,-.2 | Đúng lúc đó, ông gõ cửa.
 trung | ON.dung.nn@0 | Ông nhìn bố. Ông nhìn mẹ. Ông nhìn Bi. *Ai cũng trắng, ai cũng tròn*.
-trung | ON.noi.nt@-.4 BO.dung.ng@.45^mau#fff1dc | Ông lắp bắp: Xin lỗi... tôi *nhầm nhà*.
+trung | ON.noi.nt@-.4 BO.dung.ng@.45^mon=bao | Ông lắp bắp: Xin lỗi... tôi *nhầm nhà*.
 can | ON.dung.ng | Nhà này... *toàn bánh bao* thôi ạ.
-rong | ON.di.buon@.4^cam=Gậy_tre^di.8 BI.dung.nn@-.6^mau#fff1dc | Rồi ông quay lưng, đi thẳng.
-trung | BI.noi.gao@0^song^mau#fff1dc | Bi chạy theo: *Ông nội ơi! Cháu là Bi mà!*
-trung | ON.nhin.buon@-.4 BI.dung.kh@.45^mau#fff1dc | Ông nhìn Bi thật lâu, rồi lắc đầu: Cháu tôi... *có má lúm đồng tiền cơ*.
-can | BI.dung.nn@0^mau#fff1dc | Bi sờ lên má. Má phồng căng. *Chẳng lúm chỗ nào*.
+rong | ON.di.buon@.4^cam=Gậy_tre^di.8 BI.dung.nn@-.6^mon=bao | Rồi ông quay lưng, đi thẳng.
+trung | BI.noi.gao@0^song^mon=bao | Bi chạy theo: *Ông nội ơi! Cháu là Bi mà!*
+trung | ON.nhin.buon@-.4 BI.dung.kh@.45^mon=bao | Ông nhìn Bi thật lâu, rồi lắc đầu: Cháu tôi... *có má lúm đồng tiền cơ*.
+can | BI.dung.nn@0^mon=bao | Bi sờ lên má. Má phồng căng. *Chẳng lúm chỗ nào*.
 PC~chieu trung | ON.ngoi.buon@0^cam=Gậy_tre =Ghế_đá@0,-.1 | Ông ngồi ngoài bến xe, ôm tấm hình, chờ chuyến xe *về quê*.
 trung | ON.dung.kh@0 | Ông lẩm bẩm: Già rồi... *quên cả mặt cháu*.
-trung | MI.dung.kh@0^mau#fff1dc | Mít chạy tới. Ông xoa đầu Mít: Cháu *bánh nhỏ* này, ngoan quá.
-BE trung | ME.khoc.kh@-.4^mau#fff1dc BO.dung.so@.45^mau#fff1dc | Mẹ cuống lên: Phải đợi tới *ngày mai* mặt mới hết! Mà năm phút nữa, xe chạy!
+trung | ON.dung.sm@-.4 MI.dung.kh@.45^mon=bao | Mít chạy tới. Ông xoa đầu Mít: Cháu *bánh nhỏ* này, ngoan quá.
+BE trung | ME.khoc.kh@-.4^mon=bao BO.dung.so@.45^mon=bao | Mẹ cuống lên: Phải đợi tới *ngày mai* mặt mới hết! Mà năm phút nữa, xe chạy!
 # lang
-trung | BI.dung.buon@0^mau#fff1dc | Bi nhìn mình trong gương.
-can | BI.dung.kh@0^mau#fff1dc | Ngày nào cũng ăn một món, lâu quá... Bi cũng *quên mặt mình* rồi.
+trung | BI.dung.buon@0^mon=bao | Bi nhìn mình trong gương.
+can | BI.dung.kh@0^mon=bao | Ngày nào cũng ăn một món, lâu quá... Bi cũng *quên mặt mình* rồi.
 # nghi
-trung | BI.dung.nn@-.35^mau#fff1dc =Ảnh_gia_đình@.45,.0*1.6 | Trên tường có tấm hình cũ. Ông với Bi, ngồi ăn chung *một mâm cơm*.
-can | BI.dung.tinh^than | Khoan! Ăn gì giống nấy. Vậy muốn giống *ông*...
-trung | BI.dung.th^sang | Thì phải ăn món *ông hay ăn*! Mẹ ơi, ông thích ăn gì?
+trung | BI.dung.nn@-.35^mon=bao =Ảnh_gia_đình@.45,.0*1.6 | Trên tường có tấm hình cũ. Ông với Bi, ngồi ăn chung *một mâm cơm*.
+can | BI.dung.tinh^than^mon=bao | Khoan! Ăn gì giống nấy. Vậy muốn giống *ông*...
+trung | BI.dung.th@0^mon=bao | Thì phải ăn món *ông hay ăn*! Mẹ ơi, ông thích ăn gì?
 # giai
-BE trung | ME.noi.nn@-.4 BI.dung.so@.45 =Đĩa_rau@0,.4*1.6 | Mẹ nói: Rau luộc chấm tương... *cá kho*... canh cua!
-can | BI.dung.xiu@0^run | Trời ơi. Toàn món Bi *ghét nhất trên đời*.
-trung | BO.day.so@-.4^mau#fff1dc =Đồng_hồ_treo_tường@.45,-.2/.5*1.4 | Bố chỉ đồng hồ: *Ba phút nữa*, con ơi!
-trung | BI.dung.tinh@-.3 =Mâm_cơm@.4,.2*1.3 | Bi nhắm mắt, bịt mũi, *cầm đũa lên*.
-trung! | BI.an.da@0^run | Một miếng rau. Một miếng cá. Một thìa canh!
-can | BI.an.nn | Bi mở mắt ra. Ơ... cũng *đâu có tệ*?
-trung! *lapl | BI.dung.nn@0^sang | Bụp! Má Bi xẹp xuống. Da nâu lại. Và trên má... *hiện ra một cái lúm*! !!CÁI LÚM!
+BE trung | ME.noi.nn@-.4 BI.dung.so@.45^mon=bao =Đĩa_rau@0,.4*1.6 | Mẹ nói: Rau luộc chấm tương... *cá kho*... canh cua!
+can | BI.dung.xiu@0^run^mon=bao | Trời ơi. Toàn món Bi *ghét nhất trên đời*.
+trung | BO.day.so@-.4^mon=bao =Đồng_hồ_treo_tường@.45,-.2/.5*1.4 | Bố chỉ đồng hồ: *Ba phút nữa*, con ơi!
+trung | BI.dung.tinh@-.3^mon=bao =Mâm_cơm@.4,.2*1.3 | Bi nhắm mắt, bịt mũi, *cầm đũa lên*.
+trung! | BI.an.da@0^run^mon=bao | Một miếng rau. Một miếng cá. Một thìa canh!
+can | BI.an.nn^mon=bao | Bi mở mắt ra. Ơ... cũng *đâu có tệ*?
+trung! *lapl | BI.dung.nn@0 | Bụp! Má Bi xẹp xuống. Da nâu lại. Và trên má... *hiện ra một cái lúm*! !!CÁI LÚM!
 PC~chieu rong! | BI.chay.gao@-.8^di1.2 =Xe_buýt@.8,-.6 | Bi phóng ra bến xe. Cửa xe *đang đóng lại*!
 trung! | BI.noi.gao@0^song | *ÔNG ƠI! CHÁU ĂN RAU RỒI!* !!ĂN RAU RỒI!
 trung | ON.nhin.nn@0 | Ông quay lại. Ông nhìn cái má lúm. Ông nhìn tấm hình.
 can | ON.dung.kh | Tay ông run run: *Bi... đúng là Bi của ông rồi*!
 trung *lapl | ON.om.kh@-.2 BI.om.kh@.25 | Hai ông cháu ôm nhau. Hai cái má lúm, *y như nhau*.
-trung | BO.dung.ng@-.45^mau#fff1dc ON.dung.nt@.45 | Còn bố đứng bên cạnh, vẫn tròn vo. Ông hỏi nhỏ: *Cái bánh này* là ai thế cháu?
+trung | BO.dung.ng@-.45^mon=bao ON.dung.nt@.45 | Còn bố đứng bên cạnh, vẫn tròn vo. Ông hỏi nhỏ: *Cái bánh này* là ai thế cháu?
 BE~toi rong | ON.an.ct@-.9 BI.an.ct@-.3 MI.an.ct@.3 ME.dung.sm@.9 =Mâm_cơm@-.2,.5 | Tối đó, Bi ăn *ba bát cơm* với rau. Mẹ mừng tới rơi cả đũa.
 # ket
 SN trung | BI.dung.ct@-.35^cam=Đĩa_rau =Luống_rau@.5,-.3 | Từ đó, mỗi ngày Bi ăn một món khác.
-trung | HX.dung.cm@0^mau#7ed957 | Ông hàng xóm cũng đổi sang ăn rau. Trông *dễ gần* hẳn.
-rong | BI.dung.ct@-.9^mau#ffb14a BI.dung.ct@-.3^mau#7ed957 BI.dung.ct@.3^mau#ff7a6a BI.dung.ct@.9 | Thứ hai mặt cam. Thứ ba mặt xanh. Thứ tư *đỏ như cà chua*. Vui phết!
+trung | HX.dung.cm@0^mon=rau | Ông hàng xóm cũng đổi sang ăn rau. Trông *dễ gần* hẳn.
+rong | BI.dung.ct@-.9^mon=cam BI.dung.ct@-.3^mon=rau BI.dung.ct@.3^mon=cachua BI.dung.ct@.9 | Thứ hai mặt cam. Thứ ba mặt xanh. Thứ tư *đỏ như cà chua*. Vui phết!
 BE trung | BO.noi.cg@0 | Bố thấy hay quá, cũng muốn thử món lạ.
 can | BO.an.sm | Bố lén ăn một mình, *hết sạch cả đĩa*, không chừa ai.
 trung | ME.noi.nt@-.45 MI.dung.nt@.45 | Mẹ hỏi: Ai ăn hết *đĩa sầu riêng* của em?
 trung | MI.dung.cg@0 | Mít chỉ tay ra sau lưng mẹ.
-can! | BO.dung.xiu@0^mau#8fae3c^no^run | Bố đứng đó, xanh lè, *mọc đầy gai*. !!SẦU RIÊNG! +.5s
+rong! | BO.dung.xiu@0^mon=saurieng^run | Bố đứng đó, xanh lè, *mọc đầy gai*. !!SẦU RIÊNG! +.5s
