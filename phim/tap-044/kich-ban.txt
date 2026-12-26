@@ -44,7 +44,7 @@ trung *gio | BA.di.cm@-.3^cam=Vali^cai=90^di.5 | Bà nhìn ngón cái, rồi c�
 PN~dem trung | ME.dung.so@-.35 =Giường@.4,-.4 | Ba giờ sáng, mẹ mở cửa phòng. *Giường trống không*. !!MẸ ƠI!
 PC~dem rong *gio *mua | BO.chay.so@-.9^cam=Đèn_pin^di.8 ME.chay.so@-.1^di.8 XO.chay.so@.7^cam=Đèn_pin^di.5 | Cả nhà lao ra đường. Trời bắt đầu mưa.
 trung *mua | XO.noi.so@0 | Bác xe ôm chạy khắp ngả. *Bốn con đường*, đường nào cũng tối.
-trung *mua | HX.di.gi@0^cam=Ô_che_mưa^codoi2^di.4 | Ông hàng xóm cũng xách ô chạy ra: *Bà ấy hay cho tôi rau*, tìm nhanh lên!
+trung *mua | HX.di.gi@-.3^doi=Ô_che_mưa^codoi2^di.3 | Ông hàng xóm cũng xách ô chạy ra: *Bà ấy hay cho tôi rau*, tìm nhanh lên!
 trung *mua | ME.khoc.kh@0 | Mẹ khóc: Mẹ tôi mắt mờ, chân yếu, *đi được bao xa* đâu!
 rong *mua | BO.noi.gao@-.5^song ME.noi.gao@.4^song | Gọi mãi, chỉ có tiếng mưa trả lời.
 DL:dem~dem trung *mua | BA.ngoi.xiu@0^cam=Vali =Cây_cổ_thụ@.5,-.7*.7 | Bà ngồi thụp dưới gốc cây, ôm va li, *không nhớ mình đang đi đâu* nữa.
@@ -70,8 +70,8 @@ trung | BA.noi.kh@0 | Bà nhìn ngón tay ấy thật lâu. À... *cháu nhà b�
 rong *lapl | ME.om.kh@-.6 BA.om.kh@-.05 BI.om.kh@.4,.1 BO.om.kh@.9 | Mẹ ôm bà: Con xin lỗi. Con cứ tưởng có nước nóng, là *mẹ vui rồi*.
 # ket
 NB~sang rong | BA.vay.sm@0 =Chum_nước@.7,-.3 %Gà_trống_và_gà_mái@-.7,.1*1.2 | Từ đó, cứ thứ sáu là cả nhà đưa bà về quê. *Con gà mừng rối rít*.
-trung | BA.dung.sm@-.35 =Cây_cảnh@.45,-.2 | Cây bưởi nở trắng vườn.
-rong | BO.ngoi.ct@-.9 BA.ngoi.sm@-.3 BI.ngoi.ct@.3 ME.ngoi.sm@.9 =Mâm_cơm@0,.5 | Một chiều, cả nhà ngồi ăn cơm. Bà gỡ cái khăn quấn tay ra.
+SN:hoa trung *hoa | BA.dung.sm@-.35 =Cây_khế@.8,-.9 | Cây bưởi nở trắng vườn.
+NB rong | BO.ngoi.ct@-.9 BA.ngoi.sm@-.3 BI.ngoi.ct@.3 ME.ngoi.sm@.9 =Mâm_cơm@0,.5 | Một chiều, cả nhà ngồi ăn cơm. Bà gỡ cái khăn quấn tay ra.
 trung! *lapl | BA.ngoi.kh@-.35^bet^cai=100 =Mâm_cơm@.55,.3 | Ngón cái của bà không chỉ ra cửa nữa. Nó chỉ vào *giữa mâm cơm*.
 trung | BI.noi.ct@-.6 HX.dung.ng@.5^cai=90~-90 | Ông hàng xóm cũng được mời. Ngón cái ông run run, lần đầu tiên... *quay ra ngoài*.
 trung | ME.noi.sm@-.45 BO.dung.ct@.45 | Mẹ cười: Còn anh, ngón cái của anh chỉ vào ai đấy?
