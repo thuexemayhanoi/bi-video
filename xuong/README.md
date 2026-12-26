@@ -59,4 +59,27 @@ Luật lạ → vài ví dụ buồn cười → chỗ dở của Bi → rắc r
 - Đồ đi liền với động tác được tự thêm: `xemay` có xe máy, `dapxe` có xe đạp, `quet` có chổi (trừ khi đã `^cam=` món khác), `trong` có trống, `be` có em bé.
 - `ngoi`: trong nhà tự có ghế, ngoài trời tự ngồi bệt; đặt cạnh ghế, sofa, giường, võng, thuyền… thì ngồi lên món đó. Ép bằng `^ghe` hoặc `^bet`.
 - Thuyền, thúng chai, phao, cảnh bơi: sân khấu tự dời ra mặt nước.
-- `may-nhanh.js`: trong một cảnh máy quay đứng yên, nên nền và bóng của nền chỉ vẽ một lần; mỗi khung chỉ tô lại vùng có vật động. Ảnh khớp từng điểm ảnh với cách vẽ đủ.
+- `may-nhanh.js`: trong một cảnh máy quay đứng yên, nên nền và bóng của nền chỉ vẽ một lần (bốn lượt lệch nhẹ cho mịn nét), mỗi khung chỉ tô lại vùng có vật động. Bản nhanh và bản vẽ đủ lệch nhau tối đa 1/255.
+- `bia_canh`: đếm từ 1 (cảnh đầu tiên là 1).
+
+### Biến đổi trên người
+
+| Viết | Ra hình |
+|---|---|
+| `^tocK`, `^tocbayK`, `^moc` | tóc dài chấm đất, tóc bay ngược, tóc mọc dần |
+| `^mayK`, `^khongmay`, `^kinh` | lông mày dựng khối, mất lông mày, đeo kính cận |
+| `^coK`, `^rangK`, `^amK`, `^lanh` | bắp tay cuồn cuộn, răng phát sáng, bàn tay nóng, bàn tay đóng băng |
+| `^khet`, `^bitmui`, `^hoabong`, `^hoK` | cháy khét, quàng khăn bịt mũi, hóa thành cái bóng, đứng trong hố sàn vỡ |
+| `^mon=bao` | đầu hóa món ăn: `bao bun ot chanh rau kem cam cachua xucxich saurieng` |
+| `^banh` | bàn chân hóa bánh xe, lướt đi thay cho bước |
+| `^cai=90` | giơ ngón cái: 0 lên, 90 phải, -90 trái, 180 xuống; `^cai=90~-90` quay dần, `^cai=xoay` quay tít, `^cai=xoay~90` quay rồi dừng, `^cai=khan` quấn khăn. Con vật cũng dùng được |
+| `^cay` | ăn cay: mặt đỏ gay, môi sưng (`^cay1.2` sưng to hơn) |
+| `^lua` | thở ra lửa về bên phải; `^lua-1` về bên trái, `^lua.3` ngọn lửa bé màu xanh |
+| `^gia`, `^tre`, `^tre.8` | hóa già (tóc bạc, kính, lưng còng), hóa em bé ngậm ti, hóa trẻ con cỡ .8 |
+| `^taydai=1.3~20` | cánh tay dài thêm 1.3, hướng 20 độ (0 phải, 90 lên, 180 trái); thêm `~1` vươn rồi rụt, `~2` với hụt, `~3` dài sẵn. Dài từ 3 trở lên thì khung hình không ôm theo |
+| `^cala`, `^chumbong`, `^chumbong1` | cầm chiếc lá, ngồi giỏ mây dưới chùm bóng bay, chỉ cầm chùm bóng |
+| `^son#mã` | đổi hẳn màu; `^mau#mã` đổi màu dần |
+
+### Hiệu ứng cả cảnh (ghi sau cỡ cảnh)
+
+`*ngap` nước ngập sàn, `*vuc` vực sâu, `*khuya` tối, `*tat` tắt đèn, `*bung` tối rồi bừng sáng, `*chop` đèn chớp, `*hetbong` cất quả bóng trên sân, `*rap` biển rạp chiếu phim (hội trường), `*nuoc` dời sân khấu ra mặt nước (bến sông, bãi biển, ao). `NX:hoa~dem` có trời đêm ngoài vườn.

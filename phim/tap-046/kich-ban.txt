@@ -10,45 +10,45 @@ bia_canh: 3
 # mo
 QB rong+ | N3.an.da@-.4 =Chùm_ớt@.45,.2*2 | Ăn cay quá, bạn hay nói: *Cháy cả họng*!
 trung | N3.dung.da@0^khoi | Ở phố của Bi, câu đó không phải nói quá.
-trung! | N3.dung.gao@0^lua | Vì ăn ớt vào, là thở ra... *lửa thật*! !!PHỪNG!
+rong! | N3.dung.gao@0^lua1.15 | Vì ăn ớt vào, là thở ra... *lửa thật*! !!PHỪNG!
 # vd
-QB trung | ME.dung.th@-.35^lua =Nồi_nước_dùng@.45,-.1 | Mẹ nấu bún, khỏi cần bếp ga. Sáng ăn *ba quả ớt*, thổi một hơi, nồi nước sôi sùng sục.
+QB trung | ME.dung.th@-.6^lua.9 =Nồi_nước_dùng@.6,-.1 | Mẹ nấu bún, khỏi cần bếp ga. Sáng ăn *ba quả ớt*, thổi một hơi, nồi nước sôi sùng sục.
 trung | N5.an.ct@-.45 N8.dung.xiu@.45^khoi | Quán có luật: Ai ăn cay, xin ngồi *quay mặt vào tường*.
-XM trung | BO.dung.ct@-.35^lua =Khung_ảnh@.45,.1*1.5 | Bố ăn ớt, để *hàn cái khung xe*.
-CH:dem trung | N7.dung.th@-.3^lua =Mẹt_bún_đậu@.5,.2*1.4 | Chợ đêm khỏi cần than. Mấy cô nướng mực, ăn ớt, *thổi phù phù*.
+XM trung | BO.dung.ct@-.7^lua =Xe_đạp_cũ@.7,-.1 | Bố ăn ớt, để *hàn cái khung xe*.
+CH:dem trung | N7.dung.th@-.6^lua.9 =Mẹt_bún_đậu@.6,.1/.45*1.3 | Chợ đêm khỏi cần than. Mấy cô nướng mực, ăn ớt, *thổi phù phù*.
 PC trung | HX.dung.gi@0^khoi | Ông hàng xóm khó tính nóng tính sẵn. Ông chưa ăn ớt, đã *bốc khói*.
-PC~dem rong *lapl | LS.dung.th@-.8^lua DT.dung.th@0^lua N10.dung.th@.8^lua | Tết đến, phố khỏi bắn pháo hoa. Mấy anh thanh niên đứng xếp hàng, *ăn ớt hiểm*.
-trung | N3.quy.sm@-.4^tim N4.dung.nn@.45^khoi | Chỉ khổ anh kia, ăn bún xong, đi tỏ tình.
-can! | N4.dung.xiu@0^mau#4a4040 | Anh vừa nói: Anh yêu em... Cô ấy *mất luôn hai hàng lông mi*. !!PHÙ!
+PC~dem rong *lapl | LS.dung.th@-1^lua.9 DT.dung.th@-.1^lua.9 N10.dung.th@.8^lua.9 | Tết đến, phố khỏi bắn pháo hoa. Mấy anh thanh niên đứng xếp hàng, *ăn ớt hiểm*.
+trung | N3.quy.sm@-.4^tim N4.dung.nn@.45 | Chỉ khổ anh kia, ăn bún xong, đi tỏ tình.
+trung! | N4.dung.xiu@0^khet^khongmay | Anh vừa nói: Anh yêu em... Cô ấy *mất luôn hai hàng lông mi*. !!PHÙ!
 LH trung | TN.dung.gi@0^khoi | Thầy Nghiêm mà ăn sáng bằng bún ớt, là hôm đó cả lớp *ngoan lạ thường*.
 trung | BV.dung.so@0^cam=Bình_chữa_cháy | Bác bảo vệ, đi đâu cũng đeo theo *bình chữa cháy*.
 # bi
 SN can | BI.dung.ng | Còn Bi, Bi *không ăn được cay*.
 trung | BI.dung.xiu@-.3^khoi =Chùm_ớt@.45,.3*1.6 | Mới ngửi thôi, đã chảy nước mắt.
 trung | BI.dung.da@0 | Có lần Bi cố ăn *nửa hạt ớt*. Bi thổi: Phù...
-can | BI.dung.ng^sang | Ra một ngọn lửa, bé bằng *đầu que diêm*. Rồi tắt.
+can | BI.dung.ng@0^lua.3 | Ra một ngọn lửa, bé bằng *đầu que diêm*. Rồi tắt.
 trung | ME.noi.cm@-.45 BI.dung.xiu@.45^cam=Bình_nước | Rồi Bi uống hết *ba bình nước*, ngồi thè lưỡi tới tối.
 trung | TI.omb.ct@-.45 BI.dung.ng@.45 | Tí cười: Lửa của cậu, con đom đóm nó còn *chê yếu*!
-trung | TEH.dung.th@-.4^lua BI.dung.buon@.5 | Tèo thổi một phát, *nướng chín bắp ngô*. Còn Bi chỉ thổi được... nến sinh nhật.
+trung | BI.dung.buon@-.8 TEH.dung.th@0^lua | Tèo thổi một phát, *nướng chín bắp ngô*. Còn Bi chỉ thổi được... nến sinh nhật.
 trung | BI.dung.buon@0 | Mà nến, thì người ta thổi cho *tắt*, chứ ai thổi cho cháy.
 can | BI.dung.buon | Nên nhà Bi ai cũng có phần nhóm bếp, *trừ Bi*.
 # rac
 NB rong | BA.vay.cm@-.5 BI.chay.ct@.6^di-.4 | Mùa mưa năm đó, cả nhà về quê thăm bà ngoại.
-NB~mua rong *mua *ngap | BA.dung.cm@0 | Mưa ba ngày liền. Nước *ngập cả sân*, tràn vào tới bếp.
-BE:cui trung | ME.quy.buon@-.3 =Bếp_củi@.5,-.2 | Củi ướt sũng. Diêm ướt sũng. Bếp *nguội ngắt*.
-trung *mua | BO.cam.xiu@0^cam=Xô_nước | Đường ra trạm xá thì nước chảy xiết, *không ai đi được*.
+NB~mua rong *mua *ngap | BA.dung.so@0 | Mưa ba ngày liền. Nước *ngập cả sân*, tràn vào tới bếp.
+BE:cui trung | ME.quy.buon@-.3 =Bếp_củi@.5,-.2^son#4a5866 | Củi ướt sũng. Diêm ướt sũng. Bếp *nguội ngắt*.
+DL~mua trung *mua *ngap | BO.cam.so@0^cam=Xô_nước | Đường ra trạm xá thì nước chảy xiết, *không ai đi được*.
 PN~dem trung | BA.ngu.xiu@0^run =Chăn_bông@0,-.2*1.1 | Đêm thứ ba, bà bị cảm lạnh, *run cầm cập*.
 trung | ME.noi.so@-.35 BA.dung.xiu@.4^run | Mẹ sờ tay bà: Phải có *bát cháo nóng*, không thì nguy lắm!
 trung | ME.dung.th@0 =Chùm_ớt@.5,.3*1.8 | May sao, trong bếp còn *chùm ớt*.
 # khung
-BE:cui rong | BO.dung.th@-.6 =Nồi_đất_biết_nói@.4,-.1*1.4 ME.dung.so@1.1 | Bố xắn tay áo: Để đó cho anh!
+BE:cui rong | BO.dung.th@-.6 =Nồi_đất_biết_nói@.25,-.1*1.4 ME.dung.so@1.1 | Bố xắn tay áo: Để đó cho anh!
 trung | ME.cam.cm@-.3 =Bao_muối@.5,.1*1.2 | Mẹ vo gạo. Gạo nhà bà, chỉ đủ nấu *ba nồi cháo*.
-trung! | BO.dung.gao@-.4^lua =Nồi_đất_biết_nói@.5,.0*1.4 | Bố nhai năm quả. *PHỪNG!* !!PHỪNG!
-trung | =Nồi_đất_biết_nói@0*1.8^khoi | Nồi cháo... *cháy đen thui*.
-trung! | ME.dung.gao@-.4^lua =Nồi_đất_biết_nói@.5,.0*1.4^khoi | Mẹ nấu nồi khác. Mẹ cố thổi nhỏ. *Phừng!* Lại khét.
+trung! | BO.dung.gao@-.7^lua1.1 =Nồi_đất_biết_nói@.6,.0*1.5 | Bố nhai năm quả. *PHỪNG!* !!PHỪNG!
+trung | =Nồi_đất_biết_nói@0*1.8^son#2c2624^khoi | Nồi cháo... *cháy đen thui*.
+trung! | ME.dung.gao@-.7^lua1.1 =Nồi_đất_biết_nói@.6,.0*1.5^khoi | Mẹ nấu nồi khác. Mẹ cố thổi nhỏ. *Phừng!* Lại khét.
 can | BO.dung.ng | Bố gãi đầu: Hay là... *nấu cơm cháy* cho mẹ ăn?
 trung | BO.noi.so@-.45 ME.dung.xiu@.45 | Lửa của nhà mình mạnh quá. Cháo thì phải *liu riu*, suốt một tiếng đồng hồ.
-rong *mua | HX.dung.gi@-.6^lua N8.dung.so@.4^lua ME.dung.kh@1.1 | Hàng xóm lội nước sang giúp. Người thổi cháy nắp nồi, người *thổi thủng nồi*.
+rong *mua | HX.dung.gi@-1.1^lua =Nồi_đất_biết_nói@0,.0*1.4^khoi N8.dung.so@1.1^lua-1 | Hàng xóm lội nước sang giúp. Người thổi cháy nắp nồi, người *thổi thủng nồi*.
 trung | ME.dung.kh@-.3 =Bao_muối@.5,.1*1.2 | Gạo chỉ còn *đúng một nắm* cuối cùng.
 trung | ME.dung.xiu@0 | Mẹ ngồi thụp xuống, không dám thổi nữa. Thổi hỏng, là *hết*.
 PN~dem trung | BA.dung.xiu@0 =Quạt_nan@.6,.2*1.4 | Trong buồng, bà thiếp đi. Tay bà *lạnh dần*.
@@ -63,26 +63,26 @@ can | BI.dung.tinh^than | Khoan! Nồi cháo này, *cần đúng ngọn lửa đ
 trung | BI.dung.so@-.3 =Chùm_ớt@.4,.3*2 | Bi cầm quả ớt lên. Tay run run. Nước mắt đã chảy sẵn.
 trung | MI.noi.so@-.45 BI.dung.so@.45^cam=Chùm_ớt | Mít tròn mắt: Anh... anh *khóc vì hạt tiêu* cơ mà!
 trung! | BI.an.da@0^run | Bi *cắn một miếng*!
-can! | BI.dung.xiu@0^mau#ff7a5c | *AAAA! CAYYYY!* !!CAYYYY!
-trung | BI.quy.da@-.35 =Nồi_đất_biết_nói@.4,.0*1.4^sang | Bi nằm rạp xuống, ghé miệng vào dưới nồi: *Phù... phù... phù...*
-can | BI.dung.da^sang | Một ngọn lửa nhỏ xíu, xanh xanh, *lung lay mà không tắt*.
+can! | BI.dung.gao@0^cay^khoi | *AAAA! CAYYYY!* !!CAYYYY!
+trung | BI.quy.da@-.55^lua.35^cay.8 =Nồi_đất_biết_nói@.45,.0*1.5 | Bi nằm rạp xuống, ghé miệng vào dưới nồi: *Phù... phù... phù...*
+trung | BI.dung.da@0^lua.35^cay.8 | Một ngọn lửa nhỏ xíu, xanh xanh, *lung lay mà không tắt*.
 trung | HX.dung.nn@-.45 N8.dung.nn@.45 | Cả xóm nín thở, không ai dám *ho một tiếng*.
 trung | ME.dung.nn@-.4 BO.dung.nn@.45 | Nồi cháo sủi tăm. *Lụp bụp... lụp bụp...*
-trung | BI.dung.xiu@-.3^mau#ff9a80 =Đồng_hồ_treo_tường@.5,-.2/.5*1.4 | Mười phút. Môi Bi sưng vù. Hai mươi phút. *Lưỡi Bi tê cứng*.
-trung | ME.noi.kh@-.4 BI.dung.da@.4^mau#ff9a80 | Mẹ nói: Thôi con, nghỉ đi con! Bi lắc đầu: *Cho con... quả nữa*.
+trung | BI.dung.xiu@-.3^cay =Đồng_hồ_treo_tường@.5,-.2/.5*1.4 | Mười phút. Môi Bi sưng vù. Hai mươi phút. *Lưỡi Bi tê cứng*.
+trung | ME.noi.kh@-.4 BI.dung.da@.4^cay1.1 | Mẹ nói: Thôi con, nghỉ đi con! Bi lắc đầu: *Cho con... quả nữa*.
 trung | BO.cam.kh@-.4^cam=Bình_nước MI.quet.kh@.45^cam=Quạt_nan | Bố cầm sẵn bình nước. Mít quạt cho cái lưỡi của anh.
-trung *lapl | =Nồi_đất_biết_nói@0*1.8^sang^khoi | Đúng một tiếng. Mùi cháo thơm lừng, *bay khắp nhà*! !!THƠM QUÁ!
-PN~dem trung | ME.cui.cm@-.4^cam=Tô_bún BA.dung.nn@.4 | Bà húp một thìa. Hai thìa. Má bà *hồng lên*.
-trung | BA.noi.sm@-.35 BI.dung.xiu@.4^mau#ff9a80 | Bà nhìn cái môi sưng của Bi, xoa má Bi: Cháo này, *ngon nhất đời bà*.
+trung *lapl | =Nồi_đất_biết_nói@0*1.8^khoi | Đúng một tiếng. Mùi cháo thơm lừng, *bay khắp nhà*! !!THƠM QUÁ!
+PN~dem trung | ME.cam.cm@-.4^cam=Tô_bún BA.dung.nn@.4 | Bà húp một thìa. Hai thìa. Má bà *hồng lên*.
+trung | BA.noi.sm@-.35 BI.dung.xiu@.4^cay1.2 | Bà nhìn cái môi sưng của Bi, xoa má Bi: Cháo này, *ngon nhất đời bà*.
 can | BA.dung.kh | Bà cười móm mém, mà mắt *ươn ướt*.
-can | BI.dung.ct@0^mau#ff9a80 | Bi muốn nói gì đó, mà lưỡi sưng quá, chỉ nói được: *Phù*.
+can | BI.dung.cm@0^cay1.25 | Bi muốn nói gì đó, mà lưỡi sưng quá, chỉ nói được: *Phù*.
 # ket
-QB rong | ME.dung.ct@-.7 BI.dung.th@.2 =Nồi_nước_dùng@.9,-.3 | Từ đó, ở quán bún có thêm món mới: *Cháo lửa Bi*.
+QB rong | ME.dung.ct@-.7 BI.dung.th@.1 =Tấm_bảng_viết_tay@1.0,-.3*.9^chu=CHÁO_LỬA~BI | Từ đó, ở quán bún có thêm món mới: *Cháo lửa Bi*.
 trung | HX.an.sm@0^cam=Tô_bún | Ông hàng xóm ăn xong, tự nhiên *hết bốc khói*.
 trung | BI.dung.xiu@-.3^khoi N3.an.sm@.45^cam=Tô_bún | Đắt khách lắm. Mà mỗi ngày chỉ bán *một nồi*. Hết ớt là hết sức.
 SN trung | TI.noi.sm@-.45 BI.dung.ng@.45 | Tí xin lỗi: Lửa nhỏ, mà *ấm* thật.
 PK rong | BO.dung.ct@-.8 MI.dung.ct@0 ME.cam.ct@.8^cam=Bánh_sinh_nhật | Rồi tới sinh nhật Bi. Bánh kem mười ngọn nến.
-trung | BI.dung.ct@-.3 =Bánh_sinh_nhật@.4,.2*1.5^sang | Cả nhà hát xong, bảo: *Thổi đi con!*
+trung | BI.dung.ct@-.3 =Bánh_sinh_nhật@.4,.2*1.5 | Cả nhà hát xong, bảo: *Thổi đi con!*
 trung | BI.dung.nt@0 | Bi hít một hơi thật sâu. Mà quên mất... trưa nay *vừa ăn bún ớt*.
-thap! | BI.dung.gao@0^lua | *PHÙÙÙ!* !!PHỪNG!!!
-can! | BO.dung.xiu@-.5^mau#3a3232 MI.dung.xiu@.5^mau#3a3232 | Từ đó, nhà Bi có món mới nữa: *Bánh kem nướng*. +.5s
+thap! | BI.dung.gao@-.5^lua1.3 =Bánh_sinh_nhật@.8,.0*1.4 | *PHÙÙÙ!* !!PHỪNG!!!
+can! | BO.dung.xiu@-.5^khet^khongmay MI.dung.xiu@.5^khet^khongmay | Từ đó, nhà Bi có món mới nữa: *Bánh kem nướng*. +.5s

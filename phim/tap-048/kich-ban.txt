@@ -6,27 +6,27 @@ tukhoa: tay dài khi với, bi đến rồi, phim hoạt hình 3d, truyện gi�
 hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #HangXom #Shorts
 ghim: Tay bạn sẽ dài nhất khi với cái gì? Của tôi: cái điều khiển rơi dưới gầm ghế 🙌
 bia: VỚI CÁI CẦN/TAY DÀI RA
-bia_canh: 2
+bia_canh: 4
 # mo
-PK rong+ | BO.ngoi.da@-.4^run =Điện_thoại@.6,.2*1.8 | Cái điều khiển ở ngay kia. Với một chút nữa... *không tới*. Quen không?
+PK rong+ | BO.ngoi.da@-.7^taydai=.5~-8~2 =Điện_thoại@.95,.2*1.5 | Cái điều khiển ở ngay kia. Với một chút nữa... *không tới*. Quen không?
 trung! | ME.chi.gi@-.4 BI.dung.so@.5^run | Ở phố của Bi thì khác. Muốn cái gì *thật sự cần*...
-trung! *lapl | BI.chi.nn@0^to1.15^sang | là cánh tay *tự dài ra*! !!VÈO!
+rong! *lapl | BI.dung.nn@-.6^taydai=1.5~8 | là cánh tay *tự dài ra*! !!VÈO!
 # vd
-BE trung | ME.chi.gi@-.35^song =Chổi@.5,.0*1.4 | Mẹ đứng trong bếp, mà túm được cổ áo Bi *ở ngoài cổng*.
-SN rong! | BI.lui.gao@.3^di-.8 ME.chi.gi@-1 | Vì mẹ thật sự cần... *người rửa bát*. !!VÈO!
-VP trung | N1.chi.sm@-.35 =Bao_lì_xì@.45,.2*2 | Cuối tháng, nhân viên ngồi tại chỗ, tay thò sang *phòng kế toán*.
-PC trung | TA.nhin.nt@-.4 N6.chay.gao@.5^di.4 | Trễ xe buýt, người ta bám được vào cửa xe, từ cách đó *hai con phố*.
-LH trung | H2.chi.sm@-.35 =Bài_kiểm_tra@.45,.2*2 | Trong giờ thi, học trò cần điểm quá, tay cứ *dài sang bàn bên cạnh*. Thầy phải lấy thước đo.
-QB trung | N3.chi.ct@-.35 =Tô_bún@.45,.2*1.8 | Khách trong quán bún, tay người này gắp nhầm *chả của người kia*.
-PK trung | BO.ngoi.da@-.35^run =Điện_thoại@.5,.2*1.8 | Còn bố với cái điều khiển, thì tay *không dài một phân*.
+BE trung | ME.dung.gi@-.95^taydai=1.35~-12 BI.lui.so@.9 | Mẹ đứng trong bếp, mà túm được cổ áo Bi *ở ngoài cổng*.
+SN rong! | ME.dung.gi@-1.2^taydai=1.25~-12~1 BI.lui.gao@.95^di-.55 | Vì mẹ thật sự cần... *người rửa bát*. !!VÈO!
+VP trung | N1.dung.sm@-.75^taydai=.95~-5 =Bao_lì_xì@.75,.1/.35*1.6 | Cuối tháng, nhân viên ngồi tại chỗ, tay thò sang *phòng kế toán*.
+PC trung | =Xe_buýt@1.9,-1.9*.9 N6.dung.gao@-1.1,.5^taydai=1.7~4 | Trễ xe buýt, người ta bám được vào cửa xe, từ cách đó *hai con phố*.
+LH trung | H2.dung.cg@-.75^taydai=1.0~0 =Bài_kiểm_tra@.75,.1/.2*1.7 | Trong giờ thi, học trò cần điểm quá, tay cứ *dài sang bàn bên cạnh*. Thầy phải lấy thước đo.
+QB trung | N3.dung.ct@-.8,.35^taydai=.85~2 N5.dung.gi@.75^cam=Tô_bún | Khách trong quán bún, tay người này gắp nhầm *chả của người kia*.
+PK trung | BO.ngoi.da@-.35^run =Điện_thoại@.6,.2*1.5 | Còn bố với cái điều khiển, thì tay *không dài một phân*.
 trung | ME.noi.cg@-.45 BO.dung.ng@.45 | Mẹ bảo: Tại anh đâu có cần. *Anh chỉ lười*.
 # bi
 SN can | BI.dung.ng | Còn Bi, tay của Bi chỉ dài ra, khi thấy... *đồ ăn*.
-TH trung | BI.chi.sm@-.35 =Đĩa_bánh@.45,.2*1.8 | Đi ngang tiệm bánh, Bi chưa kịp nghĩ, tay đã *thò qua cửa sổ*.
+TH trung | BI.dung.sm@-.75^taydai=1.05~-14 =Đĩa_bánh@.75,.1/.35*1.5 | Đi ngang tiệm bánh, Bi chưa kịp nghĩ, tay đã *thò qua cửa sổ*.
 trung | CK.noi.gi@-.45 BI.dung.ng@.45 | Cô chủ tiệm gõ cái cộp: *Rụt tay về!*
 trung | BI.an.sm@-.35 CK.dung.gi@.45 | Bi rụt tay về. Cái bánh thì... *đã theo về rồi*.
-LH trung | TN.noi.nt@-.45 BIH.dung.ng@.45 | Thầy nhờ Bi với giùm viên phấn. Bi với mãi. *Không dài*.
-trung | TIH.cam.cg@-.4^cam=Bánh_bao BIH.dung.sm@.45^sang | Tí giấu cái bánh bao trên nóc tủ. Vèo. *Mất tiêu*.
+LH trung | TN.noi.nt@-.45 BIH.chi.da@.45 | Thầy nhờ Bi với giùm viên phấn. Bi với mãi. *Không dài*.
+trung | TIH.dung.nn@-.6 =Bánh_bao@-.62,-.05/1.45*.7 BIH.dung.sm@.75^taydai=1.05~152~1 | Tí giấu cái bánh bao trên nóc tủ. Vèo. *Mất tiêu*.
 trung | TIH.noi.gi@-.45 BIH.dung.buon@.45 | Tí bảo: Cậu chỉ *cần ăn* thôi!
 can | BIH.dung.buon | Bi xấu hổ. Bi đút hai tay vào túi.
 # rac
@@ -34,25 +34,25 @@ PC rong | HX.dung.gi@0 | Mà trong phố, có một người, tay *chưa bao gi�
 trung | HX.dung.gi@0 | Đó là *ông hàng xóm khó tính*.
 trung | HX.noi.gi@0 | Ông nói: Tôi chẳng cần cái gì. Tôi *chẳng cần ai* hết!
 trung | HX.dung.gi@-.35 N8.dung.nt@.45 | Ai chào, ông quay đi. Ai cho gì, ông trả lại.
-trung | EB.dung.ct@-.35 HX.dung.gi@.4 | Chỉ có em bé nhà bên, ngày nào cũng chạy sang, chìa cho ông *một cái lá*.
-trung | EB.nhay.ct@0^nhay | Lá vàng, lá xanh, có hôm là *cái lá bị sâu ăn* mất một nửa.
+trung | EB.vay.ct@-.45^cala HX.dung.gi@.45 | Chỉ có em bé nhà bên, ngày nào cũng chạy sang, chìa cho ông *một cái lá*.
+trung | EB.nhay.ct@0^nhay^cala | Lá vàng, lá xanh, có hôm là *cái lá bị sâu ăn* mất một nửa.
 trung | HX.noi.gi@-.35 EB.dung.ct@.45 | Ông gắt: Lấy lá làm gì, *về nhà đi*! Em bé cười khanh khách, rồi về.
-trung | BI.nhin.nt@-.4 HX.dung.ng@.45 | Bi thấy, em đi rồi, ông lại cúi xuống, *nhặt cái lá*.
+trung | BI.nhin.nt@-.4 HX.quy.ng@.45^cala | Bi thấy, em đi rồi, ông lại cúi xuống, *nhặt cái lá*.
 PK trung | HX.dung.buon@-.3 =Lọ_thủy_tinh@.45,.1*1.9 | Trong nhà ông, có một cái lọ. *Đầy lá*.
 # khung
-CV rong | N7.cam.ct@-.7 EB.nhay.ct@.2^nhay N8.dung.ct@.9 | Rồi phố mở hội ở công viên. Có xiếc, có kẹo, có *bóng bay*.
-trung | N7.cam.ct@-.35 EB.dung.sm@.45 =Bong_bóng_khổng_lồ@.05,-.2/1.0*.8 | Người bán bóng buộc cả chùm vào cái giỏ mây. Em bé thấy đẹp, *trèo vào ngồi*.
-rong! *gio | EB.dung.ct@.1,0/.8^bay1^lo.4 =Bong_bóng_khổng_lồ@.1,0/1.9*1.0^bay1^lo.4 N7.lui.nn@-.9 | Một cơn gió thổi qua. Sợi dây *tuột ra*! !!TUỘT RỒI!
-xa! *gio | EB.dung.nn@.1,0/1.6^bay1.6^lo.4 =Bong_bóng_khổng_lồ@.1,0/2.7*1.0^bay1.6^lo.4 N8.khoc.gao@-.8,.3 | Cái giỏ bay lên! *Con tôi!* Mẹ em hét lên.
-rong | N1.chi.so@-.9 N6.chi.so@-.2,-.2 N8.chi.gao@.5 | Mọi người cùng với tay lên. Tay mẹ em dài ra năm mét, mười mét. *Còn thiếu một chút*!
-trung | N8.khoc.kh@0^run | Chị run quá, tay cứ *rụt lại*.
+CV rong | N7.cam.ct@-.7^chumbong1 EB.nhay.ct@.2^nhay N8.dung.ct@.9 | Rồi phố mở hội ở công viên. Có xiếc, có kẹo, có *bóng bay*.
+trung | N7.cam.ct@-.6 EB.dung.sm@.5^chumbong | Người bán bóng buộc cả chùm vào cái giỏ mây. Em bé thấy đẹp, *trèo vào ngồi*.
+rong! *gio | EB.dung.ct@.2,0/.5^bay1^lo.4^chumbong N7.lui.nn@-.9 | Một cơn gió thổi qua. Sợi dây *tuột ra*! !!TUỘT RỒI!
+xa! *gio | EB.dung.nn@.1,0/1.5^bay1.4^lo.4^chumbong N8.khoc.gao@-.8,.3 | Cái giỏ bay lên! *Con tôi!* Mẹ em hét lên.
+rong | N1.dung.so@-1^taydai=1.0~68~2 N5.dung.so@-.2,-.2^taydai=1.1~82~2 N8.dung.gao@.6^taydai=1.7~88~2 | Mọi người cùng với tay lên. Tay mẹ em dài ra năm mét, mười mét. *Còn thiếu một chút*!
+trung | N8.dung.kh@0^run^taydai=.8~62~2 | Chị run quá, tay cứ *rụt lại*.
 trung | N3.dung.so@0^cam=Điện_thoại | Có người với một tay, tay kia còn *quay phim*. Tay họ không dài.
 can | N6.dung.kh | Có người muốn cứu lắm. Mà sợ quá, tay *cứng đờ*.
-trung *gio | EB.khoc.kh@0,0/2.0^bay1.6^lo.4 | Em bé ngó xuống. Em bắt đầu mếu.
+trung *gio | EB.dung.kh@0,0/2.0^lo.4^chumbong | Em bé ngó xuống. Em bắt đầu mếu.
 trung *gio | HX.nhin.so@0 | Bà con chạy theo cái bóng của chùm bóng bay, *trên mặt cỏ*.
 trung | BV.noi.so@0 | Bác bảo vệ kêu lên: Gió đang đẩy ra phía *mặt hồ*!
 # lang
-trung | BI.chi.kh@0^run | Bi cũng với. Với hết sức. Tay Bi dài ra... rồi *khựng lại*. Bi bé quá.
+trung | BI.dung.kh@0^run^taydai=1.1~78~2 | Bi cũng với. Với hết sức. Tay Bi dài ra... rồi *khựng lại*. Bi bé quá.
 can | BI.dung.kh | Thiếu một chút thôi. Chỉ *một chút* thôi.
 # nghi
 trung | HX.dung.so@0 | Bi quay lại. Ông hàng xóm đứng ngoài hàng rào, mặt trắng bệch, hai tay *nắm chặt*.
@@ -61,23 +61,23 @@ can | BI.dung.tinh^than | Khoan! Cái lọ lá! *Ông cần chứ!* Ông cần n
 # giai
 trung | BI.noi.gao@-.4^song HX.dung.nn@.45 | *Ông ơi! Mai không ai đem lá cho ông nữa đâu!*
 can | HX.dung.kh | Ông hàng xóm khựng lại. Môi ông *run run*.
-thap! *lapl | HX.noi.gao@0^song^to1.2^sang | *TRẢ EM BÉ LẠI ĐÂY!* !!VÈOOO!
-rong! *lapl *gio | HX.chi.gao@-.4^to1.3^sang BI.day.da@-1,.2 | Cánh tay chưa từng dài ra bảy mươi năm, *phóng lên trời* như tên lửa!
+thap! *lapl | HX.dung.gao@0^song^taydai=4~82 | *TRẢ EM BÉ LẠI ĐÂY!* !!VÈOOO!
+rong! *lapl *gio | HX.dung.gao@-.2^taydai=5~76 BI.votay.nn@-1.1,.2 | Cánh tay chưa từng dài ra bảy mươi năm, *phóng lên trời* như tên lửa!
 trung | BR.dung.nn@-.45 BC.dung.nn@.45 | Bà bán rau đánh rơi cả rổ rau: *Trời đất ơi, ông ấy!*
-xa! *gio | EB.dung.nn@.1,0/2.2^lo.3 =Bong_bóng_khổng_lồ@.1,0/3.3*1.0^lo.3 | Mười mét. Ba mươi mét. *Qua cả ngọn cây*!
-trung! *lapl | EB.dung.ct@0,0/1.2^roi1.4 | *Chộp!* Được rồi! !!CHỘP!
+xa! *gio | HX.dung.gao@-.25,-.2/-2.4^phu^taydai=3.0~90 EB.dung.nn@.1,0/2.2^lo.2^chumbong | Mười mét. Ba mươi mét. *Qua cả ngọn cây*!
+trung! *lapl | HX.dung.gao@-.3,-.2/-2.6^phu^taydai=2.7~90~3 EB.dung.ct@.1,0/1.5^nhay.12^chumbong | *Chộp!* Được rồi! !!CHỘP!
 trung | HX.be.kh@0 | Ông kéo em về, thật chậm, thật nhẹ, *ôm vào lòng*.
-can | EB.dung.ct | Em bé ngước lên, nín khóc. Em móc trong túi ra... *một cái lá*.
+trung | EB.dung.ct@0^cala | Em bé ngước lên, nín khóc. Em móc trong túi ra... *một cái lá*.
 can | HX.khoc.kh | Ông hàng xóm khó tính *òa khóc* giữa công viên.
 rong *lapl | N8.om.kh@-.4 HX.om.kh@.1 BI.dung.kh@.7 N1.votay.kh@1.2,-.3 | Cả phố chạy tới, tay ai cũng dài ra. *Ôm thành một vòng*, ba lớp.
 trung | HX.noi.ng@-.35 N8.dung.sm@.45 | Ông sụt sịt: Tôi... tôi có *cần một chút*.
 trung | N8.noi.kh@-.4 HX.dung.ng@.45 | Mẹ em nói: Từ giờ, ông qua *ăn cơm với mẹ con cháu* nhé.
 # ket
 PC rong | HX.dung.cm@0 EB.nhay.ct@-.6^nhay BI.dung.ct@.7 | Từ đó, sáng nào ông cũng mở cổng sẵn.
-trung | HX.vay.ct@0 | Tay ông giờ dài lắm. Ông ngồi trong nhà, mà *xoa đầu* được bọn trẻ ngoài ngõ.
-trung | HX.dung.th@-.35 =Lọ_thủy_tinh@.45,.1*2^sang | Cái lọ lá, ông đem ra để giữa bàn, *không giấu nữa*.
-trung | BI.chi.ct@-.35^sang TN.dung.nn@.45 | Bi cũng với được viên phấn cho thầy. Vì *thầy cần*, nên Bi cần.
-PK~toi trung | BO.ngu.nguu@-.35^zz =Tivi@.5,-.3 | Chỉ có bố, nửa đêm nằm trên ghế, tay từ từ dài ra... *trong lúc ngủ*.
-BE~toi trung | =Tủ_lạnh@-.2,-.2 =Đĩa_bánh@.5,.2*1.6^di-.4 | Dài ra bếp. Mở tủ lạnh. Lấy *miếng bánh cuối cùng*.
-trung | ME.dung.gi@0 | Đúng lúc đó, một bàn tay khác *chộp lấy tay bố*.
+trung | HX.dung.ct@-1^taydai=1.35~-14 EB.dung.sm@.85 | Tay ông giờ dài lắm. Ông ngồi trong nhà, mà *xoa đầu* được bọn trẻ ngoài ngõ.
+trung | HX.dung.th@-.35 =Lọ_thủy_tinh@.45,.1*2 | Cái lọ lá, ông đem ra để giữa bàn, *không giấu nữa*.
+trung | BI.dung.ct@-.75^taydai=.95~14 TN.dung.nn@.75 | Bi cũng với được viên phấn cho thầy. Vì *thầy cần*, nên Bi cần.
+PK~toi trung | BO.ngu.nguu@-.6^zz^taydai=1.5~-6 | Chỉ có bố, nửa đêm nằm trên ghế, tay từ từ dài ra... *trong lúc ngủ*.
+BE~toi trung | BO.dung.bt@-2.3,.1/.25^phu^taydai=2.15~-12 =Tủ_lạnh@-.45,-.7 =Đĩa_bánh@.55,.1/.45*1.4 | Dài ra bếp. Mở tủ lạnh. Lấy *miếng bánh cuối cùng*.
+trung | BO.dung.bt@-2.4,.1/.2^phu^taydai=1.75~-6~3 BI.dung.bt@2.3,.12/.35^phu^taydai=1.75~186 =Đĩa_bánh@0,-.1/.3*1.6 | Đúng lúc đó, một bàn tay khác *chộp lấy tay bố*.
 can! | BI.dung.cg^sang | À... *tay của Bi*. !!CỦA CON! +.5s

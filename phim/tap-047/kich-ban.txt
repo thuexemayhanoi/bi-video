@@ -6,26 +6,26 @@ tukhoa: tuổi đổi theo tâm trạng, bi đến rồi, phim hoạt hình 3d, 
 hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #TuoiTho #Shorts
 ghim: Theo tâm trạng hôm nay, bạn mấy tuổi? Cuối tháng tôi 97 👴😂
 bia: VUI THÌ TRẺ/LO THÌ GIÀ
-bia_canh: 4
+bia_canh: 5
 # mo
 PC rong+ | N1.dung.buon@-.5 =Hóa_đơn@.45,.2*2.2 | Người ta hay nói: Lo quá, *già đi mười tuổi*!
-trung | N1.dung.so@0^doi=Kính_lão | Ở phố của Bi, không phải nói cho vui đâu. *Già thật*.
-trung | N1.dung.ct@-.4 EB.nhay.ct@.45^nhay | Còn vui lên một cái, là... *trẻ lại*! !!BÙM!
+trung | N1.dung.so@0^gia | Ở phố của Bi, không phải nói cho vui đâu. *Già thật*.
+trung | N1.nhay.ct@0^nhay^tre | Còn vui lên một cái, là... *trẻ lại*! !!BÙM!
 # vd
-PC trung | GD.dung.xiu@0^doi=Kính_lão^cam=Gậy_tre | Cuối tháng, trả tiền nhà. Cả phố thành *viện dưỡng lão*.
-rong! *xu | EB.nhay.ct@-.8^nhay EB.nhay.ct@0^nhay EB.nhay.ct@.8^nhay | Mùng một, lĩnh lương. Cả phố thành *nhà trẻ*. !!LĨNH LƯƠNG!
-PK trung | BO.nhay.gao@-.3^nhay =Tivi@.5,-.3 | Bố xem bóng đá. Đội nhà dẫn trước: hai mươi tuổi.
-trung | BO.dung.xiu@-.3^doi=Kính_lão =Tivi@.5,-.3 | Bị gỡ hòa: sáu mươi. Phút chót thua: mẹ phải *tìm cái gậy*.
-BE trung | ME.dung.nn@-.35 =Đĩa_bánh@.45,.2*1.7 | Mẹ ăn thử bánh mới ra lò: *mười tám*. Nhìn lại cái cân: *sáu mươi lăm*.
-PC trung | N3.quy.so@-.35^doi=Kính_lão N4.dung.nt@.45 | Anh kia đi cầu hôn, hồi hộp quá, thành *ông cụ bảy mươi*.
-trung | N4.dung.sm@-.4^tim EB.nhay.ct@.45^nhay | Cô ấy gật đầu. Anh thành *em bé ba tuổi*. Cô phải bế anh về.
-PC trung | HX.dung.gi@0 | Ông hàng xóm khó tính thì quanh năm cau có. Sáu mươi mà trông như *hai trăm*.
-can | HX.dung.gi | Viện bảo tàng gọi điện hỏi thăm mấy lần.
+PC rong | N5.dung.xiu@-.8^gia GD.dung.xiu@0^gia^cam=Gậy_tre N7.dung.xiu@.8^gia | Cuối tháng, trả tiền nhà. Cả phố thành *viện dưỡng lão*.
+rong! *xu | N5.nhay.ct@-.7^nhay^tre GD.nhay.ct@0^nhay^tre N7.nhay.ct@.7^nhay^tre | Mùng một, lĩnh lương. Cả phố thành *nhà trẻ*. !!LĨNH LƯƠNG!
+PK trung | BO.nhay.gao@0^nhay | Bố xem bóng đá. Đội nhà dẫn trước: hai mươi tuổi.
+trung | BO.dung.xiu@0^gia | Bị gỡ hòa: sáu mươi. Phút chót thua: mẹ phải *tìm cái gậy*.
+BE trung | ME.dung.nn@-.35^gia =Đĩa_bánh@.45,.2*1.7 | Mẹ ăn thử bánh mới ra lò: *mười tám*. Nhìn lại cái cân: *sáu mươi lăm*.
+PC trung | N3.quy.so@-.35^gia N4.dung.nt@.45 | Anh kia đi cầu hôn, hồi hộp quá, thành *ông cụ bảy mươi*.
+trung | N4.dung.sm@-.4^tim N3.nhay.ct@.45^nhay^tre | Cô ấy gật đầu. Anh thành *em bé ba tuổi*. Cô phải bế anh về.
+PC trung | HX.dung.gi@0^gia^cam=Gậy_tre | Ông hàng xóm khó tính thì quanh năm cau có. Sáu mươi mà trông như *hai trăm*.
+can | HX.dung.gi^gia | Viện bảo tàng gọi điện hỏi thăm mấy lần.
 # bi
 SN can | BI.dung.ct | Còn Bi, Bi *chẳng biết lo* là gì.
 trung | BI.nhay.ct@-.35^nhay =Quả_bóng_đá@.45,.2/.4^nhay | Bi mười tuổi, mà lúc nào cũng nhìn như *tám*.
 trung | BI.dung.ct@0*.8 | Thấy que kem: bảy. Được nghỉ học: *năm*.
-trung | EB.nhay.ct@-.3^nhay ME.dung.xiu@.45 | Có hôm vui quá, Bi thành em bé. Mẹ phải *cho đi mẫu giáo* lại.
+trung | BI.nhay.ct@-.4^nhay^tre ME.dung.xiu@.45 | Có hôm vui quá, Bi thành em bé. Mẹ phải *cho đi mẫu giáo* lại.
 trung | TIH.noi.gi@-.45 BI.dung.ct@.45*.9 | Tí lắc đầu: Sắp thi rồi mà cậu không lo hả? Bi hỏi: *Lo để làm gì?*
 trung | TN.dung.gi@0 | Thầy Nghiêm bảo: Bi này, *vô tư* cũng vừa phải thôi em.
 can | BI.dung.ng | Bi nghĩ: Hay mình phải tập lo cho *giống người lớn*?
@@ -38,16 +38,16 @@ HT trung | HP.noi.ct@0 | Tới tối diễn. Khán phòng kín chỗ. *Có cả 
 trung | CG.dung.so@0^run | Cô giáo nghe tới đó, tay run lên.
 can | CG.dung.so | Lỡ quên bài thì sao? Lỡ ngã thì sao? *Lỡ... lỡ... lỡ...*
 # khung
-HT trung! | BL.dung.so@0 | *Bùm!* Cô giáo hai mươi lăm tuổi... thành *bà cụ tám mươi*! !!BÙM!
-trung | BL.noi.nt@-.35 TIH.dung.so@.45 | Cô ngơ ngác: Các cháu là ai? *Cho bà xin cốc nước*.
+HT trung! *bui | CG.dung.so@0^gia | *Bùm!* Cô giáo hai mươi lăm tuổi... thành *bà cụ tám mươi*! !!BÙM!
+trung | CG.noi.nt@-.35^gia TIH.dung.so@.45 | Cô ngơ ngác: Các cháu là ai? *Cho bà xin cốc nước*.
 rong | TIH.dung.so@-.8^run H1.dung.so@0^run H2.dung.so@.8^run | Cả lớp nhìn cô, rồi *cũng hoảng theo*!
-rong! | ON.dung.so@-.9^cam=Gậy_tre OC.dung.so@-.3,-.2 BL.dung.so@.3 BA.dung.so@.9,-.2 | *Bùm! Bùm! Bùm!* Ba mươi học sinh, thành *ba mươi cụ già*! !!BÙM BÙM!
-trung | OC.noi.xiu@0^cam=Gậy_tre | Cụ Tí than: Ôi cái lưng của tớ...
-trung | BA.noi.xiu@0 | Cụ lớp trưởng hỏi: *Hôm nay ăn cháo hả con?*
+rong! | H1.dung.so@-.9^gia^cam=Gậy_tre TIH.dung.so@-.3,-.2^gia CG.dung.so@.3^gia H2.dung.so@.9,-.2^gia | *Bùm! Bùm! Bùm!* Ba mươi học sinh, thành *ba mươi cụ già*! !!BÙM BÙM!
+trung | TIH.noi.xiu@0^gia^cam=Gậy_tre | Cụ Tí than: Ôi cái lưng của tớ...
+trung | H2.noi.xiu@0^gia | Cụ lớp trưởng hỏi: *Hôm nay ăn cháo hả con?*
 trung | HP.noi.so@0 | Bên ngoài, trống đã nổi. *Hai phút nữa mở màn*!
 trung | TN.dung.so@-.4 HP.dung.xiu@.45 | Thầy Nghiêm lật sổ: Hay... đổi tiết mục thành *đọc báo cho người cao tuổi*?
 trung | TN.noi.nt@0 | Hay là... múa bài *Dưỡng sinh*?
-HT~toi trung | ON.ngoi.buon@0 =Ghế_hội_trường@.6,-.2 | Ở hàng ghế cuối, ông nội ngồi chờ, tay nắm chặt *tấm vé mời*.
+HT~toi trung | ON.ngoi.buon@0 | Ở hàng ghế cuối, ông nội ngồi chờ, tay nắm chặt *tấm vé mời*.
 # lang
 HT trung | BI.dung.nn@0 | Cả hậu trường, chỉ còn mỗi Bi là *trẻ con*.
 can | BI.dung.buon | Bi cũng thấy trong bụng có cái gì *nằng nặng*. Hình như... là lo.
@@ -56,22 +56,22 @@ can | BI.dung.nt | Lo thì già. Vui thì trẻ.
 can | BI.dung.tinh^than | Khoan! Vậy thì đừng bảo các cụ *đừng lo*. Mà làm cho các cụ... *cười*!
 # giai
 HT trung | BI.mua.ct@0^doi=Trang_phục_múa | Bi khoác bộ đồ múa, chạy ra giữa, múa thử. *Tay chân đá nhau*.
-trung | OC.dung.xiu@-.4 BA.dung.xiu@.45 | Các cụ chỉ thở dài. Cụ thì ho, cụ thì *tìm kính*.
+trung | TIH.dung.xiu@-.4^gia H2.dung.xiu@.45^gia | Các cụ chỉ thở dài. Cụ thì ho, cụ thì *tìm kính*.
 trung! | BI.nga.xiu@0 | Bi vấp cái váy, lộn một vòng, *đội luôn cái xô lên đầu*. !!BỊCH!
-can | OC.dung.nt | Cụ Tí nhếch mép.
+can | TIH.dung.cg^gia | Cụ Tí nhếch mép.
 trung | BI.noi.ct@0^doi=Xô_nước | Bi đứng dậy, cúi chào: Xin giới thiệu, tiết mục... *cái xô biết đi*!
-rong! | OC.omb.ct@-.8 BL.omb.ct@0 BA.omb.ct@.8 | Phì! Hí hí! *Ha ha ha ha!*
+rong! | TIH.omb.ct@-.8^gia CG.omb.ct@0^gia H2.omb.ct@.8^gia | Phì! Hí hí! *Ha ha ha ha!*
 rong! *lapl | TIH.omb.ct@-.9 CG.omb.ct@-.3,-.2 H1.omb.ct@.3 H2.omb.ct@.9,-.2 | *Bùm! Bùm! Bùm!* Cả lớp trẻ lại! !!BÙM! BÙM!
 trung | CG.dung.th@0 | Cô giáo lau nước mắt: Ngã cũng được, quên cũng được. *Ra múa thôi các em*!
 HT rong *hoa | H1.mua.ct@-.9 CG.mua.ct@-.3,-.2 BI.mua.ct@.3 H2.mua.ct@.9,-.2 | Màn mở ra. Bài *Ngày xưa*. Có đứa múa sai, có đứa múa ngược. *Mà vui quá là vui*.
 trung | ON.dung.sm@0 | Ở hàng ghế cuối, ông nội bắt đầu nhún chân theo.
 trung *lapl | ON.votay.ct@0 | Ông cười. Ông vỗ tay. Tóc ông *đen lại*. Lưng ông thẳng lên.
-trung! *lapl | H4.nhay.ct@0^nhay^sang | *Bùm!* Trên ghế, chỉ còn một cậu bé *mười tuổi*, mặc cái áo rộng thùng thình! !!BÙM!
+trung! *lapl | ON.nhay.ct@0^nhay^tre.8 | *Bùm!* Trên ghế, chỉ còn một cậu bé *mười tuổi*, mặc cái áo rộng thùng thình! !!BÙM!
 can | BI.dung.nn | Bi nhìn cậu bé. Cái má lúm đó... *Ông nội*?
-trung | H4.noi.ct@-.45 BI.dung.ct@.45 | Cậu bé chìa tay: *Đi chơi không?*
-SN~chieu rong | H4.chay.ct@-.5^di.6 BI.chay.ct@.3^di.6 =Con_diều@.9,-.3/1.5^lo.2 | Chiều hôm đó, có hai đứa trẻ bằng tuổi nhau, thả diều *khắp cánh đồng*.
-trung | BI.ngoi.sm@-.4 H4.ngoi.sm@.45 | Hai đứa trèo cây, tắm sông, *ăn trộm ổi* của ông hàng xóm.
-trung | H4.omb.ct@-.45 BI.omb.ct@.45 | Bi ngã xuống mương. Cậu bé kia cười, rồi *cũng nhảy xuống luôn*.
+trung | ON.noi.ct@-.45^tre.8 BI.dung.ct@.45 | Cậu bé chìa tay: *Đi chơi không?*
+SN~chieu rong | ON.chay.ct@-.5^di.6^tre.8 BI.chay.ct@.3^di.6 =Con_diều@.9,-.3/1.5^lo.2 | Chiều hôm đó, có hai đứa trẻ bằng tuổi nhau, thả diều *khắp cánh đồng*.
+trung | BI.ngoi.sm@-.4 ON.ngoi.sm@.45^tre.8 | Hai đứa trèo cây, tắm sông, *ăn trộm ổi* của ông hàng xóm.
+trung | ON.omb.ct@-.45^tre.8 BI.omb.ct@.45 | Bi ngã xuống mương. Cậu bé kia cười, rồi *cũng nhảy xuống luôn*.
 # ket
 SN~chieu trung | ON.dung.cm@.4 BI.dung.sm@-.4 | Mặt trời lặn, ông trở lại là ông. Nhưng mà, *lưng ông không còng nữa*.
 trung | ON.noi.sm@0 | Ông nói: Sáu mươi năm rồi, ông mới *được chơi*.
@@ -80,5 +80,5 @@ PC trung | HX.dung.gi@-.35 =Con_diều@.45,.0/1.2 | Ông hàng xóm đi ngang: L
 trung | HX.dung.nt@0^cam=Con_diều | Rồi ông nhìn trước, nhìn sau, *cầm thử một cái*.
 BE trung | ME.noi.cm@-.45 BO.dung.ct@.45 | Mọi chuyện đang vui, thì mẹ mở lá thư của trường.
 can | ME.noi.so | Mẹ đọc: Học phí năm nay... *tăng gấp đôi*.
-trung! | OC.dung.xiu@.3^cam=Gậy_tre ME.dung.nn@-.45 | *BÙM!* !!BÙM!
-can! | OC.noi.xiu | Bố chống gậy, run run hỏi: Cháu ơi... *cháu là vợ ai thế?* +.5s
+trung! | BO.dung.xiu@.4^gia^cam=Gậy_tre ME.dung.nn@-.45 | *BÙM!* !!BÙM!
+can! | BO.noi.xiu^gia | Bố chống gậy, run run hỏi: Cháu ơi... *cháu là vợ ai thế?* +.5s

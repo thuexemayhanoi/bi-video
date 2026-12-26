@@ -19,7 +19,7 @@ def mon(tk):
     m = re.match(r'^("[^"]+"|[=%]?[^@*/^.]+)', tk); ten = m[1]; con = tk[m.end():]; f = []; o = {'f': f}
     vt = re.search(r'@(-?[\d.]*(?:,-?[\d.]*)*)', con); con = con.replace(vt[0], '', 1) if vt else con; kk = re.search(r'\*([\d.]+)', con); con = con.replace(kk[0], '', 1) if kk else con; yy = re.search(r'/(-?[\d.]+)', con); con = con.replace(yy[0], '', 1) if yy else con
     for a in re.findall(r'\^([^\^]+)', con):
-        k = re.match(r'((?:cocam|codoi|mau|sang|cam|doi|to|nho|bay|lo|nam|di|toi|roi|nhay|nghieng|xoay|bong|lua|khoi|d2|m2)(?![a-z])|[a-z]+)=?(.*)$', a)
+        k = re.match(r'((?:tre|cocam|codoi|mau|sang|cam|doi|to|nho|bay|lo|nam|di|toi|roi|nhay|nghieng|xoay|bong|lua|khoi|d2|m2)(?![a-z])|[a-z]+)=?(.*)$', a)
         if not k: raise Loi(f'thuộc tính lạ ^{a}')
         k, v = k[1], k[2]
         if k in ('cam', 'doi'):
@@ -31,13 +31,15 @@ def mon(tk):
         elif k == 'm2': v = MAT[v]
         elif k == 'chu': v = v.replace('_', ' ').replace('~', '\n')
         elif k in ('mau', 'sang', 'khoi', 'son') and v.startswith('#'): pass
+        elif k == 'taydai':
+            if not re.fullmatch(r'[\d.]+(~-?\d+(~[123])?)?', v): raise Loi(f'tay dài lạ {v}')
         elif k == 'cai':
             v = v or '0'
             if not re.fullmatch(r'khan|xoay(~-?\d+)?|-?\d+(~-?\d+)*', v): raise Loi(f'ngón cái lạ {v}')
         elif v: v = float(v)
         else: v = True
         if k == 'phu': o['phu'] = 1
-        elif k not in ('to', 'nho', 'no', 'bien', 'nang', 'roi', 'nhay', 'run', 'lac', 'xoay', 'quay', 'nghieng', 'lo', 'bay', 'nam', 'di', 'toi', 'sang', 'mau', 'song', 'not', 'tim', 'hoi', 'than', 'bong', 'zz', 'ngu', 'khoi', 'lua', 'dien', 'gio', 'cam', 'doi', 'cocam', 'codoi', 'd2', 'm2', 'chu', 'ghe', 'bet', 'toc', 'tocbay', 'moc', 'khet', 'bitmui', 'co', 'rang', 'son', 'am', 'lanh', 'hoabong', 'may', 'khongmay', 'ho', 'mon', 'banh', 'cai', 'kinh'): raise Loi(f'thuộc tính lạ ^{k}')
+        elif k not in ('to', 'nho', 'no', 'bien', 'nang', 'roi', 'nhay', 'run', 'lac', 'xoay', 'quay', 'nghieng', 'lo', 'bay', 'nam', 'di', 'toi', 'sang', 'mau', 'song', 'not', 'tim', 'hoi', 'than', 'bong', 'zz', 'ngu', 'khoi', 'lua', 'dien', 'gio', 'cam', 'doi', 'cocam', 'codoi', 'd2', 'm2', 'chu', 'ghe', 'bet', 'toc', 'tocbay', 'moc', 'khet', 'bitmui', 'co', 'rang', 'son', 'am', 'lanh', 'hoabong', 'may', 'khongmay', 'ho', 'mon', 'banh', 'cai', 'kinh', 'cay', 'gia', 'tre', 'taydai', 'cala', 'chumbong'): raise Loi(f'thuộc tính lạ ^{k}')
         else: f.append([k, v])
     dm = con.split('^')[0].split('.')[1:]
     if yy: o['y'] = float(yy[1])
