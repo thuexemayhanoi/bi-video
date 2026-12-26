@@ -34,7 +34,6 @@ jobs:
     env:
       TAP: ${{ matrix.tap }}
       CHROME: /usr/bin/google-chrome
-      LUONG: '4'
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -60,7 +59,8 @@ jobs:
         if: steps.giong.outputs.cache-hit != 'true'
         run: sh cong-cu/vieneu/scripts/install.sh --with-asr --asr-model small
       - name: Làm phim
-        run: bash xuong/lam-mot.sh "$TAP" "$RUNNER_TEMP/tam" "$RUNNER_TEMP/ra"
+        # chia tạm 2, 3, 4 luồng theo số tập để đo xem máy GitHub quay nhanh nhất với mấy luồng
+        run: export LUONG=$((2 + 10#$TAP % 3)); echo "số luồng $LUONG"; bash xuong/lam-mot.sh "$TAP" "$RUNNER_TEMP/tam" "$RUNNER_TEMP/ra"
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: tap-${{ matrix.tap }}
