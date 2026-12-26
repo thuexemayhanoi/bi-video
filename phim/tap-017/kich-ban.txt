@@ -6,7 +6,7 @@ tukhoa: nói ngược ngày chủ nhật, bi đến rồi, phim hoạt hình 3d,
 hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #BaNgoai #Shorts
 ghim: Chủ nhật rồi, nói ngược một câu đi: Tôi ghét kênh này kinh khủng 🙃 Tới lượt bạn!
 bia: CHỦ NHẬT/NÓI NGƯỢC
-bia_canh: 6
+bia_canh: 40
 # mo
 PC~sang rong+ | N4.noi.ct@-.5 N6.noi.ct@.5 | Chào bạn, bạn xấu trai quá, *đi chỗ khác chơi*!
 can | BI.noi.ct | Ấy ấy, đừng giận. Hôm nay là *Chủ nhật* mà.
@@ -51,7 +51,7 @@ trung | BA.noi.buon@-.4 BI.dung.nt@.45 | Bà nói nhỏ: Ừ... thôi, đường
 BE:cui trung | BA.dung.kh@0 =Mâm_cơm@.6,.1*1.3 | Bà quay vào bếp, cất mâm cơm đi. Tám món, chưa ai đụng đũa.
 NB rong | ME.dung.nt@-.6 BI.dung.ng@.2 BO.dung.nt@.9 | Mẹ hỏi: Con nói gì mà bà khóc vậy?
 trung | BI.noi.ng@0 | Bi nói: Con khen bà mà! *Chủ nhật* mà mẹ!
-can | ME.dung.so =Tờ_lịch@.6,.1*1.8^chu=THỨ_BẢY~5 | Mẹ tái mặt: Con ơi... hôm nay là *thứ bảy*! !!THỨ BẢY!
+trung | ME.dung.so@-.4 =Tờ_lịch@.5,.1*1.9^chu=THỨ_BẢY~5 | Mẹ tái mặt: Con ơi... hôm nay là *thứ bảy*! !!THỨ BẢY!
 trung | MI.dung.kh@-.4 BA.dung.buon@.5,-.5^quay | Mít thì thào: Anh Bi ơi, bà *cất cả cái ghế* của anh rồi.
 can! | BI.dung.xiu | Bi nghe *sét đánh* ngang tai.
 trung | BI.gocua.kh@-.3 =Cửa_gỗ@.5,-.2 | Bi chạy tới, đập cửa. Mà bà khóa cửa buồng mất rồi.
