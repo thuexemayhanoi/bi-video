@@ -1,6 +1,6 @@
 {
   "ten": "Giọng MC Bi",
-  "trang_thai": "ĐÃ DUYỆT 2026-12-26",
+  "trang_thai": "TẠM - đang thay bằng giọng trẻ hơn theo góp ý 2026-12-26, chưa dùng cho phim",
   "dung_cho": "Người kể duy nhất của toàn kênh Bi Đến Rồi, xưng là Bi",
   "nguon": {"cong_cu": "VieNeu-TTS v3 Turbo (Apache-2.0, chạy offline)", "giong_goc": "Adam bựa", "mien": "Bắc", "seed": 37, "precision": "fp32"},
   "chinh": {"f0_hz": 180, "mo_rong_ngu_dieu": 1.35, "formant": 1.0, "chu_moi_giay": 4.9, "nghi_ngan_giay": 0.20, "nghi_dai_giay": 0.32, "lufs": -15},
