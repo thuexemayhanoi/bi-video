@@ -1,0 +1,211 @@
+{
+  "source_commit": "c88ba68d633520b609d64dd347e620274c74669d",
+  "verified_files": 629,
+  "wav": 441,
+  "v2_wav": 250,
+  "wav_format": "48 kHz PCM24 mono",
+  "duration_seconds": 1071.83,
+  "profiles": [
+    {
+      "id": "GIONG-001",
+      "role": "Khải",
+      "voice": "Thiện Minh",
+      "qa_source": 83,
+      "license": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+      "reference": "tai-san/GIONG/GIONG-001-giong-khai/v2/voice.json"
+    },
+    {
+      "id": "GIONG-002",
+      "role": "An",
+      "voice": "Ngọc Huyền",
+      "qa_source": 79,
+      "license": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+      "reference": "tai-san/GIONG/GIONG-002-giong-an/v2/voice.json"
+    },
+    {
+      "id": "GIONG-003",
+      "role": "Ông Bảy",
+      "voice": "Thiền Tâm Đức",
+      "qa_source": 83,
+      "license": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+      "reference": "tai-san/GIONG/GIONG-003-giong-ong-bay/v2/voice.json"
+    },
+    {
+      "id": "GIONG-004",
+      "role": "Linh",
+      "voice": "Ngọc Linh",
+      "qa_source": 81,
+      "license": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+      "reference": "tai-san/GIONG/GIONG-004-giong-linh/v2/voice.json"
+    },
+    {
+      "id": "GIONG-005",
+      "role": "Trâu Sắt",
+      "voice": "Xuân Vĩnh",
+      "qa_source": 73,
+      "license": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+      "reference": "tai-san/GIONG/GIONG-005-giong-trau-sat/v2/voice.json"
+    },
+    {
+      "id": "GIONG-006",
+      "role": "Điều Phối",
+      "voice": "Minh Đức",
+      "qa_source": 88,
+      "license": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+      "reference": "tai-san/GIONG/GIONG-006-giong-dieu-phoi/v2/voice.json"
+    },
+    {
+      "id": "GIONG-007",
+      "role": "Thầy Lâm",
+      "voice": "Đức Trí",
+      "qa_source": 83,
+      "license": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+      "reference": "tai-san/GIONG/GIONG-007-giong-thay-lam/v2/voice.json"
+    },
+    {
+      "id": "GIONG-008",
+      "role": "Người gác đèo",
+      "voice": "Quang Sơn",
+      "qa_source": 75,
+      "license": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+      "reference": "tai-san/GIONG/GIONG-008-giong-nguoi-gac-deo/v2/voice.json"
+    },
+    {
+      "id": "GIONG-009",
+      "role": "Kỹ sư ngủ đông",
+      "voice": "Thục Đoan",
+      "qa_source": 81,
+      "license": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+      "reference": "tai-san/GIONG/GIONG-009-giong-ky-su-ngu-dong/v2/voice.json"
+    },
+    {
+      "id": "GIONG-010",
+      "role": "Cha của Khải",
+      "voice": "Thiện Minh",
+      "qa_source": 83,
+      "license": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+      "reference": "tai-san/GIONG/GIONG-010-giong-cha-cua-khai/v2/voice.json"
+    },
+    {
+      "id": "GIONG-011",
+      "role": "Vị khách bí ẩn",
+      "voice": "Thanh Bình",
+      "qa_source": 80,
+      "license": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+      "reference": "tai-san/GIONG/GIONG-011-giong-vi-khach-bi-an/v2/voice.json"
+    },
+    {
+      "id": "GIONG-012",
+      "role": "Trưởng băng thu phí",
+      "voice": "Minh Triết",
+      "qa_source": 76,
+      "license": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+      "reference": "tai-san/GIONG/GIONG-012-giong-truong-bang-thu-phi/v2/voice.json"
+    },
+    {
+      "id": "GIONG-013",
+      "role": "Trưởng làng",
+      "voice": "Kim Thanh",
+      "qa_source": 81,
+      "license": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+      "reference": "tai-san/GIONG/GIONG-013-giong-truong-lang/v2/voice.json"
+    },
+    {
+      "id": "GIONG-014",
+      "role": "Bác sĩ đoàn",
+      "voice": "Mai Anh",
+      "qa_source": 83,
+      "license": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+      "reference": "tai-san/GIONG/GIONG-014-giong-bac-si-doan/v2/voice.json"
+    },
+    {
+      "id": "GIONG-015",
+      "role": "Nữ tài xế xe số 7",
+      "voice": "Đoan Trang",
+      "qa_source": 77,
+      "license": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+      "reference": "tai-san/GIONG/GIONG-015-giong-nu-tai-xe-xe-so-7/v2/voice.json"
+    },
+    {
+      "id": "GIONG-016",
+      "role": "Tài xế xe số 9",
+      "voice": "Hải Đăng",
+      "qa_source": 83,
+      "license": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+      "reference": "tai-san/GIONG/GIONG-016-giong-tai-xe-xe-so-9/v2/voice.json"
+    },
+    {
+      "id": "GIONG-017",
+      "role": "Con gái Robot Số 0",
+      "voice": "Trúc Ly",
+      "qa_source": 81,
+      "license": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+      "reference": "tai-san/GIONG/GIONG-017-giong-con-gai-robot-so-0/v2/voice.json"
+    },
+    {
+      "id": "GIONG-018",
+      "role": "Thị trưởng thị trấn",
+      "voice": "Thái Sơn",
+      "qa_source": 82,
+      "license": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+      "reference": "tai-san/GIONG/GIONG-018-giong-thi-truong-thi-tran/v2/voice.json"
+    },
+    {
+      "id": "GIONG-019",
+      "role": "Robot Số 0",
+      "voice": "Quốc Tuấn",
+      "qa_source": 84,
+      "license": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+      "reference": "tai-san/GIONG/GIONG-019-giong-robot-so-0/v2/voice.json"
+    },
+    {
+      "id": "GIONG-020",
+      "role": "Thống chế Drovik",
+      "voice": "Adam",
+      "qa_source": 75,
+      "license": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+      "reference": "tai-san/GIONG/GIONG-020-giong-thong-che-drovik/v2/voice.json"
+    },
+    {
+      "id": "GIONG-021",
+      "role": "Thủ lĩnh Mặt Trăng",
+      "voice": "Thùy Dung",
+      "qa_source": 75,
+      "license": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+      "reference": "tai-san/GIONG/GIONG-021-giong-thu-linh-mat-trang/v2/voice.json"
+    },
+    {
+      "id": "GIONG-022",
+      "role": "Robot trẻ em",
+      "voice": "Quỳnh Anh",
+      "qa_source": 79,
+      "license": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+      "reference": "tai-san/GIONG/GIONG-022-giong-robot-tre-em/v2/voice.json"
+    },
+    {
+      "id": "GIONG-023",
+      "role": "Người hàng xóm",
+      "voice": "Hải Đăng",
+      "qa_source": 78,
+      "license": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+      "reference": "tai-san/GIONG/GIONG-023-giong-nguoi-hang-xom/v2/voice.json"
+    },
+    {
+      "id": "GIONG-024",
+      "role": "Người đòi đuổi bớt người",
+      "voice": "Xuân Vĩnh",
+      "qa_source": 79,
+      "license": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+      "reference": "tai-san/GIONG/GIONG-024-giong-nguoi-doi-duoi-bot-nguoi/v2/voice.json"
+    },
+    {
+      "id": "GIONG-025",
+      "role": "Chỉ huy Đội Đất",
+      "voice": "Quốc Tuấn",
+      "qa_source": 76,
+      "license": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+      "reference": "tai-san/GIONG/GIONG-025-giong-chi-huy-phe-cung-ran/v2/voice.json"
+    }
+  ],
+  "qa_scope": "Git SHA and WAV technical checks; source V2 QA machine-based, no new human listening. V3 reference only."
+}
