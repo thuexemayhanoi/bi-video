@@ -1,0 +1,89 @@
+tap: 12
+ten: Tiếng gà đánh thức đồ vật
+tieude: Gà gáy là chổi tự quét, nồi tự nấu, rồi một hôm gà mất tiếng 🐓🧹 Bi Đến Rồi tập 12
+mota: Ở nhà Bi, gà vừa gáy là đồ vật tự thức dậy đi làm: chổi tự quét, nồi tự nấu, bàn chải tự chải răng. Cho tới hôm con gà bị khản tiếng, và mẹ phải làm hết một mình...\nNếu một món đồ trong nhà biết tự làm việc, bạn chọn món nào?
+tukhoa: tiếng gà đánh thức đồ vật, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, giúp mẹ việc nhà, gia đình, phim ngắn 3d, shorts hoạt hình
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #GiupMe #Shorts
+ghim: Món đồ nào trong nhà bạn đáng được nghỉ phép nhất? 🧹😂
+bia: ĐỒ VẬT/TỰ ĐI LÀM
+bia_canh: 5
+# mo
+SN~sang rong+ | %Gà_trống_và_gà_mái@.1*1.5 | Sáng nào ở xóm Bi, con gà trống cũng gáy.
+trung | %Gà_trống_và_gà_mái@0*1.8^song | Mà nó không gáy để gọi người. Nó gáy để gọi... *đồ vật*!
+BE rong! | =Nồi_cơm@-.5,0*1.4^nhay =Chổi@.2,0*1.3^nhay =Ấm_trà@.8,.1*1.5^nhay | Ò ó o! Cả nhà bếp *bật dậy đi làm*! !!Ò Ó O!
+# vd
+PK trung | =Chổi@0,0*1.4^lac^di.5 | Cây chổi tự quét nhà, vừa quét vừa lắc mông.
+PT trung | BIN.dung.bn@-.3 =Bàn_chải_đánh_răng@.35,.2/.8*1.7^lac | Bàn chải tự nhảy vào miệng Bi mà chải.
+BE trung | BO.ngoi.bn@-.3 =Ấm_trà@.45,.1/.9*1.4^lo.2 | Ấm trà tự rót cho bố. Bố chỉ việc há miệng.
+trung | =Nồi_cơm@0*1.8^lac | Nồi cơm điện thì vừa nấu vừa ngủ gật, nên hôm nào cơm cũng *nửa sống nửa khê*.
+SN trung | =Xe_đạp_cũ@0^di1 | Xe đạp của mẹ, tự đi vá lốp.
+LH trung | BIH.ngoi.ng@-.35 =Cặp_sách@.5,.1*1.4^nhay | Cặp sách thì tự soạn vở, mà lần nào cũng *giấu* vở bài tập về nhà.
+trung | =Ghế_gỗ@-.3*1.2^nhay BO.nga.xiu@.6 | Cái ghế thì mê tập thể dục. Có hôm bố ngồi xuống, nó đang chạy bộ ngoài sân. !!OÁI!
+PC trung | HX.chay.gi@-.7 =Đôi_dép_tổ_ong@.6,.2*1.6^nhay | Ông hàng xóm keo kiệt, nên dép của ông *bỏ nhà đi bụi*.
+trung | HX.dung.kh^song | Sáng nào ông cũng ra ngõ năn nỉ: Dép ơi, về với ông!
+trung | N8.dung.nt@-.4 =Tivi@.45,-.1^lac | Nhà bên cạnh còn có cái tivi, tự chuyển kênh lúc phim đang hay.
+# bi
+PN can | BIN.ngu.nguu^zz | Còn Bi thì ngủ nướng *vô địch*.
+trung | BIN.ngu.nguu@-.3^zz =Gối@.5,.1/.5*1.3^lac | Cái gối phải tự đập vào đầu Bi, Bi mới chịu dậy.
+SN trung | BI.noi.ct@-.3 %Gà_trống_và_gà_mái@.55*1.3 | Bi cũng thích gáy. Mà Bi gáy, nghe như con vịt bị *giẫm phải chân*.
+BE trung | BI.noi.gao@-.5^song =Chổi@.4,0*1.4^nghieng160 | Bi vừa gáy một tiếng, cây chổi *lộn ngược* đầu xuống đất.
+trung | =Nồi_cơm@0*1.6^nhay BI.lui.so@.8,-.2 | Nồi cơm tưởng cháy nhà, chui xuống gầm bàn.
+trung | ME.noi.gi@-.45 BI.dung.ng@.45 | Mẹ bảo: Con ơi, con gáy nữa là cái tủ lạnh nó *xin nghỉ việc* đấy.
+can | BI.dung.buon | Nên Bi bị cấm gáy, từ năm bốn tuổi.
+# rac
+SN~sang trung | %Gà_trống_và_gà_mái@0*1.8^run | Rồi một hôm trở trời, con gà trống *bị cảm*.
+can | %Gà_trống_và_gà_mái@0*2.2 | Nó vươn cổ lên, gáy: Khẹc... khẹc... !!KHẸC!
+BE rong | =Nồi_cơm@-.5,0*1.4 =Chổi@.2,0*1.3 =Ấm_trà@.8,.1*1.5 | Không một món đồ nào nhúc nhích.
+rong | BO.dung.nn BI.dung.nn MI.dung.nn | Cả nhà đứng nhìn nhau.
+trung | BO.cam.nt^cam=Chổi | Bố cầm cây chổi lên, lật qua lật lại: Cái này... *bấm nút nào*?
+PT trung | MI.cam.nt^cam=Bàn_chải_đánh_răng^cocam1.3 | Mít nhìn cái bàn chải: Anh ơi, mình tự chải được hả?
+BE trung | BI.dung.xiu@-.4 =Nồi_cơm@.45*1.4 | Bao nhiêu năm rồi, có ai phải làm gì đâu.
+trung | ME.dung.cm@0 | Chỉ có mẹ xắn tay áo: Thôi, để *mẹ làm* cho.
+# khung
+BE rong | ME.cam.da@0^cam=Chảo_muối =Chồng_bát@.8,-.1*1.3 | Mẹ làm thay cái nồi.
+PK trung | ME.quet.da | Rồi mẹ làm thay cây chổi.
+SN trung | ME.day.da@-.4 =Dây_phơi@.4,-.4 | Rồi thay cái máy giặt, thay cái ấm, thay luôn cái *đồng hồ báo thức*.
+trung | ME.dem.da | Mẹ xoay như cái chong chóng, từ bốn giờ sáng tới *mười một giờ đêm*.
+PN trung | ME.noi.gao^song@-.4 BIN.ngu.nguu@.5^zz | Bi ơi, dậy! Mít ơi, dậy! Anh ơi, dậy!
+PK rong | BO.ngoi.ct@-.7 BI.ngoi.ct@0 MI.ngoi.ct@.7 | Ba bố con ngồi chờ. Vẫn vui như mọi hôm.
+trung | BO.ngoi.nt | Bố còn hỏi: Em ơi, *cái ấm hôm nay* rót chậm thế?
+BE~toi trung | ME.dung.xiu@0^run =Chồng_bát@.7,.0*1.4 | Ngày thứ nhất, mẹ cười. Ngày thứ hai, mẹ ngáp.
+trung | ME.dung.bn@-.2 =Chồng_bát@.6,0*1.6^lac | Ngày thứ ba, mẹ vừa rửa bát vừa ngủ gật.
+trung! | ME.nga.xiu@0 =Chồng_bát@.8,.1*1.3^nghieng50 | Tới ngày thứ năm, mẹ *ngồi sụp xuống*. !!CHOANG!
+can | ME.dung.xiu | Tay mẹ phồng rộp. Trán mẹ nóng ran.
+PN~dem trung | MI.khoc.kh@-.5 BI.dung.so@.45 | Mít khóc: Anh Bi ơi, mẹ *hết pin* rồi!
+trung | BI.cam.so@-.3^cam=Chăn_bông =Giường@.6,-.4 | Bi đắp chăn cho mẹ. Bi sờ tay mẹ, mà giật mình.
+# lang
+can | BI.dung.buon | Hóa ra, mẹ làm việc của *hai mươi món đồ*.
+trung | BI.ngoi.kh | Mà không ai gáy cho mẹ dậy, cũng không ai cho mẹ nghỉ.
+# nghi
+SN~dem trung | BI.dung.tinh@-.3 %Gà_trống_và_gà_mái@.6*1.2 | Con gà thì vẫn chưa khỏi. Hay là... *Bi gáy* thay?
+can | BI.dung.so | Lỡ cả cái nhà lộn ngược lên thì sao?
+can | BI.dung.tinh^than | Kệ. Lộn ngược còn hơn *mẹ ngã*!
+# giai
+SN~sang rong | BI.treo.th@0,0/.9 =Hàng_rào@0,.05 | Trời vừa hửng, Bi leo lên hàng rào, vươn cổ lên.
+thap! | BI.noi.gao@0,0/.5^song^to1.2 | *Ò... Ó... QUẠC!* !!Ò Ó QUẠC!
+BE rong | =Nồi_cơm@-.5,0*1.4 =Chổi@.2,0*1.3 =Ấm_trà@.8,.1*1.5 | Đồ vật nằm im. Không thèm nhúc nhích.
+PN trung! | BO.nhay.so@-.4^nhay MI.nhay.so@.5^nhay | Nhưng mà bố với Mít thì *bật dậy*!
+PN trung | BO.dung.so@-.45 MI.dung.so@.45 | Cái gì đấy? Vịt nhà ai cháy à?
+trung | BI.noi.th | Bi chống nạnh: Đồ vật không dậy, thì *mình dậy*! Làm thôi!
+PK rong | BO.quet.da@-.6 MI.quet.ct@.6 | Bố quét nhà. Quét xong, bụi còn nhiều hơn lúc trước.
+BE trung! | BI.cam.so@-.4^cam=Chảo_muối =Nồi_cơm@.45*1.4^khoi | Bi nấu cơm. Cơm có ba màu: trắng, vàng, và *đen*.
+SN trung | MI.day.da@-.4 =Dây_phơi@.4,-.35 | Mít phơi đồ. Bốn cái áo, rơi mất ba.
+PT trung | BO.dung.xiu@0 =Xô_nước@.6,.1*1.4 | Bố giặt quần áo, mà người ướt hơn quần áo.
+rong | BO.quet.ct BI.cam.ct^cam=Xô_nước MI.cam.ct^cam=Chổi | Mà hôm sau làm lại. Hôm sau nữa, lại *làm lại*.
+PK rong *lapl | BO.dung.th BI.dung.th MI.dung.th | Tới ngày thứ tư, cái nhà *sáng bóng*!
+PN~sang trung | ME.dung.nn@-.35 =Mâm_cơm@.5,.1*1.2 | Mẹ mở mắt ra, thấy mâm cơm đặt sẵn ngay đầu giường.
+can | ME.an.kh | Cơm hơi khê, canh hơi mặn. Mẹ ăn mà nước mắt chảy ròng.
+trung | ME.om.kh@0 BI.om.sm@-.55,.1 MI.om.sm@.55,.1 | Đây là bữa cơm *ngon nhất đời* mẹ.
+# ket
+SN~sang trung | %Gà_trống_và_gà_mái@0*1.8^song | Mấy hôm sau, con gà khỏi bệnh. Nó gáy vang trời.
+BE rong | =Nồi_cơm@-.5,0*1.4^nhay =Chổi@.2,0*1.3^nhay =Ấm_trà@.8,.1*1.5^nhay | Đồ vật bật dậy, hấp tấp chạy đi làm...
+trung | =Chổi@0*1.5^lac | Thì thấy nhà *sạch bong* rồi. Cơm cũng chín rồi.
+PC rong | =Nồi_cơm@-.7,0*1.3^di.8 =Chổi@0,0*1.2^di.8 =Vali@.7,0*.9^di.8 | Bọn chúng nhìn nhau, rồi... rủ nhau *đi du lịch*!
+BI trung | =Ghế_nhựa@-.6 =Nồi_cơm@0,.1*1.4 =Chổi@.6*1.3 | Nghe nói cái nồi cơm chọn đi biển, vì cả đời nó toàn ở chỗ nóng, mà chưa được *tắm*.
+PK rong | BO.quet.ct@-.6 BI.quet.ct@.1 MI.quet.ct@.8 | Cả nhà cười vang, chia nhau mỗi người một việc.
+PN trung | BIN.ngu.nguu@-.3^zz =Giường@.2,-.5 | Chỉ duy nhất một món đồ, không chịu đi.
+trung | =Giường@0,0^run | Đó là *cái giường* của Bi.
+trung! | BIN.nga.gao@0^roi1.6 =Giường@.5,-.5^nhay | Đúng sáu giờ sáng, nó *hất* Bi bay thẳng xuống đất!
+can! | BIN.dung.xiu | Nó bảo: Cái nghề này, tớ làm mới có *đam mê*! !!DẬY ĐI! +.5s

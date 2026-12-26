@@ -1,0 +1,88 @@
+tap: 16
+ten: Tiếng bước chân kể chuyện
+tieude: Bước chân tự nói ra điều bạn đang nghĩ, hết đường giấu 👣💬 Bi Đến Rồi tập 16
+mota: Ở phố này, tiếng bước chân nói thành lời điều người ta đang nghĩ. Có một ông cụ không nhìn thấy đường, ngày nào cũng ngồi nghe bước chân người qua lại. Rồi một hôm, ông bỏ đi vào rừng...\nBước chân của bạn hôm nay đang nói gì?
+tukhoa: tiếng bước chân kể chuyện, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, ông cụ hàng xóm, câu chuyện ấm áp, phim ngắn 3d, shorts hoạt hình
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #AmAp #Shorts
+ghim: Bước chân của bạn lúc đi học hoặc đi làm sáng nay nói gì? 👣 Của tôi là: ngủ tiếp, ngủ tiếp...
+bia: BƯỚC CHÂN/BIẾT NÓI
+bia_canh: 4
+# mo
+PC rong+ | N1.di.bt@-1^di1.2 N4.di.bt@.6^di.6 | Bạn thử lắng nghe tiếng bước chân của mình đi.
+trung | BI.dung.nt | Ở chỗ khác, nó kêu cộp, cộp, cộp.
+can | BI.noi.cg | Còn ở phố của Bi, nó nói luôn điều bạn *đang nghĩ*! !!CỘP CỘP!
+# vd
+PK~toi trung | BO.ron.so@0^di.6 "TRỄ_RỒI_TRỄ_RỒI"@0,-.2/2.1*.6 | Nửa đêm, bố rón rén về nhà. Bước chân kêu: Trễ rồi, trễ rồi, *chết rồi*!
+trung | ME.dung.gi@-.4 BO.dung.so@.45 | Mẹ ngồi trong bóng tối, bật đèn lên: Biết trễ à?
+XM trung | BO.di.ct@0^di.5 =Xe_máy@.6,-.3 "QUÊN_GÌ_RỒI"@0,-.2/2.1*.6 | Đi làm được nửa đường, chân bố lại kêu: Quên gì rồi, quên gì rồi.
+PC trung | N2.di.nguu@0^di.8 "NGỦ_TIẾP_ĐI"@0,-.2/2.1*.7 | Sáng thứ hai, cả phố đi làm, bước chân nào cũng kêu: *Ngủ tiếp đi, ngủ tiếp đi*.
+rong | N1.di.bn@-1^di.7 N5.di.bn@-.2,-.3^di.7 N6.di.bn@.6^di.7 | Đi ngang trường mẫu giáo, ai cũng ghen tị.
+trung | N3.di.sm@-.5^di.8 N4.di.ng@.5^di.6 "ĐẸP_QUÁ"@-.5,-.2/2.1*.6 | Anh kia đi sau cô kia, chân cứ kêu: Đẹp quá, đẹp quá.
+can | N4.dung.ng^tim | Cô đi chậm lại một chút. Chân cô kêu: *Hỏi đi, hỏi đi*.
+trung | HX.di.gi@0^di.7 "HỪ_HỪ_HỪ"@0,-.2/2.0*.7 | Ông hàng xóm khó tính, bước nào cũng hừ.
+CH trung | %Mèo_mướp@0*1.7^di.8 "CÁ_CÁ_CÁ"@0,-.2/1.6*.8 | Con mèo thì: Cá, cá, cá, cá... Tới gần sạp cá, nó *đi bằng mông*.
+trung | BC.dung.gi@-.4 =Sạp_cá@.5,-.3 | Bà bán cá nghe riết cũng quen.
+# bi
+SN can | BI.dung.ng | Còn Bi, chân của Bi thì *nhiều chuyện nhất phố*.
+trung | BI.di.ng@0^di.6 "MUỐN_ĂN_KEM"@0,-.2/2.1*.7 | Đi ngang tiệm kem: Muốn ăn kem, muốn ăn kem.
+LH trung | BIH.di.so@0^di.6 "CHƯA_HỌC_BÀI"@0,-.2/2.1*.7 | Đi lên bảng: *Chưa học bài, chưa học bài*!
+can | TN.dung.cg | Thầy Nghiêm chưa kịp hỏi, đã ghi điểm xong.
+SN trung | TI.noi.gi@-.45 BI.dung.ng@.45 | Chơi trốn tìm, Bi vừa nhón chân, chân đã la: *Ở đây! Ở đây nè!*
+trung | BI.di.ng@0^doi=Chăn_bông^di.5 | Bi phải độn bông vào giày. Mà nó vẫn nói, nghe *ồm ồm* như ma.
+ST trung | BIH.di.cg@0^di.5 H4.dung.nt@.8,-.2 | Có quà bất ngờ cho ai, chân Bi cũng *kể trước ba ngày*.
+trung | BI.ngoi.buon =Đôi_dép_tổ_ong@.6,.2*1.7 | Bi ghét hai cái chân này kinh khủng.
+# rac
+PC rong | OC.ngoi.cm@0^cam=Gậy_dò_đường =Ghế_đá@0,-.1 | Đầu phố có một ông cụ, *không nhìn thấy đường*.
+trung | OC.ngoi.cm@0 | Ông sống một mình. Chiều nào, ông cũng ra ghế đá ngồi.
+trung | OC.ngoi.sm@-.4 N5.di.bt@.6^di.6 | Ông không thấy ai, nhưng ông nghe chân, là biết hết.
+trung | OC.noi.ct@-.45 N1.dung.nn@.5 | Vợ cháu sắp đẻ hả? *Chúc mừng nhé!*
+trung | OC.noi.ct@-.45 BI.dung.ng@.5 | Bi, cháu lại chưa học bài à? Ông cười khà khà.
+can | OC.ngoi.cm | Ông bảo: Tiếng chân người ta, là *cái tivi* của ông.
+trung | OC.noi.cm@-.4 EB.di.ct@.45^di.3 | Em bé tập đi, chân kêu bi bô, ông ngồi nghe *cả buổi* không chán.
+PC~chieu rong | N2.di.gi@-1^di1 N6.di.gi@0,-.3^di1 N8.di.gi@.8^di.6 | Nhưng rồi ai cũng bận. Bận kiếm tiền, bận cáu nhau.
+trung | OC.ngoi.buon@-.4 N2.di.gi@.6^di.5 "LẠI_ÔNG_ẤY"@.5,-.2/2.2*.55 | Đi ngang ông, chân người ta kêu: Lại ông ấy, *đi nhanh lên*.
+trung | OC.ngoi.buon@-.4 N6.di.gi@.6^di.5 "PHIỀN_QUÁ"@.5,-.2/2.2*.6 | Người kế tiếp: Phiền quá, phiền quá.
+can | OC.ngoi.buon | Miệng thì họ vẫn chào: Cháu chào ông ạ.
+can | OC.dung.buon | Mà ông thì nghe *cái chân*.
+# khung
+PC~dem trung | OC.dung.buon@0^cam=Gậy_dò_đường =Ghế_đá@.6,-.2 | Tối đó, ông đứng dậy, dò dẫm từng bước.
+RU~dem rong *la | OC.di.buon@-.6^cam=Gậy_dò_đường^di1 | Ông đi *thật xa*, để khỏi làm phiền ai nữa.
+PC~sang trung | BV.noi.so@-.45 ME.dung.so@.45 =Ghế_đá@0,-.4 | Sáng ra, ghế đá trống không. Cửa nhà ông mở toang.
+rong | BV.chay.so@-1^di.8 N2.chay.so@0,-.3^di.8 TR.chay.so@.8^di.5 | Cả phố túa đi tìm. Có người thấy cây gậy, rơi ở *bìa rừng*.
+RU~dem trung | OC.dung.so@0 | Trong rừng, ông lạc. Không gậy, *không biết đường nào ra*.
+trung | OC.ngoi.buon =Đá_tảng@.6,-.2 | Ông ngồi xuống tảng đá, lạnh run.
+trung | OC.nhin.so@-.3 %Đom_đóm@.6,-.1/1.2 | Tay ông quờ quạng, chỉ chạm toàn lá với lá.
+RU~chieu rong | N2.noi.gao@-.9^song^cam=Đèn_pin BV.noi.gao@0^song^cam=Đèn_pin N8.noi.gao@.9^song | Người ta gọi: *Ông ơi!* Mà rừng gió to, tiếng gọi bay mất.
+trung | N2.di.so@-.45^di.4 "MỆT_QUÁ"@-.45,-.2/2.1*.6 N6.di.so@.5^di.3 "VỀ_THÔI"@.5,-.2/2.4*.6 | Chân mấy người bắt đầu kêu: *Mệt quá. Về thôi*.
+RU~dem can | OC.dung.buon | Ông nghe thấy. Ông đứng im, *không trả lời* nữa.
+trung | TR.dung.xiu | Bác trưởng thôn soi đèn khắp nơi: Trời tối quá rồi, làm sao đây?
+# lang
+PC~dem trung | BI.dung.buon@0 =Ghế_đá@.5,-.3 | Bi đứng bên cái ghế đá.
+can | BI.dung.kh | Có ai hỏi bài Bi mỗi ngày như ông đâu.
+# nghi
+can | BI.dung.tinh^than | Khoan. Ông không thấy đường, nhưng ông *nghe chân*!
+trung | BI.dung.nn@-.3 =Đôi_dép_tổ_ong@.5,.2*1.8 | Mà chân ai nói to nhất, thật nhất phố này?
+# giai
+can | BI.dung.th^sang | Bi tháo hết bông trong giày ra, xỏ vào *đôi dép tổ ong*.
+RU~dem rong | BI.di.tinh@-1^di1.2 ME.di.so@-1.5,-.4^cam=Đèn_pin^di1.2 | Bi nắm tay mẹ, đi vào rừng. Bi không gọi. Bi chỉ *bước*.
+trung! | BI.di.kh@0^di.5 "ÔNG_ƠI_ÔNG_ƠI"@0,-.2/2.1*.75 | *Ông ơi, ông ơi. Cháu nhớ ông. Cháu nhớ ông.* !!ÔNG ƠI!
+RU~dem can | OC.dung.nn | Ông cụ ngẩng đầu lên.
+trung | OC.nhin.nn^than | Tiếng này không giả được. Tiếng này là của *cái thằng chưa học bài*!
+can | OC.dung.kh | Cả đời ông, chưa nghe bước chân nào *thương ông* như thế.
+trung! | BI.di.kh@0^di.5 "VỀ_ĐI_ÔNG"@0,-.2/2.1*.8 | *Về đi ông. Không có ông buồn lắm. Buồn lắm.*
+rong | OC.di.kh@-.7^di.8 %Đom_đóm@.6,-.1/1.2 | Ông bước theo tiếng chân, một bước, rồi một bước.
+trung *lapl | OC.om.kh@-.25 BI.om.kh@.3 | *Tới rồi!* Ông sờ lên mặt Bi, ướt nhẹp.
+can | OC.noi.cm | Ông hỏi: Thế... *học bài chưa*?
+can | BI.dung.ng | Bi nói: Dạ rồi. Mà cái chân thì kêu: *Chưa, chưa, chưa*!
+rong | ME.omb.ct OC.omb.ct BI.dung.ng | Cả khu rừng cười ầm lên.
+PC~sang rong | N2.cui.ng N6.cui.ng N8.cui.ng OC.dung.nn@1.3 | Sáng hôm sau, mấy người đi ngang, đứng lại, *cúi đầu* thật lâu.
+trung | N2.noi.ng@-.45 OC.dung.cm@.45 | Họ xin lỗi ông. Lần này, *cả miệng, cả chân*, nói giống nhau.
+# ket
+PC~chieu rong | OC.ngoi.sm@0 =Ghế_đá@0,-.1 N1.ngoi.ct@-.9,.1 BI.ngoi.ct@.9,.1 | Từ đó, ghế đá lúc nào cũng *đông người*.
+trung | OC.noi.ct@-.4 BI.viet.ct@.45 | Chiều nào Bi cũng ra ngồi học bài với ông.
+trung | N3.quy.sm@-.4^tim N4.dung.ng@.45^tim | Nhờ ông mách, anh kia cũng dám *hỏi* cô kia rồi.
+can | OC.noi.cg | Ông bảo: Ông nghe chân cô ấy đợi, sốt cả ruột.
+SN~chieu trung | BI.ngoi.sm@0 =Truyện_tranh@.55,.3*2 | Một buổi chiều yên ả, Bi nằm khểnh ở nhà.
+can | BI.dung.nn | Bỗng từ đầu ngõ, vọng lại tiếng *dép tổ ong*:
+trung! | ME.di.gi@0^di.7 "DỌN_PHÒNG_CHƯA"@0,-.2/2.1*.75 | *Dọn phòng chưa? Dọn phòng chưa? Dọn phòng chưa?* !!LẸT XẸT!
+rong! | BI.chay.gao@.2^di1.5 "CHƯA_CHƯA_CHƯA"@0,-.3/2.1*.75 | Bi phóng cửa sau. Mà hai cái chân, nó *khai hết*! +.5s

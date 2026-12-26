@@ -1,0 +1,97 @@
+tap: 9
+ten: Tiếng vọng mượn
+tieude: Hét lên núi, tiếng vọng lại trả lời nhầm người khác 🏔️📢 Bi Đến Rồi tập 9
+mota: Ở vùng núi này, bạn hét một câu thì tiếng vọng trả lời câu của người khác. Riêng Bi hét gì núi cũng im re. Rồi một chiều sương mù, Cốm đi lạc trên núi, và chẳng tiếng gọi nào tới được chỗ cậu ấy...\nNếu hét lên núi một câu, bạn muốn hét gì?
+tukhoa: tiếng vọng mượn, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, tình bạn, tiếng vọng trên núi, phim ngắn 3d, shorts hoạt hình
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #TinhBan #Shorts
+ghim: Bạn hét lên núi một câu, rồi đọc câu của người bình luận phía trên: đó là tiếng vọng của bạn 😂
+bia: HÉT LÊN NÚI/AI TRẢ LỜI?
+bia_canh: 10
+# mo
+NU rong+ | BI.noi.gao@-.4^song | Bình thường hét lên núi, núi sẽ nhại lại bạn.
+trung | BI.dung.nt | Còn núi ở quê Bi thì không.
+can | BI.noi.cm | Nó *trả lời* bạn. Mà toàn trả lời nhầm câu của *người khác*!
+# vd
+DR rong | NO.noi.gao@-.6^song %Trâu_và_nghé@.9,-.5 | Bác nông dân gọi: Trâu ơi, về thôi!
+trung | NO.lui.nn | Núi đáp: Dạ, hai cốc trà đá có ngay! !!TRÀ ĐÁ?
+SN trung | ME.noi.gao^song | Mẹ gọi: Bi ơi, về ăn cơm!
+trung | ME.dung.nt@-.4 MI.omb.ct@.45 | Núi đáp: Cỡ ba mươi chín nhé, có cả màu hồng.
+NU~chieu trung | N2.noi.sm^tim | Có cô gái hét: Anh ơi, anh có yêu em không?
+can | N2.dung.gi | Núi im một lúc, rồi đáp: Để hỏi vợ đã! !!HẢ?
+PC trung | HX.noi.gao@-.3^song =Đôi_dép_tổ_ong@.5,.2*1.7 | Ông hàng xóm hét: Ai lấy một chiếc dép của tôi?
+can | HX.dung.ng^tim | Núi đáp ngọt lịm: Em cũng *nhớ anh* nhiều lắm!
+trung | HX.dung.ng@0^tim | Ông đỏ mặt. Từ đó, chiều nào ông cũng ra hỏi dép.
+CH trung | BR.chi.ct@-.4 BC.omb.ct@.45 | Còn câu trả lời thật của ông ấy hả?
+trung | BC.lui.nn@0 =Sạp_cá@.7,-.4 | Nó rơi xuống tận chợ. Bà bán cá đang đếm tiền, tự nhiên nghe: Con Tương tha đi rồi!
+# bi
+NU rong | BI.noi.gao@0^song | Nhưng có một người, hét gì núi cũng *im re*.
+can | BI.dung.buon | Là Bi.
+trung | BI.noi.gao@-.3^song %Quạ@.7,.1*1.3 | Bi hét: Alo! Im.
+trung | BI.noi.gao@-.3^song^to1.2 %Quạ@.7,.1*1.3 | Bi hét to hơn: *A lô*! Vẫn im. Con quạ ngáp một cái.
+trung | BI.cam.gao@0^cam=Loa_giấy^cocam1.2^song | Bi cuộn cả loa giấy để hét. Im phăng phắc.
+LH trung | TEH.omb.ct@-.45 BIH.dung.buon@.45 | Tèo chọc: Tiếng của cậu, tới hòn đá còn chê!
+trung | TN.noi.nt@-.45 BIH.dung.ng@.45 | Thầy Nghiêm an ủi: Không sao, thầy giảng bài cũng có ai trả lời đâu.
+SN can | BI.dung.buon | Bi buồn. Hay là tiếng của mình, không ai *nghe thấy* cả?
+# rac
+LH rong | CO.dung.buon@0 H1.nhin.nt@-1.1 H3.nhin.nt@1.1 | Lớp Bi có bạn mới, tên là *Cốm*.
+trung | CO.ngoi.buon | Cốm ít nói lắm. Giờ ra chơi, Cốm chỉ ngồi nhìn ra núi.
+NU~chieu rong | CO.noi.gao@-.3^song | Chiều nào, Cốm cũng leo lên dốc, hét một câu:
+can | CO.noi.kh | *Bố ơi! Bao giờ bố về?*
+trung | CO.dung.buon@-.4 BI.nhin.nt@.6,-.3 | Bố Cốm đi biển, xa lắm. Cốm chờ núi trả lời.
+trung | CO.dung.kh | Mà núi toàn đáp: Hết hàng rồi chị ơi. Hoặc là: Rẽ trái, rẽ trái!
+trung | CO.dung.buon@-.4 %Rùa_nhỏ@.5,.2*2 | Có hôm nó còn đáp: Ế, con rùa chạy mất rồi!
+trung | BI.noi.cm@-.45 CO.dung.buon@.45 | Bi muốn an ủi bạn, mà không biết nói gì.
+can | BI.dung.ng | Bi nói bừa: Ít ra cậu còn có người... *rẽ trái*.
+trung | CO.dung.gi@.3^quay | Cốm quay đi luôn. Bi muốn chui xuống đất.
+# khung
+NU~u rong *suong | CO.di.buon@-.9^di1.2 | Hôm sau, Cốm nghĩ: chắc tại mình hét *chưa đủ cao*.
+trung *suong | CO.treo.da =Đá_tảng@.6,-.3*1.3 | Thế là Cốm leo lên, leo mãi, leo tới tận đỉnh núi.
+rong *suong *gio | CO.dung.so@0 | Rồi *sương mù* ập xuống, trắng xóa.
+can *suong | CO.run.so^run | Cốm không còn thấy chân mình đâu nữa.
+DR~u trung | ME.noi.so@-.45 TR.dung.so@.45 | Dưới làng, trời sập tối, mà Cốm chưa về.
+rong | TR.noi.gao@-1^song ME.noi.gao@0,-.2^song NO.noi.gao@1^song | Cả làng ra chân núi, gọi: *Cốm ơi!* !!CỐM ƠI!
+trung | TR.dung.xiu | Núi đáp: Ba mươi nghìn một cân, không bớt!
+trung | ME.noi.so^song | Gọi lần nữa: Cốm ơi, đứng yên nhé!
+can | ME.dung.xiu | Núi đáp: Chúc mừng sinh nhật!
+NU~dem trung *suong | CO.nhin.so | Còn Cốm trên núi, thì nghe tiếng ai đó hỏi mua *hai cân thịt*.
+trung *suong | CO.lui.so@0 =Biển_chỉ_đường@.6,-.2 | Đi về phía tiếng gọi, thì tiếng gọi lại nhảy qua phía khác.
+rong *suong *gio | CO.dung.so@-.2 =Đá_tảng@.7,-.2*1.2 | Cốm lùi một bước. Sau lưng, là *vách đá*.
+DR~dem rong | HX.noi.gao@-.8^song BV.noi.gao@.2^song^cam=Đèn_pin N8.noi.gao@1.1^song | Người ta càng gọi, tiếng vọng càng *loạn*.
+trung | TR.quy.kh | Bác trưởng thôn ôm đầu: Thế này thì chịu rồi!
+# lang
+trung | BI.dung.buon | Bi đứng đằng sau, không dám hét.
+can | BI.dung.buon | Tiếng của mình, có ai nghe bao giờ đâu.
+# nghi
+can | BI.dung.tinh^than | Khoan. Tiếng của Bi *không có tiếng vọng*.
+trung | BI.chi.nt^d2=dem | Không vọng đi đâu, không nhảy sang ai, không lạc đường.
+can | BI.dung.ct^sang | Vậy thì nó đi *thẳng một đường*, tới đúng người mình gọi!
+# giai
+rong | BI.chay.ct@-1^di.5 TR.lui.nn@.9 | Bi chạy lên trước, chụm tay lại.
+trung | BI.noi.cm@0 ME.dung.nn@-.95,-.4 TR.dung.nn@.95,-.4 | Mọi người ơi, *im* một chút!
+rong *suong | BI.dung.tinh | Cả ngọn núi nín thở.
+thap! | BI.noi.gao^song^to1.3 | *CỐM ƠI! TỚ Ở ĐÂY!* !!CỐM ƠI!
+NU~dem can *suong | CO.dung.nn | Trên đỉnh núi, Cốm giật mình.
+trung *suong | CO.nhin.nn^than | Không có trà đá. Không có hai cân thịt. Chỉ có *đúng một câu*, rõ mồn một.
+rong *suong | CO.di.cm@-.8^di.9 | Cốm bước một bước, về phía đó.
+DR~dem trung | BI.noi.gao^song | Bi hét tiếp: Bước chậm thôi! Tớ hát cho cậu nghe này!
+trung | BI.mua.gao^not HX.dung.da@.95,-.3 | Bi hát dở kinh khủng. Cả làng cắn răng *chịu đựng*.
+NU~dem rong *suong | CO.di.ct@-.8^di1 %Đom_đóm@.7,-.1/1.2 | Nhưng Cốm cứ theo tiếng hát dở đó, đi từng bước, từng bước...
+DR~dem rong | CO.chay.kh@1^di-.1 BI.nhay.ct@-.4^nhay | *Ra tới nơi!* !!CỐM VỀ RỒI!
+trung | ME.om.kh@-.3 CO.om.kh@.3 | Mẹ Bi ôm chầm lấy Cốm. Cả làng thở phào.
+trung | CO.noi.cm@-.45 BI.dung.ng@.45 | Cốm nói khẽ: Cậu là người đầu tiên *trả lời* tớ.
+can | BI.dung.ng^tim | Bi gãi đầu. Lần này Bi không nói bừa nữa.
+trung | BI.noi.cm@-.45 CO.dung.nn@.45 | Hay là... cậu muốn nói gì với bố, để *tớ hét hộ* cho?
+# ket
+NU~sang rong | BI.noi.gao@-.35^song CO.dung.sm@.45 | Sáng hôm sau, hai đứa đứng trên đỉnh núi. Bi hét về phía biển:
+can | BI.noi.gao^song | *Bác ơi! Cốm nhớ bác lắm!*
+trung | BI.dung.nt CO.dung.buon | Núi im re. Biển cũng im re.
+SN trung | SH.cam.ct@-.45^cam=Lá_thư CO.dung.nn@.45 | Mà ba ngày sau, có một *lá thư* gửi tới.
+can | =Lá_thư@0 | Trong thư ghi: Bố nghe thấy rồi. Tuần sau bố về.
+trung | CO.nhay.kh^nhay BI.nhay.ct^nhay | Cốm khóc, mà miệng thì cười toe toét.
+can | =Lá_thư@0 | Tái bút: Con dặn bạn con, hét nhỏ thôi, *cá sợ chạy hết rồi*!
+PC rong | BI.dung.th@0 =Tấm_bảng_viết_tay@.7,-.1 N2.dung.ct@-.9,.2 | Từ đó, ai cần nhắn gì đi xa cũng tới xếp hàng nhờ Bi.
+trung | HX.noi.gi@-.45 BI.dung.nt@.45 | Đứng đầu hàng, là ông hàng xóm: Hét cho ông câu này!
+thap! | BI.noi.gao^song^to1.2 | *TƯƠNG ƠI! TRẢ DÉP CHO ÔNG!* !!TRẢ DÉP!
+trung | %Tương,_chó_của_Bi@0^run =Đôi_dép_tổ_ong@.5,.2*1.7 | Con Tương từ từ ló ra, miệng còn ngậm chiếc dép.
+can | HX.dung.buon^tim | Ông nhận dép, mà mặt lại buồn thiu.
+can! | HX.noi.ng^tim | Thế... thế mai ông lấy cớ gì ra núi, nghe câu *nhớ anh* đây? !!NHỚ ANH! +.5s

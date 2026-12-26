@@ -1,0 +1,89 @@
+tap: 13
+ten: Gọi to thì lớn
+tieude: Ai được gọi tên to nhất sẽ cao vọt lên, và Tèo bị kẹt cổng trường 📏😱 Bi Đến Rồi tập 13
+mota: Ở đây, tên bạn được gọi càng to thì bạn càng lớn. Tèo mê quá, bảo cả trường hét tên mình, rồi lớn bằng cái nhà và không nhỏ lại được nữa...\nNếu được cao thêm, bạn muốn ai gọi tên mình?
+tukhoa: gọi to thì lớn, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, người khổng lồ, tình bạn, phim ngắn 3d, shorts hoạt hình
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #KhongLo #Shorts
+ghim: Mẹ gọi tên bạn to cỡ nào? Tính ra giờ bạn cao mấy mét rồi? 📏😂
+bia: CÀNG GỌI TO/CÀNG CAO
+bia_canh: 34
+# mo
+ST rong+ | TIH.noi.gao@-.7^song BIH.dung.nn@.5 | Coi chừng nhé, ở trường này đừng có gọi tên nhau *to quá*!
+trung | H1.dung.nn@0^to1.5 | Vì ai bị gọi tên to, người đó sẽ... *lớn vọt lên*!
+can | =Thước_đo_chiều_cao@0 | Càng to tiếng, càng cao thêm.
+# vd
+SN trung | ME.noi.gao^song@-.45 BO.dung.nt@.45 | Mẹ gọi bố suốt ngày: Anh ơi! *Anh ơi là anh*!
+PK thap | BO.cui.ng@0*1.5 | Nên bố cao đụng trần, đi đâu trong nhà cũng phải khom lưng.
+SN trung | %Tương,_chó_của_Bi@0*1.0^to2.0 | Con Tương hay ăn vụng, một ngày bị gọi tên bốn chục lần. Giờ nó to bằng *con bò*.
+trung | %Tương,_chó_của_Bi@-.3*1.9 BO.day.da@.8 | Tối nó ngủ, cả nhà phải nằm *dẹp vào mép giường*.
+PC trung | SH.noi.gao@-.4^song N4.dung.nn@.5^to1.35 | Anh giao hàng đứng ngoài ngõ gọi: Chị Lan ơi, có hàng!
+rong | N4.dung.ng@-.6*1.5 N8.dung.nt@.4 N6.dung.nt@1.1 | Cả ngõ có bốn chị Lan. Cả bốn chị cùng cao.
+trung | HX.dung.gi@0 | Ông hàng xóm khó tính thì ngược lại. Chẳng ai gọi, nên *mỗi năm mỗi lùn*.
+can | HX.dung.th | Ông bảo: Khỏe, đỡ tốn vải may quần.
+DR trung | NO.noi.gao@-.5^song %Rùa_nhỏ@.5,.2*2^to1.5 | Có bác nông dân gọi rùa về ăn, giờ con rùa *cõng được cả bác*.
+LH trung | TN.noi.gao@-.45^song H4.dung.so@.45^to1.3 | Còn trong lớp, đứa nào nói chuyện nhiều nhất, thì ngồi bàn cuối.
+# bi
+ST can | BIH.dung.buon | Riêng Bi, Bi *bé nhất lớp*.
+trung | TIH.noi.gao@-.45^song BIH.dung.nt@.45 | Tại cái tên Bi nó ngắn quá. Hét kiểu gì, nghe cũng như *tiếng muỗi kêu*.
+can | BIH.dung.ng | Bi... Bi... Bi... Thấy chưa? !!VO VE!
+trung | BIH.dung.buon@0 =Thước_đo_chiều_cao@.6,-.1 | Năm ngoái một mét hai. Năm nay, một mét hai... *lẻ một sợi tóc*.
+trung | BIH.noi.ng@0 | Mà giọng của Bi cũng nhỏ. Bi gọi ai, người đó chẳng cao thêm chút nào.
+PK trung | BI.noi.cm@-.4 %Mèo_mướp@.45,.1*1.3 | Bi gọi con mèo, con mèo tưởng gió lùa qua cửa.
+HL trung | H2.noi.nt@-.4 BIH.noi.ng@.45 | Có khi còn hơi... *thấp xuống*. Nên chẳng ai thích Bi gọi.
+rong | BIH.ngoi.buon | Bi quen rồi. Chụp hình lớp, Bi luôn ngồi hàng đầu, cạnh cái chậu cây.
+# rac
+SC rong | TN.noi.ct@0 =Quả_bóng_đá@.6,.3 | Rồi tới trận bóng, lớp Bi gặp lớp bên cạnh.
+trung | DT.dung.th@-.4*1.5 TEH.dung.so@.55 | Bên kia có một thằng, tên là Trương Hoàng Long, cao *hai mét*.
+can | TEH.dung.cg^than | Tèo nảy ra một ý.
+trung | TEH.noi.gao@0^song | Các bạn! Hô tên tớ đi! Hô *thật to* vào!
+rong! | H1.noi.gao@-1^song H2.noi.gao@0,-.2^song H3.noi.gao@1^song | Tèo! Tèo! *Tèo ơi!* !!TÈO! TÈO!
+thap! | TEH.dung.ct@0^to1.6 | Tèo cao thêm một khúc.
+rong! | TEH.dabong.ct@-.3*1.6 =Quả_bóng_đá@.6,.1/.6^xoay4 =Khung_thành@1.1,-.8 | Tèo sút một phát, bóng bay *thủng lưới*!
+trung | TEH.noi.th@0*1.6 | Sướng quá, Tèo gào lên: Nữa! Nữa đi các bạn!
+rong! | HP.noi.gao@-1^song BV.noi.gao@-.3,-.2^song CG.noi.gao@.4^song H5.noi.gao@1.1^song | Thầy cô cũng hô. Bác bảo vệ cũng hô. *Cả phố* cùng hô! !!TÈO ƠI!!!
+# khung
+SC xa! | TEH.dung.nn@0,-.5*2.2^to1.5 H1.lui.so@-1.1,.6 | Và Tèo lớn. Lớn nữa. *Lớn mãi*...
+trung | TEH.dung.so@0*2.6 H2.chay.so@-.9,.6*.8 | Thôi! Dừng lại! Tớ đủ rồi!
+rong | TEH.dung.so@0,-.5*2.6 =Khung_thành@.6,.3*.7 | Hai chân Tèo giẫm bẹp cái khung thành, như giẫm *hộp diêm*.
+rong | H2.lui.so TN.lui.so H3.lui.so | Mà hễ ai kêu: Trời ơi *Tèo*! Là nó lại lớn thêm chút nữa.
+ST xa | TEH.dung.kh@0,-.4*2.6 =Cổng_trường@0,.2*.8 | Tèo chạy về trường, thì *kẹt luôn* ở cổng. !!KẸT!
+trung | HP.noi.so@-.4 BV.day.da@.4 | Bác bảo vệ đẩy đằng trước, thầy hiệu trưởng kéo đằng sau.
+can | TEH.khoc.kh | Tèo sợ quá, òa khóc.
+rong *mua | H1.chay.gao@-.8^doi=Ô_che_mưa^di.5 BIH.chay.gao@.3^doi=Ô_che_mưa^di.5 | Mỗi giọt nước mắt to bằng *cái chậu*. Sân trường bắt đầu ngập.
+trung | TR.noi.so^song | Bác trưởng thôn hét: Không ai được gọi tên nó nữa!
+trung | TR.dung.xiu | Thằng Tèo ấy! Ấy chết... !!ẤY CHẾT!
+xa! | TEH.khoc.kh@0,-.6*2.7^to1.15 =Cổng_trường@0,.2*.8^run | Rắc... rắc... Cái mái trường *nứt* rồi.
+trung | HP.dung.xiu | Thầy hiệu trưởng lẩm bẩm: Trường mới *sơn lại* hôm qua mà.
+trung | N8.khoc.kh@0 | Mẹ Tèo chạy tới, bịt miệng lại, chỉ dám khóc trong lòng.
+# lang
+ST~chieu trung | TEH.dung.kh@0*2.4 | Trời tối dần. Tèo to đùng, mà ngồi co ro, *cô đơn* lắm.
+trung | BIH.nhin.buon | Không ai dám tới gần. Không ai dám gọi.
+# nghi
+can | BIH.dung.tinh^than | Khoan. Gọi to thì lớn. Vậy *gọi nhỏ* thì sao?
+trung | BIH.dung.nn^d2=dem | Bữa đó Bi gọi bạn kia, bạn kia hơi thấp xuống mà!
+can | BIH.dung.ct^sang | Mà cả trường này, có ai gọi nhỏ bằng *Bi* đâu!
+# giai
+rong | BIH.treo.th@0,0/.8 =Thang_sắt@0,-.15*1.2 | Bi bắc thang, leo lên vai Tèo.
+trung | BIH.ngoi.cm@.55,.2/1.1*.7 TEH.dung.kh@-.1*2 | Bi ghé sát vào tai Tèo, thì thầm:
+can | BIH.noi.cm | *Tèo ơi...*
+trung | TEH.dung.nn@0*2.2^nho.85 | Tèo sụt sịt. Tèo... nhỏ đi một chút!
+can | BIH.noi.sm | Tèo ơi, mai đi học, tớ để dành cho cậu nửa cái bánh bao nhé.
+trung | TEH.dung.cm@0*1.9^nho.85 | Nhỏ thêm chút nữa.
+can | BIH.noi.sm | Tèo ơi, hồi nãy cậu sút đẹp lắm. Không cần to, vẫn *đẹp*.
+trung | TEH.dung.ng@0*1.5^nho.8 | Lại nhỏ nữa. Người Tèo mềm ra như cục bột.
+trung | N8.noi.sm@-.45^tim TEH.dung.sm@.45*1.25 | Mẹ Tèo cũng bước tới, gọi thật khẽ: *Tèo ơi, về ăn cơm con*.
+rong | H1.noi.cm H2.noi.cm H5.noi.cm | Ở dưới sân, cả lớp cũng thì thầm theo Bi, nhỏ như tiếng lá rơi.
+trung! *lapl | TEH.om.kh@.15 N8.om.kh@-.3 | Bụp! Tèo nằm gọn trong lòng mẹ, *vừa khít*.
+rong *giay | H1.nhay.ct^nhay HP.votay.ct H2.nhay.ct^nhay BV.votay.ct | Cả trường suýt hô tên Tèo, may mà bịt miệng kịp.
+trung | TEH.noi.ng@-.45 BIH.dung.ng@.45 | Tèo lí nhí: Tớ cứ tưởng phải to, người ta mới *thương*.
+# ket
+ST~sang trung | HX.dung.gi@.4 BIH.noi.cm@-.45 | Từ đó, ai lỡ to quá, đều tới nhờ Bi gọi nhỏ cho một tiếng.
+rong | %Tương,_chó_của_Bi@.2*1.7^nho.6 BIH.noi.cm@-.8 | Con Tương về lại bằng con chó. Cả nhà *lấy lại được cái giường*.
+SN trung | ME.noi.cm@-.4 BO.dung.ct@.45^nho.85 | Mẹ cũng tập gọi bố nhỏ lại. Bố khỏi phải *khom lưng* nữa.
+trung | H1.noi.ct@-.45 BIH.dung.ng@.45 | Cả lớp áy náy: Mà cậu vẫn bé nhất. Để bọn tớ hô cho cậu cao nhé!
+can | BIH.noi.cm | Bi cười: Thôi, tớ bé, tớ *chui đâu cũng lọt*.
+SN~chieu trung | BI.ngoi.sm =Truyện_tranh@.5,.3*2 | Chiều hôm đó, Bi đang nằm đọc truyện, chưa rửa bát.
+BE trung | ME.dung.gi@-.3 =Chồng_bát@.5,0*1.6 | Trong bếp, mẹ nhìn chồng bát. Mẹ *hít một hơi*...
+thap! | ME.noi.gao^song^to1.2 | *BIIIIIII!* !!BIIIIII!!!
+SN xa! | BI.dung.gao@0,-.3*2.0^to1.8 | *VÚT!*
+can! | BI.dung.xiu | Hóa ra tên ngắn, không phải là không gọi to được. Chỉ là *chưa phải mẹ gọi* thôi! +.5s

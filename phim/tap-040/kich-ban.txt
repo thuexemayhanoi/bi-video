@@ -1,0 +1,88 @@
+tap: 40
+ten: Nặng theo bí mật
+tieude: Mỗi bí mật nặng nửa ký, mẹ Bi bước lên cầu thang là gãy 🤫⚖️ Bi Đến Rồi tập 40
+mota: Ở phố này, giữ một bí mật trong lòng là nặng thêm nửa ký. Bác thợ cắt tóc nặng nhất phố vì nghe quá nhiều chuyện. Còn mẹ Bi dạo này đi tới đâu, sàn nhà lún tới đó...\nBạn đang giữ mấy bí mật? Tính ra nặng thêm bao nhiêu ký?
+tukhoa: nặng theo bí mật, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, bí mật của mẹ, sinh nhật, phim ngắn 3d, shorts hoạt hình
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #BiMat #Shorts
+ghim: Bạn đang giữ mấy bí mật? Không cần kể, chỉ cần báo số ký 🤫⚖️
+bia: GIỮ BÍ MẬT/NẶNG THÊM KÝ
+bia_canh: 3
+# mo
+PC rong+ | N4.noi.cg@-.4 N8.dung.nn@.4 | Tớ kể cậu nghe cái này, *đừng nói ai* nhé!
+trung | N8.dung.cg@0 | Ở chỗ khác, bạn gật đầu là xong.
+can! | N8.dung.nn@0^nang | Còn ở phố của Bi, bạn *nặng thêm nửa ký* ngay! !!BỊCH!
+# vd
+PC trung | N5.dung.xiu@0*1.3 =Ghế_xoay@.7,-.2 | Vì ở đây, mỗi bí mật nặng đúng nửa ký. Nặng nhất phố, là *bác thợ cắt tóc*.
+trung | N8.ngoi.cg@-.35 N5.dung.xiu@.4*1.25 | Ai ngồi xuống ghế, cũng kể. Bác nghe *hai mươi năm*.
+trung! | N5.dung.xiu@0*1.25^nang | Giờ bác *hai trăm mười ký*. Cắt tóc, phải đứng dưới hầm.
+VP trung | N4.di.da@0^di.3 | Cô thư ký của giám đốc, đi thang máy phải *đi một mình*.
+trung | BV.dung.cg@-.4 =Chuồng_gà@.5,-.2 | Bác bảo vệ biết ai trèo rào trốn học, nên cái ghế của bác, *mỗi tháng thay một lần*.
+QT trung | TR.dung.da@0^nang | Bác trưởng thôn giữ chuyện của cả phố, nên không ai dám mời bác *lên thuyền*.
+PC trung | HX.dung.gi@0 =Cái_cân@.6,.0*.9 | Ông hàng xóm khó tính thì chẳng ai kể gì. Nhẹ hều.
+trung | BC.noi.ct@0 =Sạp_cá@.6,-.3 | Còn bà bán cá thì *nhẹ nhất phố*.
+trung | BC.noi.ct@-.45 BR.dung.nn@.45 | Vì bí mật nào vào tai bà, năm phút sau, *cả chợ đều biết*.
+can | BC.noi.cg | Bà bảo: Tôi có kể ai đâu. Tôi chỉ *hỏi lại cho chắc*!
+# bi
+SN can | BI.dung.ng | Còn Bi, bụng Bi cũng *không giữ được cái gì*.
+trung | TI.noi.cg@-.45 BI.dung.nt@.45 | Tí nói nhỏ: Tớ thích bạn lớp trưởng. Bí mật nhé!
+trung! | BI.dung.da@0^nang | Bịch. Nặng quá. Bi chịu không nổi.
+trung! | BI.noi.gao@0^song | *TÍ THÍCH LỚP TRƯỞNG!* !!TÍ THÍCH!
+trung | BI.dung.sm@.45^bay.2 TI.dung.xiu@-.45 | Phù. Nhẹ rồi. Còn Tí thì... *muốn chui xuống đất*.
+BE trung! | BI.noi.gao@.4^song BO.dung.so@-.45 | *BỐ ĂN VỤNG GIÒ!* Bố nhìn Bi, như nhìn *kẻ phản bội*.
+rong | H1.lui.nt@-.8 BIH.dung.ng@0 H2.lui.nt@.8 | Nên có chuyện gì, người ta cũng chừa Bi ra.
+trung | TI.noi.gi@-.45 BI.dung.ng@.45 | Tí bảo: Kể cho cậu, thà tớ *dán lên cột điện*.
+can | BI.dung.buon | Bi nhẹ nhất lớp. Mà cũng... *hơi buồn*.
+# rac
+PK rong | ME.di.da@0^di.4 | Dạo này, trong nhà Bi có chuyện lạ.
+trung! | ME.dung.da@0^nang | Mẹ bước tới đâu, *sàn nhà lún* tới đó.
+trung | ME.ngoi.nn@0 =Ghế_gỗ@.6,-.1^nghieng70 | Mẹ ngồi xuống, ghế gãy. Mẹ nằm xuống, *giường kêu răng rắc*.
+trung | BO.noi.nt@-.45 ME.dung.ng@.45 | Bố hỏi: Em ăn gì mà nặng thế? Mẹ cười: *Có tuổi rồi* mà anh.
+trung | MI.noi.nt@-.45 BI.dung.nt@.45 | Mít thì thầm: Anh ơi, mẹ đang *giữ bí mật* đấy.
+trung | BI.noi.nt@-.45 ME.dung.cm@.45 | Bi hỏi: Mẹ ơi, có chuyện gì không? Mẹ xoa đầu Bi: Không có gì đâu con.
+trung! | ME.dung.da@0^nang | *Bịch.* Lún thêm một chút nữa. !!BỊCH!
+trung | ME.di.xiu@0^cam=Gậy_tre^di.3 | Tới cuối tháng, mẹ phải *chống gậy tre* mà đi.
+trung | ME.cam.cm@-.3^cam=Tô_bún N3.dung.nt@.5 | Vậy mà mẹ vẫn bán bún. Vẫn cười. Vẫn nói: *Không sao*.
+PN~dem trung | ME.dem.buon@0 | Đêm đêm, Bi thấy mẹ ngồi một mình, đếm đi đếm lại *mấy đồng tiền lẻ*.
+# khung
+PK~toi rong *gio | ME.treo.da@0,0/.6 =Cầu_thang@0,-.2 | Một đêm mưa, mẹ leo lên gác, lấy chăn cho Mít.
+trung! | ME.dung.so@0^run =Cầu_thang@.4,-.3^run | Rắc. *Rắc rắc*.
+rong! *bui | ME.nga.gao@0^roi1.5 =Cầu_thang@.4,-.3^no | *Rầm!* Cái cầu thang gãy đôi! !!RẦM!
+trung *bui | ME.dung.xiu@0,0/-.6 | Mẹ rơi xuống, lún qua sàn nhà. *Lún tới ngang ngực*.
+trung | BO.day.da@-.4^run ME.dung.xiu@.3,0/-.6 | Bố kéo. *Không nhúc nhích*.
+rong | HX.day.da@-.9 BO.day.da@-.2 N5.day.da@.5 XO.day.da@1.1 | Hàng xóm chạy tới, tám người cùng kéo. *Không nhúc nhích*.
+trung | XO.dung.xiu@0^run | Bác xe ôm đem cả dây kéo xe ra. *Đứt dây*.
+trung! | ME.dung.so@0,0/-.75^run | Mà mẹ, vẫn *từ từ lún xuống*.
+trung | BS.noi.so@0 | Bác sĩ hét: Phải nói ra! Chị phải *nói ra* mới nhẹ được!
+can | ME.dung.kh | Mẹ mím môi, lắc đầu: *Không. Không nói được*.
+trung | MI.khoc.kh@0 | Mít khóc thét lên.
+# lang
+trung | BI.dung.kh@0 | Bi đứng đó, hai tay buông thõng.
+can | BI.dung.buon | Mẹ không nói... vì *không muốn ai nặng thay mẹ*.
+# nghi
+can | BI.dung.nt | Mà bí mật kể cho một người, thì nặng *chia đôi*.
+can | BI.dung.tinh^than | Khoan! Vậy thì để *con giữ một nửa*!
+# giai
+trung | BI.quy.cm@-.3 ME.dung.kh@.35,0/-.75 | Bi quỳ xuống, ghé sát tai vào miệng mẹ.
+can | BI.noi.cm | Mẹ nói cho mình con thôi. Con hứa, lần này... *con giữ được*.
+trung | ME.dung.kh@.35,0/-.75 BI.dung.buon@-.3 | Mẹ nhìn Bi thật lâu. Rồi mẹ *thì thầm*.
+can | BI.dung.nn | Mắt Bi mở to.
+can | BI.dung.kh | Mẹ đã *bán chiếc nhẫn cưới*. Để đóng tiền học cho Bi.
+trung! | BI.dung.da@0^nang^run | *Bịch!* Bi nặng trĩu. Nặng tới run cả đầu gối. !!BỊCH!
+trung | BI.dung.da@0^run | Miệng Bi muốn bật ra. Bi *cắn răng lại*.
+trung | BI.dung.tinh@-.3 ME.dung.nn@.35,0/-.35 | Bi không nói. Bi *đứng vững*. Và mẹ, nhẹ đi một nửa.
+trung | BO.noi.so@-.45 BI.dung.da@.45^run | Bố hỏi: Mẹ nói gì thế con? Bi lắc đầu: *Con hứa rồi*.
+rong! | BI.day.da@-.9 BO.day.da@-.3 HX.day.da@1.0 ME.dung.ct@.35^roi-1 | Kéo! *Lên rồi!*
+trung | ME.om.kh@-.2 BI.om.kh@.3 | Mẹ ôm Bi. Hai mẹ con, chia nhau *một cục nặng*.
+PC trung | BI.di.da@0^di.4^nang | Từ hôm đó, Bi đi học, *huỳnh huỵch* như con voi con. Ai hỏi, Bi cũng chỉ cười.
+trung | BO.dung.kh@0 | Bố nhìn bàn tay trống của mẹ. Bố *hiểu rồi*.
+trung | BO.quy.kh@-.35 =Nhẫn_vàng@.0,.3*1.6^sang ME.dung.kh@.45 | Một tháng sau, bố chạy thêm mấy chuyến hàng, *chuộc lại chiếc nhẫn*.
+trung *lapl | ME.dung.sm@-.4^bay.25 BI.dung.ct@.45^bay.25 | Hết bí mật. Hai mẹ con nhẹ tênh, *hổng cả chân*.
+# ket
+SN trung | TI.noi.nt@-.45 BI.dung.th@.45 | Từ đó, ai cũng tin Bi. Vì Bi *biết giữ* rồi.
+PC rong | N4.di.da@-.9^nang TI.di.da@0^nang HX.di.da@.9^nang | Rồi tới gần sinh nhật Bi, lạ lắm. *Cả phố* đi đâu cũng huỳnh huỵch.
+trung! | EB.dung.cg@0^nang | Tới em bé nhà bên cũng *lún nhẹ*.
+trung | BI.noi.nt@-.45 HX.dung.ng@.45^nang | Bi hỏi: Ủa, ai cũng giữ bí mật gì thế? Ông hàng xóm ấp úng: *Không, không có gì!* Bịch.
+PK rong | ME.cam.cg@-1^cam=Bánh_sinh_nhật BO.dung.cg@-.4,-.2 TI.dung.cg@.3 HX.dung.cg@.9,-.2 | Tối đó, bảy mươi người, trốn trong phòng khách nhà Bi, *nín thở*.
+trung | BI.gocua.nt@-.3 =Cửa_gỗ@.5,-.2 | Bi mở cửa...
+rong! *bui | ME.dung.gao@-.8,0/-.7 BO.dung.gao@0,-.2/-.7 HX.dung.gao@.8,0/-.7 | *RẦM!* Nguyên cái sàn nhà... sập! !!RẦM!
+can! | BI.dung.nn | Từ dưới hố, vọng lên tiếng hát: *Mừng ngày sinh nhật Bi...* !!MỪNG SINH NHẬT! +.5s

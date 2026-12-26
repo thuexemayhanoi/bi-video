@@ -1,0 +1,80 @@
+tap: 44
+ten: Ngón cái chỉ đường
+tieude: Ngón tay cái luôn chỉ về nơi bạn thuộc về, của Bi thì quay vòng vòng 👍🏡 Bi Đến Rồi tập 44
+mota: Ở phố này, ngón tay cái của ai cũng tự chỉ về nơi người đó thuộc về. Bà ngoại lên phố ở, mà ngón cái cứ chỉ về quê. Còn ngón cái của Bi thì cứ quay vòng vòng như cái la bàn hỏng...\nNgón cái của bạn đang chỉ về đâu?
+tukhoa: ngón cái chỉ đường, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, bà ngoại, về nhà, phim ngắn 3d, shorts hoạt hình
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #VeNha #Shorts
+ghim: Ngón cái của bạn chỉ về đâu? Của tôi chỉ thẳng... cái giường 👍😂
+bia: NGÓN CÁI/CHỈ VỀ NHÀ
+bia_canh: 3
+# mo
+PC rong+ | N3.noi.nt@-.4^cam=Bản_đồ N6.chi.ct@.45 | Đi lạc thì mở bản đồ ra xem, đúng không?
+trung | N6.dung.th@0 | Ở phố của Bi, khỏi cần. Chỉ cần giơ *ngón tay cái* lên.
+can! | N6.dung.ct@0^sang | Vì nó luôn tự quay, chỉ về đúng nơi bạn... *thuộc về*! !!TÁCH!
+# vd
+PK trung | BO.dung.ng@-.35 =Sofa_gỗ@.5,-.3 | Đi làm mệt, ngón cái của bố chỉ thẳng về *cái ghế sofa*.
+trung | ME.dung.gi@-.4 BO.dung.so@.45 | Mẹ lườm một cái. Nó từ từ quay lại, chỉ vào *mẹ*.
+PC trung | N3.quy.sm@-.4^tim N4.dung.sm@.45^tim | Anh kia khỏi cần tỏ tình. Anh giơ ngón cái lên, nó chỉ *vào cô ấy*. Xong.
+trung | N1.dung.so@-.45 GD.dung.nt@.45 | Anh nhân viên họp với sếp, ngón cái cứ chỉ *ra phía cửa*.
+trung | N1.dung.xiu@0 | Anh phải ngồi lên bàn tay suốt ba tiếng.
+PC trung | %Mèo_mướp@0*1.7 | Con mèo cũng giơ ngón cái. Nó chỉ về *sạp cá*.
+QT trung | N9.dung.th@0 | Có chị mua cái nhà to năm tầng, mà ngón cái vẫn chỉ về *cái phòng trọ cũ*, nơi có mấy đứa bạn.
+PC trung | HX.dung.gi@0 | Ngón cái của ông hàng xóm khó tính thì chỉ... *vào chính ông*.
+can | HX.dung.buon | Ông bảo: Tôi thuộc về tôi! Nghe thì oai, mà *hơi buồn*.
+# bi
+SN can | BI.dung.nt | Còn Bi thì sao? Ngón cái của Bi... *bị hỏng*.
+trung | BI.dung.xiu@-.35 =La_bàn@.45,.2*1.9^xoay3 | Nó không chỉ về đâu hết. Nó cứ *quay vòng vòng*, như cái la bàn say sóng.
+trung | BI.dung.ng@0 | Sáng chỉ bên trái. Trưa chỉ bên phải. Tối, chỉ *lên trần nhà*.
+LH trung | TEH.noi.cg@-.45 BIH.dung.buon@.45 | Tèo chọc: Chắc cậu *không thuộc về đâu cả*!
+trung | BI.nhin.buon@-.3 =La_bàn@.45,.2*1.9 | Đi dã ngoại, ai cũng tự tìm được đường về. Mỗi Bi là phải *buộc dây* vào cô giáo.
+trung | MI.noi.cm@-.45 BI.dung.buon@.45 | Mít an ủi: Không sao đâu anh, *quạt cũng quay* mà.
+can | BI.dung.buon | Bi nghe xong, *buồn hơn*.
+# rac
+PC rong | BA.dung.cm@0^cam=Vali BO.cam.ct@.7^cam=Vali ME.om.sm@-.7 | Rồi năm đó, bà ngoại tuổi cao, mẹ đón bà *lên phố ở*.
+PN trung | BA.dung.cm@-.35 =Giường@.4,-.4 | Bà có phòng riêng, có quạt, có tivi, có *nước nóng*.
+trung | MI.om.sm@-.35 BA.dung.sm@.35 | Mít đòi ngủ chung với bà. Bi *nhường bà cái gối* êm nhất nhà.
+trung | ME.noi.ct@-.45 BA.dung.cm@.45 | Mẹ hỏi: Mẹ ở đây có thích không? Bà nói: *Thích lắm con*.
+can | BA.dung.buon | Mà ngón cái của bà, cứ chỉ ra *ngoài cửa sổ*. Về phía quê.
+trung | BA.dung.ng@0^doi=Khăn_quàng_khổng_lồ | Bà lấy khăn quấn tay lại, nói: *Tay bà lạnh*.
+trung | BI.nhin.nt@-.4 BA.dung.buon@.45 | Chỉ có Bi là thấy. Đêm nào bà cũng ngồi, *nhìn theo ngón cái*.
+trung | BA.noi.cm@0 | Bà hay lẩm bẩm: Không biết con gà ai cho ăn. Không biết *cây bưởi* có ra hoa.
+# khung
+PC~dem rong *gio | BA.di.buon@-.6^cam=Vali^di1 | Rồi một đêm, bà thức dậy. Bà già rồi, *lúc nhớ lúc quên*.
+trung *gio | BA.di.cm@0^cam=Vali^di.6 | Bà nhìn ngón cái, rồi cứ thế mà đi. *Đi bộ về quê*. Một trăm cây số.
+PN~dem trung | ME.dung.so@-.35 =Giường@.4,-.4 | Ba giờ sáng, mẹ mở cửa phòng. *Giường trống không*. !!MẸ ƠI!
+PC~dem rong *gio *mua | BO.chay.so@-.9^cam=Đèn_pin^di.8 ME.chay.so@-.1^di.8 XO.chay.so@.7^cam=Đèn_pin^di.5 | Cả nhà lao ra đường. Trời bắt đầu mưa.
+trung *mua | XO.noi.so@0 | Bác xe ôm chạy khắp ngả. *Bốn con đường*, đường nào cũng tối.
+trung *mua | HX.di.gi@0^cam=Ô_che_mưa^codoi2^di.4 | Ông hàng xóm cũng xách ô chạy ra: *Bà ấy hay cho tôi rau*, tìm nhanh lên!
+trung *mua | ME.khoc.kh@0 | Mẹ khóc: Mẹ tôi mắt mờ, chân yếu, *đi được bao xa* đâu!
+rong *mua | BO.noi.gao@-.5^song ME.noi.gao@.4^song | Gọi mãi, chỉ có tiếng mưa trả lời.
+DL:dem~dem trung *mua | BA.ngoi.xiu@0^cam=Vali =Cây_cổ_thụ@.5,-.7*.7 | Bà ngồi thụp dưới gốc cây, ôm va li, *không nhớ mình đang đi đâu* nữa.
+# lang
+PC~dem trung *mua | BI.dung.buon@0 | Bi đứng ở ngã tư. Bi giơ ngón cái lên.
+can *mua | BI.dung.kh | Nó vẫn *quay vòng vòng*. Đúng lúc này mà cũng hỏng.
+# nghi
+trung *mua | BI.dung.nt@-.35 ME.di.so@.5^di.5 | Mẹ chạy ngang qua. Ngón cái... *quay theo mẹ*.
+trung *mua | BI.dung.nn@-.35 BO.di.so@.5^di.5 | Bố chạy ngang qua. Ngón cái... *quay theo bố*.
+can *mua | BI.dung.tinh^than | Khoan! Nó đâu có hỏng! Nó quay, vì nó chỉ về *những người Bi thương*!
+can *mua | BI.dung.ct^sang | Mà mọi người thì *cứ đi qua đi lại*!
+# giai
+trung *mua | BI.noi.gao@0^song | Mọi người *đứng yên*! Đứng yên hết đi ạ!
+rong *mua | BO.dung.nn@-.9 ME.dung.nn@0,-.3 MI.dung.nn@.9 BI.dung.tinh@.2,.5*.9 | Bố đứng yên. Mẹ đứng yên. Mít đứng yên.
+can! *mua | BI.dung.tinh^sang | Ngón cái quay chậm lại... chậm lại... rồi *chỉ thẳng về hướng đông*! !!TÁCH!
+rong! *mua | BI.chay.tinh@-.4^di1 BO.chay.so@.5^di1 ME.chay.so@1.1,-.2^di1 | *Bà ở đằng kia!* Cả nhà chạy theo ngón tay của Bi.
+DL:dem~dem rong *mua | BI.chay.tinh@-.4^di1 ME.chay.so@.5^di1 | Qua cây cầu. Qua hàng tre. Ngón cái *nóng dần lên*.
+trung *mua | BI.noi.gao@-.35^song BA.dung.nn@.45 =Cây_cổ_thụ@.6,-.8*.7 | *Bà ơi!* !!BÀ ƠI!
+trung | BA.dung.kh@.4 BI.om.kh@-.15 | Bà ngước lên, ngơ ngác: Cháu là... *cháu nhà ai*?
+trung | BI.dung.kh@-.3^doi=Khăn_quàng_khổng_lồ BA.dung.buon@.4 | Bi tháo khăn của mình, quàng vào cổ bà.
+can | BI.noi.kh | Bi giơ ngón cái lên. Nó chỉ *thẳng vào bà*, run run.
+trung | BA.noi.kh@0 | Bà nhìn ngón tay ấy thật lâu. À... *cháu nhà bà*.
+rong *lapl | ME.om.kh@-.6 BA.om.kh@-.05 BI.om.kh@.4,.1 BO.om.kh@.9 | Mẹ ôm bà: Con xin lỗi. Con cứ tưởng có nước nóng, là *mẹ vui rồi*.
+# ket
+NB~sang rong | BA.vay.sm@0 =Chum_nước@.7,-.3 %Gà_trống_và_gà_mái@-.7,.1*1.2 | Từ đó, cứ thứ sáu là cả nhà đưa bà về quê. *Con gà mừng rối rít*.
+trung | BA.dung.sm@-.35 =Cây_cảnh@.45,-.2 | Cây bưởi nở trắng vườn.
+rong | BO.ngoi.ct@-.9 BA.ngoi.sm@-.3 BI.ngoi.ct@.3 ME.ngoi.sm@.9 =Mâm_cơm@0,.5 | Một chiều, cả nhà ngồi ăn cơm. Bà gỡ cái khăn quấn tay ra.
+can! *lapl | BA.dung.kh^sang | Ngón cái của bà không chỉ ra cửa nữa. Nó chỉ vào *giữa mâm cơm*.
+trung | HX.dung.ng@-.35 BI.noi.ct@.45 | Ông hàng xóm cũng được mời. Ngón cái ông run run, lần đầu tiên... *quay ra ngoài*.
+trung | ME.noi.sm@-.45 BO.dung.ct@.45 | Mẹ cười: Còn anh, ngón cái của anh chỉ vào ai đấy?
+trung | BO.noi.th@0 | Bố giơ tay lên, tự tin: Chỉ vào *em* chứ ai!
+trung | BO.dung.so@-.3 =Tủ_lạnh@.5,-.3 | Ngón cái quay... quay... rồi đứng lại.
+can! | =Tủ_lạnh@0,0*1.1^sang | *Cái tủ lạnh.* !!TỦ LẠNH! +.5s

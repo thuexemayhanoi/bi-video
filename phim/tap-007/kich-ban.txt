@@ -1,0 +1,95 @@
+tap: 7
+ten: Tên gọi theo tuần
+tieude: Tuần này làm gì nhiều nhất thì mang tên đó, và bố Bi mất tên BỐ 🏷️ Bi Đến Rồi tập 7
+mota: Ở khu phố này, tên của bạn tự đổi theo việc bạn làm nhiều nhất trong tuần. Tí thành Ngoáy Mũi, mẹ thành La Hét. Còn bố của Bi, vì đi làm suốt, đang mất dần cái tên quan trọng nhất...\nTheo luật này, tuần này tên bạn là gì?
+tukhoa: tên gọi theo tuần, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, bố và con, gia đình, phim ngắn 3d, shorts hoạt hình
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #BoVaCon #Shorts
+ghim: Tuần này bạn làm việc gì nhiều nhất? Tên mới của bạn đây 👉
+bia: BỐ BỊ/MẤT TÊN
+bia_canh: 40
+# mo
+PC rong+ | TI.vay.ct@-.5 =Bảng_tên_phát_sáng@.45,.1*1.5 | Bạn ơi, bạn tên gì?
+trung | BI.noi.ct | Ở phố của Bi, câu đó phải hỏi lại *mỗi sáng thứ hai*.
+can | =Bảng_tên_phát_sáng@0^sang | Vì trong tuần, việc nào bạn làm *nhiều nhất*, thì đó là tên của bạn!
+# vd
+SN trung | TI.dung.ng@-.35 =Bảng_tên_phát_sáng@.5,.1*1.4 | Tí, tuần rồi tên là... *Ngoáy Mũi*.
+trung | TI.dung.nt | Tuần trước nữa, cũng là Ngoáy Mũi.
+PK trung | ME.noi.gi^song | Mẹ thì tên là *Dọn Giùm Cái*.
+trung | ME.chi.gi@-.45 MI.lui.so@.45 | Vì ngày nào mẹ cũng la: Dọn giùm cái! Dọn giùm cái!
+PC trung | HX.noi.gi | Ông hàng xóm tên *Hừ*.
+can | HX.dung.gi | Ai chào ông cũng hừ một tiếng.
+trung | BR.noi.ct@-.4 =Sạp_rau@.6,-.3 | Bà bán rau tên *Bớt Cho Hai Nghìn*.
+trung | SH.gocua.ct@-.45^cam=Hộp_quà N4.dung.nn@.45 | Anh giao hàng tên là *A Lô Chị Ơi*.
+rong | N1.chay.gao@-1.1^di-.4 N3.ngu.nguu@.7^zz | Còn có người tên *Trễ Giờ*, có người tên *Năm Phút Nữa*.
+trung | %Mèo_mướp@0*1.7 | Con mèo mướp thì tên là Ngủ, từ lúc đẻ ra tới giờ.
+LH trung | TEH.dung.cg@-.4 =Bảng_tên_phát_sáng@.45,.1*1.4 | Thằng Tèo tên là *Không Phải Em*.
+can | TEH.lui.so | Vì hễ thầy nhìn tới, là nó nói câu đó đầu tiên.
+QT trung | TR.viet.xiu =Chồng_sách@.7,.1*1.4 | Bác trưởng thôn làm lại sổ hộ khẩu *mỗi tuần*, bạc cả đầu.
+# bi
+SN can | BI.dung.buon | Còn Bi, Bi *không có tên* nào cả.
+trung | BI.viet.ct@-.4 =Hộp_màu_vẽ@.45,.15*1.4 | Tại Bi làm gì, cũng làm một chút rồi bỏ.
+trung | BI.dabong.ct@-.3 =Quả_bóng_đá@.45,.3^nhay | Vẽ một chút, đá bóng một chút,
+trung | BI.cam.ct^cam=Bình_tưới_cây =Cây_cà_chua@.6,.1 | tưới cây một chút, rồi quên luôn cái cây.
+trung | BI.trong.ct | Học đánh trống được một buổi sáng. Buổi chiều, cho Tương làm ổ.
+trung | %Rùa_nhỏ@.5,.2*2 BI.dung.nt@-.4 | Bi hứa dạy con rùa chạy. Dạy được *hai bước*.
+can | =Bảng_tên_phát_sáng@0^lac | Nên bảng tên của Bi cứ nhấp nháy, *trống trơn*.
+LH trung | TN.noi.nt@-.45 BIH.dung.ng@.45 | Thầy Nghiêm điểm danh: Em gì đó ơi!
+rong | H1.omb.ct BIH.dung.buon H3.omb.ct | Cả trường gọi Bi là *Em Gì Đó*.
+PC trung | N4.noi.nt@-.45 BI.dung.ng@.45 | Ra phố, có người còn tưởng Bi mới chuyển tới.
+# rac
+SN trung | BO.vay.ct@-.45 MI.nhay.ct@.45^nhay | Nhưng chuyện này, là chuyện của *bố*.
+trung | BO.be.ct@-.2 MI.dung.sm@.55 | Hồi trước, bảng tên của bố sáng lắm. Ghi là: *Bố của Bi và Mít*.
+trung | BO.dung.ct MI.om.sm | Vì cả tuần, bố chơi với hai anh em nhiều nhất.
+trung | BO.boi.ct@-.3 MI.ngoi.ct@.3,0/.35 | Lúc làm ngựa, lúc làm thuyền, lúc làm cái cầu trượt.
+XM trung | BO.quy.da@-.3 =Xe_máy@.6,-.1 | Rồi bố mở tiệm sửa xe.
+rong | BO.quy.xiu@-.7 =Xe_máy@.3,-.2 =Lốp_xe@1.1,.2 | Xe hỏng nhiều quá. Bố về trễ một bữa, rồi trễ hai bữa,
+XM~toi trung | BO.quy.xiu@-.3 =Hộp_đồ_nghề@.5,.2*1.4 | rồi bữa nào cũng *nửa đêm* mới về.
+PK trung | MI.dung.buon@-.45 ME.dung.buon@.45 =Mâm_cơm@0,.4 | Mâm cơm phần bố, hâm đi hâm lại ba lần.
+SN~sang can | =Bảng_tên_phát_sáng@0^run | Sáng thứ hai, bảng tên của bố đổi thành: *Sửa Xe Khuya*.
+can | BO.dung.nn | Bố cười: Kệ, tên gì mà chẳng được.
+XM trung | BO.quy.da@-.3 =Xe_máy@.6,-.1 | Rồi bố lại đi làm. Tuần sau, vẫn Sửa Xe Khuya. Tuần sau nữa, cũng vậy.
+# khung
+QT rong | TR.noi.so@-.45 BI.dung.so@.45 | Bác trưởng thôn chạy tới, mặt tái mét.
+trung | TR.noi.so^song | Bác nói: Tên cũ mà mất *bốn tuần liền*, là mất *luôn*!
+can | TR.dung.so | Mà bố cháu, mất *ba tuần* rồi đó!
+PK~toi trung | MI.dung.nt@-.45 BO.dung.xiu@.45 | Tối đó bố về. Mít nhìn bố, ngập ngừng.
+can | MI.dung.nt | Mít hỏi: Chú... chú *Sửa Xe Khuya* ơi, chú tìm ai ạ?
+can | BO.dung.kh | Bố đứng chết lặng ở cửa.
+trung | BO.dung.kh@-.4 =Bánh_sinh_nhật@.45,.2*1.2 | Trên tay bố, là hộp bánh mua cho Mít.
+trung | BO.quy.kh@-.4 MI.lui.so@.45 | Bố muốn ôm Mít, mà Mít *lùi lại*.
+trung | ME.dung.kh | Mẹ quay mặt đi, lau nước mắt.
+# lang
+PN~dem can | BI.dung.kh | Đêm đó, Bi cũng thử gọi. B... b... Bi *quên* mất chữ đó.
+trung | BI.dung.buon@-.35 =Ảnh_gia_đình@.4,.2*1.6 | Bi nhìn tấm hình trên tường, nhìn hoài.
+trung | BI.dung.buon^d2=dem | Người đó tập xe cho Bi. Người đó cõng Bi qua vũng nước. Mà gọi là gì nhỉ?
+# nghi
+can | BI.dung.tinh^than | Còn đúng *một tuần* nữa thôi!
+trung | BI.dung.ct^sang | Xe mà sửa xong sớm, thì bố sẽ về sớm!
+XM trung | BI.chay.ct@-1^di-.3 =Xe_máy@.6,-.1 | Bi chạy ra tiệm, xắn tay áo lên.
+# giai
+rong | BI.quy.da@-.5^cam=Hộp_đồ_nghề BO.quy.nn@.5 | Thứ hai, Bi lau một cái xe. Lau *hết* cái xe.
+trung | BO.dung.nn | Bố ngạc nhiên. Lần đầu tiên Bi làm việc gì *tới cùng*.
+trung | BI.day.da@-.4 =Lốp_xe@.4,.1*1.5^lac | Thứ ba, Bi bơm lốp. Mỏi quá, mà Bi không bỏ.
+trung | BI.dung.xiu^run =Đồng_hồ_treo_tường@.7,-.3*1.4 | Có lúc Bi định bỏ ra ngoài chơi. Mà nhớ tới Mít, Bi lại cúi xuống làm.
+trung | TI.cam.ct@-.45^cam=Hộp_đồ_nghề BI.cam.ct@.45^cam=Xô_nước | Thứ tư, Tí tới phụ. Tí *ngưng ngoáy mũi* để cầm cờ lê.
+rong | HX.day.gi@-.8 =Xe_máy@.1,-.2 N1.day.ct@1 | Thứ năm, ông hàng xóm cũng qua đẩy xe, vừa đẩy vừa *hừ*.
+SN~chieu trung | BO.nhay.ct@-.3 =Quả_bóng_đá@.4,.3^nhay | Thứ sáu, bố về lúc *trời còn sáng*!
+rong | BO.dabong.ct@-.8 BI.chay.ct@0 MI.nhin.nt@.9 =Quả_bóng_đá@.4,.4^nhay | Bố đá bóng với Bi. Mít đứng xa xa, nhìn.
+PN~dem trung | BO.noi.cm@-.45 MIN.ngoi.bn@.45 | Tối thứ bảy, bố kể chuyện, giả tiếng con voi.
+trung | BO.noi.gao@-.45 BIN.omb.ct@.5 | Con voi của bố, nghe y như cái xe máy hỏng ống xả.
+can | MIN.dung.ct | Mít *cười khúc khích*. Mít thấy tiếng này... quen lắm.
+BE trung | BO.cam.ct@0^cam=Nồi_canh BI.dung.nt@-.85 MI.dung.nt@.85 | Chủ nhật, bố nấu cơm. Cơm khét, canh mặn.
+trung | BI.an.da MI.an.ct | Mà hai anh em ăn *sạch nồi*.
+can | ME.dung.kh | Mẹ đứng trong bếp, cười mà mắt đỏ hoe.
+SN~sang rong | ME.dung.so BI.dung.so BO.dung.so MI.dung.so | Sáng thứ hai. Cả nhà nín thở, nhìn bảng tên.
+can | =Bảng_tên_phát_sáng@0^run^sang | Nhấp nháy... nhấp nháy...
+thap! *lapl | =Bảng_tên_phát_sáng@0*1.3^sang^to1.3 | *BỐ CỦA BI VÀ MÍT!* !!BỐ!!!
+rong! *giay | MI.chay.kh@1^di.2 BO.quy.kh@-.3 | Mít nhào tới: *Bố ơi!* Bố đi đâu lâu thế!
+trung | BO.om.kh BI.om.kh | Bố ôm chặt hai đứa, ôm hoài không buông.
+# ket
+SN rong | BI.dung.nn@-.4 =Bảng_tên_phát_sáng@.45,.1*1.5^sang | Rồi Bi nhìn sang bảng tên của mình.
+can | BI.dung.kh | Lần đầu tiên, nó có chữ. *Làm Tới Cùng*.
+PC trung | HX.dung.ng@-.4 =Bảng_tên_phát_sáng@.45,.1*1.4 | Ông hàng xóm thì được tên mới: *Hừ Mà Thương*.
+XM trung | TI.nhay.ct^nhay | Tí hồi hộp nhất. Tí đã nhịn được nguyên một tuần!
+can | =Bảng_tên_phát_sáng@0^run | Bảng tên của Tí sáng lên...
+can! | TI.dung.xiu | *Sắp Ngoáy Mũi*. !!SẮP NGOÁY! +.5s

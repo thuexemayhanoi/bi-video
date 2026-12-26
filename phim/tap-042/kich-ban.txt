@@ -1,0 +1,79 @@
+tap: 42
+ten: Chân thành bánh xe
+tieude: Đi xe máy quá 10 năm là chân hóa thành bánh xe 🛞🦵 Bi Đến Rồi tập 42
+mota: Ở phố này, ai ngồi xe máy quá mười năm thì hai chân hóa thành bánh xe. Cả phố lăn vèo vèo, chỉ mỗi Bi là còn đi bộ. Cho tới hôm có một lá thư phải đưa lên đỉnh đồi toàn bậc thang...\nBạn đi bộ nhiều nhất trong một ngày là bao xa?
+tukhoa: chân thành bánh xe, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, đi bộ, lá thư, phim ngắn 3d, shorts hoạt hình
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #DiBo #Shorts
+ghim: Lần cuối bạn đi bộ ra đầu ngõ mua đồ là khi nào? Nhìn xuống chân xem còn không 🛞😂
+bia: CHÂN HÓA/BÁNH XE
+bia_canh: 3
+# mo
+PC rong+ | N1.xemay.bt@0 | Ra đầu ngõ mua gói muối, *một trăm mét*. Bạn đi gì?
+trung | N1.dung.cg@0 | Đi xe máy chứ gì!
+trung! | N1.dung.nn@-.2 =Bánh_xe_chân@.45,.1*1.8^xoay3 | Coi chừng. Ở phố của Bi, đi xe quá mười năm, là chân... *hóa thành bánh xe*! !!RỪ RỪ!
+# vd
+PC trung | XO.dung.ct@-.3^di.8 =Bánh_xe_chân@-.3,.35*.9^xoay4^di.8 | Bác xe ôm là người đầu tiên. Bác lăn đi chợ, *khỏi cần xe*.
+trung | XO.dung.nn@0^di1.2 | Chỉ có điều, xuống dốc thì... *không có phanh*. !!TRÁNH RA!
+rong | N4.dung.ct@-.9^di.9 N6.dung.ct@-.1,-.3^di.9 N8.dung.ct@.6^di.9 | Rồi tới anh giao hàng, cô bán xôi, bác tổ trưởng. *Cả phố lăn vèo vèo*.
+NT trung | BV.noi.gi@-.4^cam=Còi N8.dung.ng@.45 | Bác bảo vệ thổi còi: Chị kia! *Vượt đèn đỏ bằng chân* hả?
+XM trung | BO.quy.ct@-.35 =Bánh_xe_chân@.45,.1*1.6 | Bố đổi nghề, từ sửa xe, sang *sửa chân*.
+trung | BO.noi.ct@-.4^cam=Hộp_đồ_nghề N5.dung.nt@.45 | Bố hỏi: Anh *vá* hay *thay lốp mới* luôn?
+PN~dem trung | N6.ngu.nguu@0,0/.2^nam.7^zz =Giường@0,-.3 | Đi ngủ, người ta phải *chèn cục gạch*. Không thì sáng dậy, nằm ở quận khác.
+LH trung | CG.dung.nn@-.3 =Bảng_đen@.4,-.9 | Cô giáo đứng giảng bài, vô ý tựa vào bảng, *trôi luôn ra hành lang*.
+PC trung | HX.dung.gi@0 | Ông hàng xóm khó tính thì đỗ chân trước cửa nhà người ta, còn *khóa cổ* lại.
+# bi
+SN can | BI.dung.buon | Cả phố, chỉ còn mỗi Bi là *hai cái chân*.
+trung | BI.dapxe.xiu@0 | Vì Bi *say xe*. Leo lên xe là chóng mặt. Xe đạp cũng chóng mặt.
+PC trung | BI.di.cm@0^di.5 | Nên đi đâu, Bi cũng *đi bộ*. Tới lớp, đi bộ. Đi chợ, đi bộ.
+trung | TEH.dung.cg@-.6^di1.4 BI.di.buon@.4^di.2 | Tèo lăn vèo qua: *Rùa ơi! Mai gặp nhé!* !!VÈO!
+LH trung | TN.noi.nt@-.45 BIH.dung.xiu@.45 | Thầy Nghiêm hỏi: Sao em toàn đến trễ? Bi thở: Thưa thầy, em *có chân* ạ.
+rong | H1.omb.ct BIH.dung.ng H2.omb.ct | Cả lớp cười rung cả bánh xe.
+PC trung | BI.nhin.cm@-.35 =Cây_cảnh@.45,-.1 | Mà đi bộ, thì Bi thấy *nhiều thứ* lắm.
+trung | BI.quy.cm@-.35 %Mèo_đen@.45*1.2 | Bi biết con mèo nào mới đẻ. Biết cây nào sắp ra hoa. Biết *ngõ nào đi tắt*.
+trung | BI.noi.cm@-.45 BL.dung.sm@.45 | Biết bà cụ trên đồi, ngày nào cũng ngồi *chờ thư con*.
+# rac
+PC:doc rong | BL.ngoi.sm@0 | Nhà bà cụ ở tít trên đỉnh đồi. Muốn lên, phải leo *một nghìn bậc thang*.
+trung | SH.dung.xiu@-.3 =Bậc_thang_đá@.5,-.3*1.2 | Hồi trước, anh đưa thư còn leo lên được. Giờ chân anh thành bánh xe. Leo một bậc, *tuột hai bậc*.
+trung | SH.noi.ng@0 | Anh nói vọng lên: Bà ơi, *khi nào có thang máy* cháu lên nhé!
+trung | BL.ngoi.buon@0 | Ba tháng rồi, bà không nhận được lá thư nào.
+PC trung | =Hòm_thư@0,-.1*1.4 | Thư của bà, *đầy ắp* cả cái hòm ở chân dốc.
+trung | SH.cam.so@0^cam=Lá_thư | Rồi một hôm, có lá thư viền đỏ. Ngoài ghi: *Khẩn*!
+trung | SH.noi.so@-.45^cam=Lá_thư TR.dung.so@.45 | Bác trưởng thôn đọc dấu bưu điện: Con trai bà về, tàu ghé ga *đúng mười phút*, chiều nay!
+# khung
+PC~chieu trung | TR.noi.gao@0^cam=Loa_cầm_tay^cocam.62^song | Bác bắc loa gọi: *Bà ơi! Con bà về!* Mà gió trên đồi to quá, bà không nghe.
+PC:doc~chieu rong | XO.day.da@-.6 =Bậc_thang_đá@.5,-.3*1.3 | Bác xe ôm lấy đà, phóng lên!
+rong! *bui | XO.nga.xiu@.2,0/.4^roi1.2^di-1 | Lên được mười bậc... *rầm rầm rầm*, lăn xuống lại! !!RẦM RẦM!
+rong | N1.day.da@-.9 N4.day.da@-.2,-.2 N6.day.da@.5 N8.day.da@1.2 | Người sau đẩy người trước. Trượt hết. *Cả phố chất đống* dưới chân dốc.
+trung | N8.khoc.kh@0 | Cô bán xôi bật khóc: Bà chờ con *mười một năm* rồi đấy!
+trung | TR.dung.xiu@-.35 =Đồng_hồ_tháp@.5,-.8 | Còn *một tiếng nữa*. Mà không có ai... có chân.
+can | XO.dung.kh | Bác xe ôm nhìn xuống bánh xe của mình: Phải chi... *hồi đó đi bộ một chút*.
+PC:doc~chieu trung | BL.ngoi.buon@0 | Trên đỉnh đồi, bà cụ nhìn xuống con tàu nhỏ xíu, đang bò vào ga. Bà *đâu có biết*.
+# lang
+PC~chieu trung | BI.dung.nt@0 | Bi đi bộ tới nơi, *trễ nhất phố*, như mọi hôm.
+can | BI.dung.nn | Cả phố quay lại nhìn. Nhìn xuống... *hai cái chân của Bi*.
+# nghi
+can | BI.dung.nt | Bi cũng nhìn xuống.
+can | BI.dung.tinh^than | Khoan. *Mình có chân!* !!CÓ CHÂN!
+# giai
+rong! | BI.chay.tinh@-.7^cam=Lá_thư^di1 =Bậc_thang_đá@.6,-.3*1.3 | Bi nhét lá thư vào áo, *leo*!
+PC:doc~chieu trung | BI.treo.da@0 =Bậc_thang_đá@.0,-.4*1.4 | Một trăm bậc. Hai trăm bậc. Chỗ này trơn, bám vào *gốc cây ổi*.
+trung | BI.treo.da@-.2 %Mèo_đen@.5,-.1*1.1 | Chỗ kia có ngõ tắt, mà chỉ người đi bộ mới biết.
+trung | BI.dung.xiu@0^run | Năm trăm bậc. Chân Bi run. Bi nhớ tới bà, *ngồi chờ*.
+trung | TI.noi.gao@-.4^song TEH.noi.gao@.45^song | Dưới kia, Tèo gào to nhất: *Rùa ơi, cố lên!*
+rong! | BI.treo.tinh@0 =Bậc_thang_đá@0,-.5*1.5 | Chín trăm. *Một nghìn!* !!MỘT NGHÌN!
+trung | BI.noi.gao@-.4^cam=Lá_thư BL.dung.nn@.45 | *Bà ơi! Con bà về rồi!*
+can | BL.dung.kh | Bà cầm lá thư, tay run lẩy bẩy, đọc *chưa hết một dòng*.
+trung | BL.dung.buon@.4 BI.dung.nt@-.4 | Bà nhìn xuống dốc: Mà chân bà yếu lắm, *sao xuống kịp*?
+rong! | BI.day.ct@-.5 BL.ngoi.nn@.3,0/.1 =Xe_rùa@.3,.0*1.3 | Bi nhìn quanh, thấy cái xe rùa. Bi đặt bà ngồi vào, *vịn thật chắc*.
+PC:doc~chieu rong! *gio | XO.dung.ct@-.8 N1.dung.ct@0,-.2 N4.dung.ct@.8 | Còn dưới kia, cả phố xếp thành hàng dài: *Lăn xuống thì bọn tôi giỏi!*
+rong! *gio | BL.ngoi.ct@.1,0/.2^di1 =Xe_rùa@.1,.1*1.2^di1 BI.day.gao@-.6^di1 | Chuyền tay nhau, êm như ru. Vèo xuống tới *sân ga*!
+trung *hoa | BL.om.kh@-.2 HA.om.kh@.3 | Còn *hai phút*. Hai mẹ con ôm nhau.
+trung | HA.noi.kh@-.4 BL.dung.kh@.45 | Rồi tàu hú còi. Mà anh con trai... *không lên tàu nữa*.
+# ket
+PC rong | N1.di.da@-.9^di.4 N6.di.da@0^di.4 SH.di.da@.9^di.4 | Từ đó, cả phố *tập đi bộ*. Mỗi ngày một chút.
+trung | SH.nhay.ct@0^nhay | Ba tháng sau, bánh xe rụng ra, chân mọc lại. *Còn hồng hồng như chân em bé*.
+trung | XO.di.ct@-.3^di.4 =Cây_cảnh@.5,-.1 | Bác xe ôm đi bộ mà reo lên: Ủa, ngõ này *có cây hoa* hả? Mười năm nay tôi có thấy đâu!
+LH trung | TEH.noi.ng@-.45 BIH.dung.cm@.45 | Tèo hổn hển đuổi theo Bi: *Rùa ơi, chờ tớ với!*
+PC~chieu trung | BO.noi.sm@-.45 ME.dung.sm@.45 | Chỉ còn bố của Bi, là hơi tiếc. Tiệm sửa chân... *ế quá*.
+trung | HX.dung.gi@-.4 BO.dung.nn@.45 | May sao, ông hàng xóm bước vào, gắt gỏng: Này chú!
+can! | HX.dung.gi | *Chân tôi vẫn khóa cổ. Mà tôi làm mất chìa rồi!* !!MẤT CHÌA! +.5s

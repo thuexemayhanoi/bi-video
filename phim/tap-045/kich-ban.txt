@@ -1,0 +1,83 @@
+tap: 45
+ten: Cận là thấy tương lai
+tieude: Ai cận thị thì nhìn thấy ngày mai, và ai cũng thấy... tối đen 👓🔮 Bi Đến Rồi tập 45
+mota: Ở phố này, người đeo kính cận nhìn thấy trước ngày mai. Bi mắt sáng quá nên chẳng thấy gì. Rồi một hôm, tất cả người đeo kính cùng nhìn thấy ngày mai: tối đen như mực...\nNếu nhìn thấy trước ngày mai, bạn muốn biết điều gì?
+tukhoa: cận là thấy tương lai, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, nhìn thấy ngày mai, kính cận, phim ngắn 3d, shorts hoạt hình
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #TuongLai #Shorts
+ghim: Bạn cận mấy độ? Vậy nhìn giùm tôi xem mai có được nghỉ không 👓😂
+bia: ĐEO KÍNH/THẤY NGÀY MAI
+bia_canh: 3
+# mo
+PC rong+ | TB.dung.th@-.4 =Kính_cận@.45,.2*2.2 | Bạn có đeo kính cận không? Chúc mừng nhé.
+trung | TB.nhin.sm@0^sang | Ở phố của Bi, người nào nhìn xa *không rõ*...
+can! | TB.noi.th@0^than | thì lại nhìn rõ *ngày mai*! !!NGÀY MAI!
+# vd
+PC trung | TB.noi.th@-.45 N8.dung.so@.45 | Bác thầy bói cận mười độ, thấy trước *mười ngày*.
+trung! | TB.nga.xiu@-.2 =Cột_điện@.5,-.1 | Có điều, cái cột điện ngay trước mặt thì bác *không thấy*. !!CỘC!
+LH trung | TIH.dung.cg@0^doi=Kính_cận | Tí cận một độ, thấy trước đúng một ngày.
+trung | TIH.noi.cg@-.45 H1.dung.nn@.45 | Tí nói: Mai thầy kiểm tra. Cả lớp học bài. Hôm sau, thầy *hết hồn*.
+can | TN.dung.nn | Hai mươi đứa, hai mươi điểm mười.
+PC trung | HX.dung.gi@-.35^doi=Ô_che_mưa^codoi2 N1.dung.nt@.5 | Ông hàng xóm khó tính cận nặng. Trời đang nắng, ông mang ô. Ai cười, ông nói: *Để mai cười*.
+trung | N3.quy.sm@-.4^tim N4.dung.nt@.45^doi=Kính_cận | Anh kia tỏ tình. Cô kia đẩy gọng kính, nhìn xa xăm...
+can | N4.noi.nt | Thôi anh ạ. *Tháng sau mình chia tay rồi*.
+BE trung | ME.dung.nt@-.4 BO.noi.th@.45^doi=Kính_cận | Bố cũng cận nhẹ. Mẹ chưa kịp hỏi, bố đã khai: *Mai anh sẽ quên mua muối*.
+CH trung | BR.dung.th@-.35 =Vé_số@.45,.3*2 | Người bán vé số ở đây thì khổ. Ai đeo kính, họ *không bán*.
+# bi
+SN can | BI.dung.buon | Còn Bi, mắt Bi sáng *nhất phố*.
+trung | BI.nhin.ct@0 | Con kiến ở đầu kia sân trường, đang *khập khiễng một chân*, Bi cũng thấy.
+trung | BI.dung.buon@0 | Mà ngày mai thì Bi *chịu*.
+LH trung | TIH.noi.cg@-.45 BIH.dung.buon@.45 | Mai có mưa không? Mai có nghỉ không? Bi *luôn là đứa biết cuối cùng*.
+trung | BIH.dung.nt@0^doi=Kính_cận | Bi mượn kính của Tí đeo thử. Chẳng thấy tương lai đâu, chỉ thấy *chóng mặt*.
+trung | BIH.dung.xiu@-.35 =Kệ_sách@.5,-.4^nghieng12 | Đi được ba bước, Bi đâm vào *cái kệ sách*.
+trung | ME.noi.cm@-.45 BI.dung.buon@.45 | Mẹ bảo: Mắt con sáng là quý lắm. Nhìn cho kỹ *hôm nay* cũng được mà.
+can | BI.dung.nt | Hôm nay thì có gì mà nhìn chứ?
+# rac
+LH rong | TN.noi.bt@0 =Bảng_đen@0,-.9 | Rồi một buổi chiều, thầy Nghiêm đang giảng, bỗng khựng lại.
+can | TN.dung.so | Thầy tháo kính ra lau. Đeo lại. Thầy *tái mặt*.
+trung | TIH.dung.so@0^run | Tí cũng run: Thầy ơi... thầy có thấy... *giống em* không?
+trung | TN.noi.so@-.45 TIH.dung.so@.45 | Ngày mai... *tối đen*. Không có gì hết.
+rong | H1.dung.so@-.8 H3.dung.nn@0 H5.dung.so@.8 | Cả lớp im phăng phắc, nghe rõ tiếng *con muỗi bay*.
+PC rong | TB.chay.so@-.8^di.8 N4.chay.so@0^di.8 N7.chay.so@.8^di.6 | Ngoài phố, tất cả người đeo kính cùng hét lên: *Ngày mai tối đen!* !!TỐI ĐEN!
+trung | TB.quy.so@0 | Bác thầy bói ôm đầu: Từ hồi làm nghề tới giờ, *chưa bao giờ* như vậy!
+trung | N1.noi.so@-.45 N8.dung.so@.45 | Người ta bàn tán: Hay là... *ngày mai không tới* nữa?
+# khung
+PC~chieu rong | N1.chay.gao@-.9^di.9 N5.chay.gao@0^di.9 N6.chay.gao@.9^di.7 | Cả phố loạn lên!
+trung | GD.dung.xiu@-.35 =Thỏi_vàng@.45,.2*1.8 | Ông giám đốc đem hết tiền ra *cho*. Chẳng ai buồn lấy.
+CH trung | BC.dung.kh@0 =Sạp_cá@.6,-.3 | Bà bán cá thả hết cá xuống sông: *Đi đi con, tự do đi!*
+QB trung | N3.an.kh@0^cam=Tô_bún | Có người vào quán, gọi liền *tám tô bún*, vừa ăn vừa khóc.
+LH trung | TEH.cam.ct@0^cam=Bài_kiểm_tra | Riêng thằng Tèo mừng húm: Thế là *khỏi làm bài tập*!
+PC trung | HX.noi.kh@-.45 BR.dung.kh@.45 | Ông hàng xóm sang nhà bà bán rau: *Cái chậu đó... tôi làm vỡ đấy*.
+PK trung | ME.om.so@0 MI.om.kh@-.6,.1 BI.dung.so@.6,.1 | Mẹ ôm chặt hai anh em, không nói gì.
+trung | MI.noi.kh@-.45 ME.dung.kh@.45 | Mít hỏi: Mẹ ơi, vậy con chưa kịp lên *lớp một* hả mẹ?
+PC~chieu trung | TIH.ngoi.buon@0 | Tí ngồi trên bậc thềm: Tớ ước gì... *tớ đừng nhìn thấy*.
+rong | TB.ngoi.kh@-.8 TN.ngoi.buon@0 N4.ngoi.kh@.8 | Những người biết trước, giờ là những người *sợ nhất*.
+can | TB.dung.kh | Vì biết trước, mà *không hiểu*, thì còn khổ hơn không biết.
+# lang
+trung | BI.dung.buon@0 | Bi nhìn quanh. Ai cũng đang nhìn về ngày mai.
+can | BI.dung.nt | Chẳng ai nhìn *hôm nay* cả.
+# nghi
+trung | BI.nhin.nt@0 | Bi chớp mắt. Bi nhìn thật kỹ. Kỹ như hồi nhìn *con kiến*.
+rong | =Biển_hiệu@-.6,-.4 =Hòm_thư@.2,-.3 =Đèn_đường@.8,-.3 | Từng cái biển. Từng cái cột. *Từng bức tường*.
+trung | BI.nhin.nn@-.35 =Biển_hiệu@.45,-.2/.3 | Đằng xa, cuối con phố, trên tường nhà hát cũ, có *tờ giấy nhỏ xíu*.
+can | BI.dung.tinh^than | Không ai đọc được. Nhưng mà... *Bi đọc được*! !!KHOAN!
+# giai
+rong! | BI.chay.gao@-.7^di1.2 TIH.chay.nt@.2^di1 TN.chay.nt@1^di.8 | *Mọi người ơi! Lại đây!* Bi kéo cả phố chạy tới.
+trung | =Tấm_bảng_viết_tay@0,-.1*1.4 | Trên giấy viết: Ngày mai, *khai trương rạp chiếu phim*. Mời cả phố, miễn phí, suốt từ sáng tới tối.
+trung | TB.dung.nn@-.45 TN.dung.nn@.45 | Mấy người đeo kính nhìn nhau. *Rạp... chiếu phim*?
+can | TIH.dung.nn | Khoan. Trong rạp thì...
+rong | TIH.dung.nn@-.8 TB.dung.nn@0 N4.dung.nn@.8 | Trong rạp thì *TẮT ĐÈN*! !!TẮT ĐÈN!
+rong! *giay | N1.omb.ct@-1 TB.omb.ct@-.3 TN.omb.ct@.4 HX.omb.ct@1.1 | Cả phố ngớ ra. Rồi cười. *Cười lăn cười bò* giữa đường!
+trung | BC.dung.xiu@0 | Bà bán cá nhìn ra sông: Cá ơi... *quay lại đi con*!
+trung | ME.om.ct@-.25 MI.om.ct@.3 | Mẹ bế Mít lên xoay vòng: *Có ngày mai con ơi!*
+trung | GD.chay.so@0^di.5 | Chỉ có ông giám đốc là chạy đi, xin lại tiền.
+trung | BR.dung.gi@-.4 HX.dung.so@.45 | Và ông hàng xóm, đang bị bà bán rau *đứng nhìn chằm chằm*.
+HT~toi rong | BI.ngoi.ct@0 TIH.ngoi.ct@-.8 MI.ngoi.ct@.8 | Hôm sau, cả phố ngồi trong rạp. Tối đen. Mà *ai cũng nắm tay nhau*.
+trung | TIH.noi.sm@-.45 BI.dung.ng@.45 | Tí thì thầm: Cậu không thấy ngày mai. Nhưng cậu *thấy hôm nay*, rõ nhất phố.
+# ket
+PC~sang rong | N4.nhin.ct@-.8 N7.nhin.ct@0 TB.nhin.ct@.8 | Từ đó, mấy người đeo kính cũng tập *nhìn gần* hơn.
+trung | TB.nhin.sm@-.3 =Cột_điện@.5,-.1 | Bác thầy bói vui lắm: Ồ, thì ra ở đây *có cái cột điện*!
+trung | N3.noi.sm@-.4^tim N4.dung.sm@.45^tim | Cô kia cũng bỏ kính ra: Thôi, tháng sau tính sau. *Hôm nay đi ăn kem* đã.
+LH trung | TN.noi.cm@-.45 BIH.dung.nt@.45 | Một hôm, thầy Nghiêm gọi Bi lên. Thầy cận nặng nhất trường, thấy tới *hai mươi năm sau*.
+can | TN.dung.sm | Thầy nhìn Bi rất lâu, rồi mỉm cười: *Tốt. Tốt lắm.*
+trung | BIH.noi.ct@0 | Bi hồi hộp: Thầy thấy em làm gì ạ?
+can! | TN.noi.cg | Thầy thấy em... *vẫn chưa nộp bài tập hôm nay*! !!NỘP BÀI! +.5s

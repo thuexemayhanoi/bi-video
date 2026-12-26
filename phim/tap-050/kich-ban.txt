@@ -1,0 +1,84 @@
+tap: 50
+ten: Mọc rễ khi lười
+tieude: Ngồi lì quá 3 tiếng là chân mọc rễ vào ghế 🌱🛋️ Bi Đến Rồi tập 50
+mota: Ở phố này, ngồi một chỗ quá ba tiếng thì chân mọc rễ. Ba bố con Bi mê tivi quá, mọc rễ dính chặt vào ghế sofa. Đúng lúc đó, ngoài sân, mẹ kêu lên một tiếng...\nBạn đã ngồi xem điện thoại bao lâu rồi? Nhấc chân lên thử xem!
+tukhoa: mọc rễ khi lười, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, lười vận động, giúp mẹ, phim ngắn 3d, shorts hoạt hình
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #LuoiQua #Shorts
+ghim: Bạn ngồi lướt được mấy tiếng rồi? Nhấc chân lên thử xem có rễ chưa 🌱😂
+bia: NGỒI LÌ LÀ/MỌC RỄ
+bia_canh: 4
+# mo
+PK rong+ | BO.ngoi.cg@0 =Tivi@.9,-.5*.8 | Cuối tuần, nằm trên ghế, xem *một tập phim* thôi nhé.
+trung | BO.ngoi.cg@0 | Một tập, thành hai tập. Hai tập, thành *tám tập*.
+trung! | BO.dung.nn@-.1 =Gốc_cây@.45,.0*.9^to1.2 | Coi chừng! Ở phố của Bi, ngồi quá *ba tiếng*, là chân... *mọc rễ*! !!RẮC RẮC!
+# vd
+QN rong | TE.ngoi.nguu@-.7 H5.ngoi.nguu@0,-.2 N6.ngoi.nguu@.7 =Cây_cảnh@1.2,-.4 | Quán net đầu phố, giờ nhìn như *cái rừng*.
+trung | N5.cam.ct@-.35^cam=Bình_tưới_cây TE.ngoi.nguu@.45 | Chủ quán không bán nước ngọt nữa. Sáng sáng, ông đi *tưới từng khách*.
+trung | TE.ngoi.nguu@-.3 =Chậu_cây@.5,.0 | Có đứa ngồi từ hè năm ngoái, giờ có *tổ chim* trên đầu.
+trung | N6.ngoi.nguu@-.35^cam=Dưa_hấu N5.dung.ct@.45 | Có anh game thủ, mùa này *ra quả*. Chủ quán hái đem ra chợ bán.
+VP trung | N1.ngoi.xiu@-.35 =Cây_cảnh@.45,.0 | Văn phòng thì khỏi mua cây cảnh. Mỗi phòng có sẵn *mười hai chậu nhân viên*.
+trung | GD.dung.nt@0 | Ông giám đốc đi họp tám tiếng. Ông *trổ bông*.
+PC trung | HX.ngoi.gi@-.3 =Cây_cảnh@.5,-.1 | Ông hàng xóm khó tính ngồi canh sân, không cho ai vào. Ông mọc rễ, *thành cái cây khó tính*.
+trung | HX.dung.gi@0 %Chim_sẻ@.5,-.1/1.2*1.4 | Chim đậu lên, ông còn đuổi: *Đi chỗ khác!*
+LH trung | TN.dung.cg@0 | Chỉ có thầy Nghiêm là yên tâm. Dạy học *đứng suốt*, mọc sao nổi.
+# bi
+PK can | BI.ngoi.cg | Còn Bi, Bi là *vô địch ngồi lì*.
+trung | BI.ngoi.cg@-.3 =Điện_thoại@.45,.3*2.2^sang | Bi cầm cái điện thoại, là quên trời quên đất.
+trung | BI.ngoi.nguu@-.25 =Cây_cà_chua@.45,.0*1.1 | Có hôm Bi ngồi lâu quá, trên đầu ra một cây *cà chua*.
+BE trung | ME.cam.nt@-.35^cam=Đĩa_rau BI.ngoi.nguu@.45 | Mẹ đi ngang, hái *hai quả*, nấu canh.
+trung | TI.noi.nt@-.45 BI.ngoi.nguu@.45 | Tí rủ đi đá bóng. Bi nói: *Đá trong điện thoại* cũng được mà.
+PN trung | BI.ngoi.nguu@-.3^cam=Truyện_tranh =Giường@.4,-.4 | Đi vệ sinh, Bi cũng nhịn tới giây cuối cùng.
+PK trung | BO.ngoi.cg@-.45 MI.ngoi.cg@.45 | Mà bố với Mít cũng chẳng kém.
+trung | ME.noi.gi@0^song | Mẹ gọi: Ba bố con, *đứng lên phụ em* một tay!
+rong | BO.ngoi.cg@-.8 BI.ngoi.cg@0 MI.ngoi.cg@.8 | Ba cái miệng cùng nói: *Năm phút nữa!* !!5 PHÚT NỮA!
+can | ME.dung.xiu | Năm phút đó, mẹ đã chờ *từ năm ngoái*.
+# rac
+PK rong | BO.ngoi.sm@-.8 BI.ngoi.sm@0 MI.ngoi.sm@.8 =Tivi@1.3,-.6*.8 | Rồi tới chủ nhật, tivi chiếu *phim siêu nhân*, liền một mạch hai mươi tập.
+trung | =Đồng_hồ_treo_tường@0,.0/.6*2^xoay1 | Một tiếng. Hai tiếng. Ba tiếng.
+trung | BO.ngoi.nguu@-.3 =Gốc_cây@.4,.1*.7 | Chân bố ngứa ngứa. Bố gãi gãi, rồi *xem tiếp*.
+trung | BI.ngoi.nguu@-.3 =Gốc_cây@.4,.1*.7 | Bốn tiếng. Rễ quấn quanh chân ghế. *Năm tiếng*. Rễ đâm qua sàn nhà.
+rong | BO.ngoi.nguu@-.8 =Cây_cảnh@-.4,-.4 BI.ngoi.nguu@0 =Cây_cảnh@.45,-.4 MI.ngoi.nguu@.8 | Lá mọc kín cả cái sofa. Không ai để ý, vì tới đoạn *đang hay*.
+trung | %Tương,_chó_của_Bi@0*1.4^nhay | Con Tương sủa ầm lên, cắn ống quần kéo. Ba bố con nói: *Suỵt!*
+SN trung | ME.cam.da@0^cam=Xô_nước | Ngoài sân, mẹ vẫn làm một mình. Mẹ gánh nước, bổ củi, *leo thang hái mướp*.
+trung | ME.treo.da@0,0/.7 =Thang_sắt@0,-.1*1.2 | Cái thang cũ lắm rồi. *Cót két... cót két...*
+# khung
+SN trung! | ME.nga.gao@0^roi1.4 =Thang_sắt@.5,-.2*1.1^nghieng35 | *Rắc!* !!RẮC!
+trung | ME.dung.da@0 | Mẹ ngã xuống. Chân mẹ *mắc kẹt* dưới cái thang.
+can | ME.noi.so^song | Mẹ gọi: *Anh ơi! Bi ơi! Mít ơi!*
+PK rong! | BO.dung.so@-.8 BI.dung.so@0 MI.dung.so@.8 | Ba bố con giật bắn mình, *bật dậy*!
+rong! | BO.dung.gao@-.8^run BI.dung.gao@0^run MI.dung.gao@.8^run | Và... *không bật được*! !!DÍNH RỒI!
+trung | BO.day.da@-.3^run =Gốc_cây@.4,.0*1.1 | Rễ to bằng cổ tay. Bố kéo, *không nhúc nhích*.
+trung | BO.dung.xiu@0^run | Bố dùng hết sức giật. *Cả cái ghế bật theo*, rồi lại rơi xuống.
+trung | MI.khoc.kh@0 | Mít khóc thét: *Mẹ ơi! Con không đứng lên được!*
+trung | BO.noi.gao@0^song | Bố gào ra cửa sổ: Có ai không! Mà cả phố, giờ này cũng đang *xem siêu nhân*.
+trung | HX.ngoi.so@-.3 =Cây_cảnh@.5,-.1 | Ông hàng xóm nghe thấy. Mà ông... *cũng là cái cây* rồi.
+SN trung | ME.dung.xiu@0 | Ngoài kia, tiếng mẹ nhỏ dần: *Không sao... mẹ... mẹ tự làm được*...
+can | BO.khoc.kh | Lúc nào mẹ cũng nói câu đó.
+# lang
+PK trung | BI.dung.kh@-.3 =Tivi@.5,-.3^toi | Trên tivi, siêu nhân đang bay đi cứu người. Bi nhìn, mà *mắt nhòe đi*.
+can | BI.dung.buon | Mẹ có cần siêu nhân đâu. Mẹ chỉ cần có người... *đứng lên*.
+# nghi
+trung | BI.dung.nt@0 | Bi nhúc nhích ngón chân cái. Một cái rễ con... *phựt*.
+can | BI.dung.nn | Bi nhúc nhích ngón thứ hai. *Phựt*.
+can | BI.dung.tinh^than | Khoan! Không bứt được cả gốc, thì mình *bứt từng cái một*!
+# giai
+trung | BI.dung.da@-.25^run =Gốc_cây@.4,.1*1.0 | Bố ơi, đừng giật! *Nhúc nhích thôi! Từng ngón một!*
+rong | BO.dung.da@-.8^run BI.dung.da@0^run MI.dung.da@.8^run | Phựt. Phựt. Phựt. Mười ngón. Hai mươi ngón. *Ba mươi ngón*!
+can | BI.dung.da^run | Đau tê cả chân. Bi nhớ tiếng mẹ, rồi *cắn răng nhấc lên*.
+thap! *bui | BI.dung.gao@0^to1.15 =Gốc_cây@.6,-.1*1.1^nghieng60 | *RẮC!* Bi đứng dậy được rồi! !!ĐỨNG DẬY!
+rong! | BI.chay.gao@-.5^di1.2 =Cửa_gỗ@.8,-.3 | Chân còn kéo theo cả chùm rễ, Bi chạy lảo đảo ra sân.
+SN trung! | BI.day.da@-.4^run =Thang_sắt@.2,-.1*1.1^nghieng60 ME.dung.nn@.8 | Bi ôm lấy cái thang, *nâng lên*! Nặng quá!
+rong! | BO.day.da@-.9 BI.day.da@-.4 MI.day.da@.0,.2 =Thang_sắt@.4,-.2*1.1^nghieng45 ME.dung.kh@1.1 | Rồi bố chạy tới. Rồi Mít chạy tới. *Hai, ba... LÊN!* !!LÊN!
+trung | BO.om.kh@-.3 ME.om.kh@.1 MI.om.kh@.5,.1 | Bố bế mẹ vào hiên. Cả ba, ai cũng khóc: *Bố con mình đứng lên rồi đây*.
+trung | ME.dung.nt@-.35 BI.dung.ng@.4 | Mẹ nhìn đám rễ lòng thòng dưới chân ba bố con: Trời ơi... *ba củ khoai* của tôi.
+# ket
+SN rong | BO.quet.ct@-.9 BI.cam.ct@-.2^cam=Xô_nước MI.cam.ct@.5^cam=Chổi =Dây_phơi@1.1,-.4 | Từ đó, trong nhà Bi, không ai ngồi quá *một tiếng*.
+PC rong | HX.di.ng@-.8^di.4 N6.di.ct@0^di.4 TE.di.ct@.8^di.4 | Cả phố nghe chuyện, cũng rủ nhau *nhổ rễ*, đi bộ mỗi chiều.
+trung | BO.quy.ct@-.35 =Luống_rau@.45,-.2 | Mấy cái rễ cũ, bố đem trồng ngoài vườn. Lên được *một luống khoai*.
+PK trung | ME.ngoi.nn@0 | Rồi một buổi chiều, ba bố con kéo mẹ vào, ấn mẹ ngồi xuống ghế.
+trung | BI.noi.ct@-.45 ME.dung.nn@.45 | Hôm nay mẹ không được làm gì hết. *Mẹ xem phim đi*!
+trung | ME.ngoi.sm@-.2 =Tivi@.7,-.4*.8 | Mười hai năm rồi, mẹ mới được xem trọn một bộ phim. *Mẹ cười suốt*.
+rong | BO.ron.cm@-.9 BI.ron.cm@.0,.3 MI.ron.cm@.9 | Ba tiếng sau, ba bố con rón rén bước vào.
+thap! *hoa *lapl | ME.ngu.sm@0^sang =Luống_hoa@-.7,-.2*1.1^no =Luống_hoa@.7,-.2*1.1^no | Mẹ ngủ ngon lành. Mẹ mọc rễ. Và quanh mẹ, *hoa nở kín cả căn nhà*. !!NỞ HOA!
+trung | MI.noi.nt@-.45 BO.dung.sm@.45 | Mít thì thầm: Bố ơi, có *nhổ mẹ lên* không?
+can! | BO.noi.sm | Bố lắc đầu, đi lấy bình tưới: Suỵt... *để mẹ nở thêm chút nữa*. +.5s

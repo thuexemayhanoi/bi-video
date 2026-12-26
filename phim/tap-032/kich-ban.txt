@@ -1,0 +1,86 @@
+tap: 32
+ten: Ngủ gật là bay
+tieude: Cứ ngủ gật là bay lơ lửng, thầy Nghiêm bay ra ngoài cửa sổ 😴🎈 Bi Đến Rồi tập 32
+mota: Ở trường của Bi, ai ngủ gật là người đó lơ lửng bay lên. Bi ngủ giỏi nhất nên lúc nào cũng bị buộc dây. Rồi một trưa hè, một cơn gió lùa qua lớp, và người ngủ gật lại là thầy Nghiêm...\nBạn từng ngủ gật ở đâu mà không ngờ nhất?
+tukhoa: ngủ gật là bay, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, thầy giáo, ngủ gật trong lớp, phim ngắn 3d, shorts hoạt hình
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #NguGat #Shorts
+ghim: Bạn từng ngủ gật ở chỗ nào kỳ nhất? Nhớ buộc dây trước khi trả lời 😴🎈
+bia: NGỦ GẬT/LÀ BAY
+bia_canh: 3
+# mo
+LH rong+ | H1.dung.bn@-.8 H3.dung.bn@0 H5.dung.bn@.8 | Tiết bốn, buổi trưa, trời nóng, thầy giảng đều đều...
+trung | H3.dung.nguu@0^zz | Có đứa gục đầu xuống. Một cái. *Hai cái*.
+trung! | H3.dung.nguu@0,0/.8^zz^nam.9^lo1.2 | Và nó... *bay lên trần nhà*! !!BAY!
+# vd
+trung | H3.dung.nguu@0,0/1.2^nam1.2^zz =Quạt_trần@.5,-.3/2.0 | Vì ở trường của Bi, ai *ngủ gật*, người đó lơ lửng như bong bóng.
+rong | H1.dung.nguu@-.8,0/1.0^nam.9^zz H4.dung.nguu@0,-.3/1.5^nam1.1^zz H6.dung.nguu@.8,0/.8^nam.8^zz | Lớp nào có môn chán chán, nhìn lên trần, *kín chỗ*.
+trung | BV.cam.nt@-.3^cam=Cây_sào H5.dung.nguu@.45,0/1.3^nam1^zz | Bác bảo vệ có một cây sào dài, để *khều từng đứa xuống*.
+trung | CG.dung.nt@0 =Sách_ôn_thi@.6,.2*1.8 | Điểm danh, cô giáo phải gọi hai lần: *Tầng dưới! Tầng trên!*
+PC trung | XO.dung.nguu@0,0/.9^nam.8^zz =Xe_máy@0,-.2 | Ngoài phố cũng vậy. Bác xe ôm ngủ trưa, *lơ lửng trên yên xe*.
+trung | N2.dung.nt@0 | Khách muốn đi, thì nắm chân bác *kéo xuống*.
+BE~toi trung | ME.dung.gi@-.4 BO.dung.nguu@.45,0/1.0^nam1^zz | Bố hứa rửa bát. Mẹ quay lưng lại, bố đã *dính trên trần bếp*.
+VP rong | N1.dung.nguu@-.7,0/1.1^nam1^zz GD.dung.nguu@.1,-.2/1.4^nam1.1^zz N4.dung.nguu@.9,0/1.0^nam.9^zz | Ông giám đốc họp ba tiếng. Cuối buổi, cả phòng họp, *kể cả ông*, dính trên trần.
+XB trung | N6.dung.nguu@-.3,0/.6^nam.9^zz N8.dung.nguu@.5,0/.8^nam1^zz | Trên xe buýt, người ta ngủ quên, bay qua đầu nhau, xuống *nhầm bến* hết.
+PN~dem trung | HX.dung.nguu@0,0/.8^nam1.1^zz =Giường@0,-.3 | Ông hàng xóm khó tính thì tối nào cũng *cột chân vào giường*.
+trung | HX.dung.gi@0 | Có bữa quên cột, sáng dậy, ông ở *trên ngọn cây*, vẫn đắp chăn.
+# bi
+LH can | BIH.dung.bn | Còn Bi, Bi là *vô địch ngủ gật*.
+trung | BIH.dung.nguu@0,0/.7^nam.9^zz | Thầy chưa nói hết câu: Các em mở sách ra... Bi đã *bay*.
+trung | TN.noi.gi@-.45 BIH.dung.ng@.45^cam=Dây_buộc | Thầy Nghiêm bắt Bi buộc một sợi dây vào cổ chân, đầu kia cột vào *cái bàn*.
+rong | BIH.dung.nguu@0,0/1.2^nam1^zz =Bàn_học@0,-.1/.6^lo.4 | Bi ngủ, cái bàn *cũng bay theo*.
+trung | BI.dung.nguu@0,0/1.6^nam1^zz %Chim_sẻ@.6,-.1/2.0 | Có hôm, Bi ngủ gật trên đường về, chim đậu lên bụng, *tưởng cái tổ*.
+trung | BI.dung.cm@0,0/1.6^nam.7 | Nhưng nhờ vậy, Bi biết một điều không ai biết: *cách bay*.
+trung | BI.dung.nn@0,0/1.6^nam.7 %Chim_sẻ@.7,-.1/2.0 | Lúc đầu Bi cũng đâm vào cây, đâm vào cột, đâm vào *đàn vịt trời*.
+trung | BI.dung.cm@0,0/1.5^nam.9^di.8 | Lim dim một nửa, nghiêng vai trái, là rẽ trái. Nghiêng vai phải, là rẽ phải.
+trung | TIH.dung.nt@-.45 BIH.dung.th@.45 | Tí bĩu môi: Biết cái đó *để làm gì*?
+can | BIH.dung.ng | Ừ... để làm gì nhỉ?
+# rac
+LH rong | TN.dung.xiu@0 =Bảng_đen@0,-.9 | Dạo này, thầy Nghiêm trông *mệt lắm*.
+trung | TN.viet.bn@-.3 =Chồng_sách@.5,.1*1.5 | Mắt thầy thâm quầng. Đêm nào thầy cũng thức, chấm bài, soạn bài, tới *hai giờ sáng*.
+can | TN.dung.cm | Ai hỏi, thầy cũng cười: Thầy *khỏe như voi*.
+trung | H2.noi.nt@-.4 TEH.noi.cg@.45 | Tèo nói: Chắc thầy thức xem phim. Cả lớp cười.
+LH~trua trung | TN.noi.bn@0 | Trưa hôm đó, nóng ơi là nóng. Thầy đang giảng: Tam giác... có... ba...
+can | TN.dung.bn | ba... ba...
+can- | TN.dung.nguu^zz | *Khò*.
+rong! | TN.dung.nguu@0,0/1.0^nam1^zz^lo1.4 H1.dung.nn@-.9,.3 H5.dung.nn@.9,.3 | Trời ơi! *Thầy ngủ gật*! Thầy từ từ bay lên! !!THẦY BAY!
+trung | TEH.omb.ct@-.45 H2.omb.ct@.45 | Cả lớp cười nghiêng ngả. Có đứa vẫy tay: *Thầy ơi, thầy ngủ ngon!*
+trung *gio | =Cửa_sổ@0,-.4*1.2 | Rồi một *cơn gió* lùa qua cửa sổ.
+# khung
+ST rong! *gio | TN.dung.nguu@0,0/1.9^nam1.2^zz^di1.2 | *Vèo!* Thầy bay ra ngoài! !!VÈO!
+trung *gio | TIH.noi.gao@-.45^song H1.noi.gao@.45^song | Cả lớp nín bặt. Tí hét: *Thầy ơi! Dậy đi thầy!*
+rong *gio | TN.dung.nguu@.2,0/2.4^nam1.2^zz =Cột_cờ@-.6,-.4 | Mà thầy ngủ say quá. Bao nhiêu đêm thiếu ngủ, dồn hết vào *trưa nay*.
+trung *gio | BV.cam.so@0^cam=Cây_sào =Tường_rào_vàng@0,-.6 | Bác bảo vệ vươn cây sào. Thiếu đúng *một gang tay*.
+ST xa *gio | TN.dung.nguu@.4,-.3/3.2^nam1.2^zz =Cây_phượng@-.7,-.5 | Thầy bay qua ngọn phượng. Bay qua *nóc trường*.
+rong *gio | CG.chay.so@-.8^di.7 HP.chay.so@0^di.7 BV.chay.so@.8^di.5 | Cả trường chạy theo, vừa chạy vừa ngước lên.
+trung | HP.noi.so@0^song | Thầy hiệu trưởng hét: Phía trước là *đường dây điện*! !!ĐIỆN!
+trung | TIH.dung.kh@-.45 TEH.dung.kh@.45 | Thằng Tèo mếu máo: Em xin lỗi thầy, em *không nên cười*.
+trung | H2.cam.kh@0^cam=Bài_kiểm_tra | Có đứa nhặt được xấp bài của thầy rơi xuống. Bài nào thầy cũng ghi *kín cả lời dặn*.
+can | =Bài_kiểm_tra@0*2.4 | Em *tiến bộ rồi*. Cố lên nhé. Thầy tin em.
+# lang
+trung *gio | BIH.dung.buon@0 | Bi nhìn cái bóng nhỏ xíu của thầy, trên trời cao.
+can | BIH.dung.buon | Không ai bay lên đó được. Trừ khi... *đang ngủ*.
+# nghi
+can | BIH.dung.tinh^than | Khoan! Ngủ gật, thì Bi là *vô địch*!
+# giai
+rong | BIH.dung.th@-.2^cam=Dây_buộc TIH.dung.nn@.6 H1.dung.nn@1.1,-.2 | Bi buộc sợi dây vào cổ chân, đưa đầu kia cho cả lớp: *Giữ chặt nhé!*
+trung | BIH.dung.bn@0 TIH.noi.bt@.6 | Tí, đọc cho tớ nghe *bảng cửu chương*!
+trung | TIH.noi.ct@-.45 BIH.dung.nguu@.45^zz | Hai lần một là hai. Hai lần hai là... *Khò*.
+can | TIH.dung.nn | Bảng cửu chương mà cũng ngủ được, đúng là *thiên tài*.
+rong! *gio | BIH.dung.nguu@0,0/1.4^nam.8^zz^lo1 | *Vút!* Bi bay lên như diều gặp gió! !!VÚT!
+trung *gio | BIH.dung.bn@0,0/1.8^nam.9^di.9 | Bi lim dim một nửa. Nghiêng vai trái. *Rẽ*. Nghiêng vai phải. *Rẽ*.
+trung *gio | BIH.dung.tinh@-.45,0/1.6^nam.8 TN.dung.nguu@.35,0/1.5^nam1.2^zz | Bi *chộp được* tay áo thầy, cách đường dây đúng một mét!
+can *gio | BIH.noi.cm | Bi thì thầm: Thầy ơi, *về lớp thôi*.
+rong! *gio | H1.day.da@-1 TIH.day.da@-.3 TEH.day.da@.4 HP.day.da@1.1 =Dây_kéo_co@0,.3*2 | Dưới đất, cả lớp cùng kéo: *Hai, ba! Hai, ba!*
+ST trung | TN.dung.nn@-.3 BIH.dung.xiu@.4 | *Bịch!* Hai thầy trò rơi trúng đống lá khô. Thầy giật mình tỉnh dậy: Tam giác... có ba cạnh! !!BỊCH!
+trung | TEH.om.kh@-.5 TN.om.nn@0 H2.om.kh@.5 | Cả lớp ôm chầm lấy thầy, đứa nào cũng khóc.
+trung | TIH.noi.kh@-.45 TN.dung.sm@.45 | Thầy ơi, từ mai, bọn em *chấm bài phụ thầy* nhé.
+# ket
+LH rong | H1.viet.ct@-.9 TEH.viet.ct@0 H5.viet.ct@.9 | Từ đó, cả lớp thay nhau soạn bài với thầy. Tối thầy được *ngủ sớm*.
+trung | TN.noi.ct@0 | Mà thầy ngủ đủ, thầy giảng *hay hẳn lên*.
+trung | TN.noi.ct@-.4 H2.omb.ct@.45 | Thầy còn biết kể chuyện cười. Cười xong mới biết, đó là *toán*.
+LH rong | H1.dung.ct@-.9 H3.dung.ct@0 H6.dung.ct@.9 | Không đứa nào ngủ gật nữa. Trần nhà *trống trơn*.
+ST~trua trung | BV.dung.buon@0^cam=Cây_sào | Bác bảo vệ thất nghiệp, ngồi ôm cây sào, buồn ngủ quá.
+can | BV.dung.nguu@0^zz | *Khò*.
+rong! *gio | BV.dung.nguu@0,0/2.0^nam1.1^zz^lo1 | Bác bay lên. *Mang theo cả cây sào*. !!Ơ KÌA!
+trung | BIH.nhin.nn@-.45 TIH.nhin.nn@.45 | Tí với Bi nhìn theo: Vậy giờ... *lấy gì khều bác* đây?
+can | BIH.dung.bn | Bi thở dài: Thôi được rồi. *Đọc cửu chương đi*. +.5s

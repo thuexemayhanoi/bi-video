@@ -1,0 +1,87 @@
+tap: 43
+ten: Nước mắt nảy
+tieude: Nước mắt rơi xuống là nảy tưng tưng như bóng cao su 😭🏀 Bi Đến Rồi tập 43
+mota: Ở phố này, nước mắt rơi xuống đất thì nảy như bóng cao su. Bi mít ướt nhất lớp nên đi tới đâu bóng nảy tới đó. Rồi trận chung kết đang đá dở thì... quả bóng biến mất.\nLần gần nhất bạn khóc là vì chuyện gì?
+tukhoa: nước mắt nảy, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, mít ướt, bóng đá, phim ngắn 3d, shorts hoạt hình
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #BongDa #Shorts
+ghim: Phim nào làm bạn khóc nhiều nhất? Tôi thì khóc vì... củ hành 🧅😭
+bia: NƯỚC MẮT/NẢY TƯNG TƯNG
+bia_canh: 3
+# mo
+HT~toi rong+ | N4.ngoi.kh@-.8 N8.ngoi.kh@0 N3.ngoi.kh@.8 =Máy_chiếu_phim@.1,-1 | Xem phim buồn, bạn có khóc không?
+trung | N8.khoc.kh@0 | Ở chỗ khác, khóc thì ướt khăn giấy.
+rong! | N4.dung.nn@-.8 N8.dung.nn@.8 =Quả_bóng_đá@-.3,.2/.5*.7^nhay^mau#8fd3ff =Quả_bóng_đá@.2,.1/.9*.6^nhay^mau#8fd3ff =Quả_bóng_đá@.45,.3/.2*.5^nhay^mau#8fd3ff | Ở phố của Bi, nước mắt rơi xuống đất, nó... *nảy tưng tưng*! !!TƯNG TƯNG!
+# vd
+HT~toi rong | N3.nga.xiu@0 =Quả_bóng_đá@-.7,.2/.5*.8^nhay^mau#8fd3ff =Quả_bóng_đá@.7,.1/.8*.8^nhay^mau#8fd3ff | Rạp chiếu phim buồn, cuối buổi như *cái nhà bóng*. Người ta lội ra.
+trung | EB.nhay.ct@0^nhay =Quả_bóng_đá@.5,.2/.4*.7^nhay^mau#8fd3ff | Trẻ con mua vé vào, *không phải để xem phim*.
+BE trung | ME.khoc.kh@-.35 =Chảo_muối@.45,.2*1.4 =Quả_bóng_đá@.8,.2/.6*.5^nhay^mau#8fd3ff | Mẹ thái hành. Nảy trúng cái nồi, *cốp*. Nảy trúng trán bố, *cốp*.
+trung | BO.dung.xiu@0^doi=Mũ_bảo_hiểm | Nên hễ mẹ thái hành, là bố đội *mũ bảo hiểm*.
+CH trung | BR.dung.nn@-.3 =Quả_bóng_đá@.4,.2/.8*.7^nhay^mau#8fd3ff =Sạp_rau@.6,-.5 | Bà bán hành ngoài chợ, sạp của bà *không ai dám lại gần*.
+PC trung | N3.khoc.kh@-.3 N1.lui.so@.6 =Quả_bóng_đá@.2,.3/.4*.7^nhay^mau#8fd3ff | Anh kia bị người yêu bỏ, khóc ba ngày. Phường phải *giăng lưới*.
+SC rong | H1.nhay.ct@-.7^nhay H5.nhay.ct@.7^nhay =Quả_bóng_đá@0,.2/.7*.9^nhay^mau#8fd3ff | Trẻ con trong phố thì mừng. Khỏi tốn tiền *mua bóng*.
+LH trung | TN.dung.gi@0 | Thầy Nghiêm cả đời khóc đúng một lần, rơi đúng *một giọt*.
+can | TN.noi.nt | Nghe nói giọt đó nảy đi, tới giờ *chưa thấy rơi xuống*.
+PC trung | HX.dung.gi@-.35 =Quả_bóng_đá@.45,.2/.3*.7^nhay^mau#8fd3ff | Ông hàng xóm khó tính thì tịch thu hết: Nước mắt nảy vào sân tôi, là *của tôi*!
+# bi
+SN can | BI.khoc.kh | Còn Bi, Bi *mít ướt nhất lớp*.
+trung | BI.khoc.kh@-.3 %Đàn_chuột@.5,.2*1.1 | Thấy con chuột đi lạc, Bi khóc.
+trung | BI.khoc.kh@-.3 =Bánh_bao@.5,.2*1.6 | Ăn miếng bánh bao cuối cùng, Bi khóc. Vì *tội nghiệp cái bánh*.
+trung | BI.khoc.kh@-.35 =Tivi@.5,-.3 | Xem quảng cáo dầu gội, Bi khóc. Vì *cô kia tóc đẹp quá*.
+LH rong | BIH.khoc.kh@0 =Quả_bóng_đá@-.6,.2/.7*.7^nhay^mau#8fd3ff =Quả_bóng_đá@.6,.3/.4*.7^nhay^mau#8fd3ff =Quả_bóng_đá@.9,0/1.1*.6^nhay^mau#8fd3ff | Bi ngồi trong lớp, bóng nảy *cốp cốp cốp* quanh đầu mọi người.
+trung | TEH.noi.gi@-.45^doi=Mũ_bảo_hiểm BIH.dung.buon@.45 | Tèo quát: *Con trai gì mà khóc nhè!*
+trung | BIH.dung.da@0^run | Bi ngượng lắm. Bi cố nín, nín tới mức hai mắt *căng như quả bóng*.
+PN~dem trung | BIN.ngu.kh@-.3 =Quả_bóng_đá@.5,.2/.6*.6^nhay^mau#8fd3ff =Giường@.3,-.5 | Ngủ mơ, Bi cũng khóc. Mẹ phải *trải nệm dưới sàn*, cho nó nảy êm.
+trung | CG.noi.cm@-.45 BIH.dung.buon@.45 | Cô giáo nói: Khóc đâu có gì xấu hả em. Mà Bi *không tin*.
+# rac
+SC rong | TIS.dung.th@-.9 BIS.dung.ct@-.3,.2 TEH.dung.th@.3 H1.dung.ct@.9 | Rồi tới *trận chung kết*. Lớp Bi gặp đội vô địch năm ngoái.
+trung | DT.dung.cg@0*1.4 | Bên kia, đứa nào cũng cao hơn *cái khung thành*.
+trung | TIS.noi.ct@-.45 BIS.dung.buon@.45 | Tí làm thủ môn. Tèo đá chính. Còn Bi... *giữ khăn lau*.
+trung | TIS.nhay.da@0^nhay =Khung_thành@0,-.7 =Quả_bóng_đá@.4,.1/.9*1.0 | Trận đấu căng như dây đàn. Tí bay người, đẩy được *mười một quả*!
+trung | TEH.dabong.da@-.3 DT.dung.cg@.5*1.35 | Tèo chạy tới tuột cả tất, mà sút lần nào cũng *trúng cái tủ*.
+trung | TIS.dung.xiu@0 | Tay Tí sưng vù. Tí vẫn đứng dậy.
+trung | BIS.noi.gao@0^song | Bi hét khản cổ: Tí ơi *cố lên*! Mà mũi Bi đã cay cay.
+trung | BIS.dung.kh@0^cam=Khăn_tay^cocam.6 | Phút tám mươi chín. Vẫn không không. Bi cắn khăn mà *nhịn khóc*.
+rong! | DT.dabong.gao@-.4*1.35 =Quả_bóng_đá@.4,0/1.6^xoay5^bay1 | Bên kia sút một cú trời giáng. Bóng bay vọt qua sân...
+SB rong! | =Quả_bóng_đá@0,0/.2*1.2^di1 | rơi *tõm* xuống sông. !!TÕM!
+# khung
+SC trung | BV.noi.so@0^cam=Còi | Trọng tài nhìn quanh: Còn quả bóng nào không?
+trung | TN.dung.xiu@0 | *Hết bóng*. Quỹ lớp chỉ mua được đúng một quả.
+trung | BV.noi.gi@0^cam=Đồng_hồ_bấm_giờ | Theo luật, năm phút không có bóng, là *xử thua đội chủ nhà*.
+rong | TIS.dung.kh@-.8 TEH.dung.kh@0 H1.dung.kh@.8 | Cả đội chạy đi tìm. Nhặt quả bưởi. *Vỡ*. Cuộn mớ giẻ. *Bung*.
+trung | DT.noi.cg@0*1.35 | Đội kia cười ha hả: Lên nhận cúp thôi!
+trung | CG.noi.so@-.45 BV.dung.buon@.45^cam=Còi | Cô giáo xin thêm giờ. Trọng tài lắc đầu: *Luật là luật* cô ạ.
+trung | TIS.quy.kh@0 | Tí quỳ xuống cỏ, nhìn hai bàn tay sưng của mình.
+trung | TIS.noi.kh@0 | Tí nói nhỏ: Tớ... đỡ *mười một quả* rồi mà.
+trung | BV.noi.so@-.35 =Đồng_hồ_bấm_giờ@.45,.1*2.2 | Còn *ba mươi giây*.
+# lang
+trung | BIS.dung.kh@0^run | Bi đứng ngoài vạch. Hai mắt cay xè.
+can | BIS.dung.da^run | Đừng khóc. *Con trai không được khóc*. Đừng khóc...
+trung | TIS.dung.kh@0 | Ngoài kia, Tí lấy tay áo quệt mặt, vẫn cố *mỉm cười* với Bi.
+# nghi
+can | BIS.khoc.kh | Mà Bi thương Tí quá. Một giọt nước mắt... *lăn xuống*.
+trung! | =Quả_bóng_đá@0,.1/.4*1.2^nhay^mau#8fd3ff | *Tưng.* !!TƯNG!
+can | BIS.dung.tinh^than | Bi nhìn nó. Cả sân nhìn nó. Khoan... *BÓNG!* !!BÓNG!
+# giai
+trung | BIS.khoc.gao@0 | Bi òa lên khóc. Khóc hết cỡ. *Không thèm nhịn nữa*!
+can | BIS.khoc.kh | Khóc cho con chuột. Khóc cho cái bánh. Khóc cho *mười một quả bóng* của Tí.
+rong! | BIS.khoc.kh@0 =Quả_bóng_đá@-.6,.2/.6*1.1^nhay^mau#8fd3ff =Quả_bóng_đá@.6,.1/.9*1.2^nhay^mau#8fd3ff | Giọt to nhất, tròn xoe, trong veo, nảy lên *đúng giữa sân*!
+trung | BV.noi.nt@0^cam=Còi | Trọng tài bóp thử. Tròn. Căng. Nảy tốt. *Tuýt! Đá tiếp!* !!TUÝT!
+trung | TEH.noi.gao@-.45^song BIS.dung.nn@.45 | Tèo hét: Bi! *Vào sân!* Bóng của cậu, cậu đá!
+trung | DT.dung.nn@-.35*1.35 =Quả_bóng_đá@.5,.2/1.0*1.1^nhay^mau#8fd3ff | Đội kia lao vào. Mà bóng này lạ lắm. Nó *nhớ chủ*!
+rong! | BIS.dabong.kh@-.2 =Quả_bóng_đá@.4,.1/.7*1.1^xoay4^mau#8fd3ff DT.nga.xiu@1.0*1.2 | Nó nảy qua đầu một đứa, chui qua chân một đứa, rơi *ngay trước mũi giày Bi*.
+can | BIS.dung.tinh | Bi vừa khóc, vừa nhắm mắt, vừa sút.
+trung | H2.dung.so CG.dung.so TN.dung.so | Cả trường *nín thở*.
+rong! | =Quả_bóng_đá@0,-.5/.9*1.2^xoay5^mau#8fd3ff =Khung_thành@0,-.9 | *VÀOOO!* !!VÀOOOO!
+rong *giay | TIS.nhay.kh@-.6^nhay BIS.dung.kh@0/.3 TEH.nhay.kh@.6^nhay | Cả đội công kênh Bi lên. *Đứa nào cũng khóc*.
+rong! | TIS.khoc.ct@-.9 H1.khoc.ct@.9 =Quả_bóng_đá@-.4,.2/1.4*.9^nhay^mau#ffe14a =Quả_bóng_đá@.1,.1/1.8*.9^nhay^mau#ffe14a =Quả_bóng_đá@.5,.2/1.2*.9^nhay^mau#ffe14a | Mà nước mắt vui, nó nảy *cao gấp mười lần*! Bay lên như pháo hoa!
+trung | TEH.noi.ng@-.45 BIS.dung.ng@.45 | Tèo quệt mũi: Tớ xin lỗi. Khóc nhè... *cũng ngầu* phết.
+trung | TIS.om.kh@-.2 BIS.om.kh@.25 | Tí ôm Bi: Bàn này của cậu, mà cũng là *của hai cái tay tớ* đấy nhé!
+# ket
+LH rong | TN.noi.cm@0 =Cúp@.6,.1*1.4 | Từ đó, lớp Bi *không bao giờ thiếu bóng*.
+trung | BIH.noi.th@0^cam=Khăn_tay^cocam.6 | Ai muốn khóc, Bi bảo: Cứ khóc đi. *Nảy ra được, là nhẹ người*.
+PC trung | HX.dung.cm@-.35 EB.nhay.ct@.45^nhay =Quả_bóng_đá@.05,.3/.3*.7^nhay^mau#8fd3ff | Ông hàng xóm cũng mở kho, đem hết nước mắt *trả lại* cho bọn trẻ chơi.
+LH trung | BIH.noi.sm@-.45 TN.dung.nt@.45 | Hôm trao cúp, Bi nói: Thưa thầy, *cúp này tặng thầy* ạ.
+can | TN.dung.ng | Thầy Nghiêm quay mặt đi. Mắt thầy... long lanh.
+rong! | H1.chay.gao@-.8^di.5 TEH.chay.gao@0^di.7 H5.chay.gao@.8^di.5 | Cả lớp la lên: *NẰM XUỐNG!* !!NẰM XUỐNG!
+trung! *bui | =Quả_bóng_đá@0,0/.6*2.2^nhay^mau#8fd3ff =Bàn_học@.8,-.3^nghieng60 | Tưng! *Thủng mái trường*.
+can! | TN.dung.ng | Thầy ho một tiếng: Quỹ lớp năm nay... *sửa mái nhé các em*. +.5s

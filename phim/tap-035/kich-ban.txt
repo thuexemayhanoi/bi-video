@@ -1,0 +1,87 @@
+tap: 35
+ten: Mắt nhìn xuyên vỏ
+tieude: Ai cũng nhìn xuyên được 1 thứ, Bi thì nhìn xuyên... bánh chưng 👀🎁 Bi Đến Rồi tập 35
+mota: Ở làng này, mỗi người nhìn xuyên được đúng một thứ. Mẹ nhìn xuyên cặp sách, thầy nhìn xuyên mặt bàn, còn Bi chỉ nhìn xuyên được bánh chưng. Cả làng cười, cho tới chiều ba mươi Tết...\nNếu được nhìn xuyên đúng một thứ, bạn chọn gì?
+tukhoa: mắt nhìn xuyên vỏ, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, bánh chưng ngày tết, bà ngoại, phim ngắn 3d, shorts hoạt hình
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #BanhChung #Shorts
+ghim: Nhìn xuyên được đúng 1 thứ, bạn chọn: phong bao lì xì, đề thi hay tủ lạnh? 👀
+bia: NHÌN XUYÊN/BÁNH CHƯNG
+bia_canh: 21
+# mo
+NB rong+ | BI.nhin.ct@-.4 =Dưa_hấu@.5,.1*1.5 | Nếu mắt bạn nhìn xuyên được đồ vật, thì vui nhỉ?
+trung | BI.dung.nt@0 | Ở quê Bi, ai cũng làm được. Có điều...
+can | BI.noi.ng | mỗi người, chỉ nhìn xuyên được *đúng một thứ*! !!MỘT THỨ!
+# vd
+CH trung | BR.dung.th@-.4 =Dưa_hấu@.45,.1*1.6 | Bà bán dưa nhìn xuyên vỏ dưa. Quả nào đỏ, quả nào nhạt, bà *biết hết*.
+trung | BR.noi.cg@-.45 N8.dung.nt@.45 | Mà bà chỉ nói: Quả nào cũng ngọt cháu ơi!
+BE trung | ME.dung.gi@-.4 =Cặp_sách@.45,.1*1.7^sang | Mẹ thì nhìn xuyên *cặp sách*.
+trung | BI.dung.so@.45 ME.chi.gi@-.45 | Bi chưa kịp giấu bài kiểm tra, mẹ đã hỏi: *Ba điểm hả con?*
+LH trung | TN.dung.cg@0 =Bàn_học@.6,-.2 | Thầy Nghiêm nhìn xuyên *mặt bàn*. Đứa nào xem tài liệu, thầy đứng đó gật gù đọc chung.
+PC trung | XO.dung.xiu@-.35 =Xe_máy@.5,-.2 | Bác xe ôm nhìn xuyên bình xăng.
+trung | XO.dung.xiu@0 | Bác bảo: Nhìn để *buồn* thêm thôi.
+trung | EB.dung.ct@-.35 =Hũ_kẹo@.45,.0*1.4 | Em bé nhà bên nhìn xuyên hũ kẹo. Nên giấu kẹo ở đâu, em cũng *chỉ đúng phóc*.
+trung | SH.dung.nn@0^cam=Hộp_quà | Anh giao hàng nhìn xuyên hộp quà. Nên lần nào giao, anh cũng *cười tủm tỉm*.
+trung | HX.dung.gi@-.4 =Lá_thư@.45,.3*2 | Ông hàng xóm khó tính nhìn xuyên phong bì. Đám cưới nào, ông cũng nói: *Ít thế!*
+# bi
+SN can | BI.dung.nt | Còn Bi, từ bé tới lớn, Bi *không biết* mình nhìn xuyên cái gì.
+trung | BI.nhin.nt@-.4 =Tủ_lạnh@.45,-.2 | Bi thử nhìn tủ lạnh. Không thấy gì.
+trung | BI.nhin.nt@-.4 =Hộp_quà@.45,.1*1.5 | Bi thử nhìn hộp quà. Không thấy gì.
+trung | BI.nhin.nt@-.4 HX.dung.gi@.45 | Bi thử nhìn ông hàng xóm. Ông quát: *Nhìn cái gì!*
+trung | BI.nhin.da@0 =Tường_rào_vàng@0,-.7 | Bi thử nhìn bức tường. *Cộc!* Bi đâm sầm vào tường. !!CỘC!
+NB trung | BA.cam.cm@-.4^cam=Bánh_chưng BI.dung.nt@.45 | Cho tới Tết năm ngoái, bà ngoại bưng ra cái bánh chưng.
+can | BI.dung.nn^than | Bi nhìn, rồi la lên: Bà ơi! Trong này, thịt nằm *lệch sang bên trái*!
+rong | TI.omb.ct TEH.omb.ct H2.omb.ct | Cả làng cười bò. Người ta nhìn xuyên hộp quà, còn nó nhìn xuyên... *bánh chưng*!
+trung | TEH.noi.cg@-.45 BI.dung.buon@.45 | Tèo bảo: Một năm dùng được *đúng một lần*!
+trung | BI.ngoi.buon@-.3 =Bánh_chưng@.45,.1*1.8^sang | Bi buồn. Bi ngồi nhìn cái bánh, đếm từng hạt đậu xanh.
+# rac
+BE:cui trung | BA.ngoi.cm@-.3 =Bánh_chưng@.5,.1*1.6 | Năm nay, bà ngoại gói bánh cho *cả làng*. Một trăm cái.
+trung | BA.dung.cm@0 | Bà già rồi, mắt mờ, tay run. Mà năm nào bà cũng làm.
+can | =Nhẫn_vàng@0*2.4^sang | Trên tay bà, có *chiếc nhẫn* ông ngoại tặng, từ hồi hai người còn trẻ măng.
+trung | BA.dung.buon@-.3 =Ảnh_gia_đình@.5,.0*1.5 | Ông mất rồi. Bà chưa tháo nhẫn ra *ngày nào*.
+BE:cui~toi trung | BA.ngoi.bn@0 =Nồi_bánh_chưng_khổng_lồ@.7,-.4 | Bánh gói xong, thả vào nồi, nấu suốt đêm.
+trung | MI.ngoi.ct@-.4 BI.ngoi.ct@.45 =Bếp_củi@0,-.3 | Hai anh em ngồi canh lửa, nướng khoai, mặt mũi *lem nhem*.
+NB~sang trung | BA.dung.nn@0 | Sáng ba mươi Tết, bà rửa tay. Bà khựng lại.
+can | BA.dung.so | Ngón tay... *trống trơn*. !!MẤT RỒI!
+# khung
+NB trung | BA.quy.so@0 | Bà tìm trong rổ gạo. Tìm dưới gầm giường. *Không có*.
+trung | BO.quy.da@0 =Sập_gụ@.5,-.5 | Bố bò dưới gầm phản, tìm ra được *bốn cái cúc áo*, với một chiếc dép.
+trung | ME.noi.so@-.45 BA.dung.kh@.45 | Mẹ tái mặt: Hay là... nó tuột vào *trong bánh*?
+BE:cui rong | =Bánh_chưng@-.8,0*1.6 =Bánh_chưng@0,-.2*1.6 =Bánh_chưng@.8,0*1.6 | Một trăm cái bánh. Cái nào cũng *y như cái nào*.
+trung | BO.noi.nt@0 | Bố nói: Bóc hết ra tìm!
+trung | BA.noi.kh@0 | Bà lắc đầu: Bóc ra, thì cả làng *lấy gì ăn Tết*?
+NB rong | N8.cam.ct@-.7^cam=Bánh_chưng^di-.6 N6.cam.ct@.3^cam=Bánh_chưng^di.8 | Mà từ sáng sớm, người ta đã tới nhận bánh, *mang về gần hết* rồi.
+trung | MI.noi.so@-.45 ME.dung.so@.45 | Mít lo lắng: Mẹ ơi, lỡ ai *cắn trúng* thì sao?
+trung | BS.dung.so@0 | Gãy răng còn nhẹ. Em bé mà nuốt phải, là *nguy hiểm* lắm!
+rong | BO.chay.so@-.9^di.8 ME.chay.so@0^di.8 BA.dung.kh@1 | Cả nhà cuống lên. Một trăm nhà, *biết nhà nào*?
+can | BA.ngoi.kh | Bà ngồi xuống bậc cửa, xoa xoa ngón tay trống không.
+# lang
+trung | BI.dung.buon@-.35 BA.ngoi.buon@.45 | Bi ngồi xuống cạnh bà. Bi ước mình nhìn xuyên được *cái gì có ích*.
+can | BI.dung.buon | Chứ nhìn xuyên bánh chưng thì...
+# nghi
+can | BI.dung.nn | Bi ngẩng đầu lên. Từ từ thôi...
+can | BI.dung.tinh^than | Khoan. *BÁNH CHƯNG!* !!BÁNH CHƯNG!
+# giai
+BE:cui trung | BI.nhin.tinh@-.35^sang =Bánh_chưng@.4,.0*1.7^sang | Bi chạy vào bếp, trợn mắt lên nhìn.
+trung | =Bánh_chưng@-.6,0*1.4 =Bánh_chưng@0,0*1.4^sang =Bánh_chưng@.6,0*1.4 | Cái này: thịt, đậu, gạo. Cái này: thịt, đậu, gạo. *Không có*!
+PC:tet rong! | BI.chay.gao@-.8^di1.3 | Vậy là nó đã được *mang đi*! Bi phóng ra đường.
+trung | BI.noi.gao@-.4 N8.lui.nn@.45^cam=Bánh_chưng | Cô ơi, giơ bánh lên! *Không có*! Cảm ơn cô!
+trung | BI.noi.gao@-.4 N1.lui.nn@.45^cam=Bánh_chưng | Chú ơi, giơ bánh lên! Không có! Mà bánh chú *nhiều thịt lắm*!
+rong | N5.vay.ct@-.8^cam=Bánh_chưng BI.chay.da@0^di.6 N7.vay.ct@.9^cam=Bánh_chưng | Nhà thứ mười. Nhà thứ ba mươi. Nhà thứ *chín mươi chín*.
+can | BI.dung.xiu | Mắt Bi hoa lên. Đâu cũng thấy *màu xanh lá dong*.
+trung | TI.chay.ct@-.45^di.4 TEH.chay.ct@.45^di.4 | Tí với Tèo cũng chạy theo, *gõ cửa* giùm từng nhà.
+PC:tet trung | HX.ngoi.cm@-.3 =Bánh_chưng@.4,.3*1.5 | Chỉ còn đúng một nhà. *Ông hàng xóm khó tính*. Ông đang gắp miếng bánh lên...
+can | HX.an.sm | Há miệng ra...
+rong! | BI.nhay.gao@-.6^di.8 HX.dung.nn@.6 | *ÔNG ƠI! ĐỪNG CẮN!* !!ĐỪNG CẮN!
+trung! *lapl | =Nhẫn_vàng@0,.1*2.2^sang^nhay | Leng keng. Từ trong miếng bánh, *chiếc nhẫn rơi ra*.
+trung | HX.dung.so@0 | Ông hàng xóm sờ sờ hàm răng: Ông còn đúng *bốn cái*.
+NB trung *hoa | BI.cui.cm@-.35 BA.dung.kh@.4 | Bi đeo lại nhẫn vào tay bà.
+trung *hoa | BA.om.kh@-.2 BI.om.ct@.3 | Bà ôm Bi: Mắt cháu tôi, là đôi mắt *quý nhất làng*!
+rong | TEH.votay.ct@-.9 TI.votay.ct@0 H2.votay.ct@.9 | Lần này, cả làng *không ai cười* nữa.
+# ket
+NB rong | TI.dung.ct@-.9^cam=Bánh_chưng BI.dung.th@0 H2.dung.ct@.9^cam=Bánh_chưng | Từ đó, Tết nào người ta cũng xếp hàng, nhờ Bi xem bánh nào *nhiều nhân*.
+trung | TEH.noi.ng@-.45 BI.dung.cm@.45 | Tèo đứng đầu hàng.
+NB~toi trung | BO.cam.cg@-.3^cam=Bánh_chưng =Mâm_cỗ_Tết@.5,.1*1.2 | Tối giao thừa, bố bưng ra cái bánh to nhất, cười hiền lành.
+trung | BO.noi.ct@0 | Bố nói: Cái này bố *để dành cho cả nhà* đấy!
+can | BI.nhin.nt^sang | Bi nhìn cái bánh. Bi nhìn bố. Bi nhìn cái bánh.
+can! | BI.noi.nn | Bố ơi... sao trong này *không có miếng thịt nào* hết vậy? !!BỐ ƠI?
+can | BO.dung.xiu | *Ợ*. +.5s

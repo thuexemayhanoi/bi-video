@@ -1,0 +1,97 @@
+tap: 8
+ten: Hát lạc là lạc đường
+tieude: Hát sai một nốt là bị dịch sang phố khác 🎤🗺️ Bi Đến Rồi tập 8
+mota: Ở đây mà hát sai nhạc là bị dịch sang con phố khác ngay lập tức. Bi hát dở nhất vùng nên lạc suốt ngày. Cho tới hôm em bé hàng xóm hát sai một câu và biến mất...\nNếu hát sai mà được dịch chuyển, bạn muốn đi đâu?
+tukhoa: hát lạc là lạc đường, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, hát dở, karaoke vui, phim ngắn 3d, shorts hoạt hình
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #HatDo #Shorts
+ghim: Bạn hát dở tới cỡ nào? Chấm điểm từ 1 tới lạc sang nước khác 😂🎤
+bia: HÁT SAI/LÀ BIẾN MẤT
+bia_canh: 6
+# mo
+QT rong+ | N3.mua.ct^not | Ở vùng này, đừng có dại mà hát *sai nhạc*.
+trung | N3.mua.ct^not^cam=Micro | Đang hát rất hăng, mà lạc một nốt thôi...
+trung! | N3.mua.nn^bien | là *vút*! !!VÚT!
+DR rong! *bui | N3.dung.nn^no %Trâu_và_nghé@.9,-.4 | Bạn *bay sang chỗ khác* luôn!
+# vd
+PT trung | BO.mua.ct^not | Bố tắm, bố hát. Tới đoạn cao trào, bố lên không nổi.
+trung! | BO.mua.gao^bien | Vút! !!VÚT!
+CH rong! | BO.dung.ng@0^no BR.lui.nn@-.95 N4.omb.ct@.95 | Bố đứng *giữa chợ*, trên người quấn mỗi cái khăn tắm.
+can | BO.vay.ng | Bố cười trừ: Chào bà con, tôi đi mua... mớ rau.
+PK trung | ME.ngoi.sm^not =Điện_thoại@.5,.4*2.4 | Mẹ hát ru Mít, sai có nửa nốt.
+PC rong! | ME.ngoi.nn^no@-.4 =Sofa_gỗ@0,-.3 HX.lui.nn@1.0,.2 | Vút! Cả mẹ, cả ghế, sang ngồi giữa sân nhà ông hàng xóm.
+PC trung | XO.xemay.ct^not | Bác xe ôm vừa chạy vừa hát, là đỡ tốn xăng.
+BI rong! | XO.xemay.nn^no | Có điều, khách đi bệnh viện, thì bác chở *ra biển*.
+QT rong | CS.mua.ct^not N1.dung.sm@-1 N4.dung.sm@1 | Chỉ có cô ca sĩ là hát *chuẩn từng li*.
+trung | CS.dung.buon | Nên cả đời, cô chưa đi đâu ra khỏi cái phố này.
+trung | N4.noi.nt@-.45 CS.dung.buon@.45 | Người ta rủ cô đi chơi xa. Cô thở dài: *Tôi hát đúng quá rồi*.
+# bi
+SN can | BI.dung.ng | Còn Bi, Bi hát dở *nhất vùng*.
+trung! | BI.mua.gao^song^bien | Người ta sai một nốt. Bi thì cả bài đúng được *một nốt*.
+RU trung! | BI.dung.nn^no | Vút! Bi vào rừng.
+MN trung! | BI.dung.nn^no | Vút! Bi lên nóc nhà.
+HO trung! | BI.dung.nn@-.3^no %Vịt@.6,.1*1.3 | Vút! Bi ngồi giữa đàn vịt.
+trung | %Vịt@-.3*1.4^lac BI.dung.ng@.5 | Đàn vịt nghe Bi hát xong, cũng bơi đi chỗ khác.
+QB rong! | BI.dung.ng^no@-.2 ME.dung.nt@.7 | Vút! Bi rơi vào quán bún của mẹ.
+trung | ME.noi.nt | Mẹ hỏi: Con đi học, mà sao *mười phút ghé một lần* vậy?
+LH trung | TN.noi.gi@-.45 =Ghế_học_sinh@.5 | Tới giờ âm nhạc, thầy cô khỏi điểm danh Bi.
+trung | BIH.viet.buon | Bi buồn. Mà lạc hoài, Bi cũng phải tính đường về.
+can | BI.dung.cm^than | Được cái, lạc mãi rồi Bi thuộc hết đường.
+trung | BI.viet.nt@-.35 =Bản_đồ@.4,.2*1.8 | Nên Bi vẽ một tấm *bản đồ hát sai*.
+can | =Bản_đồ@0 | Lạc nốt thứ hai, ra chợ. Lạc nốt thứ năm, lên núi.
+trung | BI.viet.ct@-.35 =Bản_đồ@.5,.2*1.8 | Lạc nốt thứ bảy, thì rơi trúng chuồng gà. Chỗ này Bi khoanh đỏ, tới *ba lần*.
+trung | TI.omb.ct@-.45 BI.dung.ng@.45^cam=Bản_đồ | Tí cười lăn: Trời ơi, ai đi vẽ cái thứ đó!
+# rac
+PC rong | EB.mua.ct@0^not N4.votay.ct@-.8 N1.votay.ct@.8 | Rồi một hôm, em bé hàng xóm tập hát.
+can | EB.dung.ct | Em mới *hai tuổi*. Em hát: Một con dịt... xòe ra...
+trung! | EB.mua.nn^bien N4.votay.ct@-.8 | Vút! !!VÚT!
+rong | N4.lui.so@-.5 N1.lui.so@.5 | Chỗ em đứng, *trống không*.
+trung | N4.khoc.kh^song | Mẹ em hét lên: *Con tôi đâu rồi?*
+PC~chieu rong | BV.chay.so@-1^di.2 TR.chay.so@.2^di1.2 | Cả phố túa đi tìm. Chợ không có. Trường không có.
+trung | BO.nhin.so@-.45^cam=Loa_cầm_tay ME.nhin.so@.45 | Người ta soi đèn dưới gầm bàn, tìm cả trong nồi bánh chưng.
+# khung
+PC~dem trung | BV.nhin.so@0^cam=Đèn_pin | Trời tối dần.
+RU~dem trung | EB.khoc.kh@0 =Nấm@.7,.1*1.4 %Đom_đóm@-.6,.1/1.0 | Em bé ngồi một mình giữa *rừng tre*, ôm cây nấm mà khóc.
+PC~dem rong | BV.noi.so@-.45 TR.noi.so@.45 | Bác bảo vệ nói: Đi bộ vào rừng, phải mất *cả đêm*!
+trung | CS.noi.so@0 | Hay là mình hát cho nhanh? Mọi người nhìn cô ca sĩ.
+trung | TR.noi.ct@0^cam=Loa_karaoke | Bác trưởng thôn khiêng ra cái loa to nhất phố.
+trung | CS.mua.da^not | Cô hát. Cô cố hát sai. Mà cô hát hay quá, *sai không nổi*!
+rong! | TR.mua.gao@-1^bien N1.mua.gao@0^bien BO.mua.gao@1^bien | Mấy người khác hát đại. Vút! Vút! Vút!
+HO rong! | TR.boi.gao@0/-.45^no | Bác trưởng thôn rơi xuống *ao*.
+MN rong! | BO.dung.ng^no | Bố lại lên nóc nhà. May mà lần này bố mặc đủ đồ.
+CH~dem rong! | XO.dung.xiu^no@0 =Sạp_cá@.7,-.3 | Bác xe ôm cắm đầu vào sạp cá.
+PC~dem trung | N4.quy.kh | Mẹ em bé khuỵu xuống, khóc không thành tiếng.
+# lang
+can | BI.dung.buon | Bi đứng trong góc. Bi *sợ hát* lắm.
+trung | BI.dung.buon^cam=Bản_đồ | Hát lên, thế nào người ta cũng cười.
+trung | TI.noi.cm@-.45 BI.dung.buon@.45 | Tí nắm tay Bi: Cậu hát dở, nhưng cậu *thuộc đường* mà!
+# nghi
+can | =Bản_đồ@0^sang | Nhưng mà... lạc *nốt thứ ba*, là vào rừng tre.
+can | BI.dung.tinh^than | Cả phố này, chỉ *mình Bi* biết điều đó!
+# giai
+rong | BI.di.th@-.8^di0 N4.dung.nn@.9 | Bi bước ra giữa phố, cầm lấy micro.
+trung | N1.dung.nt N8.dung.nt N5.dung.nt | Có người thì thào: Trời ơi, đứa hát dở nhất đó!
+trung | BI.noi.th^cam=Micro | Cô ơi, để cháu.
+trung | BI.mua.gao^cam=Micro^song | Bi hít một hơi. Nốt một. Nốt hai. Nốt ba...
+trung | N1.dung.da N8.dung.da N5.dung.da | Cả phố bịt tai. Đèn đường tắt mất hai bóng.
+thap! | BI.mua.gao^cam=Micro^song | Éééc! !!ÉÉÉC!
+trung! *lapl | BI.dung.nn^bien | Vút!
+RU~dem rong! | BI.dung.ct@-.6^no EB.dung.nn@.5 | *Trúng phóc!* Ngay trước mặt em bé!
+trung | BI.om.ct@-.25 EB.om.ct@.35 | Bi ôm em lên. Em bé nín khóc, cười toe.
+can | BI.dung.ng | Rồi Bi mới nhớ ra... tấm bản đồ, Bi *quên ở nhà*.
+trung | BI.noi.so | Đường về là nốt thứ mấy ta?
+trung! | EB.khoc.kh^song BI.lui.nn | Em bé đói, em òa lên khóc. Mà khóc cũng... *lạc tông*!
+QB rong! *giay | BI.dung.nn@-.35^no EB.dung.ct@.35^no ME.lui.nn@1.05,-.3 | Vút! Hai đứa rơi trúng *quán bún của mẹ*!
+can | ME.dung.nn | Mẹ rơi luôn cái muôi.
+trung | EB.an.sm@0 =Tô_bún@.0,.45 | Mẹ chưa kịp hiểu gì, em bé đã húp hết nửa tô.
+PC~dem rong *giay | N4.om.kh@-.3 EB.om.ct@.2 TR.votay.ct@1.0 | Cả phố vỡ òa. Mẹ em ôm em, ôm luôn cả Bi.
+# ket
+PC rong | BI.noi.th@-.45 =Tấm_bảng_viết_tay@.45,-.1 | Từ đó, Bi mở dịch vụ: *Xe ôm bằng miệng*.
+trung | N2.vay.ct@-.45^cam=Vali BI.mua.gao@.45^cam=Micro | Muốn đi đâu, chỉ cần nắm tay Bi, nghe một câu.
+trung | N2.dung.da^bien | Tới nơi an toàn. Có điều hơi *đau tai*.
+QT rong | CS.dung.cm@-.45 BI.dung.ng@.45 | Người khách thích nhất, là cô ca sĩ.
+trung | CS.dung.buon^not | Cô hát chuẩn quá mà, có đi đâu được bao giờ.
+BI~chieu trung | CS.dung.kh@.4 BI.dung.ct@-.4 | Lần đầu tiên trong đời, cô được *thấy biển*.
+can | CS.noi.ct | Cô cảm động quá, cô nói: Để cô *dạy Bi hát* cho hay nhé!
+trung | CS.day.ct@-.45^cam=Micro BI.lui.nn@.45 | Mỗi ngày mười tiếng, bảo đảm hết sai!
+trung | BI.lui.so@0 | Bi xanh mặt: Dạ thôi cô ơi!
+can! | BI.noi.so | Hát hay rồi... cháu *thất nghiệp* mất! !!THÔI CÔ ƠI! +.5s

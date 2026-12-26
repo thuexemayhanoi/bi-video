@@ -1,0 +1,84 @@
+tap: 30
+ten: Mũi đánh hơi nỗi buồn
+tieude: Ai buồn là người đó bốc mùi khét như cơm cháy 🔥👃 Bi Đến Rồi tập 30
+mota: Ở trường này, ai buồn trong lòng thì tỏa mùi khét như nồi cơm cháy. Mũi Bi thính nhất trường, nên không ai giấu được Bi. Rồi một sáng, có mùi khét rất nặng, mà ai cũng cười...\nNếu buồn mà có mùi, hôm nay quanh bạn có mùi gì?
+tukhoa: mũi đánh hơi nỗi buồn, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, tình bạn, thầy giáo, phim ngắn 3d, shorts hoạt hình
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #TinhBan #Shorts
+ghim: Hôm nay bạn có mùi gì? 🍞 thơm hay 🔥 khét? Khét thì kể đây nghe nhé.
+bia: BUỒN LÀ/BỐC MÙI KHÉT
+bia_canh: 3
+# mo
+LH rong+ | H1.dung.nt@-.8 H3.dung.nt@0 H5.dung.nt@.8 | Khịt khịt... Có mùi gì khét khét?
+trung | H1.nhin.nt@0 | Ở chỗ khác, là có ai quên tắt bếp.
+trung | H4.dung.buon@0^khoi | Còn ở trường của Bi, là có ai đó đang... *buồn*! !!KHÉT!
+# vd
+LH trung | H4.dung.kh@-.3^khoi^cam=Bài_kiểm_tra | Bị hai điểm: mùi *cơm cháy*.
+trung | TEH.dung.buon@0^khoi | Bị mẹ thu điện thoại: mùi *cao su cháy*.
+rong | H1.dung.buon@-.9^khoi H2.dung.buon@0^khoi H6.dung.buon@.9^khoi | Hôm trả bài thi giữa kỳ, cả trường khét lẹt, *xe cứu hỏa* chạy tới hai lần.
+PC trung | N3.dung.kh@0^khoi | Anh kia bị người yêu bỏ. Khét cả một dãy phố.
+rong | N1.noi.gi@-.7 N8.noi.gi@0 N3.dung.kh@.8^khoi | Hàng xóm kéo tới, không phải để an ủi, mà để nhờ anh *mau có người yêu mới*.
+QB trung | ME.dung.nt@-.4 N5.an.buon@.45^khoi | Ở quán bún, khách mà khét, là mẹ *thêm cho hai miếng chả*.
+trung | N6.an.cg@0^khoi =Tô_bún@.5,.3*1.5 | Có ông còn giả vờ buồn. Mà giả vờ thì chỉ có mùi... *khoai nướng*.
+can | ME.dung.gi | Mẹ biết ngay.
+PC trung | HX.dung.gi@0^khoi | Ông hàng xóm khó tính lúc nào cũng khét nhẹ. Ông bảo: Tôi đang *rang lạc*!
+can | HX.dung.ng | Mà nhà ông làm gì có hạt lạc nào.
+# bi
+SN can | BI.dung.nt | Còn Bi, Bi có cái mũi *thính nhất trường*.
+LH trung | BIH.nhin.nt@-.4 H3.dung.ng@.5 | Ai hơi buồn một chút, Bi khịt khịt là biết.
+SN trung | MI.dung.ng@-.4^khoi BI.nhin.nt@.45 | Mít làm mất cục tẩy, đứng cách ba con phố, Bi cũng *ngửi ra*.
+trung | BIH.noi.gao@0^song | Khổ nỗi, biết rồi thì Bi *la lên*: Ơ, bạn này khét quá!
+trung | H3.dung.kh@-.3^khoi BIH.dung.ng@.45 | Người ta đang giấu, giấu hết nổi. Khét *gấp đôi*.
+trung | TIH.noi.gi@-.45 BIH.dung.buon@.45 | Tí bảo: Cậu có cái mũi, mà không có *cái phanh miệng*!
+rong | BIH.ngoi.buon@.3 H1.di.gi@-1^di-.5 H2.di.gi@1.3^di.5 | Nên chẳng ai thích ngồi gần Bi.
+trung | BIH.dung.xiu@0^doi=Khăn_quàng_khổng_lồ | Bi tức quá, lấy khăn *bịt mũi* lại, đi học cả tuần.
+can | BIH.dung.buon | Mà bịt mũi, thì ăn phở *cũng như ăn dây thun*.
+# rac
+LH~sang rong | TN.noi.cm@0 =Bảng_đen@0,-.9 | Rồi một sáng, Bi vừa bước vào lớp, thì khựng lại.
+can | BIH.dung.nn | Cách một lớp khăn, mà Bi vẫn ngửi thấy. *Khét. Khét lắm.*
+trung | BIH.dung.so@0 | Khét như là... *cháy cả một cái nhà*.
+rong | TIH.dung.ct H1.dung.ct H2.dung.ct TEH.dung.ct | Bi nhìn quanh. Tí đang cười. Tèo đang cười. Cả lớp *đang cười*.
+trung | CO.noi.ct@-.4 H5.omb.ct@.45 | Cốm, bạn vui tính nhất lớp, đang kể chuyện hài.
+trung | TIH.noi.nt@-.45 BIH.dung.nt@.45 | Bi hỏi nhỏ: Cậu có thấy khét không? Tí nói: Không, *lớp hôm nay vui mà*.
+trung | BIH.nhin.nt@0^d2=di | Giờ ra chơi, Bi đi ngửi từng cái bàn.
+trung | BIH.quy.nt@-.3 =Bàn_học@.5,-.1 | Bàn này thơm mùi bánh mì. Bàn kia thơm mùi kẹo.
+can | BIH.dung.so | Tới bàn gần cửa sổ, Bi *cay cả mắt*.
+# khung
+LH trung | =Bàn_học@0,-.1^khoi =Cặp_sách@.1,-.1/.75*.9 | Bàn của... *Cốm*.
+trung | CO.omb.ct@0 | Cốm? Cốm cười suốt ngày mà!
+ST trung | CO.noi.ct@-.45 BIH.dung.nt@.45 | Bi chạy ra sân. Cốm vẫn cười: Bi hả? *Nghe chuyện cười không?*
+can | CO.dung.ct^khoi | Miệng Cốm cười. Mà mùi khét nồng tới mức, *lá cây gần đó héo queo*.
+trung | BIH.dung.so@0 | Bi mở miệng, định la lên như mọi khi.
+can | BIH.dung.so | Rồi Bi nhìn quanh. Sân trường *đông người lắm*.
+ST~chieu trung | CO.di.cm@0^di.6^khoi | Tan học, Cốm vẫy tay chào từng người: Mai gặp nhé! *Mai gặp nhé!*
+trung | CO.di.buon@-.2^di.5^khoi =Cổng_trường@.4,-1.2*.7 | Đi khỏi cổng, nụ cười của Cốm... *rơi xuống*.
+CV~chieu trung | CO.ngoi.kh@0^khoi =Ghế_xích_đu@0,-.2 | Cốm ngồi một mình ở công viên, tới tối mịt.
+trung | CO.dung.kh@-.3^khoi =Khung_ảnh@.45,.3*1.8 | Trong tay Cốm, là tấm hình chụp cả nhà. Bố mẹ Cốm, *vừa chia tay nhau*.
+can | CO.noi.kh | Cốm tự dặn: Ngày mai nhớ cười nhé. *Đừng để ai biết*.
+# lang
+trung | BI.dung.buon@-.4 =Cây_cảnh@.4,.1 | Bi đứng sau bụi cây, nghe hết.
+can | BI.dung.kh | La lên thì dễ. Mà la lên, Cốm sẽ *khét hơn nữa*.
+# nghi
+can | BI.dung.tinh^than | Khoan. Mũi thính, đâu phải để *la lên*.
+can | BI.dung.cm^sang | Mà là để biết, *lúc nào cần ngồi xuống bên cạnh*.
+# giai
+CV~chieu trung | BI.ngoi.cm@.45 CO.ngoi.nn@-.35 =Ghế_xích_đu@0,-.2 | Bi tới, ngồi xuống cái xích đu bên cạnh. Không nói gì hết.
+trung | BI.cam.cm@.4^cam=Bánh_bao CO.dung.nt@-.4 | Bi bẻ đôi cái bánh bao, đưa Cốm *nửa to hơn*.
+trung | CO.noi.ng@0 | Cốm lau vội nước mắt: Tớ... tớ có sao đâu. *Nghe chuyện cười không?*
+can | BI.noi.cm | Bi lắc đầu: Hôm nay, cậu *khỏi cần kể chuyện cười* cũng được.
+trung | CO.dung.kh@0^khoi | Cốm nhìn cái bánh. Môi Cốm run run.
+can | CO.khoc.kh | Rồi Cốm òa khóc. Khóc to thật to, *như chưa được khóc bao giờ*.
+trung | BI.ngoi.cm@.4 CO.khoc.kh@-.35 | Bi ngồi im. Thỉnh thoảng, đưa cái khăn quàng cho Cốm *xì mũi*.
+CV~dem trung | CO.dung.cm@-.35 BI.dung.cm@.4 | Khóc xong, Cốm ăn hết nửa cái bánh. Rồi *ăn luôn nửa kia*.
+can | BI.dung.nn | Khịt khịt. Mùi khét... *nhạt đi rồi*.
+trung | CO.noi.cm@-.4 BI.dung.ng@.4 | Cốm hỏi: Sao cậu biết? Bi chỉ cái mũi: Nó mách. Mà nó *chỉ mách tớ thôi*.
+LH rong | TN.dung.cm@0 =Bảng_đen@0,-.9 | Hôm sau, Bi xin thầy Nghiêm một việc.
+LH trung | =Ghế_gỗ@-.3 =Ghế_gỗ@.4 =Hộp_quà@.05,.3*.8 | Cuối lớp có thêm *hai cái ghế*, và một hộp bánh bao. Không ai hỏi, để làm gì.
+rong | H3.ngoi.kh@-.3 H1.ngoi.cm@.4 | Nhưng hễ ai khét, là có một người khác, tự tới *ngồi bên cạnh*.
+# ket
+ST rong | H1.dung.ct@-1 TIH.dung.ct@-.3 CO.dung.ct@.4 H5.dung.ct@1.1 | Từ đó, trường Bi *thơm hẳn lên*.
+LH trung | BIH.nhin.nt@0 | Mà một hôm, đang giờ toán, Bi lại khịt khịt: Khét. *Khét nặng!*
+trung | TN.dung.cm@0 =Bàn_giáo_viên@0,.5 | Bi nhìn lên bục giảng. Bi hiểu rồi. *Thầy Nghiêm*!
+trung | BIH.di.buon@-.3^cam=Bánh_bao^di.3 TN.dung.nt@.5 | Bi rón rén đi lên, ngồi xuống cạnh thầy, đưa thầy nửa cái bánh bao.
+can | BIH.noi.cm | Thầy ơi, thầy cứ khóc đi ạ. *Em ngồi đây*.
+trung | TN.dung.nn@0 | Thầy Nghiêm nhìn cái bánh, nhìn Bi, rồi bật dậy:
+can! | TN.noi.gao^song | *CHẾT! THẦY QUÊN NỒI CÁ KHO!* !!CÁ KHO! +.5s

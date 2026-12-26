@@ -1,0 +1,85 @@
+tap: 20
+ten: Lời nặng hóa hoa
+tieude: Cứ nói lời nặng là có bông hoa héo rơi xuống đất 🥀🧹 Bi Đến Rồi tập 20
+mota: Ở xóm này, mỗi lời nặng nề rơi xuống thành một bông hoa héo. Ông hàng xóm và bà bán rau giận nhau vì một con gà, hoa héo chất cao thành đồi. Chỉ có Bi là lặng lẽ đi nhặt...\nHôm nay bạn đã làm rơi bông hoa héo nào chưa?
+tukhoa: lời nặng hóa hoa héo, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, hàng xóm giận nhau, làm lành, phim ngắn 3d, shorts hoạt hình
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #HangXom #Shorts
+ghim: Để lại một bông hoa tươi 🌷 cho người bạn lỡ nói nặng lời nhé!
+bia: MẮNG NHAU/RA HOA HÉO
+bia_canh: 4
+# mo
+SN rong+ | N1.noi.gi@-.5 N8.noi.gi@.5 =Hoa_héo@0,.3*1.4 | Nghe cãi nhau ở đâu, xóm Bi không chạy ra xem.
+trung | N7.cam.nt@0^cam=Chổi | Mà chạy ra... *quét*!
+can | =Hoa_héo@0*1.6 | Vì ở đây, mỗi lời nặng nề rơi xuống, là một *bông hoa héo*.
+# vd
+CH trung | N8.noi.gi@-.45 BC.noi.gi@.45 =Hoa_héo@0,.3*1.3 | Ngoài chợ, người mua chê đắt, người bán chê keo.
+rong | BC.quet.xiu@0 =Hoa_héo@-.7,.2*1.4 =Hoa_héo@.7,.2*1.4 | Tan chợ, hoa héo nhiều hơn rau. Phải *chở bằng xe rùa*.
+PC trung | XO.noi.gi@-.45 TA.noi.gi@.45 =Hoa_héo@0,.3*1.3 | Kẹt xe mười phút, là đường phố thành *cái vườn hoang*.
+trung | BV.quet.xiu@0 =Hoa_héo@.6,.2*1.8 | Bác quét rác thở dài: Hôm nay, *bốn tấn*.
+PK trung | ME.noi.gi@-.45 BO.dung.so@.45 =Hoa_héo@0,.3*1.3 | Mẹ chỉ nói nhẹ: Anh nhớ mua muối không? Mà bông hoa rơi cái *cộp*.
+trung | BO.quy.nt@0 =Hoa_héo@.4,.2*1.5 | Bố nhặt lên, ngắm nghía: Bông này... héo *từ hôm qua* rồi.
+LH trung | TN.dung.ng@0 =Hoa_héo@.6,.2*1.5 | Thầy Nghiêm chấm bài xong, trong ngăn bàn đầy *nửa bao*.
+can | TN.noi.ng | Thầy bảo: Thầy có nói gì đâu. Thầy chỉ *nghĩ* thôi.
+trung | HP.dung.nt@-.4 =Bình_hoa@.45,.1*1.5 | Thầy hiệu trưởng tiếc của, cắm vào bình cho khách ngắm.
+QT trung | EB.dung.gi@0 =Hoa_héo@.45,.2*.8 | Ngay cả em bé, giành đồ chơi xong, cũng rơi ra một bông *bé tí*.
+# bi
+SN can | BI.dung.ng | Còn Bi, Bi *không biết cãi*.
+trung | TEH.noi.gi@-.45 BI.dung.buon@.45 =Hoa_héo@0,.3*1.2 | Ai mắng, Bi cũng đứng im. Đợi người ta đi, Bi cúi xuống *nhặt hoa*.
+trung | TI.noi.gi@-.45 BI.dung.ng@.45^cam=Hoa_héo | Tí bực mình: Sao cậu hiền thế? Cãi lại đi chứ!
+can | BI.noi.ng | Bi nói: Tớ nghĩ ra câu cãi thì... *tuần sau* rồi.
+trung | BI.day.ct@-.3 =Xe_rùa@.45,.1*1.2 =Hoa_héo@.45,.1/.4 | Bi gom hoa héo về, đổ đầy sau vườn.
+trung | ME.noi.nt@-.45 BI.dung.cm@.45 | Mẹ hỏi: Con nhặt rác về làm gì? Bi nói: Con thấy *tội nghiệp* nó.
+can | ME.dung.xiu | Cả xóm gọi Bi là *thằng nhặt hoa héo*.
+trung | %Tương,_chó_của_Bi@-.3*1.3 =Hoa_héo@.45,.2*1.5 | Chỉ có con Tương thích, vì nằm lên *êm lắm*.
+# rac
+PC rong | HX.dung.gi@-.8 BR.dung.gi@.8 =Hàng_rào@0,-.2 | Xóm Bi có hai người, ở sát vách nhau.
+trung | HX.dung.gi@-.4 BR.dung.gi@.45 | Ông hàng xóm khó tính, và bà bán rau.
+trung | %Gà_trống_và_gà_mái@0*1.6 | Mười năm trước, ông mất một *con gà*.
+trung | HX.noi.gi@-.45 BR.noi.gi@.45 =Hoa_héo@0,.3*1.2 | Ông nói: Bà *lấy gà của tôi*! Bà nói: Ông *vu khống*!
+rong | HX.noi.gi@-.9 BR.noi.gi@.9 =Hoa_héo@-.3,.2*1.3 =Hoa_héo@.3,.2*1.3 | Từ đó, sáng nào hai người cũng đứng hai bên hàng rào.
+trung | HX.noi.gi@-.45 BR.noi.gi@.45 | Đồ bủn xỉn! Đồ *rau héo*! Đồ... đồ... mai tôi nghĩ tiếp!
+trung | BI.quet.xiu@0 =Hoa_héo@.6,.2*1.5 | Sáng nào Bi cũng quét ba xe.
+can | BI.dung.nt | Mà có điều lạ. Hoa của hai người này, bông nào cũng héo, mà *cuống thì vẫn xanh*.
+# khung
+SN~u rong *gio | HX.noi.gao@-.8^song BR.noi.gao@.8^song =Hoa_héo@0,.3*1.8 | Rồi một hôm, trời oi bức, hai người cãi trận *to nhất đời*.
+trung *gio | BR.noi.gao^song | Ông là người *xấu bụng nhất* tôi từng biết!
+trung *gio | HX.noi.gao^song | Còn bà, bà *dọn đi* cho khuất mắt tôi!
+rong! *la | =Hoa_héo@-.7,0*2.4 =Hoa_héo@0,-.2*3 =Hoa_héo@.7,0*2.4 | *Rào rào rào!* Hoa héo đổ xuống như thác! !!RÀO RÀO!
+rong | N1.chay.so@-.8^di.5 N7.chay.so@.2^di.8 =Hoa_héo@1,-.3*2.8 | Hoa chất cao tới cửa sổ. Cao tới *mái nhà*.
+trung | BR.lui.so@0 =Hoa_héo@.6,0*2 | Bà bán rau chạy ra ngoài kịp.
+can | BR.dung.so | Còn ông thì... *kẹt trong nhà* rồi.
+trung | BV.day.da@-.4 =Hoa_héo@.6,-.1*2.4 | Người ta xúc. Xúc một xẻng, rơi xuống hai xẻng.
+trung | TR.noi.gao@0^cam=Loa_cầm_tay^cocam.62^song =Hoa_héo@.7,-.1*2 | Bác trưởng thôn quát: *Đừng cãi nữa!* Bốn bông rơi trúng chân bác.
+trung | N1.noi.gi@-.45 N8.noi.gi@.45 =Hoa_héo@0,.3*1.4 | Vì vừa xúc, vừa *cãi nhau* xem lỗi tại ai!
+PK~toi trung | HX.ngoi.so@0 | Bên trong tối om. Ông ngồi một mình, nghe tim đập thình thịch.
+can | HX.dung.buon | Ông nói khẽ: Biết thế... hồi đó mình *hỏi* cho đàng hoàng.
+SN~chieu trung | BR.dung.kh@0 | Bên ngoài, bà bán rau đứng khóc: *Ông ơi, ông có sao không?*
+# lang
+trung | BI.dung.buon@0 =Hoa_héo@.6,-.2*2.2 | Bi nhìn cả quả đồi hoa héo. Quét tới bao giờ mới hết?
+can | BI.dung.buon | Bi không biết cãi. Mà Bi cũng *không biết khuyên*.
+# nghi
+trung | BI.cam.nt@0^cam=Hoa_héo | Bi nhặt lên một bông. Cuống nó vẫn xanh.
+can | BI.dung.tinh^than | Khoan! *Cuống còn xanh*, là nó chưa chết!
+# giai
+SN:hoa rong | BI.chay.ct@-.8^di1.2 =Luống_hoa@.7,-.3*1.2 | Bi kéo mọi người ra sau vườn nhà mình.
+rong *lapl | =Luống_hoa@-.7,-.2*1.2 =Luống_hoa@.1,-.4*1.3 =Luống_hoa@.9,-.2*1.2 | Đống hoa héo mấy năm nay Bi nhặt về... giờ là *cả một vườn hoa*!
+trung | BI.noi.cm@0^cam=Bình_tưới_cây | Bi nói: Cháu không biết cãi. Cháu chỉ *tưới nước* thôi.
+trung | BR.dung.nn@-.4 =Luống_hoa@.5,-.1 | Bà bán rau cúi xuống. Có một luống, Bi cắm bảng: *Hoa của ông hàng xóm*.
+can | BR.dung.kh | Bà nhìn mãi. Hoa của ông ấy... *đẹp thế này à*?
+trung | BR.nhin.kh@-.4 =Luống_hoa@.5,-.1 | Luống bên cạnh, bảng ghi: *Hoa của bà bán rau*. Hai luống mọc nghiêng vào nhau.
+SN~chieu trung | BR.cam.kh@0^cam=Bình_tưới_cây =Hoa_héo@.6,-.1*2.2 | Bà cầm bình nước, chạy về, tưới lên quả đồi: *Ông ơi, tôi xin lỗi!*
+rong! *hoa *lapl | =Luống_hoa@-.6,-.1*1.3^no =Luống_hoa@.5,-.2*1.4^no BR.dung.nn@0,.4 | Xòe! Một bông nở. Mười bông nở. *Cả quả đồi* nở bung! !!XÒE!
+rong *hoa | N1.noi.ng@-.8 N8.noi.ng@0 BV.noi.ng@.8 | Ai cũng nói theo: Tôi xin lỗi anh! Tôi xin lỗi chị!
+trung *hoa | HX.dung.kh@0 =Cửa_gỗ@.7,-.4 | Hoa tự rẽ ra hai bên, thành *một lối đi*. Ông bước ra, mắt đỏ hoe.
+trung *hoa | HX.noi.ng@-.45 BR.dung.kh@.45 | Ông lúng túng: Bà... rau bà bán... *tươi lắm*.
+can | BR.dung.sm^tim | Mười năm, mới được một câu.
+# ket
+PC~sang rong | HX.ngoi.cm@-.5 BR.ngoi.cm@.5 =Bàn_trà@0,.4 | Từ đó, hai người dẹp luôn cái hàng rào.
+trung | BI.dung.th@0^cam=Bình_tưới_cây N2.dung.ct@.8,-.2 | Ai lỡ nói nặng lời, thì đem hoa tới cho Bi tưới.
+trung | TI.noi.ct@-.45 BI.dung.ct@.45 | Tí khoe: Bạn tớ đấy, *thằng làm hoa nở* đấy!
+SN trung | HX.ngoi.nt@-.45 BR.ngoi.nt@.45 | Một hôm, hai người ngồi uống trà, chợt nhớ ra: Ủa, thế *con gà* đâu?
+trung | %Gà_trống_và_gà_mái@0*1.7^di.4 | Cục tác! Từ bụi cây, con gà lững thững đi ra. Béo *tròn quay*.
+trung | HX.dung.nn@-.45 BR.dung.nn@.45 | Thì ra mười năm nay, sáng nó ăn nhà ông,
+can | BR.dung.nn | chiều nó *sang ăn nhà bà*!
+rong | HX.noi.gi@-.8 BR.noi.gi@.8 %Gà_trống_và_gà_mái@0*1.5^run | Hai người cùng chỉ vào nó: *Đồ con gà hai mang*!
+can! | %Gà_trống_và_gà_mái@0*2.2 =Hoa_héo@.6,.2*1.5 | Cộp! Một bông hoa héo, rơi trúng đầu con gà. !!CỘP! +.5s

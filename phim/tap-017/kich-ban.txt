@@ -1,0 +1,93 @@
+tap: 17
+ten: Nói ngược ngày Chủ nhật
+tieude: Chủ nhật ai cũng phải nói ngược, và Bi lỡ nói thật nhầm ngày 🙃📅 Bi Đến Rồi tập 17
+mota: Cứ Chủ nhật là cả phố phải nói ngược điều mình nghĩ: ghét là thương, dở là ngon. Bi về quê thăm bà, nói một câu thật dài. Có điều... hôm đó mới là thứ bảy.\nHôm nay là Chủ nhật, bạn nói ngược một câu xem nào?
+tukhoa: nói ngược ngày chủ nhật, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, bà ngoại, về quê, tình cảm gia đình, phim ngắn 3d, shorts hoạt hình
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #BaNgoai #Shorts
+ghim: Chủ nhật rồi, nói ngược một câu đi: Tôi ghét kênh này kinh khủng 🙃 Tới lượt bạn!
+bia: CHỦ NHẬT/NÓI NGƯỢC
+bia_canh: 6
+# mo
+PC~sang rong+ | N4.noi.ct@-.5 N6.noi.ct@.5 | Chào bạn, bạn xấu trai quá, *đi chỗ khác chơi*!
+can | BI.noi.ct | Ấy ấy, đừng giận. Hôm nay là *Chủ nhật* mà.
+trung | =Tờ_lịch@0*2.4 | Ở phố của Bi, cứ Chủ nhật, là ai cũng phải *nói ngược* điều mình nghĩ!
+# vd
+CH trung | BR.noi.ct@-.4 =Sạp_rau@.5,-.3 | Ngoài chợ, bà bán rau rao: Rau héo đây! *Đừng ai mua nhé!*
+rong | N8.chay.ct@-1^di.6 N2.chay.ct@-.3,-.3^di.5 BR.dung.ct@.9 | Người ta bu vào mua, hết sạch trong năm phút.
+trung | N8.noi.ct@-.45 BR.dung.sm@.45 | Khách trả giá: Rẻ quá, bán *đắt hơn* đi cô!
+QB trung | N3.an.sm@-.35 =Tô_bún@.4,.2*1.6 | Khách ăn bún của mẹ: Dở kinh khủng! *Cho tô nữa!*
+SN trung | N7.noi.ct@-.45 EB.dung.nt@.45 | Cô nhà bên nựng em bé: Con ai mà *xấu xí* thế này, cho cô trả lại nhé!
+PK trung | BO.noi.sm^tim@-.45 ME.dung.sm^tim@.45 | Bố nắm tay mẹ: Anh *ghét em* nhất trên đời.
+can | ME.noi.kh | Mẹ rưng rưng: Em cũng không ưa gì anh.
+trung | MI.dung.nt@0 | Mít bịt mắt: Hai người *nói tiếp đi*.
+PC trung | HX.noi.gi@-.4 N1.dung.nn@.45 | Ông hàng xóm khó tính quát: Lâu quá mới gặp, *đừng vào nhà tôi* uống trà!
+rong | HX.dung.ng@-.5 N1.dung.nt@.5 | Cả tuần, chỉ có hôm nay là ông mời khách.
+LH trung | TN.dung.gi@0 | Thầy Nghiêm mà nói: Thầy *rất buồn* vì các em được nghỉ, là biết liền.
+# bi
+SN can | BI.dung.ng | Còn Bi, Bi có cái tật *lẫn lộn ngày tháng*.
+LH trung | BIH.dung.nn@-.3 =Ghế_học_sinh@.5 | Chủ nhật, Bi đeo cặp đi học. Ngồi một mình tới trưa.
+trung | BIN.dung.ct@-.4 TN.dung.gi@.45 | Thứ hai, Bi mặc đồ ngủ, ôm gối tới trường.
+trung | BIN.noi.ng@-.45 TN.dung.gi@.45 | Thầy mắng, Bi còn cười: Dạ, em biết thầy *đang khen* em!
+PC trung | BI.noi.ct@-.45 BC.lui.nn@.45 | Có hôm thứ năm, Bi chào bà bán cá: Hôm nay bà *già ghê*! Bà đuổi theo ba con phố.
+SN trung | ME.noi.gi@-.45 BI.dung.ng@.45 | Mẹ bảo: Con xem lịch giùm mẹ cái!
+can | =Tờ_lịch@0*2.4^lac | Mà cái lịch nhà Bi thì con Tương *gặm mất* ba tờ.
+trung | %Tương,_chó_của_Bi@0*1.6 | Nên nó cũng chẳng biết hôm nay thứ mấy.
+# rac
+NB rong | BA.vay.ct@0 | Bà ngoại Bi ở quê, sống một mình.
+trung | BA.cam.sm@-.3^cam=Mâm_cơm =Bánh_chưng@.6,.1*1.5 | Nghe tin cháu về, bà dậy từ ba giờ sáng, nấu *tám món*.
+trung | BA.quet.sm@-.3 =Cây_cảnh@.6,-.2 | Bà quét sân hai lần, rồi ra ngõ ngóng *bảy lần*.
+XB trung | BI.ngoi.ct@-.4 MI.ngoi.ct@.4 | Trên xe, Bi nghĩ mãi: Bà tuổi cao rồi, phải nói câu gì cho bà *vui thật vui*.
+can | BI.dung.ct^sang | Hôm nay Chủ nhật, thì mình phải nói *ngược thật mạnh*!
+NB rong | BA.vay.ct@-.6 BI.chay.ct@1^di-.6 | Xe vừa dừng, bà đã đứng chờ ngoài cổng, run run hỏi:
+trung | BA.noi.sm@-.45 BI.dung.ct@.45 | Bi của bà, có *nhớ bà* không con?
+trung | BI.noi.gao@0^song | Bi hít một hơi, nói thật to:
+can | BI.noi.ct | Cháu *chẳng nhớ bà tí nào*!
+trung | BI.noi.ct@.45 BA.dung.nn@-.45 | Cháu không muốn về đây! Đồ ăn của bà *dở lắm*!
+can | BI.dung.th | Nói xong, Bi cười toe, chờ bà ôm.
+# khung
+can | BA.dung.buon | Mà bà *không cười*.
+trung | BA.dung.kh | Bà đứng im. Cái quạt nan rơi xuống đất.
+trung | BA.noi.buon@-.4 BI.dung.nt@.45 | Bà nói nhỏ: Ừ... thôi, đường xa, cháu về *kẻo tối*.
+BE:cui trung | BA.dung.kh@0 =Mâm_cơm@.6,.1*1.3 | Bà quay vào bếp, cất mâm cơm đi. Tám món, chưa ai đụng đũa.
+NB rong | ME.dung.nt@-.6 BI.dung.ng@.2 BO.dung.nt@.9 | Mẹ hỏi: Con nói gì mà bà khóc vậy?
+trung | BI.noi.ng@0 | Bi nói: Con khen bà mà! *Chủ nhật* mà mẹ!
+can | ME.dung.so | Mẹ tái mặt: Con ơi... hôm nay là *thứ bảy*! !!THỨ BẢY!
+trung | MI.dung.kh@-.4 BA.dung.buon@.5,-.5^quay | Mít thì thào: Anh Bi ơi, bà *cất cả cái ghế* của anh rồi.
+can! | BI.dung.xiu | Bi nghe *sét đánh* ngang tai.
+trung | BI.gocua.kh@-.3 =Cửa_gỗ@.5,-.2 | Bi chạy tới, đập cửa. Mà bà khóa cửa buồng mất rồi.
+trung | BI.noi.kh^song@-.3 =Cửa_gỗ@.5,-.2 | Bà ơi, cháu nhầm ngày! Cháu *nhớ bà* mà!
+trung | BA.ngoi.buon | Bà ngồi bên trong: Thôi, cháu không cần nói cho bà vui đâu.
+# lang
+NB~dem trung | BI.ngoi.buon@0 | Bi ngồi ngoài hiên, từ chiều tới khuya.
+can | BI.dung.kh | Nói xấu có một câu, mà nói tốt *mười câu*, bà cũng không tin nữa.
+trung | BI.ngoi.buon@-.3 =Đồng_hồ_treo_tường@.6,-.5/.9*1.4 | Đồng hồ kêu tích tắc. Mười một giờ. Mười một rưỡi.
+# nghi
+can | BI.dung.nn | Khoan. Sắp *mười hai giờ đêm*.
+can | BI.dung.tinh^than | Qua mười hai giờ, là *Chủ nhật thật*!
+trung | BI.dung.ct^sang | Mà ngày Chủ nhật, thì *không ai nói dối được*!
+# giai
+trung! | =Đồng_hồ_treo_tường@0,0/.5*2.2^lac | *Boong! Boong! Boong!* !!BOONG!
+trung | BI.dung.th@-.3 =Cửa_gỗ@.5,-.2 | Bi đứng trước cửa buồng, lấy hết hơi:
+can | BI.dung.kh^run | Hai chân Bi run lập cập.
+thap! | BI.noi.gao^song^to1.15 | *CHÁU GHÉT BÀ NHẤT TRÊN ĐỜI!* !!GHÉT BÀ!
+rong | BO.dung.nn@-.9 ME.dung.nn@0,-.3 HX.dung.nn@.9 | Cả xóm giật mình, bật đèn.
+trung | BI.noi.kh^song | Cháu không bao giờ muốn về đây nữa! Cháu không thèm ăn cơm bà nấu!
+trung | BI.noi.kh | Cháu... cháu ở phố, *chẳng nhớ bà tối nào cả*!
+can | BI.khoc.kh | Vừa nói, nước mắt Bi vừa chảy ròng ròng.
+trung | =Cửa_gỗ@-.4,-.3 BA.dung.kh@.4 | Cạch. Cánh cửa *mở ra*.
+can | BA.noi.kh | Bà nhìn tờ lịch, rồi nhìn Bi: Cái thằng này... bà *ghét cháu quá đi mất*!
+trung *lapl | BA.om.kh@-.25 BI.om.kh@.3 | Bà ôm Bi chặt cứng, vừa khóc vừa cười.
+trung | BA.noi.kh@0 | Bà nói: Tám món này, bà nấu *cho ai ăn* đâu!
+trung | MI.noi.kh@-.5 BA.om.ct@.1 BI.om.ct@.5 | Mít nhào vào: Cháu cũng *không thương bà*!
+BE:cui rong | BA.dung.sm@-1 BI.an.ct@-.2 MI.an.ct@.5 BO.an.ct@1.2 =Mâm_cơm@.1,.5 | Một giờ sáng, cả nhà dọn lại mâm cơm.
+trung | BO.noi.ct@0 | Bố vừa ăn vừa khen: Trời ơi, *nuốt không nổi*!
+# ket
+NB~sang trung | BA.vay.kh@-.4 BI.vay.kh@.45 | Sáng ra về, bà dúi cho túi khoai: *Đừng có ăn hết* nhé!
+trung | BI.noi.cm@-.45 BA.dung.sm@.45 | Bi ghé tai bà: Tuần sau cháu *không về* đâu.
+can | BA.dung.sm | Bà cười móm mém, đi mua thịt luôn.
+PK rong | =Tờ_lịch@-.6,-.2/.7*1.6 BI.dung.th@.5 | Từ đó, nhà Bi treo *bốn cái lịch*, mỗi bức tường một cái.
+BE~sang rong | BO.ngoi.ct@-.6 ME.dung.cm@.5 =Mâm_cơm@0,.4 | Chỉ có điều, sáng hôm sau, bố vẫn còn đang vui miệng.
+trung | ME.noi.sm@-.45 BO.an.ct@.45 | Mẹ hỏi: Cơm em nấu thế nào anh?
+can | BO.noi.ct | *Dở nhất đời em ạ!* Nhìn em nấu mà anh chán!
+trung | MI.dung.so@-.4 =Tờ_lịch@.5,-.1/.4*1.8 | Mít từ từ chỉ lên tờ lịch.
+can! | BO.dung.xiu | Hôm nay... *thứ hai*. !!THỨ HAI! +.5s

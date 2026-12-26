@@ -1,0 +1,81 @@
+tap: 49
+ten: Mồ hôi thơm
+tieude: Mồ hôi ai cũng thơm mùi bánh, còn Bi lại ra mùi... mắm tôm 🥖🫣 Bi Đến Rồi tập 49
+mota: Ở phố này, mồ hôi mỗi người có mùi một loại bánh: bánh mì, bánh flan, bánh nướng. Riêng mồ hôi của Bi lại có mùi mắm tôm. Chẳng ai dám đứng gần, cho tới trận bóng gặp đội mùi bánh kem...\nMồ hôi của bạn sẽ có mùi món gì?
+tukhoa: mồ hôi thơm, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, bún đậu mắm tôm, bóng đá học sinh, phim ngắn 3d, shorts hoạt hình
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #MamTom #Shorts
+ghim: Bạn thuộc đội bánh kem 🍰 hay đội mắm tôm 🫙? Khai thật đi nào!
+bia: MỒ HÔI MÙI/MẮM TÔM
+bia_canh: 18
+# mo
+PC~trua rong+ | N6.dung.da@-.4 LS.chay.ct@.5^di.4 | Trời nóng, chen trên xe buýt, sợ nhất là gì? *Mùi mồ hôi*!
+trung | LS.dung.th@0 | Còn ở phố của Bi, người ta chen vào để... *ngửi cho đã*.
+can! | LS.dung.ct@0^sang | Vì mồ hôi ở đây, mỗi người *thơm mùi một loại bánh*! !!THƠM QUÁ!
+# vd
+PC trung | XO.dung.ct@-.35 =Ổ_bánh_mì@.45,.1*1.8 | Bác xe ôm mùi bánh mì. Chạy tới trưa là *vừa giòn*.
+CH trung | BC.dung.th@-.35 =Đĩa_bánh@.45,.1*1.8 | Bà bán cá, ai ngờ, lại mùi *bánh flan*.
+rong | N8.lui.sm@-.8 BC.dung.ng@0 N3.lui.sm@.8 | Người ta tới sạp cá, mua thì ít, *đứng hít* thì nhiều.
+SC trung | LS.day.da@0 | Phòng gym đầu phố, thơm như *lò bánh nướng*. Ai tập xong cũng thấy đói.
+trung | LS.an.sm@-.35 =Bánh_bao@.45,.2*1.8 | Tập một tiếng, ăn bù hai tiếng. Chẳng ai *giảm được ký nào*.
+PC trung | N3.quy.sm@-.4^tim N4.dung.sm@.45^tim | Người ta yêu nhau, cũng chọn mùi. Anh bánh cốm, lấy cô *bánh cốm*. Đám cưới khỏi mua bánh.
+CV rong! | BO.chay.gao@-.2^di1 %Tương,_chó_của_Bi@-1.1,.2^di1 %Mèo_mướp@-1.5,-.2^di1 | Bố mùi xúc xích. Bố chạy bộ, phía sau có *mười bốn con chó* chạy theo. !!CỨU TÔI!
+PC trung | HX.dung.gi@0 | Ông hàng xóm khó tính có mùi bánh đa *cháy cạnh*.
+LH trung | TN.dung.da@0 | Thầy Nghiêm giảng bài hăng quá, cả lớp ngửi thấy mùi *bánh đậu xanh*. Không đứa nào học nổi.
+# bi
+SN can | BI.dung.ng | Còn Bi, mồ hôi của Bi có mùi...
+trung | =Mẹt_bún_đậu@0,.1*1.8 | *Mắm tôm*. !!MẮM TÔM!
+rong! | H1.lui.so@-.9^di-.6 BIH.dung.ng@0 H2.lui.so@.9^di.6 | Bi vừa chạy vài bước, xung quanh *trống trơn* ba mét.
+XB rong | BI.ngoi.ng@0 | Lên xe buýt, Bi luôn có *nguyên một hàng ghế*.
+PC trung | %Mèo_mướp@-.3*1.4 BI.dung.ng@.45 | Con mèo ngửi một cái, *ngất hai ngày*.
+trung | TIH.noi.xiu@-.45 BIH.dung.buon@.45 | Tí thương Bi lắm. Tí nói chuyện với Bi, mà *bịt mũi*: Tớ... không... sao.
+trung | BI.dung.buon@-.35 =Lọ_nước_hoa@.45,.1*2 | Bi xịt nước hoa. Mắm tôm gặp nước hoa, ra một mùi *chưa có tên*.
+trung | ME.noi.cm@-.45 BI.dung.buon@.45 | Mẹ an ủi: Mắm tôm ngon mà con. *Có người thèm lắm đấy*.
+can | BI.dung.buon | Bi hỏi: Ai ạ?
+can | ME.dung.nt | Mẹ im lặng *khá lâu*.
+trung | BI.ngoi.buon@0 | Từ đó, Bi hạn chế vận động. Đi thật chậm. *Để khỏi ra mồ hôi*.
+# rac
+SC rong | TIS.dung.ct@-.7 TEH.dung.th@0 H1.dung.ct@.7 | Rồi lớp Bi có trận bóng, gặp *đội trường quốc tế*.
+trung | DT.dung.th@0*1.2 | Bên đó, cả đội có mùi... *bánh kem dâu*.
+trung | TEH.dung.sm@0^tim | Vừa vào sân, hậu vệ lớp Bi đã *mơ màng*.
+rong! | DT.dabong.cg@.3*1.2 TEH.dung.sm@-.5^tim H1.dung.sm@-1^tim =Quả_bóng_đá@.7,.2/.5 | Người ta dắt bóng qua, bọn nó đứng hít hà: *Ôi... thơm quá...* Không một!
+trung | TIS.dung.gi@0 | Tí gào lên: *Tỉnh lại đi!*
+trung | TIS.dung.sm@0^tim | Rồi gió thổi qua. Tí cũng *mơ màng*. Không hai. Không ba.
+trung | N5.dung.sm@-.4^tim N7.dung.sm@.45^tim | Trên khán đài, phụ huynh cũng quên cổ vũ, *mở túi tìm cái thìa*.
+trung | BV.noi.sm@0^cam=Còi^tim | Trọng tài thổi còi mà mắt nhắm nghiền: *Hức... kem dâu...*
+# khung
+SC trung | CG.dung.xiu@-.4 TIS.dung.xiu@.45 | Hết hiệp một. *Không năm*.
+trung | TEH.dung.kh@0 | Cả đội ngồi bệt. Thằng Tèo mếu: Đá kiểu gì, khi tớ chỉ muốn... *ăn đối thủ*?
+trung | TIS.quy.da@0 | Tí trật cổ chân. Đội thiếu một người.
+rong | CG.nhin.so@0 H2.dung.nt@-.8 H5.dung.nt@.8 | Cô giáo nhìn băng ghế dự bị. Trên đó, còn đúng *một người*. Ngồi cách mọi người mười mét.
+trung | BIS.ngoi.ng@0 | Là *Bi*.
+trung | H2.noi.nt@-.45 H5.dung.nt@.45 | Cả đội nhìn nhau. Có đứa thì thầm: Nó mà vào sân, là *mình cũng xỉu*.
+trung | TIS.noi.gi@-.35 H5.dung.ng@.45 | Tí gắt: Nó là *đồng đội* của mình đấy!
+trung | BIS.dung.buon@0 | Bi nghe thấy. Bi cúi đầu: Hay thôi... *để em lấy nước* ạ.
+trung | DT.noi.cg@0*1.2 | Bên kia, đối thủ vẫy tay: Hiệp hai cho xin *mười quả* nhé!
+# lang
+trung | BIS.dung.buon@0 | Một giọt mồ hôi lăn trên trán Bi. Bi vội lau đi.
+can | BIS.dung.buon | Lúc nào mình cũng phải *giấu* như thế này.
+# nghi
+trung | DT.lui.nt@0*1.2 | Đúng lúc đó, đội trưởng bên kia đi ngang. Nó *khựng lại*. Nó nhăn mũi. Nó lùi ba bước.
+can | BIS.dung.nt | Bi nhìn nó. Bi nhìn giọt mồ hôi.
+can | BIS.dung.tinh^than | Khoan. Họ dùng *bánh kem* để thắng. Vậy thì mình... có *mắm tôm*! !!MẮM TÔM!
+# giai
+trung | BIS.noi.th@0^sang | Bi đứng bật dậy: *Cô ơi, cho em vào sân!*
+rong! | BIS.chay.tinh@-.5^di.8 | Bi chạy nóng người. Một vòng. Hai vòng. *Năm vòng quanh sân*!
+trung | BIS.dung.da@0^khoi^mau#ffb08a | Mồ hôi bắt đầu tuôn. Không khí... *đặc lại*.
+rong | N5.lui.nn@-.8 N7.lui.nn@0 BV.lui.nn@.8 | Khán đài tỉnh cả người. Trọng tài *mở to hai mắt*.
+rong! *gio | DT.lui.gao@.5*1.2^di.5 BIS.dabong.tinh@-.4 =Quả_bóng_đá@.05,.2^nhay | *Tuýt!* Bi dắt bóng lên. Hậu vệ bên kia dạt ra hai bên, như *nước rẽ sóng*! !!VÈO!
+rong! | =Quả_bóng_đá@0,-.4/.7^xoay5 =Khung_thành@0,-.9 | Thủ môn bịt mũi bằng cả hai tay. Thì *lấy tay đâu* bắt bóng? Vào! !!VÀO!
+trung | TEH.dung.tinh@0^than | Mà mùi mắm tôm lan tới, cả đội Bi cũng *tỉnh như sáo*!
+rong! | TEH.dabong.gao@-.6 H1.chay.gao@.1^di.4 BIS.chay.gao@.8^di.4 =Quả_bóng_đá@-.2,.2 | Hai năm. Ba năm. *Bốn năm*. Năm đều!
+trung! *gio | BIS.dabong.gao@-.25 =Quả_bóng_đá@.35,.1/.8^xoay5 | Phút cuối cùng, Bi vã mồ hôi như tắm, tung cú sút... *VÀOOO!* !!VÀOOOO!
+rong *giay | TIS.nhay.kh@-.8^nhay BIS.dung.kh@0/.3 TEH.nhay.kh@.7^nhay CG.nhay.ct@1.3,-.3^nhay | Sáu năm! Cả đội nhào tới ôm Bi. *Chẳng đứa nào bịt mũi* nữa.
+trung | TIS.noi.kh@-.4 BIS.dung.ng@.4 | Tí hít một hơi thật sâu: Đây là *mùi chiến thắng*!
+can | BIS.dung.kh^tim | Mắt Bi cay cay. Lần này, *không phải tại mắm tôm*.
+# ket
+QB rong | ME.cam.ct@-.5^cam=Mẹt_bún_đậu BI.dung.th@.3 N3.an.sm@1 | Từ đó, quán bún của mẹ có thêm món *bún đậu mắm tôm Bi*. Đông nghịt.
+XB rong | BI.ngoi.ct@0 TI.ngoi.ct@-.6 N8.ngoi.sm@.6 | Lên xe buýt, có người còn xin ngồi cạnh: Cháu ơi, cô *nhớ quê* quá.
+SC trung | DT.noi.ng@-.4*1.2 BIS.dung.nt@.45 | Đội trưởng bên kia cũng tới tìm Bi, gãi đầu gãi tai.
+trung | DT.noi.ng@0*1.2 | Nó nói: Thật ra... tớ *chán bánh kem* lắm rồi. Cho tớ xin... một ít *mồ hôi*?
+can | BIS.dung.xiu | Bi chưa kịp trả lời...
+rong! | BIS.chay.gao@.3^di1 DT.chay.sm@-.5*1.2^di1 N3.chay.sm@-1.1^cam=Bát_đũa^di1 | thì thấy sau lưng nó, cả đội, *cầm sẵn bún với đậu*! !!CHẠY! +.5s

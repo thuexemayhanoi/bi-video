@@ -1,0 +1,99 @@
+tap: 2
+ten: Hắt hơi ra màu
+tieude: Hắt hơi một cái là đồ vật đổi màu, và Bi thì bị dị ứng 🤧🌈 Bi Đến Rồi tập 2
+mota: Ở phố của Bi, ai hắt hơi thì đồ vật gần nhất đổi màu. Khổ nỗi Bi lại dị ứng phấn hoa, hắt hơi cả ngày. Tới hôm cổng trường hết sơn ngay trước lễ khai giảng...\nNếu được hắt hơi một cái, bạn muốn đổi màu thứ gì?
+tukhoa: hắt hơi ra màu, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, khai giảng, truyện học trò vui, phim ngắn 3d, shorts hoạt hình
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #HocTro #Shorts
+ghim: Hắt xì! Thứ gần bạn nhất vừa đổi sang màu gì rồi? 🌈
+bia: HẮT HƠI/RA MÀU
+bia_canh: 61
+# mo
+PC rong+ | N6.dung.ct@-.55 =Xe_máy@.6,-.1 | Ở phố của Bi, hễ ai *hắt hơi*,
+trung! | N6.noi.gao@-.55 =Xe_máy@.6,-.1^mau#ff6fb5 | Hắt xì! !!HẮT XÌ!
+rong | N6.lui.nn@-.6 =Xe_máy@.6,-.1^mau#ff6fb5 | là đồ vật gần nhất *đổi màu* ngay!
+# vd
+CH rong | BR.noi.gao@-.7 =Sạp_rau@.6,-.3^mau#7a5cff | Bà bán rau hắt hơi một cái, cả sạp rau tím lịm.
+trung | BR.vay.ct@-.5 N4.lui.nt@.55 =Túi_rau@.1,.5^mau#7a5cff | Khách hỏi rau gì lạ vậy, bà nói đại: Rau *nhập khẩu*!
+PC trung | XO.dung.nn@-.1 =Mũ_bảo_hiểm@.7,.3*1.5^mau#ffd23e | Bác xe ôm hắt hơi, cái mũ bảo hiểm thành vàng khè.
+rong | XO.lui.so@-.7 N2.vay.ct@.4 N3.chi.ct@1.0,-.3 | Từ hôm đó, ai cũng tưởng bác là *chú thợ xây*.
+trung | N3.noi.ct@-.45 XO.dung.xiu@.45 | Có người còn hỏi: Chú ơi, xây giùm cháu cái chuồng gà!
+SN trung | ME.cam.nn@-.5 =Dây_phơi@.4,-.4^mau#ff5d8a | Mẹ thì hắt hơi đúng lúc phơi đồ.
+can | BO.dung.ng^mau#ff8ac0 | Thế là bố đi làm với nguyên bộ đồ *hồng cánh sen*.
+rong | BO.di.ng@-1.1^di.9 N1.omb.ct@1.1,-.4 N8.omb.ct@.5,-.5 | Mà bố bảo, mặc vậy cũng tươi.
+QT trung | TR.noi.gao@-.4 =Đài_phun_nước@.45,-.7^mau#7ed957 | Bác trưởng thôn hắt hơi, cái đài phun nước xanh như quả dưa.
+QT trung | EB.dung.nn@-.3 %Mèo_mướp@.45,.1^mau#ff8ac0 | Ngay cả em bé mới đẻ, hắt hơi một cái bé xíu,
+can | %Mèo_mướp@0,.1^mau#ff8ac0^lac | cũng đủ cho nhà bên có thêm con *mèo hồng*.
+# bi
+SN can | BI.dung.cm | Còn Bi thì bị *dị ứng phấn hoa*.
+trung *hoa | BI.nhin.so | Một bông hoa đi ngang, là Bi hắt hơi ba cái.
+trung! | BI.noi.gao@-.45 %Mèo_mướp@.5^mau#46a7f0 | Hắt xì! Con mèo xanh lè. !!HẮT XÌ!
+trung! | BI.noi.gao@-.45 =Đôi_dép_tổ_ong@.45,.2*1.9^mau#ff8ac0 | Hắt xì! Đôi dép tổ ong của ông nội, hồng như kẹo bông.
+BE trung! | BI.noi.gao@-.45 =Nồi_cơm@.45,.1*1.4^mau#ff5d3c | Hắt xì! Nồi cơm đỏ chót.
+PN trung! | BI.noi.gao@-.5 =Gối@.5,.1*1.3^mau#7ed957 | Hắt xì! Cái gối thành màu... rau muống luộc.
+BE trung | ME.dung.gi@-.4 BI.dung.ng@.45 | Mẹ bảo: Bi ơi, con tha cho cái tủ lạnh nhé, nhà mình mới trả góp xong!
+LH rong | BIH.ngoi.ng H1.omb.ct H4.omb.ct | Vào lớp, ai cũng xin ngồi *cách Bi ba bàn*.
+trung | H2.noi.gi@-.45 BIH.dung.buon@.45 | Đừng lại gần, cặp tớ mới mua đó!
+trung | TN.noi.gi@-.45 BIH.dung.ng@.45 =Bảng_đen@0,-.9^mau#ff8ac0 | Thầy Nghiêm quay lên, thấy cái bảng đen đã thành bảng hồng.
+can | BIH.dung.buon | Bi buồn lắm.
+trung | BIH.cam.buon^cam=Khăn_tay^cocam.6 | Bi lấy khăn tay bịt chặt mũi lại,
+can | BIH.run.da^run | và từ hôm đó, buồn hắt hơi cỡ nào, Bi cũng *nín*.
+trung | BIH.ngoi.da^run %Chim_sẻ@.75,.2/.6 | Nín một ngày, nín hai ngày, nín nguyên một tuần.
+trung | BIH.dung.da^run =Cây_cảnh@.6,-.2 | Hai má Bi phồng lên như cái bánh bao.
+trung | TIH.noi.nt@-.45 BIH.run.da@.45^run | Tí tưởng Bi ngậm kẹo, cứ đòi chia một nửa.
+trung | CG.noi.nt@-.45 BIH.run.da@.45^run | Cô giáo hỏi: Bi ơi, sao mặt em phồng lên thế?
+can | BIH.dung.da^run | Bi chỉ dám lắc đầu, mở miệng ra là *nổ* mất.
+# rac
+ST rong | HP.noi.th@0 H1.votay.ct@-1.0,.1 H3.votay.ct@1.0,.1 | Rồi tới gần ngày khai giảng.
+rong | HP.chi.ct@-.95,.3 =Cổng_trường_chưa_sơn@.2,-.9 | Thầy hiệu trưởng muốn sơn lại cái *cổng trường* cũ.
+trung | HP.dung.sm@-.45 =Thùng_sơn@.45,.15*1.8 | Thầy gom hết tiền, mua được đúng *một thùng sơn*.
+trung | %Tương,_chó_của_Bi@-.9^di.5 =Thùng_sơn@.75,.1*1.7 | Ai ngờ con Tương chạy ngang,
+trung! | %Tương,_chó_của_Bi@-.2^mau#46a7f0 =Thùng_sơn@.6,.1*1.7^nghieng85 | *đổ sạch*! !!ÀO!
+can | HP.dung.xiu | Thầy đứng nhìn, không nói nên lời.
+trung | HP.quy.buon@-.4 =Ví@.4,.3*2 | Trong ví chỉ còn hai nghìn lẻ.
+trung | %Tương,_chó_của_Bi@0,.1*1.4^mau#46a7f0 | Con Tương biết lỗi, ngồi im re, *xanh từ đầu tới đuôi*.
+rong | HP.dung.buon@-1.0,.4 =Cổng_trường_chưa_sơn@.2,-.9 | Sáng mai khai giảng, mà cái cổng vẫn *loang lổ* như da báo.
+# khung
+ST~chieu rong | CG.quet.buon H1.quet.buon H2.quet.buon | Chiều đó, cả trường ở lại tìm cách.
+trung | H3.viet.buon@-.45 =Phấn@.45,.3*2 | Có bạn lấy phấn ra tô. Trời đổ mưa, trôi sạch.
+trung | H4.cam.ng@-.45 =Lọ_mực@.45,.3*2 | Có bạn góp lọ mực, tô được đúng *một ngón tay*.
+trung | H5.cam.ng@-.45 =Hộp_màu_vẽ@.45,.3*2 | Có bạn góp hộp màu, mà màu nào cũng cạn khô.
+trung | TI.noi.ct@-.45 BIH.dung.nt@.45 | Tí thì bàn: Hay mình lấy chăn trùm lên, nói là cổng đang *ngủ*?
+trung | BIH.dung.buon^run | Bi đứng nép một góc, vẫn bịt mũi.
+can | HP.ngoi.kh | Thầy ngồi xuống bậc thềm, lén lau nước mắt.
+trung | HP.noi.buon@-.45 BIH.dung.buon@.45 | Thầy nói nhỏ: Thôi, thầy xin lỗi các em nhé.
+# lang
+can | BIH.dung.buon | Bi thương thầy quá, mà không biết làm sao.
+trung | HP.cam.cm@-.4^cam=Khăn_tay^cocam.6 BIH.dung.nn@.45 | Thấy Bi rưng rưng, thầy đưa khăn: Nào, *xì mũi* đi con.
+# nghi
+can | BIH.dung.tinh^than | Khoan! Hắt hơi thì đồ vật gần nhất đổi màu.
+trung | BIH.dung.ct^sang | Mà Bi, đang nhịn *nguyên một tuần*!
+rong | BIH.chay.ct@-1.0^di.7 HP.lui.nn@-1.2,-.4 =Cổng_trường_chưa_sơn@.9,-1.2 | Bi chạy thẳng tới cổng trường.
+trung | BIH.noi.gao | Các bạn ơi, *hái hoa* cho tớ!
+# giai
+ST:he rong *hoa | H1.cam.ct^cam=Bình_hoa BIH.dung.so H2.cam.ct^cam=Bình_hoa | Cả lớp ùa ra, ôm về nào hoa cúc, hoa giấy, hoa phượng.
+trung *hoa | TI.cam.ct@-.45^cam=Hoa_cải CO.cam.ct@.45^cam=Bình_hoa | Tí còn bê nguyên cái chậu hoa của bác bảo vệ.
+can *hoa | BIH.dung.da^run | Bi bỏ khăn ra, hít một hơi thật sâu...
+trung *hoa | BIH.run.ngap^run | Mũi Bi ngứa. Mắt Bi nhòe.
+trung *hoa | %Tương,_chó_của_Bi@0*1.3^run | Con Tương nhìn thấy, vội vàng chui xuống gầm ghế.
+rong *gio | CG.lui.so@-.95 HP.lui.so@.95 BIH.dung.gao@0,.4 | Hắt... hắt... hắt...
+ST thap! *gio *bui | BIH.noi.gao^to1.5 | HẮT XÌ! !!HẮT XÌ!!!
+rong! *giay *gio | =Cổng_trường_chưa_sơn@0,-.8^mau#ff5d5d | Cả cái cổng rung lên.
+rong *lapl | =Cổng_trường@0,-.8*1.1^mau#ff9f43 =Cây_phượng@-1.2,-1.4^mau#46a7f0 | Cột đỏ, cột cam, mái vàng, cửa xanh,
+rong *cauvong *lapl | =Cổng_trường@0,-.8*1.1 | thành cái cổng *bảy sắc cầu vồng*!
+rong *giay | H1.nhay.ct^nhay H3.nhay.ct^nhay H4.nhay.ct^nhay H2.nhay.ct^nhay | Cả trường nhảy cẫng lên.
+trung | CG.dung.kh^tim H2.om.ct | Cô giáo mừng quá, ôm mấy đứa mà khóc.
+trung | HP.dung.sm@-.4^mau#ff8ac0 BIH.lui.ng@.5 | Chỉ có điều, thầy hiệu trưởng đứng hơi gần.
+can | HP.dung.th^mau#ff8ac0 | Nên thầy cũng... *hồng* từ đầu tới chân.
+trung | BV.omb.ct@-.45 HP.dung.th@.45^mau#ff8ac0 | Bác bảo vệ suýt không cho thầy vào trường, vì tưởng người lạ.
+# ket
+ST~sang rong *giay | HP.noi.th^mau#ff8ac0 H1.votay.ct H2.votay.ct | Sáng khai giảng, ai đi ngang cũng đứng lại chụp hình.
+trung | N3.noi.nn@-.45 HP.dung.th@.45^mau#ff8ac0 | Người ta hỏi, trường thuê họa sĩ nào mà đẹp thế?
+trung | HP.chi.ct@-.4^mau#ff8ac0 BIH.dung.ng@.45^tim | Thầy chỉ vào Bi: *Họa sĩ hắt hơi* của trường tôi đó!
+rong | BIH.ngoi.ct H2.ngoi.ct H1.ngoi.ct | Từ đó, bạn nào cũng tranh ngồi cạnh Bi.
+can | BIH.dung.ct | Chẳng ai còn sợ Bi hắt hơi nữa.
+trung | H2.noi.sm@-.45 BIH.dung.nn@.45 =Cặp_sách@0,.4*1.2^mau#c88bff | Bi ơi, hắt hơi cho cặp tớ màu *tím* đi!
+trung | TN.noi.ng@-.45 BIH.dung.nn@.45 | Tới thầy Nghiêm cũng rụt rè: Cho thầy xin lại cái bảng xanh nhé.
+trung | H1.cam.ct@-.45^cam=Bình_hoa BIH.lui.so@.45 | Đứa nào tới xin cũng cầm sẵn một bông hoa.
+can | BIH.run.so^run | Bây giờ, bạn nhìn cái điện thoại của bạn xem.
+can | BIH.dung.ngap^run | Nó đang gần Bi lắm đó... Hắt... hắt...
+can! *giay | BIH.noi.gao^to1.25 | *HẮT XÌ!* !!HẮT XÌ! +.5s

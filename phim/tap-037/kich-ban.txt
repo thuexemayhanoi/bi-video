@@ -1,0 +1,83 @@
+tap: 37
+ten: Tay nóng khi nói thật
+tieude: Nói thật thì tay ấm, nói dối thì tay lạnh cóng 🤝❄️ Bi Đến Rồi tập 37
+mota: Ở phố này, hễ nói thật là lòng bàn tay ấm lên, nói dối thì tay lạnh như đá. Mùa đông ai cũng tranh nhau nói thật để sưởi. Rồi một đêm rét nhất năm, cả nhà Bi nắm tay nhau, mà có một bàn tay lạnh ngắt...\nNói một câu thật lòng để sưởi ấm tay bạn đi nào!
+tukhoa: tay nóng khi nói thật, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, nói thật, gia đình, phim ngắn 3d, shorts hoạt hình
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #GiaDinh #Shorts
+ghim: Viết một câu thật lòng ở đây để sưởi ấm tay nhé 🤝 Tôi trước: hôm nay tôi chưa gấp chăn.
+bia: NÓI THẬT/TAY PHÁT SÁNG
+bia_canh: 3
+# mo
+PC~u rong+ *tuyet | N1.dung.da@-.6^run N8.dung.da@.5^run | Mùa đông ở phố của Bi, lạnh *cắt da cắt thịt*.
+trung *tuyet | N1.dung.nt@0 | Mà chẳng ai đeo găng tay. Vì muốn ấm, thì chỉ cần...
+can *tuyet | N1.noi.ct^sang | *nói thật* một câu! !!ẤM GHÊ!
+# vd
+trung *tuyet | N8.noi.ct@-.45 N1.dung.xiu@.45 | Nói thật nhé, *áo của anh xấu lắm*. Ôi, ấm cả hai tay!
+CH trung *tuyet | BR.noi.th@-.4 =Sạp_rau@.5,-.3 | Bà bán rau rao: Rau mới hái sáng nay đây!
+can | BR.dung.da^run | Tay lạnh cóng.
+trung | BR.noi.ng@-.4 N8.dung.nt@.45 | Thì... *sáng hôm kia*. Ấm lại liền.
+PC trung *tuyet | HX.noi.gi@0^sang | Sướng nhất, là ông hàng xóm khó tính.
+rong *tuyet | HX.chi.gi@-.8^sang N5.dung.xiu@0 N7.dung.xiu@.8 | Ông đi khắp phố, chê từng người một. Chê thật lòng. *Tay ông nóng như lò than*.
+trung *tuyet | HX.dung.th@-.4^sang N6.dung.ng@.45^cam=Ổ_bánh_mì | Có người còn nhờ ông *nướng giùm ổ bánh mì*.
+LH trung | TN.noi.nt@-.45 TEH.dung.so@.45^run | Thầy Nghiêm thì khỏi cần hỏi. Thầy bắt tay một cái, là biết ai *chưa làm bài*.
+VP trung | GD.noi.ct@0^run | Ông giám đốc phát biểu cuối năm: Công ty ta *rất phát triển*!
+can | GD.dung.xiu | Hai tay ông đóng băng vào cái micro.
+PC~u trung *tuyet | N3.noi.sm@-.4^tim N4.dung.sm@.45^tim | Còn anh kia nắm tay cô kia, nói đúng ba chữ. Hai người *khỏi cần áo ấm*.
+# bi
+SN can | BI.dung.da@0^run | Còn Bi, mùa đông nào, tay Bi cũng *lạnh ngắt*.
+trung | BI.noi.cm@-.45 MI.dung.ct@.45 | Không phải Bi xấu bụng. Bi chỉ sợ người ta *buồn*.
+trung | MI.dung.ct@-.4 =Tranh_treo_lớp@.45,-.1*.9 BI.dung.ng@1,-.2 | Mít vẽ con mèo giống củ khoai, Bi khen: *Đẹp quá em!* Lạnh.
+BE trung | ME.dung.cm@-.45 BI.an.da@.45 | Mẹ nấu canh mặn, Bi khen: *Ngon quá mẹ!* Lạnh.
+trung | BA.dung.sm@-.45 BI.dung.ng@.45^doi=Khăn_quàng_khổng_lồ | Bà đan cái khăn dài mười hai mét, Bi khen: *Vừa khít bà ạ!* Lạnh run.
+trung | BI.dung.xiu@0^run | Cả ngày Bi khen, tối về, hai tay *cứng như que kem*.
+trung | TI.noi.nt@-.45 BI.dung.ng@.45 | Tí bảo: Thì cậu nói thật đi! Bi lắc đầu: *Tớ không dám*.
+# rac
+PK rong | BO.ngoi.cm@-.8 ME.ngoi.cm@0,-.2 MI.ngoi.cm@.8 | Rồi tới cuối năm, nhà Bi có chuyện lạ.
+trung | BO.noi.cm@0 | Tối nào bố đi làm về, bố cũng cười: Hôm nay *vui lắm*!
+trung | MI.dung.nn@-.35 BO.dung.ng@.4 | Mà Mít nắm tay bố, rồi rụt lại: Bố ơi, sao tay bố *lạnh thế*?
+can | BO.noi.ng | Bố nói: Tại... ngoài trời gió.
+trung | ME.nhin.nt@0 | Mẹ nhìn bố. Mẹ không hỏi gì.
+XM~toi trung | BI.nhin.nn@0 =Cửa_gỗ@.6,-.3 | Hôm sau Bi đi ngang tiệm của bố. *Cửa khóa*. Bụi bám đầy.
+CV~u trung *tuyet | BO.ngoi.buon@0 =Ghế_đá@0,-.1 | Bố ngồi một mình ở công viên, chờ tới giờ... *về nhà*.
+can | BI.dung.so | Bi biết rồi. Mà Bi cũng *không dám nói*.
+trung | BI.dung.buon@-.45 TI.dung.nt@.45 | Tí hỏi: Cậu sao thế? Bi nói: *Không sao*. Lạnh.
+# khung
+PC~bao rong *tuyet *gio | =Đèn_đường@-.7,-.3^toi N6.chay.so@.5^di.6 | Đúng đêm rét nhất năm, bão tuyết kéo tới. *Mất điện* cả phố. !!PHỤT!
+PK~toi rong *gio | ME.om.da@-.3^run MI.om.da@.3^run BO.dung.so@1 | Gió lùa qua khe cửa. Nước trong ấm *đóng thành đá*.
+trung | MI.dung.xiu@0^run =Chăn_bông@0,-.2*1.2 | Mít run lập cập, môi tím ngắt.
+trung | ME.noi.so@0 =Đèn_dầu@.5,.2*1.4^sang | Mẹ gọi: Cả nhà nắm tay lại! *Nói thật đi*, nói gì cũng được!
+rong | ME.ngoi.tinh@-.9 MI.ngoi.xiu@-.3,.2 BI.ngoi.tinh@.3,.2 BO.ngoi.so@.9 | Bốn người ngồi thành vòng tròn, trùm chung một cái chăn.
+trung | ME.noi.cm@0^sang | Mẹ nói trước: Em ghét rửa bát. Ấm lên một chút.
+trung | MI.noi.xiu@0^sang | Mít thều thào: Em lấy cục tẩy của anh Bi. Ấm thêm chút nữa.
+trung | BI.noi.ng@0^sang | Bi nói: Con mèo em vẽ... *giống củ khoai*. Mít cười. Ấm hơn nữa.
+trung | BO.dung.so@0 | Tới lượt bố. Bố nói: Anh... anh *vẫn ổn*.
+trung! *gio | BO.dung.da@0^run =Đèn_dầu@.6,.2*1.4^toi | *Lạnh toát!* Cả vòng tròn lạnh toát. Ngọn đèn phụt tắt! !!LẠNH!
+can | MI.dung.xiu | Mắt Mít díp lại. Tay Mít *buông ra*.
+# lang
+trung | BI.dung.kh@0 | Bi nắm tay Mít một bên. Bên kia, là bàn tay lạnh ngắt của bố.
+can | BI.dung.buon | Bi sợ lắm. Nói ra, thì *bố buồn*.
+# nghi
+can | BI.dung.nt | Mà không nói ra, thì bố... *lạnh một mình*.
+can | BI.dung.tinh^than | Khoan. Nói thật, đâu phải để người ta buồn. Mà để *người ta không phải giấu nữa*!
+# giai
+trung | BI.noi.kh@-.4 BO.dung.nn@.45 | Bố ơi... con thấy bố ngồi *ngoài công viên*.
+can | BO.dung.nn | Bố sững người.
+trung | BI.noi.kh@-.4^sang BO.dung.kh@.45 | Con không cần quà Tết đâu. Con chỉ sợ bố *buồn một mình* thôi.
+can | BO.khoc.kh | Vai bố run lên.
+trung | BO.noi.kh@0 | Bố nói, giọng nghẹn lại: Tiệm của bố... *đóng cửa ba tuần rồi*. Bố xin lỗi.
+thap! *lapl | BO.dung.kh^sang | *Bừng!* Hai tay bố nóng rực! !!BỪNG!
+trung *lapl | ME.noi.cm@-.4^sang BO.dung.nn@.45^sang | Mẹ siết tay bố: Em biết lâu rồi. Em chờ anh nói, *để em lo cùng*.
+rong! *lapl | ME.om.kh@-.6^sang MI.om.ct@-.15,.2^sang BI.om.kh@.3,.2^sang BO.om.kh@.8^sang | Tám bàn tay sáng lên như *tám cục than hồng*!
+trung *lapl | MI.dung.ct@0^sang | Má Mít hồng lại. Mít mở mắt: Ấm quá! *Bố nói nữa đi!*
+trung | BO.noi.ct@0^sang | Bố cười trong nước mắt: Bố làm vỡ cái bình hoa. Bố *ăn vụng giò* của mẹ. Bố sợ gián!
+rong *lapl | HX.dung.ng@-.9^sang N5.dung.ct@0^sang N7.dung.ct@.9^sang | Nóng tới mức, tuyết trên mái tan ra. Hàng xóm chạy sang *sưởi ké*.
+trung | MI.noi.ct@-.4^sang BI.dung.nn@.45^sang | Mít cũng khai luôn: Con mèo mướp, *em vẽ râu cho nó đấy*!
+trung | HX.noi.ng@-.45^sang BO.dung.nn@.45^sang | Ông hàng xóm hắng giọng: Chê mãi, chứ... phố này *ai sửa xe giỏi bằng chú*.
+# ket
+XM~sang rong | BO.quy.ct@-.5^cam=Hộp_đồ_nghề =Xe_máy@.4,-.2 N5.dung.ct@1.1 | Sang năm mới, cả phố góp vào, tiệm của bố *mở lại*.
+SN trung | BI.noi.cm@-.45^sang BA.dung.ct@.45 | Còn Bi, giờ Bi nói thật rồi. Bà ơi, cái khăn này... *ba người quàng mới hết* ạ.
+trung | BA.omb.ct@0 | Bà cười ngất: Ừ, tại bà *ngủ quên tay vẫn đan*.
+PK trung | ME.dung.sm@-.4 =Gương@.5,-.2 | Mọi chuyện đều tốt đẹp. Cho tới sáng mùng một.
+trung | ME.noi.sm@-.45 BO.dung.so@.45 | Mẹ mặc áo mới, xoay một vòng, nắm tay bố: *Em có mập lên không anh?*
+can | BO.dung.so | Bố nhìn mẹ. Bố nhìn hai bàn tay. Bố *toát mồ hôi*.
+can! | BO.noi.xiu@0^run | Không em! *Không hề!* !!ĐÓNG BĂNG! +.5s

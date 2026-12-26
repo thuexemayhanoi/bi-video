@@ -1,0 +1,5 @@
+<!DOCTYPE html><meta charset="utf-8"><script type="importmap">{"imports":{"three":"/tai-san/kho/node_modules/three/build/three.module.js","three/addons/":"/tai-san/kho/node_modules/three/examples/jsm/"}}</script><script type="module">
+import * as L from '/tai-san/kho/loi.js';import {dungCanh} from '/xuong/dien.js';
+await L.napChu();let M,i0=-1,s;const P=await(await fetch(new URLSearchParams(location.search).get('phim'))).json();
+window.khung=(i,t,w,h,N)=>{M??=new L.MayChup(w,h,1536);M.co(w,h);if(i!==i0){s=dungCanh({...P.canh[i],i});i0=i;s.ve(0);s.c.xoa();}s.c.xoa();s.ve(t);return s.c.chup(M,N).toDataURL('image/jpeg',.93);};window.xong=1;
+</script>

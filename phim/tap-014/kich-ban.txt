@@ -1,0 +1,84 @@
+tap: 14
+ten: Lời hứa thành dây
+tieude: Cứ hứa là có sợi dây buộc tay hai người, chưa làm xong chưa tháo được 🧵🎆 Bi Đến Rồi tập 14
+mota: Mỗi lời hứa là một sợi dây buộc vào cổ tay hai người. Bi hứa nhiều quá nên bị quấn như con nhộng. Và đêm pháo hoa, sợi dây hứa với em Mít căng dần, rồi mất hút giữa đám đông...\nBạn còn đang nợ ai một lời hứa?
+tukhoa: lời hứa thành dây, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, anh em, pháo hoa, giữ lời hứa, phim ngắn 3d, shorts hoạt hình
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #AnhEm #Shorts
+ghim: Bạn đang nợ ai một lời hứa? Nhắc tên người đó ở đây, coi như giật dây một cái 🧵
+bia: HỨA LÀ/BỊ TRÓI
+bia_canh: 17
+# mo
+PC rong+ | BI.noi.ct@-.5 N4.dung.nt@.5 =Cuộn_dây_phát_sáng@0,.2*1.8 | Hứa với ai cái gì, thì từ nay nhớ *suy nghĩ cho kỹ*.
+can | =Cuộn_dây_phát_sáng@0^sang | Vì ở phố của Bi, mỗi lời hứa là một *sợi dây*.
+trung | N4.cam.nn@-.5^cam=Cuộn_dây_phát_sáng XO.cam.nn@.5^cam=Cuộn_dây_phát_sáng | Nó buộc hai người lại, làm xong mới *tháo ra được*!
+# vd
+PK trung | BO.dung.ng@-.4 =Cuộn_dây_phát_sáng@.45,.1*2.4 | Bố hứa sửa cái vòi nước cho mẹ, từ *ba năm trước*.
+rong | BO.di.ng@.9^di.5 ME.dung.gi@-.9 =Cuộn_dây_phát_sáng@0,.2*2.6 | Giờ dây dài quấn quanh nhà ba vòng. Bố đi đâu, mẹ cũng biết.
+trung | ME.day.gi@0 | Lâu lâu, mẹ *giật* một cái cho bố nhớ.
+PC trung | N5.ngu.nguu@0^zz =Cuộn_dây_phát_sáng@.6,.2*2 | Chú thợ xây thì hứa với khách: Mai cháu làm!
+rong! | N5.nga.gao@0,0/.3^bay.5^run | Sáng mai chưa dậy, là bị sợi dây *lôi từ trên giường* ra tới công trường. !!SỘT!
+QT trung | TR.noi.th@0^cam=Loa_cầm_tay^cocam.62 | Bác trưởng thôn thì hứa với cả phố, đúng một buổi sáng.
+trung | TR.dung.xiu@0^run =Bánh_chưng@.7,.2*2 | Bốn trăm sợi dây quấn vào, trông bác y như *cái bánh chưng*.
+CH trung | BR.noi.ct@-.45 N8.dung.cm@.45 | Nên ở phố này, người ta nói chuyện cẩn thận lắm.
+can | BR.noi.nt | Ừ thì... *để xem đã* nhé. Không hứa đâu nhé!
+# bi
+SN can | BI.dung.ct | Còn Bi, ai nhờ gì, Bi cũng gật.
+trung | TI.noi.ct@-.45 BI.gat.ct@.45 | Cho tớ mượn truyện nhé! *Ừ, hứa!*
+trung | HX.noi.gi@-.45 BI.gat.ct@.45 | Mai quét lá cho ông! Dạ, *hứa*!
+trung | EB.dung.sm@-.4 BI.gat.ct@.45 | Em bé nhà bên nói bập bẹ cái gì đó, Bi nghe không hiểu, cũng *hứa luôn*.
+rong | BI.dung.ng@0^run =Cuộn_dây_phát_sáng@-.6,.1*2.6 =Cuộn_dây_phát_sáng@.6,.1*2.6 | Thế là Bi có *năm mươi bảy sợi dây*, quấn từ đầu tới chân.
+trung | BI.nhay.ng@0^nhay | Bi không đi được nữa, phải *nhảy lò cò* như con nhộng.
+LH trung | TN.dung.nt@-.45 BIH.dung.ng@.45 | Thầy Nghiêm hỏi: Bài tập đâu? Bi nói: Mai em nộp, em hứa!
+can | BIH.dung.xiu | Bụp. *Năm mươi tám*. !!SỢI THỨ 58!
+# rac
+SN trung | MI.noi.ct@-.4^cam=Vé_xem_pháo_hoa BI.dung.nt@.45 | Rồi phố sắp có hội *pháo hoa*. Mít cầm vé chạy tới.
+can | MI.noi.sm | Anh dẫn em đi xem nhé? Em chưa thấy pháo hoa *bao giờ*.
+trung | BI.gat.ct@-.45 MI.nhay.ct@.45^nhay | Bi gật đầu cái rụp: Hứa! Bảy giờ, anh về đón em!
+can | =Cuộn_dây_phát_sáng@0^sang | Sợi dây này nhỏ xíu, mà *sáng nhất* trong đám.
+SN~chieu trung | MI.dung.sm@0 | Mới bốn giờ, Mít đã thay váy, đi dép, ngồi chờ ở cửa.
+PC~chieu rong | BI.chay.da@-1^di.8 =Cuộn_dây_phát_sáng@.4,.1*2 | Còn Bi thì chạy đi trả nợ mấy sợi kia.
+trung | BI.quet.da@-.3 HX.chi.gi@.6 | Quét lá cho ông hàng xóm.
+trung | BI.cam.da@-.4^cam=Truyện_tranh TI.dung.ct@.45 | Đem truyện cho Tí. Tí rủ chơi một ván, Bi lại *hứa một ván*.
+trung | BI.dung.nn@-.3 =Đồng_hồ_tháp@.5,-.9 | Một ván, thành hai ván. Ngẩng lên, đã *tám giờ*! !!CHẾT RỒI!
+# khung
+SN~dem rong | BI.chay.so@.6^di-.5 | Bi chạy về nhà. Trước cửa... *không có ai*.
+can | =Vé_xem_pháo_hoa@0 | Chỉ còn một tấm vé, rơi trên bậc thềm.
+trung | ME.noi.so@-.45 BI.dung.so@.45 | Mẹ tưởng Mít đi với Bi. Bi tưởng Mít ở nhà với mẹ.
+QT:hoi~dem rong *phao | N1.votay.ct@-1.2 N4.votay.ct@-.4,-.3 N7.votay.ct@.4,.1 N2.votay.ct@1.2,-.3 | Ngoài quảng trường, *hàng nghìn người* đang chen nhau.
+trung *phao | MI.nhin.so@0 | Mít tự đi một mình. Mít tưởng anh Bi đang chờ ở đó.
+rong *phao | N6.votay.ct@-.7,.3 MI.khoc.kh@0 N3.votay.ct@.7,.3 | Mà xung quanh, toàn là *những đôi chân*.
+trung | BO.noi.gao@-.45^song ME.noi.gao@.45^song | Bố gọi, mẹ gọi. Mà pháo nổ đùng đùng, *chẳng ai nghe thấy ai*.
+trung *phao | BV.noi.so@0^cam=Loa_cầm_tay^cocam.62 | Bác bảo vệ bắc loa, tiếng loa cũng chìm nghỉm.
+trung | ME.khoc.kh | Mẹ run tới mức, đứng không vững nữa.
+can | BI.dung.kh^run | Bi muốn chạy, mà năm mươi mấy sợi dây *kéo ngược* Bi lại.
+# lang
+trung | BI.quy.kh@0 =Vé_xem_pháo_hoa@.5,.3*1.8 | Bi ngồi thụp xuống, nắm chặt tấm vé.
+can | BI.dung.kh | Hứa với cả phố, mà quên mất người *đang chờ mình*.
+# nghi
+can | BI.dung.nn | Khoan đã. Hứa với Mít... thì phải có *dây*!
+trung | BI.dung.tinh^than@-.3 =Cuộn_dây_phát_sáng@.45,.1*2.4^sang | Đầu này buộc tay Bi. Đầu kia, *buộc tay Mít*!
+# giai
+rong | BI.quy.da@0^run =Cuộn_dây_phát_sáng@-.6,.1*2.4 =Cuộn_dây_phát_sáng@.6,.1*2.4 | Mà dây nào là dây của Mít? Năm mươi tám sợi, *rối như tơ vò*.
+trung | BI.quy.da@-.45 HX.quy.da@.45 | Ông hàng xóm ngồi xuống gỡ phụ: Dây của ông, *xong rồi*, tháo ra!
+trung | TI.quy.da@-.45 BI.quy.da@.45 | Tí cũng chạy tới: Truyện tớ nhận rồi, tháo ra!
+rong | N1.quy.ct N5.quy.ct BR.quy.ct TR.quy.ct | Rồi cả phố xúm lại: Dây của tôi, *khỏi cần nữa*, cháu đi tìm em đi!
+can | =Cuộn_dây_phát_sáng@0^sang^run | Từng sợi rơi xuống. Chỉ còn *đúng một sợi*. Sáng rực.
+rong! | BI.chay.gao@-1^di.9 =Cuộn_dây_phát_sáng@.9,.1*1.5^sang | Bi lần theo sợi dây, chạy luồn qua đám đông.
+QT:hoi~dem rong *phao | BI.chay.da@-.8^di1.2 N3.lui.nn@.9,-.3 N7.lui.nn@-1.3,-.3 | Chui qua chân người. Vòng qua *xe bán kẹo*. Leo lên bậc thềm...
+trung *phao | MI.dung.kh@.3 =Đài_phun_nước@-.5,-.8*.8 | Phía sau đài phun nước, có một bé gái, ôm cổ tay mình.
+can *phao | MI.noi.kh | Mít sụt sịt: Em biết anh sẽ tới. *Dây còn sáng* mà.
+trung *phao | BI.om.kh@-.2 MI.om.kh@.25 | Bi ôm em chặt cứng: Anh xin lỗi. *Anh xin lỗi em*.
+rong *phao | ME.om.kh@-.4 BO.om.kh@.4 | Bố mẹ chạy tới, ôm một cục, không ai nói được câu nào.
+rong *phao | BI.dung.sm@-.35 MI.dung.sm@.35,0/.25 | Rồi *đùng*! Chùm pháo hoa cuối cùng, to nhất, nở đầy trời.
+can *phao | MI.dung.sm | Mít cười, mắt sáng hơn cả pháo. Còn sợi dây trên tay thì nhẹ nhàng... *tan ra*.
+# ket
+SN rong | BI.dung.nt@0 N3.noi.ct@.7 | Từ đó, ai nhờ gì, Bi cũng nghĩ *năm giây*.
+trung | TI.noi.ct@-.45 BI.dung.cm@.45 | Tí hỏi: Mai đá bóng không, hứa đi? Bi nói: Để tớ *hỏi Mít* đã.
+trung | HX.dung.cm@0 | Cả phố thấy hay, ai cũng làm cho xong mấy sợi dây cũ.
+PK trung | ME.dung.cg@-.4 =Cuộn_dây_phát_sáng@.4,.1*2.4 | Mẹ nhìn sợi dây ba năm của bố, mỉm cười.
+trung | BO.ngoi.sm@0 =Tivi@.8,-.5*.8 | Bố đang nằm xem bóng đá, tới đoạn sắp *ghi bàn*.
+trung! | ME.day.gao@0 | Mẹ cầm sợi dây, *giật mạnh* một cái.
+rong! | BO.nga.gao@0,0/.8^bay1.2^di1.2 | *VÈO!* Bố bay từ ghế sofa, thẳng vào nhà tắm! !!VÈO!
+PT trung | BO.quy.xiu@-.2 =Hộp_đồ_nghề@.5,.2*1.5 | Ba năm trời, sửa mất... *hai phút*.
+can | MI.noi.cg | Mít kéo áo Bi: Anh ơi, anh hứa mua cho em *con trâu* nhé?
+can! | BI.dung.so | Bi mím chặt môi. Một... hai... ba... bốn... !!CON TRÂU?! +.5s

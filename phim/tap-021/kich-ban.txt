@@ -1,0 +1,89 @@
+tap: 21
+ten: Tên bị mượn
+tieude: Cho mượn tên một ngày, Bi quên đòi lại nên thành người không tên 🏷️🐶 Bi Đến Rồi tập 21
+mota: Ở phố này, bạn có thể cho người khác mượn tên một ngày. Bi tốt bụng, ai mượn cũng cho. Cho tới hôm Bi cho con Tương mượn tên, và cả nhà gọi một con chó là Bi...\nNếu được mượn tên người khác một ngày, bạn mượn tên ai?
+tukhoa: tên bị mượn, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, chó cưng, gia đình, phim ngắn 3d, shorts hoạt hình
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #ConCho #Shorts
+ghim: Cho mượn tên một ngày, bạn đổi tên với ai? Tôi thì đổi với con mèo: ngủ cả ngày 😽
+bia: CHO MƯỢN TÊN/MẤT LUÔN
+bia_canh: 41
+# mo
+PC rong+ | TI.noi.ct@-.45 TEH.noi.ct@.45 =Bảng_tên_phát_sáng@0,-.2 | Cho tớ mượn cục tẩy nhé! Ừ. Cho tớ mượn cái tên nhé! *Ừ*.
+can | =Bảng_tên_phát_sáng@0^sang | Bạn không nghe nhầm đâu. Ở phố của Bi, *tên cũng cho mượn được*!
+trung | BI.noi.ct@0 | Tháo ra, đeo vào, dùng *đúng một ngày*.
+# vd
+LH trung | TEH.noi.cg@-.45 H1.dung.th@.45 | Thằng Tèo chưa học bài, mượn tên bạn lớp trưởng.
+trung | TN.noi.nt@-.45 TEH.dung.so@.45 | Thầy gọi: Lớp trưởng! Lên bảng, *giải bài khó nhất*!
+can | TEH.dung.xiu | Nó quên mất chuyện đó.
+PC trung | N1.noi.cg@-.4^cam=Bảng_tên_phát_sáng^cocam.6 GD.dung.th@.5 | Có anh nhân viên, mượn tên ông giám đốc để đi trễ.
+rong | N1.dung.xiu@0 N2.chi.gi@-.9 N5.chi.gi@.9 N8.chi.gi@.4,-.4 | Vừa tới cổng, *hai mươi người* chạy ra đòi nợ.
+BE trung | BO.noi.ct@-.4 ME.dung.th@.45 | Bố thì mượn tên mẹ, để thử làm mẹ một ngày.
+rong | MI.noi.gao@-1^song BI.noi.gao@-.4,-.2^song BO.dung.xiu@.6 | Mẹ ơi cái tất! Mẹ ơi cái bút! Mẹ ơi *nó đánh con*!
+can | BO.dung.xiu | Chín giờ sáng, bố *xin trả lại*.
+PC trung | N4.noi.cg@-.45 N7.dung.gi@.45 | Có cô mượn tên cô hoa hậu, đi tới đâu cũng bị *xin chữ ký*, tới gãy cả bút.
+PC trung | HX.dung.gi@-.35 =Bảng_tên_phát_sáng@.5,.1*1.4 | Ông hàng xóm khó tính thì treo bảng: Tên cho thuê, *năm nghìn một giờ*.
+trung | HX.dung.buon@0 | Tới giờ chưa ai thuê.
+# bi
+SN can | BI.dung.ct | Còn Bi, ai mượn gì, Bi cũng cho.
+LH trung | BIH.dung.ct@-.45 TIH.dung.ct@.45 | Mượn bút, cho. Mượn dép, cho. Mượn *phần bánh*, cũng cho.
+trung | BIH.di.ng@0^di.5 | Có hôm Bi đi học về, chỉ còn mỗi cái áo với *một chiếc dép*.
+trung | TIS.noi.ct@-.45 BIH.dung.ng@.45 =Bảng_tên_phát_sáng@0,.3 | Tí mượn tên Bi, để được đá trận thứ hai.
+trung | H4.noi.cg@-.45 BIH.dung.ng@.45 =Bảng_tên_phát_sáng@0,.3 | Thằng khác mượn tên Bi, để bị phạt thay cho nó.
+trung | ME.noi.nt@-.45 BI.dung.ct@.45 | Mẹ dặn: Cái gì cho mượn, *nhớ đòi về* nghe con.
+can | BI.gat.ng | Bi gật đầu, rồi quên luôn mẹ vừa dặn gì.
+# rac
+SN trung | %Tương,_chó_của_Bi@0*1.6 | Nhà Bi có con *Tương*. Nó già rồi, mười hai tuổi.
+trung | %Tương,_chó_của_Bi@-.4*1.3 BI.nhin.nt@.45 | Mấy hôm nay, nó cứ nằm ở cửa, thở dài.
+trung | BI.quy.cm@-.4 %Tương,_chó_của_Bi@.4*1.3 | Bi hỏi: Cậu buồn hả? Hay cậu muốn *vào nhà ngủ*?
+can | %Tương,_chó_của_Bi@0*2.2 | Con Tương nhìn Bi, mắt long lanh như *hai hòn bi ve*.
+trung | BO.noi.nt@0 | Mà bố có luật: Chó thì ngủ ngoài hiên.
+can | BI.dung.ct^sang | Bi nghĩ ra một cách.
+trung | BI.quy.ct@-.35 =Vòng_cổ_chó@.05,.3*1.6 %Tương,_chó_của_Bi@.5*1.3 | Bi tháo tên mình ra, đeo vào cổ con Tương: Cho cậu mượn *một ngày*!
+trung *lapl | %Tương,_chó_của_Bi@0*1.7^sang^nhay | Bụp! Từ giờ phút đó, con Tương... *tên là Bi*. !!TÊN LÀ BI!
+rong | ME.noi.sm@-.7 %Tương,_chó_của_Bi@.2*1.3^nhay | Mẹ gọi: Bi ơi, vào ăn cơm! Con chó chạy vào.
+BE trung | %Tương,_chó_của_Bi@0,0/.25*1.3 =Tô_bún@0,.4*1.3 =Ghế_gỗ@0,-.05 | Nó ngồi vào ghế của Bi. Ăn phần của Bi. Còn *sạch hơn Bi*.
+trung | BO.noi.ct@-.45 %Tương,_chó_của_Bi@.45,0/.15*1.3 | Bố xoa đầu nó: Bi hôm nay *ngoan* thế!
+PN~dem trung | %Tương,_chó_của_Bi@0,0/.3*1.4^ngu =Giường@0,-.4 ME.dung.sm@.9,.1 | Mẹ còn hát ru cho nó ngủ. Nó ngáy khò khò, y như bố.
+SN trung | BI.omb.ct@0 | Bi đứng ngoài cửa sổ, cười lăn lộn.
+# khung
+SN~dem trung | BI.dung.nt@-.3 =Cửa_gỗ@.5,-.2 | Tới tối, Bi gõ cửa: Mẹ ơi, con đây!
+trung | ME.nhin.nt@.4 BI.dung.nn@-.45 | Mẹ mở cửa, nhìn Bi, ngơ ngác: Cháu là... *cháu nhà ai*?
+can | BI.dung.nn | Bi há hốc miệng.
+trung | BI.noi.so@0^song | Con là... con là... Bi cố nói, mà *không nói ra được* cái tên.
+trung | MI.nhin.nt@-.45 BI.dung.so@.45 | Mít kéo áo mẹ: Mẹ ơi, bạn này trông *quen quen*.
+rong | BI.chay.so@-.3^di.5 =Cửa_gỗ@.8,-.3 | Cánh cửa đóng lại. Bên trong, có tiếng cười.
+trung | BI.nhin.kh@-.45 =Cửa_sổ@.4,-.3^sang | Qua cửa sổ, Bi thấy con Tương *nằm trên giường mình*, đắp chăn của mình.
+can | BI.dung.kh | Cái giường đó, hồi sáng *Bi còn chưa gấp chăn*.
+PC~dem trung | BI.noi.so@-.45 BV.dung.nt@.45 | Bi chạy đi tìm người giúp. Mà ai cũng hỏi: *Cháu tên gì?*
+can | BI.dung.kh | Không có tên, thì chẳng ai biết phải *gọi ai* cho Bi.
+trung | TR.viet.nt@-.45 BI.dung.kh@.45 | Bác trưởng thôn lật sổ: Hết hôm nay mà không đòi lại, là *mất luôn* đấy cháu!
+trung | =Đồng_hồ_tháp@0,-.5 | Đồng hồ chỉ *mười một giờ rưỡi* đêm. !!30 PHÚT!
+SN~dem rong *gio | BI.gocua.kh^song@-.3 =Cửa_gỗ@.5,-.2 | Bi chạy về, đập cửa ầm ầm. Mà cả nhà *ngủ say* rồi.
+trung *gio | BI.noi.kh@0^song | Bi gọi: Tương ơi! Trả tên cho tớ! Mà nó đâu còn *tên là Tương* nữa.
+# lang
+trung | BI.ngoi.kh@0 | Bi ngồi xuống hiên. Đúng chỗ con Tương hay nằm.
+can | BI.dung.buon | Ở đây lạnh thật. Hóa ra đêm nào, nó cũng nằm *một mình* thế này.
+# nghi
+trung | BI.dung.buon@-.3 =Vòng_cổ_chó@.45,.3*1.8 | Bên cạnh Bi, còn cái vòng cổ cũ, ghi chữ *Tương*.
+can | BI.dung.tinh^than | Khoan. Tên của Bi nó mượn. Vậy tên của nó... *đang bỏ trống*!
+# giai
+trung | BI.dung.th@0 =Vòng_cổ_chó@0,.3*1.2 | Bi đeo cái vòng vào cổ mình.
+trung *lapl | BI.dung.nn@0^sang | Bụp! Bây giờ, Bi tên là *Tương*!
+thap! | BI.noi.gao^song | *GÂU! GÂU GÂU!* !!GÂU GÂU!
+PN~dem trung! | %Tương,_chó_của_Bi@0,0/.3*1.6^nhay =Giường@.2,-.5 | Trong nhà, con chó *bật dậy*!
+rong! | %Tương,_chó_của_Bi@-.6*1.3^di1.2 BO.chay.so@-1.4,-.3^di.6 | Nó nhận ra tiếng chủ. Nó phóng xuống giường, cào cửa, sủa vang nhà.
+SN~dem rong | BO.dung.nn@.9 ME.dung.nn@1.3,-.3 %Tương,_chó_của_Bi@-.1*1.3^nhay BI.dung.kh@-.7 | Bố mở cửa. Con chó lao ra, *liếm khắp mặt* Bi.
+trung | ME.dung.nt@-.4 MI.nhin.nn@.45 | Mẹ dụi mắt: Lạ nhỉ, chó nhà ai mà *thương* đứa bé này thế?
+trung | %Tương,_chó_của_Bi@.35*1.4 BI.om.kh@-.3 | Rồi nó cúi đầu, tự hất cái tên ra, *đặt vào tay Bi*.
+trung! *lapl | BI.dung.kh^sang | Boong! Đúng *mười hai giờ*. Vừa kịp! !!BOONG!
+trung | ME.om.kh@-.25 BI.om.kh@.3 | Mẹ kêu lên: *Bi! Con tôi!* Sao con ở ngoài này?
+trung | BO.quy.ng@-.4 %Tương,_chó_của_Bi@.45*1.3 | Bố nhìn con Tương run run ngoài hiên, gãi đầu.
+can | BO.noi.cm | Bố nói: Thôi, từ nay *vào nhà* mà ngủ.
+# ket
+PN trung | %Tương,_chó_của_Bi@.1,0/.25*1.4 =Giường@0,-.4 | Từ đó, con Tương ngủ dưới chân giường của Bi.
+SN trung | TI.noi.ct@-.45 BI.dung.cm@.45 | Tí hỏi: Cho tớ mượn tên nhé? Bi lắc đầu: *Tên thì không*. Bánh thì được.
+trung | ME.dung.sm@0 | Mẹ mừng lắm. Chỉ có một việc, mẹ thấy hơi lạ.
+SN trung | SH.vay.ct@-.3 BI.dung.nn@.6,-.2 | Có người lạ đi ngang cổng.
+can | BI.dung.nt | Bi dỏng tai lên. Bi hít hít mũi.
+thap! | BI.noi.gao^song | *GÂU! GÂU!* !!GÂU!
+can! | BI.dung.ng | À... chắc còn dính *một chút*. +.5s

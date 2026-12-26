@@ -1,0 +1,90 @@
+tap: 10
+ten: Thì thầm thành chữ
+tieude: Nói thầm cái gì là chữ hiện ngay trên đầu cho cả lớp đọc 🤫💬 Bi Đến Rồi tập 10
+mota: Ở trường này, cứ nói thầm là chữ hiện to đùng trên đầu, ai cũng đọc được. Cả lớp muốn bí mật tổ chức sinh nhật cho cô giáo, nên chọn cách im lặng. Và cô hiểu lầm mất rồi...\nNếu lời thì thầm hiện thành chữ, hôm nay trên đầu bạn đang có chữ gì?
+tukhoa: thì thầm thành chữ, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, cô giáo, sinh nhật bất ngờ, phim ngắn 3d, shorts hoạt hình
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #CoGiao #Shorts
+ghim: Điều bạn từng thì thầm mà may quá không ai nghe thấy là gì? 🤫
+bia: NÓI THẦM/LÀ LỘ HẾT
+bia_canh: 4
+# mo
+LH rong+ | TI.noi.cg@-.4 BIH.dung.nt@.4 | Đừng bao giờ *nói thầm* ở trường của Bi.
+trung | TIH.noi.cg "ĐÓI_QUÁ"@0,.1/2.0*.8 | Vì vừa thì thầm xong,
+can | TIH.dung.ng "ĐÓI_QUÁ"@0,.1/1.95*.55 | là chữ *nổi ngay* trên đầu, to đùng!
+# vd
+trung | H1.noi.cg@-.4 H4.dung.nt@.45 "CÂU_BA_CHỌN_B"@0,.1/2.0*.62 | Giờ kiểm tra, có bạn nhắc bài: Câu ba chọn B.
+rong | H2.viet.ct H5.viet.ct H3.viet.ct TN.dung.gi@1.5,-.6 | Cả lớp chọn B. Thầy Nghiêm cũng đọc được.
+can | TN.noi.cg | Thầy cười: Đáp án là *A*. !!LÀ A!
+PK trung | BO.noi.cg@-.4 BI.dung.ct@.45 "ĐỪNG_NÓI_MẸ"@0,.1/2.0*.7 | Ở nhà, bố thì thầm: Đừng nói mẹ là bố mua cần câu mới nhé.
+trung | ME.dung.gi@.4 BO.lui.so@-.5 | Mẹ đứng ngay sau lưng, đọc từng chữ một.
+HT trung | HP.noi.th =Bục_phát_biểu@0,.4 "BUỒN_NGỦ_QUÁ"@.0,-.3/2.15*.7 | Thầy hiệu trưởng phát biểu, mà trên đầu cứ hiện: Buồn ngủ quá.
+PC trung | HX.quy.sm@-.35 %Mèo_mướp@.45,.1*1.3 "CỤC_CƯNG"@0,.1/1.9*.8 | Ông hàng xóm khó tính, thì thầm với con mèo: *Cục cưng của ông*.
+can | HX.dung.gi | Có người nhìn thấy. Ông quát: Chữ của người khác bay qua đấy!
+trung | BV.noi.ngap "ZZZ"@0,.1/2.1*.8 | Bác bảo vệ ngủ gật, chữ cũng ngủ gật theo.
+# bi
+LH can | BIH.dung.ng | Còn Bi thì có một tật.
+trung! | BIH.noi.gao^song "TỚ_MẮC_TÈ"@0,.1/2.0*1.0 | Bi nói thầm, mà *to như hét*. !!TỚ MẮC TÈ!
+rong | H1.omb.ct BIH.dung.xiu H2.omb.ct | Chữ của người ta nằm gọn trên đầu, chữ của Bi *kín cả bảng đen*.
+ST trung | BIH.noi.ng "XIN_LỖI_NHÉ"@0,.1/2.0*1.0 | Bi xin lỗi nhỏ xíu, mà ngoài cổng trường cũng đọc được.
+trung | BV.dung.ct@-.4 XO.vay.ct@.45 | Bác xe ôm đứng ngoài cổng đọc to lên: Ừ, không sao đâu cháu!
+LH trung | TIH.noi.gi@-.45 BIH.dung.ng@.45 | Tí dặn: Có bí mật gì, xin cậu *đừng biết*!
+trung | BIH.viet.buon | Cho nên trong lớp, có chuyện gì hay, Bi cũng là người biết cuối cùng.
+can | BIH.dung.buon | Có hôm cả lớp được nghỉ, mỗi mình Bi đi học.
+# rac
+LH rong | CG.vay.cm@0 =Bảng_đen@0,-.9 | Năm nay, lớp Bi có *cô giáo mới*.
+trung | CG.noi.ng^run | Cô hiền lắm. Mà cô hay run, giảng bài cứ nhìn xuống đất.
+trung | CG.noi.ng@-.4 "MÌNH_LÀM_ĐƯỢC"@0,.1/2.0*.65 | Trước khi vào lớp, trên đầu cô luôn có dòng chữ: *Mình làm được*.
+trung | H3.dung.cm TIH.dung.cm H6.dung.cm | Đứa nào cũng thấy, mà không đứa nào nỡ nói.
+HL trung | TIH.noi.ct@-.4 TEH.noi.ct@.45 | Rồi Tí phát hiện ra, thứ sáu là *sinh nhật cô*!
+rong | TIH.noi.ct H1.dung.ct H2.dung.ct TEH.dung.ct | Cả lớp bàn nhau: làm bất ngờ cho cô!
+trung | TEH.noi.nt@0 | Mà bàn thầm thì lộ. Bàn to thì cô nghe thấy.
+can | TIH.dung.cg^than | Chỉ còn một cách: *không nói gì hết*!
+trung | TIH.chi.so@-.45 BIH.lui.nn@.45 | Tí quay sang Bi: Riêng cậu, *ngậm kẹo* cho tớ, cấm mở miệng.
+# khung
+LH rong | CG.dung.cm@0,-.5 H1.dung.bt@-.9,.3 H2.dung.bt@0,.4 H3.dung.bt@.9,.3 | Thế là từ hôm đó, cô bước vào lớp, cả lớp *im phăng phắc*.
+trung | CG.noi.ng | Cô hỏi: Các em có hiểu bài không?
+rong | H1.dung.bt H2.dung.bt H3.dung.bt H5.dung.bt | Bốn mươi đứa mím môi, nhìn cô chằm chằm.
+trung | CG.noi.ng@0 | Cô kể chuyện cười. Không đứa nào dám cười.
+trung | BIH.run.da^run | Bi buồn cười quá, phải cắn cái mũ mà nhịn.
+HL trung | CG.di.buon@-.5^di.6 H4.lui.so@.9 H5.lui.so@1.3,-.3 | Ra hành lang, bọn nó thấy cô là *chạy mất*.
+trung | H4.cam.cg@-.3^cam=Hộp_quà H5.cam.cg@.4^cam=Bánh_sinh_nhật | Tại vì trong tay đang giấu quà mà.
+can | CG.dung.buon | Nhưng cô đâu có biết.
+LH~toi trung | CG.ngoi.buon =Bàn_giáo_viên@0,.5 | Chiều thứ năm, cô ngồi lại một mình.
+can | CG.dung.kh "MÌNH_LÀM_ĐƯỢC"@0,.1/1.95*.5^toi | Dòng chữ trên đầu cô nhấp nháy, rồi *tắt*.
+trung | CG.viet.kh@-.3 =Lá_thư@.45,.4*2 | Cô viết một tờ đơn: *xin nghỉ dạy*.
+HL trung | HP.dung.buon@-.45^cam=Lá_thư CG.cui.buon@.45 | Cô nói: Thưa thầy, chắc các em không thích em.
+ST~chieu trung | BV.noi.so@-.45 TIH.dung.so@.45 | Bác bảo vệ chạy tới báo: Mai là cô *đi rồi đấy*!
+rong | TIH.dung.xiu H1.dung.kh TEH.dung.xiu | Cả lớp chết đứng.
+trung | H1.khoc.kh@-.4 =Bánh_sinh_nhật@.4,.1*1.4 | Cái bánh cũng... xẹp luôn một bên.
+# lang
+ST~sang rong | CG.di.buon@-1.0^di.7 =Vali@.2,.3*.8 | Sáng thứ sáu, cô xách va li ra cổng.
+trung | TIH.dung.buon H3.dung.buon TEH.dung.buon | Đứa nào cũng muốn nói, mà cổ họng cứ *nghẹn lại*.
+# nghi
+can | BIH.dung.buon | Bi đứng cuối hàng. Miệng vẫn còn ngậm viên kẹo.
+can | BIH.dung.tinh^than | Khoan. Nói to không nổi, thì mình *nói thầm*!
+trung | BIH.dung.ct^sang | Mà nói thầm to nhất trường, thì có *ai* bằng Bi!
+# giai
+rong! | BIH.chay.ct@-.8^di.6 | Bi nhả viên kẹo, gói lại để dành, rồi chạy ra giữa sân trường.
+trung | BIH.noi.sm | Bi hít một hơi, rồi thì thầm, bằng cả trái tim:
+thap! *lapl | BIH.noi.gao^song "CÔ_ƠI"@0,-.2/2.4*1.5 | *Cô ơi...* !!CÔ ƠI!
+ST~sang xa *lapl | "CÔ_ĐỪNG_ĐI"@0,-.8/2.2*2.0 BIH.dung.gao@0,.3 | *Cô đừng đi!* Chữ to bằng cả cái trường!
+trung | CG.dung.nn =Vali@.5,.2*.8 | Cô đứng sững ngoài cổng, ngước lên.
+rong *lapl | TIH.noi.sm "EM_THÍCH_CÔ"@-.9,-.2/2.3*.6 H1.noi.sm "HỌC_CÔ_VUI"@.9,-.2/2.5*.6 | Rồi từng đứa, từng đứa, cũng thì thầm theo.
+trung | TEH.noi.ng "HÔM_ĐÓ_EM_NHỊN_CƯỜI"@0,.1/2.0*.5 | Tèo viết: Chuyện cười của cô hay lắm, em *nhịn muốn xỉu*.
+trung | H3.noi.sm@-.45 "CÔ_ĐỪNG_RUN"@0,.1/2.0*.65 H6.noi.sm@.45 | Có đứa viết: Cô đừng run nữa nhé, bọn em run cùng cô rồi.
+xa *lapl *hoa | "CHÚC_MỪNG_SINH_NHẬT"@0,-.8/2.4*1.3 H1.vay.ct@-1 H2.vay.ct@0 H3.vay.ct@1 | Cả bầu trời kín đặc chữ: *Chúc mừng sinh nhật cô!*
+can | CG.khoc.kh | Cô đọc tới đâu, khóc tới đó.
+trung | CG.om.kh@0 TIH.om.kh@-.6,.1 BIH.om.kh@.6,.1 | Cô buông va li, chạy vào, ôm được đứa nào hay đứa nấy.
+trung | HP.dung.kh@-.3 =Lá_thư@.45,.3*2 | Thầy hiệu trưởng lén *xé* tờ đơn, lau mắt bằng một nửa, xì mũi bằng nửa kia.
+trung *giay | H1.cam.ct^cam=Bánh_sinh_nhật CG.dung.sm | Cái bánh xẹp một bên, mà cô ăn sạch không chừa miếng nào.
+# ket
+LH rong | CG.noi.ct@0 =Bảng_đen@0,-.9 | Từ đó, cô không run nữa.
+can | CG.dung.th "MÌNH_LÀM_ĐƯỢC_RỒI"@0,.1/1.95*.5^sang | Trên đầu cô có dòng chữ mới: *Mình làm được rồi*.
+trung | BIH.dung.th@0 H1.votay.ct@-.95,-.2 H2.votay.ct@.95,-.2 | Còn Bi được phong làm *loa phường* của lớp.
+trung | TIH.noi.ct@-.45 BIH.dung.ct@.45 | Bí mật nào cả lớp cũng cho Bi biết đầu tiên. Đằng nào cũng lộ.
+rong | H1.dung.ct H4.dung.ct H5.dung.ct | Lớp vui như Tết, cho tới sáng thứ hai.
+trung | CG.di.cm@0 | Cô bước vào, cười rất hiền, thì thầm với thầy Nghiêm một câu.
+can | TIH.nhin.so | Cả lớp ngẩng lên đọc.
+rong! | CG.dung.cg "KIỂM_TRA_MỘT_TIẾT"@0,.1/2.1*.8 TN.dung.cg@.9,-.3 | *Kiểm tra một tiết. Ngay bây giờ.* !!KIỂM TRA!
+rong! | H1.nga.xiu TIH.nga.xiu BIH.nga.xiu H3.nga.xiu | Bịch, bịch, bịch! Ngất nguyên cả lớp.
+can! | BIH.noi.xiu "CÔ_ƠI_ĐỪNG_MÀ"@0,.1/1.95*.7 | Bi thì thầm lần cuối: *Cô ơi, đừng mà*... +.5s

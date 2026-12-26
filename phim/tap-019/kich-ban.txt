@@ -1,0 +1,87 @@
+tap: 19
+ten: Nhại giọng bị dính
+tieude: Nhại giọng ai là giọng đó dính vào cổ cả ngày, Tèo bị dính giọng thầy 🎤😂 Bi Đến Rồi tập 19
+mota: Ở trường này, nhại giọng ai thì giọng người đó dính vào bạn đúng một ngày. Ông nội sắp kể chuyện trước cả trường thì mất tiếng. Mà Bi, lại là đứa nhại giọng ông giống nhất...\nBạn nhại giọng ai giống nhất?
+tukhoa: nhại giọng bị dính, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, ông nội, kể chuyện, phim ngắn 3d, shorts hoạt hình
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #OngNoi #Shorts
+ghim: Bạn nhại giọng ai giống nhất? Coi chừng dính luôn cả ngày đấy nhé 😆🎤
+bia: NHẠI GIỌNG/LÀ DÍNH
+bia_canh: 5
+# mo
+LH rong+ | TEH.noi.cg@-.5 H1.omb.ct@.5 | Nhại giọng người khác vui lắm, đúng không?
+trung | TEH.noi.cg@0 | Ở trường của Bi cũng vui. Vui được đúng *năm giây*.
+can! | TEH.dung.xiu | Vì sau đó, cái giọng ấy... *dính luôn* vào cổ bạn một ngày! !!DÍNH!
+# vd
+trung | TN.noi.gi@-.45 TEH.noi.cg@.45 | Tèo nhại thầy Nghiêm: Các em *trật tự*!
+trung | TEH.dung.so@0 | Bụp. Giọng thầy dính chặt.
+BE trung | TEH.noi.gi@-.45 N8.dung.so@.45 | Về nhà, Tèo muốn xin mẹ thêm cơm, mà miệng thì nói: Chị kia, *đứng lên trả bài*!
+can | N8.dung.so | Mẹ nó đứng lên thật.
+XM trung | TEH.noi.gi@-.4 XO.cui.ng@.45 | Ra tiệm sửa xe, Tèo bắt cả bác xe ôm *khoanh tay xin lỗi*.
+PK trung | BO.noi.cg@-.4 MI.omb.ct@.45 | Bố thì nhại mẹ: Anh lại *vứt tất* lung tung hả?
+trung | BO.noi.gi@0 | Thế là cả ngày hôm đó, bố đi khắp nhà, *tự mắng mình*.
+trung | ME.ngoi.sm@0 =Bánh_bao@.6,.4*2 | Mẹ ngồi ăn bánh, khỏe re.
+PC trung | SH.noi.cg@-.4 %Vẹt@.5*1.4 | Anh giao hàng lỡ miệng nhại con vẹt.
+trung | SH.noi.so@-.45^cam=Hộp_quà N4.dung.nt@.45 | Giờ gặp khách nào, anh cũng nói: Đẹp trai! *Đẹp trai! Cho hạt dưa!*
+trung | HX.noi.gi@0 %Vịt@.7,.1*1.3 | Ông hàng xóm khó tính mắng con vịt: Cạp cái gì mà cạp!
+can | HX.dung.xiu | Từ đó tới tối, ai chào, ông cũng... *cạp*. !!CẠP!
+# bi
+SN can | BI.dung.ng | Còn Bi, cổ họng của Bi như *cục kẹo cao su*.
+trung | BI.noi.ng@-.4 XO.noi.ct@.45 | Bi chẳng cố ý nhại ai. Nghe ai nói lâu một chút, là *tự dính*.
+trung | BI.noi.nt@0 | Sáng Bi nói giọng bác xe ôm. Trưa nói giọng bà bán cá.
+trung | BI.dung.xiu@0 | Chiều, Bi nói giọng... *cái còi xe*. !!BÍP BÍP!
+PK trung | BI.noi.ngap@-.3 =Quạt_điện@.5,-.1^xoay3 | Ngủ cạnh cái quạt một đêm, sáng dậy Bi nói *rè rè rè*.
+BE trung | ME.dung.nt@-.45 BI.dung.ng@.45 | Có hôm mẹ nghe trong bếp có tiếng đàn ông lạ, mẹ cầm cả cái chảo chạy vào.
+LH trung | TIH.noi.gi@-.45 BIH.dung.buon@.45 | Tí bảo: Cậu không có *giọng của mình* à?
+can | BIH.dung.buon | Bi nghĩ mãi. Hình như... không có thật.
+# rac
+NB rong | ON.ngoi.ct@0 BI.ngoi.sm@-.6,.2 MI.ngoi.sm@.6,.2 | Bi thích nhất, là nghe *ông nội kể chuyện*.
+trung | ON.noi.ct@0 | Giọng ông trầm trầm, run run, nghe như gió thổi qua bụi tre.
+trung | ON.noi.ct@-.4 BI.dung.sm@.45 | Chuyện ông đi đò đêm, chuyện con trâu biết khóc. Bi nghe tới *thuộc lòng*.
+LH trung | TN.noi.ct@0 | Rồi trường mở hội *Kể chuyện ngày xưa*. Thầy mời ông tới kể.
+NB trung | ON.dung.sm@-.3 =Áo_cũ@.5,.1*1.4 | Ông mừng lắm. Ông là cái áo cũ ra, ủi đi ủi lại.
+trung | ON.noi.th@0^cam=Micro | Tối nào ông cũng tập, tập tới khuya, *quên cả uống nước*.
+trung | MI.ngoi.ngap@-.4^zz %Tương,_chó_của_Bi@.45*1.2 | Người nghe chỉ có Mít với con Tương. Con Tương *khóc hai lần*.
+NB~sang trung | ON.noi.nn@0 | Sáng hôm đó, ông mở miệng ra...
+can | ON.dung.so | *Không có tiếng gì cả*. !!...!
+trung | BS.noi.buon@-.45 ON.dung.buon@.45 | Bác sĩ lắc đầu: Cụ nói nhiều quá, phải nghỉ một tuần.
+# khung
+HT rong | H1.ngoi.ct@-1 H3.ngoi.ct@-.3,-.2 H5.ngoi.ct@.4 H6.ngoi.ct@1.1,-.2 | Mà trong hội trường, *ba trăm người* đã ngồi kín.
+trung | HP.noi.so@-.45 TN.dung.so@.45 | Thầy hiệu trưởng cuống lên: Cụ đâu rồi? Mười phút nữa thôi!
+trung | ON.dung.buon@0 =Màn_nhung@0,-.9 | Ông vẫn mặc áo đẹp, đứng nép sau tấm màn.
+can | ON.dung.buon | Ông mấp máy môi, thử lại lần nữa. Vẫn *không có gì*.
+can | ON.dung.kh | Ông viết ra giấy: *Thôi, để ông về*.
+trung | TEH.noi.nt@-.4 H2.dung.nt@.45 | Dưới kia, có đứa xì xào: Ông già rồi, chắc ông *quên chuyện*.
+trung | ON.dung.kh@-.3 BI.dung.kh@.45 | Ông nghe thấy. Tay ông run run, gỡ cái nút áo ra.
+trung | MI.khoc.kh@0 | Mít khóc: Ông tập *cả tháng* rồi mà.
+# lang
+trung | BI.dung.buon@-.3 ON.dung.buon@.5,-.3^quay | Bi nhìn theo cái lưng còng của ông.
+can | BI.dung.kh | Phải chi Bi cho ông mượn được *cái giọng*. Mà Bi thì làm gì có giọng.
+# nghi
+can | BI.dung.nn | Khoan. Không có giọng của mình...
+can | BI.dung.tinh^than | thì chỗ trống đó, chứa được *giọng của ông*!
+trung | BI.noi.cm@-.45 ON.dung.nn@.45 | Bi ghé tai ông: Ông ơi, cho cháu *dính* một ngày nhé!
+# giai
+HT rong | BI.di.so@0,0/.1^cam=Micro | Bi bước ra sân khấu. Đèn rọi vào, chói cả mắt.
+trung | H1.omb.ct TEH.omb.ct H2.omb.ct | Cả hội trường cười: Ơ, sao lại là *thằng Bi*?
+can | BI.dung.tinh | Bi nhắm mắt, nhớ tới cái hiên nhà, nhớ mùi trầu, nhớ bụi tre.
+trung | BI.noi.cm@0^cam=Micro^cocam.8 | Rồi Bi cất tiếng, trầm trầm, run run:
+can- | BI.noi.cm | *Ngày xửa ngày xưa, có một chuyến đò đêm...*
+rong | H1.dung.nn TEH.dung.nn H2.dung.nn | Cả hội trường *im bặt*.
+trung | ON.dung.nn@0 =Màn_nhung@0,-.9 | Sau tấm màn, ông giật mình. Đó là... *giọng của ông*!
+SB~dem rong | ON.dung.cm@0,0/.35 =Thuyền_gỗ@0,-.2 | Trong giọng kể, có con sông, có ánh trăng, có tiếng mái chèo khua nước.
+HT trung | BI.noi.cm@-.35^cam=Micro^cocam.8 %Trâu_và_nghé@.7,-.7*.9 | Kể tới đoạn con trâu khóc, thầy Nghiêm là người *xì mũi* đầu tiên.
+trung | TN.khoc.kh@-.45 HP.khoc.kh@.45 | Thầy hiệu trưởng xì mũi thứ hai. Xì nhầm vào *cà vạt* của thầy Nghiêm.
+trung | TEH.khoc.kh@0 | Thằng Tèo khóc to nhất.
+trung | TEH.noi.kh@0 | Nó nói: Em xin lỗi ông. Em chưa nghe chuyện nào *hay như thế*.
+can | BI.noi.cm | Chuyện này là của ông tôi. *Ông nội ơi, ông ra đây với cháu!*
+rong *lapl | ON.dung.kh@-.3 BI.om.ct@.3 =Màn_nhung@0,-1 | Ông bước ra. Cả hội trường *đứng dậy*, vỗ tay vang trời.
+trung | ON.om.kh@-.25 BI.om.kh@.3 | Ông ôm Bi. Ông không nói được, mà mắt ông *nói hết*.
+trung *giay | HP.cam.ct@-.45^cam=Cúp_thi_hùng_biện ON.dung.sm@.45 | Cái cúp hôm đó khắc *hai cái tên*.
+# ket
+NB~chieu rong | ON.ngoi.ct@0 H1.ngoi.sm@-.9,.3 TEH.ngoi.sm@-.3,.4 H5.ngoi.sm@.9,.3 | Từ đó, chiều nào bọn trẻ cũng kéo tới nhà ông.
+trung | TIH.noi.cm@-.45 BI.dung.nn@.45 | Tí nói: Cậu có giọng mà. Giọng của cậu, là *giọng biết lắng nghe*.
+can | BI.dung.ng^tim | Bi đỏ cả mặt.
+LH~sang rong | TN.noi.bt@0 =Bảng_đen@0,-.9 | Nhưng mà, dính là dính *đủ một ngày*. Sáng hôm sau, thầy điểm danh.
+trung | TN.noi.bt@-.4 | Bi!
+trung | BIH.dung.ng@0 | Bi đứng dậy, giọng trầm trầm, run run: *Ừ, tôi đây.*
+can! | TN.cui.so | Thầy bật dậy, khoanh tay: *Dạ, cháu chào cụ ạ!* !!CHÀO CỤ! +.5s

@@ -1,0 +1,93 @@
+tap: 5
+ten: Nói dối ra bong bóng
+tieude: Cứ nói dối là miệng phồng ra bong bóng, thầy giáo thổi quả to nhất 🫧 Bi Đến Rồi tập 5
+mota: Ở trường của Bi, ai nói dối thì miệng thổi ra một quả bong bóng. Nói dối càng to, bóng càng to. Và quả to nhất trường lại là của thầy Nghiêm...\nCâu nói dối nào bạn hay nói nhất? Coi chừng bong bóng nhé!
+tukhoa: nói dối ra bong bóng, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, thầy cô giáo, câu chuyện ý nghĩa, phim ngắn 3d, shorts hoạt hình
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #ThayCo #Shorts
+ghim: Tôi chưa bao giờ xem phim khuya... 🫧 Còn bạn, câu nói dối dễ thương nhất của bạn là gì?
+bia: NÓI DỐI/RA BONG BÓNG
+bia_canh: 44
+# mo
+LH rong+ | H1.noi.cg@0^bong H4.lui.nn@.85,-.2 | Trường của Bi không cần máy phát hiện nói dối.
+trung | H1.dung.nn^bong.5 | Vì cứ nói dối một câu, là miệng thổi ra một quả *bong bóng*!
+trung *bong | H1.dung.ng | Nói dối nhỏ, bóng nhỏ. Nói dối to, *bóng to*.
+# vd
+trung | TI.noi.ct@-.45^bong TN.dung.nt@.45 | Tí nói: Thưa thầy, em làm bài rồi, mà *chó ăn mất*!
+trung | TI.dung.ng@-.45^bong.5 %Tương,_chó_của_Bi@.45^lac | Quả bóng phồng lên, con Tương đứng bên lắc đầu quầy quậy.
+trung | %Tương,_chó_của_Bi@0*1.6^hoi | Nó ăn xương, chứ nó có ăn *toán* đâu.
+CH rong | BC.noi.ct@-.4^bong =Sạp_cá@.4,-.4 | Bà bán cá rao: Cá *mới vớt* sáng nay đây!
+trung | BC.dung.ng@-.35^bong.55 N4.dung.nt@.5 | Nguyên quả bóng to bằng cái chậu, khách đi hết.
+PK trung | BO.noi.cg@-.45^bong ME.dung.gi@.45 | Bố về muộn, bố bảo: Anh... kẹt xe.
+trung! | BO.dung.so@-.2^bong.6 ME.chi.gi@.6 | Bóng to quá, bố *kẹt luôn* ở cửa.
+trung | MI.omb.ct | Mít đứng sau lưng bố, cười muốn xỉu.
+PC trung | N9.noi.ct@-.3^bong N7.omb.ct@.55 | Còn bà cụ đầu ngõ thì nói: Bà mới *mười tám* tuổi.
+rong *bong | N9.dung.ct@0^bay1.6 N7.lui.nn@.9 | Bà bay lên tới lầu hai, mà vẫn cười tươi rói.
+trung | HX.noi.gi^bong@-.45 EB.dung.ct@.45 | Ông hàng xóm khó tính thì nói: Tôi *đâu có thích* con nít! Bong bóng cũng bay.
+# bi
+LH can | BIH.dung.bt | Riêng Bi thì chưa bao giờ có quả nào.
+trung | BIH.dung.ng | Tại Bi *không biết nói dối*. Nghĩ gì, là nói nấy.
+trung | CG.dung.ct@-.45 BIH.dung.bt@.45 | Cô giáo hỏi: Bi thấy cô mặc áo mới đẹp không?
+can | BIH.noi.bt | Dạ... giống cái *rèm cửa* nhà em.
+can | CG.dung.da | Cả lớp nín thở.
+BE trung | ME.cam.ct@-.45^cam=Tô_bún BI.an.bt@.45 | Mẹ hỏi canh hôm nay ngon không con?
+can | BI.noi.bt | Dạ, *mặn* như nước biển.
+trung | BI.quet.buon =Chồng_bát@.5,-.2*1.3 | Tối đó Bi rửa bát một mình.
+LH trung | TI.noi.nt@-.45 BIH.dung.buon@.45 | Tí khuyên: Cậu phải biết *nói khéo* chút chứ!
+can | BIH.dung.buon | Bi thử rồi. Mà cái miệng Bi, nó không chịu.
+can | BIH.noi.ng^m2=da | Tóc cậu hôm nay đẹp... đẹp như *ổ quạ*. Đó, thấy chưa?
+# rac
+LH rong | TN.viet.buon@0 =Bàn_giáo_viên@.0,-.7 | Dạo đó, thầy Nghiêm hay ho lắm.
+trung | TN.dung.xiu@-.4 =Chồng_sách@.5,.1*1.4 | Ban ngày thầy dạy, ban đêm thầy *chấm bài* tới gà gáy.
+trung | CG.noi.buon@-.45 TN.noi.cm@.45^bong | Cô giáo hỏi: Anh có mệt không? Thầy cười: Tôi *không mệt*.
+trung | TN.dung.cm^bong.45 | Một quả bong bóng bay ra.
+rong *bong | H1.nhay.ct^nhay H3.nhay.ct^nhay H2.nhay.ct^nhay | Mấy đứa nhỏ mừng quá, *nhảy lên chụp*.
+HL trung | HP.noi.nt@-.45 TN.noi.cm@.45^bong.6 | Hôm sau thầy hiệu trưởng hỏi. Thầy lại cười: Tôi khỏe!
+trung | TN.noi.cm@.45^bong.65 BV.dung.nt@-.45 | Bác bảo vệ hỏi. Thầy nói: Tôi mới *ngủ mười tiếng*!
+rong *bong | H4.nhay.ct^nhay H5.nhay.ct^nhay H6.nhay.ct^nhay | Quả bóng còn to hơn. Cả trường chơi vui ơi là vui.
+can | BIH.dung.nt | Chỉ có Bi đứng nhìn, thấy *lạ lạ*.
+trung | BIH.noi.buon@-.45 H1.nhay.ct@.45^nhay | Ủa, bóng to vậy, là thầy *mệt lắm* mà?
+rong *bong | H1.chay.ct@-.8^di.8 BIH.dung.buon@.1,.4 | Nhưng tiếng cười ồn quá, chẳng ai nghe.
+trung | TI.nhay.ct@-.45^nhay BIH.dung.buon@.45 | Tí còn bảo: Thầy cứ *nói dối* hoài cho bọn mình chơi nhé!
+# khung
+HT rong | HP.noi.ct@-1.0 TN.dung.xiu@.2 N2.dung.ct@1.0,.3 N3.dung.ct@.7,.5 | Tới hôm *họp phụ huynh*, hội trường chật kín người.
+trung | N2.noi.nt@-.45 TN.dung.xiu@.45 | Có người hỏi: Trông thầy xanh quá, thầy có sao không?
+can | TN.run.xiu^run | Thầy vịn bàn. Thầy hít một hơi.
+trung! | TN.noi.cm^bong.9 | Thầy nói: Tôi... *hoàn toàn khỏe mạnh*!
+rong! | TN.lui.nn@0^bong1.3 HP.lui.so@-1.1 N2.lui.so@1.1 | Ụp! !!ỤP!
+thap | TN.dung.gao@0^lo.75 =Bong_bóng_khổng_lồ@0,.05/.3*1.5 | Quả bóng khổng lồ *nuốt luôn thầy* vào trong,
+can | TN.dung.nn^lo.4 | Thầy gõ gõ vào thành bóng, nghe bong bong.
+rong | TN.dung.gao@0^bay2.2 N2.lui.gao@-.9 HP.lui.gao@.9 | rồi từ từ bay lên trần.
+trung | BO.day.da@-.4^cam=Cây_sào HP.lui.so@.5 | Bố Bi lấy sào định chọc. Mọi người la: Đừng! *Thầy rơi* bây giờ!
+rong | CG.khoc.kh H2.khoc.kh H1.khoc.kh | Bóng bay ra khỏi cửa sổ, lên cao, cao mãi. Cả trường khóc.
+trung | BO.noi.gao N3.noi.gao | Người đòi gọi cứu hỏa, người đòi *mua lưới* bắt thầy.
+# lang
+can | BIH.dung.buon | Bi nhìn lên. Thầy ở trong đó, bé tí xíu.
+can | TN.dung.buon^lo1.0 | Vậy mà thầy còn *vẫy tay cười*, sợ học trò lo.
+# nghi
+trung | BIH.dung.tinh^than | Khoan! Nói dối thì bóng *phồng*.
+trung | BIH.dung.ct^sang | Vậy nói thật, thì bóng phải *xẹp* chứ!
+ST rong | BIH.chay.gao@-1^di.4 H1.dung.nn@1,-.2 | Mà nói thật, thì cả trường này ai qua được Bi!
+# giai
+trung | BIH.noi.gao^song | Thầy ơi! Thầy mệt lắm rồi! *Mắt thầy như gấu trúc* rồi!
+rong | TN.dung.nn@0^lo2.4 =Bong_bóng_khổng_lồ@0,.05/2.0*1.3 | Xì... Quả bóng tụt xuống một khúc. !!XÌ...
+trung | BIH.noi.gao^song | Thầy ơi, cà vạt của thầy, thầy *đeo ngược* ba bữa nay rồi!
+trung | BIH.noi.gao^song | Hôm qua thầy giảng *lộn bài*, mà bọn em không dám nói!
+trung | H1.noi.gao@-.45 H4.noi.gao@.45 | Tí la theo: Em *chưa làm bài*! Chó nhà em không có ăn!
+trung | CG.noi.ng^song | Cô giáo cũng la: Cái áo mới của tôi, đúng là *may từ rèm cửa*!
+rong | H2.noi.gao^song H3.noi.gao^song H5.noi.gao^song | Cả trường la lên, đứa nào cũng *nói thật*.
+rong | TN.dung.nn@0^lo1.2 =Bong_bóng_khổng_lồ@0,.05/.8*1.15 BIH.dung.ct@-1.1,.3 | Bóng xẹp dần, xẹp dần, hạ xuống gần mặt đất.
+can | BIH.noi.buon | Bi nói nhỏ: Thầy ơi, tới lượt *thầy nói thật* đi thầy.
+can | TN.dung.buon | Thầy im lặng, lâu ơi là lâu.
+can- | TN.noi.kh | Ừ... Thầy *mệt*. Thầy mệt lắm, các em ạ.
+rong! *giay *lapl | TN.dung.kh@0^roi1.6 H1.om.ct@-.9 H4.om.ct@.9 | *Bụp!* !!BỤP!
+trung | TN.dung.kh H3.om.kh H1.om.kh | Cả trường ùa tới đỡ. Chưa bao giờ thầy được *ôm nhiều* như thế.
+can | TN.noi.cm | Thầy nói: Thì ra nói thật, nó *nhẹ* cả người.
+# ket
+LH rong | HP.noi.ct@-.45 TN.dung.nn@.45^cam=Vali | Thầy hiệu trưởng ký giấy, bắt thầy *nghỉ hẳn một tuần*.
+NX trung | TN.ngu.nguu@.1,-.1^zz =Võng@.1,-.35*1.2 | Thầy ngủ một mạch ba ngày.
+trung | CG.noi.ct^bong@0 | Cô giáo dạy thay, cô nói: Lớp mình *ngoan lắm* anh ơi!
+rong | BIH.vay.ct H1.vay.ct H4.vay.ct TN.dung.ct | Tới ngày thứ tư, cả lớp kéo qua thăm.
+trung | TN.noi.ct | Thầy cười hỏi: Sao, vắng thầy, các em có *nhớ thầy* không?
+rong | H1.noi.cg@-.95 H4.noi.cg@-.3,.3 BIH.dung.bt@.35 H5.noi.cg@.95 | Cả lớp nhìn nhau, đồng thanh: Dạ... *hông!*
+rong! *bong | H1.dung.nn@-.95^bay1.6^bong.5 H4.dung.nn@-.3,.3^bay1.2^bong.5 BIH.dung.ct@.35 H5.dung.nn@.95^bay1.9^bong.5 | Rồi nguyên cả lớp... *bay lên trời*! !!Ụp! Ụp!
+can | TN.omb.kh | Chỉ còn thầy ngồi đó, cười chảy cả nước mắt. +.5s
