@@ -1,0 +1,200 @@
+1|Lời khen nặng ký|Mỗi lời khen làm người nghe nặng thêm một ký|PC,SN,QT|ME,BO,HX||xe cẩu;vương miện;cái cân|NANG,BAY,BAO|1
+2|Hắt hơi ra màu|Ai hắt hơi thì đồ vật gần nhất đổi màu|LH,ST,PC|CG,HP||cổng trường chưa sơn;thùng sơn;khăn tay|MAU,BUI|1
+3|Tiếng ngáy làm gió|Tiếng ngáy biến thành gió thật|DL,SB,PN|HX,ND||cối xay gió;thuyền gỗ;võng|GIO,NUOC|1
+4|Câu chào đổi thời tiết|Cách chào buổi sáng quyết định thời tiết cả ngày|PC,SN,QT|HX,ME,BR||tấm bảng viết tay;ô che mưa|MUA,NANG2,DA|1
+5|Nói dối ra bong bóng|Nói dối là miệng thổi ra một bong bóng xà phòng|LH,HT,HL|TN,HP,BO,ME||bong bóng khổng lồ;giấy mời họp|BB,BAY|1
+6|Tiếng cười mua kẹo|Tiệm kẹo chỉ nhận tiếng cười thay tiền|TH,PC,CV|CK,EB,NH,MI||hũ kẹo;máy đo tiếng cười|SONG,XU|0
+7|Tên gọi theo tuần|Tên bạn tự đổi theo việc làm nhiều nhất trong tuần|PC,SN,XM|BO,HX,TI||bảng tên phát sáng;hộp đồ nghề;võng|CHU,SANG|1
+8|Hát lạc là lạc đường|Hát sai nhạc thì bị dịch sang phố khác|PC,DL,QB,RU|CS,EB,BV||micro;loa karaoke;bản đồ;đèn pin|DC,SONG|1
+9|Tiếng vọng mượn|Tiếng vọng chỉ trả lời người khác|NU,DR,PN|CO,HX||loa giấy;lá thư|SONG,GIO|0
+10|Thì thầm thành chữ|Lời thì thầm hiện thành chữ nổi trên đầu|LH,ST,HL|CG,TI,TE||bánh sinh nhật|CHU,SANG|1
+11|Lời xin lỗi có hạn|Mỗi người chỉ có một số lần nói xin lỗi trong đời|PK,XM,ST|ME,TI,XO||bình hoa;bộ đếm trên cổ tay|VO,SANG|0
+12|Tiếng gà đánh thức đồ vật|Gà gáy là đồ vật thức dậy tự đi làm|PN,BE,SN|ME,BO,MI|GA|bàn chải đánh răng;chổi;ấm trà|DV,SONG|0
+13|Gọi to thì lớn|Ai được gọi tên to nhất thì cao thêm|LH,ST,SC|TN,TI,TE||thước đo chiều cao;quả bóng đá|LON,SONG|1
+14|Lời hứa thành dây|Mỗi lời hứa buộc một sợi dây vào cổ tay hai người|PK,NT,QT|MI,HX,ME||cuộn dây phát sáng;vé xem pháo hoa|DAY,PHAO|1
+15|Âm lượng là chiều cao|Nói càng to nhà càng cao thêm một tầng|PC,SN,MN|BC,HX,BL||mái chèo;nhà mọc tầng|LON,NUOC,MUA|1
+16|Tiếng bước chân kể chuyện|Tiếng bước chân nói ra điều bạn đang nghĩ|PC,RU,PK|OC,BV,ME||gậy dò đường;đôi dép tổ ong|CHU,SONG|0
+17|Nói ngược ngày Chủ nhật|Chủ nhật ai cũng phải nói ngược điều mình nghĩ|NB,CH,BE|BA,ON,BR||mâm cơm;tờ lịch|MAU|1
+18|Vỗ tay sinh điện|Tiếng vỗ tay thắp được đèn đường|ST,PC,SK|TR,HP,CG||trống trường;đèn đường;bục phát biểu|DIEN,SONG|1
+19|Nhại giọng bị dính|Nhại giọng ai thì giọng đó dính vào bạn một ngày|LH,HT,PK|TE,ON,TI||micro;cúp thi hùng biện|SONG,DC|1
+20|Lời nặng hóa hoa|Lời nặng nề rơi xuống thành bông hoa héo|SN,NX,DL|HX,BR,ME||chổi;xe rùa;hoa héo|HOA,LA|0
+21|Tên bị mượn|Có thể cho người khác mượn tên một ngày|PC,SC,SN|TR,TI,TE|TG|bảng tên phát sáng;vòng cổ chó|CHU,SANG|1
+22|Hát ru gọi mưa|Bài hát ru nào cũng làm mưa nhỏ rơi|DR,PN,DL|EB,ME,NO|TRAU|nôi em bé;sách cổ tích|MUA,SONG|1
+23|Từ khó bị phạt|Nói từ mình không hiểu nghĩa thì bị nấc cụt|LH,VP,TV|GD,CG,BO,ME||cuốn từ điển;cốc nước|CHU,SONG|1
+24|Im lặng có giá|Một phút im lặng đổi được một đồng|PC,CH,SK|NH,BC,TR||hũ tiền xu;đồng hồ bấm giờ|XU,SONG|1
+25|Chuông cửa đoán người|Chuông cửa kêu đúng cảm xúc của người bấm|PK,NX,PC|OC,SH,ME||chuông cửa;mâm cơm|CHU,SONG|0
+26|Tóc mọc theo điểm|Điểm thi càng cao tóc mọc càng dài|LH,ST,SC|TN,TI,DT||dây kéo co;bài kiểm tra;tóc siêu dài|MOC,LON|1
+27|Ghen là xanh|Ai ghen tị thì da hóa xanh lá|PK,HT,DL|MI,BO,CS||xe đạp trẻ em;que kem;cúp|MAU|1
+28|Cao theo lòng tốt|Mỗi việc tốt làm bạn cao thêm một phân|PC,LH,CH|BL,TI,BR||thước đo chiều cao;túi rau|LON,SANG|1
+29|Ngón tay bút chì|Mỗi người có một ngón tay vẽ gì thành thật nấy|LH,PC,NU|HS,CG,EB||thang máy;cầu bằng khối vuông|BIEN,SANG|1
+30|Mũi đánh hơi nỗi buồn|Ai buồn thì tỏa mùi khét như cơm cháy|LH,ST,BE|TN,CO,TI||bài kiểm tra;nồi cơm|KHOI|1
+31|Cơ bắp từ việc nhà|Chỉ rửa bát và quét nhà mới làm cơ bắp lớn|BE,QB,SC|ME,DT,LS||chồng bát;chổi;dây kéo co|LON,NUOC|1
+32|Ngủ gật là bay|Ngủ gật thì người lơ lửng lên trời|LH,ST,DL,PK|TN,MI,ME,BV||dây buộc;cây sào;con diều|BAY,GIO,ZZZ,LA|1
+33|Cười ra đèn|Ai cười thì răng phát sáng như đèn pin|DL,PC,RU|TI,NH,BV||xe máy|SANG,DIEN|1
+34|Đổi giọng với thú|Mỗi sáng ngẫu nhiên đổi giọng với một con vật|LH,PN,ST|TN,CG|VIT,CA,MEO|bể cá|SONG,DC|1
+35|Mắt nhìn xuyên vỏ|Ai cũng nhìn xuyên được đúng một thứ|CH,NB,SN|BA,BR,ON||bánh chưng;dưa hấu|XUYEN|1
+36|Chạy nhanh khi ngại|Càng ngại ngùng chân chạy càng nhanh|SC,CH,TX|BL,CG,BC||túi thuốc;bục nhận huy chương|TOC,BUI|1
+37|Tay nóng khi nói thật|Nói thật thì lòng bàn tay ấm lên|PK,LH,PN|BO,MI,TN||bài kiểm tra;đèn dầu;chăn bông|SANG,DIEN|0
+38|Bóng làm thay|Cái bóng làm được nửa việc thay bạn|PK,SN,DR|BD,ME,NO||xô nước;chổi|BONG,SANG|0
+39|Lông mày báo mưa|Lông mày dựng lên trước khi trời mưa|PC,SN,QT|TR,ME,TE|TG|dao cạo;trạm khí tượng|MUA,SET|1
+40|Nặng theo bí mật|Mỗi bí mật nặng thêm nửa ký|PK,PC,TH|ME,BO,TR||gậy tre;bánh sinh nhật;cầu thang|NANG,CHU|0
+41|Mặt đổi theo món ăn|Ăn món gì thì mặt hơi giống món đó|QB,BE,CH|ME,ON,BR||bánh bao;đĩa rau|BIEN,MAU|1
+42|Chân thành bánh xe|Đi xe máy quá mười năm thì chân hóa bánh xe|NT,PC,DL|XO,SH,BL||xe máy;bánh xe chân;túi thư|BIEN,TOC|1
+43|Nước mắt nảy|Nước mắt rơi xuống nảy như bóng cao su|SC,PK,HT|TI,DT,CG||máy chiếu phim;khung thành|NAY,NUOC|1
+44|Ngón cái chỉ đường|Ngón cái luôn chỉ về nơi bạn thuộc về|DL,NX,PK|BA,ME,XO||vali;ảnh gia đình|SANG|0
+45|Cận là thấy tương lai|Người cận thị thấy rõ ngày mai|LH,PC,CH|TB,TI,TN||kính cận;ô che mưa;vé số|MO,MUA|1
+46|Ăn cay thở lửa|Ăn ớt thì thở ra lửa nhỏ|QB,NB,BE|BA,ME,TI||chùm ớt;bếp củi;tô bún|LUA,KHOI|0
+47|Tuổi đổi theo tâm trạng|Vui thì trẻ, lo thì già|LH,HT,PK|ON,CG,TI||trang phục múa;kính lão|BIEN,TUA|1
+48|Tay dài khi với|Tay chỉ dài ra khi với thứ thật sự cần|PC,CV,SK|EB,TE,HX||ban công;vé xem xiếc;đĩa bánh|LON|1
+49|Mồ hôi thơm|Mồ hôi mỗi người có mùi một loại bánh|SC,CH,QB|TI,BC,DT||mẹt bún đậu;ổ bánh mì|KHOI,NUOC|1
+50|Mọc rễ khi lười|Ngồi lì quá ba tiếng thì chân mọc rễ|PK,QN,SN|ME,TE||tivi;máy tính;cây cà chua|MOC,HOA|0
+51|Mơ trả góp|Giấc mơ đẹp phải trả bằng giấc mơ dở hôm sau|PN,GM,NH|ME,NVN||sổ nợ giấc mơ;gối|MO,XU|0
+52|Giờ ăn mỗi nhà một kiểu|Mỗi nhà có múi giờ riêng|BE,NX,PC|ME,BO,MI,HX||đồng hồ treo tường;nồi cơm;mâm cơm|TUA,DIEN|0
+53|Ký ức trong lọ|Ký ức đẹp được đóng lọ bán ngoài chợ|CH,PK,GM|BO,BR||lọ ký ức;xe đạp trẻ em|SANG,MO|1
+54|Ngủ ngược|Ngủ dậy là trẻ đi một ngày|PN,PK,NB|ON,BA,ME||áo len mẹ may;tờ lịch|TUA,NHO|0
+55|Hôm qua ghé thăm|Mỗi tối hôm qua của bạn gõ cửa vào chơi|PK,PN,ST|TI,BI2||ghế gỗ|SANG,MO|0
+56|Phút thừa|Làm xong sớm được tặng phút thừa bỏ túi|LH,ST,NB|BA,TI,TN||túi phút;đồng hồ bấm giờ|SANG,DUNG|1
+57|Lịch xé lung tung|Ai xé tờ lịch nào thì cả làng sống ngày đó|PK,QT,LH,PC|TR,TN,TE||cuốn lịch;cành đào|TUA,MAU,PHAO|1
+58|Cát của sự chán|Khi bạn chán, cát chảy ra từ túi áo|HT,SC,PC|TR,TI||lâu đài cát;xẻng;cúp|CAT|1
+59|Ngủ chung giấc|Bạn thân thì ngủ cùng một giấc mơ|PN,GM,BI|CO,TI,TE||phao bơi;gối|MO,BAY|0
+60|Thuê lại tuổi thơ|Người lớn được thuê lại một giờ làm trẻ con|PC,CV,PK|BO,GD||bàn ô ăn quan;quầy cho thuê;con diều|NHO,TUA|1
+61|Ngày dài theo nụ cười|Ngày dài thêm một phút mỗi khi có người cười|PC,SK,SN|TI,NH,HX||xe tải chuyển nhà;đồng hồ tháp|TUA,SONG|1
+62|Báo thức thật thà|Đồng hồ báo thức nói lý do nên dậy|PN,PK|MI,ME,HX||đồng hồ báo thức biết nói;hộp quà|DV,CHU|0
+63|Ký ức theo mùi|Ngửi mùi nào là quên chuyện gắn với mùi đó|NB,BE,PC|BA,ME||lọ nước hoa;nồi canh|KHOI,MO|0
+64|Thú cưng giữ giờ|Thú cưng quyết định giờ giấc của chủ|PN,BE,PC|HX,BO|TG,MEO|bình chữa cháy;đồng hồ treo tường|LUA,KHOI|0
+65|Nút tạm dừng|Mỗi người có một nút tạm dừng dùng một lần|PK,NT,TH|BO,ME,TE||nút tạm dừng;vali|DUNG|1
+66|Giấc ngủ gửi ngân hàng|Có thể gửi giấc ngủ vào ngân hàng|NH,TX,PN|ME,NVN,BS||sổ tiết kiệm;gối|ZZZ,SANG|1
+67|Thư tương lai gửi nhầm|Thư từ tương lai đôi khi gửi nhầm nhà|SN,ST,NX|OC,SH,HP||lá thư;hòm thư;bình tưới cây|MOC,TUA|0
+68|Năm mất tích|Cứ mười năm cả làng quên đúng một năm|DA,PN,QT|TR,ON,BL||nhật ký;tờ lịch|MO,TUA|1
+69|Đồng hồ đứng khi ôm|Khi hai người ôm nhau thời gian quanh họ đứng lại|NT,CV,PC|HX,SH|TG|đồng hồ tháp|DUNG|1
+70|Giấc mơ có biển báo|Trong mơ cũng có luật giao thông|GM,PN|ON,CA2||biển báo giao thông;còi|MO,BAY|0
+71|Thối tiền bằng phút|Tiền thừa được thối lại bằng phút|CH,SB,TH|ON,BR,CK||cần câu;túi phút|DUNG,SANG|1
+72|Ngủ mới lớn|Trẻ con chỉ lớn khi ngủ đủ|PN,ST,LH|MI,CG,TE||truyện tranh;máy ảnh|NHO,LON|1
+73|Kỷ niệm có hạn dùng|Kỷ niệm không kể lại sẽ mờ đi|PN,PK,DA|BO,BL||ảnh gia đình;đèn dầu|MO,SANG|0
+74|Giờ cao điểm của đồ chơi|Giờ cao điểm là lúc đồ chơi cũ đi dạo|NT,PN,CV|MI,TI||gấu bông;ô tô đồ chơi;lính gỗ|DV|0
+75|Sinh nhật gửi tiết kiệm|Có thể gửi tiết kiệm ngày sinh nhật|NH,PK,TX|MI,OC,NVN||bánh sinh nhật;sổ tiết kiệm|PHAO,SANG|1
+76|Tiền bằng lá|Tiền là lá cây, mùa thu ai cũng giàu|PC,SN,CH|HX,BR,TR||cây tiền lá;cưa;bánh chưng;ví|LA,XU,TUYET|1
+77|Đồ vật hờn dỗi|Đồ vật bị bỏ quên sẽ dỗi và trốn đi|PN,BE,SN|ME,BO||chùm chìa khóa;đôi dép tổ ong;tủ lạnh|DV|0
+78|Mua bằng lời cảm ơn|Quán xá chỉ nhận lời cảm ơn thật lòng|QB,PC,CH|CBU,HX||thiệp cảm ơn;tô phở|CHU,SANG|1
+79|Cặp sách tự đi học|Cặp sách tự đi học nếu chủ lười|LH,PN,DL|TN,TE||cặp sách biết đi;bài kiểm tra|DV|1
+80|Ô đòi trả công|Ô che mưa đòi trả công bằng một câu chuyện|PC,NB,DL|BA,HX||ô che mưa|MUA,DV|0
+81|Giá theo nụ cười|Giá hàng giảm theo độ tươi của nụ cười|CH,PC|BR,BC,HX||bảng giá;túi rau|SANG,XU|1
+82|Chợ đổi tài|Phiên chợ đêm cho đổi tài năng trong một ngày|CH,SK,BE|CS,NVN2,TE||quầy đổi tài;đèn lồng|SANG,DC|1
+83|Ví ăn hóa đơn|Ví tiền đói meo nếu chủ tiêu hoang|TH,PK,VP|GD,ME,MI||ví;hộp quà|DV,LON|0
+84|Đồ cũ biết nói|Đồ cũ bán kèm một câu nói của chủ trước|CH,TX,PK|OC,BL||cây đàn;áo cũ|SONG,CHU|1
+85|Tiền xu nhớ đường|Đồng xu luôn tự lăn về chủ đầu tiên|TH,PC,NX|BL,CK||hũ tiền xu|XU,DV|0
+86|Hộp quà đo tình thương|Hộp quà to theo người tặng thương bao nhiêu|PK,VP,SN|ME,GD||hộp quà|LON|0
+87|Ghế chọn người|Chỗ ngồi tự chọn người ngồi|VP,LH,CV|GD,TN,OC||ghế xích đu;ghế giám đốc|DV|1
+88|Tủ lạnh làm ngân hàng|Đồ ăn thừa là tiền gửi có lãi|BE,NH,PC|ME,BO,NVN||tủ lạnh;nồi cơm|XU,KHOI|1
+89|Bút chì cạn chữ|Mỗi cây bút chỉ viết được một số chữ|LH,PK,TH|ME,HS,CG||bút chì;khung ảnh;xe tải chuyển nhà|CHU|0
+90|Đổi đồ chơi lấy giờ chơi|Trẻ con đổi đồ chơi lấy giờ chơi với bố mẹ|PK,PC,SN|BO,TI||gấu bông;ô tô đồ chơi|SANG|1
+91|Gương đòi tiền|Soi gương quá ba lần phải trả phí|PN,PC,LH|TE,TI,CG||gương;hóa đơn|XU,PHANCHIEU|0
+92|Vé xe buýt là bài hát|Xe buýt thu vé bằng một câu hát|XB,PC,NT|TA,CS,BL||xe buýt;micro|SONG|1
+93|Món đồ không mua được|Mỗi năm có một thứ không ai mua được|CH,BI,PC|ND,BR,TR||bao muối;chảo muối;bảng thông báo|NUOC,LUA|1
+94|Bảo hiểm xui xẻo|Có thể mua bảo hiểm xui xẻo|PC,VP,DL|GD,HX,TI||hợp đồng;vỏ chuối|VO,TOC|1
+95|Giày đổi chủ|Giày tự chọn chủ mới mỗi tháng|PC,DL,ST|GD,TI||giày biết đi;đôi dép tổ ong|DV|1
+96|Lì xì biết lớn|Tiền lì xì lớn lên nếu không tiêu|NB,PK,TH|ON,BA,MI||bao lì xì;cành đào;mâm cỗ Tết|LON,SANG|0
+97|Đồ vật kể tội|Đồ vật bị làm hỏng sẽ khai ra thủ phạm|NB,BE|BA,MI|MEO|chiếc đĩa cổ;bình hoa|VO,DV|0
+98|Bước chân đổi bữa ăn|Đi đủ mười nghìn bước được một bữa ăn|PC,LH,BE|TI,TN,CO||bộ đếm trên cổ tay;nạng;nồi cơm|CHU|1
+99|Hàng tặng kèm|Mua món gì cũng được tặng kèm một rắc rối|TH,SC,PK|HX,CK,TI|TG|tivi;quả bóng đá;hộp quà|DV|1
+100|Túi áo không đáy|Mỗi người có một túi áo không đáy chứa đồ bị quên|LH,PK,PC|ME,OC,TN||túi áo không đáy;xe đạp cũ;lá thư|DC,SANG|0
+101|Mưa kẹo|Khi cả làng vui thì trời mưa kẹo|PC,PK,QT|ME,BO,NS||kẹo rơi;ô che mưa|KEO,MAU|1
+102|Đường tự đổi hướng|Con đường dẫn tới nơi bạn đang nghĩ đến|DL,LH,QB|HX,TN,ME||biển chỉ đường|DC,DAT|0
+103|Núi hắt xì|Ngọn núi bị dị ứng hoa cải|NU,DR,QT|NO,TR||khăn quàng khổng lồ;mũ bảo hiểm;hoa cải|GIO,HOA,NUOC|1
+104|Biển mặn theo nước mắt|Biển chỉ mặn khi có người khóc|BI,SB|ND,BL|CA|thuyền gỗ;lưới cá|NUOC|1
+105|Cầu vồng có lối đi|Đi bộ lên cầu vồng được trong năm phút|PC,MA,QT|BV,MI|MEO|đồng hồ bấm giờ|CAUV,BAY,SANG|1
+106|Cây nghe lén|Cây xanh kể lại mọi chuyện nghe được|SN,CV,NX|HX,BR||cây biết nói|DV,LA|1
+107|Mặt trăng đi muộn|Mặt trăng hay đến muộn như học sinh lười|DL,QT,SN|TR,MI|TRANG|đèn lồng khổng lồ;bánh trung thu|TRANGSAO,SANG|1
+108|Gió đưa thư|Gió chuyển thư nhưng hay nhầm địa chỉ|PC,SN,VP|BO,SH,HX||lá thư;hòm thư|GIO|1
+109|Đất nhún|Mặt đất nhún như đệm khi trời nắng|PC,SN,MN|BL,HX,ME||xô nước;gậy tre|NAY,LUA|1
+110|Sông chảy ngược ngày Rằm|Rằm nào sông cũng chảy ngược về nguồn|SB,NB,DL|BA,ND|CA|thuyền giấy;gói kẹo|NUOC,TRANGSAO|0
+111|Cột điện biết đi|Cột điện đêm nào cũng đi dạo|PC,SB,DL|BV,HX||cột điện biết đi;cuộn dây điện|DV,DIEN|0
+112|Mây có chủ|Mỗi đám mây thuộc về một người|ST,PC,DR|HX,TI,CG||mây cá nhân|MAY,MUA|1
+113|Thị trấn trên lưng rùa|Cả phố sống trên lưng một con rùa khổng lồ|LR,PC,BI|TR,BR|RUA|luống rau;tù và|DAT,NUOC|1
+114|Tuyết ấm|Tuyết rơi ấm như chăn bông|PC,LT,NU|CO,SH||bao tuyết;xe trượt;chăn bông|TUYET|1
+115|Hồ phản chiếu ngược|Mặt hồ phản chiếu điều ngược lại với bạn|HO,LH,DL|HX,BI2,TE||thuyền gỗ|PHANCHIEU,NUOC|0
+116|Nắng đóng hộp|Nắng ban ngày được đóng hộp để dùng ban đêm|PK,PC,TH|HX,ME,PH||hộp nắng|SANG,DIEN|1
+117|Chim đưa tin vặt|Chim sẻ đưa tin nhanh hơn mạng xã hội|PC,CH,SN|BC,TR|SE|tờ báo;dây điện phố|CHU|1
+118|Bão biết xin phép|Bão phải gõ cửa xin phép trước khi vào làng|DL,PK,PC|BAOO,TR,ME||cổng làng;ấm trà|SET,GIO,MUA|1
+119|Tiếng ve làm đồng hồ|Phải có tiếng ve năm học mới kết thúc|ST,LH,RU|TN,TE|VE|vợt bắt ve;lọ thủy tinh|SONG,LA|1
+120|Nước giếng nói thật|Uống nước giếng làng phải nói thật một giờ|DA,SN,SK|TR,HX,BL|QUA|gầu nước;nhẫn vàng|NUOC,CHU|1
+121|Đêm ngắn lại|Đêm ngắn dần nếu ai cũng ngủ sớm|PN,PC|MI,ME,HX||đồng hồ treo tường|TRANGSAO,ZZZ,TUA|0
+122|Đá biết mỏi|Tảng đá cũng cần được nghỉ|NU,DA|BL,ON|DAB|ghế gỗ;bậc thang đá|DV,MOC|0
+123|Hoa nở khi được chào|Hoa chỉ nở khi có người chào|CV,PC,SN|CO,BR,OC||luống hoa|HOA|1
+124|Mưa theo lịch hẹn|Mưa phải đặt lịch hẹn như khám bác sĩ|DR,VP,MA|ON,MAY2,NO||sổ hẹn;điện thoại bàn|MUA,MAY|0
+125|Phố gập đôi|Mỗi tối các con phố tự gập lại như tờ giấy|PC,LH,DL|TN,SH,TI||bản đồ;cặp sách|DAT|1
+126|Họp phụ huynh đảo vai|Con đi họp, bố mẹ ngồi nhà chờ nhận xét|LH,PK,ST|TN,BO,ME,TI||giấy mời họp;sổ liên lạc|CHU|1
+127|Còi xe là lời chào|Còi xe máy nói ra điều người lái muốn nói|NT,XM,PC|BO,XO,ME||xe máy;còi xe|CHU,SONG|1
+128|Chợ mặc cả bằng hát|Mặc cả ngoài chợ phải bằng câu hát|CH,BE|BC,BR,ME||bảng giá;giỏ đi chợ;micro|SONG|1
+129|Mâm cơm Tết tự xếp|Món ăn ngày Tết tự lên mâm theo người về|PK,BE,SN|HA,ME,BO,BA||mâm cỗ Tết;điện thoại;cành đào|DV,PHAO|0
+130|Bài tập về nhà biết chạy|Bài tập không làm xong sẽ bỏ trốn|PN,CH,NX|TN,TI||vở bài tập biết chạy;vợt bắt ve|DV,TOC|1
+131|Mượn gì trả gấp đôi|Mượn của hàng xóm phải trả gấp đôi|PK,NX,SN|HX,ME|MEO|lọ muối;ấm trà|DC|0
+132|Đồng phục đổi màu|Áo đồng phục đổi màu theo bài đã học|LH,ST|CG,TI,CO||lọ mực|MAU|1
+133|Pháo hoa nghe lời ước|Đêm giao thừa mỗi điều ước nổ thành pháo hoa|QT,PK,SB|ME,BO,HX||ống pháo hoa;vé số;cành đào|PHAO,SANG|1
+134|Trống trường đếm ước mơ|Trống trường đánh đúng số ước mơ của học sinh|ST,LH,CV|HP,CG,TI||trống trường;xe buýt|SONG,SANG|1
+135|Bánh mì nói giọng quê|Ổ bánh mì nói giọng của người làm ra nó|PC,TB2,NT|BM,SH,XO||ổ bánh mì;xe bánh mì|SONG,DV|1
+136|Trực nhật thần kỳ|Lớp sạch tùy lòng thành của người trực nhật|LH,HL|HP,TE,TN||chổi;xô nước;thùng rác|SANG,DV,TOC|1
+137|Xe ôm chở về kỷ niệm|Xe ôm chở về một kỷ niệm thay vì địa chỉ|NT,NB,CV|XO,BA,GD||xe máy;que kem;hộp màu vẽ|MO,TUA|0
+138|Mua rau bằng chuyện cười|Chợ rau chỉ nhận chuyện cười thay tiền|CH,PC|BR,BC,NH||túi rau;giỏ đi chợ|SONG,CHU|1
+139|Sổ liên lạc nói thật|Sổ liên lạc tự đọc to lời phê|PK,LH,QB|TN,ME,BO||sổ liên lạc;tô bún|DV,CHU|0
+140|Kẹt xe có quà|Kẹt xe lâu thì trời rơi quà|NT,LH,PC|XO,SH,BO||hộp quà;xe máy;sách ôn thi|KEO,SONG|1
+141|Bàn học chọn bạn|Bàn học tự xếp chỗ ngồi theo tính cách|LH,HL|CO,TE,CG||bàn học biết đi|DV|1
+142|Áo mưa lén đi chơi|Áo mưa tự đi lang thang vào ngày nắng|PC,CV,PK|ME,HX|TG|áo mưa biết đi|DV,MUA|1
+143|Đèn ông sao dẫn đường|Đêm Trung thu đèn ông sao dẫn tới nơi cần bạn|DL,NX,PC|BL,MI,TI||đèn ông sao;bánh trung thu;chồng bát|SANG,TRANGSAO|1
+144|Dây điện truyền chuyện|Dây điện truyền cả chuyện phiếm của hàng xóm|PK,PC,NX|TI,HX,BC||quạt điện;ổ điện;dây điện phố|DIEN,SONG|1
+145|Lớp học dưới gốc đa|Cây đa già chấm bài thay thầy|DA,ST|TN,TI,CO|CD|bài kiểm tra;hộp màu vẽ|LA,HOA,DV|1
+146|Tết đếm người thương|Nồi bánh chưng to theo số người thương nhà bạn|SN,PC,NB|ME,BO,HX,BA||nồi bánh chưng khổng lồ;bánh chưng;bếp củi|LON,LUA,KHOI|1
+147|Gánh hàng nhẹ dần|Gánh hàng nhẹ đi khi người mua nói tử tế|CH,PC,DL|ME,BL,HX||quang gánh;tô bún|BAY,NANG|1
+148|Giờ ra chơi co giãn|Giờ ra chơi dài theo tiếng cười cả lớp|ST,LH|HP,TE,TI||trống trường;đồng hồ tháp;vỏ chuối|TUA,SONG|1
+149|Phiếu bé ngoan biết chạy|Phiếu bé ngoan tự chạy về nhà báo tin|ST,DL,PK|CG,ME,BO,ON||phiếu bé ngoan biết chạy|DV,PHAO|1
+150|Tiếng rao thành nhạc|Tiếng rao biến thành nhạc nền cho cả phố|PC,CH,DL|BM,CS,TR||xe bánh mì;xe kem;loa giấy|SONG|1
+151|Cây tre theo lời|Nói khắc nhập thì tre dài thêm một đốt|RU,PH,MA|PH,NO,TR||cây tre trăm đốt;rìu|MOC,LON,MAY|1
+152|Ăn quả trả bằng hát|Ăn quả của ai thì phải trả bằng một bài hát|SN,PH,DR|PH,NO|CHIM|cây khế;túi vải to|SONG,MUA,GIO|0
+153|Người tí hon|Người nhỏ nhất làm được việc to nhất|QT,PC,CONG|TR,TE|MEO,CHUOT|nắp cống;bục phát biểu|NHO,NUOC|1
+154|Khiếu nại lên mây|Muốn có mưa phải lên mây khiếu nại|MA,DR,QT|MAY2,NO|GA,ONG,CAO|đơn khiếu nại;ô che mưa;bàn tiếp dân|MAY,MUA,SET|1
+155|Ăn nhiều lớn nhanh|Ai ăn nhiều thì lớn nhanh gấp đôi|SK,BE,DR|TI,NO,TR|CHUOT|nồi cơm;mâm cỗ|LON|1
+156|Hồ đòi đồ|Mượn đồ của hồ phải trả đúng hẹn|HO,SC|TI,ND|RN|quả bóng đá;đôi dép tổ ong|NUOC,SANG|0
+157|Chim trả đúng thứ cần|Chim lạ trả nợ bằng thứ người ta cần|SN,PH,LH|PH,TN|CHIM|bút chì;túi vải to;cây khế|SANG,GIO|0
+158|Chiếc dép tìm chủ|Giày dép tự tìm đúng chân chủ|SK,PC,DL|TI,BL||đôi dép tổ ong;cây đu hội làng|DV|1
+159|Nồi cơm không cạn|Có một nồi cơm ăn mãi không hết|DL,DR,SN|LI,TR,ME||nồi cơm đất;giáo gỗ;bát đũa|SANG,KHOI|1
+160|Quan nghe ngược|Ông quan chỉ hiểu những lời nói ngược|CU,SB,DA|QU,TR,ND||kiệu;ô che mưa;cầu gỗ mới|MAU|1
+161|Mượn mà cãi đúng lý|Mượn đồ mà nói đúng lý thì không phải trả|PH,CU,DR|PH,QU,NO|TRAU|dây dắt trâu;giấy nợ|CHU|1
+162|Thỏ và rùa thi ngủ|Thi chạy tính theo ai ngủ ngon hơn|RU,SC|TR|THO,RN|gối;cờ đích;cúp|ZZZ,TOC|1
+163|Chuông làng biết dối|Ai nói dối ba lần thì chuông làng tự kêu|DA,DR,SK|TR,NO|SOI|chuông đồng;gậy tre|SONG|1
+164|Nồi niêu tâm sự|Nồi niêu nói chuyện với nhau ban đêm|BE,SN|ME,HX||nồi đất biết nói;nồi cơm điện biết nói;chè|DV,LUA|1
+165|Chê chua thành chua|Cái gì bị chê chua thì chua thật|BE,VP,CH|ME,GD,MI||chanh;mâm cơm|MAU,BIEN|0
+166|Khổng lồ sợ sách|Người khổng lồ sợ tiếng lật trang sách|TV,PC,QT|KL,TE,BV||sách cổ tích;kệ sách|DAT,ZZZ|1
+167|Ông Bụt khó tính|Bụt chỉ hiện khi có người khóc đúng ba tiếng|SN,DA,DR|BU,TR,TE||gậy phép;chum nước|SANG,KHOI|1
+168|Ốc dọn nhà|Ốc nuôi trong chum giúp chủ dọn nhà|NB,BE,SN|BA,ME|OC|chum nước;chổi|DV,SANG|0
+169|Măng nghe chuyện|Tre chỉ ra măng khi được nghe kể chuyện|RU,DR|NO,ON||măng tre;đèn dầu|MOC,CHU|1
+170|Hồ ném điều ước|Ném đồng xu xuống hồ, hồ ném lại một điều ước|HO,PC,BI|TR,ND|SE,VET|hũ tiền xu;cầu điều ước|SANG,NUOC,SET|1
+171|Mèo đội mũ quan|Con mèo nào đội mũ thì được làm quan|CU,PC,CH|HX,BC|MEO,MD|mũ cánh chuồn;xô cá|CHU|1
+172|Vua ăn món dân|Tối nào vua cũng phải ăn một món của dân|CUV,QB,CH|VU,LI,ME||mẹt bún đậu;ngai vàng;kiệu|KHOI|1
+173|Đếm sao lấy ước|Ai đếm hết sao thì được một điều ước|NU,MN,SN|ON,TR||hũ đậu;kính viễn vọng;ngôi sao rơi|TRANGSAO,SANG|1
+174|Gà đẻ trứng bạc|Gà chỉ đẻ trứng bạc khi chủ không tham|SN,PH,DR|PH,NO|GA|trứng bạc;chuồng gà|SANG|0
+175|Ông kể chuyện dài|Chuyện chưa kể xong thì mặt trời chưa lặn|DA,SN|ON,TR,ME||chõng tre;quạt nan|TUA,TRANGSAO|1
+176|Đừng đếm đến mười|Đếm đến mười thì có thêm một người sau lưng|LH,HL,ST|TN,BD,TI||bàn tính;phấn|BONG,SUONG|1
+177|Gõ cửa hai lần|Sau mười giờ tối chỉ mở cửa khi nghe gõ đúng hai lần|PK,PC|SH,ME|MEO|cửa gỗ;đèn pin|SUONG,DIEN|0
+178|Gương tối|Gương phòng tắm chỉ sáng khi có người đứng trước|PT,PN|MI,ME||gương;bàn chải đánh răng;đèn pin|PHANCHIEU,DIEN|0
+179|Búp bê thức khuya|Búp bê thức khuya hơn trẻ con|PN|MI,BUP||búp bê;chăn bông|DV,ZZZ|0
+180|Đèn hành lang|Đèn hành lang trường không được tắt sau sáu giờ tối|HL,LH,ST|BV,HSC||đèn pin;cặp sách|DIEN,SUONG,SANG|0
+181|Mưa không ướt|Đi dưới mưa không ướt sẽ quên đường về|RU,DL,PK|ME,TR||la bàn;ô che mưa|MUA,SUONG|1
+182|Nhà số 13|Căn nhà số 13 đổi chủ mỗi đêm|N13,PC,PN|HX,ME,BL||biển số nhà;mâm cơm|DV,SUONG|1
+183|Bàn tay dưới gầm giường|Gầm giường nào cũng có bàn tay hay mượn đồ|PN|MI,TAY||tất lẻ;gấu bông|BONG|0
+184|Đừng huýt sáo đêm|Huýt sáo ban đêm thì gió kéo đến nhà|PN,SB,PC|CS,ME||thuyền giấy;cửa sổ|GIO|0
+185|Trăng hỏi tên|Khi trăng hỏi tên không được nói tên thật|PN,MN,QT|MI,XO|TRANG|sổ sinh nhật;bánh sinh nhật|TRANGSAO,SANG|1
+186|Tiếng gọi bắt chước|Nghe tiếng mẹ gọi từ rừng thì đừng đáp|RU,DL,CH|ME,TR|VET|loa cầm tay|SUONG,SONG|0
+187|Tàu đêm không ga cuối|Chuyến tàu mười hai giờ đêm không có ga cuối|TD,GAQ,BI|LAI,OC||tàu hỏa;con diều;vé tàu|SUONG,SANG,TOC|1
+188|Bù nhìn đổi chỗ|Bù nhìn đổi chỗ mỗi đêm|DR,SN,DL|NO,BNN||đèn lồng;mũ rơm|DV,TRANGSAO|0
+189|Không ngoái lại trên cầu|Đi qua cây cầu gỗ cũ không được ngoái lại|SB,DL|TI,BL||ba lô|SUONG|1
+190|Sương có mắt|Sương sớm nhìn thấy những gì bạn giấu|DL,SN,LH|ME,TN,HX||bài kiểm tra|SUONG,CHU|1
+191|Quán trọ một đêm|Quán trọ chỉ nhận khách có chuyện để kể|QR,NU|QTR,GD,OC||sổ khách;đèn dầu;chìa khóa phòng|LON,NHO|1
+192|Đồ trắng phơi đêm|Không được phơi đồ trắng qua đêm|SN,PC|ME,HX|DD|dây phơi;áo trắng|SANG,TRANGSAO|1
+193|Lối tắt trong tủ|Tủ quần áo nào cũng có lối tắt sang nhà khác|PN,TH,NB|ON,ME,HX||tủ quần áo|DC,SANG|0
+194|Mèo đen trả ơn|Mèo đen mang may mắn nếu bạn từng cho nó ăn|PC,DL,SN|HX,BC|MD|cá khô;cây đổ|SET,GIO,BUI|1
+195|Đêm không tiếng|Mỗi năm có một đêm không ai phát ra tiếng|PC,PN,SK|ME,CS||đèn pin;còi|DIEN|1
+196|Thầy đuổi ma nhát gan|Nghề đuổi ma chỉ giao cho người nhát gan|N13,PC,NX|TD2,HX,TR|CHUOT,MEO|đèn pin;chuông nhỏ;bẫy chuột|SUONG,GIO|1
+197|Chiếc ghế trống|Bữa tối nhà nào cũng để một ghế trống|BE,NB|ON,ME,BO|MEO|ghế gỗ;ảnh gia đình;mâm cơm|SANG|0
+198|Tên trong sổ đen|Bị ghi tên vào sổ đen sẽ biến thành đen thui|QT,PC,RU|TR,EB,BV||sổ đen;lọ mực;đèn pin|MAU,CHU|1
+199|Cửa sổ thứ ba|Đừng mở cửa sổ thứ ba vào ngày mưa|PN,PC|ME,MI||cửa sổ;chăn bông|CAUV,MUA,SANG|0
+200|Thị trấn tắt đèn|Sau chín giờ ai còn thức phải trốn người gác giấc|PC,PN,PK|BO,ME,HX||áo mưa;đèn pin;ủng|DIEN,MUA,SUONG|1

@@ -26,7 +26,7 @@ def master(x, muc, tran=-2., vong=False):
     return x
 def ghi(f, x, d):
     with sf.SoundFile(f, 'w', SR, x.shape[0], 'VORBIS', format='OGG') as o:
-        o.title = d['ten']; o.artist = 'Bi Đến Rồi'; o.comment = 'Am thanh do may tao (tong hop bang ma, giong nguoi neu co la giong AI VieNeu-TTS)'; o.write(x.T.astype(np.float32))
+        o.title = d['ten']; o.artist = 'Bi Đến Rồi'; o.comment = 'Am thanh do may tao (tong hop bang ma, giong nguoi neu co la giong AI VieNeu-TTS)'; y = x.T.astype(np.float32); [o.write(y[i:i + SR]) for i in range(0, len(y), SR)]  # ghi từng giây: ghi cả bài một lúc làm libsndfile sập
 def ten_(d): return d['ten'].split(': ', 1)[1]
 def lam(d):
     t0 = time.time(); n, k = ten_(d), d['con']; vong = False

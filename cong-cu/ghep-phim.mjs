@@ -1,0 +1,13 @@
+// Ghép khung 3D + chữ + tiếng thành MP4 1080x1920: node cong-cu/ghep-phim.mjs <phim> <thư mục khung> <âm thanh.wav> <ra.mp4> [--thu 1.2,5.4 thư-mục]
+import http from 'node:http';import fs from 'node:fs';import path from 'node:path';import {spawn,execFileSync} from 'node:child_process';
+const {chromium}=await import(process.env.PLAYWRIGHT||'/opt/npm-tools/node_modules/playwright/index.mjs');
+const goc=path.resolve(import.meta.dirname,'..'),[phim,kh,am,ra,...q]=process.argv.slice(2);const D=JSON.parse(fs.readFileSync(`${goc}/phim/${phim}/dung.json`,'utf8')).canh,fps=30;
+const ty={'.html':'text/html','.js':'text/javascript','.json':'application/json','.woff2':'font/woff2','.jpg':'image/jpeg'};
+const s=http.createServer((q,r)=>{const u=decodeURIComponent(q.url.split('?')[0]);fs.readFile(u.startsWith('/khung/')?path.join(kh,u.slice(7)):path.join(goc,u),(e,d)=>{r.writeHead(e?404:200,{'content-type':ty[path.extname(u)]||'x/y'});r.end(d);});}).listen(0);await new Promise(r=>s.once('listening',r));
+const b=await chromium.launch({executablePath:process.env.CHROME||'/usr/bin/google-chrome'}),p=await b.newPage();p.on('pageerror',e=>console.log('LỖI',e.message));await p.goto(`http://localhost:${s.address().port}/phim/ghep.html?phim=${phim}`);await p.waitForFunction('window.xong',null,{timeout:60000});
+const K=[];let T=0;for(const c of D){const b=c.bo||0,n=c.giu||Math.round(c.giay*fps)-b;for(let i=b;i<b+n;i++)K.push([c.canh,i,T++,c.cy,b]);}
+const ve=async([c,i,t,cy,b])=>Buffer.from((await p.evaluate(a=>window.ghep(...a),[`/khung/${c}/${String(i).padStart(4,'0')}.jpg`,t/fps,i-b,t>4,cy])).split(',')[1],'base64');
+const th=q.indexOf('--thu');if(th>=0){for(const t of q[th+1].split(','))fs.writeFileSync(`${q[th+2]}/${t}.jpg`,await ve(K[Math.round(t*fps)]));}
+else{const tam=ra.replace(/\.mp4$/,'.tam.mp4'),f=spawn('ffmpeg',['-v','error','-y','-f','image2pipe','-framerate',fps,'-c:v','mjpeg','-i','-','-i',am,'-map','0:v','-map','1:a','-vf','scale=in_range=pc:out_range=tv:out_color_matrix=bt709,format=yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-c:v','libx264','-preset','medium','-crf','17','-c:a','aac','-b:a','256k','-t',(K.length/fps).toFixed(3),'-movflags','+faststart','-metadata','comment=Hinh dung bang ma, giong doc AI (VieNeu-TTS)',tam],{stdio:['pipe','inherit','inherit']});
+ for(const k of K){const d=await ve(k);if(!f.stdin.write(d))await new Promise(r=>f.stdin.once('drain',r));}f.stdin.end();const m=await new Promise(r=>f.on('close',r));if(m)process.exit(m);fs.renameSync(tam,ra);console.log(ra,K.length,'khung');}
+await b.close();s.close();

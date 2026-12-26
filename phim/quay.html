@@ -1,0 +1,8 @@
+<!DOCTYPE html><meta charset="utf-8"><script type="importmap">{"imports":{"three":"/tai-san/kho/node_modules/three/build/three.module.js","three/addons/":"/tai-san/kho/node_modules/three/examples/jsm/"}}</script><script type="module">
+import * as L from '/tai-san/kho/loi.js';const {CANH}=await import(`/phim/${new URLSearchParams(location.search).get('phim')}/canh.js`);
+await L.napChu();let M,ten,ve,c;
+window.ds=Object.keys(CANH);
+window.khung=async(t_,t,d,w,h,N)=>{M??=new L.MayChup(w,h,1536);M.co(w,h);if(ten!==t_){if(c)M.R.renderLists?.dispose();c=null;const g=CANH[t_];const K=await import('/phim/may-phim.js');const cu=K.Canh.prototype.nhin;let bat=null;K.Canh.prototype.nhin=function(...a){bat=this;return cu.apply(this,a);};ve=g();ve.lay=()=>bat;ten=t_;ve(0,d);c=bat;}
+ c.xoa();ve(t,d);return c.chup(M,N).toDataURL('image/jpeg',.95);};
+window.xong=1;
+</script>

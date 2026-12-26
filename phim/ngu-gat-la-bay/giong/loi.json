@@ -1,0 +1,102 @@
+[
+ {
+  "bat_dau": 0.0,
+  "ket_thuc": 2.869,
+  "chu": "Ở thị trấn của Bi, hễ ai ngủ gật là bay lên trời!",
+  "seed": 19,
+  "f0": 184,
+  "giong_mau": 0.89,
+  "sai_loi": 0.09,
+  "dat": true
+ },
+ {
+  "bat_dau": 3.418,
+  "ket_thuc": 6.36,
+  "chu": "Thầy Nghiêm đang giảng bài, gật một cái, dính luôn lên trần nhà.",
+  "seed": 58,
+  "f0": 167,
+  "giong_mau": 0.82,
+  "sai_loi": 0.08,
+  "dat": false
+ },
+ {
+  "bat_dau": 6.91,
+  "ket_thuc": 9.663,
+  "chu": "Bác bảo vệ trực đêm, sáng ra phải lấy sào khều xuống.",
+  "seed": 19,
+  "f0": 186,
+  "giong_mau": 0.84,
+  "sai_loi": 0.07,
+  "dat": true
+ },
+ {
+  "bat_dau": 10.213,
+  "ket_thuc": 11.661,
+  "chu": "Mà Bi lại là chúa ngủ gật!",
+  "seed": 3,
+  "f0": 176,
+  "giong_mau": 0.81,
+  "sai_loi": 0.05,
+  "dat": true
+ },
+ {
+  "bat_dau": 12.211,
+  "ket_thuc": 15.385,
+  "chu": "Thế nên mẹ buộc dây vào chân Bi, dắt đi học như thả diều.",
+  "seed": 19,
+  "f0": 182,
+  "giong_mau": 0.88,
+  "sai_loi": 0.1,
+  "dat": true
+ },
+ {
+  "bat_dau": 15.935,
+  "ket_thuc": 19.332,
+  "chu": "Một hôm, con diều của Mít mắc tít trên ngọn cây, cả làng bó tay.",
+  "seed": 43,
+  "f0": 175,
+  "giong_mau": 0.85,
+  "sai_loi": 0.09,
+  "dat": true
+ },
+ {
+  "bat_dau": 19.882,
+  "ket_thuc": 21.834,
+  "chu": "Bi nhìn lên, ngáp một cái, rồi khò!",
+  "seed": 31,
+  "f0": 185,
+  "giong_mau": 0.83,
+  "sai_loi": 0.16,
+  "dat": false
+ },
+ {
+  "bat_dau": 22.384,
+  "ket_thuc": 24.649,
+  "chu": "Thế là Bi bay vèo lên, gỡ được con diều!",
+  "seed": 43,
+  "f0": 176,
+  "giong_mau": 0.8,
+  "sai_loi": 0.14,
+  "dat": false
+ },
+ {
+  "bat_dau": 25.199,
+  "ket_thuc": 27.689,
+  "chu": "Cả làng vỗ tay ầm ầm. Nhưng mà vỗ to quá.",
+  "seed": 58,
+  "f0": 177,
+  "giong_mau": 0.8,
+  "sai_loi": 0.1,
+  "dat": true
+ },
+ {
+  "bat_dau": 28.239,
+  "ket_thuc": 29.358,
+  "chu": "Bi tỉnh ngủ mất rồi!",
+  "seed": 58,
+  "f0": 168,
+  "giong_mau": 0.69,
+  "sai_loi": 0.07,
+  "dat": false
+ }
+]
