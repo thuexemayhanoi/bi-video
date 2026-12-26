@@ -223,7 +223,7 @@ def main(thu, tam=None):
     for i, q in enumerate(C):
         b = C[i + 1]['t'] if i + 1 < len(C) else dai; q['khung'] = max(2, int(round((b - q['t']) * 30))); q['giay'] = round(q['khung'] / 30, 4); q['i'] = i
         k = q.pop('di2', ''); mv = {'+': 'vao', '-': 'ra', '<': 'trai', '>': 'phai'}.get(k[:1]) or (('vao', 'ra', 'phai', 'vao', 'trai')[i % 5]); q['di'] = [mv, 1 if '!' in k or 'rung' in q['phu'] or any(f[0] in ('nang', 'roi') for o in q['mon'] for f in o['f']) else 0]
-    chu = phu_de(C, dai); NH = [{'chu': q['chu2'], 't': round(q['t'] + .08, 3), 'd': min(1.15, q['giay'] - .05), 'y': .15, 'co': 280, 'g': (-.08, .06, -.05)[q['i'] % 3], 'm': ('#ffe14a', '#ff4a3d', '#7df0ff')[q['i'] % 3]} for q in C if q['chu2']]; doan = []
+    chu = phu_de(C, dai); NH = [{'chu': q['chu2'], 't': round(q['t'] + .08, 3), 'd': min(1.15, q['giay'] - .05), 'y': .11 if q['may']['kieu'] == 'can' else .15, 'co': 280, 'g': (-.08, .06, -.05)[q['i'] % 3], 'm': ('#ffe14a', '#ff4a3d', '#7df0ff')[q['i'] % 3]} for q in C if q['chu2']]; doan = []
     for q in C:
         if not doan or doan[-1][0] != q['doan']: doan.append([q['doan'], q['t']])
     T = tieng(C, tap)
