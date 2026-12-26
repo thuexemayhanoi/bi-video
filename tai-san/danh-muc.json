@@ -1,0 +1,10132 @@
+[
+{
+"ma": "NV001",
+"nhom": "Nhân vật",
+"con": "Chính",
+"ten": "Bi",
+"loai": "Gốc",
+"tap": 200,
+"kho": "Khó",
+"dot": 1
+},
+{
+"ma": "NV002",
+"nhom": "Nhân vật",
+"con": "Chính",
+"ten": "Bi – bộ đồng phục đi học",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "NV003",
+"nhom": "Nhân vật",
+"con": "Chính",
+"ten": "Bi – bộ đồ ngủ",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "NV004",
+"nhom": "Nhân vật",
+"con": "Chính",
+"ten": "Bi – bộ áo mưa",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Dễ",
+"dot": 4
+},
+{
+"ma": "NV005",
+"nhom": "Nhân vật",
+"con": "Chính",
+"ten": "Bi – bộ áo ấm mùa đông",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Dễ",
+"dot": 5
+},
+{
+"ma": "NV006",
+"nhom": "Nhân vật",
+"con": "Chính",
+"ten": "Bi – bộ đồ Tết",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "NV007",
+"nhom": "Nhân vật",
+"con": "Chính",
+"ten": "Bi – bộ đồ thể thao",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Dễ",
+"dot": 7
+},
+{
+"ma": "NV008",
+"nhom": "Nhân vật",
+"con": "Chính",
+"ten": "Bi – bộ đồ thời xưa",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Dễ",
+"dot": 8
+},
+{
+"ma": "NV009",
+"nhom": "Nhân vật",
+"con": "Chính",
+"ten": "Bi – bộ đồ đi biển",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "NV010",
+"nhom": "Nhân vật",
+"con": "Chính",
+"ten": "Bi – bộ đồ hóa trang",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "NV011",
+"nhom": "Nhân vật",
+"con": "Chính",
+"ten": "Mẹ",
+"loai": "Gốc",
+"tap": 69,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "NV012",
+"nhom": "Nhân vật",
+"con": "Chính",
+"ten": "Mẹ – bộ đồ đi chợ",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Dễ",
+"dot": 3
+},
+{
+"ma": "NV013",
+"nhom": "Nhân vật",
+"con": "Chính",
+"ten": "Mẹ – bộ đồ ngủ",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Dễ",
+"dot": 6
+},
+{
+"ma": "NV014",
+"nhom": "Nhân vật",
+"con": "Chính",
+"ten": "Mẹ – bộ áo dài Tết",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "NV015",
+"nhom": "Nhân vật",
+"con": "Chính",
+"ten": "Ông hàng xóm khó tính",
+"loai": "Gốc",
+"tap": 45,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "NV016",
+"nhom": "Nhân vật",
+"con": "Chính",
+"ten": "Ông hàng xóm khó tính – bộ đồ ngủ",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Dễ",
+"dot": 5
+},
+{
+"ma": "NV017",
+"nhom": "Nhân vật",
+"con": "Chính",
+"ten": "Ông hàng xóm khó tính – bộ đồ đi làm",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "NV018",
+"nhom": "Nhân vật",
+"con": "Chính",
+"ten": "Tí, bạn thân",
+"loai": "Gốc",
+"tap": 42,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "NV019",
+"nhom": "Nhân vật",
+"con": "Chính",
+"ten": "Tí – bộ đồng phục đi học",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "NV020",
+"nhom": "Nhân vật",
+"con": "Chính",
+"ten": "Tí – bộ đồ thể thao",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "NV021",
+"nhom": "Nhân vật",
+"con": "Chính",
+"ten": "Bác trưởng thôn",
+"loai": "Gốc",
+"tap": 32,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "NV022",
+"nhom": "Nhân vật",
+"con": "Chính",
+"ten": "Bác trưởng thôn – bộ đồ lễ hội",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Dễ",
+"dot": 8
+},
+{
+"ma": "NV023",
+"nhom": "Nhân vật",
+"con": "Chính",
+"ten": "Bố",
+"loai": "Gốc",
+"tap": 29,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "NV024",
+"nhom": "Nhân vật",
+"con": "Chính",
+"ten": "Bố – bộ đồ đi làm xa",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Dễ",
+"dot": 6
+},
+{
+"ma": "NV025",
+"nhom": "Nhân vật",
+"con": "Chính",
+"ten": "Thầy Nghiêm",
+"loai": "Gốc",
+"tap": 25,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "NV026",
+"nhom": "Nhân vật",
+"con": "Chính",
+"ten": "Thầy Nghiêm – bộ đồ ngày hội trường",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Dễ",
+"dot": 6
+},
+{
+"ma": "NV027",
+"nhom": "Nhân vật",
+"con": "Chính",
+"ten": "Mít, em gái Bi",
+"loai": "Gốc",
+"tap": 24,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "NV028",
+"nhom": "Nhân vật",
+"con": "Chính",
+"ten": "Mít – bộ đồ ngủ",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "NV029",
+"nhom": "Nhân vật",
+"con": "Chính",
+"ten": "Tèo, đứa nghịch nhất lớp",
+"loai": "Gốc",
+"tap": 22,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "NV030",
+"nhom": "Nhân vật",
+"con": "Chính",
+"ten": "Tèo – bộ đồng phục đi học",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "NV031",
+"nhom": "Nhân vật",
+"con": "Chính",
+"ten": "Cô giáo trẻ",
+"loai": "Gốc",
+"tap": 17,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "NV032",
+"nhom": "Nhân vật",
+"con": "Chính",
+"ten": "Bà bán rau",
+"loai": "Gốc",
+"tap": 16,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "NV033",
+"nhom": "Nhân vật",
+"con": "Chính",
+"ten": "Bà ngoại",
+"loai": "Gốc",
+"tap": 15,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "NV034",
+"nhom": "Nhân vật",
+"con": "Phụ",
+"ten": "Bác nông dân",
+"loai": "Gốc",
+"tap": 13,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "NV035",
+"nhom": "Nhân vật",
+"con": "Phụ",
+"ten": "Bác bảo vệ",
+"loai": "Gốc",
+"tap": 9,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "NV036",
+"nhom": "Nhân vật",
+"con": "Phụ",
+"ten": "Bác xe ôm",
+"loai": "Gốc",
+"tap": 8,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "NV037",
+"nhom": "Nhân vật",
+"con": "Phụ",
+"ten": "Thầy hiệu trưởng",
+"loai": "Gốc",
+"tap": 7,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "NV038",
+"nhom": "Nhân vật",
+"con": "Phụ",
+"ten": "Em bé",
+"loai": "Gốc",
+"tap": 6,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "NV039",
+"nhom": "Nhân vật",
+"con": "Phụ",
+"ten": "Phú hộ keo kiệt",
+"loai": "Gốc",
+"tap": 6,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "NV040",
+"nhom": "Nhân vật",
+"con": "Phụ",
+"ten": "Nhân viên ngân hàng",
+"loai": "Gốc",
+"tap": 4,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "NV041",
+"nhom": "Nhân vật",
+"con": "Phụ",
+"ten": "Đối thủ làng bên",
+"loai": "Gốc",
+"tap": 4,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "NV042",
+"nhom": "Nhân vật",
+"con": "Xuất hiện ít",
+"ten": "Chú họa sĩ",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "NV043",
+"nhom": "Nhân vật",
+"con": "Xuất hiện ít",
+"ten": "Cái bóng",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "NV044",
+"nhom": "Nhân vật",
+"con": "Xuất hiện ít",
+"ten": "Nha sĩ",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "NV045",
+"nhom": "Nhân vật",
+"con": "Xuất hiện ít",
+"ten": "Thầy đuổi ma",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "NV046",
+"nhom": "Nhân vật",
+"con": "Phụ",
+"ten": "Cốm, bạn mới chuyển đến",
+"loai": "Gốc",
+"tap": 9,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "NV047",
+"nhom": "Nhân vật",
+"con": "Chính",
+"ten": "Bà cụ sống một mình",
+"loai": "Gốc",
+"tap": 18,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "NV048",
+"nhom": "Nhân vật",
+"con": "Phụ",
+"ten": "Bà bán cá",
+"loai": "Gốc",
+"tap": 11,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "NV049",
+"nhom": "Nhân vật",
+"con": "Phụ",
+"ten": "Anh giao hàng",
+"loai": "Gốc",
+"tap": 10,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "NV050",
+"nhom": "Nhân vật",
+"con": "Phụ",
+"ten": "Ông cụ sống một mình",
+"loai": "Gốc",
+"tap": 10,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "NV051",
+"nhom": "Nhân vật",
+"con": "Phụ",
+"ten": "Bác ngư dân",
+"loai": "Gốc",
+"tap": 7,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "NV052",
+"nhom": "Nhân vật",
+"con": "Phụ",
+"ten": "Nghệ sĩ hài",
+"loai": "Gốc",
+"tap": 5,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "NV053",
+"nhom": "Nhân vật",
+"con": "Xuất hiện ít",
+"ten": "Học trò cũ phát sáng",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "NV054",
+"nhom": "Nhân vật",
+"con": "Chính",
+"ten": "Ông nội",
+"loai": "Gốc",
+"tap": 18,
+"kho": "Vừa",
+"dot": 4
+},
+{
+"ma": "NV055",
+"nhom": "Nhân vật",
+"con": "Phụ",
+"ten": "Ông giám đốc",
+"loai": "Gốc",
+"tap": 10,
+"kho": "Vừa",
+"dot": 4
+},
+{
+"ma": "NV056",
+"nhom": "Nhân vật",
+"con": "Phụ",
+"ten": "Cô ca sĩ",
+"loai": "Gốc",
+"tap": 7,
+"kho": "Vừa",
+"dot": 4
+},
+{
+"ma": "NV057",
+"nhom": "Nhân vật",
+"con": "Xuất hiện ít",
+"ten": "Bi phiên bản thứ hai",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Vừa",
+"dot": 5
+},
+{
+"ma": "NV058",
+"nhom": "Nhân vật",
+"con": "Xuất hiện ít",
+"ten": "Bàn tay dưới gầm giường",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 5
+},
+{
+"ma": "NV059",
+"nhom": "Nhân vật",
+"con": "Xuất hiện ít",
+"ten": "Búp bê thức khuya",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 5
+},
+{
+"ma": "NV060",
+"nhom": "Nhân vật",
+"con": "Xuất hiện ít",
+"ten": "Cơn bão biết nói",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Khó",
+"dot": 5
+},
+{
+"ma": "NV061",
+"nhom": "Nhân vật",
+"con": "Xuất hiện ít",
+"ten": "Ông bán bánh mì",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Vừa",
+"dot": 6
+},
+{
+"ma": "NV062",
+"nhom": "Nhân vật",
+"con": "Xuất hiện ít",
+"ten": "Anh trai đi làm xa",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 6
+},
+{
+"ma": "NV063",
+"nhom": "Nhân vật",
+"con": "Xuất hiện ít",
+"ten": "Thầy bói đeo kính",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 6
+},
+{
+"ma": "NV064",
+"nhom": "Nhân vật",
+"con": "Xuất hiện ít",
+"ten": "Bù nhìn",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 7
+},
+{
+"ma": "NV065",
+"nhom": "Nhân vật",
+"con": "Xuất hiện ít",
+"ten": "Cô bán phở",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 7
+},
+{
+"ma": "NV066",
+"nhom": "Nhân vật",
+"con": "Xuất hiện ít",
+"ten": "Cảnh sát giấc mơ",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 7
+},
+{
+"ma": "NV067",
+"nhom": "Nhân vật",
+"con": "Xuất hiện ít",
+"ten": "Lực sĩ phòng gym",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 7
+},
+{
+"ma": "NV068",
+"nhom": "Nhân vật",
+"con": "Xuất hiện ít",
+"ten": "Người đổi tài",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 7
+},
+{
+"ma": "NV069",
+"nhom": "Nhân vật",
+"con": "Xuất hiện ít",
+"ten": "Đội lính đói",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Vừa",
+"dot": 8
+},
+{
+"ma": "NV070",
+"nhom": "Nhân vật",
+"con": "Phụ",
+"ten": "Cô chủ tiệm kẹo",
+"loai": "Gốc",
+"tap": 4,
+"kho": "Vừa",
+"dot": 9
+},
+{
+"ma": "NV071",
+"nhom": "Nhân vật",
+"con": "Xuất hiện ít",
+"ten": "Ông Bụt",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 9
+},
+{
+"ma": "NV072",
+"nhom": "Nhân vật",
+"con": "Xuất hiện ít",
+"ten": "Ông Mây",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Vừa",
+"dot": 10
+},
+{
+"ma": "NV073",
+"nhom": "Nhân vật",
+"con": "Xuất hiện ít",
+"ten": "Ông quan",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Vừa",
+"dot": 10
+},
+{
+"ma": "NV074",
+"nhom": "Nhân vật",
+"con": "Xuất hiện ít",
+"ten": "Bác sĩ",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 10
+},
+{
+"ma": "NV075",
+"nhom": "Nhân vật",
+"con": "Xuất hiện ít",
+"ten": "Bác tài xe buýt",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 10
+},
+{
+"ma": "NV076",
+"nhom": "Nhân vật",
+"con": "Xuất hiện ít",
+"ten": "Chủ quán trọ",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 10
+},
+{
+"ma": "NV077",
+"nhom": "Nhân vật",
+"con": "Xuất hiện ít",
+"ten": "Người khổng lồ",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Khó",
+"dot": 10
+},
+{
+"ma": "NV078",
+"nhom": "Nhân vật",
+"con": "Xuất hiện ít",
+"ten": "Người lái tàu đêm",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 10
+},
+{
+"ma": "NV079",
+"nhom": "Nhân vật",
+"con": "Xuất hiện ít",
+"ten": "Nhà vua",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 10
+},
+{
+"ma": "SV001",
+"nhom": "Con vật, sinh vật",
+"con": "Con vật",
+"ten": "Mèo mướp",
+"loai": "Gốc",
+"tap": 10,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "SV002",
+"nhom": "Con vật, sinh vật",
+"con": "Con vật",
+"ten": "Đàn chuột",
+"loai": "Gốc",
+"tap": 3,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "SV003",
+"nhom": "Con vật, sinh vật",
+"con": "Sinh vật kỳ lạ",
+"ten": "Rùa khổng lồ",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Khó",
+"dot": 1
+},
+{
+"ma": "SV004",
+"nhom": "Con vật, sinh vật",
+"con": "Con vật",
+"ten": "Tương, chó của Bi",
+"loai": "Gốc",
+"tap": 6,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "SV005",
+"nhom": "Con vật, sinh vật",
+"con": "Con vật",
+"ten": "Cá",
+"loai": "Gốc",
+"tap": 3,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "SV006",
+"nhom": "Con vật, sinh vật",
+"con": "Con vật",
+"ten": "Chim sẻ",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Vừa",
+"dot": 4
+},
+{
+"ma": "SV007",
+"nhom": "Con vật, sinh vật",
+"con": "Sinh vật kỳ lạ",
+"ten": "Mặt trăng có mặt",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Vừa",
+"dot": 4
+},
+{
+"ma": "SV008",
+"nhom": "Con vật, sinh vật",
+"con": "Sinh vật kỳ lạ",
+"ten": "Ốc biết phép",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 4
+},
+{
+"ma": "SV009",
+"nhom": "Con vật, sinh vật",
+"con": "Con vật",
+"ten": "Gà trống và gà mái",
+"loai": "Gốc",
+"tap": 3,
+"kho": "Vừa",
+"dot": 5
+},
+{
+"ma": "SV010",
+"nhom": "Con vật, sinh vật",
+"con": "Sinh vật kỳ lạ",
+"ten": "Chim lớn kỳ lạ",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Khó",
+"dot": 5
+},
+{
+"ma": "SV011",
+"nhom": "Con vật, sinh vật",
+"con": "Con vật",
+"ten": "Ve sầu",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 5
+},
+{
+"ma": "SV012",
+"nhom": "Con vật, sinh vật",
+"con": "Con vật",
+"ten": "Vịt",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 5
+},
+{
+"ma": "SV013",
+"nhom": "Con vật, sinh vật",
+"con": "Con vật",
+"ten": "Mèo đen",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Vừa",
+"dot": 6
+},
+{
+"ma": "SV014",
+"nhom": "Con vật, sinh vật",
+"con": "Con vật",
+"ten": "Rùa nhỏ",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Vừa",
+"dot": 6
+},
+{
+"ma": "SV015",
+"nhom": "Con vật, sinh vật",
+"con": "Con vật",
+"ten": "Vẹt",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Vừa",
+"dot": 6
+},
+{
+"ma": "SV016",
+"nhom": "Con vật, sinh vật",
+"con": "Con vật",
+"ten": "Thỏ",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 6
+},
+{
+"ma": "SV017",
+"nhom": "Con vật, sinh vật",
+"con": "Con vật",
+"ten": "Đom đóm",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 6
+},
+{
+"ma": "SV018",
+"nhom": "Con vật, sinh vật",
+"con": "Con vật",
+"ten": "Trâu và nghé",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Vừa",
+"dot": 7
+},
+{
+"ma": "SV019",
+"nhom": "Con vật, sinh vật",
+"con": "Con vật",
+"ten": "Quạ",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 8
+},
+{
+"ma": "SV020",
+"nhom": "Con vật, sinh vật",
+"con": "Sinh vật kỳ lạ",
+"ten": "Tảng đá biết nói",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 8
+},
+{
+"ma": "SV021",
+"nhom": "Con vật, sinh vật",
+"con": "Sinh vật kỳ lạ",
+"ten": "Cây đa có mặt",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 9
+},
+{
+"ma": "SV022",
+"nhom": "Con vật, sinh vật",
+"con": "Con vật",
+"ten": "Sói",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 9
+},
+{
+"ma": "SV023",
+"nhom": "Con vật, sinh vật",
+"con": "Con vật",
+"ten": "Cáo",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 10
+},
+{
+"ma": "SV024",
+"nhom": "Con vật, sinh vật",
+"con": "Con vật",
+"ten": "Ong",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 10
+},
+{
+"ma": "BC001",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Phố thị trấn",
+"loai": "Gốc",
+"tap": 81,
+"kho": "Khó",
+"dot": 1
+},
+{
+"ma": "BC002",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Phố thị trấn – phố ven sông",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BC003",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Phố thị trấn – phố dốc trên đồi",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "BC004",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Phố thị trấn – khu tập thể cũ",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "BC005",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Phố thị trấn – phố cổ mái ngói",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Vừa",
+"dot": 5
+},
+{
+"ma": "BC006",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Phố thị trấn – phố đêm đèn lồng",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Vừa",
+"dot": 6
+},
+{
+"ma": "BC007",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Phố thị trấn – phố mùa thu lá vàng",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Vừa",
+"dot": 7
+},
+{
+"ma": "BC008",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Phố thị trấn – phố ngày Tết",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BC009",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Phố thị trấn – phố sau cơn mưa",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Vừa",
+"dot": 10
+},
+{
+"ma": "BC010",
+"nhom": "Bối cảnh",
+"con": "Trong nhà",
+"ten": "Phòng khách nhà Bi",
+"loai": "Gốc",
+"tap": 45,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BC011",
+"nhom": "Bối cảnh",
+"con": "Trong nhà",
+"ten": "Phòng khách nhà Bi – căn hộ nhỏ",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "BC012",
+"nhom": "Bối cảnh",
+"con": "Trong nhà",
+"ten": "Phòng khách nhà Bi – nhà ống mặt phố",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Vừa",
+"dot": 5
+},
+{
+"ma": "BC013",
+"nhom": "Bối cảnh",
+"con": "Trong nhà",
+"ten": "Phòng khách nhà Bi – ngày Tết",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BC014",
+"nhom": "Bối cảnh",
+"con": "Trong nhà",
+"ten": "Phòng khách nhà Bi – buổi tối mất điện",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Vừa",
+"dot": 9
+},
+{
+"ma": "BC015",
+"nhom": "Bối cảnh",
+"con": "Trong nhà",
+"ten": "Lớp học",
+"loai": "Gốc",
+"tap": 40,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BC016",
+"nhom": "Bối cảnh",
+"con": "Trong nhà",
+"ten": "Lớp học – lớp vùng cao",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "BC017",
+"nhom": "Bối cảnh",
+"con": "Trong nhà",
+"ten": "Lớp học – phòng mỹ thuật",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "BC018",
+"nhom": "Bối cảnh",
+"con": "Trong nhà",
+"ten": "Lớp học – lớp tương lai",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Vừa",
+"dot": 5
+},
+{
+"ma": "BC019",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Sân vườn nhà Bi",
+"loai": "Gốc",
+"tap": 40,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BC020",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Sân vườn nhà Bi – vườn mùa hoa",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Vừa",
+"dot": 4
+},
+{
+"ma": "BC021",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Sân vườn nhà Bi – sân gạch nhà quê",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Vừa",
+"dot": 6
+},
+{
+"ma": "BC022",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Sân vườn nhà Bi – sân thượng nhiều chậu cây",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Vừa",
+"dot": 8
+},
+{
+"ma": "BC023",
+"nhom": "Bối cảnh",
+"con": "Trong nhà",
+"ten": "Phòng ngủ của Bi",
+"loai": "Gốc",
+"tap": 33,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BC024",
+"nhom": "Bối cảnh",
+"con": "Trong nhà",
+"ten": "Phòng ngủ của Bi – phòng gác mái",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Vừa",
+"dot": 4
+},
+{
+"ma": "BC025",
+"nhom": "Bối cảnh",
+"con": "Trong nhà",
+"ten": "Phòng ngủ của Bi – phòng ngủ đêm trăng",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Vừa",
+"dot": 6
+},
+{
+"ma": "BC026",
+"nhom": "Bối cảnh",
+"con": "Trong nhà",
+"ten": "Phòng ngủ của Bi – phòng chung với Mít",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Vừa",
+"dot": 9
+},
+{
+"ma": "BC027",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Đường làng",
+"loai": "Gốc",
+"tap": 32,
+"kho": "Khó",
+"dot": 1
+},
+{
+"ma": "BC028",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Đường làng – ven kênh rạch",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "BC029",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Đường làng – đường đất mùa gặt",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Vừa",
+"dot": 6
+},
+{
+"ma": "BC030",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Đường làng – đường làng đêm trăng",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Vừa",
+"dot": 8
+},
+{
+"ma": "BC031",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Chợ",
+"loai": "Gốc",
+"tap": 26,
+"kho": "Khó",
+"dot": 1
+},
+{
+"ma": "BC032",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Chợ – chợ đêm",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Vừa",
+"dot": 6
+},
+{
+"ma": "BC033",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Chợ – chợ nổi trên sông",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Vừa",
+"dot": 9
+},
+{
+"ma": "BC034",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Sân trường và cổng trường",
+"loai": "Gốc",
+"tap": 24,
+"kho": "Khó",
+"dot": 1
+},
+{
+"ma": "BC035",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Sân trường và cổng trường – trường ven biển",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "BC036",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Sân trường và cổng trường – sân trường mùa hè",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Vừa",
+"dot": 6
+},
+{
+"ma": "BC037",
+"nhom": "Bối cảnh",
+"con": "Trong nhà",
+"ten": "Bếp và bàn ăn nhà Bi",
+"loai": "Gốc",
+"tap": 21,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BC038",
+"nhom": "Bối cảnh",
+"con": "Trong nhà",
+"ten": "Bếp và bàn ăn nhà Bi – bếp củi ngoài hiên",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Vừa",
+"dot": 4
+},
+{
+"ma": "BC039",
+"nhom": "Bối cảnh",
+"con": "Trong nhà",
+"ten": "Bếp và bàn ăn nhà Bi – bếp ngày Tết",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BC040",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Quảng trường",
+"loai": "Gốc",
+"tap": 16,
+"kho": "Khó",
+"dot": 1
+},
+{
+"ma": "BC041",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Quảng trường – quảng trường lễ hội",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Vừa",
+"dot": 6
+},
+{
+"ma": "BC042",
+"nhom": "Bối cảnh",
+"con": "Trong nhà",
+"ten": "Nhà ông bà ở quê",
+"loai": "Gốc",
+"tap": 15,
+"kho": "Khó",
+"dot": 1
+},
+{
+"ma": "BC043",
+"nhom": "Bối cảnh",
+"con": "Trong nhà",
+"ten": "Nhà ông bà ở quê – nhà sàn",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Vừa",
+"dot": 5
+},
+{
+"ma": "BC044",
+"nhom": "Bối cảnh",
+"con": "Trong nhà",
+"ten": "Nhà hàng xóm",
+"loai": "Gốc",
+"tap": 12,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BC045",
+"nhom": "Bối cảnh",
+"con": "Trong nhà",
+"ten": "Nhà hàng xóm – nhà vườn đầy hoa",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Vừa",
+"dot": 8
+},
+{
+"ma": "BC046",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Sân bóng, sân thi đấu",
+"loai": "Gốc",
+"tap": 11,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BC047",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Sân bóng, sân thi đấu – nhà thi đấu trong nhà",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Vừa",
+"dot": 9
+},
+{
+"ma": "BC048",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Ngã tư đông xe",
+"loai": "Gốc",
+"tap": 10,
+"kho": "Khó",
+"dot": 1
+},
+{
+"ma": "BC049",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Rừng và rừng tre",
+"loai": "Gốc",
+"tap": 10,
+"kho": "Khó",
+"dot": 1
+},
+{
+"ma": "BC050",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Bến sông và cầu gỗ",
+"loai": "Gốc",
+"tap": 9,
+"kho": "Khó",
+"dot": 1
+},
+{
+"ma": "BC051",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Đồi núi, vách đá",
+"loai": "Gốc",
+"tap": 7,
+"kho": "Khó",
+"dot": 1
+},
+{
+"ma": "BC052",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Bãi biển, làng chài",
+"loai": "Gốc",
+"tap": 6,
+"kho": "Khó",
+"dot": 1
+},
+{
+"ma": "BC053",
+"nhom": "Bối cảnh",
+"con": "Trong nhà",
+"ten": "Hành lang trường",
+"loai": "Gốc",
+"tap": 6,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BC054",
+"nhom": "Bối cảnh",
+"con": "Trong nhà",
+"ten": "Hội trường trường học",
+"loai": "Gốc",
+"tap": 6,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BC055",
+"nhom": "Bối cảnh",
+"con": "Trong nhà",
+"ten": "Nhà phú hộ thời xưa",
+"loai": "Gốc",
+"tap": 5,
+"kho": "Khó",
+"dot": 1
+},
+{
+"ma": "BC056",
+"nhom": "Bối cảnh",
+"con": "Trong nhà",
+"ten": "Ngân hàng thị trấn",
+"loai": "Gốc",
+"tap": 4,
+"kho": "Khó",
+"dot": 1
+},
+{
+"ma": "BC057",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Trên mây",
+"loai": "Gốc",
+"tap": 4,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BC058",
+"nhom": "Bối cảnh",
+"con": "Trong nhà",
+"ten": "Tiệm sửa xe của bố",
+"loai": "Gốc",
+"tap": 3,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BC059",
+"nhom": "Bối cảnh",
+"con": "Trong nhà",
+"ten": "Căn nhà cũ số 13",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BC060",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Phố trên lưng rùa",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Khó",
+"dot": 1
+},
+{
+"ma": "BC061",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Đồng ruộng",
+"loai": "Gốc",
+"tap": 16,
+"kho": "Vừa",
+"dot": 6
+},
+{
+"ma": "BC062",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Đồng ruộng – ruộng bậc thang",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Vừa",
+"dot": 8
+},
+{
+"ma": "BC063",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Thế giới giấc mơ",
+"loai": "Gốc",
+"tap": 4,
+"kho": "Khó",
+"dot": 6
+},
+{
+"ma": "BC064",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Hồ và ao làng",
+"loai": "Gốc",
+"tap": 3,
+"kho": "Vừa",
+"dot": 6
+},
+{
+"ma": "BC065",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Công viên, vườn hoa",
+"loai": "Gốc",
+"tap": 11,
+"kho": "Vừa",
+"dot": 7
+},
+{
+"ma": "BC066",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Công viên, vườn hoa – công viên mùa thu",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Vừa",
+"dot": 10
+},
+{
+"ma": "BC067",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Sân khấu hội làng",
+"loai": "Gốc",
+"tap": 10,
+"kho": "Khó",
+"dot": 7
+},
+{
+"ma": "BC068",
+"nhom": "Bối cảnh",
+"con": "Trong nhà",
+"ten": "Quán bún của mẹ",
+"loai": "Gốc",
+"tap": 9,
+"kho": "Vừa",
+"dot": 7
+},
+{
+"ma": "BC069",
+"nhom": "Bối cảnh",
+"con": "Trong nhà",
+"ten": "Phòng tắm",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 7
+},
+{
+"ma": "BC070",
+"nhom": "Bối cảnh",
+"con": "Trong nhà",
+"ten": "Tiệm tạp hóa và kẹo",
+"loai": "Gốc",
+"tap": 11,
+"kho": "Vừa",
+"dot": 8
+},
+{
+"ma": "BC071",
+"nhom": "Bối cảnh",
+"con": "Trong nhà",
+"ten": "Tiệm tạp hóa và kẹo – tiệm kẹo cổ tích",
+"loai": "Biến thể",
+"tap": 0,
+"kho": "Vừa",
+"dot": 9
+},
+{
+"ma": "BC072",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Cây đa, giếng nước, đình làng",
+"loai": "Gốc",
+"tap": 9,
+"kho": "Khó",
+"dot": 8
+},
+{
+"ma": "BC073",
+"nhom": "Bối cảnh",
+"con": "Trong nhà",
+"ten": "Văn phòng",
+"loai": "Gốc",
+"tap": 8,
+"kho": "Vừa",
+"dot": 9
+},
+{
+"ma": "BC074",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Mái nhà phố",
+"loai": "Gốc",
+"tap": 4,
+"kho": "Vừa",
+"dot": 9
+},
+{
+"ma": "BC075",
+"nhom": "Bối cảnh",
+"con": "Trong nhà",
+"ten": "Trạm xá và nhà dưỡng lão",
+"loai": "Gốc",
+"tap": 4,
+"kho": "Vừa",
+"dot": 9
+},
+{
+"ma": "BC076",
+"nhom": "Bối cảnh",
+"con": "Trong nhà",
+"ten": "Thư viện",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Vừa",
+"dot": 9
+},
+{
+"ma": "BC077",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Làng tuyết",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 9
+},
+{
+"ma": "BC078",
+"nhom": "Bối cảnh",
+"con": "Trong nhà",
+"ten": "Lò bánh mì",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 9
+},
+{
+"ma": "BC079",
+"nhom": "Bối cảnh",
+"con": "Trong nhà",
+"ten": "Quán net",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 9
+},
+{
+"ma": "BC080",
+"nhom": "Bối cảnh",
+"con": "Trong nhà",
+"ten": "Phủ quan thời xưa",
+"loai": "Gốc",
+"tap": 3,
+"kho": "Khó",
+"dot": 10
+},
+{
+"ma": "BC081",
+"nhom": "Bối cảnh",
+"con": "Trong nhà",
+"ten": "Cung vua",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Khó",
+"dot": 10
+},
+{
+"ma": "BC082",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Ga đồ vật bị lãng quên",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Khó",
+"dot": 10
+},
+{
+"ma": "BC083",
+"nhom": "Bối cảnh",
+"con": "Trong nhà",
+"ten": "Quán trọ trên đồi",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 10
+},
+{
+"ma": "BC084",
+"nhom": "Bối cảnh",
+"con": "Trong nhà",
+"ten": "Toa tàu đêm",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Khó",
+"dot": 10
+},
+{
+"ma": "BC085",
+"nhom": "Bối cảnh",
+"con": "Trong nhà",
+"ten": "Trong xe buýt",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 10
+},
+{
+"ma": "BC086",
+"nhom": "Bối cảnh",
+"con": "Trong nhà",
+"ten": "Trong đường cống",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "DO001",
+"nhom": "Đồ trong bối cảnh",
+"con": "Dùng ở nhiều bối cảnh",
+"ten": "Ghế đá",
+"loai": "Gốc",
+"tap": 119,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO002",
+"nhom": "Đồ trong bối cảnh",
+"con": "Dùng ở nhiều bối cảnh",
+"ten": "Cột điện",
+"loai": "Gốc",
+"tap": 99,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO003",
+"nhom": "Đồ trong bối cảnh",
+"con": "Dùng ở nhiều bối cảnh",
+"ten": "Đèn đường",
+"loai": "Gốc",
+"tap": 93,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO004",
+"nhom": "Đồ trong bối cảnh",
+"con": "Dùng ở nhiều bối cảnh",
+"ten": "Biển hiệu",
+"loai": "Gốc",
+"tap": 90,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO005",
+"nhom": "Đồ trong bối cảnh",
+"con": "Dùng ở nhiều bối cảnh",
+"ten": "Xe máy",
+"loai": "Gốc",
+"tap": 86,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "DO006",
+"nhom": "Đồ trong bối cảnh",
+"con": "Dùng ở nhiều bối cảnh",
+"ten": "Ô tô",
+"loai": "Gốc",
+"tap": 85,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "DO007",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Thùng rác",
+"loai": "Gốc",
+"tap": 82,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO008",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Dây điện phố",
+"loai": "Gốc",
+"tap": 81,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO009",
+"nhom": "Đồ trong bối cảnh",
+"con": "Dùng ở nhiều bối cảnh",
+"ten": "Cửa sổ",
+"loai": "Gốc",
+"tap": 78,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO010",
+"nhom": "Đồ trong bối cảnh",
+"con": "Dùng ở nhiều bối cảnh",
+"ten": "Hàng rào",
+"loai": "Gốc",
+"tap": 66,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO011",
+"nhom": "Đồ trong bối cảnh",
+"con": "Dùng ở nhiều bối cảnh",
+"ten": "Ảnh gia đình",
+"loai": "Gốc",
+"tap": 54,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO012",
+"nhom": "Đồ trong bối cảnh",
+"con": "Dùng ở nhiều bối cảnh",
+"ten": "Cửa gỗ",
+"loai": "Gốc",
+"tap": 53,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO013",
+"nhom": "Đồ trong bối cảnh",
+"con": "Dùng ở nhiều bối cảnh",
+"ten": "Sofa gỗ",
+"loai": "Gốc",
+"tap": 53,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO014",
+"nhom": "Đồ trong bối cảnh",
+"con": "Dùng ở nhiều bối cảnh",
+"ten": "Chậu cây",
+"loai": "Gốc",
+"tap": 48,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO015",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Bàn trà",
+"loai": "Gốc",
+"tap": 45,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO016",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Quạt điện",
+"loai": "Gốc",
+"tap": 45,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO017",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Tivi",
+"loai": "Gốc",
+"tap": 45,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO018",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Tủ kệ",
+"loai": "Gốc",
+"tap": 45,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO019",
+"nhom": "Đồ trong bối cảnh",
+"con": "Dùng ở nhiều bối cảnh",
+"ten": "Đống rơm",
+"loai": "Gốc",
+"tap": 45,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO020",
+"nhom": "Đồ trong bối cảnh",
+"con": "Dùng ở nhiều bối cảnh",
+"ten": "Dây phơi",
+"loai": "Gốc",
+"tap": 41,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO021",
+"nhom": "Đồ trong bối cảnh",
+"con": "Dùng ở nhiều bối cảnh",
+"ten": "Luống rau",
+"loai": "Gốc",
+"tap": 41,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO022",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Bàn giáo viên",
+"loai": "Gốc",
+"tap": 40,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO023",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Bàn học",
+"loai": "Gốc",
+"tap": 40,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO024",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Bảng đen",
+"loai": "Gốc",
+"tap": 40,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO025",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Chum nước",
+"loai": "Gốc",
+"tap": 40,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO026",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Cổng nhà",
+"loai": "Gốc",
+"tap": 40,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO027",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Ghế học sinh",
+"loai": "Gốc",
+"tap": 40,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO028",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Quạt trần",
+"loai": "Gốc",
+"tap": 40,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO029",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Tranh treo lớp",
+"loai": "Gốc",
+"tap": 40,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO030",
+"nhom": "Đồ trong bối cảnh",
+"con": "Dùng ở nhiều bối cảnh",
+"ten": "Cây dừa",
+"loai": "Gốc",
+"tap": 38,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO031",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Chăn bông",
+"loai": "Gốc",
+"tap": 34,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO032",
+"nhom": "Đồ trong bối cảnh",
+"con": "Dùng ở nhiều bối cảnh",
+"ten": "Giường",
+"loai": "Gốc",
+"tap": 34,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO033",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Gối",
+"loai": "Gốc",
+"tap": 34,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO034",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Bàn học nhỏ",
+"loai": "Gốc",
+"tap": 33,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO035",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Giá đồ chơi",
+"loai": "Gốc",
+"tap": 33,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO036",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Tủ quần áo",
+"loai": "Gốc",
+"tap": 33,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO037",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Đèn ngủ",
+"loai": "Gốc",
+"tap": 33,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO038",
+"nhom": "Đồ trong bối cảnh",
+"con": "Dùng ở nhiều bối cảnh",
+"ten": "Bàn ăn",
+"loai": "Gốc",
+"tap": 32,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO039",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Cây cổ thụ",
+"loai": "Gốc",
+"tap": 32,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO040",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Cống gạch",
+"loai": "Gốc",
+"tap": 32,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO041",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Cái cân",
+"loai": "Gốc",
+"tap": 27,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO042",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Giỏ đi chợ",
+"loai": "Gốc",
+"tap": 26,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO043",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Mái bạt",
+"loai": "Gốc",
+"tap": 26,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO044",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Quang gánh",
+"loai": "Gốc",
+"tap": 26,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO045",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Sạp cá",
+"loai": "Gốc",
+"tap": 26,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO046",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Sạp hoa quả",
+"loai": "Gốc",
+"tap": 26,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO047",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Sạp rau",
+"loai": "Gốc",
+"tap": 26,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO048",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Cây phượng",
+"loai": "Gốc",
+"tap": 24,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO049",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Cổng trường",
+"loai": "Gốc",
+"tap": 24,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO050",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Cột cờ",
+"loai": "Gốc",
+"tap": 24,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO051",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Trống trường",
+"loai": "Gốc",
+"tap": 24,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO052",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Tường rào vàng",
+"loai": "Gốc",
+"tap": 24,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO053",
+"nhom": "Đồ trong bối cảnh",
+"con": "Dùng ở nhiều bối cảnh",
+"ten": "Bảng thông báo",
+"loai": "Gốc",
+"tap": 23,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO054",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Ghế gỗ",
+"loai": "Gốc",
+"tap": 23,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO055",
+"nhom": "Đồ trong bối cảnh",
+"con": "Dùng ở nhiều bối cảnh",
+"ten": "Bồn rửa",
+"loai": "Gốc",
+"tap": 22,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO056",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Chồng bát",
+"loai": "Gốc",
+"tap": 22,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO057",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Bếp ga",
+"loai": "Gốc",
+"tap": 21,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO058",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Chạn bát",
+"loai": "Gốc",
+"tap": 21,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO059",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Nồi cơm",
+"loai": "Gốc",
+"tap": 21,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO060",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Tủ lạnh",
+"loai": "Gốc",
+"tap": 21,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO061",
+"nhom": "Đồ trong bối cảnh",
+"con": "Dùng ở nhiều bối cảnh",
+"ten": "Đồng hồ tháp",
+"loai": "Gốc",
+"tap": 20,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO062",
+"nhom": "Đồ trong bối cảnh",
+"con": "Dùng ở nhiều bối cảnh",
+"ten": "Đèn dầu",
+"loai": "Gốc",
+"tap": 19,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO063",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Chõng tre",
+"loai": "Gốc",
+"tap": 16,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO064",
+"nhom": "Đồ trong bối cảnh",
+"con": "Dùng ở nhiều bối cảnh",
+"ten": "Sân khấu gỗ",
+"loai": "Gốc",
+"tap": 16,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO065",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Đài phun nước",
+"loai": "Gốc",
+"tap": 16,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO066",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Bếp củi",
+"loai": "Gốc",
+"tap": 15,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO067",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Bộ phản gỗ",
+"loai": "Gốc",
+"tap": 15,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO068",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Hiên gạch",
+"loai": "Gốc",
+"tap": 15,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO069",
+"nhom": "Đồ trong bối cảnh",
+"con": "Dùng ở nhiều bối cảnh",
+"ten": "Thuyền gỗ",
+"loai": "Gốc",
+"tap": 15,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "DO070",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Tủ chè",
+"loai": "Gốc",
+"tap": 15,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO071",
+"nhom": "Đồ trong bối cảnh",
+"con": "Dùng ở nhiều bối cảnh",
+"ten": "Lưới cá",
+"loai": "Gốc",
+"tap": 14,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO072",
+"nhom": "Đồ trong bối cảnh",
+"con": "Dùng ở nhiều bối cảnh",
+"ten": "Lau sậy",
+"loai": "Gốc",
+"tap": 12,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO073",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Biển báo giao thông",
+"loai": "Gốc",
+"tap": 11,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO074",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Bảng tỉ số",
+"loai": "Gốc",
+"tap": 11,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO075",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Cờ góc",
+"loai": "Gốc",
+"tap": 11,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO076",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Khung thành",
+"loai": "Gốc",
+"tap": 11,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO077",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Khán đài",
+"loai": "Gốc",
+"tap": 11,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO078",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Xe buýt",
+"loai": "Gốc",
+"tap": 11,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "DO079",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Cây rừng",
+"loai": "Gốc",
+"tap": 10,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO080",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Gốc cây",
+"loai": "Gốc",
+"tap": 10,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO081",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Khóm tre",
+"loai": "Gốc",
+"tap": 10,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO082",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Lối mòn",
+"loai": "Gốc",
+"tap": 10,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO083",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Nấm",
+"loai": "Gốc",
+"tap": 10,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO084",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Vạch kẻ đường",
+"loai": "Gốc",
+"tap": 10,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO085",
+"nhom": "Đồ trong bối cảnh",
+"con": "Dùng ở nhiều bối cảnh",
+"ten": "Đá tảng",
+"loai": "Gốc",
+"tap": 10,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO086",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Đèn giao thông",
+"loai": "Gốc",
+"tap": 10,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO087",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Cầu gỗ",
+"loai": "Gốc",
+"tap": 9,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO088",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Cọc buộc thuyền",
+"loai": "Gốc",
+"tap": 9,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO089",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Biển chỉ đường",
+"loai": "Gốc",
+"tap": 8,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO090",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Bục phát biểu",
+"loai": "Gốc",
+"tap": 8,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO091",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Bậc thang đá",
+"loai": "Gốc",
+"tap": 7,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO092",
+"nhom": "Đồ trong bối cảnh",
+"con": "Dùng ở nhiều bối cảnh",
+"ten": "Cây thông",
+"loai": "Gốc",
+"tap": 7,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO093",
+"nhom": "Đồ trong bối cảnh",
+"con": "Dùng ở nhiều bối cảnh",
+"ten": "Ghế chờ",
+"loai": "Gốc",
+"tap": 7,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO094",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Dãy cửa lớp",
+"loai": "Gốc",
+"tap": 6,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO095",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Ghế hội trường",
+"loai": "Gốc",
+"tap": 6,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO096",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Màn nhung",
+"loai": "Gốc",
+"tap": 6,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO097",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Phao bơi",
+"loai": "Gốc",
+"tap": 6,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO098",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Thúng chai",
+"loai": "Gốc",
+"tap": 6,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO099",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Tủ giày",
+"loai": "Gốc",
+"tap": 6,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO100",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Đèn sân khấu",
+"loai": "Gốc",
+"tap": 6,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO101",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Đèn tuýp",
+"loai": "Gốc",
+"tap": 6,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO102",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Bình gốm lớn",
+"loai": "Gốc",
+"tap": 5,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO103",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Cổng son",
+"loai": "Gốc",
+"tap": 5,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO104",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Hòn non bộ",
+"loai": "Gốc",
+"tap": 5,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO105",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Sập gụ",
+"loai": "Gốc",
+"tap": 5,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO106",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Bàn tiếp dân",
+"loai": "Gốc",
+"tap": 4,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO107",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Bục mây",
+"loai": "Gốc",
+"tap": 4,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO108",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Cổng mây",
+"loai": "Gốc",
+"tap": 4,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO109",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Cột đá",
+"loai": "Gốc",
+"tap": 4,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO110",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Cửa hầm két",
+"loai": "Gốc",
+"tap": 4,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO111",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Quầy giao dịch",
+"loai": "Gốc",
+"tap": 4,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO112",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Thỏi vàng",
+"loai": "Gốc",
+"tap": 4,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO113",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Giá dụng cụ",
+"loai": "Gốc",
+"tap": 3,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO114",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Hộp đồ nghề",
+"loai": "Gốc",
+"tap": 3,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO115",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Lốp xe",
+"loai": "Gốc",
+"tap": 3,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO116",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Cửa gỗ mục",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO117",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Mạng nhện",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO118",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Đèn chùm",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO119",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Đồ phủ vải",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO120",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Mai rùa khổng lồ",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO121",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Neo thuyền",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DO122",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Bảng giá",
+"loai": "Gốc",
+"tap": 11,
+"kho": "Dễ",
+"dot": 3
+},
+{
+"ma": "DO123",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Tô bún",
+"loai": "Gốc",
+"tap": 10,
+"kho": "Dễ",
+"dot": 3
+},
+{
+"ma": "DO124",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Gương",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 5
+},
+{
+"ma": "DO125",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Bờ ruộng",
+"loai": "Gốc",
+"tap": 16,
+"kho": "Dễ",
+"dot": 6
+},
+{
+"ma": "DO126",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Khóm lúa",
+"loai": "Gốc",
+"tap": 16,
+"kho": "Dễ",
+"dot": 6
+},
+{
+"ma": "DO127",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Lều canh",
+"loai": "Gốc",
+"tap": 16,
+"kho": "Dễ",
+"dot": 6
+},
+{
+"ma": "DO128",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Máy bơm",
+"loai": "Gốc",
+"tap": 16,
+"kho": "Dễ",
+"dot": 6
+},
+{
+"ma": "DO129",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Cầu thang lơ lửng",
+"loai": "Gốc",
+"tap": 4,
+"kho": "Dễ",
+"dot": 6
+},
+{
+"ma": "DO130",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Cửa lơ lửng",
+"loai": "Gốc",
+"tap": 4,
+"kho": "Dễ",
+"dot": 6
+},
+{
+"ma": "DO131",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Đảo bay",
+"loai": "Gốc",
+"tap": 4,
+"kho": "Dễ",
+"dot": 6
+},
+{
+"ma": "DO132",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Cầu ao",
+"loai": "Gốc",
+"tap": 3,
+"kho": "Dễ",
+"dot": 6
+},
+{
+"ma": "DO133",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Khóm sen",
+"loai": "Gốc",
+"tap": 3,
+"kho": "Dễ",
+"dot": 6
+},
+{
+"ma": "DO134",
+"nhom": "Đồ trong bối cảnh",
+"con": "Dùng ở nhiều bối cảnh",
+"ten": "Ghế nhựa",
+"loai": "Gốc",
+"tap": 19,
+"kho": "Dễ",
+"dot": 7
+},
+{
+"ma": "DO135",
+"nhom": "Đồ trong bối cảnh",
+"con": "Dùng ở nhiều bối cảnh",
+"ten": "Cờ phướn",
+"loai": "Gốc",
+"tap": 13,
+"kho": "Dễ",
+"dot": 7
+},
+{
+"ma": "DO136",
+"nhom": "Đồ trong bối cảnh",
+"con": "Dùng ở nhiều bối cảnh",
+"ten": "Đèn lồng",
+"loai": "Gốc",
+"tap": 12,
+"kho": "Dễ",
+"dot": 7
+},
+{
+"ma": "DO137",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Cây cảnh",
+"loai": "Gốc",
+"tap": 11,
+"kho": "Dễ",
+"dot": 7
+},
+{
+"ma": "DO138",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Cầu trượt",
+"loai": "Gốc",
+"tap": 11,
+"kho": "Dễ",
+"dot": 7
+},
+{
+"ma": "DO139",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Ghế xích đu",
+"loai": "Gốc",
+"tap": 11,
+"kho": "Dễ",
+"dot": 7
+},
+{
+"ma": "DO140",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Luống hoa",
+"loai": "Gốc",
+"tap": 11,
+"kho": "Dễ",
+"dot": 7
+},
+{
+"ma": "DO141",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Quầy trò chơi",
+"loai": "Gốc",
+"tap": 10,
+"kho": "Dễ",
+"dot": 7
+},
+{
+"ma": "DO142",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Bàn nhựa",
+"loai": "Gốc",
+"tap": 9,
+"kho": "Dễ",
+"dot": 7
+},
+{
+"ma": "DO143",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Nồi nước dùng",
+"loai": "Gốc",
+"tap": 9,
+"kho": "Dễ",
+"dot": 7
+},
+{
+"ma": "DO144",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Tủ kính quán",
+"loai": "Gốc",
+"tap": 9,
+"kho": "Dễ",
+"dot": 7
+},
+{
+"ma": "DO145",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Bồn tắm",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 7
+},
+{
+"ma": "DO146",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Gạch men",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 7
+},
+{
+"ma": "DO147",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Hũ kẹo",
+"loai": "Gốc",
+"tap": 11,
+"kho": "Dễ",
+"dot": 8
+},
+{
+"ma": "DO148",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Kệ hàng",
+"loai": "Gốc",
+"tap": 11,
+"kho": "Dễ",
+"dot": 8
+},
+{
+"ma": "DO149",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Quầy hàng",
+"loai": "Gốc",
+"tap": 11,
+"kho": "Dễ",
+"dot": 8
+},
+{
+"ma": "DO150",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Tủ kem",
+"loai": "Gốc",
+"tap": 11,
+"kho": "Dễ",
+"dot": 8
+},
+{
+"ma": "DO151",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Chuông đồng",
+"loai": "Gốc",
+"tap": 9,
+"kho": "Dễ",
+"dot": 8
+},
+{
+"ma": "DO152",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Cây đa",
+"loai": "Gốc",
+"tap": 9,
+"kho": "Dễ",
+"dot": 8
+},
+{
+"ma": "DO153",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Giếng làng",
+"loai": "Gốc",
+"tap": 9,
+"kho": "Dễ",
+"dot": 8
+},
+{
+"ma": "DO154",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Mái đình",
+"loai": "Gốc",
+"tap": 9,
+"kho": "Dễ",
+"dot": 8
+},
+{
+"ma": "DO155",
+"nhom": "Đồ trong bối cảnh",
+"con": "Dùng ở nhiều bối cảnh",
+"ten": "Máy tính",
+"loai": "Gốc",
+"tap": 9,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "DO156",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Bàn làm việc",
+"loai": "Gốc",
+"tap": 8,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "DO157",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Bình nước",
+"loai": "Gốc",
+"tap": 8,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "DO158",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Ghế giám đốc",
+"loai": "Gốc",
+"tap": 8,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "DO159",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Tủ hồ sơ",
+"loai": "Gốc",
+"tap": 8,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "DO160",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Điện thoại bàn",
+"loai": "Gốc",
+"tap": 8,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "DO161",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Bồn nước",
+"loai": "Gốc",
+"tap": 4,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "DO162",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Giường bệnh",
+"loai": "Gốc",
+"tap": 4,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "DO163",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Mái ngói",
+"loai": "Gốc",
+"tap": 4,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "DO164",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Quầy trực",
+"loai": "Gốc",
+"tap": 4,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "DO165",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Tủ thuốc",
+"loai": "Gốc",
+"tap": 4,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "DO166",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Xe lăn",
+"loai": "Gốc",
+"tap": 4,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "DO167",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Ăng ten",
+"loai": "Gốc",
+"tap": 4,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "DO168",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Bàn đọc",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "DO169",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Chồng sách",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "DO170",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Kệ sách",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "DO171",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Đèn bàn",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "DO172",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Bàn nhào bột",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "DO173",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Ghế xoay",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "DO174",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Giá bánh",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "DO175",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Lò nướng bánh",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "DO176",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Người tuyết",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "DO177",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Nhà gỗ phủ tuyết",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "DO178",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Tai nghe",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "DO179",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Xe trượt",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "DO180",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Bàn xử án",
+"loai": "Gốc",
+"tap": 3,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "DO181",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Ghế quan",
+"loai": "Gốc",
+"tap": 3,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "DO182",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Trống lệnh",
+"loai": "Gốc",
+"tap": 3,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "DO183",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Biển ga",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "DO184",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Cột sơn son",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "DO185",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Cửa sổ tàu",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "DO186",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Cửa xe",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "DO187",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Ghế tàu",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "DO188",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Ghế xe buýt",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "DO189",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Giá đồ thất lạc",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "DO190",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Hành lý",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "DO191",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Lò sưởi",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "DO192",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Ngai vàng",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 10
+},
+{
+"ma": "DO193",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Nắp cống",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "DO194",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Quầy trọ",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "DO195",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Tay vịn",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "DO196",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Thang sắt",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "DO197",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Thảm đỏ",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "DO198",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Đèn toa",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "DO199",
+"nhom": "Đồ trong bối cảnh",
+"con": "Riêng một bối cảnh",
+"ten": "Ống cống",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "DC001",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Đèn pin",
+"loai": "Gốc",
+"tap": 8,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DC002",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Ô che mưa",
+"loai": "Gốc",
+"tap": 7,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DC003",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Bài kiểm tra",
+"loai": "Gốc",
+"tap": 6,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DC004",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Cành đào",
+"loai": "Gốc",
+"tap": 4,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DC005",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Bánh chưng",
+"loai": "Gốc",
+"tap": 3,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DC006",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Con diều",
+"loai": "Gốc",
+"tap": 3,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DC007",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Đồng hồ bấm giờ",
+"loai": "Gốc",
+"tap": 3,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DC008",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Dây kéo co",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DC009",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Giấy mời họp",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DC010",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Sổ liên lạc",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DC011",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Vé số",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DC012",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Ví",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DC013",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Bong bóng khổng lồ",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "DC014",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Bàn tính",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DC015",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Bẫy chuột",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DC016",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Chuông nhỏ",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DC017",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Cuốn lịch",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DC018",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Cây sào",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DC019",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Cây tiền lá",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "DC020",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Cây tre trăm đốt",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Khó",
+"dot": 1
+},
+{
+"ma": "DC021",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Còi xe",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DC022",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Cưa",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DC023",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Cầu bằng khối vuông",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Khó",
+"dot": 1
+},
+{
+"ma": "DC024",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Dây buộc",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DC025",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Kẹo rơi",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DC026",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Máy chiếu phim",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "DC027",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Nồi bánh chưng khổng lồ",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Khó",
+"dot": 1
+},
+{
+"ma": "DC028",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Phấn",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DC029",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Rìu",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DC030",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Thang máy",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "DC031",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Tóc siêu dài",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "DC032",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Tù và",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DC033",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Vương miện",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DC034",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Xe cẩu",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Khó",
+"dot": 1
+},
+{
+"ma": "DC035",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Áo mưa",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DC036",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Ống pháo hoa",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DC037",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Ủng",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "DC038",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Mâm cơm",
+"loai": "Gốc",
+"tap": 6,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "DC039",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Hộp quà",
+"loai": "Gốc",
+"tap": 5,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "DC040",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Bánh sinh nhật",
+"loai": "Gốc",
+"tap": 4,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "DC041",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Gấu bông",
+"loai": "Gốc",
+"tap": 3,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "DC042",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Quả bóng đá",
+"loai": "Gốc",
+"tap": 3,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "DC043",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Đồng hồ treo tường",
+"loai": "Gốc",
+"tap": 3,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "DC044",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Bảng tên phát sáng",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "DC045",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Bộ đếm trên cổ tay",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "DC046",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Lọ mực",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "DC047",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Thước đo chiều cao",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "DC048",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Vali",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "DC049",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Võng",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "DC050",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Vỏ chuối",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "DC051",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Ô tô đồ chơi",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "DC052",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Bàn học biết đi",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "DC053",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Chè",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "DC054",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Cuộn dây điện",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "DC055",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Cột điện biết đi",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Khó",
+"dot": 2
+},
+{
+"ma": "DC056",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "La bàn",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "DC057",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Nạng",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "DC058",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Nồi cơm điện biết nói",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "DC059",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Nồi đất biết nói",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "DC060",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Đồng hồ báo thức biết nói",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "DC061",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Đôi dép tổ ong",
+"loai": "Gốc",
+"tap": 5,
+"kho": "Dễ",
+"dot": 3
+},
+{
+"ma": "DC062",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Lá thư",
+"loai": "Gốc",
+"tap": 4,
+"kho": "Dễ",
+"dot": 3
+},
+{
+"ma": "DC063",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Túi rau",
+"loai": "Gốc",
+"tap": 3,
+"kho": "Dễ",
+"dot": 3
+},
+{
+"ma": "DC064",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Bản đồ",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 3
+},
+{
+"ma": "DC065",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Cặp sách",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 3
+},
+{
+"ma": "DC066",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Hòm thư",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 3
+},
+{
+"ma": "DC067",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Thuyền giấy",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 3
+},
+{
+"ma": "DC068",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Túi phút",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 3
+},
+{
+"ma": "DC069",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Bình chữa cháy",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 3
+},
+{
+"ma": "DC070",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Bình tưới cây",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 3
+},
+{
+"ma": "DC071",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Chuông cửa",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 3
+},
+{
+"ma": "DC072",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Chùm chìa khóa",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 3
+},
+{
+"ma": "DC073",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Cặp sách biết đi",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "DC074",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Cối xay gió",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "DC075",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Gói kẹo",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 3
+},
+{
+"ma": "DC076",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Gậy dò đường",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 3
+},
+{
+"ma": "DC077",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Sách ôn thi",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 3
+},
+{
+"ma": "DC078",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Sổ đen",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 3
+},
+{
+"ma": "DC079",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Chổi",
+"loai": "Gốc",
+"tap": 6,
+"kho": "Dễ",
+"dot": 4
+},
+{
+"ma": "DC080",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Micro",
+"loai": "Gốc",
+"tap": 4,
+"kho": "Dễ",
+"dot": 4
+},
+{
+"ma": "DC081",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Cúp",
+"loai": "Gốc",
+"tap": 3,
+"kho": "Dễ",
+"dot": 4
+},
+{
+"ma": "DC082",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Tờ lịch",
+"loai": "Gốc",
+"tap": 3,
+"kho": "Dễ",
+"dot": 4
+},
+{
+"ma": "DC083",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Bánh trung thu",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 4
+},
+{
+"ma": "DC084",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Bình hoa",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 4
+},
+{
+"ma": "DC085",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Que kem",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 4
+},
+{
+"ma": "DC086",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Xe đạp trẻ em",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Vừa",
+"dot": 4
+},
+{
+"ma": "DC087",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Ba lô",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 4
+},
+{
+"ma": "DC088",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Bao muối",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 4
+},
+{
+"ma": "DC089",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Biển số nhà",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 4
+},
+{
+"ma": "DC090",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Chiếc đĩa cổ",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 4
+},
+{
+"ma": "DC091",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Chảo muối",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 4
+},
+{
+"ma": "DC092",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Dưa hấu",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 4
+},
+{
+"ma": "DC093",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Giày biết đi",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 4
+},
+{
+"ma": "DC094",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Kính lão",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 4
+},
+{
+"ma": "DC095",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Máy ảnh",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 4
+},
+{
+"ma": "DC096",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Trang phục múa",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 4
+},
+{
+"ma": "DC097",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Truyện tranh",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 4
+},
+{
+"ma": "DC098",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Tờ báo",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 4
+},
+{
+"ma": "DC099",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Vòng cổ chó",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 4
+},
+{
+"ma": "DC100",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Áo len mẹ may",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 4
+},
+{
+"ma": "DC101",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Đèn lồng khổng lồ",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 4
+},
+{
+"ma": "DC102",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Đèn ông sao",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 4
+},
+{
+"ma": "DC103",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Ổ điện",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 4
+},
+{
+"ma": "DC104",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Xô nước",
+"loai": "Gốc",
+"tap": 3,
+"kho": "Dễ",
+"dot": 5
+},
+{
+"ma": "DC105",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Ấm trà",
+"loai": "Gốc",
+"tap": 3,
+"kho": "Dễ",
+"dot": 5
+},
+{
+"ma": "DC106",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Bàn chải đánh răng",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 5
+},
+{
+"ma": "DC107",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Bút chì",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 5
+},
+{
+"ma": "DC108",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Cây khế",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Vừa",
+"dot": 5
+},
+{
+"ma": "DC109",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Túi vải to",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 5
+},
+{
+"ma": "DC110",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Vợt bắt ve",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 5
+},
+{
+"ma": "DC111",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Bánh xe chân",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 5
+},
+{
+"ma": "DC112",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Búp bê",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 5
+},
+{
+"ma": "DC113",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Bể cá",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 5
+},
+{
+"ma": "DC114",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Cuộn dây phát sáng",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 5
+},
+{
+"ma": "DC115",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Cúp thi hùng biện",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 5
+},
+{
+"ma": "DC116",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Cổng làng",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 5
+},
+{
+"ma": "DC117",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Dao cạo",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 5
+},
+{
+"ma": "DC118",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Hóa đơn",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 5
+},
+{
+"ma": "DC119",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Lâu đài cát",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 5
+},
+{
+"ma": "DC120",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Lọ muối",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 5
+},
+{
+"ma": "DC121",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Lọ nước hoa",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 5
+},
+{
+"ma": "DC122",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Lọ thủy tinh",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 5
+},
+{
+"ma": "DC123",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Nồi canh",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 5
+},
+{
+"ma": "DC124",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Phiếu bé ngoan biết chạy",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 5
+},
+{
+"ma": "DC125",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Trạm khí tượng",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 5
+},
+{
+"ma": "DC126",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Túi thư",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 5
+},
+{
+"ma": "DC127",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Túi áo không đáy",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Khó",
+"dot": 5
+},
+{
+"ma": "DC128",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Tất lẻ",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 5
+},
+{
+"ma": "DC129",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Vé xem pháo hoa",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 5
+},
+{
+"ma": "DC130",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Xe đạp cũ",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 5
+},
+{
+"ma": "DC131",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Xẻng",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 5
+},
+{
+"ma": "DC132",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Hũ tiền xu",
+"loai": "Gốc",
+"tap": 3,
+"kho": "Dễ",
+"dot": 6
+},
+{
+"ma": "DC133",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Loa giấy",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 6
+},
+{
+"ma": "DC134",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Mâm cỗ Tết",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 6
+},
+{
+"ma": "DC135",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Xe bánh mì",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Vừa",
+"dot": 6
+},
+{
+"ma": "DC136",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Cá khô",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 6
+},
+{
+"ma": "DC137",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Cây đổ",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 6
+},
+{
+"ma": "DC138",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Cầu điều ước",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Khó",
+"dot": 6
+},
+{
+"ma": "DC139",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Cổng trường chưa sơn",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 6
+},
+{
+"ma": "DC140",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Cờ đích",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 6
+},
+{
+"ma": "DC141",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Hoa cải",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 6
+},
+{
+"ma": "DC142",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Hoa héo",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 6
+},
+{
+"ma": "DC143",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Khăn quàng khổng lồ",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 6
+},
+{
+"ma": "DC144",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Khăn tay",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 6
+},
+{
+"ma": "DC145",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Kính cận",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 6
+},
+{
+"ma": "DC146",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Loa cầm tay",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 6
+},
+{
+"ma": "DC147",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Lọ ký ức",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 6
+},
+{
+"ma": "DC148",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Mây cá nhân",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 6
+},
+{
+"ma": "DC149",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Mũ bảo hiểm",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 6
+},
+{
+"ma": "DC150",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Sổ nợ giấc mơ",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 6
+},
+{
+"ma": "DC151",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Thùng sơn",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 6
+},
+{
+"ma": "DC152",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Tấm bảng viết tay",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 6
+},
+{
+"ma": "DC153",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Vở bài tập biết chạy",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 6
+},
+{
+"ma": "DC154",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Xe kem",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 6
+},
+{
+"ma": "DC155",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Xe rùa",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 6
+},
+{
+"ma": "DC156",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Áo trắng",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 6
+},
+{
+"ma": "DC157",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Điện thoại",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 6
+},
+{
+"ma": "DC158",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Còi",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 7
+},
+{
+"ma": "DC159",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Sách cổ tích",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 7
+},
+{
+"ma": "DC160",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Xe tải chuyển nhà",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Vừa",
+"dot": 7
+},
+{
+"ma": "DC161",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Bánh bao",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 7
+},
+{
+"ma": "DC162",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Chuồng gà",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 7
+},
+{
+"ma": "DC163",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Chùm ớt",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 7
+},
+{
+"ma": "DC164",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Măng tre",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 7
+},
+{
+"ma": "DC165",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Mũ rơm",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 7
+},
+{
+"ma": "DC166",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Nôi em bé",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 7
+},
+{
+"ma": "DC167",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Quầy đổi tài",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 7
+},
+{
+"ma": "DC168",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Thiệp cảm ơn",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 7
+},
+{
+"ma": "DC169",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Trứng bạc",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 7
+},
+{
+"ma": "DC170",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Tô phở",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 7
+},
+{
+"ma": "DC171",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Đĩa rau",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 7
+},
+{
+"ma": "DC172",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Gậy tre",
+"loai": "Gốc",
+"tap": 3,
+"kho": "Dễ",
+"dot": 8
+},
+{
+"ma": "DC173",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Hộp màu vẽ",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 8
+},
+{
+"ma": "DC174",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Mẹt bún đậu",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 8
+},
+{
+"ma": "DC175",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Ổ bánh mì",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 8
+},
+{
+"ma": "DC176",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Ban công",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 8
+},
+{
+"ma": "DC177",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Bao lì xì",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 8
+},
+{
+"ma": "DC178",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Bàn ô ăn quan",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 8
+},
+{
+"ma": "DC179",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Bát đũa",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 8
+},
+{
+"ma": "DC180",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Cây biết nói",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 8
+},
+{
+"ma": "DC181",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Cây đu hội làng",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 8
+},
+{
+"ma": "DC182",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Cầu thang",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 8
+},
+{
+"ma": "DC183",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Giáo gỗ",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 8
+},
+{
+"ma": "DC184",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Gầu nước",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 8
+},
+{
+"ma": "DC185",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Khung ảnh",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 8
+},
+{
+"ma": "DC186",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Loa karaoke",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 8
+},
+{
+"ma": "DC187",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Lính gỗ",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 8
+},
+{
+"ma": "DC188",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Mâm cỗ",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 8
+},
+{
+"ma": "DC189",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Nhẫn vàng",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 8
+},
+{
+"ma": "DC190",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Nồi cơm đất",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 8
+},
+{
+"ma": "DC191",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Quầy cho thuê",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 8
+},
+{
+"ma": "DC192",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Vé xem xiếc",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 8
+},
+{
+"ma": "DC193",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Áo mưa biết đi",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 8
+},
+{
+"ma": "DC194",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Đĩa bánh",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 8
+},
+{
+"ma": "DC195",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Bao tuyết",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "DC196",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Bục nhận huy chương",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "DC197",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Cuốn từ điển",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "DC198",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Cây cà chua",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 9
+},
+{
+"ma": "DC199",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Cần câu",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "DC200",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Cốc nước",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "DC201",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Gậy phép",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "DC202",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Hộp nắng",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "DC203",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Mái chèo",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "DC204",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Máy đo tiếng cười",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "DC205",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Nhà mọc tầng",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Khó",
+"dot": 9
+},
+{
+"ma": "DC206",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Nhật ký",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "DC207",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Nút tạm dừng",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "DC208",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Quạt nan",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "DC209",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Sổ sinh nhật",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "DC210",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Túi thuốc",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "DC211",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Kiệu",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Vừa",
+"dot": 10
+},
+{
+"ma": "DC212",
+"nhom": "Đạo cụ riêng",
+"con": "Dùng nhiều tập",
+"ten": "Sổ tiết kiệm",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "DC213",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Chanh",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "DC214",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Chìa khóa phòng",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "DC215",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Cây đàn",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 10
+},
+{
+"ma": "DC216",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Cầu gỗ mới",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "DC217",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Dây dắt trâu",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "DC218",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Giấy nợ",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "DC219",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Hũ đậu",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "DC220",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Hợp đồng",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "DC221",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Kính viễn vọng",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 10
+},
+{
+"ma": "DC222",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Mũ cánh chuồn",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "DC223",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Ngôi sao rơi",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "DC224",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Sổ hẹn",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "DC225",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Sổ khách",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "DC226",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Tàu hỏa",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Khó",
+"dot": 10
+},
+{
+"ma": "DC227",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Vé tàu",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "DC228",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Xô cá",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "DC229",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Áo cũ",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "DC230",
+"nhom": "Đạo cụ riêng",
+"con": "Riêng một tập",
+"ten": "Đơn khiếu nại",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "HU001",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Phát sáng",
+"loai": "Gốc",
+"tap": 45,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "HU002",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Sóng âm nhìn thấy được",
+"loai": "Gốc",
+"tap": 29,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "HU003",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Chữ nổi 3D",
+"loai": "Gốc",
+"tap": 23,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "HU004",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Mưa",
+"loai": "Gốc",
+"tap": 15,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "HU005",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Nước chảy, nước bắn",
+"loai": "Gốc",
+"tap": 15,
+"kho": "Khó",
+"dot": 1
+},
+{
+"ma": "HU006",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Phình to, cao lên",
+"loai": "Gốc",
+"tap": 14,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "HU007",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Thời gian tua nhanh, quay ngược",
+"loai": "Gốc",
+"tap": 12,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "HU008",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Đèn bật tắt, tia điện",
+"loai": "Gốc",
+"tap": 12,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "HU009",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Gió thổi",
+"loai": "Gốc",
+"tap": 11,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "HU010",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Sương mù",
+"loai": "Gốc",
+"tap": 11,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "HU011",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Khói và mùi",
+"loai": "Gốc",
+"tap": 10,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "HU012",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Đổi màu lan dần",
+"loai": "Gốc",
+"tap": 10,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "HU013",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Tiền xu bay",
+"loai": "Gốc",
+"tap": 8,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "HU014",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Người lơ lửng bay",
+"loai": "Gốc",
+"tap": 7,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "HU015",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Chữ Z ngủ",
+"loai": "Gốc",
+"tap": 6,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "HU016",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Lá rơi",
+"loai": "Gốc",
+"tap": 6,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "HU017",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Lửa nhỏ và lửa lớn",
+"loai": "Gốc",
+"tap": 6,
+"kho": "Khó",
+"dot": 1
+},
+{
+"ma": "HU018",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Mọc rễ, mọc cây, mọc tóc",
+"loai": "Gốc",
+"tap": 6,
+"kho": "Khó",
+"dot": 1
+},
+{
+"ma": "HU019",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Pháo hoa, pháo giấy",
+"loai": "Gốc",
+"tap": 6,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "HU020",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Biến hình",
+"loai": "Gốc",
+"tap": 5,
+"kho": "Khó",
+"dot": 1
+},
+{
+"ma": "HU021",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Mây chuyển động",
+"loai": "Gốc",
+"tap": 4,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "HU022",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Mặt đất rung, gập, dịch chuyển",
+"loai": "Gốc",
+"tap": 4,
+"kho": "Khó",
+"dot": 1
+},
+{
+"ma": "HU023",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Cái bóng tự cử động",
+"loai": "Gốc",
+"tap": 3,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "HU024",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Nặng trĩu, lún xuống đất",
+"loai": "Gốc",
+"tap": 3,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "HU025",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Cầu vồng",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "HU026",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Kẹo, quà rơi từ trời",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "HU027",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Tuyết rơi",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "HU028",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Vật nảy tưng tưng",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "HU029",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Bong bóng xà phòng",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "HU030",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Gió bão cuốn",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Khó",
+"dot": 1
+},
+{
+"ma": "HU031",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Đồ vật tự cử động",
+"loai": "Gốc",
+"tap": 30,
+"kho": "Khó",
+"dot": 2
+},
+{
+"ma": "HU032",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Trăng sao, bầu trời đêm động",
+"loai": "Gốc",
+"tap": 9,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "HU033",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Thời gian đứng lại",
+"loai": "Gốc",
+"tap": 4,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "HU034",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Thu nhỏ",
+"loai": "Gốc",
+"tap": 5,
+"kho": "Vừa",
+"dot": 4
+},
+{
+"ma": "HU035",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Nứt vỡ",
+"loai": "Gốc",
+"tap": 3,
+"kho": "Khó",
+"dot": 4
+},
+{
+"ma": "HU036",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Nhìn xuyên vật",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 4
+},
+{
+"ma": "HU037",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Khung cảnh mờ như mơ",
+"loai": "Gốc",
+"tap": 10,
+"kho": "Vừa",
+"dot": 5
+},
+{
+"ma": "HU038",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Biến mất rồi hiện ra",
+"loai": "Gốc",
+"tap": 8,
+"kho": "Vừa",
+"dot": 5
+},
+{
+"ma": "HU039",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Vệt tốc độ",
+"loai": "Gốc",
+"tap": 7,
+"kho": "Vừa",
+"dot": 5
+},
+{
+"ma": "HU040",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Sấm chớp",
+"loai": "Gốc",
+"tap": 5,
+"kho": "Vừa",
+"dot": 5
+},
+{
+"ma": "HU041",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Mặt gương, mặt nước phản chiếu",
+"loai": "Gốc",
+"tap": 3,
+"kho": "Khó",
+"dot": 5
+},
+{
+"ma": "HU042",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Cát chảy",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Khó",
+"dot": 5
+},
+{
+"ma": "HU043",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Dây ánh sáng",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 5
+},
+{
+"ma": "HU044",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Hoa nở, hoa héo",
+"loai": "Gốc",
+"tap": 5,
+"kho": "Vừa",
+"dot": 6
+},
+{
+"ma": "HU045",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Bụi tung",
+"loai": "Gốc",
+"tap": 3,
+"kho": "Vừa",
+"dot": 6
+},
+{
+"ma": "HU046",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Mưa đá",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 6
+},
+{
+"ma": "HU047",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Nắng chói",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Vừa",
+"dot": 6
+},
+{
+"ma": "BK001",
+"nhom": "Bộ ghép dùng chung",
+"con": "Khung thân nhân vật",
+"ten": "Khung thân nhân vật: trẻ em",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Khó",
+"dot": 1
+},
+{
+"ma": "BK002",
+"nhom": "Bộ ghép dùng chung",
+"con": "Khung thân nhân vật",
+"ten": "Khung thân nhân vật: người lớn dáng gầy",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Khó",
+"dot": 1
+},
+{
+"ma": "BK003",
+"nhom": "Bộ ghép dùng chung",
+"con": "Khung thân nhân vật",
+"ten": "Khung thân nhân vật: người lớn dáng tròn",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Khó",
+"dot": 1
+},
+{
+"ma": "BK004",
+"nhom": "Bộ ghép dùng chung",
+"con": "Khung thân nhân vật",
+"ten": "Khung thân nhân vật: người già",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Khó",
+"dot": 1
+},
+{
+"ma": "BK005",
+"nhom": "Bộ ghép dùng chung",
+"con": "Khung thân nhân vật",
+"ten": "Khung thân nhân vật: em bé",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Khó",
+"dot": 2
+},
+{
+"ma": "BK006",
+"nhom": "Bộ ghép dùng chung",
+"con": "Khung thân nhân vật",
+"ten": "Khung thân nhân vật: khung con vật bốn chân",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Khó",
+"dot": 2
+},
+{
+"ma": "BK007",
+"nhom": "Bộ ghép dùng chung",
+"con": "Biểu cảm mặt",
+"ten": "Biểu cảm mặt: bình thường",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "BK008",
+"nhom": "Bộ ghép dùng chung",
+"con": "Biểu cảm mặt",
+"ten": "Biểu cảm mặt: cười mỉm",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "BK009",
+"nhom": "Bộ ghép dùng chung",
+"con": "Biểu cảm mặt",
+"ten": "Biểu cảm mặt: cười to",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "BK010",
+"nhom": "Bộ ghép dùng chung",
+"con": "Biểu cảm mặt",
+"ten": "Biểu cảm mặt: ngạc nhiên",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "BK011",
+"nhom": "Bộ ghép dùng chung",
+"con": "Biểu cảm mặt",
+"ten": "Biểu cảm mặt: buồn ngủ",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "BK012",
+"nhom": "Bộ ghép dùng chung",
+"con": "Biểu cảm mặt",
+"ten": "Biểu cảm mặt: ngáp",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "BK013",
+"nhom": "Bộ ghép dùng chung",
+"con": "Biểu cảm mặt",
+"ten": "Biểu cảm mặt: sợ",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "BK014",
+"nhom": "Bộ ghép dùng chung",
+"con": "Biểu cảm mặt",
+"ten": "Biểu cảm mặt: khóc",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "BK015",
+"nhom": "Bộ ghép dùng chung",
+"con": "Biểu cảm mặt",
+"ten": "Biểu cảm mặt: giận",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "BK016",
+"nhom": "Bộ ghép dùng chung",
+"con": "Biểu cảm mặt",
+"ten": "Biểu cảm mặt: ngượng",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "BK017",
+"nhom": "Bộ ghép dùng chung",
+"con": "Biểu cảm mặt",
+"ten": "Biểu cảm mặt: tự hào",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "BK018",
+"nhom": "Bộ ghép dùng chung",
+"con": "Biểu cảm mặt",
+"ten": "Biểu cảm mặt: nghi ngờ",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "BK019",
+"nhom": "Bộ ghép dùng chung",
+"con": "Biểu cảm mặt",
+"ten": "Biểu cảm mặt: đau",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "BK020",
+"nhom": "Bộ ghép dùng chung",
+"con": "Biểu cảm mặt",
+"ten": "Biểu cảm mặt: say mê",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "BK021",
+"nhom": "Bộ ghép dùng chung",
+"con": "Biểu cảm mặt",
+"ten": "Biểu cảm mặt: cười gian",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "BK022",
+"nhom": "Bộ ghép dùng chung",
+"con": "Biểu cảm mặt",
+"ten": "Biểu cảm mặt: ngất",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "BK023",
+"nhom": "Bộ ghép dùng chung",
+"con": "Kiểu tóc người qua đường",
+"ten": "Kiểu tóc người qua đường: đầu đinh",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK024",
+"nhom": "Bộ ghép dùng chung",
+"con": "Kiểu tóc người qua đường",
+"ten": "Kiểu tóc người qua đường: tóc ngắn rẽ ngôi",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK025",
+"nhom": "Bộ ghép dùng chung",
+"con": "Kiểu tóc người qua đường",
+"ten": "Kiểu tóc người qua đường: tóc xoăn",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK026",
+"nhom": "Bộ ghép dùng chung",
+"con": "Kiểu tóc người qua đường",
+"ten": "Kiểu tóc người qua đường: tóc búi",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK027",
+"nhom": "Bộ ghép dùng chung",
+"con": "Kiểu tóc người qua đường",
+"ten": "Kiểu tóc người qua đường: tóc đuôi ngựa",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK028",
+"nhom": "Bộ ghép dùng chung",
+"con": "Kiểu tóc người qua đường",
+"ten": "Kiểu tóc người qua đường: tóc bím hai bên",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK029",
+"nhom": "Bộ ghép dùng chung",
+"con": "Kiểu tóc người qua đường",
+"ten": "Kiểu tóc người qua đường: tóc bạc ngắn",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK030",
+"nhom": "Bộ ghép dùng chung",
+"con": "Kiểu tóc người qua đường",
+"ten": "Kiểu tóc người qua đường: tóc mái bằng",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK031",
+"nhom": "Bộ ghép dùng chung",
+"con": "Kiểu tóc người qua đường",
+"ten": "Kiểu tóc người qua đường: tóc dài thẳng",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "BK032",
+"nhom": "Bộ ghép dùng chung",
+"con": "Kiểu tóc người qua đường",
+"ten": "Kiểu tóc người qua đường: tóc búi cao",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "BK033",
+"nhom": "Bộ ghép dùng chung",
+"con": "Kiểu tóc người qua đường",
+"ten": "Kiểu tóc người qua đường: tóc húi cua",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "BK034",
+"nhom": "Bộ ghép dùng chung",
+"con": "Kiểu tóc người qua đường",
+"ten": "Kiểu tóc người qua đường: tóc xù",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "BK035",
+"nhom": "Bộ ghép dùng chung",
+"con": "Kiểu tóc người qua đường",
+"ten": "Kiểu tóc người qua đường: tóc vuốt ngược",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "BK036",
+"nhom": "Bộ ghép dùng chung",
+"con": "Kiểu tóc người qua đường",
+"ten": "Kiểu tóc người qua đường: tóc bạc búi",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "BK037",
+"nhom": "Bộ ghép dùng chung",
+"con": "Kiểu tóc người qua đường",
+"ten": "Kiểu tóc người qua đường: tóc tém",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "BK038",
+"nhom": "Bộ ghép dùng chung",
+"con": "Kiểu tóc người qua đường",
+"ten": "Kiểu tóc người qua đường: đầu hói",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "BK039",
+"nhom": "Bộ ghép dùng chung",
+"con": "Kiểu tóc người qua đường",
+"ten": "Kiểu tóc người qua đường: tóc nấm",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "BK040",
+"nhom": "Bộ ghép dùng chung",
+"con": "Kiểu tóc người qua đường",
+"ten": "Kiểu tóc người qua đường: tóc tết dài",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "BK041",
+"nhom": "Bộ ghép dùng chung",
+"con": "Kiểu tóc người qua đường",
+"ten": "Kiểu tóc người qua đường: tóc nhuộm",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "BK042",
+"nhom": "Bộ ghép dùng chung",
+"con": "Kiểu tóc người qua đường",
+"ten": "Kiểu tóc người qua đường: tóc chỏm thời xưa",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "BK043",
+"nhom": "Bộ ghép dùng chung",
+"con": "Trang phục người qua đường",
+"ten": "Trang phục người qua đường: đồng phục học sinh",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK044",
+"nhom": "Bộ ghép dùng chung",
+"con": "Trang phục người qua đường",
+"ten": "Trang phục người qua đường: áo phông quần soóc",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK045",
+"nhom": "Bộ ghép dùng chung",
+"con": "Trang phục người qua đường",
+"ten": "Trang phục người qua đường: sơ mi quần tây",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK046",
+"nhom": "Bộ ghép dùng chung",
+"con": "Trang phục người qua đường",
+"ten": "Trang phục người qua đường: đồ bộ ở nhà",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK047",
+"nhom": "Bộ ghép dùng chung",
+"con": "Trang phục người qua đường",
+"ten": "Trang phục người qua đường: váy xòe",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK048",
+"nhom": "Bộ ghép dùng chung",
+"con": "Trang phục người qua đường",
+"ten": "Trang phục người qua đường: đồ nông dân",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK049",
+"nhom": "Bộ ghép dùng chung",
+"con": "Trang phục người qua đường",
+"ten": "Trang phục người qua đường: com lê",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK050",
+"nhom": "Bộ ghép dùng chung",
+"con": "Trang phục người qua đường",
+"ten": "Trang phục người qua đường: đồ thể thao",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK051",
+"nhom": "Bộ ghép dùng chung",
+"con": "Trang phục người qua đường",
+"ten": "Trang phục người qua đường: áo bà ba",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "BK052",
+"nhom": "Bộ ghép dùng chung",
+"con": "Trang phục người qua đường",
+"ten": "Trang phục người qua đường: áo dài",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "BK053",
+"nhom": "Bộ ghép dùng chung",
+"con": "Trang phục người qua đường",
+"ten": "Trang phục người qua đường: áo khoác mùa đông",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "BK054",
+"nhom": "Bộ ghép dùng chung",
+"con": "Trang phục người qua đường",
+"ten": "Trang phục người qua đường: áo mưa",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "BK055",
+"nhom": "Bộ ghép dùng chung",
+"con": "Trang phục người qua đường",
+"ten": "Trang phục người qua đường: tạp dề người bán hàng",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "BK056",
+"nhom": "Bộ ghép dùng chung",
+"con": "Trang phục người qua đường",
+"ten": "Trang phục người qua đường: đồ thợ sửa",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "BK057",
+"nhom": "Bộ ghép dùng chung",
+"con": "Trang phục người qua đường",
+"ten": "Trang phục người qua đường: áo blouse trắng",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "BK058",
+"nhom": "Bộ ghép dùng chung",
+"con": "Trang phục người qua đường",
+"ten": "Trang phục người qua đường: đồ bảo vệ",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "BK059",
+"nhom": "Bộ ghép dùng chung",
+"con": "Trang phục người qua đường",
+"ten": "Trang phục người qua đường: áo tứ thân",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "BK060",
+"nhom": "Bộ ghép dùng chung",
+"con": "Trang phục người qua đường",
+"ten": "Trang phục người qua đường: áo the khăn xếp",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "BK061",
+"nhom": "Bộ ghép dùng chung",
+"con": "Trang phục người qua đường",
+"ten": "Trang phục người qua đường: đồ lính xưa",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "BK062",
+"nhom": "Bộ ghép dùng chung",
+"con": "Trang phục người qua đường",
+"ten": "Trang phục người qua đường: đồ ngủ",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "BK063",
+"nhom": "Bộ ghép dùng chung",
+"con": "Trang phục người qua đường",
+"ten": "Trang phục người qua đường: đồ đi biển",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "BK064",
+"nhom": "Bộ ghép dùng chung",
+"con": "Trang phục người qua đường",
+"ten": "Trang phục người qua đường: đồ công nhân",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "BK065",
+"nhom": "Bộ ghép dùng chung",
+"con": "Trang phục người qua đường",
+"ten": "Trang phục người qua đường: đồ biểu diễn",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "BK066",
+"nhom": "Bộ ghép dùng chung",
+"con": "Trang phục người qua đường",
+"ten": "Trang phục người qua đường: đồ hóa trang lễ hội",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "BK067",
+"nhom": "Bộ ghép dùng chung",
+"con": "Phụ kiện",
+"ten": "Phụ kiện: nón lá",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "BK068",
+"nhom": "Bộ ghép dùng chung",
+"con": "Phụ kiện",
+"ten": "Phụ kiện: mũ lưỡi trai",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "BK069",
+"nhom": "Bộ ghép dùng chung",
+"con": "Phụ kiện",
+"ten": "Phụ kiện: mũ bảo hiểm",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "BK070",
+"nhom": "Bộ ghép dùng chung",
+"con": "Phụ kiện",
+"ten": "Phụ kiện: kính cận",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "BK071",
+"nhom": "Bộ ghép dùng chung",
+"con": "Phụ kiện",
+"ten": "Phụ kiện: kính râm",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "BK072",
+"nhom": "Bộ ghép dùng chung",
+"con": "Phụ kiện",
+"ten": "Phụ kiện: khăn quàng",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "BK073",
+"nhom": "Bộ ghép dùng chung",
+"con": "Phụ kiện",
+"ten": "Phụ kiện: ba lô",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "BK074",
+"nhom": "Bộ ghép dùng chung",
+"con": "Phụ kiện",
+"ten": "Phụ kiện: túi xách",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "BK075",
+"nhom": "Bộ ghép dùng chung",
+"con": "Phụ kiện",
+"ten": "Phụ kiện: tạp dề",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "BK076",
+"nhom": "Bộ ghép dùng chung",
+"con": "Phụ kiện",
+"ten": "Phụ kiện: ria mép",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "BK077",
+"nhom": "Bộ ghép dùng chung",
+"con": "Phụ kiện",
+"ten": "Phụ kiện: râu dài",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "BK078",
+"nhom": "Bộ ghép dùng chung",
+"con": "Phụ kiện",
+"ten": "Phụ kiện: mũ rơm",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "BK079",
+"nhom": "Bộ ghép dùng chung",
+"con": "Phụ kiện",
+"ten": "Phụ kiện: khăn mỏ quạ",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 3
+},
+{
+"ma": "BK080",
+"nhom": "Bộ ghép dùng chung",
+"con": "Phụ kiện",
+"ten": "Phụ kiện: mũ len",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 3
+},
+{
+"ma": "BK081",
+"nhom": "Bộ ghép dùng chung",
+"con": "Phụ kiện",
+"ten": "Phụ kiện: đồng hồ đeo tay",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 3
+},
+{
+"ma": "BK082",
+"nhom": "Bộ ghép dùng chung",
+"con": "Phụ kiện",
+"ten": "Phụ kiện: cà vạt",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 3
+},
+{
+"ma": "BK083",
+"nhom": "Bộ ghép dùng chung",
+"con": "Động tác",
+"ten": "Động tác: đứng thở",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK084",
+"nhom": "Bộ ghép dùng chung",
+"con": "Động tác",
+"ten": "Động tác: đi",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK085",
+"nhom": "Bộ ghép dùng chung",
+"con": "Động tác",
+"ten": "Động tác: chạy",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK086",
+"nhom": "Bộ ghép dùng chung",
+"con": "Động tác",
+"ten": "Động tác: ngồi",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK087",
+"nhom": "Bộ ghép dùng chung",
+"con": "Động tác",
+"ten": "Động tác: nói chuyện",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK088",
+"nhom": "Bộ ghép dùng chung",
+"con": "Động tác",
+"ten": "Động tác: chỉ tay",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK089",
+"nhom": "Bộ ghép dùng chung",
+"con": "Động tác",
+"ten": "Động tác: ngủ",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK090",
+"nhom": "Bộ ghép dùng chung",
+"con": "Động tác",
+"ten": "Động tác: lơ lửng",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK091",
+"nhom": "Bộ ghép dùng chung",
+"con": "Động tác",
+"ten": "Động tác: ngạc nhiên lùi lại",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK092",
+"nhom": "Bộ ghép dùng chung",
+"con": "Động tác",
+"ten": "Động tác: cười ôm bụng",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK093",
+"nhom": "Bộ ghép dùng chung",
+"con": "Động tác",
+"ten": "Động tác: vẫy tay",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK094",
+"nhom": "Bộ ghép dùng chung",
+"con": "Động tác",
+"ten": "Động tác: gật và lắc đầu",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK095",
+"nhom": "Bộ ghép dùng chung",
+"con": "Động tác",
+"ten": "Động tác: cầm đồ",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK096",
+"nhom": "Bộ ghép dùng chung",
+"con": "Động tác",
+"ten": "Động tác: nhìn quanh",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK097",
+"nhom": "Bộ ghép dùng chung",
+"con": "Động tác",
+"ten": "Động tác: nhảy",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "BK098",
+"nhom": "Bộ ghép dùng chung",
+"con": "Động tác",
+"ten": "Động tác: ngã",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "BK099",
+"nhom": "Bộ ghép dùng chung",
+"con": "Động tác",
+"ten": "Động tác: đẩy và kéo",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "BK100",
+"nhom": "Bộ ghép dùng chung",
+"con": "Động tác",
+"ten": "Động tác: trèo",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "BK101",
+"nhom": "Bộ ghép dùng chung",
+"con": "Động tác",
+"ten": "Động tác: ôm",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "BK102",
+"nhom": "Bộ ghép dùng chung",
+"con": "Động tác",
+"ten": "Động tác: khóc",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "BK103",
+"nhom": "Bộ ghép dùng chung",
+"con": "Động tác",
+"ten": "Động tác: quỳ",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "BK104",
+"nhom": "Bộ ghép dùng chung",
+"con": "Động tác",
+"ten": "Động tác: ăn",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "BK105",
+"nhom": "Bộ ghép dùng chung",
+"con": "Động tác",
+"ten": "Động tác: viết",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "BK106",
+"nhom": "Bộ ghép dùng chung",
+"con": "Động tác",
+"ten": "Động tác: quét nhà",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "BK107",
+"nhom": "Bộ ghép dùng chung",
+"con": "Động tác",
+"ten": "Động tác: bơi",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "BK108",
+"nhom": "Bộ ghép dùng chung",
+"con": "Động tác",
+"ten": "Động tác: chèo thuyền",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "BK109",
+"nhom": "Bộ ghép dùng chung",
+"con": "Động tác",
+"ten": "Động tác: lái xe máy",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "BK110",
+"nhom": "Bộ ghép dùng chung",
+"con": "Động tác",
+"ten": "Động tác: đạp xe",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "BK111",
+"nhom": "Bộ ghép dùng chung",
+"con": "Động tác",
+"ten": "Động tác: múa hát",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "BK112",
+"nhom": "Bộ ghép dùng chung",
+"con": "Động tác",
+"ten": "Động tác: đánh trống",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "BK113",
+"nhom": "Bộ ghép dùng chung",
+"con": "Động tác",
+"ten": "Động tác: vỗ tay",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "BK114",
+"nhom": "Bộ ghép dùng chung",
+"con": "Động tác",
+"ten": "Động tác: rón rén",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "BK115",
+"nhom": "Bộ ghép dùng chung",
+"con": "Động tác",
+"ten": "Động tác: run sợ",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "BK116",
+"nhom": "Bộ ghép dùng chung",
+"con": "Động tác",
+"ten": "Động tác: ném và bắt",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "BK117",
+"nhom": "Bộ ghép dùng chung",
+"con": "Động tác",
+"ten": "Động tác: đá bóng",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "BK118",
+"nhom": "Bộ ghép dùng chung",
+"con": "Động tác",
+"ten": "Động tác: bế em bé",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "BK119",
+"nhom": "Bộ ghép dùng chung",
+"con": "Động tác",
+"ten": "Động tác: cúi chào",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "BK120",
+"nhom": "Bộ ghép dùng chung",
+"con": "Động tác",
+"ten": "Động tác: đếm tay",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "BK121",
+"nhom": "Bộ ghép dùng chung",
+"con": "Động tác",
+"ten": "Động tác: gõ cửa",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "BK122",
+"nhom": "Bộ ghép dùng chung",
+"con": "Động tác",
+"ten": "Động tác: huýt sáo",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "BK123",
+"nhom": "Bộ ghép dùng chung",
+"con": "Vật liệu bề mặt",
+"ten": "Vật liệu bề mặt: gỗ",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "BK124",
+"nhom": "Bộ ghép dùng chung",
+"con": "Vật liệu bề mặt",
+"ten": "Vật liệu bề mặt: ngói đỏ",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "BK125",
+"nhom": "Bộ ghép dùng chung",
+"con": "Vật liệu bề mặt",
+"ten": "Vật liệu bề mặt: vữa tường vàng",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "BK126",
+"nhom": "Bộ ghép dùng chung",
+"con": "Vật liệu bề mặt",
+"ten": "Vật liệu bề mặt: gạch",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "BK127",
+"nhom": "Bộ ghép dùng chung",
+"con": "Vật liệu bề mặt",
+"ten": "Vật liệu bề mặt: đất và cỏ",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "BK128",
+"nhom": "Bộ ghép dùng chung",
+"con": "Vật liệu bề mặt",
+"ten": "Vật liệu bề mặt: vải",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "BK129",
+"nhom": "Bộ ghép dùng chung",
+"con": "Vật liệu bề mặt",
+"ten": "Vật liệu bề mặt: đường nhựa",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "BK130",
+"nhom": "Bộ ghép dùng chung",
+"con": "Vật liệu bề mặt",
+"ten": "Vật liệu bề mặt: lát đá",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "BK131",
+"nhom": "Bộ ghép dùng chung",
+"con": "Vật liệu bề mặt",
+"ten": "Vật liệu bề mặt: nước",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "BK132",
+"nhom": "Bộ ghép dùng chung",
+"con": "Vật liệu bề mặt",
+"ten": "Vật liệu bề mặt: kính",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "BK133",
+"nhom": "Bộ ghép dùng chung",
+"con": "Vật liệu bề mặt",
+"ten": "Vật liệu bề mặt: kim loại",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "BK134",
+"nhom": "Bộ ghép dùng chung",
+"con": "Vật liệu bề mặt",
+"ten": "Vật liệu bề mặt: lá cây",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "BK135",
+"nhom": "Bộ ghép dùng chung",
+"con": "Vật liệu bề mặt",
+"ten": "Vật liệu bề mặt: gạch bông",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "BK136",
+"nhom": "Bộ ghép dùng chung",
+"con": "Vật liệu bề mặt",
+"ten": "Vật liệu bề mặt: tre nứa",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "BK137",
+"nhom": "Bộ ghép dùng chung",
+"con": "Vật liệu bề mặt",
+"ten": "Vật liệu bề mặt: cát",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "BK138",
+"nhom": "Bộ ghép dùng chung",
+"con": "Vật liệu bề mặt",
+"ten": "Vật liệu bề mặt: đá núi",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "BK139",
+"nhom": "Bộ ghép dùng chung",
+"con": "Vật liệu bề mặt",
+"ten": "Vật liệu bề mặt: tuyết",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 3
+},
+{
+"ma": "BK140",
+"nhom": "Bộ ghép dùng chung",
+"con": "Vật liệu bề mặt",
+"ten": "Vật liệu bề mặt: mây",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 3
+},
+{
+"ma": "BK141",
+"nhom": "Bộ ghép dùng chung",
+"con": "Vật liệu bề mặt",
+"ten": "Vật liệu bề mặt: giấy",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 3
+},
+{
+"ma": "BK142",
+"nhom": "Bộ ghép dùng chung",
+"con": "Vật liệu bề mặt",
+"ten": "Vật liệu bề mặt: vàng",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 3
+},
+{
+"ma": "BK143",
+"nhom": "Bộ ghép dùng chung",
+"con": "Vật liệu bề mặt",
+"ten": "Vật liệu bề mặt: rơm rạ",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 3
+},
+{
+"ma": "BK144",
+"nhom": "Bộ ghép dùng chung",
+"con": "Vật liệu bề mặt",
+"ten": "Vật liệu bề mặt: gốm sứ",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 3
+},
+{
+"ma": "BK145",
+"nhom": "Bộ ghép dùng chung",
+"con": "Vật liệu bề mặt",
+"ten": "Vật liệu bề mặt: da động vật",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 3
+},
+{
+"ma": "BK146",
+"nhom": "Bộ ghép dùng chung",
+"con": "Vật liệu bề mặt",
+"ten": "Vật liệu bề mặt: nhựa bóng",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 3
+},
+{
+"ma": "BK147",
+"nhom": "Bộ ghép dùng chung",
+"con": "Bầu trời và thời tiết",
+"ten": "Bầu trời và thời tiết: nắng trưa",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK148",
+"nhom": "Bộ ghép dùng chung",
+"con": "Bầu trời và thời tiết",
+"ten": "Bầu trời và thời tiết: nắng chiều",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK149",
+"nhom": "Bộ ghép dùng chung",
+"con": "Bầu trời và thời tiết",
+"ten": "Bầu trời và thời tiết: đêm trăng",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK150",
+"nhom": "Bộ ghép dùng chung",
+"con": "Bầu trời và thời tiết",
+"ten": "Bầu trời và thời tiết: bình minh",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "BK151",
+"nhom": "Bộ ghép dùng chung",
+"con": "Bầu trời và thời tiết",
+"ten": "Bầu trời và thời tiết: âm u",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "BK152",
+"nhom": "Bộ ghép dùng chung",
+"con": "Bầu trời và thời tiết",
+"ten": "Bầu trời và thời tiết: mưa",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "BK153",
+"nhom": "Bộ ghép dùng chung",
+"con": "Bầu trời và thời tiết",
+"ten": "Bầu trời và thời tiết: đêm đầy sao",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "BK154",
+"nhom": "Bộ ghép dùng chung",
+"con": "Bầu trời và thời tiết",
+"ten": "Bầu trời và thời tiết: bão",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "BK155",
+"nhom": "Bộ ghép dùng chung",
+"con": "Bầu trời và thời tiết",
+"ten": "Bầu trời và thời tiết: mùa thu",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "BK156",
+"nhom": "Bộ ghép dùng chung",
+"con": "Bầu trời và thời tiết",
+"ten": "Bầu trời và thời tiết: bầu trời giấc mơ",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 3
+},
+{
+"ma": "BK157",
+"nhom": "Bộ ghép dùng chung",
+"con": "Kiểu chiếu sáng",
+"ten": "Kiểu chiếu sáng: ngoài trời ấm",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK158",
+"nhom": "Bộ ghép dùng chung",
+"con": "Kiểu chiếu sáng",
+"ten": "Kiểu chiếu sáng: trong nhà ban ngày",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK159",
+"nhom": "Bộ ghép dùng chung",
+"con": "Kiểu chiếu sáng",
+"ten": "Kiểu chiếu sáng: trong nhà ban đêm",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK160",
+"nhom": "Bộ ghép dùng chung",
+"con": "Kiểu chiếu sáng",
+"ten": "Kiểu chiếu sáng: đêm đèn đường",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK161",
+"nhom": "Bộ ghép dùng chung",
+"con": "Kiểu chiếu sáng",
+"ten": "Kiểu chiếu sáng: kịch tính",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "BK162",
+"nhom": "Bộ ghép dùng chung",
+"con": "Kiểu chiếu sáng",
+"ten": "Kiểu chiếu sáng: ma mị nhẹ",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "BK163",
+"nhom": "Bộ ghép dùng chung",
+"con": "Kiểu chiếu sáng",
+"ten": "Kiểu chiếu sáng: lễ hội",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "BK164",
+"nhom": "Bộ ghép dùng chung",
+"con": "Kiểu chiếu sáng",
+"ten": "Kiểu chiếu sáng: ánh sáng ký ức",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "BK165",
+"nhom": "Bộ ghép dùng chung",
+"con": "Mẫu máy quay và chuyển cảnh",
+"ten": "Mẫu máy quay và chuyển cảnh: đẩy vào chậm",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK166",
+"nhom": "Bộ ghép dùng chung",
+"con": "Mẫu máy quay và chuyển cảnh",
+"ten": "Mẫu máy quay và chuyển cảnh: cận mặt",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK167",
+"nhom": "Bộ ghép dùng chung",
+"con": "Mẫu máy quay và chuyển cảnh",
+"ten": "Mẫu máy quay và chuyển cảnh: góc thấp",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK168",
+"nhom": "Bộ ghép dùng chung",
+"con": "Mẫu máy quay và chuyển cảnh",
+"ten": "Mẫu máy quay và chuyển cảnh: lia nhanh",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK169",
+"nhom": "Bộ ghép dùng chung",
+"con": "Mẫu máy quay và chuyển cảnh",
+"ten": "Mẫu máy quay và chuyển cảnh: bám theo nhân vật",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK170",
+"nhom": "Bộ ghép dùng chung",
+"con": "Mẫu máy quay và chuyển cảnh",
+"ten": "Mẫu máy quay và chuyển cảnh: vòng quanh",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK171",
+"nhom": "Bộ ghép dùng chung",
+"con": "Mẫu máy quay và chuyển cảnh",
+"ten": "Mẫu máy quay và chuyển cảnh: nhìn từ trên cao",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK172",
+"nhom": "Bộ ghép dùng chung",
+"con": "Mẫu máy quay và chuyển cảnh",
+"ten": "Mẫu máy quay và chuyển cảnh: rung tay",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "BK173",
+"nhom": "Bộ ghép dùng chung",
+"con": "Mẫu máy quay và chuyển cảnh",
+"ten": "Mẫu máy quay và chuyển cảnh: kéo ra xa",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "BK174",
+"nhom": "Bộ ghép dùng chung",
+"con": "Mẫu máy quay và chuyển cảnh",
+"ten": "Mẫu máy quay và chuyển cảnh: qua vai",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "BK175",
+"nhom": "Bộ ghép dùng chung",
+"con": "Mẫu máy quay và chuyển cảnh",
+"ten": "Mẫu máy quay và chuyển cảnh: lao tới",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "BK176",
+"nhom": "Bộ ghép dùng chung",
+"con": "Mẫu máy quay và chuyển cảnh",
+"ten": "Mẫu máy quay và chuyển cảnh: chuyển cảnh theo vật",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "BK177",
+"nhom": "Bộ ghép dùng chung",
+"con": "Mẫu chữ và khung hình",
+"ten": "Mẫu chữ và khung hình: phụ đề từng chữ",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "BK178",
+"nhom": "Bộ ghép dùng chung",
+"con": "Mẫu chữ và khung hình",
+"ten": "Mẫu chữ và khung hình: chữ nhấn màu đỏ",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "BK179",
+"nhom": "Bộ ghép dùng chung",
+"con": "Mẫu chữ và khung hình",
+"ten": "Mẫu chữ và khung hình: ảnh bìa",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "BK180",
+"nhom": "Bộ ghép dùng chung",
+"con": "Mẫu chữ và khung hình",
+"ten": "Mẫu chữ và khung hình: thẻ cuối video",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT001",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Phố thị trấn",
+"loai": "Gốc",
+"tap": 81,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT002",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Phát sáng",
+"loai": "Gốc",
+"tap": 45,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT003",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Phòng khách nhà Bi",
+"loai": "Gốc",
+"tap": 45,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT004",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Lớp học",
+"loai": "Gốc",
+"tap": 40,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT005",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Sân vườn nhà Bi",
+"loai": "Gốc",
+"tap": 40,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT006",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Phòng ngủ của Bi",
+"loai": "Gốc",
+"tap": 33,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT007",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Đường làng",
+"loai": "Gốc",
+"tap": 32,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT008",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Sóng âm nhìn thấy được",
+"loai": "Gốc",
+"tap": 29,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT009",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Chợ",
+"loai": "Gốc",
+"tap": 26,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT010",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Sân trường và cổng trường",
+"loai": "Gốc",
+"tap": 24,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT011",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Chữ nổi 3D",
+"loai": "Gốc",
+"tap": 23,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT012",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Bếp và bàn ăn nhà Bi",
+"loai": "Gốc",
+"tap": 21,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT013",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Quảng trường",
+"loai": "Gốc",
+"tap": 16,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT014",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Mưa",
+"loai": "Gốc",
+"tap": 15,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT015",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Nước chảy, nước bắn",
+"loai": "Gốc",
+"tap": 15,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT016",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Nhà ông bà ở quê",
+"loai": "Gốc",
+"tap": 15,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT017",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Phình to, cao lên",
+"loai": "Gốc",
+"tap": 14,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT018",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Thời gian tua nhanh, quay ngược",
+"loai": "Gốc",
+"tap": 12,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT019",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Đèn bật tắt, tia điện",
+"loai": "Gốc",
+"tap": 12,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT020",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Nhà hàng xóm",
+"loai": "Gốc",
+"tap": 12,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT021",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Gió thổi",
+"loai": "Gốc",
+"tap": 11,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT022",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Sương mù",
+"loai": "Gốc",
+"tap": 11,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT023",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Sân bóng, sân thi đấu",
+"loai": "Gốc",
+"tap": 11,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT024",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Khói và mùi",
+"loai": "Gốc",
+"tap": 10,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT025",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Đổi màu lan dần",
+"loai": "Gốc",
+"tap": 10,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT026",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Ngã tư đông xe",
+"loai": "Gốc",
+"tap": 10,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT027",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Rừng và rừng tre",
+"loai": "Gốc",
+"tap": 10,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT028",
+"nhom": "Âm thanh",
+"con": "Tiếng con vật",
+"ten": "Tiếng: Mèo mướp",
+"loai": "Gốc",
+"tap": 10,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT029",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Bến sông và cầu gỗ",
+"loai": "Gốc",
+"tap": 9,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT030",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Tiền xu bay",
+"loai": "Gốc",
+"tap": 8,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT031",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Người lơ lửng bay",
+"loai": "Gốc",
+"tap": 7,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT032",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Đồi núi, vách đá",
+"loai": "Gốc",
+"tap": 7,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT033",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Chữ Z ngủ",
+"loai": "Gốc",
+"tap": 6,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT034",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Lá rơi",
+"loai": "Gốc",
+"tap": 6,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT035",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Lửa nhỏ và lửa lớn",
+"loai": "Gốc",
+"tap": 6,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT036",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Mọc rễ, mọc cây, mọc tóc",
+"loai": "Gốc",
+"tap": 6,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT037",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Pháo hoa, pháo giấy",
+"loai": "Gốc",
+"tap": 6,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT038",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Bãi biển, làng chài",
+"loai": "Gốc",
+"tap": 6,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT039",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Hành lang trường",
+"loai": "Gốc",
+"tap": 6,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT040",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Hội trường trường học",
+"loai": "Gốc",
+"tap": 6,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT041",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Biến hình",
+"loai": "Gốc",
+"tap": 5,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT042",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Nhà phú hộ thời xưa",
+"loai": "Gốc",
+"tap": 5,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT043",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Mây chuyển động",
+"loai": "Gốc",
+"tap": 4,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT044",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Mặt đất rung, gập, dịch chuyển",
+"loai": "Gốc",
+"tap": 4,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT045",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Ngân hàng thị trấn",
+"loai": "Gốc",
+"tap": 4,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT046",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Trên mây",
+"loai": "Gốc",
+"tap": 4,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT047",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Cái bóng tự cử động",
+"loai": "Gốc",
+"tap": 3,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT048",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Nặng trĩu, lún xuống đất",
+"loai": "Gốc",
+"tap": 3,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT049",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Tiệm sửa xe của bố",
+"loai": "Gốc",
+"tap": 3,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT050",
+"nhom": "Âm thanh",
+"con": "Tiếng con vật",
+"ten": "Tiếng: Đàn chuột",
+"loai": "Gốc",
+"tap": 3,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT051",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Cầu vồng",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT052",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Kẹo, quà rơi từ trời",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT053",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Tuyết rơi",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT054",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Vật nảy tưng tưng",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT055",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Căn nhà cũ số 13",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT056",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Bong bóng xà phòng",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT057",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Gió bão cuốn",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT058",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Phố trên lưng rùa",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT059",
+"nhom": "Âm thanh",
+"con": "Tiếng con vật",
+"ten": "Tiếng: Rùa khổng lồ",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT060",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Đồ vật tự cử động",
+"loai": "Gốc",
+"tap": 30,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "AT061",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Trăng sao, bầu trời đêm động",
+"loai": "Gốc",
+"tap": 9,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "AT062",
+"nhom": "Âm thanh",
+"con": "Tiếng con vật",
+"ten": "Tiếng: Tương, chó của Bi",
+"loai": "Gốc",
+"tap": 6,
+"kho": "Dễ",
+"dot": 3
+},
+{
+"ma": "AT063",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Thời gian đứng lại",
+"loai": "Gốc",
+"tap": 4,
+"kho": "Dễ",
+"dot": 3
+},
+{
+"ma": "AT064",
+"nhom": "Âm thanh",
+"con": "Tiếng con vật",
+"ten": "Tiếng: Cá",
+"loai": "Gốc",
+"tap": 3,
+"kho": "Dễ",
+"dot": 3
+},
+{
+"ma": "AT065",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Thu nhỏ",
+"loai": "Gốc",
+"tap": 5,
+"kho": "Dễ",
+"dot": 4
+},
+{
+"ma": "AT066",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Nứt vỡ",
+"loai": "Gốc",
+"tap": 3,
+"kho": "Dễ",
+"dot": 4
+},
+{
+"ma": "AT067",
+"nhom": "Âm thanh",
+"con": "Tiếng con vật",
+"ten": "Tiếng: Chim sẻ",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 4
+},
+{
+"ma": "AT068",
+"nhom": "Âm thanh",
+"con": "Tiếng con vật",
+"ten": "Tiếng: Mặt trăng có mặt",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 4
+},
+{
+"ma": "AT069",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Nhìn xuyên vật",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 4
+},
+{
+"ma": "AT070",
+"nhom": "Âm thanh",
+"con": "Tiếng con vật",
+"ten": "Tiếng: Ốc biết phép",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 4
+},
+{
+"ma": "AT071",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Khung cảnh mờ như mơ",
+"loai": "Gốc",
+"tap": 10,
+"kho": "Dễ",
+"dot": 5
+},
+{
+"ma": "AT072",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Biến mất rồi hiện ra",
+"loai": "Gốc",
+"tap": 8,
+"kho": "Dễ",
+"dot": 5
+},
+{
+"ma": "AT073",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Vệt tốc độ",
+"loai": "Gốc",
+"tap": 7,
+"kho": "Dễ",
+"dot": 5
+},
+{
+"ma": "AT074",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Sấm chớp",
+"loai": "Gốc",
+"tap": 5,
+"kho": "Dễ",
+"dot": 5
+},
+{
+"ma": "AT075",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Mặt gương, mặt nước phản chiếu",
+"loai": "Gốc",
+"tap": 3,
+"kho": "Dễ",
+"dot": 5
+},
+{
+"ma": "AT076",
+"nhom": "Âm thanh",
+"con": "Tiếng con vật",
+"ten": "Tiếng: Gà trống và gà mái",
+"loai": "Gốc",
+"tap": 3,
+"kho": "Dễ",
+"dot": 5
+},
+{
+"ma": "AT077",
+"nhom": "Âm thanh",
+"con": "Tiếng con vật",
+"ten": "Tiếng: Chim lớn kỳ lạ",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 5
+},
+{
+"ma": "AT078",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Cát chảy",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 5
+},
+{
+"ma": "AT079",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Dây ánh sáng",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 5
+},
+{
+"ma": "AT080",
+"nhom": "Âm thanh",
+"con": "Tiếng con vật",
+"ten": "Tiếng: Ve sầu",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 5
+},
+{
+"ma": "AT081",
+"nhom": "Âm thanh",
+"con": "Tiếng con vật",
+"ten": "Tiếng: Vịt",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 5
+},
+{
+"ma": "AT082",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Đồng ruộng",
+"loai": "Gốc",
+"tap": 16,
+"kho": "Dễ",
+"dot": 6
+},
+{
+"ma": "AT083",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Hoa nở, hoa héo",
+"loai": "Gốc",
+"tap": 5,
+"kho": "Dễ",
+"dot": 6
+},
+{
+"ma": "AT084",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Thế giới giấc mơ",
+"loai": "Gốc",
+"tap": 4,
+"kho": "Dễ",
+"dot": 6
+},
+{
+"ma": "AT085",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Bụi tung",
+"loai": "Gốc",
+"tap": 3,
+"kho": "Dễ",
+"dot": 6
+},
+{
+"ma": "AT086",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Hồ và ao làng",
+"loai": "Gốc",
+"tap": 3,
+"kho": "Dễ",
+"dot": 6
+},
+{
+"ma": "AT087",
+"nhom": "Âm thanh",
+"con": "Tiếng con vật",
+"ten": "Tiếng: Mèo đen",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 6
+},
+{
+"ma": "AT088",
+"nhom": "Âm thanh",
+"con": "Tiếng con vật",
+"ten": "Tiếng: Rùa nhỏ",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 6
+},
+{
+"ma": "AT089",
+"nhom": "Âm thanh",
+"con": "Tiếng con vật",
+"ten": "Tiếng: Vẹt",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 6
+},
+{
+"ma": "AT090",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Mưa đá",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 6
+},
+{
+"ma": "AT091",
+"nhom": "Âm thanh",
+"con": "Tiếng hiệu ứng",
+"ten": "Tiếng hiệu ứng: Nắng chói",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 6
+},
+{
+"ma": "AT092",
+"nhom": "Âm thanh",
+"con": "Tiếng con vật",
+"ten": "Tiếng: Thỏ",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 6
+},
+{
+"ma": "AT093",
+"nhom": "Âm thanh",
+"con": "Tiếng con vật",
+"ten": "Tiếng: Đom đóm",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 6
+},
+{
+"ma": "AT094",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Công viên, vườn hoa",
+"loai": "Gốc",
+"tap": 11,
+"kho": "Dễ",
+"dot": 7
+},
+{
+"ma": "AT095",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Sân khấu hội làng",
+"loai": "Gốc",
+"tap": 10,
+"kho": "Dễ",
+"dot": 7
+},
+{
+"ma": "AT096",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Quán bún của mẹ",
+"loai": "Gốc",
+"tap": 9,
+"kho": "Dễ",
+"dot": 7
+},
+{
+"ma": "AT097",
+"nhom": "Âm thanh",
+"con": "Tiếng con vật",
+"ten": "Tiếng: Trâu và nghé",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 7
+},
+{
+"ma": "AT098",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Phòng tắm",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 7
+},
+{
+"ma": "AT099",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Tiệm tạp hóa và kẹo",
+"loai": "Gốc",
+"tap": 11,
+"kho": "Dễ",
+"dot": 8
+},
+{
+"ma": "AT100",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Cây đa, giếng nước, đình làng",
+"loai": "Gốc",
+"tap": 9,
+"kho": "Dễ",
+"dot": 8
+},
+{
+"ma": "AT101",
+"nhom": "Âm thanh",
+"con": "Tiếng con vật",
+"ten": "Tiếng: Quạ",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 8
+},
+{
+"ma": "AT102",
+"nhom": "Âm thanh",
+"con": "Tiếng con vật",
+"ten": "Tiếng: Tảng đá biết nói",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 8
+},
+{
+"ma": "AT103",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Văn phòng",
+"loai": "Gốc",
+"tap": 8,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "AT104",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Mái nhà phố",
+"loai": "Gốc",
+"tap": 4,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "AT105",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Trạm xá và nhà dưỡng lão",
+"loai": "Gốc",
+"tap": 4,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "AT106",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Thư viện",
+"loai": "Gốc",
+"tap": 2,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "AT107",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Làng tuyết",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "AT108",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Lò bánh mì",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "AT109",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Quán net",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "AT110",
+"nhom": "Âm thanh",
+"con": "Tiếng con vật",
+"ten": "Tiếng: Cây đa có mặt",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "AT111",
+"nhom": "Âm thanh",
+"con": "Tiếng con vật",
+"ten": "Tiếng: Sói",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 9
+},
+{
+"ma": "AT112",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Phủ quan thời xưa",
+"loai": "Gốc",
+"tap": 3,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "AT113",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Cung vua",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "AT114",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Ga đồ vật bị lãng quên",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "AT115",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Quán trọ trên đồi",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "AT116",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Toa tàu đêm",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "AT117",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Trong xe buýt",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "AT118",
+"nhom": "Âm thanh",
+"con": "Tiếng nền",
+"ten": "Tiếng nền: Trong đường cống",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "AT119",
+"nhom": "Âm thanh",
+"con": "Tiếng con vật",
+"ten": "Tiếng: Cáo",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "AT120",
+"nhom": "Âm thanh",
+"con": "Tiếng con vật",
+"ten": "Tiếng: Ong",
+"loai": "Gốc",
+"tap": 1,
+"kho": "Dễ",
+"dot": 10
+},
+{
+"ma": "AT121",
+"nhom": "Âm thanh",
+"con": "Nhạc nền",
+"ten": "Nhạc: vui nhộn mở đầu",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "AT122",
+"nhom": "Âm thanh",
+"con": "Nhạc nền",
+"ten": "Nhạc: hài lon ton",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "AT123",
+"nhom": "Âm thanh",
+"con": "Nhạc nền",
+"ten": "Nhạc: tò mò, bí ẩn nhẹ",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "AT124",
+"nhom": "Âm thanh",
+"con": "Nhạc nền",
+"ten": "Nhạc: buổi sáng làng quê",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "AT125",
+"nhom": "Âm thanh",
+"con": "Nhạc nền",
+"ten": "Nhạc: lớp học nghịch ngợm",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "AT126",
+"nhom": "Âm thanh",
+"con": "Nhạc nền",
+"ten": "Nhạc: rượt đuổi",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "AT127",
+"nhom": "Âm thanh",
+"con": "Nhạc nền",
+"ten": "Nhạc: căng thẳng tăng dần",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "AT128",
+"nhom": "Âm thanh",
+"con": "Nhạc nền",
+"ten": "Nhạc: buồn sâu lắng",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 1
+},
+{
+"ma": "AT129",
+"nhom": "Âm thanh",
+"con": "Nhạc nền",
+"ten": "Nhạc: ấm áp gia đình",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "AT130",
+"nhom": "Âm thanh",
+"con": "Nhạc nền",
+"ten": "Nhạc: chiến thắng",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "AT131",
+"nhom": "Âm thanh",
+"con": "Nhạc nền",
+"ten": "Nhạc: rùng rợn nhẹ",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "AT132",
+"nhom": "Âm thanh",
+"con": "Nhạc nền",
+"ten": "Nhạc: giấc mơ",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "AT133",
+"nhom": "Âm thanh",
+"con": "Nhạc nền",
+"ten": "Nhạc: ngày Tết",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "AT134",
+"nhom": "Âm thanh",
+"con": "Nhạc nền",
+"ten": "Nhạc: dân gian thời xưa",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "AT135",
+"nhom": "Âm thanh",
+"con": "Nhạc nền",
+"ten": "Nhạc: lễ hội",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "AT136",
+"nhom": "Âm thanh",
+"con": "Nhạc nền",
+"ten": "Nhạc: kết phim dí dỏm",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Vừa",
+"dot": 2
+},
+{
+"ma": "AT137",
+"nhom": "Âm thanh",
+"con": "Tiếng động chung",
+"ten": "Tiếng: bật nảy",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT138",
+"nhom": "Âm thanh",
+"con": "Tiếng động chung",
+"ten": "Tiếng: vù bay qua",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT139",
+"nhom": "Âm thanh",
+"con": "Tiếng động chung",
+"ten": "Tiếng: rơi bịch",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT140",
+"nhom": "Âm thanh",
+"con": "Tiếng động chung",
+"ten": "Tiếng: ngã lộn nhào",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT141",
+"nhom": "Âm thanh",
+"con": "Tiếng động chung",
+"ten": "Tiếng: ngáp",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT142",
+"nhom": "Âm thanh",
+"con": "Tiếng động chung",
+"ten": "Tiếng: ngáy",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT143",
+"nhom": "Âm thanh",
+"con": "Tiếng động chung",
+"ten": "Tiếng: cười đám đông",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT144",
+"nhom": "Âm thanh",
+"con": "Tiếng động chung",
+"ten": "Tiếng: ồ ngạc nhiên",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT145",
+"nhom": "Âm thanh",
+"con": "Tiếng động chung",
+"ten": "Tiếng: vỗ tay",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT146",
+"nhom": "Âm thanh",
+"con": "Tiếng động chung",
+"ten": "Tiếng: khóc thút thít",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT147",
+"nhom": "Âm thanh",
+"con": "Tiếng động chung",
+"ten": "Tiếng: bước chân gỗ",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT148",
+"nhom": "Âm thanh",
+"con": "Tiếng động chung",
+"ten": "Tiếng: bước chân đất",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT149",
+"nhom": "Âm thanh",
+"con": "Tiếng động chung",
+"ten": "Tiếng: mở cửa",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT150",
+"nhom": "Âm thanh",
+"con": "Tiếng động chung",
+"ten": "Tiếng: đóng sầm cửa",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT151",
+"nhom": "Âm thanh",
+"con": "Tiếng động chung",
+"ten": "Tiếng: gõ cửa",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT152",
+"nhom": "Âm thanh",
+"con": "Tiếng động chung",
+"ten": "Tiếng: chuông cửa",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 1
+},
+{
+"ma": "AT153",
+"nhom": "Âm thanh",
+"con": "Tiếng động chung",
+"ten": "Tiếng: điện thoại reo",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "AT154",
+"nhom": "Âm thanh",
+"con": "Tiếng động chung",
+"ten": "Tiếng: trống trường",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "AT155",
+"nhom": "Âm thanh",
+"con": "Tiếng động chung",
+"ten": "Tiếng: còi xe máy",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "AT156",
+"nhom": "Âm thanh",
+"con": "Tiếng động chung",
+"ten": "Tiếng: xe máy nổ máy",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "AT157",
+"nhom": "Âm thanh",
+"con": "Tiếng động chung",
+"ten": "Tiếng: xe buýt",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "AT158",
+"nhom": "Âm thanh",
+"con": "Tiếng động chung",
+"ten": "Tiếng: bát đĩa va nhau",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "AT159",
+"nhom": "Âm thanh",
+"con": "Tiếng động chung",
+"ten": "Tiếng: xèo xèo nấu ăn",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "AT160",
+"nhom": "Âm thanh",
+"con": "Tiếng động chung",
+"ten": "Tiếng: giấy sột soạt",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "AT161",
+"nhom": "Âm thanh",
+"con": "Tiếng động chung",
+"ten": "Tiếng: viết bút chì",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "AT162",
+"nhom": "Âm thanh",
+"con": "Tiếng động chung",
+"ten": "Tiếng: đồng xu rơi",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "AT163",
+"nhom": "Âm thanh",
+"con": "Tiếng động chung",
+"ten": "Tiếng: nhấn mạnh hài",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "AT164",
+"nhom": "Âm thanh",
+"con": "Tiếng động chung",
+"ten": "Tiếng: trống hồi hộp",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "AT165",
+"nhom": "Âm thanh",
+"con": "Tiếng động chung",
+"ten": "Tiếng: ting ý tưởng",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "AT166",
+"nhom": "Âm thanh",
+"con": "Tiếng động chung",
+"ten": "Tiếng: sai rồi",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "AT167",
+"nhom": "Âm thanh",
+"con": "Tiếng động chung",
+"ten": "Tiếng: lấp lánh",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 2
+},
+{
+"ma": "AT168",
+"nhom": "Âm thanh",
+"con": "Tiếng động chung",
+"ten": "Tiếng: tim đập",
+"loai": "Gốc",
+"tap": 0,
+"kho": "Dễ",
+"dot": 2
+}
+]
