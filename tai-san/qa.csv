@@ -1,0 +1,1014 @@
+﻿ma,nhom,con,ten,loai,diem,cach_cham,ket_qua,tep
+NV001,Nhân vật,Chính,Bi,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV001.webp
+NV002,Nhân vật,Chính,Bi – bộ đồng phục đi học,Biến thể,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV002.webp
+NV003,Nhân vật,Chính,Bi – bộ đồ ngủ,Biến thể,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV003.webp
+NV004,Nhân vật,Chính,Bi – bộ áo mưa,Biến thể,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV004.webp
+NV005,Nhân vật,Chính,Bi – bộ áo ấm mùa đông,Biến thể,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV005.webp
+NV006,Nhân vật,Chính,Bi – bộ đồ Tết,Biến thể,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV006.webp
+NV007,Nhân vật,Chính,Bi – bộ đồ thể thao,Biến thể,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV007.webp
+NV008,Nhân vật,Chính,Bi – bộ đồ thời xưa,Biến thể,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV008.webp
+NV009,Nhân vật,Chính,Bi – bộ đồ đi biển,Biến thể,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV009.webp
+NV010,Nhân vật,Chính,Bi – bộ đồ hóa trang,Biến thể,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV010.webp
+NV011,Nhân vật,Chính,Mẹ,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV011.webp
+NV012,Nhân vật,Chính,Mẹ – bộ đồ đi chợ,Biến thể,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV012.webp
+NV013,Nhân vật,Chính,Mẹ – bộ đồ ngủ,Biến thể,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV013.webp
+NV014,Nhân vật,Chính,Mẹ – bộ áo dài Tết,Biến thể,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV014.webp
+NV015,Nhân vật,Chính,Ông hàng xóm khó tính,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV015.webp
+NV016,Nhân vật,Chính,Ông hàng xóm khó tính – bộ đồ ngủ,Biến thể,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV016.webp
+NV017,Nhân vật,Chính,Ông hàng xóm khó tính – bộ đồ đi làm,Biến thể,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV017.webp
+NV018,Nhân vật,Chính,"Tí, bạn thân",Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV018.webp
+NV019,Nhân vật,Chính,Tí – bộ đồng phục đi học,Biến thể,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV019.webp
+NV020,Nhân vật,Chính,Tí – bộ đồ thể thao,Biến thể,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV020.webp
+NV021,Nhân vật,Chính,Bác trưởng thôn,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV021.webp
+NV022,Nhân vật,Chính,Bác trưởng thôn – bộ đồ lễ hội,Biến thể,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV022.webp
+NV023,Nhân vật,Chính,Bố,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV023.webp
+NV024,Nhân vật,Chính,Bố – bộ đồ đi làm xa,Biến thể,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV024.webp
+NV025,Nhân vật,Chính,Thầy Nghiêm,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV025.webp
+NV026,Nhân vật,Chính,Thầy Nghiêm – bộ đồ ngày hội trường,Biến thể,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV026.webp
+NV027,Nhân vật,Chính,"Mít, em gái Bi",Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV027.webp
+NV028,Nhân vật,Chính,Mít – bộ đồ ngủ,Biến thể,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV028.webp
+NV029,Nhân vật,Chính,"Tèo, đứa nghịch nhất lớp",Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV029.webp
+NV030,Nhân vật,Chính,Tèo – bộ đồng phục đi học,Biến thể,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV030.webp
+NV031,Nhân vật,Chính,Cô giáo trẻ,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV031.webp
+NV032,Nhân vật,Chính,Bà bán rau,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV032.webp
+NV033,Nhân vật,Chính,Bà ngoại,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV033.webp
+NV034,Nhân vật,Phụ,Bác nông dân,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV034.webp
+NV035,Nhân vật,Phụ,Bác bảo vệ,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV035.webp
+NV036,Nhân vật,Phụ,Bác xe ôm,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV036.webp
+NV037,Nhân vật,Phụ,Thầy hiệu trưởng,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV037.webp
+NV038,Nhân vật,Phụ,Em bé,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV038.webp
+NV039,Nhân vật,Phụ,Phú hộ keo kiệt,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV039.webp
+NV040,Nhân vật,Phụ,Nhân viên ngân hàng,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV040.webp
+NV041,Nhân vật,Phụ,Đối thủ làng bên,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV041.webp
+NV042,Nhân vật,Xuất hiện ít,Chú họa sĩ,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV042.webp
+NV043,Nhân vật,Xuất hiện ít,Cái bóng,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV043.webp
+NV044,Nhân vật,Xuất hiện ít,Nha sĩ,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV044.webp
+NV045,Nhân vật,Xuất hiện ít,Thầy đuổi ma,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV045.webp
+NV046,Nhân vật,Phụ,"Cốm, bạn mới chuyển đến",Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV046.webp
+NV047,Nhân vật,Chính,Bà cụ sống một mình,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV047.webp
+NV048,Nhân vật,Phụ,Bà bán cá,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV048.webp
+NV049,Nhân vật,Phụ,Anh giao hàng,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV049.webp
+NV050,Nhân vật,Phụ,Ông cụ sống một mình,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV050.webp
+NV051,Nhân vật,Phụ,Bác ngư dân,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV051.webp
+NV052,Nhân vật,Phụ,Nghệ sĩ hài,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV052.webp
+NV053,Nhân vật,Xuất hiện ít,Học trò cũ phát sáng,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV053.webp
+NV054,Nhân vật,Chính,Ông nội,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV054.webp
+NV055,Nhân vật,Phụ,Ông giám đốc,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV055.webp
+NV056,Nhân vật,Phụ,Cô ca sĩ,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV056.webp
+NV057,Nhân vật,Xuất hiện ít,Bi phiên bản thứ hai,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV057.webp
+NV058,Nhân vật,Xuất hiện ít,Bàn tay dưới gầm giường,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV058.webp
+NV059,Nhân vật,Xuất hiện ít,Búp bê thức khuya,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV059.webp
+NV060,Nhân vật,Xuất hiện ít,Cơn bão biết nói,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV060.webp
+NV061,Nhân vật,Xuất hiện ít,Ông bán bánh mì,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV061.webp
+NV062,Nhân vật,Xuất hiện ít,Anh trai đi làm xa,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV062.webp
+NV063,Nhân vật,Xuất hiện ít,Thầy bói đeo kính,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV063.webp
+NV064,Nhân vật,Xuất hiện ít,Bù nhìn,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV064.webp
+NV065,Nhân vật,Xuất hiện ít,Cô bán phở,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV065.webp
+NV066,Nhân vật,Xuất hiện ít,Cảnh sát giấc mơ,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV066.webp
+NV067,Nhân vật,Xuất hiện ít,Lực sĩ phòng gym,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV067.webp
+NV068,Nhân vật,Xuất hiện ít,Người đổi tài,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV068.webp
+NV069,Nhân vật,Xuất hiện ít,Đội lính đói,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV069.webp
+NV070,Nhân vật,Phụ,Cô chủ tiệm kẹo,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV070.webp
+NV071,Nhân vật,Xuất hiện ít,Ông Bụt,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV071.webp
+NV072,Nhân vật,Xuất hiện ít,Ông Mây,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV072.webp
+NV073,Nhân vật,Xuất hiện ít,Ông quan,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV073.webp
+NV074,Nhân vật,Xuất hiện ít,Bác sĩ,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV074.webp
+NV075,Nhân vật,Xuất hiện ít,Bác tài xe buýt,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV075.webp
+NV076,Nhân vật,Xuất hiện ít,Chủ quán trọ,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV076.webp
+NV077,Nhân vật,Xuất hiện ít,Người khổng lồ,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV077.webp
+NV078,Nhân vật,Xuất hiện ít,Người lái tàu đêm,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV078.webp
+NV079,Nhân vật,Xuất hiện ít,Nhà vua,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV079.webp
+SV001,"Con vật, sinh vật",Con vật,Mèo mướp,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV001.webp
+SV002,"Con vật, sinh vật",Con vật,Đàn chuột,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV002.webp
+SV003,"Con vật, sinh vật",Sinh vật kỳ lạ,Rùa khổng lồ,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV003.webp
+SV004,"Con vật, sinh vật",Con vật,"Tương, chó của Bi",Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV004.webp
+SV005,"Con vật, sinh vật",Con vật,Cá,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV005.webp
+SV006,"Con vật, sinh vật",Con vật,Chim sẻ,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV006.webp
+SV007,"Con vật, sinh vật",Sinh vật kỳ lạ,Mặt trăng có mặt,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV007.webp
+SV008,"Con vật, sinh vật",Sinh vật kỳ lạ,Ốc biết phép,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV008.webp
+SV009,"Con vật, sinh vật",Con vật,Gà trống và gà mái,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV009.webp
+SV010,"Con vật, sinh vật",Sinh vật kỳ lạ,Chim lớn kỳ lạ,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV010.webp
+SV011,"Con vật, sinh vật",Con vật,Ve sầu,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV011.webp
+SV012,"Con vật, sinh vật",Con vật,Vịt,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV012.webp
+SV013,"Con vật, sinh vật",Con vật,Mèo đen,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV013.webp
+SV014,"Con vật, sinh vật",Con vật,Rùa nhỏ,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV014.webp
+SV015,"Con vật, sinh vật",Con vật,Vẹt,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV015.webp
+SV016,"Con vật, sinh vật",Con vật,Thỏ,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV016.webp
+SV017,"Con vật, sinh vật",Con vật,Đom đóm,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV017.webp
+SV018,"Con vật, sinh vật",Con vật,Trâu và nghé,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV018.webp
+SV019,"Con vật, sinh vật",Con vật,Quạ,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV019.webp
+SV020,"Con vật, sinh vật",Sinh vật kỳ lạ,Tảng đá biết nói,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV020.webp
+SV021,"Con vật, sinh vật",Sinh vật kỳ lạ,Cây đa có mặt,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV021.webp
+SV022,"Con vật, sinh vật",Con vật,Sói,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV022.webp
+SV023,"Con vật, sinh vật",Con vật,Cáo,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV023.webp
+SV024,"Con vật, sinh vật",Con vật,Ong,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV024.webp
+BC001,Bối cảnh,Ngoài trời,Phố thị trấn,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC001.webp
+BC002,Bối cảnh,Ngoài trời,Phố thị trấn – phố ven sông,Biến thể,8.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC002.webp
+BC003,Bối cảnh,Ngoài trời,Phố thị trấn – phố dốc trên đồi,Biến thể,8.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC003.webp
+BC004,Bối cảnh,Ngoài trời,Phố thị trấn – khu tập thể cũ,Biến thể,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC004.webp
+BC005,Bối cảnh,Ngoài trời,Phố thị trấn – phố cổ mái ngói,Biến thể,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC005.webp
+BC006,Bối cảnh,Ngoài trời,Phố thị trấn – phố đêm đèn lồng,Biến thể,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC006.webp
+BC007,Bối cảnh,Ngoài trời,Phố thị trấn – phố mùa thu lá vàng,Biến thể,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC007.webp
+BC008,Bối cảnh,Ngoài trời,Phố thị trấn – phố ngày Tết,Biến thể,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC008.webp
+BC009,Bối cảnh,Ngoài trời,Phố thị trấn – phố sau cơn mưa,Biến thể,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC009.webp
+BC010,Bối cảnh,Trong nhà,Phòng khách nhà Bi,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC010.webp
+BC011,Bối cảnh,Trong nhà,Phòng khách nhà Bi – căn hộ nhỏ,Biến thể,8.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC011.webp
+BC012,Bối cảnh,Trong nhà,Phòng khách nhà Bi – nhà ống mặt phố,Biến thể,8.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC012.webp
+BC013,Bối cảnh,Trong nhà,Phòng khách nhà Bi – ngày Tết,Biến thể,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC013.webp
+BC014,Bối cảnh,Trong nhà,Phòng khách nhà Bi – buổi tối mất điện,Biến thể,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC014.webp
+BC015,Bối cảnh,Trong nhà,Lớp học,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC015.webp
+BC016,Bối cảnh,Trong nhà,Lớp học – lớp vùng cao,Biến thể,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC016.webp
+BC017,Bối cảnh,Trong nhà,Lớp học – phòng mỹ thuật,Biến thể,8.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC017.webp
+BC018,Bối cảnh,Trong nhà,Lớp học – lớp tương lai,Biến thể,8.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC018.webp
+BC019,Bối cảnh,Ngoài trời,Sân vườn nhà Bi,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC019.webp
+BC020,Bối cảnh,Ngoài trời,Sân vườn nhà Bi – vườn mùa hoa,Biến thể,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC020.webp
+BC021,Bối cảnh,Ngoài trời,Sân vườn nhà Bi – sân gạch nhà quê,Biến thể,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC021.webp
+BC022,Bối cảnh,Ngoài trời,Sân vườn nhà Bi – sân thượng nhiều chậu cây,Biến thể,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC022.webp
+BC023,Bối cảnh,Trong nhà,Phòng ngủ của Bi,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC023.webp
+BC024,Bối cảnh,Trong nhà,Phòng ngủ của Bi – phòng gác mái,Biến thể,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC024.webp
+BC025,Bối cảnh,Trong nhà,Phòng ngủ của Bi – phòng ngủ đêm trăng,Biến thể,8.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC025.webp
+BC026,Bối cảnh,Trong nhà,Phòng ngủ của Bi – phòng chung với Mít,Biến thể,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC026.webp
+BC027,Bối cảnh,Ngoài trời,Đường làng,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC027.webp
+BC028,Bối cảnh,Ngoài trời,Đường làng – ven kênh rạch,Biến thể,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC028.webp
+BC029,Bối cảnh,Ngoài trời,Đường làng – đường đất mùa gặt,Biến thể,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC029.webp
+BC030,Bối cảnh,Ngoài trời,Đường làng – đường làng đêm trăng,Biến thể,8.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC030.webp
+BC031,Bối cảnh,Ngoài trời,Chợ,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC031.webp
+BC032,Bối cảnh,Ngoài trời,Chợ – chợ đêm,Biến thể,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC032.webp
+BC033,Bối cảnh,Ngoài trời,Chợ – chợ nổi trên sông,Biến thể,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC033.webp
+BC034,Bối cảnh,Ngoài trời,Sân trường và cổng trường,Gốc,8.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC034.webp
+BC035,Bối cảnh,Ngoài trời,Sân trường và cổng trường – trường ven biển,Biến thể,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC035.webp
+BC036,Bối cảnh,Ngoài trời,Sân trường và cổng trường – sân trường mùa hè,Biến thể,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC036.webp
+BC037,Bối cảnh,Trong nhà,Bếp và bàn ăn nhà Bi,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC037.webp
+BC038,Bối cảnh,Trong nhà,Bếp và bàn ăn nhà Bi – bếp củi ngoài hiên,Biến thể,8.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC038.webp
+BC039,Bối cảnh,Trong nhà,Bếp và bàn ăn nhà Bi – bếp ngày Tết,Biến thể,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC039.webp
+BC040,Bối cảnh,Ngoài trời,Quảng trường,Gốc,8.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC040.webp
+BC041,Bối cảnh,Ngoài trời,Quảng trường – quảng trường lễ hội,Biến thể,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC041.webp
+BC042,Bối cảnh,Trong nhà,Nhà ông bà ở quê,Gốc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC042.webp
+BC043,Bối cảnh,Trong nhà,Nhà ông bà ở quê – nhà sàn,Biến thể,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC043.webp
+BC044,Bối cảnh,Trong nhà,Nhà hàng xóm,Gốc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC044.webp
+BC045,Bối cảnh,Trong nhà,Nhà hàng xóm – nhà vườn đầy hoa,Biến thể,8.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC045.webp
+BC046,Bối cảnh,Ngoài trời,"Sân bóng, sân thi đấu",Gốc,8.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC046.webp
+BC047,Bối cảnh,Ngoài trời,"Sân bóng, sân thi đấu – nhà thi đấu trong nhà",Biến thể,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC047.webp
+BC048,Bối cảnh,Ngoài trời,Ngã tư đông xe,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC048.webp
+BC049,Bối cảnh,Ngoài trời,Rừng và rừng tre,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC049.webp
+BC050,Bối cảnh,Ngoài trời,Bến sông và cầu gỗ,Gốc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC050.webp
+BC051,Bối cảnh,Ngoài trời,"Đồi núi, vách đá",Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC051.webp
+BC052,Bối cảnh,Ngoài trời,"Bãi biển, làng chài",Gốc,8.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC052.webp
+BC053,Bối cảnh,Trong nhà,Hành lang trường,Gốc,8.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC053.webp
+BC054,Bối cảnh,Trong nhà,Hội trường trường học,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC054.webp
+BC055,Bối cảnh,Trong nhà,Nhà phú hộ thời xưa,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC055.webp
+BC056,Bối cảnh,Trong nhà,Ngân hàng thị trấn,Gốc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC056.webp
+BC057,Bối cảnh,Ngoài trời,Trên mây,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC057.webp
+BC058,Bối cảnh,Trong nhà,Tiệm sửa xe của bố,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC058.webp
+BC059,Bối cảnh,Trong nhà,Căn nhà cũ số 13,Gốc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC059.webp
+BC060,Bối cảnh,Ngoài trời,Phố trên lưng rùa,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC060.webp
+BC061,Bối cảnh,Ngoài trời,Đồng ruộng,Gốc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC061.webp
+BC062,Bối cảnh,Ngoài trời,Đồng ruộng – ruộng bậc thang,Biến thể,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC062.webp
+BC063,Bối cảnh,Ngoài trời,Thế giới giấc mơ,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC063.webp
+BC064,Bối cảnh,Ngoài trời,Hồ và ao làng,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC064.webp
+BC065,Bối cảnh,Ngoài trời,"Công viên, vườn hoa",Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC065.webp
+BC066,Bối cảnh,Ngoài trời,"Công viên, vườn hoa – công viên mùa thu",Biến thể,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC066.webp
+BC067,Bối cảnh,Ngoài trời,Sân khấu hội làng,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC067.webp
+BC068,Bối cảnh,Trong nhà,Quán bún của mẹ,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC068.webp
+BC069,Bối cảnh,Trong nhà,Phòng tắm,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC069.webp
+BC070,Bối cảnh,Trong nhà,Tiệm tạp hóa và kẹo,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC070.webp
+BC071,Bối cảnh,Trong nhà,Tiệm tạp hóa và kẹo – tiệm kẹo cổ tích,Biến thể,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC071.webp
+BC072,Bối cảnh,Ngoài trời,"Cây đa, giếng nước, đình làng",Gốc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC072.webp
+BC073,Bối cảnh,Trong nhà,Văn phòng,Gốc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC073.webp
+BC074,Bối cảnh,Ngoài trời,Mái nhà phố,Gốc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC074.webp
+BC075,Bối cảnh,Trong nhà,Trạm xá và nhà dưỡng lão,Gốc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC075.webp
+BC076,Bối cảnh,Trong nhà,Thư viện,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC076.webp
+BC077,Bối cảnh,Ngoài trời,Làng tuyết,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC077.webp
+BC078,Bối cảnh,Trong nhà,Lò bánh mì,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC078.webp
+BC079,Bối cảnh,Trong nhà,Quán net,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC079.webp
+BC080,Bối cảnh,Trong nhà,Phủ quan thời xưa,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC080.webp
+BC081,Bối cảnh,Trong nhà,Cung vua,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC081.webp
+BC082,Bối cảnh,Ngoài trời,Ga đồ vật bị lãng quên,Gốc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC082.webp
+BC083,Bối cảnh,Trong nhà,Quán trọ trên đồi,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC083.webp
+BC084,Bối cảnh,Trong nhà,Toa tàu đêm,Gốc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC084.webp
+BC085,Bối cảnh,Trong nhà,Trong xe buýt,Gốc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC085.webp
+BC086,Bối cảnh,Trong nhà,Trong đường cống,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC086.webp
+DO001,Đồ trong bối cảnh,Dùng ở nhiều bối cảnh,Ghế đá,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO001.webp
+DO002,Đồ trong bối cảnh,Dùng ở nhiều bối cảnh,Cột điện,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO002.webp
+DO003,Đồ trong bối cảnh,Dùng ở nhiều bối cảnh,Đèn đường,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO003.webp
+DO004,Đồ trong bối cảnh,Dùng ở nhiều bối cảnh,Biển hiệu,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO004.webp
+DO005,Đồ trong bối cảnh,Dùng ở nhiều bối cảnh,Xe máy,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO005.webp
+DO006,Đồ trong bối cảnh,Dùng ở nhiều bối cảnh,Ô tô,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO006.webp
+DO007,Đồ trong bối cảnh,Riêng một bối cảnh,Thùng rác,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO007.webp
+DO008,Đồ trong bối cảnh,Riêng một bối cảnh,Dây điện phố,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO008.webp
+DO009,Đồ trong bối cảnh,Dùng ở nhiều bối cảnh,Cửa sổ,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO009.webp
+DO010,Đồ trong bối cảnh,Dùng ở nhiều bối cảnh,Hàng rào,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO010.webp
+DO011,Đồ trong bối cảnh,Dùng ở nhiều bối cảnh,Ảnh gia đình,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO011.webp
+DO012,Đồ trong bối cảnh,Dùng ở nhiều bối cảnh,Cửa gỗ,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO012.webp
+DO013,Đồ trong bối cảnh,Dùng ở nhiều bối cảnh,Sofa gỗ,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO013.webp
+DO014,Đồ trong bối cảnh,Dùng ở nhiều bối cảnh,Chậu cây,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO014.webp
+DO015,Đồ trong bối cảnh,Riêng một bối cảnh,Bàn trà,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO015.webp
+DO016,Đồ trong bối cảnh,Riêng một bối cảnh,Quạt điện,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO016.webp
+DO017,Đồ trong bối cảnh,Riêng một bối cảnh,Tivi,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO017.webp
+DO018,Đồ trong bối cảnh,Riêng một bối cảnh,Tủ kệ,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO018.webp
+DO019,Đồ trong bối cảnh,Dùng ở nhiều bối cảnh,Đống rơm,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO019.webp
+DO020,Đồ trong bối cảnh,Dùng ở nhiều bối cảnh,Dây phơi,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO020.webp
+DO021,Đồ trong bối cảnh,Dùng ở nhiều bối cảnh,Luống rau,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO021.webp
+DO022,Đồ trong bối cảnh,Riêng một bối cảnh,Bàn giáo viên,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO022.webp
+DO023,Đồ trong bối cảnh,Riêng một bối cảnh,Bàn học,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO023.webp
+DO024,Đồ trong bối cảnh,Riêng một bối cảnh,Bảng đen,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO024.webp
+DO025,Đồ trong bối cảnh,Riêng một bối cảnh,Chum nước,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO025.webp
+DO026,Đồ trong bối cảnh,Riêng một bối cảnh,Cổng nhà,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO026.webp
+DO027,Đồ trong bối cảnh,Riêng một bối cảnh,Ghế học sinh,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO027.webp
+DO028,Đồ trong bối cảnh,Riêng một bối cảnh,Quạt trần,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO028.webp
+DO029,Đồ trong bối cảnh,Riêng một bối cảnh,Tranh treo lớp,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO029.webp
+DO030,Đồ trong bối cảnh,Dùng ở nhiều bối cảnh,Cây dừa,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO030.webp
+DO031,Đồ trong bối cảnh,Riêng một bối cảnh,Chăn bông,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO031.webp
+DO032,Đồ trong bối cảnh,Dùng ở nhiều bối cảnh,Giường,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO032.webp
+DO033,Đồ trong bối cảnh,Riêng một bối cảnh,Gối,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO033.webp
+DO034,Đồ trong bối cảnh,Riêng một bối cảnh,Bàn học nhỏ,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO034.webp
+DO035,Đồ trong bối cảnh,Riêng một bối cảnh,Giá đồ chơi,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO035.webp
+DO036,Đồ trong bối cảnh,Riêng một bối cảnh,Tủ quần áo,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO036.webp
+DO037,Đồ trong bối cảnh,Riêng một bối cảnh,Đèn ngủ,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO037.webp
+DO038,Đồ trong bối cảnh,Dùng ở nhiều bối cảnh,Bàn ăn,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO038.webp
+DO039,Đồ trong bối cảnh,Riêng một bối cảnh,Cây cổ thụ,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO039.webp
+DO040,Đồ trong bối cảnh,Riêng một bối cảnh,Cống gạch,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO040.webp
+DO041,Đồ trong bối cảnh,Riêng một bối cảnh,Cái cân,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO041.webp
+DO042,Đồ trong bối cảnh,Riêng một bối cảnh,Giỏ đi chợ,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO042.webp
+DO043,Đồ trong bối cảnh,Riêng một bối cảnh,Mái bạt,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO043.webp
+DO044,Đồ trong bối cảnh,Riêng một bối cảnh,Quang gánh,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO044.webp
+DO045,Đồ trong bối cảnh,Riêng một bối cảnh,Sạp cá,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO045.webp
+DO046,Đồ trong bối cảnh,Riêng một bối cảnh,Sạp hoa quả,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO046.webp
+DO047,Đồ trong bối cảnh,Riêng một bối cảnh,Sạp rau,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO047.webp
+DO048,Đồ trong bối cảnh,Riêng một bối cảnh,Cây phượng,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO048.webp
+DO049,Đồ trong bối cảnh,Riêng một bối cảnh,Cổng trường,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO049.webp
+DO050,Đồ trong bối cảnh,Riêng một bối cảnh,Cột cờ,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO050.webp
+DO051,Đồ trong bối cảnh,Riêng một bối cảnh,Trống trường,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO051.webp
+DO052,Đồ trong bối cảnh,Riêng một bối cảnh,Tường rào vàng,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO052.webp
+DO053,Đồ trong bối cảnh,Dùng ở nhiều bối cảnh,Bảng thông báo,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO053.webp
+DO054,Đồ trong bối cảnh,Riêng một bối cảnh,Ghế gỗ,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO054.webp
+DO055,Đồ trong bối cảnh,Dùng ở nhiều bối cảnh,Bồn rửa,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO055.webp
+DO056,Đồ trong bối cảnh,Riêng một bối cảnh,Chồng bát,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO056.webp
+DO057,Đồ trong bối cảnh,Riêng một bối cảnh,Bếp ga,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO057.webp
+DO058,Đồ trong bối cảnh,Riêng một bối cảnh,Chạn bát,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO058.webp
+DO059,Đồ trong bối cảnh,Riêng một bối cảnh,Nồi cơm,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO059.webp
+DO060,Đồ trong bối cảnh,Riêng một bối cảnh,Tủ lạnh,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO060.webp
+DO061,Đồ trong bối cảnh,Dùng ở nhiều bối cảnh,Đồng hồ tháp,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO061.webp
+DO062,Đồ trong bối cảnh,Dùng ở nhiều bối cảnh,Đèn dầu,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO062.webp
+DO063,Đồ trong bối cảnh,Riêng một bối cảnh,Chõng tre,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO063.webp
+DO064,Đồ trong bối cảnh,Dùng ở nhiều bối cảnh,Sân khấu gỗ,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO064.webp
+DO065,Đồ trong bối cảnh,Riêng một bối cảnh,Đài phun nước,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO065.webp
+DO066,Đồ trong bối cảnh,Riêng một bối cảnh,Bếp củi,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO066.webp
+DO067,Đồ trong bối cảnh,Riêng một bối cảnh,Bộ phản gỗ,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO067.webp
+DO068,Đồ trong bối cảnh,Riêng một bối cảnh,Hiên gạch,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO068.webp
+DO069,Đồ trong bối cảnh,Dùng ở nhiều bối cảnh,Thuyền gỗ,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO069.webp
+DO070,Đồ trong bối cảnh,Riêng một bối cảnh,Tủ chè,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO070.webp
+DO071,Đồ trong bối cảnh,Dùng ở nhiều bối cảnh,Lưới cá,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO071.webp
+DO072,Đồ trong bối cảnh,Dùng ở nhiều bối cảnh,Lau sậy,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO072.webp
+DO073,Đồ trong bối cảnh,Riêng một bối cảnh,Biển báo giao thông,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO073.webp
+DO074,Đồ trong bối cảnh,Riêng một bối cảnh,Bảng tỉ số,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO074.webp
+DO075,Đồ trong bối cảnh,Riêng một bối cảnh,Cờ góc,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO075.webp
+DO076,Đồ trong bối cảnh,Riêng một bối cảnh,Khung thành,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO076.webp
+DO077,Đồ trong bối cảnh,Riêng một bối cảnh,Khán đài,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO077.webp
+DO078,Đồ trong bối cảnh,Riêng một bối cảnh,Xe buýt,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO078.webp
+DO079,Đồ trong bối cảnh,Riêng một bối cảnh,Cây rừng,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO079.webp
+DO080,Đồ trong bối cảnh,Riêng một bối cảnh,Gốc cây,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO080.webp
+DO081,Đồ trong bối cảnh,Riêng một bối cảnh,Khóm tre,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO081.webp
+DO082,Đồ trong bối cảnh,Riêng một bối cảnh,Lối mòn,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO082.webp
+DO083,Đồ trong bối cảnh,Riêng một bối cảnh,Nấm,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO083.webp
+DO084,Đồ trong bối cảnh,Riêng một bối cảnh,Vạch kẻ đường,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO084.webp
+DO085,Đồ trong bối cảnh,Dùng ở nhiều bối cảnh,Đá tảng,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO085.webp
+DO086,Đồ trong bối cảnh,Riêng một bối cảnh,Đèn giao thông,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO086.webp
+DO087,Đồ trong bối cảnh,Riêng một bối cảnh,Cầu gỗ,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO087.webp
+DO088,Đồ trong bối cảnh,Riêng một bối cảnh,Cọc buộc thuyền,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO088.webp
+DO089,Đồ trong bối cảnh,Riêng một bối cảnh,Biển chỉ đường,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO089.webp
+DO090,Đồ trong bối cảnh,Riêng một bối cảnh,Bục phát biểu,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO090.webp
+DO091,Đồ trong bối cảnh,Riêng một bối cảnh,Bậc thang đá,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO091.webp
+DO092,Đồ trong bối cảnh,Dùng ở nhiều bối cảnh,Cây thông,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO092.webp
+DO093,Đồ trong bối cảnh,Dùng ở nhiều bối cảnh,Ghế chờ,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO093.webp
+DO094,Đồ trong bối cảnh,Riêng một bối cảnh,Dãy cửa lớp,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO094.webp
+DO095,Đồ trong bối cảnh,Riêng một bối cảnh,Ghế hội trường,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO095.webp
+DO096,Đồ trong bối cảnh,Riêng một bối cảnh,Màn nhung,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO096.webp
+DO097,Đồ trong bối cảnh,Riêng một bối cảnh,Phao bơi,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO097.webp
+DO098,Đồ trong bối cảnh,Riêng một bối cảnh,Thúng chai,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO098.webp
+DO099,Đồ trong bối cảnh,Riêng một bối cảnh,Tủ giày,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO099.webp
+DO100,Đồ trong bối cảnh,Riêng một bối cảnh,Đèn sân khấu,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO100.webp
+DO101,Đồ trong bối cảnh,Riêng một bối cảnh,Đèn tuýp,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO101.webp
+DO102,Đồ trong bối cảnh,Riêng một bối cảnh,Bình gốm lớn,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO102.webp
+DO103,Đồ trong bối cảnh,Riêng một bối cảnh,Cổng son,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO103.webp
+DO104,Đồ trong bối cảnh,Riêng một bối cảnh,Hòn non bộ,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO104.webp
+DO105,Đồ trong bối cảnh,Riêng một bối cảnh,Sập gụ,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO105.webp
+DO106,Đồ trong bối cảnh,Riêng một bối cảnh,Bàn tiếp dân,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO106.webp
+DO107,Đồ trong bối cảnh,Riêng một bối cảnh,Bục mây,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO107.webp
+DO108,Đồ trong bối cảnh,Riêng một bối cảnh,Cổng mây,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO108.webp
+DO109,Đồ trong bối cảnh,Riêng một bối cảnh,Cột đá,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO109.webp
+DO110,Đồ trong bối cảnh,Riêng một bối cảnh,Cửa hầm két,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO110.webp
+DO111,Đồ trong bối cảnh,Riêng một bối cảnh,Quầy giao dịch,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO111.webp
+DO112,Đồ trong bối cảnh,Riêng một bối cảnh,Thỏi vàng,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO112.webp
+DO113,Đồ trong bối cảnh,Riêng một bối cảnh,Giá dụng cụ,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO113.webp
+DO114,Đồ trong bối cảnh,Riêng một bối cảnh,Hộp đồ nghề,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO114.webp
+DO115,Đồ trong bối cảnh,Riêng một bối cảnh,Lốp xe,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO115.webp
+DO116,Đồ trong bối cảnh,Riêng một bối cảnh,Cửa gỗ mục,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO116.webp
+DO117,Đồ trong bối cảnh,Riêng một bối cảnh,Mạng nhện,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO117.webp
+DO118,Đồ trong bối cảnh,Riêng một bối cảnh,Đèn chùm,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO118.webp
+DO119,Đồ trong bối cảnh,Riêng một bối cảnh,Đồ phủ vải,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO119.webp
+DO120,Đồ trong bối cảnh,Riêng một bối cảnh,Mai rùa khổng lồ,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO120.webp
+DO121,Đồ trong bối cảnh,Riêng một bối cảnh,Neo thuyền,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO121.webp
+DO122,Đồ trong bối cảnh,Riêng một bối cảnh,Bảng giá,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO122.webp
+DO123,Đồ trong bối cảnh,Riêng một bối cảnh,Tô bún,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO123.webp
+DO124,Đồ trong bối cảnh,Riêng một bối cảnh,Gương,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO124.webp
+DO125,Đồ trong bối cảnh,Riêng một bối cảnh,Bờ ruộng,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO125.webp
+DO126,Đồ trong bối cảnh,Riêng một bối cảnh,Khóm lúa,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO126.webp
+DO127,Đồ trong bối cảnh,Riêng một bối cảnh,Lều canh,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO127.webp
+DO128,Đồ trong bối cảnh,Riêng một bối cảnh,Máy bơm,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO128.webp
+DO129,Đồ trong bối cảnh,Riêng một bối cảnh,Cầu thang lơ lửng,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO129.webp
+DO130,Đồ trong bối cảnh,Riêng một bối cảnh,Cửa lơ lửng,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO130.webp
+DO131,Đồ trong bối cảnh,Riêng một bối cảnh,Đảo bay,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO131.webp
+DO132,Đồ trong bối cảnh,Riêng một bối cảnh,Cầu ao,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO132.webp
+DO133,Đồ trong bối cảnh,Riêng một bối cảnh,Khóm sen,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO133.webp
+DO134,Đồ trong bối cảnh,Dùng ở nhiều bối cảnh,Ghế nhựa,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO134.webp
+DO135,Đồ trong bối cảnh,Dùng ở nhiều bối cảnh,Cờ phướn,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO135.webp
+DO136,Đồ trong bối cảnh,Dùng ở nhiều bối cảnh,Đèn lồng,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO136.webp
+DO137,Đồ trong bối cảnh,Riêng một bối cảnh,Cây cảnh,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO137.webp
+DO138,Đồ trong bối cảnh,Riêng một bối cảnh,Cầu trượt,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO138.webp
+DO139,Đồ trong bối cảnh,Riêng một bối cảnh,Ghế xích đu,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO139.webp
+DO140,Đồ trong bối cảnh,Riêng một bối cảnh,Luống hoa,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO140.webp
+DO141,Đồ trong bối cảnh,Riêng một bối cảnh,Quầy trò chơi,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO141.webp
+DO142,Đồ trong bối cảnh,Riêng một bối cảnh,Bàn nhựa,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO142.webp
+DO143,Đồ trong bối cảnh,Riêng một bối cảnh,Nồi nước dùng,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO143.webp
+DO144,Đồ trong bối cảnh,Riêng một bối cảnh,Tủ kính quán,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO144.webp
+DO145,Đồ trong bối cảnh,Riêng một bối cảnh,Bồn tắm,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO145.webp
+DO146,Đồ trong bối cảnh,Riêng một bối cảnh,Gạch men,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO146.webp
+DO147,Đồ trong bối cảnh,Riêng một bối cảnh,Hũ kẹo,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO147.webp
+DO148,Đồ trong bối cảnh,Riêng một bối cảnh,Kệ hàng,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO148.webp
+DO149,Đồ trong bối cảnh,Riêng một bối cảnh,Quầy hàng,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO149.webp
+DO150,Đồ trong bối cảnh,Riêng một bối cảnh,Tủ kem,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO150.webp
+DO151,Đồ trong bối cảnh,Riêng một bối cảnh,Chuông đồng,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO151.webp
+DO152,Đồ trong bối cảnh,Riêng một bối cảnh,Cây đa,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO152.webp
+DO153,Đồ trong bối cảnh,Riêng một bối cảnh,Giếng làng,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO153.webp
+DO154,Đồ trong bối cảnh,Riêng một bối cảnh,Mái đình,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO154.webp
+DO155,Đồ trong bối cảnh,Dùng ở nhiều bối cảnh,Máy tính,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO155.webp
+DO156,Đồ trong bối cảnh,Riêng một bối cảnh,Bàn làm việc,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO156.webp
+DO157,Đồ trong bối cảnh,Riêng một bối cảnh,Bình nước,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO157.webp
+DO158,Đồ trong bối cảnh,Riêng một bối cảnh,Ghế giám đốc,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO158.webp
+DO159,Đồ trong bối cảnh,Riêng một bối cảnh,Tủ hồ sơ,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO159.webp
+DO160,Đồ trong bối cảnh,Riêng một bối cảnh,Điện thoại bàn,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO160.webp
+DO161,Đồ trong bối cảnh,Riêng một bối cảnh,Bồn nước,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO161.webp
+DO162,Đồ trong bối cảnh,Riêng một bối cảnh,Giường bệnh,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO162.webp
+DO163,Đồ trong bối cảnh,Riêng một bối cảnh,Mái ngói,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO163.webp
+DO164,Đồ trong bối cảnh,Riêng một bối cảnh,Quầy trực,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO164.webp
+DO165,Đồ trong bối cảnh,Riêng một bối cảnh,Tủ thuốc,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO165.webp
+DO166,Đồ trong bối cảnh,Riêng một bối cảnh,Xe lăn,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO166.webp
+DO167,Đồ trong bối cảnh,Riêng một bối cảnh,Ăng ten,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO167.webp
+DO168,Đồ trong bối cảnh,Riêng một bối cảnh,Bàn đọc,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO168.webp
+DO169,Đồ trong bối cảnh,Riêng một bối cảnh,Chồng sách,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO169.webp
+DO170,Đồ trong bối cảnh,Riêng một bối cảnh,Kệ sách,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO170.webp
+DO171,Đồ trong bối cảnh,Riêng một bối cảnh,Đèn bàn,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO171.webp
+DO172,Đồ trong bối cảnh,Riêng một bối cảnh,Bàn nhào bột,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO172.webp
+DO173,Đồ trong bối cảnh,Riêng một bối cảnh,Ghế xoay,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO173.webp
+DO174,Đồ trong bối cảnh,Riêng một bối cảnh,Giá bánh,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO174.webp
+DO175,Đồ trong bối cảnh,Riêng một bối cảnh,Lò nướng bánh,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO175.webp
+DO176,Đồ trong bối cảnh,Riêng một bối cảnh,Người tuyết,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO176.webp
+DO177,Đồ trong bối cảnh,Riêng một bối cảnh,Nhà gỗ phủ tuyết,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO177.webp
+DO178,Đồ trong bối cảnh,Riêng một bối cảnh,Tai nghe,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO178.webp
+DO179,Đồ trong bối cảnh,Riêng một bối cảnh,Xe trượt,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO179.webp
+DO180,Đồ trong bối cảnh,Riêng một bối cảnh,Bàn xử án,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO180.webp
+DO181,Đồ trong bối cảnh,Riêng một bối cảnh,Ghế quan,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO181.webp
+DO182,Đồ trong bối cảnh,Riêng một bối cảnh,Trống lệnh,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO182.webp
+DO183,Đồ trong bối cảnh,Riêng một bối cảnh,Biển ga,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO183.webp
+DO184,Đồ trong bối cảnh,Riêng một bối cảnh,Cột sơn son,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO184.webp
+DO185,Đồ trong bối cảnh,Riêng một bối cảnh,Cửa sổ tàu,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO185.webp
+DO186,Đồ trong bối cảnh,Riêng một bối cảnh,Cửa xe,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO186.webp
+DO187,Đồ trong bối cảnh,Riêng một bối cảnh,Ghế tàu,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO187.webp
+DO188,Đồ trong bối cảnh,Riêng một bối cảnh,Ghế xe buýt,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO188.webp
+DO189,Đồ trong bối cảnh,Riêng một bối cảnh,Giá đồ thất lạc,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO189.webp
+DO190,Đồ trong bối cảnh,Riêng một bối cảnh,Hành lý,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO190.webp
+DO191,Đồ trong bối cảnh,Riêng một bối cảnh,Lò sưởi,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO191.webp
+DO192,Đồ trong bối cảnh,Riêng một bối cảnh,Ngai vàng,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO192.webp
+DO193,Đồ trong bối cảnh,Riêng một bối cảnh,Nắp cống,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO193.webp
+DO194,Đồ trong bối cảnh,Riêng một bối cảnh,Quầy trọ,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO194.webp
+DO195,Đồ trong bối cảnh,Riêng một bối cảnh,Tay vịn,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO195.webp
+DO196,Đồ trong bối cảnh,Riêng một bối cảnh,Thang sắt,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO196.webp
+DO197,Đồ trong bối cảnh,Riêng một bối cảnh,Thảm đỏ,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO197.webp
+DO198,Đồ trong bối cảnh,Riêng một bối cảnh,Đèn toa,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO198.webp
+DO199,Đồ trong bối cảnh,Riêng một bối cảnh,Ống cống,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DO199.webp
+DC001,Đạo cụ riêng,Dùng nhiều tập,Đèn pin,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC001.webp
+DC002,Đạo cụ riêng,Dùng nhiều tập,Ô che mưa,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC002.webp
+DC003,Đạo cụ riêng,Dùng nhiều tập,Bài kiểm tra,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC003.webp
+DC004,Đạo cụ riêng,Dùng nhiều tập,Cành đào,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC004.webp
+DC005,Đạo cụ riêng,Dùng nhiều tập,Bánh chưng,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC005.webp
+DC006,Đạo cụ riêng,Dùng nhiều tập,Con diều,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC006.webp
+DC007,Đạo cụ riêng,Dùng nhiều tập,Đồng hồ bấm giờ,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC007.webp
+DC008,Đạo cụ riêng,Dùng nhiều tập,Dây kéo co,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC008.webp
+DC009,Đạo cụ riêng,Dùng nhiều tập,Giấy mời họp,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC009.webp
+DC010,Đạo cụ riêng,Dùng nhiều tập,Sổ liên lạc,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC010.webp
+DC011,Đạo cụ riêng,Dùng nhiều tập,Vé số,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC011.webp
+DC012,Đạo cụ riêng,Dùng nhiều tập,Ví,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC012.webp
+DC013,Đạo cụ riêng,Riêng một tập,Bong bóng khổng lồ,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC013.webp
+DC014,Đạo cụ riêng,Riêng một tập,Bàn tính,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC014.webp
+DC015,Đạo cụ riêng,Riêng một tập,Bẫy chuột,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC015.webp
+DC016,Đạo cụ riêng,Riêng một tập,Chuông nhỏ,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC016.webp
+DC017,Đạo cụ riêng,Riêng một tập,Cuốn lịch,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC017.webp
+DC018,Đạo cụ riêng,Riêng một tập,Cây sào,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC018.webp
+DC019,Đạo cụ riêng,Riêng một tập,Cây tiền lá,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC019.webp
+DC020,Đạo cụ riêng,Riêng một tập,Cây tre trăm đốt,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC020.webp
+DC021,Đạo cụ riêng,Riêng một tập,Còi xe,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC021.webp
+DC022,Đạo cụ riêng,Riêng một tập,Cưa,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC022.webp
+DC023,Đạo cụ riêng,Riêng một tập,Cầu bằng khối vuông,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC023.webp
+DC024,Đạo cụ riêng,Riêng một tập,Dây buộc,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC024.webp
+DC025,Đạo cụ riêng,Riêng một tập,Kẹo rơi,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC025.webp
+DC026,Đạo cụ riêng,Riêng một tập,Máy chiếu phim,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC026.webp
+DC027,Đạo cụ riêng,Riêng một tập,Nồi bánh chưng khổng lồ,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC027.webp
+DC028,Đạo cụ riêng,Riêng một tập,Phấn,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC028.webp
+DC029,Đạo cụ riêng,Riêng một tập,Rìu,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC029.webp
+DC030,Đạo cụ riêng,Riêng một tập,Thang máy,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC030.webp
+DC031,Đạo cụ riêng,Riêng một tập,Tóc siêu dài,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC031.webp
+DC032,Đạo cụ riêng,Riêng một tập,Tù và,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC032.webp
+DC033,Đạo cụ riêng,Riêng một tập,Vương miện,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC033.webp
+DC034,Đạo cụ riêng,Riêng một tập,Xe cẩu,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC034.webp
+DC035,Đạo cụ riêng,Riêng một tập,Áo mưa,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC035.webp
+DC036,Đạo cụ riêng,Riêng một tập,Ống pháo hoa,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC036.webp
+DC037,Đạo cụ riêng,Riêng một tập,Ủng,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC037.webp
+DC038,Đạo cụ riêng,Dùng nhiều tập,Mâm cơm,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC038.webp
+DC039,Đạo cụ riêng,Dùng nhiều tập,Hộp quà,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC039.webp
+DC040,Đạo cụ riêng,Dùng nhiều tập,Bánh sinh nhật,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC040.webp
+DC041,Đạo cụ riêng,Dùng nhiều tập,Gấu bông,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC041.webp
+DC042,Đạo cụ riêng,Dùng nhiều tập,Quả bóng đá,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC042.webp
+DC043,Đạo cụ riêng,Dùng nhiều tập,Đồng hồ treo tường,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC043.webp
+DC044,Đạo cụ riêng,Dùng nhiều tập,Bảng tên phát sáng,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC044.webp
+DC045,Đạo cụ riêng,Dùng nhiều tập,Bộ đếm trên cổ tay,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC045.webp
+DC046,Đạo cụ riêng,Dùng nhiều tập,Lọ mực,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC046.webp
+DC047,Đạo cụ riêng,Dùng nhiều tập,Thước đo chiều cao,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC047.webp
+DC048,Đạo cụ riêng,Dùng nhiều tập,Vali,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC048.webp
+DC049,Đạo cụ riêng,Dùng nhiều tập,Võng,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC049.webp
+DC050,Đạo cụ riêng,Dùng nhiều tập,Vỏ chuối,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC050.webp
+DC051,Đạo cụ riêng,Dùng nhiều tập,Ô tô đồ chơi,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC051.webp
+DC052,Đạo cụ riêng,Riêng một tập,Bàn học biết đi,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC052.webp
+DC053,Đạo cụ riêng,Riêng một tập,Chè,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC053.webp
+DC054,Đạo cụ riêng,Riêng một tập,Cuộn dây điện,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC054.webp
+DC055,Đạo cụ riêng,Riêng một tập,Cột điện biết đi,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC055.webp
+DC056,Đạo cụ riêng,Riêng một tập,La bàn,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC056.webp
+DC057,Đạo cụ riêng,Riêng một tập,Nạng,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC057.webp
+DC058,Đạo cụ riêng,Riêng một tập,Nồi cơm điện biết nói,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC058.webp
+DC059,Đạo cụ riêng,Riêng một tập,Nồi đất biết nói,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC059.webp
+DC060,Đạo cụ riêng,Riêng một tập,Đồng hồ báo thức biết nói,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC060.webp
+DC061,Đạo cụ riêng,Dùng nhiều tập,Đôi dép tổ ong,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC061.webp
+DC062,Đạo cụ riêng,Dùng nhiều tập,Lá thư,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC062.webp
+DC063,Đạo cụ riêng,Dùng nhiều tập,Túi rau,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC063.webp
+DC064,Đạo cụ riêng,Dùng nhiều tập,Bản đồ,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC064.webp
+DC065,Đạo cụ riêng,Dùng nhiều tập,Cặp sách,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC065.webp
+DC066,Đạo cụ riêng,Dùng nhiều tập,Hòm thư,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC066.webp
+DC067,Đạo cụ riêng,Dùng nhiều tập,Thuyền giấy,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC067.webp
+DC068,Đạo cụ riêng,Dùng nhiều tập,Túi phút,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC068.webp
+DC069,Đạo cụ riêng,Riêng một tập,Bình chữa cháy,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC069.webp
+DC070,Đạo cụ riêng,Riêng một tập,Bình tưới cây,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC070.webp
+DC071,Đạo cụ riêng,Riêng một tập,Chuông cửa,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC071.webp
+DC072,Đạo cụ riêng,Riêng một tập,Chùm chìa khóa,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC072.webp
+DC073,Đạo cụ riêng,Riêng một tập,Cặp sách biết đi,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC073.webp
+DC074,Đạo cụ riêng,Riêng một tập,Cối xay gió,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC074.webp
+DC075,Đạo cụ riêng,Riêng một tập,Gói kẹo,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC075.webp
+DC076,Đạo cụ riêng,Riêng một tập,Gậy dò đường,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC076.webp
+DC077,Đạo cụ riêng,Riêng một tập,Sách ôn thi,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC077.webp
+DC078,Đạo cụ riêng,Riêng một tập,Sổ đen,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC078.webp
+DC079,Đạo cụ riêng,Dùng nhiều tập,Chổi,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC079.webp
+DC080,Đạo cụ riêng,Dùng nhiều tập,Micro,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC080.webp
+DC081,Đạo cụ riêng,Dùng nhiều tập,Cúp,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC081.webp
+DC082,Đạo cụ riêng,Dùng nhiều tập,Tờ lịch,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC082.webp
+DC083,Đạo cụ riêng,Dùng nhiều tập,Bánh trung thu,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC083.webp
+DC084,Đạo cụ riêng,Dùng nhiều tập,Bình hoa,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC084.webp
+DC085,Đạo cụ riêng,Dùng nhiều tập,Que kem,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC085.webp
+DC086,Đạo cụ riêng,Dùng nhiều tập,Xe đạp trẻ em,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC086.webp
+DC087,Đạo cụ riêng,Riêng một tập,Ba lô,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC087.webp
+DC088,Đạo cụ riêng,Riêng một tập,Bao muối,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC088.webp
+DC089,Đạo cụ riêng,Riêng một tập,Biển số nhà,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC089.webp
+DC090,Đạo cụ riêng,Riêng một tập,Chiếc đĩa cổ,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC090.webp
+DC091,Đạo cụ riêng,Riêng một tập,Chảo muối,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC091.webp
+DC092,Đạo cụ riêng,Riêng một tập,Dưa hấu,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC092.webp
+DC093,Đạo cụ riêng,Riêng một tập,Giày biết đi,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC093.webp
+DC094,Đạo cụ riêng,Riêng một tập,Kính lão,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC094.webp
+DC095,Đạo cụ riêng,Riêng một tập,Máy ảnh,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC095.webp
+DC096,Đạo cụ riêng,Riêng một tập,Trang phục múa,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC096.webp
+DC097,Đạo cụ riêng,Riêng một tập,Truyện tranh,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC097.webp
+DC098,Đạo cụ riêng,Riêng một tập,Tờ báo,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC098.webp
+DC099,Đạo cụ riêng,Riêng một tập,Vòng cổ chó,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC099.webp
+DC100,Đạo cụ riêng,Riêng một tập,Áo len mẹ may,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC100.webp
+DC101,Đạo cụ riêng,Riêng một tập,Đèn lồng khổng lồ,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC101.webp
+DC102,Đạo cụ riêng,Riêng một tập,Đèn ông sao,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC102.webp
+DC103,Đạo cụ riêng,Riêng một tập,Ổ điện,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC103.webp
+DC104,Đạo cụ riêng,Dùng nhiều tập,Xô nước,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC104.webp
+DC105,Đạo cụ riêng,Dùng nhiều tập,Ấm trà,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC105.webp
+DC106,Đạo cụ riêng,Dùng nhiều tập,Bàn chải đánh răng,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC106.webp
+DC107,Đạo cụ riêng,Dùng nhiều tập,Bút chì,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC107.webp
+DC108,Đạo cụ riêng,Dùng nhiều tập,Cây khế,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC108.webp
+DC109,Đạo cụ riêng,Dùng nhiều tập,Túi vải to,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC109.webp
+DC110,Đạo cụ riêng,Dùng nhiều tập,Vợt bắt ve,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC110.webp
+DC111,Đạo cụ riêng,Riêng một tập,Bánh xe chân,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC111.webp
+DC112,Đạo cụ riêng,Riêng một tập,Búp bê,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC112.webp
+DC113,Đạo cụ riêng,Riêng một tập,Bể cá,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC113.webp
+DC114,Đạo cụ riêng,Riêng một tập,Cuộn dây phát sáng,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC114.webp
+DC115,Đạo cụ riêng,Riêng một tập,Cúp thi hùng biện,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC115.webp
+DC116,Đạo cụ riêng,Riêng một tập,Cổng làng,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC116.webp
+DC117,Đạo cụ riêng,Riêng một tập,Dao cạo,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC117.webp
+DC118,Đạo cụ riêng,Riêng một tập,Hóa đơn,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC118.webp
+DC119,Đạo cụ riêng,Riêng một tập,Lâu đài cát,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC119.webp
+DC120,Đạo cụ riêng,Riêng một tập,Lọ muối,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC120.webp
+DC121,Đạo cụ riêng,Riêng một tập,Lọ nước hoa,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC121.webp
+DC122,Đạo cụ riêng,Riêng một tập,Lọ thủy tinh,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC122.webp
+DC123,Đạo cụ riêng,Riêng một tập,Nồi canh,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC123.webp
+DC124,Đạo cụ riêng,Riêng một tập,Phiếu bé ngoan biết chạy,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC124.webp
+DC125,Đạo cụ riêng,Riêng một tập,Trạm khí tượng,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC125.webp
+DC126,Đạo cụ riêng,Riêng một tập,Túi thư,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC126.webp
+DC127,Đạo cụ riêng,Riêng một tập,Túi áo không đáy,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC127.webp
+DC128,Đạo cụ riêng,Riêng một tập,Tất lẻ,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC128.webp
+DC129,Đạo cụ riêng,Riêng một tập,Vé xem pháo hoa,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC129.webp
+DC130,Đạo cụ riêng,Riêng một tập,Xe đạp cũ,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC130.webp
+DC131,Đạo cụ riêng,Riêng một tập,Xẻng,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC131.webp
+DC132,Đạo cụ riêng,Dùng nhiều tập,Hũ tiền xu,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC132.webp
+DC133,Đạo cụ riêng,Dùng nhiều tập,Loa giấy,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC133.webp
+DC134,Đạo cụ riêng,Dùng nhiều tập,Mâm cỗ Tết,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC134.webp
+DC135,Đạo cụ riêng,Dùng nhiều tập,Xe bánh mì,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC135.webp
+DC136,Đạo cụ riêng,Riêng một tập,Cá khô,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC136.webp
+DC137,Đạo cụ riêng,Riêng một tập,Cây đổ,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC137.webp
+DC138,Đạo cụ riêng,Riêng một tập,Cầu điều ước,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC138.webp
+DC139,Đạo cụ riêng,Riêng một tập,Cổng trường chưa sơn,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC139.webp
+DC140,Đạo cụ riêng,Riêng một tập,Cờ đích,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC140.webp
+DC141,Đạo cụ riêng,Riêng một tập,Hoa cải,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC141.webp
+DC142,Đạo cụ riêng,Riêng một tập,Hoa héo,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC142.webp
+DC143,Đạo cụ riêng,Riêng một tập,Khăn quàng khổng lồ,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC143.webp
+DC144,Đạo cụ riêng,Riêng một tập,Khăn tay,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC144.webp
+DC145,Đạo cụ riêng,Riêng một tập,Kính cận,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC145.webp
+DC146,Đạo cụ riêng,Riêng một tập,Loa cầm tay,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC146.webp
+DC147,Đạo cụ riêng,Riêng một tập,Lọ ký ức,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC147.webp
+DC148,Đạo cụ riêng,Riêng một tập,Mây cá nhân,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC148.webp
+DC149,Đạo cụ riêng,Riêng một tập,Mũ bảo hiểm,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC149.webp
+DC150,Đạo cụ riêng,Riêng một tập,Sổ nợ giấc mơ,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC150.webp
+DC151,Đạo cụ riêng,Riêng một tập,Thùng sơn,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC151.webp
+DC152,Đạo cụ riêng,Riêng một tập,Tấm bảng viết tay,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC152.webp
+DC153,Đạo cụ riêng,Riêng một tập,Vở bài tập biết chạy,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC153.webp
+DC154,Đạo cụ riêng,Riêng một tập,Xe kem,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC154.webp
+DC155,Đạo cụ riêng,Riêng một tập,Xe rùa,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC155.webp
+DC156,Đạo cụ riêng,Riêng một tập,Áo trắng,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC156.webp
+DC157,Đạo cụ riêng,Riêng một tập,Điện thoại,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC157.webp
+DC158,Đạo cụ riêng,Dùng nhiều tập,Còi,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC158.webp
+DC159,Đạo cụ riêng,Dùng nhiều tập,Sách cổ tích,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC159.webp
+DC160,Đạo cụ riêng,Dùng nhiều tập,Xe tải chuyển nhà,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC160.webp
+DC161,Đạo cụ riêng,Riêng một tập,Bánh bao,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC161.webp
+DC162,Đạo cụ riêng,Riêng một tập,Chuồng gà,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC162.webp
+DC163,Đạo cụ riêng,Riêng một tập,Chùm ớt,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC163.webp
+DC164,Đạo cụ riêng,Riêng một tập,Măng tre,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC164.webp
+DC165,Đạo cụ riêng,Riêng một tập,Mũ rơm,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC165.webp
+DC166,Đạo cụ riêng,Riêng một tập,Nôi em bé,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC166.webp
+DC167,Đạo cụ riêng,Riêng một tập,Quầy đổi tài,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC167.webp
+DC168,Đạo cụ riêng,Riêng một tập,Thiệp cảm ơn,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC168.webp
+DC169,Đạo cụ riêng,Riêng một tập,Trứng bạc,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC169.webp
+DC170,Đạo cụ riêng,Riêng một tập,Tô phở,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC170.webp
+DC171,Đạo cụ riêng,Riêng một tập,Đĩa rau,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC171.webp
+DC172,Đạo cụ riêng,Dùng nhiều tập,Gậy tre,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC172.webp
+DC173,Đạo cụ riêng,Dùng nhiều tập,Hộp màu vẽ,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC173.webp
+DC174,Đạo cụ riêng,Dùng nhiều tập,Mẹt bún đậu,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC174.webp
+DC175,Đạo cụ riêng,Dùng nhiều tập,Ổ bánh mì,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC175.webp
+DC176,Đạo cụ riêng,Riêng một tập,Ban công,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC176.webp
+DC177,Đạo cụ riêng,Riêng một tập,Bao lì xì,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC177.webp
+DC178,Đạo cụ riêng,Riêng một tập,Bàn ô ăn quan,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC178.webp
+DC179,Đạo cụ riêng,Riêng một tập,Bát đũa,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC179.webp
+DC180,Đạo cụ riêng,Riêng một tập,Cây biết nói,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC180.webp
+DC181,Đạo cụ riêng,Riêng một tập,Cây đu hội làng,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC181.webp
+DC182,Đạo cụ riêng,Riêng một tập,Cầu thang,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC182.webp
+DC183,Đạo cụ riêng,Riêng một tập,Giáo gỗ,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC183.webp
+DC184,Đạo cụ riêng,Riêng một tập,Gầu nước,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC184.webp
+DC185,Đạo cụ riêng,Riêng một tập,Khung ảnh,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC185.webp
+DC186,Đạo cụ riêng,Riêng một tập,Loa karaoke,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC186.webp
+DC187,Đạo cụ riêng,Riêng một tập,Lính gỗ,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC187.webp
+DC188,Đạo cụ riêng,Riêng một tập,Mâm cỗ,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC188.webp
+DC189,Đạo cụ riêng,Riêng một tập,Nhẫn vàng,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC189.webp
+DC190,Đạo cụ riêng,Riêng một tập,Nồi cơm đất,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC190.webp
+DC191,Đạo cụ riêng,Riêng một tập,Quầy cho thuê,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC191.webp
+DC192,Đạo cụ riêng,Riêng một tập,Vé xem xiếc,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC192.webp
+DC193,Đạo cụ riêng,Riêng một tập,Áo mưa biết đi,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC193.webp
+DC194,Đạo cụ riêng,Riêng một tập,Đĩa bánh,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC194.webp
+DC195,Đạo cụ riêng,Riêng một tập,Bao tuyết,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC195.webp
+DC196,Đạo cụ riêng,Riêng một tập,Bục nhận huy chương,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC196.webp
+DC197,Đạo cụ riêng,Riêng một tập,Cuốn từ điển,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC197.webp
+DC198,Đạo cụ riêng,Riêng một tập,Cây cà chua,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC198.webp
+DC199,Đạo cụ riêng,Riêng một tập,Cần câu,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC199.webp
+DC200,Đạo cụ riêng,Riêng một tập,Cốc nước,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC200.webp
+DC201,Đạo cụ riêng,Riêng một tập,Gậy phép,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC201.webp
+DC202,Đạo cụ riêng,Riêng một tập,Hộp nắng,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC202.webp
+DC203,Đạo cụ riêng,Riêng một tập,Mái chèo,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC203.webp
+DC204,Đạo cụ riêng,Riêng một tập,Máy đo tiếng cười,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC204.webp
+DC205,Đạo cụ riêng,Riêng một tập,Nhà mọc tầng,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC205.webp
+DC206,Đạo cụ riêng,Riêng một tập,Nhật ký,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC206.webp
+DC207,Đạo cụ riêng,Riêng một tập,Nút tạm dừng,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC207.webp
+DC208,Đạo cụ riêng,Riêng một tập,Quạt nan,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC208.webp
+DC209,Đạo cụ riêng,Riêng một tập,Sổ sinh nhật,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC209.webp
+DC210,Đạo cụ riêng,Riêng một tập,Túi thuốc,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC210.webp
+DC211,Đạo cụ riêng,Dùng nhiều tập,Kiệu,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC211.webp
+DC212,Đạo cụ riêng,Dùng nhiều tập,Sổ tiết kiệm,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC212.webp
+DC213,Đạo cụ riêng,Riêng một tập,Chanh,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC213.webp
+DC214,Đạo cụ riêng,Riêng một tập,Chìa khóa phòng,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC214.webp
+DC215,Đạo cụ riêng,Riêng một tập,Cây đàn,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC215.webp
+DC216,Đạo cụ riêng,Riêng một tập,Cầu gỗ mới,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC216.webp
+DC217,Đạo cụ riêng,Riêng một tập,Dây dắt trâu,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC217.webp
+DC218,Đạo cụ riêng,Riêng một tập,Giấy nợ,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC218.webp
+DC219,Đạo cụ riêng,Riêng một tập,Hũ đậu,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC219.webp
+DC220,Đạo cụ riêng,Riêng một tập,Hợp đồng,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC220.webp
+DC221,Đạo cụ riêng,Riêng một tập,Kính viễn vọng,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC221.webp
+DC222,Đạo cụ riêng,Riêng một tập,Mũ cánh chuồn,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC222.webp
+DC223,Đạo cụ riêng,Riêng một tập,Ngôi sao rơi,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC223.webp
+DC224,Đạo cụ riêng,Riêng một tập,Sổ hẹn,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC224.webp
+DC225,Đạo cụ riêng,Riêng một tập,Sổ khách,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC225.webp
+DC226,Đạo cụ riêng,Riêng một tập,Tàu hỏa,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC226.webp
+DC227,Đạo cụ riêng,Riêng một tập,Vé tàu,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC227.webp
+DC228,Đạo cụ riêng,Riêng một tập,Xô cá,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC228.webp
+DC229,Đạo cụ riêng,Riêng một tập,Áo cũ,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC229.webp
+DC230,Đạo cụ riêng,Riêng một tập,Đơn khiếu nại,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC230.webp
+HU001,Hiệu ứng hình,Hiệu ứng,Phát sáng,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU001.webp
+HU002,Hiệu ứng hình,Hiệu ứng,Sóng âm nhìn thấy được,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU002.webp
+HU003,Hiệu ứng hình,Hiệu ứng,Chữ nổi 3D,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU003.webp
+HU004,Hiệu ứng hình,Hiệu ứng,Mưa,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU004.webp
+HU005,Hiệu ứng hình,Hiệu ứng,"Nước chảy, nước bắn",Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU005.webp
+HU006,Hiệu ứng hình,Hiệu ứng,"Phình to, cao lên",Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU006.webp
+HU007,Hiệu ứng hình,Hiệu ứng,"Thời gian tua nhanh, quay ngược",Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU007.webp
+HU008,Hiệu ứng hình,Hiệu ứng,"Đèn bật tắt, tia điện",Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU008.webp
+HU009,Hiệu ứng hình,Hiệu ứng,Gió thổi,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU009.webp
+HU010,Hiệu ứng hình,Hiệu ứng,Sương mù,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU010.webp
+HU011,Hiệu ứng hình,Hiệu ứng,Khói và mùi,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU011.webp
+HU012,Hiệu ứng hình,Hiệu ứng,Đổi màu lan dần,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU012.webp
+HU013,Hiệu ứng hình,Hiệu ứng,Tiền xu bay,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU013.webp
+HU014,Hiệu ứng hình,Hiệu ứng,Người lơ lửng bay,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU014.webp
+HU015,Hiệu ứng hình,Hiệu ứng,Chữ Z ngủ,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU015.webp
+HU016,Hiệu ứng hình,Hiệu ứng,Lá rơi,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU016.webp
+HU017,Hiệu ứng hình,Hiệu ứng,Lửa nhỏ và lửa lớn,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU017.webp
+HU018,Hiệu ứng hình,Hiệu ứng,"Mọc rễ, mọc cây, mọc tóc",Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU018.webp
+HU019,Hiệu ứng hình,Hiệu ứng,"Pháo hoa, pháo giấy",Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU019.webp
+HU020,Hiệu ứng hình,Hiệu ứng,Biến hình,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU020.webp
+HU021,Hiệu ứng hình,Hiệu ứng,Mây chuyển động,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU021.webp
+HU022,Hiệu ứng hình,Hiệu ứng,"Mặt đất rung, gập, dịch chuyển",Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU022.webp
+HU023,Hiệu ứng hình,Hiệu ứng,Cái bóng tự cử động,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU023.webp
+HU024,Hiệu ứng hình,Hiệu ứng,"Nặng trĩu, lún xuống đất",Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU024.webp
+HU025,Hiệu ứng hình,Hiệu ứng,Cầu vồng,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU025.webp
+HU026,Hiệu ứng hình,Hiệu ứng,"Kẹo, quà rơi từ trời",Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU026.webp
+HU027,Hiệu ứng hình,Hiệu ứng,Tuyết rơi,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU027.webp
+HU028,Hiệu ứng hình,Hiệu ứng,Vật nảy tưng tưng,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU028.webp
+HU029,Hiệu ứng hình,Hiệu ứng,Bong bóng xà phòng,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU029.webp
+HU030,Hiệu ứng hình,Hiệu ứng,Gió bão cuốn,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU030.webp
+HU031,Hiệu ứng hình,Hiệu ứng,Đồ vật tự cử động,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU031.webp
+HU032,Hiệu ứng hình,Hiệu ứng,"Trăng sao, bầu trời đêm động",Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU032.webp
+HU033,Hiệu ứng hình,Hiệu ứng,Thời gian đứng lại,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU033.webp
+HU034,Hiệu ứng hình,Hiệu ứng,Thu nhỏ,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU034.webp
+HU035,Hiệu ứng hình,Hiệu ứng,Nứt vỡ,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU035.webp
+HU036,Hiệu ứng hình,Hiệu ứng,Nhìn xuyên vật,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU036.webp
+HU037,Hiệu ứng hình,Hiệu ứng,Khung cảnh mờ như mơ,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU037.webp
+HU038,Hiệu ứng hình,Hiệu ứng,Biến mất rồi hiện ra,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU038.webp
+HU039,Hiệu ứng hình,Hiệu ứng,Vệt tốc độ,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU039.webp
+HU040,Hiệu ứng hình,Hiệu ứng,Sấm chớp,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU040.webp
+HU041,Hiệu ứng hình,Hiệu ứng,"Mặt gương, mặt nước phản chiếu",Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU041.webp
+HU042,Hiệu ứng hình,Hiệu ứng,Cát chảy,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU042.webp
+HU043,Hiệu ứng hình,Hiệu ứng,Dây ánh sáng,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU043.webp
+HU044,Hiệu ứng hình,Hiệu ứng,"Hoa nở, hoa héo",Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU044.webp
+HU045,Hiệu ứng hình,Hiệu ứng,Bụi tung,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU045.webp
+HU046,Hiệu ứng hình,Hiệu ứng,Mưa đá,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU046.webp
+HU047,Hiệu ứng hình,Hiệu ứng,Nắng chói,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU047.webp
+BK001,Bộ ghép dùng chung,Khung thân nhân vật,Khung thân nhân vật: trẻ em,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK001.webp
+BK002,Bộ ghép dùng chung,Khung thân nhân vật,Khung thân nhân vật: người lớn dáng gầy,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK002.webp
+BK003,Bộ ghép dùng chung,Khung thân nhân vật,Khung thân nhân vật: người lớn dáng tròn,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK003.webp
+BK004,Bộ ghép dùng chung,Khung thân nhân vật,Khung thân nhân vật: người già,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK004.webp
+BK005,Bộ ghép dùng chung,Khung thân nhân vật,Khung thân nhân vật: em bé,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK005.webp
+BK006,Bộ ghép dùng chung,Khung thân nhân vật,Khung thân nhân vật: khung con vật bốn chân,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK006.webp
+BK007,Bộ ghép dùng chung,Biểu cảm mặt,Biểu cảm mặt: bình thường,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK007.webp
+BK008,Bộ ghép dùng chung,Biểu cảm mặt,Biểu cảm mặt: cười mỉm,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK008.webp
+BK009,Bộ ghép dùng chung,Biểu cảm mặt,Biểu cảm mặt: cười to,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK009.webp
+BK010,Bộ ghép dùng chung,Biểu cảm mặt,Biểu cảm mặt: ngạc nhiên,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK010.webp
+BK011,Bộ ghép dùng chung,Biểu cảm mặt,Biểu cảm mặt: buồn ngủ,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK011.webp
+BK012,Bộ ghép dùng chung,Biểu cảm mặt,Biểu cảm mặt: ngáp,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK012.webp
+BK013,Bộ ghép dùng chung,Biểu cảm mặt,Biểu cảm mặt: sợ,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK013.webp
+BK014,Bộ ghép dùng chung,Biểu cảm mặt,Biểu cảm mặt: khóc,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK014.webp
+BK015,Bộ ghép dùng chung,Biểu cảm mặt,Biểu cảm mặt: giận,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK015.webp
+BK016,Bộ ghép dùng chung,Biểu cảm mặt,Biểu cảm mặt: ngượng,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK016.webp
+BK017,Bộ ghép dùng chung,Biểu cảm mặt,Biểu cảm mặt: tự hào,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK017.webp
+BK018,Bộ ghép dùng chung,Biểu cảm mặt,Biểu cảm mặt: nghi ngờ,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK018.webp
+BK019,Bộ ghép dùng chung,Biểu cảm mặt,Biểu cảm mặt: đau,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK019.webp
+BK020,Bộ ghép dùng chung,Biểu cảm mặt,Biểu cảm mặt: say mê,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK020.webp
+BK021,Bộ ghép dùng chung,Biểu cảm mặt,Biểu cảm mặt: cười gian,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK021.webp
+BK022,Bộ ghép dùng chung,Biểu cảm mặt,Biểu cảm mặt: ngất,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK022.webp
+BK023,Bộ ghép dùng chung,Kiểu tóc người qua đường,Kiểu tóc người qua đường: đầu đinh,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK023.webp
+BK024,Bộ ghép dùng chung,Kiểu tóc người qua đường,Kiểu tóc người qua đường: tóc ngắn rẽ ngôi,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK024.webp
+BK025,Bộ ghép dùng chung,Kiểu tóc người qua đường,Kiểu tóc người qua đường: tóc xoăn,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK025.webp
+BK026,Bộ ghép dùng chung,Kiểu tóc người qua đường,Kiểu tóc người qua đường: tóc búi,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK026.webp
+BK027,Bộ ghép dùng chung,Kiểu tóc người qua đường,Kiểu tóc người qua đường: tóc đuôi ngựa,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK027.webp
+BK028,Bộ ghép dùng chung,Kiểu tóc người qua đường,Kiểu tóc người qua đường: tóc bím hai bên,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK028.webp
+BK029,Bộ ghép dùng chung,Kiểu tóc người qua đường,Kiểu tóc người qua đường: tóc bạc ngắn,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK029.webp
+BK030,Bộ ghép dùng chung,Kiểu tóc người qua đường,Kiểu tóc người qua đường: tóc mái bằng,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK030.webp
+BK031,Bộ ghép dùng chung,Kiểu tóc người qua đường,Kiểu tóc người qua đường: tóc dài thẳng,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK031.webp
+BK032,Bộ ghép dùng chung,Kiểu tóc người qua đường,Kiểu tóc người qua đường: tóc búi cao,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK032.webp
+BK033,Bộ ghép dùng chung,Kiểu tóc người qua đường,Kiểu tóc người qua đường: tóc húi cua,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK033.webp
+BK034,Bộ ghép dùng chung,Kiểu tóc người qua đường,Kiểu tóc người qua đường: tóc xù,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK034.webp
+BK035,Bộ ghép dùng chung,Kiểu tóc người qua đường,Kiểu tóc người qua đường: tóc vuốt ngược,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK035.webp
+BK036,Bộ ghép dùng chung,Kiểu tóc người qua đường,Kiểu tóc người qua đường: tóc bạc búi,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK036.webp
+BK037,Bộ ghép dùng chung,Kiểu tóc người qua đường,Kiểu tóc người qua đường: tóc tém,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK037.webp
+BK038,Bộ ghép dùng chung,Kiểu tóc người qua đường,Kiểu tóc người qua đường: đầu hói,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK038.webp
+BK039,Bộ ghép dùng chung,Kiểu tóc người qua đường,Kiểu tóc người qua đường: tóc nấm,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK039.webp
+BK040,Bộ ghép dùng chung,Kiểu tóc người qua đường,Kiểu tóc người qua đường: tóc tết dài,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK040.webp
+BK041,Bộ ghép dùng chung,Kiểu tóc người qua đường,Kiểu tóc người qua đường: tóc nhuộm,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK041.webp
+BK042,Bộ ghép dùng chung,Kiểu tóc người qua đường,Kiểu tóc người qua đường: tóc chỏm thời xưa,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK042.webp
+BK043,Bộ ghép dùng chung,Trang phục người qua đường,Trang phục người qua đường: đồng phục học sinh,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK043.webp
+BK044,Bộ ghép dùng chung,Trang phục người qua đường,Trang phục người qua đường: áo phông quần soóc,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK044.webp
+BK045,Bộ ghép dùng chung,Trang phục người qua đường,Trang phục người qua đường: sơ mi quần tây,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK045.webp
+BK046,Bộ ghép dùng chung,Trang phục người qua đường,Trang phục người qua đường: đồ bộ ở nhà,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK046.webp
+BK047,Bộ ghép dùng chung,Trang phục người qua đường,Trang phục người qua đường: váy xòe,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK047.webp
+BK048,Bộ ghép dùng chung,Trang phục người qua đường,Trang phục người qua đường: đồ nông dân,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK048.webp
+BK049,Bộ ghép dùng chung,Trang phục người qua đường,Trang phục người qua đường: com lê,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK049.webp
+BK050,Bộ ghép dùng chung,Trang phục người qua đường,Trang phục người qua đường: đồ thể thao,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK050.webp
+BK051,Bộ ghép dùng chung,Trang phục người qua đường,Trang phục người qua đường: áo bà ba,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK051.webp
+BK052,Bộ ghép dùng chung,Trang phục người qua đường,Trang phục người qua đường: áo dài,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK052.webp
+BK053,Bộ ghép dùng chung,Trang phục người qua đường,Trang phục người qua đường: áo khoác mùa đông,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK053.webp
+BK054,Bộ ghép dùng chung,Trang phục người qua đường,Trang phục người qua đường: áo mưa,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK054.webp
+BK055,Bộ ghép dùng chung,Trang phục người qua đường,Trang phục người qua đường: tạp dề người bán hàng,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK055.webp
+BK056,Bộ ghép dùng chung,Trang phục người qua đường,Trang phục người qua đường: đồ thợ sửa,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK056.webp
+BK057,Bộ ghép dùng chung,Trang phục người qua đường,Trang phục người qua đường: áo blouse trắng,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK057.webp
+BK058,Bộ ghép dùng chung,Trang phục người qua đường,Trang phục người qua đường: đồ bảo vệ,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK058.webp
+BK059,Bộ ghép dùng chung,Trang phục người qua đường,Trang phục người qua đường: áo tứ thân,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK059.webp
+BK060,Bộ ghép dùng chung,Trang phục người qua đường,Trang phục người qua đường: áo the khăn xếp,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK060.webp
+BK061,Bộ ghép dùng chung,Trang phục người qua đường,Trang phục người qua đường: đồ lính xưa,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK061.webp
+BK062,Bộ ghép dùng chung,Trang phục người qua đường,Trang phục người qua đường: đồ ngủ,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK062.webp
+BK063,Bộ ghép dùng chung,Trang phục người qua đường,Trang phục người qua đường: đồ đi biển,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK063.webp
+BK064,Bộ ghép dùng chung,Trang phục người qua đường,Trang phục người qua đường: đồ công nhân,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK064.webp
+BK065,Bộ ghép dùng chung,Trang phục người qua đường,Trang phục người qua đường: đồ biểu diễn,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK065.webp
+BK066,Bộ ghép dùng chung,Trang phục người qua đường,Trang phục người qua đường: đồ hóa trang lễ hội,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK066.webp
+BK067,Bộ ghép dùng chung,Phụ kiện,Phụ kiện: nón lá,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK067.webp
+BK068,Bộ ghép dùng chung,Phụ kiện,Phụ kiện: mũ lưỡi trai,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK068.webp
+BK069,Bộ ghép dùng chung,Phụ kiện,Phụ kiện: mũ bảo hiểm,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK069.webp
+BK070,Bộ ghép dùng chung,Phụ kiện,Phụ kiện: kính cận,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK070.webp
+BK071,Bộ ghép dùng chung,Phụ kiện,Phụ kiện: kính râm,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK071.webp
+BK072,Bộ ghép dùng chung,Phụ kiện,Phụ kiện: khăn quàng,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK072.webp
+BK073,Bộ ghép dùng chung,Phụ kiện,Phụ kiện: ba lô,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK073.webp
+BK074,Bộ ghép dùng chung,Phụ kiện,Phụ kiện: túi xách,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK074.webp
+BK075,Bộ ghép dùng chung,Phụ kiện,Phụ kiện: tạp dề,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK075.webp
+BK076,Bộ ghép dùng chung,Phụ kiện,Phụ kiện: ria mép,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK076.webp
+BK077,Bộ ghép dùng chung,Phụ kiện,Phụ kiện: râu dài,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK077.webp
+BK078,Bộ ghép dùng chung,Phụ kiện,Phụ kiện: mũ rơm,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK078.webp
+BK079,Bộ ghép dùng chung,Phụ kiện,Phụ kiện: khăn mỏ quạ,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK079.webp
+BK080,Bộ ghép dùng chung,Phụ kiện,Phụ kiện: mũ len,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK080.webp
+BK081,Bộ ghép dùng chung,Phụ kiện,Phụ kiện: đồng hồ đeo tay,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK081.webp
+BK082,Bộ ghép dùng chung,Phụ kiện,Phụ kiện: cà vạt,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK082.webp
+BK083,Bộ ghép dùng chung,Động tác,Động tác: đứng thở,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK083.webp
+BK084,Bộ ghép dùng chung,Động tác,Động tác: đi,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK084.webp
+BK085,Bộ ghép dùng chung,Động tác,Động tác: chạy,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK085.webp
+BK086,Bộ ghép dùng chung,Động tác,Động tác: ngồi,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK086.webp
+BK087,Bộ ghép dùng chung,Động tác,Động tác: nói chuyện,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK087.webp
+BK088,Bộ ghép dùng chung,Động tác,Động tác: chỉ tay,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK088.webp
+BK089,Bộ ghép dùng chung,Động tác,Động tác: ngủ,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK089.webp
+BK090,Bộ ghép dùng chung,Động tác,Động tác: lơ lửng,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK090.webp
+BK091,Bộ ghép dùng chung,Động tác,Động tác: ngạc nhiên lùi lại,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK091.webp
+BK092,Bộ ghép dùng chung,Động tác,Động tác: cười ôm bụng,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK092.webp
+BK093,Bộ ghép dùng chung,Động tác,Động tác: vẫy tay,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK093.webp
+BK094,Bộ ghép dùng chung,Động tác,Động tác: gật và lắc đầu,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK094.webp
+BK095,Bộ ghép dùng chung,Động tác,Động tác: cầm đồ,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK095.webp
+BK096,Bộ ghép dùng chung,Động tác,Động tác: nhìn quanh,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK096.webp
+BK097,Bộ ghép dùng chung,Động tác,Động tác: nhảy,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK097.webp
+BK098,Bộ ghép dùng chung,Động tác,Động tác: ngã,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK098.webp
+BK099,Bộ ghép dùng chung,Động tác,Động tác: đẩy và kéo,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK099.webp
+BK100,Bộ ghép dùng chung,Động tác,Động tác: trèo,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK100.webp
+BK101,Bộ ghép dùng chung,Động tác,Động tác: ôm,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK101.webp
+BK102,Bộ ghép dùng chung,Động tác,Động tác: khóc,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK102.webp
+BK103,Bộ ghép dùng chung,Động tác,Động tác: quỳ,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK103.webp
+BK104,Bộ ghép dùng chung,Động tác,Động tác: ăn,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK104.webp
+BK105,Bộ ghép dùng chung,Động tác,Động tác: viết,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK105.webp
+BK106,Bộ ghép dùng chung,Động tác,Động tác: quét nhà,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK106.webp
+BK107,Bộ ghép dùng chung,Động tác,Động tác: bơi,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK107.webp
+BK108,Bộ ghép dùng chung,Động tác,Động tác: chèo thuyền,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK108.webp
+BK109,Bộ ghép dùng chung,Động tác,Động tác: lái xe máy,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK109.webp
+BK110,Bộ ghép dùng chung,Động tác,Động tác: đạp xe,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK110.webp
+BK111,Bộ ghép dùng chung,Động tác,Động tác: múa hát,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK111.webp
+BK112,Bộ ghép dùng chung,Động tác,Động tác: đánh trống,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK112.webp
+BK113,Bộ ghép dùng chung,Động tác,Động tác: vỗ tay,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK113.webp
+BK114,Bộ ghép dùng chung,Động tác,Động tác: rón rén,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK114.webp
+BK115,Bộ ghép dùng chung,Động tác,Động tác: run sợ,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK115.webp
+BK116,Bộ ghép dùng chung,Động tác,Động tác: ném và bắt,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK116.webp
+BK117,Bộ ghép dùng chung,Động tác,Động tác: đá bóng,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK117.webp
+BK118,Bộ ghép dùng chung,Động tác,Động tác: bế em bé,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK118.webp
+BK119,Bộ ghép dùng chung,Động tác,Động tác: cúi chào,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK119.webp
+BK120,Bộ ghép dùng chung,Động tác,Động tác: đếm tay,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK120.webp
+BK121,Bộ ghép dùng chung,Động tác,Động tác: gõ cửa,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK121.webp
+BK122,Bộ ghép dùng chung,Động tác,Động tác: huýt sáo,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK122.webp
+BK123,Bộ ghép dùng chung,Vật liệu bề mặt,Vật liệu bề mặt: gỗ,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK123.webp
+BK124,Bộ ghép dùng chung,Vật liệu bề mặt,Vật liệu bề mặt: ngói đỏ,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK124.webp
+BK125,Bộ ghép dùng chung,Vật liệu bề mặt,Vật liệu bề mặt: vữa tường vàng,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK125.webp
+BK126,Bộ ghép dùng chung,Vật liệu bề mặt,Vật liệu bề mặt: gạch,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK126.webp
+BK127,Bộ ghép dùng chung,Vật liệu bề mặt,Vật liệu bề mặt: đất và cỏ,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK127.webp
+BK128,Bộ ghép dùng chung,Vật liệu bề mặt,Vật liệu bề mặt: vải,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK128.webp
+BK129,Bộ ghép dùng chung,Vật liệu bề mặt,Vật liệu bề mặt: đường nhựa,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK129.webp
+BK130,Bộ ghép dùng chung,Vật liệu bề mặt,Vật liệu bề mặt: lát đá,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK130.webp
+BK131,Bộ ghép dùng chung,Vật liệu bề mặt,Vật liệu bề mặt: nước,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK131.webp
+BK132,Bộ ghép dùng chung,Vật liệu bề mặt,Vật liệu bề mặt: kính,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK132.webp
+BK133,Bộ ghép dùng chung,Vật liệu bề mặt,Vật liệu bề mặt: kim loại,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK133.webp
+BK134,Bộ ghép dùng chung,Vật liệu bề mặt,Vật liệu bề mặt: lá cây,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK134.webp
+BK135,Bộ ghép dùng chung,Vật liệu bề mặt,Vật liệu bề mặt: gạch bông,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK135.webp
+BK136,Bộ ghép dùng chung,Vật liệu bề mặt,Vật liệu bề mặt: tre nứa,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK136.webp
+BK137,Bộ ghép dùng chung,Vật liệu bề mặt,Vật liệu bề mặt: cát,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK137.webp
+BK138,Bộ ghép dùng chung,Vật liệu bề mặt,Vật liệu bề mặt: đá núi,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK138.webp
+BK139,Bộ ghép dùng chung,Vật liệu bề mặt,Vật liệu bề mặt: tuyết,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK139.webp
+BK140,Bộ ghép dùng chung,Vật liệu bề mặt,Vật liệu bề mặt: mây,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK140.webp
+BK141,Bộ ghép dùng chung,Vật liệu bề mặt,Vật liệu bề mặt: giấy,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK141.webp
+BK142,Bộ ghép dùng chung,Vật liệu bề mặt,Vật liệu bề mặt: vàng,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK142.webp
+BK143,Bộ ghép dùng chung,Vật liệu bề mặt,Vật liệu bề mặt: rơm rạ,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK143.webp
+BK144,Bộ ghép dùng chung,Vật liệu bề mặt,Vật liệu bề mặt: gốm sứ,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK144.webp
+BK145,Bộ ghép dùng chung,Vật liệu bề mặt,Vật liệu bề mặt: da động vật,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK145.webp
+BK146,Bộ ghép dùng chung,Vật liệu bề mặt,Vật liệu bề mặt: nhựa bóng,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK146.webp
+BK147,Bộ ghép dùng chung,Bầu trời và thời tiết,Bầu trời và thời tiết: nắng trưa,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK147.webp
+BK148,Bộ ghép dùng chung,Bầu trời và thời tiết,Bầu trời và thời tiết: nắng chiều,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK148.webp
+BK149,Bộ ghép dùng chung,Bầu trời và thời tiết,Bầu trời và thời tiết: đêm trăng,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK149.webp
+BK150,Bộ ghép dùng chung,Bầu trời và thời tiết,Bầu trời và thời tiết: bình minh,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK150.webp
+BK151,Bộ ghép dùng chung,Bầu trời và thời tiết,Bầu trời và thời tiết: âm u,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK151.webp
+BK152,Bộ ghép dùng chung,Bầu trời và thời tiết,Bầu trời và thời tiết: mưa,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK152.webp
+BK153,Bộ ghép dùng chung,Bầu trời và thời tiết,Bầu trời và thời tiết: đêm đầy sao,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK153.webp
+BK154,Bộ ghép dùng chung,Bầu trời và thời tiết,Bầu trời và thời tiết: bão,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK154.webp
+BK155,Bộ ghép dùng chung,Bầu trời và thời tiết,Bầu trời và thời tiết: mùa thu,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK155.webp
+BK156,Bộ ghép dùng chung,Bầu trời và thời tiết,Bầu trời và thời tiết: bầu trời giấc mơ,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK156.webp
+BK157,Bộ ghép dùng chung,Kiểu chiếu sáng,Kiểu chiếu sáng: ngoài trời ấm,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK157.webp
+BK158,Bộ ghép dùng chung,Kiểu chiếu sáng,Kiểu chiếu sáng: trong nhà ban ngày,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK158.webp
+BK159,Bộ ghép dùng chung,Kiểu chiếu sáng,Kiểu chiếu sáng: trong nhà ban đêm,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK159.webp
+BK160,Bộ ghép dùng chung,Kiểu chiếu sáng,Kiểu chiếu sáng: đêm đèn đường,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK160.webp
+BK161,Bộ ghép dùng chung,Kiểu chiếu sáng,Kiểu chiếu sáng: kịch tính,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK161.webp
+BK162,Bộ ghép dùng chung,Kiểu chiếu sáng,Kiểu chiếu sáng: ma mị nhẹ,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK162.webp
+BK163,Bộ ghép dùng chung,Kiểu chiếu sáng,Kiểu chiếu sáng: lễ hội,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK163.webp
+BK164,Bộ ghép dùng chung,Kiểu chiếu sáng,Kiểu chiếu sáng: ánh sáng ký ức,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK164.webp
+BK165,Bộ ghép dùng chung,Mẫu máy quay và chuyển cảnh,Mẫu máy quay và chuyển cảnh: đẩy vào chậm,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK165.webp
+BK166,Bộ ghép dùng chung,Mẫu máy quay và chuyển cảnh,Mẫu máy quay và chuyển cảnh: cận mặt,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK166.webp
+BK167,Bộ ghép dùng chung,Mẫu máy quay và chuyển cảnh,Mẫu máy quay và chuyển cảnh: góc thấp,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK167.webp
+BK168,Bộ ghép dùng chung,Mẫu máy quay và chuyển cảnh,Mẫu máy quay và chuyển cảnh: lia nhanh,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK168.webp
+BK169,Bộ ghép dùng chung,Mẫu máy quay và chuyển cảnh,Mẫu máy quay và chuyển cảnh: bám theo nhân vật,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK169.webp
+BK170,Bộ ghép dùng chung,Mẫu máy quay và chuyển cảnh,Mẫu máy quay và chuyển cảnh: vòng quanh,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK170.webp
+BK171,Bộ ghép dùng chung,Mẫu máy quay và chuyển cảnh,Mẫu máy quay và chuyển cảnh: nhìn từ trên cao,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK171.webp
+BK172,Bộ ghép dùng chung,Mẫu máy quay và chuyển cảnh,Mẫu máy quay và chuyển cảnh: rung tay,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK172.webp
+BK173,Bộ ghép dùng chung,Mẫu máy quay và chuyển cảnh,Mẫu máy quay và chuyển cảnh: kéo ra xa,Gốc,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK173.webp
+BK174,Bộ ghép dùng chung,Mẫu máy quay và chuyển cảnh,Mẫu máy quay và chuyển cảnh: qua vai,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK174.webp
+BK175,Bộ ghép dùng chung,Mẫu máy quay và chuyển cảnh,Mẫu máy quay và chuyển cảnh: lao tới,Gốc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK175.webp
+BK176,Bộ ghép dùng chung,Mẫu máy quay và chuyển cảnh,Mẫu máy quay và chuyển cảnh: chuyển cảnh theo vật,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK176.webp
+BK177,Bộ ghép dùng chung,Mẫu chữ và khung hình,Mẫu chữ và khung hình: phụ đề từng chữ,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK177.webp
+BK178,Bộ ghép dùng chung,Mẫu chữ và khung hình,Mẫu chữ và khung hình: chữ nhấn màu đỏ,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK178.webp
+BK179,Bộ ghép dùng chung,Mẫu chữ và khung hình,Mẫu chữ và khung hình: ảnh bìa,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK179.webp
+BK180,Bộ ghép dùng chung,Mẫu chữ và khung hình,Mẫu chữ và khung hình: thẻ cuối video,Gốc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK180.webp
+AT001,Âm thanh,Tiếng nền,Tiếng nền: Phố thị trấn,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT001.ogg
+AT002,Âm thanh,Tiếng hiệu ứng,Tiếng hiệu ứng: Phát sáng,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT002.ogg
+AT003,Âm thanh,Tiếng nền,Tiếng nền: Phòng khách nhà Bi,Gốc,7.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT003.ogg
+AT004,Âm thanh,Tiếng nền,Tiếng nền: Lớp học,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT004.ogg
+AT005,Âm thanh,Tiếng nền,Tiếng nền: Sân vườn nhà Bi,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT005.ogg
+AT006,Âm thanh,Tiếng nền,Tiếng nền: Phòng ngủ của Bi,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT006.ogg
+AT007,Âm thanh,Tiếng nền,Tiếng nền: Đường làng,Gốc,9.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT007.ogg
+AT008,Âm thanh,Tiếng hiệu ứng,Tiếng hiệu ứng: Sóng âm nhìn thấy được,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT008.ogg
+AT009,Âm thanh,Tiếng nền,Tiếng nền: Chợ,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT009.ogg
+AT010,Âm thanh,Tiếng nền,Tiếng nền: Sân trường và cổng trường,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT010.ogg
+AT011,Âm thanh,Tiếng hiệu ứng,Tiếng hiệu ứng: Chữ nổi 3D,Gốc,7.5,"máy đo; tiếng cách điệu, máy chỉ nghe ra tiếng hiệu ứng",ĐẠT,tai-san/am/tep/AT011.ogg
+AT012,Âm thanh,Tiếng nền,Tiếng nền: Bếp và bàn ăn nhà Bi,Gốc,8.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT012.ogg
+AT013,Âm thanh,Tiếng nền,Tiếng nền: Quảng trường,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT013.ogg
+AT014,Âm thanh,Tiếng hiệu ứng,Tiếng hiệu ứng: Mưa,Gốc,8.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT014.ogg
+AT015,Âm thanh,Tiếng hiệu ứng,"Tiếng hiệu ứng: Nước chảy, nước bắn",Gốc,8.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT015.ogg
+AT016,Âm thanh,Tiếng nền,Tiếng nền: Nhà ông bà ở quê,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT016.ogg
+AT017,Âm thanh,Tiếng hiệu ứng,"Tiếng hiệu ứng: Phình to, cao lên",Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT017.ogg
+AT018,Âm thanh,Tiếng hiệu ứng,"Tiếng hiệu ứng: Thời gian tua nhanh, quay ngược",Gốc,7.5,"máy đo; tiếng cách điệu, máy chỉ nghe ra tiếng hiệu ứng",ĐẠT,tai-san/am/tep/AT018.ogg
+AT019,Âm thanh,Tiếng hiệu ứng,"Tiếng hiệu ứng: Đèn bật tắt, tia điện",Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT019.ogg
+AT020,Âm thanh,Tiếng nền,Tiếng nền: Nhà hàng xóm,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT020.ogg
+AT021,Âm thanh,Tiếng hiệu ứng,Tiếng hiệu ứng: Gió thổi,Gốc,9.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT021.ogg
+AT022,Âm thanh,Tiếng hiệu ứng,Tiếng hiệu ứng: Sương mù,Gốc,7.5,"máy đo; tiếng cách điệu, máy chỉ nghe ra tiếng hiệu ứng",ĐẠT,tai-san/am/tep/AT022.ogg
+AT023,Âm thanh,Tiếng nền,"Tiếng nền: Sân bóng, sân thi đấu",Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT023.ogg
+AT024,Âm thanh,Tiếng hiệu ứng,Tiếng hiệu ứng: Khói và mùi,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT024.ogg
+AT025,Âm thanh,Tiếng hiệu ứng,Tiếng hiệu ứng: Đổi màu lan dần,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT025.ogg
+AT026,Âm thanh,Tiếng nền,Tiếng nền: Ngã tư đông xe,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT026.ogg
+AT027,Âm thanh,Tiếng nền,Tiếng nền: Rừng và rừng tre,Gốc,9.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT027.ogg
+AT028,Âm thanh,Tiếng con vật,Tiếng: Mèo mướp,Gốc,9.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT028.ogg
+AT029,Âm thanh,Tiếng nền,Tiếng nền: Bến sông và cầu gỗ,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT029.ogg
+AT030,Âm thanh,Tiếng hiệu ứng,Tiếng hiệu ứng: Tiền xu bay,Gốc,9.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT030.ogg
+AT031,Âm thanh,Tiếng hiệu ứng,Tiếng hiệu ứng: Người lơ lửng bay,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT031.ogg
+AT032,Âm thanh,Tiếng nền,"Tiếng nền: Đồi núi, vách đá",Gốc,9.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT032.ogg
+AT033,Âm thanh,Tiếng hiệu ứng,Tiếng hiệu ứng: Chữ Z ngủ,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT033.ogg
+AT034,Âm thanh,Tiếng hiệu ứng,Tiếng hiệu ứng: Lá rơi,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT034.ogg
+AT035,Âm thanh,Tiếng hiệu ứng,Tiếng hiệu ứng: Lửa nhỏ và lửa lớn,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT035.ogg
+AT036,Âm thanh,Tiếng hiệu ứng,"Tiếng hiệu ứng: Mọc rễ, mọc cây, mọc tóc",Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT036.ogg
+AT037,Âm thanh,Tiếng hiệu ứng,"Tiếng hiệu ứng: Pháo hoa, pháo giấy",Gốc,8.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT037.ogg
+AT038,Âm thanh,Tiếng nền,"Tiếng nền: Bãi biển, làng chài",Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT038.ogg
+AT039,Âm thanh,Tiếng nền,Tiếng nền: Hành lang trường,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT039.ogg
+AT040,Âm thanh,Tiếng nền,Tiếng nền: Hội trường trường học,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT040.ogg
+AT041,Âm thanh,Tiếng hiệu ứng,Tiếng hiệu ứng: Biến hình,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT041.ogg
+AT042,Âm thanh,Tiếng nền,Tiếng nền: Nhà phú hộ thời xưa,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT042.ogg
+AT043,Âm thanh,Tiếng hiệu ứng,Tiếng hiệu ứng: Mây chuyển động,Gốc,7.5,"máy đo; tiếng cách điệu, máy chỉ nghe ra tiếng hiệu ứng",ĐẠT,tai-san/am/tep/AT043.ogg
+AT044,Âm thanh,Tiếng hiệu ứng,"Tiếng hiệu ứng: Mặt đất rung, gập, dịch chuyển",Gốc,7.0,"máy đo; tiếng cách điệu, máy chỉ nghe ra tiếng hiệu ứng",ĐẠT,tai-san/am/tep/AT044.ogg
+AT045,Âm thanh,Tiếng nền,Tiếng nền: Ngân hàng thị trấn,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT045.ogg
+AT046,Âm thanh,Tiếng nền,Tiếng nền: Trên mây,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT046.ogg
+AT047,Âm thanh,Tiếng hiệu ứng,Tiếng hiệu ứng: Cái bóng tự cử động,Gốc,7.5,"máy đo; tiếng cách điệu, máy chỉ nghe ra tiếng hiệu ứng",ĐẠT,tai-san/am/tep/AT047.ogg
+AT048,Âm thanh,Tiếng hiệu ứng,"Tiếng hiệu ứng: Nặng trĩu, lún xuống đất",Gốc,7.5,"máy đo; tiếng cách điệu, máy chỉ nghe ra tiếng hiệu ứng",ĐẠT,tai-san/am/tep/AT048.ogg
+AT049,Âm thanh,Tiếng nền,Tiếng nền: Tiệm sửa xe của bố,Gốc,9.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT049.ogg
+AT050,Âm thanh,Tiếng con vật,Tiếng: Đàn chuột,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT050.ogg
+AT051,Âm thanh,Tiếng hiệu ứng,Tiếng hiệu ứng: Cầu vồng,Gốc,7.5,"máy đo; tiếng cách điệu, máy chỉ nghe ra tiếng hiệu ứng",ĐẠT,tai-san/am/tep/AT051.ogg
+AT052,Âm thanh,Tiếng hiệu ứng,"Tiếng hiệu ứng: Kẹo, quà rơi từ trời",Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT052.ogg
+AT053,Âm thanh,Tiếng hiệu ứng,Tiếng hiệu ứng: Tuyết rơi,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT053.ogg
+AT054,Âm thanh,Tiếng hiệu ứng,Tiếng hiệu ứng: Vật nảy tưng tưng,Gốc,7.5,"máy đo; tiếng cách điệu, máy chỉ nghe ra tiếng hiệu ứng",ĐẠT,tai-san/am/tep/AT054.ogg
+AT055,Âm thanh,Tiếng nền,Tiếng nền: Căn nhà cũ số 13,Gốc,9.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT055.ogg
+AT056,Âm thanh,Tiếng hiệu ứng,Tiếng hiệu ứng: Bong bóng xà phòng,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT056.ogg
+AT057,Âm thanh,Tiếng hiệu ứng,Tiếng hiệu ứng: Gió bão cuốn,Gốc,9.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT057.ogg
+AT058,Âm thanh,Tiếng nền,Tiếng nền: Phố trên lưng rùa,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT058.ogg
+AT059,Âm thanh,Tiếng con vật,Tiếng: Rùa khổng lồ,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT059.ogg
+AT060,Âm thanh,Tiếng hiệu ứng,Tiếng hiệu ứng: Đồ vật tự cử động,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT060.ogg
+AT061,Âm thanh,Tiếng hiệu ứng,"Tiếng hiệu ứng: Trăng sao, bầu trời đêm động",Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT061.ogg
+AT062,Âm thanh,Tiếng con vật,"Tiếng: Tương, chó của Bi",Gốc,9.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT062.ogg
+AT063,Âm thanh,Tiếng hiệu ứng,Tiếng hiệu ứng: Thời gian đứng lại,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT063.ogg
+AT064,Âm thanh,Tiếng con vật,Tiếng: Cá,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT064.ogg
+AT065,Âm thanh,Tiếng hiệu ứng,Tiếng hiệu ứng: Thu nhỏ,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT065.ogg
+AT066,Âm thanh,Tiếng hiệu ứng,Tiếng hiệu ứng: Nứt vỡ,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT066.ogg
+AT067,Âm thanh,Tiếng con vật,Tiếng: Chim sẻ,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT067.ogg
+AT068,Âm thanh,Tiếng con vật,Tiếng: Mặt trăng có mặt,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT068.ogg
+AT069,Âm thanh,Tiếng hiệu ứng,Tiếng hiệu ứng: Nhìn xuyên vật,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT069.ogg
+AT070,Âm thanh,Tiếng con vật,Tiếng: Ốc biết phép,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT070.ogg
+AT071,Âm thanh,Tiếng hiệu ứng,Tiếng hiệu ứng: Khung cảnh mờ như mơ,Gốc,7.5,"máy đo; tiếng cách điệu, máy chỉ nghe ra tiếng hiệu ứng",ĐẠT,tai-san/am/tep/AT071.ogg
+AT072,Âm thanh,Tiếng hiệu ứng,Tiếng hiệu ứng: Biến mất rồi hiện ra,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT072.ogg
+AT073,Âm thanh,Tiếng hiệu ứng,Tiếng hiệu ứng: Vệt tốc độ,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT073.ogg
+AT074,Âm thanh,Tiếng hiệu ứng,Tiếng hiệu ứng: Sấm chớp,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT074.ogg
+AT075,Âm thanh,Tiếng hiệu ứng,"Tiếng hiệu ứng: Mặt gương, mặt nước phản chiếu",Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT075.ogg
+AT076,Âm thanh,Tiếng con vật,Tiếng: Gà trống và gà mái,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT076.ogg
+AT077,Âm thanh,Tiếng con vật,Tiếng: Chim lớn kỳ lạ,Gốc,7.5,"máy đo; tiếng cách điệu, máy chỉ nghe ra tiếng hiệu ứng",ĐẠT,tai-san/am/tep/AT077.ogg
+AT078,Âm thanh,Tiếng hiệu ứng,Tiếng hiệu ứng: Cát chảy,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT078.ogg
+AT079,Âm thanh,Tiếng hiệu ứng,Tiếng hiệu ứng: Dây ánh sáng,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT079.ogg
+AT080,Âm thanh,Tiếng con vật,Tiếng: Ve sầu,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT080.ogg
+AT081,Âm thanh,Tiếng con vật,Tiếng: Vịt,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT081.ogg
+AT082,Âm thanh,Tiếng nền,Tiếng nền: Đồng ruộng,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT082.ogg
+AT083,Âm thanh,Tiếng hiệu ứng,"Tiếng hiệu ứng: Hoa nở, hoa héo",Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT083.ogg
+AT084,Âm thanh,Tiếng nền,Tiếng nền: Thế giới giấc mơ,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT084.ogg
+AT085,Âm thanh,Tiếng hiệu ứng,Tiếng hiệu ứng: Bụi tung,Gốc,9.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT085.ogg
+AT086,Âm thanh,Tiếng nền,Tiếng nền: Hồ và ao làng,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT086.ogg
+AT087,Âm thanh,Tiếng con vật,Tiếng: Mèo đen,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT087.ogg
+AT088,Âm thanh,Tiếng con vật,Tiếng: Rùa nhỏ,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT088.ogg
+AT089,Âm thanh,Tiếng con vật,Tiếng: Vẹt,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT089.ogg
+AT090,Âm thanh,Tiếng hiệu ứng,Tiếng hiệu ứng: Mưa đá,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT090.ogg
+AT091,Âm thanh,Tiếng hiệu ứng,Tiếng hiệu ứng: Nắng chói,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT091.ogg
+AT092,Âm thanh,Tiếng con vật,Tiếng: Thỏ,Gốc,7.5,"máy đo; tiếng cách điệu, máy chỉ nghe ra tiếng hiệu ứng",ĐẠT,tai-san/am/tep/AT092.ogg
+AT093,Âm thanh,Tiếng con vật,Tiếng: Đom đóm,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT093.ogg
+AT094,Âm thanh,Tiếng nền,"Tiếng nền: Công viên, vườn hoa",Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT094.ogg
+AT095,Âm thanh,Tiếng nền,Tiếng nền: Sân khấu hội làng,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT095.ogg
+AT096,Âm thanh,Tiếng nền,Tiếng nền: Quán bún của mẹ,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT096.ogg
+AT097,Âm thanh,Tiếng con vật,Tiếng: Trâu và nghé,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT097.ogg
+AT098,Âm thanh,Tiếng nền,Tiếng nền: Phòng tắm,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT098.ogg
+AT099,Âm thanh,Tiếng nền,Tiếng nền: Tiệm tạp hóa và kẹo,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT099.ogg
+AT100,Âm thanh,Tiếng nền,"Tiếng nền: Cây đa, giếng nước, đình làng",Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT100.ogg
+AT101,Âm thanh,Tiếng con vật,Tiếng: Quạ,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT101.ogg
+AT102,Âm thanh,Tiếng con vật,Tiếng: Tảng đá biết nói,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT102.ogg
+AT103,Âm thanh,Tiếng nền,Tiếng nền: Văn phòng,Gốc,9.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT103.ogg
+AT104,Âm thanh,Tiếng nền,Tiếng nền: Mái nhà phố,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT104.ogg
+AT105,Âm thanh,Tiếng nền,Tiếng nền: Trạm xá và nhà dưỡng lão,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT105.ogg
+AT106,Âm thanh,Tiếng nền,Tiếng nền: Thư viện,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT106.ogg
+AT107,Âm thanh,Tiếng nền,Tiếng nền: Làng tuyết,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT107.ogg
+AT108,Âm thanh,Tiếng nền,Tiếng nền: Lò bánh mì,Gốc,9.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT108.ogg
+AT109,Âm thanh,Tiếng nền,Tiếng nền: Quán net,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT109.ogg
+AT110,Âm thanh,Tiếng con vật,Tiếng: Cây đa có mặt,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT110.ogg
+AT111,Âm thanh,Tiếng con vật,Tiếng: Sói,Gốc,9.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT111.ogg
+AT112,Âm thanh,Tiếng nền,Tiếng nền: Phủ quan thời xưa,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT112.ogg
+AT113,Âm thanh,Tiếng nền,Tiếng nền: Cung vua,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT113.ogg
+AT114,Âm thanh,Tiếng nền,Tiếng nền: Ga đồ vật bị lãng quên,Gốc,9.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT114.ogg
+AT115,Âm thanh,Tiếng nền,Tiếng nền: Quán trọ trên đồi,Gốc,9.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT115.ogg
+AT116,Âm thanh,Tiếng nền,Tiếng nền: Toa tàu đêm,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT116.ogg
+AT117,Âm thanh,Tiếng nền,Tiếng nền: Trong xe buýt,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT117.ogg
+AT118,Âm thanh,Tiếng nền,Tiếng nền: Trong đường cống,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT118.ogg
+AT119,Âm thanh,Tiếng con vật,Tiếng: Cáo,Gốc,8.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT119.ogg
+AT120,Âm thanh,Tiếng con vật,Tiếng: Ong,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT120.ogg
+AT121,Âm thanh,Nhạc nền,Nhạc: vui nhộn mở đầu,Gốc,8.0,máy đo; giai điệu chưa có người nghe,ĐẠT,tai-san/am/tep/AT121.ogg
+AT122,Âm thanh,Nhạc nền,Nhạc: hài lon ton,Gốc,8.0,máy đo; giai điệu chưa có người nghe,ĐẠT,tai-san/am/tep/AT122.ogg
+AT123,Âm thanh,Nhạc nền,"Nhạc: tò mò, bí ẩn nhẹ",Gốc,8.0,máy đo; giai điệu chưa có người nghe,ĐẠT,tai-san/am/tep/AT123.ogg
+AT124,Âm thanh,Nhạc nền,Nhạc: buổi sáng làng quê,Gốc,8.0,máy đo; giai điệu chưa có người nghe,ĐẠT,tai-san/am/tep/AT124.ogg
+AT125,Âm thanh,Nhạc nền,Nhạc: lớp học nghịch ngợm,Gốc,8.0,máy đo; giai điệu chưa có người nghe,ĐẠT,tai-san/am/tep/AT125.ogg
+AT126,Âm thanh,Nhạc nền,Nhạc: rượt đuổi,Gốc,8.0,máy đo; giai điệu chưa có người nghe,ĐẠT,tai-san/am/tep/AT126.ogg
+AT127,Âm thanh,Nhạc nền,Nhạc: căng thẳng tăng dần,Gốc,8.0,máy đo; giai điệu chưa có người nghe,ĐẠT,tai-san/am/tep/AT127.ogg
+AT128,Âm thanh,Nhạc nền,Nhạc: buồn sâu lắng,Gốc,8.0,máy đo; giai điệu chưa có người nghe,ĐẠT,tai-san/am/tep/AT128.ogg
+AT129,Âm thanh,Nhạc nền,Nhạc: ấm áp gia đình,Gốc,8.0,máy đo; giai điệu chưa có người nghe,ĐẠT,tai-san/am/tep/AT129.ogg
+AT130,Âm thanh,Nhạc nền,Nhạc: chiến thắng,Gốc,8.0,máy đo; giai điệu chưa có người nghe,ĐẠT,tai-san/am/tep/AT130.ogg
+AT131,Âm thanh,Nhạc nền,Nhạc: rùng rợn nhẹ,Gốc,8.0,máy đo; giai điệu chưa có người nghe,ĐẠT,tai-san/am/tep/AT131.ogg
+AT132,Âm thanh,Nhạc nền,Nhạc: giấc mơ,Gốc,8.0,máy đo; giai điệu chưa có người nghe,ĐẠT,tai-san/am/tep/AT132.ogg
+AT133,Âm thanh,Nhạc nền,Nhạc: ngày Tết,Gốc,8.0,máy đo; giai điệu chưa có người nghe,ĐẠT,tai-san/am/tep/AT133.ogg
+AT134,Âm thanh,Nhạc nền,Nhạc: dân gian thời xưa,Gốc,8.0,máy đo; giai điệu chưa có người nghe,ĐẠT,tai-san/am/tep/AT134.ogg
+AT135,Âm thanh,Nhạc nền,Nhạc: lễ hội,Gốc,8.0,máy đo; giai điệu chưa có người nghe,ĐẠT,tai-san/am/tep/AT135.ogg
+AT136,Âm thanh,Nhạc nền,Nhạc: kết phim dí dỏm,Gốc,8.0,máy đo; giai điệu chưa có người nghe,ĐẠT,tai-san/am/tep/AT136.ogg
+AT137,Âm thanh,Tiếng động chung,Tiếng: bật nảy,Gốc,7.5,"máy đo; tiếng cách điệu, máy chỉ nghe ra tiếng hiệu ứng",ĐẠT,tai-san/am/tep/AT137.ogg
+AT138,Âm thanh,Tiếng động chung,Tiếng: vù bay qua,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT138.ogg
+AT139,Âm thanh,Tiếng động chung,Tiếng: rơi bịch,Gốc,7.5,"máy đo; tiếng cách điệu, máy chỉ nghe ra tiếng hiệu ứng",ĐẠT,tai-san/am/tep/AT139.ogg
+AT140,Âm thanh,Tiếng động chung,Tiếng: ngã lộn nhào,Gốc,8.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT140.ogg
+AT141,Âm thanh,Tiếng động chung,Tiếng: ngáp,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT141.ogg
+AT142,Âm thanh,Tiếng động chung,Tiếng: ngáy,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT142.ogg
+AT143,Âm thanh,Tiếng động chung,Tiếng: cười đám đông,Gốc,9.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT143.ogg
+AT144,Âm thanh,Tiếng động chung,Tiếng: ồ ngạc nhiên,Gốc,9.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT144.ogg
+AT145,Âm thanh,Tiếng động chung,Tiếng: vỗ tay,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT145.ogg
+AT146,Âm thanh,Tiếng động chung,Tiếng: khóc thút thít,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT146.ogg
+AT147,Âm thanh,Tiếng động chung,Tiếng: bước chân gỗ,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT147.ogg
+AT148,Âm thanh,Tiếng động chung,Tiếng: bước chân đất,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT148.ogg
+AT149,Âm thanh,Tiếng động chung,Tiếng: mở cửa,Gốc,9.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT149.ogg
+AT150,Âm thanh,Tiếng động chung,Tiếng: đóng sầm cửa,Gốc,8.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT150.ogg
+AT151,Âm thanh,Tiếng động chung,Tiếng: gõ cửa,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT151.ogg
+AT152,Âm thanh,Tiếng động chung,Tiếng: chuông cửa,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT152.ogg
+AT153,Âm thanh,Tiếng động chung,Tiếng: điện thoại reo,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT153.ogg
+AT154,Âm thanh,Tiếng động chung,Tiếng: trống trường,Gốc,9.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT154.ogg
+AT155,Âm thanh,Tiếng động chung,Tiếng: còi xe máy,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT155.ogg
+AT156,Âm thanh,Tiếng động chung,Tiếng: xe máy nổ máy,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT156.ogg
+AT157,Âm thanh,Tiếng động chung,Tiếng: xe buýt,Gốc,8.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT157.ogg
+AT158,Âm thanh,Tiếng động chung,Tiếng: bát đĩa va nhau,Gốc,9.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT158.ogg
+AT159,Âm thanh,Tiếng động chung,Tiếng: xèo xèo nấu ăn,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT159.ogg
+AT160,Âm thanh,Tiếng động chung,Tiếng: giấy sột soạt,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT160.ogg
+AT161,Âm thanh,Tiếng động chung,Tiếng: viết bút chì,Gốc,8.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT161.ogg
+AT162,Âm thanh,Tiếng động chung,Tiếng: đồng xu rơi,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT162.ogg
+AT163,Âm thanh,Tiếng động chung,Tiếng: nhấn mạnh hài,Gốc,9.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT163.ogg
+AT164,Âm thanh,Tiếng động chung,Tiếng: trống hồi hộp,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT164.ogg
+AT165,Âm thanh,Tiếng động chung,Tiếng: ting ý tưởng,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT165.ogg
+AT166,Âm thanh,Tiếng động chung,Tiếng: sai rồi,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT166.ogg
+AT167,Âm thanh,Tiếng động chung,Tiếng: lấp lánh,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT167.ogg
+AT168,Âm thanh,Tiếng động chung,Tiếng: tim đập,Gốc,10.0,máy đo + 2 tai máy,ĐẠT,tai-san/am/tep/AT168.ogg

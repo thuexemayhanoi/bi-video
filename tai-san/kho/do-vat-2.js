@@ -1,5 +1,5 @@
 // Đạo cụ riêng (nhóm DC). Đồ cầm tay làm to hơn thật một chút cho dễ nhìn trên điện thoại.
-import {VE,cv,mix,rng,chuVua,dung,THREE,vl,vlBong,tex} from './loi.js';
+import {VE,cv,mix,rng,chuVua,dung,THREE,vl,vlBong,tex,mat} from './loi.js';
 import {nguoi,dat,aoBi} from './nguoi.js';
 import DO,{matNho} from './do-vat-1.js';
 import {cay} from './cay-nha.js';
@@ -80,7 +80,15 @@ const D={
 'Võng':`c .07,1.9,.06@1.15,0,0:gx mx;x .03,0,0,.0,0,.001,.001@0,-5,0:go;w .02,-1.1,1.5,0,-.75,1.05,0:#e8d9b0 mx`.replace('x .03,0,0,.0,0,.001,.001@0,-5,0:go;',''),
 'Vỏ chuối':`c .05,.10,.03@0,.10,0:#ffd23e;w .05,0,.14,0,.16,.12,0,.32,.02,0:#ffd23e r4;s .05,.5,.7@.30,.0,0:#ffe88a r4;s .025,1.4@0,.19,0:#8a6a2a;s .012@.2,.13,.02:#8a6a2a;s .012@-.12,.16,.03:#8a6a2a`,
 'Ô tô đồ chơi':`b .34,.13,.62@0,.07,0,.05:#d9432f;b .28,.13,.30@0,.18,-.04,.05:#ffd23e;b .24,.08,.012@0,.205,.112/-10,0,0:#bfe8f7;c .08,.06@.17,.04,.20/0,0,90:#25262b m4;c .04,.07@.175,.035,.20/0,0,90:#fff m4;s .03,1,.5@.10,.12,.31:#fff6cf* mx;b .30,.04,.05@0,.08,.31:#fff;c .03,.03@0,.31,-.04:#46c7d8`,
-'Đôi dép tổ ong':()=>{const g=dung(`x .44,-.13,0,.13,0,.13,.06,-.13,.06@0,0,0:#f7f5ee;b .27,.10,.20@0,.06,.08,.05:#f7f5ee;b .20,.09,.22@0,.05,.08,.04:#e3ddcc;c .012,.012@-.09,.158,.02:#8f8872 n5,.045,0,0;c .012,.012@-.07,.158,.06:#8f8872 n4,.045,0,0;c .012,.012@-.09,.158,.10:#8f8872 n5,.045,0,0;c .012,.012@-.07,.158,.14:#8f8872 n4,.045,0,0;c .012,.008@-.08,.058,-.06:#8f8872 n4,.05,0,0;c .012,.008@-.08,.058,-.12:#8f8872 n4,.05,0,0;c .012,.008@-.08,.058,-.18:#8f8872 n4,.05,0,0`);const G=new THREE.Group(),b=g.clone();g.position.x=.17;g.rotation.y=-.1;b.position.set(-.17,0,.05);b.rotation.y=.16;G.add(g,b);return G;},
+'Đôi dép tổ ong':()=>{const M='#f4e6bd',lo=(W,H,b,r,m)=>{const t=tex(cv(W,H,x=>{x.fillStyle=M;x.fillRect(0,0,W,H);for(let j=0;j*b*.87<H-b*.6;j++)for(let i=0;i*b<W-b*.5;i++){const X=b*.75+i*b+(j%2)*b/2,Y=b*.8+j*b*.87;if(X>W-b*.55)continue;x.fillStyle=m;x.beginPath();for(let k=0;k<6;k++)x.lineTo(X+Math.sin(k*1.0472)*r,Y+Math.cos(k*1.0472)*r);x.fill();x.strokeStyle='#fff8df';x.lineWidth=3;x.stroke();}}));return mat({map:t,roughness:.6,side:THREE.DoubleSide});};
+ const de=new THREE.Shape();de.moveTo(0,-.42);de.bezierCurveTo(.17,-.42,.17,-.20,.145,-.02);de.bezierCurveTo(.15,.12,.21,.18,.20,.28);de.bezierCurveTo(.19,.44,-.10,.48,-.17,.30);de.bezierCurveTo(-.21,.16,-.13,.06,-.135,-.06);de.bezierCurveTo(-.17,-.24,-.16,-.42,0,-.42);
+ const mD=mat({color:M,roughness:.65}),mV=mat({color:'#d8bf83',roughness:.8}),mQ=lo(512,300,58,19,'#7a5f33'),mL=lo(300,560,60,15,'#cdb57c');
+ const chiec=h=>{const g=new THREE.Group(),a=new THREE.Mesh(new THREE.ExtrudeGeometry(de,{depth:.07,bevelSize:.012,bevelThickness:.012,bevelSegments:3,curveSegments:24}),mD),v=new THREE.Mesh(new THREE.ExtrudeGeometry(de,{depth:.022,bevelEnabled:false,curveSegments:24}),mV);v.scale.set(1.05,1.03,1);v.position.y=.05;a.rotation.x=v.rotation.x=Math.PI/2;a.position.y=.094;
+  const n=new THREE.ShapeGeometry(de,24),q=n.attributes.position,u=n.attributes.uv;for(let i=0;i<q.count;i++)u.setXY(i,(q.getX(i)+.21)/.42,(q.getY(i)+.42)/.88);const L=new THREE.Mesh(n,mL);mL.side=THREE.DoubleSide;L.rotation.x=Math.PI/2;L.scale.set(.93,.95,1);L.position.y=.108;
+  const Q=(r,m)=>{const c=new THREE.Mesh(new THREE.CylinderGeometry(r,r*1.02,.27,40,1,true,-Math.PI/2,Math.PI),m);c.rotation.x=-Math.PI/2;c.scale.set(1,1,.86);c.position.set(.005,.075,.15);return c;};
+  for(const z of[.015,.285]){const e=new THREE.Mesh(new THREE.TorusGeometry(.212,.014,10,40,Math.PI),mD);e.scale.y=.86;e.position.set(.005,.075,z);g.add(e);}
+  g.add(a,v,L,Q(.215,mQ),Q(.200,mV));g.scale.x=h;g.traverse(o=>{if(o.isMesh)o.castShadow=o.receiveShadow=true;});return g;};
+ const G=new THREE.Group(),p=chiec(1),t=chiec(-1);p.position.x=.25;p.rotation.y=.10;t.position.set(-.25,0,.05);t.rotation.y=-.14;G.add(p,t);return G;},
 'Lá thư':To('g_thu',.66,.41,';x .02,-.33,0,.33,0,0,-.22@0,.41,-.012:#f0dfb8'),
 'Túi rau':`b .46,.40,.26@0,0,0,.05:#ff8ab0%;w .016,-.12,.38,.10,-.10,.62,.10,.10,.62,.10,.12,.38,.10:#ff8ab0% mz;g 22,.14,.42,.10,2@-.06,.34,0:#5aa93a;c .045,.36,.03@.14,.32,.02/0,0,-16:#ff8a3c;s .08@.02,.36,.06:#d9432f;s .08@-.16,.34,.05:#a8d86a;p .30,.18@0,.10,.132:"RAU|#fff|#ff8ab0"`,
 'Bản đồ':()=>{const g=dung(`b .80,.60,.012@0,0,0,.004:#f0dba8;p .80,.60@0,0,.0075:"g_bando";c .03,.66@.41,-.03,0:gm mx`);g.rotation.set(-.4,-.2,0);const G=new THREE.Group();G.add(g);return G;},
