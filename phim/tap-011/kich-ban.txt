@@ -6,7 +6,7 @@ tukhoa: lời xin lỗi có hạn, bi đến rồi, phim hoạt hình 3d, truy�
 hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #XinLoi #Shorts
 ghim: Nếu cả đời chỉ còn 1 lời xin lỗi, bạn để dành cho ai? 🥺
 bia: CÒN ĐÚNG/1 LỜI XIN LỖI
-bia_canh: 1
+bia_canh: 45
 # mo
 PC rong+ | BI.noi.ct@-.5 =Bộ_đếm_trên_cổ_tay@.5,.2*2.6^chu=100 | Ở phố của Bi, ai sinh ra cũng có một cái máy đếm trên tay.
 can | =Bộ_đếm_trên_cổ_tay@0^sang^chu=100 | Trong đó có đúng *một trăm lời xin lỗi*.
