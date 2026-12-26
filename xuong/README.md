@@ -32,7 +32,7 @@ Giọng dùng `cong-cu/doc-giong-mc.py` và `giong-mc/` của nhánh `giong-mc-b
 
 ## Cú pháp kịch bản
 
-Đầu file là các dòng `khóa: giá trị`: `tap, ten, tieude (tối đa 100 ký tự), mota (\n là xuống dòng), tukhoa, hashtag, ghim, bia (DÒNG 1/DÒNG 2), bia_canh (số cảnh làm ảnh bìa), bia_luc (0–1)`. Không dùng dấu `|` ở phần này.
+Đầu file là các dòng `khóa: giá trị`: `tap, ten, tieude (tối đa 100 ký tự), mota (\n là xuống dòng), tukhoa, hashtag, ghim, bia (DÒNG 1/DÒNG 2), bia_canh (số cảnh làm ảnh bìa), bia_luc (0–1), bia_nang (nâng khung bìa lên, 0,2 = một phần năm chiều cao, để chữ không che chân nhân vật)`. Không dùng dấu `|` ở phần này.
 
 Các đoạn: `# mo, # vd, # bi, # rac, # khung, # lang, # nghi, # giai, # ket`. Nhạc đổi theo đoạn.
 

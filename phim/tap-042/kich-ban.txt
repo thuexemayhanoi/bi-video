@@ -6,7 +6,8 @@ tukhoa: chân thành bánh xe, bi đến rồi, phim hoạt hình 3d, truyện g
 hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #DiBo #Shorts
 ghim: Lần cuối bạn đi bộ ra đầu ngõ mua đồ là khi nào? Nhìn xuống chân xem còn không 🛞😂
 bia: CHÂN HÓA/BÁNH XE
-bia_canh: 4
+bia_canh: 7
+bia_nang: 0.2
 # mo
 PC rong+ | N1.xemay.bt@0 | Ra đầu ngõ mua gói muối, *một trăm mét*. Bạn đi gì?
 trung | N1.dung.cg@0 | Đi xe máy chứ gì!

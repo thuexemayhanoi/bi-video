@@ -227,7 +227,7 @@ def main(thu, tam=None):
     for q in C:
         if not doan or doan[-1][0] != q['doan']: doan.append([q['doan'], q['t']])
     T = tieng(C, tap)
-    ra = {'tap': tap, 'ten': D['ten'], 'dai': dai, 'canh': [{k: q[k] for k in ('canh', 'troi', 'den', 'may', 'mon', 'phu', 'giay', 'khung', 't', 'di', 'loi') if k in q} for q in C], 'chu': chu, 'nhan': NH, 'tieng': T, 'doan': doan, 'giong': dat, 'bia': {'dong': D['bia'].split('/'), 'canh': int(D.get('bia_canh', 1)) - 1, 'luc': float(D.get('bia_luc', .6))}}
+    ra = {'tap': tap, 'ten': D['ten'], 'dai': dai, 'canh': [{k: q[k] for k in ('canh', 'troi', 'den', 'may', 'mon', 'phu', 'giay', 'khung', 't', 'di', 'loi') if k in q} for q in C], 'chu': chu, 'nhan': NH, 'tieng': T, 'doan': doan, 'giong': dat, 'bia': {'dong': D['bia'].split('/'), 'canh': int(D.get('bia_canh', 1)) - 1, 'luc': float(D.get('bia_luc', .6)), 'nang': float(D.get('bia_nang', 0))}}
     (tam / 'phim.json').write_text(json.dumps(ra, ensure_ascii=False), 'utf8')
     c = sum(am(q['loi']) for q in C); print(f"tập {tap} {D['ten']}: {len(C)} cảnh, {c} chữ, {dai:.1f} giây{'' if co else ' (ước lượng)'}, {len(T)} tiếng, {len(R)} cụm đọc, đoạn: " + ' '.join(f'{a}@{b:.0f}' for a, b in doan))
     if co:

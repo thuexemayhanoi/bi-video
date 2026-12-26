@@ -7,6 +7,7 @@ hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #LuoiQua #Shorts
 ghim: Bạn ngồi lướt được mấy tiếng rồi? Nhấc chân lên thử xem có rễ chưa 🌱😂
 bia: NGỒI LÌ LÀ/MỌC RỄ
 bia_canh: 4
+bia_nang: 0.2
 # mo
 PK rong+ | BO.ngoi.cg@0 =Tivi@.9,-.5*.8 | Cuối tuần, nằm trên ghế, xem *một tập phim* thôi nhé.
 trung | BO.ngoi.cg@0 | Một tập, thành hai tập. Hai tập, thành *tám tập*.
