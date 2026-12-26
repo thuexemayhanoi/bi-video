@@ -1,8 +1,17 @@
 {
   "ten": "Giọng MC Bi",
-  "trang_thai": "TẠM - đang thay bằng giọng trẻ hơn theo góp ý 2026-12-26, chưa dùng cho phim",
+  "trang_thai": "ĐÃ DUYỆT 2026-12-26 (Giọng B: trẻ 14-20 tuổi, ấm, rõ chữ)",
   "dung_cho": "Người kể duy nhất của toàn kênh Bi Đến Rồi, xưng là Bi",
-  "nguon": {"cong_cu": "VieNeu-TTS v3 Turbo (Apache-2.0, chạy offline)", "giong_goc": "Adam bựa", "mien": "Bắc", "seed": 37, "precision": "fp32"},
-  "chinh": {"f0_hz": 180, "mo_rong_ngu_dieu": 1.35, "formant": 1.0, "chu_moi_giay": 4.9, "nghi_ngan_giay": 0.20, "nghi_dai_giay": 0.32, "lufs": -15},
-  "ghi_chu": "Giọng tổng hợp có sẵn, không nhân bản giọng người thật. Ghi nhãn giọng AI trong mô tả video."
+  "nguon": {
+    "cong_cu": "VieNeu-TTS v3 Turbo (Apache-2.0, chạy offline trên CPU)",
+    "pha_giong": {"Adam bựa": 0.61, "Ngọc Huyền": 0.39},
+    "nhip_theo": "Adam bựa",
+    "temperature": 0.85,
+    "precision": "fp32",
+    "seed": [19, 3, 7, 31, 43, 58]
+  },
+  "chuan": {"f0_hz": 178, "lech_f0_toi_da_nua_cung": 1.0, "giong_mau_toi_thieu": 0.80, "sai_loi_toi_da": 0.12, "chu_moi_giay": 4.4},
+  "nghi_giay": {"giua_cau": 0.30, "giua_doan": 0.55, "trong_cau_toi_da": 0.42},
+  "am": {"day_210hz_db": 2.6, "vang_phong_db": -20, "lufs": -15},
+  "ghi_chu": "Giọng pha từ hai giọng tổng hợp có sẵn, không sao chép người thật nào. Ghi nhãn giọng AI trong mô tả video."
 }
