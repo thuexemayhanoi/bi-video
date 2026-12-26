@@ -31,13 +31,13 @@ trung | ME.noi.nt@-.45 BI.dung.nt@.45 | Mẹ bảo: Con không thấy em làm sa
 trung | TI.dung.gi@-.4^mau#8fd07a BI.dung.nt@.45 | Tí thua cờ, xanh cả mặt. Bi hỏi: Cậu *đau bụng* hả?
 can | ME.dung.xiu | Mẹ vỗ trán.
 # rac
-SN rong | BO.dung.ct@-.7 =Xe_đạp_trẻ_em@0*1.4 BI.nhay.ct@.7^nhay | Sinh nhật Bi, bố mẹ mua cho Bi *một chiếc xe đạp*.
+SN rong | BO.dung.ct@-.7 =Xe_đạp_trẻ_em@0,.35*1.3 BI.nhay.ct@.7^nhay | Sinh nhật Bi, bố mẹ mua cho Bi *một chiếc xe đạp*.
 trung | BI.dapxe.ct@0 | Đỏ chót! Có cả cái chuông! Kính coong!
 trung | MI.nhin.buon@0 | Mít đứng ở cửa, nhìn theo.
 trung | MI.dung.buon@-.3 =Búp_bê@.4,.3*1.6 | Sinh nhật Mít tháng trước, vì nhà hết tiền, Mít được *con búp bê cũ*.
 can | MI.dung.gi@0^mau#a5cf8f | Đầu ngón tay Mít... *hơi xanh xanh*.
-trung | ME.noi.sm@-.45 BI.dung.ct@.45 | Mẹ khen: Bi đạp giỏi quá! Hai bàn tay Mít xanh.
-trung | BO.noi.ct@-.45 BI.dung.ct@.45 | Bố khen: Bi cao hơn rồi này! Hai cánh tay Mít xanh.
+rong | ME.noi.sm@-.85 BI.dung.ct@0 MI.dung.buon@.85,.15^mau#b9d8a4 | Mẹ khen: Bi đạp giỏi quá! Hai bàn tay Mít xanh.
+rong | BO.noi.ct@-.85 BI.dung.ct@0 MI.dung.buon@.85,.15^mau#9fd08a | Bố khen: Bi cao hơn rồi này! Hai cánh tay Mít xanh.
 can | MI.dung.buon^mau#8fd07a | Bi khoe: Anh cho em *ngắm* thoải mái luôn đó!
 trung | BA.cam.ct@-.45^cam=Hộp_quà BI.dung.ct@.45 | Bà ngoại tới, đưa quà cho Bi trước.
 can | MI.dung.buon@0^mau#4fbf4a | Tới tối, Mít *xanh từ đầu tới chân*.
@@ -47,7 +47,7 @@ SN~sang rong | BI.dapxe.ct@-.3 =Hàng_rào@.8,-.5 | Sáng hôm sau, Bi rủ: Mí
 trung | BI.dung.nt@0 | *Không thấy Mít đâu*.
 PN trung | ME.nhin.so@0 =Giường@.5,-.4 | Trong nhà không có. Dưới gầm giường không có.
 PC trung | BV.nhin.so@0^cam=Loa_cầm_tay^cocam.62 | Loa phường đọc: Bé Mít, sáu tuổi, *màu xanh lá*.
-SN rong | ME.noi.gao@-.9^song BO.noi.gao@0,-.2^song BI.noi.gao@.9^song | Cả nhà túa ra vườn, gọi khản cả cổ: *Mít ơi!* !!MÍT ƠI!
+SN rong | ME.noi.gao@-.9^song BO.noi.gao@0,-.2 BI.noi.gao@.9^song | Cả nhà túa ra vườn, gọi khản cả cổ: *Mít ơi!* !!MÍT ƠI!
 xa | =Cây_cảnh@-.8,-.3 =Luống_rau@0,-.5 =Cây_cảnh@.8,-.4 | Ngoài vườn, chỉ có *cây với cỏ*. Xanh ngắt một màu.
 trung | HX.noi.so@-.45 BR.dung.so@.45 | Hàng xóm chạy qua: Vừa nãy tôi còn thấy nó ngồi *đây* mà!
 SN:hoa trung | MI.ngoi.kh@.1^mau#3f9f3c =Luống_rau@-.5,-.2 =Cây_cảnh@.6,-.2 | Mà Mít ngồi ngay đó. Ngay *giữa luống rau*.
@@ -71,7 +71,7 @@ trung | MI.dung.kh@.2^mau#9ccf86 =Luống_rau@-.6,-.3 | Rồi chiếc lá ấy h
 trung! *lapl | MI.khoc.kh@.3^di-.2 BI.dung.ct@-.4 | *Anh Bi!* Mít nhào ra, hồng rực! !!MÍT ĐÂY RỒI!
 trung | BI.om.kh@-.2 MI.om.kh@.25 | Bi ôm em: Từ giờ em xanh, em *nói anh nghe* nhé.
 trung | ME.om.kh@-.3 MI.om.kh@.15 BO.om.kh@.6 | Mẹ xin lỗi Mít. Bố xin lỗi Mít. Bà ngoại dúi cho Mít *hai cái bánh*.
-rong | BI.dapxe.ct@-.1 MI.ngoi.ct@.30,-.34/.40 | Bi chở Mít một vòng khắp phố. Mít ngồi sau, *bấm chuông không ngừng*!
+PC~chieu rong | BI.dapxe.ct@-.1 MI.ngoi.ct@.30,-.34/.40 | Bi chở Mít một vòng khắp phố. Mít ngồi sau, *bấm chuông không ngừng*!
 # ket
 PC rong | N1.noi.ng@-.45 N6.dung.nn@.45 | Từ đó, ai thấy mình xanh xanh, thì nói thẳng: *Tớ ghen với cậu đấy!*
 trung | N1.omb.ct@-.45 N6.omb.ct@.45 | Nói xong, hết xanh. Lạ thật.

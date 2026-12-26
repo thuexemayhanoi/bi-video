@@ -16,7 +16,7 @@ QB trung | ME.chi.ct@-.4 =Tô_bún@.45,.1*1.8^no | Sáng ra, mẹ vẽ thêm tô
 XM trung | BO.chi.da@-.4 =Xe_máy@.5,-.2^no | Bố vẽ cái xe máy. Đẹp lắm. Mỗi tội, bố *quên vẽ phanh*.
 PC rong! | BO.xemay.gao@0^di2 | *Tránh raaa!* !!TRÁNH RA!
 LH trung | TEH.chi.cg@-.4 =Bài_kiểm_tra@.45,.2*2^no^chu=01 | Tèo vẽ điểm mười. Vẽ xong mới nhớ, mình viết *ngược số*.
-can | TEH.dung.xiu^cam=Bài_kiểm_tra^chu=01 | *Không một* điểm.
+trung | TEH.dung.xiu@0^cam=Bài_kiểm_tra^chu=01 | *Không một* điểm.
 PC trung | N3.chi.sm@-.4^tim =Nhẫn_vàng@.45,.2*2^no | Anh kia vẽ chiếc nhẫn, tặng người yêu.
 trung | N4.dung.gi@0 | Anh vẽ to quá. Cô ấy *đeo làm vòng cổ*.
 trung | HX.chi.gi@-.4 =Hàng_rào@.5,-.2^no | Ông hàng xóm khó tính, ngày nào cũng chỉ vẽ một thứ: *cái hàng rào*.
@@ -34,49 +34,49 @@ can | CG.dung.xiu | Cô xin phép ra ngoài một lát.
 trung | H2.omb.ct@-.45 BIH.dung.buon@.45 | Cả lớp cười. Có đứa còn gọi Bi là *họa sĩ cái ghế*.
 trung | BIH.dung.buon@0 | Từ đó, ngón tay của Bi cứ giấu trong túi, *không vẽ nữa*.
 # rac
-NU rong | =Xe_buýt@-.1,-.4 TA.vay.ct@.9,.3 | Mùa hè, lớp Bi đi dã ngoại trên núi.
+NU rong | =Xe_buýt@-.35,-.5 TA.vay.ct@.85,.5 | Mùa hè, lớp Bi đi dã ngoại trên núi.
 XB rong | TIH.ngoi.ct@-.8 H2.ngoi.ct@0 CG.ngoi.cm@.8 | Cả xe hát ầm ĩ, từ chân núi tới lưng núi.
 NU trung | HOS.vay.ct@0^cam=Bút_chì | Có cả chú họa sĩ đi theo, để vẽ phong cảnh.
 rong *gio | =Xe_buýt@-.1,-.4^lac | Xe vừa qua cây cầu cũ. Bỗng... *rắc*!
-rong! *bui *da | =Cầu_gỗ@0,-.2^no^nghieng20 | Cây cầu sau lưng *sập* xuống vực! !!RẮC RẮC!
+rong! *bui *da *vuc | =Cầu_gỗ@0,-.2^nghieng20 | Cây cầu sau lưng *sập* xuống vực! !!RẮC RẮC!
 trung *da | TA.lui.so@0 | Bác tài phanh lại. Đằng trước, đá cũng *lăn xuống* lấp đường.
 rong | CG.dung.so@-.7 H1.dung.so@0 H3.dung.so@.7 | Trước mặt là đá. Sau lưng là vực. Cả lớp *kẹt ở giữa*.
 can | CG.dung.so | Điện thoại thì *không có sóng*.
 # khung
 NU rong *gio | CG.noi.so@-.4 HOS.dung.th@.5 | Cô giáo trấn an: Không sao, có chú họa sĩ đây rồi!
 trung | HOS.chi.th@0^sang | Chú xắn tay áo, vẽ một cây cầu. Đẹp *tuyệt trần*.
-trung | HOS.chi.th@-.4 =Cầu_gỗ_mới@.5,-.3*.8^sang | Có hoa văn. Có đèn lồng. Có cả tượng *sư tử*.
+trung *vuc | HOS.chi.th@-1.15,.3 =Cầu_gỗ_mới@.1,-.3*.9 | Có hoa văn. Có đèn lồng. Có cả tượng *sư tử*.
 can | HOS.dung.so | Rồi mặt chú tái đi. Chú... *quên vẽ chân cầu*.
-rong! *bui | =Cầu_gỗ_mới@0,-.3^no^nghieng15 | *Ầm!* Cây cầu đẹp nhất đời chú, rơi thẳng xuống vực. !!ẦM!
+rong! *bui *vuc | =Cầu_gỗ_mới@0,-.3^nghieng22 | *Ầm!* Cây cầu đẹp nhất đời chú, rơi thẳng xuống vực. !!ẦM!
 trung | HOS.quy.kh@0 | Mà mỗi ngày, mỗi người chỉ vẽ được *một lần*.
 rong *gio | H2.chi.so@-.8 TIH.chi.so@0 H4.chi.so@.8 | Cả lớp đua nhau vẽ. Đứa vẽ thang, ngắn quá. Đứa vẽ dây, *mỏng quá*.
 trung | TEH.chi.so@-.4 =Vợt_bắt_ve@.45,.0*1.6^no | Thằng Tèo quýnh quá, vẽ ra *cái vợt bắt ve*.
 trung | H3.chi.kh@-.4 =Thuyền_giấy@.45,.1*1.8 | Có đứa hoảng, vẽ luôn *chiếc thuyền*. Trên núi.
-rong *gio *mua | CG.dung.kh@0 H1.om.kh@-.6 H5.om.kh@.6 | Trời đổ mưa. Đất dưới chân bắt đầu *trôi*.
+NU~mua rong *gio *mua | CG.dung.kh@0 H1.om.kh@-.6 H5.om.kh@.6 | Trời đổ mưa. Đất dưới chân bắt đầu *trôi*.
 trung *mua | CG.nhin.kh@0 | Cô ôm bọn trẻ, đếm lại: Còn ai, *còn ai chưa vẽ* không?
 # lang
 trung *mua | BIH.dung.buon@0 | Cả lớp quay lại nhìn Bi.
 can *mua | BIH.dung.so | Ngón tay trong túi áo, run run. Vẽ xấu thế này, *lỡ sập nữa* thì sao?
 # nghi
-trung *mua | HOS.dung.buon@.45 BIH.dung.nn@-.4 | Bi nhìn cây cầu đẹp nằm dưới vực.
+rong *mua *vuc | BIH.nhin.nn@-1.0,.3 =Cầu_gỗ_mới@.1,-.3*.9^nghieng22 | Bi nhìn cây cầu đẹp nằm dưới vực.
 can *mua | BIH.dung.tinh^than | Khoan. Cầu sập, đâu phải vì *xấu*. Nó sập, vì *thiếu chân*!
 can *mua | BIH.dung.ct^sang | Mà vẽ cái gì *thô thô, cục mịch, vuông chằn chặn*... Bi vẽ giỏi nhất!
 # giai
 trung *mua | BIH.chi.tinh@0^sang | Bi rút tay ra, vẽ một cục. *Vuông*.
 trung! *mua | BIH.chi.tinh@-.4 =Đá_tảng@.4,.0^no | Rồi một cục nữa, chồng lên. Một cục nữa. Không hoa văn, không đèn lồng.
-rong! *mua | =Cầu_bằng_khối_vuông@0,-.3^no BIH.dung.da@-1,.4 | *Rầm! Rầm! Rầm!* Một cây cầu *vuông chằn chặn* mọc lên! !!RẦM RẦM!
-trung *mua | H2.dung.nt@-.4 TIH.dung.nn@.45 | Tí nhìn cây cầu: Trông như... *cái ghế khổng lồ*.
+rong! *mua *vuc | =Cầu_bằng_khối_vuông@0,-.3^no BIH.dung.da@-1.1,.4 | *Rầm! Rầm! Rầm!* Một cây cầu *vuông chằn chặn* mọc lên! !!RẦM RẦM!
+trung *mua | H2.dung.nt@-.4 TIH.dung.nn@.45 =Cầu_bằng_khối_vuông@0,-1.3^phu | Tí nhìn cây cầu: Trông như... *cái ghế khổng lồ*.
 trung *mua | BIH.dung.ng@0 | Bi đỏ mặt: Ừ. Nhưng mà nó có *mười sáu cái chân*!
-rong *mua | TA.di.so@-.5 =Cầu_bằng_khối_vuông@0,-.4 | Bác tài bước lên trước, nhún nhún. Không nhúc nhích.
-rong *mua | CG.di.ct@-.9^di.7 H1.di.ct@-.4^di.7 H5.di.ct@.1^di.7 =Cầu_bằng_khối_vuông@0,-.4 | Từng đứa, nắm tay nhau, đi qua.
+trung *mua *vuc | TA.dung.so@0,-.4/.62 =Cầu_bằng_khối_vuông@0,-.4 | Bác tài bước lên trước, nhún nhún. Không nhúc nhích.
+trung *mua *vuc | H1.di.ct@-.40,-.4/.60^di.25 H5.di.ct@.25,-.4/.62^di.25 =Cầu_bằng_khối_vuông@0,-.4 | Từng đứa, nắm tay nhau, đi qua.
 trung *mua | BIH.di.ct@0^di.6 | Bi đi cuối cùng. Bàn chân cuối vừa chạm đất bên kia,
 trung *mua | H2.di.so@0^di.4 | Lớp trưởng vừa đi vừa thì thầm: Xin lỗi *họa sĩ cái ghế* nhé.
-rong! *da *bui | =Đá_tảng@-.5,0*1.6^roi2 =Đá_tảng@.5,-.2*1.4^roi2 | thì cả sườn núi *đổ sập* xuống! !!ẦM ẦM!
-trung | =Cầu_bằng_khối_vuông@0,-.2 | Đất đá lấp hết. Chỉ có cây cầu của Bi, *vẫn đứng trơ ra đó*.
-trung | HOS.cui.sm@-.4 BIH.dung.ng@.45 | Chú họa sĩ cúi đầu: Cả đời chú vẽ đẹp. Hôm nay chú mới biết thế nào là *vẽ chắc*.
+rong! *mua *da *bui | =Đá_tảng@-.5,0*1.6^roi2 =Đá_tảng@.5,-.2*1.4^roi2 | thì cả sườn núi *đổ sập* xuống! !!ẦM ẦM!
+trung *vuc | =Cầu_bằng_khối_vuông@0,-.2 | Đất đá lấp hết. Chỉ có cây cầu của Bi, *vẫn đứng trơ ra đó*.
+NU trung | HOS.cui.sm@-.4 BIH.dung.ng@.45 | Chú họa sĩ cúi đầu: Cả đời chú vẽ đẹp. Hôm nay chú mới biết thế nào là *vẽ chắc*.
 rong *giay | H2.nhay.ct^nhay BIH.dung.ct TIH.nhay.ct^nhay | Cả lớp công kênh Bi lên: *Họa sĩ cái ghế muôn năm!*
 # ket
-PC~sang rong | N1.noi.ct@-.6 BI.dung.th@.3 =Tấm_bảng_viết_tay@.9,-.2^chu=VẼ_MÓNG_NHÀ~CHẮC_CHẮN | Từ đó, ai xây nhà, cũng tới nhờ Bi vẽ cái *móng*.
+PC~sang rong | N1.noi.ct@-.85 BI.dung.th@-.15 =Tấm_bảng_viết_tay@.75,.1*1.3^chu=VẼ_MÓNG_NHÀ~CHẮC_CHẮN | Từ đó, ai xây nhà, cũng tới nhờ Bi vẽ cái *móng*.
 trung | HX.dung.ct@-.4 =Ghế_gỗ@.45,0^lac | Ông hàng xóm còn xin luôn cái ghế biết sủa, về *giữ nhà*.
 SN trung | MI.noi.sm@-.45 BI.dung.ct@.45 | Mít xin: Anh ơi, vẽ cho em *con mèo con* đi!
 trung | BI.chi.th@0^sang | Bi tự tin lắm. Bi vẽ thật chậm, thật cẩn thận.

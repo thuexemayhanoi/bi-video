@@ -6,79 +6,79 @@ tukhoa: cao theo lòng tốt, bi đến rồi, phim hoạt hình 3d, truyện gi
 hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #ViecTot #Shorts
 ghim: Kể một việc tốt nhỏ xíu bạn làm tuần này, coi như cao thêm 1 phân 📏
 bia: LÀM VIỆC TỐT/LÀ CAO LÊN
-bia_canh: 3
+bia_canh: 8
 # mo
 PC rong+ | N1.dung.nt@-.5 =Thước_đo_chiều_cao@.5,-.2 | Muốn cao thì uống sữa? Muốn cao thì nhảy dây?
 trung | BI.noi.cg@0 | Ở phố của Bi, không cần.
 trung! | N1.dung.ct@0^to1.35 | Chỉ cần làm *một việc tốt*, là cao thêm *một phân*! !!VỌT!
 # vd
-PC rong | N1.day.ct@-.8 N5.day.ct@0,-.2 N3.day.ct@.7 BL.dung.nn@.2,.4 | Nên ở đây, có bà cụ nào đứng gần đường, là *ba thanh niên* xông tới dắt.
-trung | BL.noi.nt@0 | Bà nói: Ơ, tôi *đứng chờ xe buýt* mà!
-trung | BL.dung.xiu@0 | Một buổi sáng, bà bị dắt qua đường *mười bốn lần*.
+PC rong | N1.day.ct@-.8 N5.day.ct@0,-.2 N3.day.ct@.7 N9.dung.nn@.2,.4 | Nên ở đây, có bà cụ nào đứng gần đường, là *ba thanh niên* xông tới dắt.
+trung | N9.noi.nt@0 | Bà nói: Ơ, tôi *đứng chờ xe buýt* mà!
+trung | N9.dung.xiu@0 | Một buổi sáng, bà bị dắt qua đường *mười bốn lần*.
 CH trung | BR.dung.nn@-.3 N10.cam.ct@.45^cam=Túi_rau^to1.3 | Có anh xách đồ giùm người ta, xách nhanh quá, người ta tưởng *cướp*.
-PC trung | N9.dung.th@0*1.5 | Có chị kia cao tới hai mét ba. Mà chị toàn làm việc tốt lúc *có người nhìn*.
-trung | N9.quy.ct@-.3*1.4 =Máy_ảnh@.5,.2*1.8 | Nhặt một cọng rác, chị chụp *bốn mươi tấm hình*.
+PC rong | N2.dung.th@.3*1.5 N1.nhin.nn@-.6 | Có chị kia cao tới hai mét ba. Mà chị toàn làm việc tốt lúc *có người nhìn*.
+trung | N2.quy.ct@-.3*1.4 =Máy_ảnh@.5,.2*1.8 | Nhặt một cọng rác, chị chụp *bốn mươi tấm hình*.
 PC trung | HX.dung.gi@0 | Ông hàng xóm khó tính thì không tin. Ông nói: Tốt gì mà tốt, *tốn vải*!
 SN trung | ME.dung.nt@-.4 BO.dung.th@.45^to1.2 | Bố rửa bát được một hôm, cao thêm một phân. Bố *gọi điện khoe* cả họ.
 can | ME.dung.nt | Mẹ rửa bát mười hai năm. Mẹ hỏi: *Thế em đâu rồi?*
 can | BO.dung.ng@0^nho.9 | Bố cười trừ, rồi... *lại thấp xuống*.
 # bi
 SN can | BI.dung.ng@0 =Thước_đo_chiều_cao@.7,-.2 | Còn Bi thì đứng một chỗ, *mãi không cao*.
-trung | BI.day.ct@-.3 N8.dung.gi@.5 =Xe_máy@0,-.4 | Không phải Bi không giúp. Mà Bi giúp thì... Bi dắt xe giùm, xe *đổ*.
+trung | BI.dung.ng@-.55 N8.dung.gi@.6 =Xe_máy@0,.25^nghieng70 | Không phải Bi không giúp. Mà Bi giúp thì... Bi dắt xe giùm, xe *đổ*.
 trung | BI.cam.ct@-.3^cam=Xô_nước %Cá@.5,.2*1.5 | Bi thay nước bể cá giùm, Bi thay bằng *nước canh*.
 trung | BI.treo.ng@0 =Dây_phơi@.6,-.3 | Bi phơi đồ giùm bà bán rau, phơi nhầm lên *cây nhà người khác*.
 trung | BR.noi.xiu@-.45 BI.dung.ng@.45 | Người ta năn nỉ: Bi ơi, cháu tốt lắm, cháu *đứng yên* giùm cô!
 trung | BI.dung.buon@0 =Thước_đo_chiều_cao@.5,-.2 | Bi đo: Năm nay cao thêm được... *không phân*.
 can | BI.dung.buon | Bi thở dài: Làm người tốt, *khó thật*.
 # rac
-PC rong | BL.di.cm@0^cam=Túi_rau^di.4 | Cuối phố có một bà cụ, *lùn nhất phố*.
-trung | BL.di.cm@-.3 N9.dung.cg@.5*1.4 | Bà đứng chỉ tới thắt lưng người ta.
-trung | N9.noi.cg@-.4*1.3 N4.noi.cg@.45 | Người ta xì xào: Lùn thế kia, chắc cả đời *chẳng làm được việc gì tốt*.
+PC rong | BL.di.cm@0*.74^cam=Túi_rau^di.4 | Cuối phố có một bà cụ, *lùn nhất phố*.
+trung | BL.di.cm@-.3*.74 N2.dung.cg@.5*1.4 | Bà đứng chỉ tới thắt lưng người ta.
+trung | N2.noi.cg@-.4*1.3 N4.noi.cg@.45 | Người ta xì xào: Lùn thế kia, chắc cả đời *chẳng làm được việc gì tốt*.
 trung | N6.noi.nt@0 | Chắc là keo lắm. Chắc là *xấu tính* lắm.
-trung | BL.dung.cm@0 | Bà nghe thấy hết. Bà chỉ cười, rồi đi tiếp.
+trung | BL.dung.cm@0*.74 | Bà nghe thấy hết. Bà chỉ cười, rồi đi tiếp.
 LH trung | TN.noi.ct@0 | Rồi thầy Nghiêm ra bài tập: Viết về *người tốt nhất phố*.
 trung | TEH.viet.th@-.45 H1.viet.ct@.45 | Cả lớp chạy đi tìm người *cao nhất*. Dễ mà.
 trung | BIH.dung.nt@0 | Còn Bi chậm chân, tới nơi, ai cao cũng có người phỏng vấn rồi.
-trung | BIH.viet.nt@-.3 BL.dung.cm@.5 | Chỉ còn mỗi bà cụ. Bi thở dài: Thôi... *viết đại* vậy.
+trung | BIH.viet.nt@-.3 BL.dung.cm@.5*.74 | Chỉ còn mỗi bà cụ. Bi thở dài: Thôi... *viết đại* vậy.
 # khung
-PC~sang rong | BIH.nhin.nt@-.7 BL.di.cm@.5^cam=Túi_rau^di.4 | Thế là Bi lén đi theo bà.
-trung | BL.quy.cm@-.3 %Mèo_đen@.4*1.2 | Sáng sớm, bà ra ngõ, cho *con mèo hoang* ăn.
-trung | BL.dung.cm@-.3 =Hòm_thư@.4,-.1 | Bà bỏ một túi rau vào cửa nhà chú thợ xây, *gõ cửa, rồi trốn*.
+PC~sang rong | BIH.nhin.nt@-.7 BL.di.cm@.5*.74^cam=Túi_rau^di.4 | Thế là Bi lén đi theo bà.
+trung | BL.quy.cm@-.3*.74 %Mèo_đen@.4*1.2 | Sáng sớm, bà ra ngõ, cho *con mèo hoang* ăn.
+trung | BL.dung.cm@-.3*.74 =Hòm_thư@.4,-.1 | Bà bỏ một túi rau vào cửa nhà chú thợ xây, *gõ cửa, rồi trốn*.
 trung | N5.dung.nn@0^cam=Túi_rau | Chú thợ xây mở cửa ra: Ơ, *ai cho mình thế này*?
-trung | BL.quet.cm@-.3 =Bậc_thang_đá@.5,-.2 | Đường trơn, bà rải cát. Đêm khuya, bà nhặt đinh.
-trung | BL.cam.cm@-.3^cam=Chăn_bông^cocam.7 =Cửa_gỗ@.5,-.2 | Trời lạnh, bà treo cái chăn bông trước cửa nhà cô Lan.
+trung | BL.quet.cm@-.3*.74 =Bậc_thang_đá@.5,-.2 | Đường trơn, bà rải cát. Đêm khuya, bà nhặt đinh.
+trung | BL.cam.cm@-.3*.74^cam=Chăn_bông^cocam.7 =Cửa_gỗ@.5,-.2 | Trời lạnh, bà treo cái chăn bông trước cửa nhà cô Lan.
 can | BIH.dung.nn | Bi đếm. Một buổi sáng, *mười chín việc tốt*.
 trung | BIH.viet.nt@0 =Thước_đo_chiều_cao@.6,-.2 | Vậy thì bà phải *cao bằng cái cột điện* chứ?
-trung | BIH.dung.nt@-.45 BL.dung.cm@.45 | Bi chạy ra hỏi: Bà ơi, sao bà *không cao*?
-trung | BL.noi.cm@0 | Bà cười: À, tại bà *cho đi* rồi.
+trung | BIH.dung.nt@-.45 BL.dung.cm@.45*.74 | Bi chạy ra hỏi: Bà ơi, sao bà *không cao*?
+trung | BL.noi.cm@0*.74 | Bà cười: À, tại bà *cho đi* rồi.
 can | BIH.dung.nt | Cho... cho cái gì ạ?
-TX trung | BL.dung.cm@-.3 EB.dung.xiu@.45,0/.15 =Giường_bệnh@.45,-.1*.8 | Bà dẫn Bi tới trạm xá. Ở đó có mấy em bé, sinh ra *ốm yếu*, mãi không lớn.
-trung | BL.om.sm@-.3 EB.dung.ct@.4^to1.3 | Bà nắm tay em. Em bé *dài ra một chút*. Còn bà, *thấp xuống một chút*.
+TX trung | BL.dung.cm@-.3*.74 EB.dung.xiu@.45,0/.15 =Giường_bệnh@.45,-.1*.8 | Bà dẫn Bi tới trạm xá. Ở đó có mấy em bé, sinh ra *ốm yếu*, mãi không lớn.
+trung | BL.om.sm@-.3*.74 EB.dung.ct@.4^to1.3 | Bà nắm tay em. Em bé *dài ra một chút*. Còn bà, *thấp xuống một chút*.
 # lang
 can | BIH.dung.kh | Bi đứng im. Cây bút rơi xuống đất.
-trung | BIH.dung.buon@0 | Người lùn nhất phố... là người *cao nhất phố*.
+trung | BIH.dung.buon@-.4 BL.dung.cm@.45*.74 | Người lùn nhất phố... là người *cao nhất phố*.
 # nghi
 LH can | BIH.dung.tinh^than | Khoan. Chuyện này, *cả phố phải biết*!
 # giai
-QT rong | BIH.noi.so@0/.35^cam=Bài_kiểm_tra =Bục_phát_biểu@0,.35 N9.dung.cg@-1.1,.2*1.2 N4.dung.nt@1.1,.2 | Hôm đọc bài, Bi run lập cập, bước lên bục.
-trung | TEH.omb.ct@-.45 N9.omb.ct@.45*1.2 | Bi nói: Em viết về bà cụ. Có người *phì cười*.
+QT rong | BIH.noi.so@0/.35^cam=Bài_kiểm_tra =Bục_phát_biểu@0,.35 N2.dung.cg@-1.1,.2*1.2 N4.dung.nt@1.1,.2 | Hôm đọc bài, Bi run lập cập, bước lên bục.
+trung | TEH.omb.ct@-.45 N2.omb.ct@.45*1.2 | Bi nói: Em viết về bà cụ. Có người *phì cười*.
 trung | BIH.noi.cm@0/.35 =Bục_phát_biểu@0,.35 | Bi đọc: Sáng thứ hai, *mười chín việc*. Sáng thứ ba, hai mươi ba việc.
 trung | N5.dung.nn@0 | Túi rau trước cửa nhà chú thợ xây, *là của bà*.
 trung | N8.dung.nn@0 | Cái chăn bông nhà cô Lan, *là của bà*.
 can | BIH.noi.kh | Bà không lùn. Bà cho các em bé *mượn chiều cao* của bà.
-rong | N9.dung.ng@-.9*1.3 N4.dung.kh@0 N6.dung.kh@.9 | Cả quảng trường im phăng phắc.
-trung | N9.quy.kh@-.3*1.2 BL.dung.nn@.5 | Người đầu tiên bước ra, là chị cao hai mét ba. Chị *quỳ xuống*, cho bằng bà.
-trung | N9.noi.kh@0*1.2 | Chị nói: Cháu xin lỗi bà. Cho cháu *góp một ít* nhé.
-trung! *lapl | N9.dung.ct@-.4*1.2^nho.8 EB.nhay.ct@.45^to1.4^nhay | Bụp! Chị thấp xuống. Ở trạm xá, một em bé *đứng dậy đi được*! !!ĐI ĐƯỢC RỒI!
+rong | N2.dung.ng@-.9*1.3 N4.dung.kh@0 N6.dung.kh@.9 | Cả quảng trường im phăng phắc.
+trung | N2.quy.kh@-.3*1.2 BL.dung.nn@.5*.74 | Người đầu tiên bước ra, là chị cao hai mét ba. Chị *quỳ xuống*, cho bằng bà.
+trung | N2.noi.kh@0*1.2 | Chị nói: Cháu xin lỗi bà. Cho cháu *góp một ít* nhé.
+trung! *lapl | N2.dung.ct@-.4*1.2^nho.8 EB.nhay.ct@.45^to1.4^nhay | Bụp! Chị thấp xuống. Ở trạm xá, một em bé *đứng dậy đi được*! !!ĐI ĐƯỢC RỒI!
 rong *lapl | N1.dung.ct@-.9^nho.85 N6.dung.ct@0^nho.85 N3.dung.ct@.9^nho.85 | Rồi người thứ hai, thứ ba. Cả phố, ai cũng cho đi *một chút*.
 trung | HX.dung.ng@0^nho.85 | Ông hàng xóm hừ một tiếng: Lấy *hai phân* đi. Đỡ tốn vải.
-trung | BL.om.kh@-.25 BIH.om.kh@.3 | Bà ôm Bi: Bài này, bà cho *mười điểm*.
+trung | BL.om.kh@-.25*.74 BIH.om.kh@.3 | Bà ôm Bi: Bài này, bà cho *mười điểm*.
 # ket
-PC rong | N1.dung.ct@-.9 N4.dung.ct@-.3 N6.dung.ct@.3 N9.dung.ct@.9 | Từ đó, người phố Bi cao *gần bằng nhau*.
+PC rong | N1.dung.ct@-.9 N4.dung.ct@-.3 N6.dung.ct@.3 N2.dung.ct@.9 | Từ đó, người phố Bi cao *gần bằng nhau*.
 trung | N4.cam.cg@-.3^cam=Túi_rau =Cửa_gỗ@.5,-.2 | Và sáng nào mở cửa, cũng có quà, mà không biết *của ai*.
 trung | SH.dung.xiu@0^cam=Hộp_quà | Anh giao hàng hoang mang lắm: Phố này không ai chịu nhận là *người gửi*.
 BE trung | ME.dung.nn@-.35 =Chồng_bát@.45,0*1.5^sang | Một tối, mẹ vào bếp, thấy chồng bát *rửa sạch bong*.
 trung | ME.noi.nt@-.4 BO.dung.cg@.45 | Mẹ hỏi: Anh rửa hả? Bố nói: Không, *anh không biết gì hết*.
-trung | BI.dung.cg@0 | Bi cũng lắc đầu. Mít cũng lắc đầu.
+trung | BI.dung.cg@-.4 MI.dung.cg@.45 | Bi cũng lắc đầu. Mít cũng lắc đầu.
 can | %Tương,_chó_của_Bi@0*2 | Con Tương... cũng *lắc đầu*.
 trung! | %Tương,_chó_của_Bi@0*1.2^to1.7 | Rồi nó *cao thêm một phân*. !!GÂU! +.5s
