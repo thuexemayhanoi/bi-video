@@ -34,7 +34,8 @@ import {doVat} from './kho/kho.js';                    // doVat('Đèn pin')
 import {VAI} from './kho/dan-vai.js';                  // VAI['Bi']() -> {g, J}
 import {DONGTAC, vaiDien} from './kho/nhan-vat.js';    // 40 động tác, ghép nhân vật mới
 import {canhQuay, MAY, CHU} from './kho/canh-quay.js'; // canhQuay('Phòng khách nhà Bi'), 12 kiểu máy, 4 mẫu chữ
-import {HU} from './kho/hieu-ung.js';                  // HU['Mưa'].ve(u, scene), u từ 0 đến 1
+import {HU} from './kho/hieu-ung.js';                  // HU['Mưa'].ve(u, S), u từ 0 đến 1
+const S = {g: new THREE.Group(), p: null}; scene.add(S.g);  // hiệu ứng vẽ vào S.g; làm S mới cho mỗi khung
 ```
 
 Tên truyền vào là tên trong danh mục. Nhân vật cao khoảng 1,6 đơn vị, mặt nhìn về +z.
