@@ -61,10 +61,10 @@ def doc_cau(may, giong, mau, asr, lex, chu):
         vuot = [lech / CH['lech_f0_toi_da_nua_cung'], sai / CH['sai_loi_toi_da'], CH['giong_mau_toi_thieu'] / max(giong_mau, .01)]
         diem = sum(max(0, v - 1) for v in vuot)
         if tot is None or diem < tot[0]:
-            tot = (diem, x, dict(seed=seed, f0=round(f0), giong_mau=round(giong_mau, 2), sai_loi=round(sai, 2), dat=diem == 0))
+            tot = (diem, x, dict(seed=seed, f0=round(f0), giong_mau=round(giong_mau, 2), sai_loi=round(sai, 2), dat=bool(diem == 0)))
         if diem == 0: break
     x = rut_nghi(tot[1]); so = tp.count_syllables(chuan_hoa)
-    x = aq.stretch(x, SR, float(np.clip(CH['chu_moi_giay'] * len(x) / SR / so, .95, 1.08)))   # lệch nhịp tối đa 8%
+    x = aq.stretch(x, SR, float(np.clip(CH['chu_moi_giay'] * len(x) / SR / so, 1.0, 1.13)))   # nhanh hơn giọng gốc trung bình 5%
     return np.asarray(x, np.float32), tot[2]
 
 
