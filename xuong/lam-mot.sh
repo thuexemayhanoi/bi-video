@@ -1,0 +1,15 @@
+#!/bin/bash
+# Làm trọn một tập từ kịch bản: xuong/lam-mot.sh <số tập 3 chữ số> <thư mục tạm> <thư mục ra>
+# Cần: Node + Playwright (PLAYWRIGHT, CHROME), FFmpeg, Python có opencv/numpy/soundfile, bộ đọc cong-cu/vieneu đã cài.
+set -euo pipefail; i=$1; cd "$(dirname "$0")/.."; T=$(realpath -m "$2"); R=$(realpath -m "$3"); mkdir -p "$T/khung" "$R"; P=phim/tap-$i; moc() { echo "[$(date +%H:%M:%S)] $*"; }
+export VIENEU_DIR=$PWD/cong-cu/vieneu/scripts
+moc dịch kịch bản; python3 xuong/dich.py "$P" "$T"
+moc đọc giọng; "${VIENEU_TTS_HOME:-$HOME/.vieneu-tts}/venv/bin/python" xuong/doc.py "$T"
+moc canh cảnh theo giọng; python3 xuong/dich.py "$P" "$T"
+moc quay; node xuong/quay.mjs "$T/phim.json" "$T/khung" --luong "${LUONG:-2}"
+moc âm thanh; python3 xuong/am.py "$T"
+moc chữ và bìa; node xuong/chu.mjs "$T" "$P/thumbnail.jpg"
+ten=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['ten'])" "$T/phim.json"); f="$R/Tập $i - $ten.mp4"
+moc ghép; python3 xuong/ghep.py "$T" "$f" 22
+moc kiểm; bash xuong/kiem.sh "$i" "$f" "$R/kiem.jpg" | tee "$R/kiem.txt"
+cp "$P/phu-de.srt" "$P/seo.json" "$P/thumbnail.jpg" "$T/giong.json" "$R/"; moc xong

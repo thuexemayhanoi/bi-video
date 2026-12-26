@@ -86,3 +86,7 @@ Luật lạ → vài ví dụ buồn cười → chỗ dở của Bi → rắc r
 ### Hiệu ứng cả cảnh (ghi sau cỡ cảnh)
 
 `*ngap` nước ngập sàn, `*vuc` vực sâu, `*khuya` tối, `*tat` tắt đèn, `*bung` tối rồi bừng sáng, `*chop` đèn chớp, `*hetbong` cất quả bóng trên sân, `*rap` biển rạp chiếu phim (hội trường), `*nuoc` dời sân khấu ra mặt nước (bến sông, bãi biển, ao). `NX:hoa~dem` có trời đêm ngoài vườn.
+
+### Quay bằng máy GitHub
+
+Ghi số tập vào `xuong/hang-doi.txt` rồi đẩy lên nhánh `lo-1`: mỗi tập một máy, tối đa 20 máy cùng lúc (`.github/workflows/quay-phim.yml`). Mỗi máy chạy `xuong/lam-mot.sh`: đọc giọng, quay, ghép, kiểm. Phim, phụ đề, ảnh bìa và bảng kiểm nằm trong Artifacts của lượt chạy, giữ 7 ngày. Máy chỉ đọc repo.

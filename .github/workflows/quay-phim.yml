@@ -1,0 +1,73 @@
+# Quay các tập ghi trong xuong/hang-doi.txt. Chỉ chạy khi file đó đổi trên nhánh lo-1.
+# Chỉ đọc repo, không ghi gì vào repo; phim nằm trong mục Artifacts của lượt chạy, giữ 7 ngày.
+name: Quay phim Bi Đến Rồi
+on:
+  push:
+    branches: [lo-1]
+    paths: [xuong/hang-doi.txt]
+permissions:
+  contents: read
+concurrency:
+  group: quay-phim
+  cancel-in-progress: false
+jobs:
+  hang-doi:
+    runs-on: ubuntu-24.04
+    outputs:
+      tap: ${{ steps.doc.outputs.tap }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          sparse-checkout: xuong
+      - id: doc
+        run: |
+          L=$(grep -v '^#' xuong/hang-doi.txt | grep -oE '\b[0-9]{3}\b' | jq -Rnc '[inputs]')
+          echo "tap=$L" | tee -a "$GITHUB_OUTPUT"
+  quay:
+    needs: hang-doi
+    if: needs.hang-doi.outputs.tap != '[]'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        tap: ${{ fromJSON(needs.hang-doi.outputs.tap) }}
+    env:
+      TAP: ${{ matrix.tap }}
+      CHROME: /usr/bin/google-chrome
+      LUONG: '4'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+          package-manager-cache: false
+      - name: Cài FFmpeg, thư viện hình và trình duyệt
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install -q --break-system-packages numpy==2.5.3 scipy==1.18.1 soundfile==0.14.0 pillow==13.0.0.post1 opencv-python-headless==5.0.0.93
+          (cd tai-san/kho && npm install --no-save --no-package-lock --no-audit --no-fund three@0.187.0 @fontsource/baloo-2@6.0.0 @fontsource/be-vietnam-pro@6.0.0)
+          mkdir -p "$RUNNER_TEMP/pw" && cd "$RUNNER_TEMP/pw" && npm init -y >/dev/null && PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm install --no-audit --no-fund playwright@1.63.0
+          echo "PLAYWRIGHT=$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" >> "$GITHUB_ENV"
+          google-chrome --version; nproc; free -g | sed -n 2p
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        id: giong
+        with:
+          path: ~/.vieneu-tts
+          key: vieneu-${{ hashFiles('cong-cu/vieneu/scripts/requirements.lock', 'cong-cu/vieneu/scripts/fetch_models.py') }}
+      - name: Cài bộ đọc giọng
+        if: steps.giong.outputs.cache-hit != 'true'
+        run: sh cong-cu/vieneu/scripts/install.sh --with-asr --asr-model small
+      - name: Làm phim
+        run: bash xuong/lam-mot.sh "$TAP" "$RUNNER_TEMP/tam" "$RUNNER_TEMP/ra"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: tap-${{ matrix.tap }}
+          path: ${{ runner.temp }}/ra
+          retention-days: 7
+          compression-level: 0
+          if-no-files-found: error
