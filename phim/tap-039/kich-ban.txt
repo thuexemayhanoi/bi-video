@@ -6,28 +6,28 @@ tukhoa: lông mày báo mưa, bi đến rồi, phim hoạt hình 3d, truyện gi
 hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #BaoLon #Shorts
 ghim: Nhà bạn ai báo mưa chuẩn hơn tivi? Đầu gối của bà hay cái lưng của bố? 🌧️
 bia: LÔNG MÀY/BÁO MƯA
-bia_canh: 3
+bia_canh: 30
 # mo
 PC rong+ | N4.nhin.nt@-.5 N6.nhin.nt@.5 | Hôm nay có mưa không nhỉ? Để tôi mở điện thoại xem.
 trung | BI.noi.cg@0 | Ở phố của Bi, khỏi cần. Bạn chỉ cần nhìn... *lông mày* của nhau!
-can! | N6.dung.nn@0 | Vì trước khi trời mưa, *lông mày sẽ dựng đứng lên*! !!TƯNG!
+trung! | N6.dung.nn@0^may1.3 | Vì trước khi trời mưa, *lông mày sẽ dựng đứng lên*! !!TƯNG!
 # vd
-SN trung | ME.nhin.nt@-.45 BO.dung.nn@.45 | Sáng ra, mẹ nhìn bố. Lông mày bố nhúc nhích. Mẹ *rút đồ vào*.
-PC trung | N8.dung.nt@-.45 N7.dung.ng@.45 | Có cô kẻ lông mày cong vút, đi tới đâu, người ta *mặc áo mưa* tới đó.
-trung | N3.quy.sm@-.4^tim N4.dung.nn@.45 | Anh kia đang tỏ tình, lông mày cô kia dựng lên.
+SN trung | ME.nhin.nt@-.45 BO.dung.nn@.45^may.8 | Sáng ra, mẹ nhìn bố. Lông mày bố nhúc nhích. Mẹ *rút đồ vào*.
+PC trung | N8.dung.nt@-.45^may.9 N7.dung.ng@.45 | Có cô kẻ lông mày cong vút, đi tới đâu, người ta *mặc áo mưa* tới đó.
+trung | N3.quy.sm@-.4^tim N4.dung.nn@.45^may | Anh kia đang tỏ tình, lông mày cô kia dựng lên.
 trung | N3.dung.kh@0^cam=Ô_che_mưa | Anh tưởng cô *cảm động*. Hóa ra, sắp mưa.
-LH trung | TN.dung.gi@0 | Thầy Nghiêm giận, lông mày cũng dựng. Cả lớp chia hai phe: phe *lấy vở*, phe lấy ô.
-PC trung | HX.dung.gi@0 | Ông hàng xóm khó tính thì lông mày lúc nào cũng dựng.
-rong | HX.dung.gi@0^doi=Ô_che_mưa^codoi2 N1.dung.nt@.9 | Nên quanh năm, ông *mặc áo mưa*. Cho chắc.
-QT rong | TR.dung.th@0/.35 =Bục_phát_biểu@0,.35 N1.nhin.nt@-1,.2 N8.nhin.nt@1,.2 | Chuẩn nhất phố, là lông mày của *bác trưởng thôn*.
-trung | TR.dung.th@0 =Trạm_khí_tượng@.6,-.3 | Rậm như hai cái chổi. Dựng bên trái là mưa nhỏ. Dựng cả hai, là *mưa to*.
-can | TR.noi.th | Bác bảo: Cả trạm khí tượng, *nằm trên mặt tôi* đây!
+LH trung | TN.dung.gi@0^may.9 | Thầy Nghiêm giận, lông mày cũng dựng. Cả lớp chia hai phe: phe *lấy vở*, phe lấy ô.
+PC trung | HX.dung.gi@0^may.9 | Ông hàng xóm khó tính thì lông mày lúc nào cũng dựng.
+rong | HX.dung.gi@-.2^cam=Ô_che_mưa^cocam1.7^may.9 N1.dung.nt@.9 | Nên quanh năm, ông *mặc áo mưa*. Cho chắc.
+QT rong | TR.dung.th@0/.35^may.8 =Bục_phát_biểu@0,.35 N1.nhin.nt@-1,.2 N8.nhin.nt@1,.2 | Chuẩn nhất phố, là lông mày của *bác trưởng thôn*.
+trung | TR.dung.th@0^may1 =Trạm_khí_tượng@.6,-.3 | Rậm như hai cái chổi. Dựng bên trái là mưa nhỏ. Dựng cả hai, là *mưa to*.
+can | TR.noi.th^may1 | Bác bảo: Cả trạm khí tượng, *nằm trên mặt tôi* đây!
 # bi
 SN can | BI.dung.ng | Còn Bi, lông mày của Bi thì... *bị hỏng*.
-trung | BI.dung.nn@-.35 ME.dung.nt@.45 | Trời nắng chang chang, nó dựng ngược. Trời mưa như trút, nó *nằm im*.
-trung | TIH.noi.gi@-.45 BI.dung.ng@.45^doi=Áo_mưa | Có lần cả lớp tin Bi, mặc áo mưa đi biển. *Nắng ba mươi chín độ*.
+trung | BI.dung.nn@-.35^may ME.dung.nt@.45 | Trời nắng chang chang, nó dựng ngược. Trời mưa như trút, nó *nằm im*.
+BI trung | TIH.noi.gi@-.45 BIM.dung.ng@.45^may | Có lần cả lớp tin Bi, mặc áo mưa đi biển. *Nắng ba mươi chín độ*.
 rong | H1.dung.xiu@-.8 H3.dung.xiu@0 H5.dung.xiu@.8 | Cả lớp chín như *ba mươi lăm cái bánh bao*.
-trung | TEH.omb.ct@-.45 BI.dung.buon@.45 | Từ đó, bọn nó gọi Bi là *đài hỏng*.
+SN trung | TEH.omb.ct@-.45 BI.dung.buon@.45 | Từ đó, bọn nó gọi Bi là *đài hỏng*.
 can | BI.dung.buon | Mà lạ nhé. Hôm đó nắng, nhưng ba ngày sau, có *bão*.
 trung | BI.dung.nt@0 | Chẳng ai để ý. Chỉ có Bi, ghi vào *quyển vở nhỏ*.
 # rac
@@ -36,45 +36,45 @@ trung | TEH.ron.cg@-.4 TR.ngu.nguu@.4^zz | Thằng Tèo đi ngang. Trong túi n�
 can | TEH.dung.cg^than | Nó nghĩ: Để mình *tẩy bớt* một chút, cho bác đẹp trai.
 trung | TEH.noi.cg@-.3 TR.ngu.nguu@.9^zz | Bên trái hơi lệch. Tẩy bên phải. Bên phải hơi lệch. *Tẩy bên trái*.
 can | TEH.dung.so | Tẩy qua tẩy lại... *hết sạch*. !!HẾT RỒI!
-trung | TR.dung.nn@-.3 =Gương@.45,-.1 | Bác tỉnh dậy, soi gương. Cả quảng trường nghe tiếng hét.
+trung | TR.dung.nn@-.3^khongmay =Gương@.45,-.1 | Bác tỉnh dậy, soi gương. Cả quảng trường nghe tiếng hét.
 rong | N1.dung.so@-.9 N8.dung.so@0 N6.dung.so@.9 | Phố Bi... *mất trạm khí tượng* rồi!
-trung | TEH.dung.kh@-.45 TR.dung.gi@.45 | Tèo cúi gằm: Cháu xin lỗi bác. Bác thở dài: Thôi, *ba tháng nữa nó mọc*.
+trung | TEH.dung.kh@-.45 TR.dung.gi@.45^khongmay | Tèo cúi gằm: Cháu xin lỗi bác. Bác thở dài: Thôi, *ba tháng nữa nó mọc*.
 # khung
-PC~trua trung | BI.dung.nn@0 | Đúng chiều hôm đó, lông mày của Bi *dựng ngược lên*.
-can | BI.dung.so | Không phải dựng bình thường. Nó dựng cao tới mức, *chạm vào tóc*.
-trung | BI.noi.gao@-.45^song N4.dung.nt@.45 | Bi chạy đi báo: Sắp có chuyện lớn đấy! *Lông mày cháu dựng này!*
+PC~trua trung | BI.dung.nn@0^may1.2 | Đúng chiều hôm đó, lông mày của Bi *dựng ngược lên*.
+rong | BI.dung.so@0^may2 | Không phải dựng bình thường. Nó dựng cao tới mức, *chạm vào tóc*.
+trung | BI.noi.gao@-.45^song^may1.6 N4.dung.nt@.45 | Bi chạy đi báo: Sắp có chuyện lớn đấy! *Lông mày cháu dựng này!*
 rong | N4.omb.ct@-.8 N6.omb.ct@0 N8.omb.ct@.8 | Người ta ngước lên. Trời xanh ngắt. Người ta *cười*.
 trung | N6.noi.ct@0 | Đài hỏng lại phát sóng rồi bà con ơi!
 SB~chieu rong | ND.vay.ct@.1,0/.45 =Thuyền_gỗ@0,-.2 | Mấy bác ngư dân vẫn *giong thuyền ra khơi*.
 CV rong | CG.dung.ct@0 H1.nhay.ct@-.9^nhay H5.nhay.ct@.9^nhay =Lều_canh@.4,-.9 | Trường học thì đang dựng lều, chuẩn bị *cắm trại* bờ sông.
-PN~dem trung | BIN.dung.so@0 | Ngày thứ nhất. Lông mày Bi vẫn dựng. Bi không ngủ được.
-trung | BI.noi.kh@-.45 TR.dung.buon@.45 | Ngày thứ hai, Bi xin bác trưởng thôn bắc loa. Bác nói: *Bác không còn gì để đối chiếu* cháu ạ.
-can | BI.dung.xiu | Ngày thứ ba, lông mày Bi... *run bần bật*.
+PN~dem trung | BIN.dung.so@0^may1.3 | Ngày thứ nhất. Lông mày Bi vẫn dựng. Bi không ngủ được.
+trung | BI.noi.kh@-.45^may1.4 TR.dung.buon@.45^khongmay | Ngày thứ hai, Bi xin bác trưởng thôn bắc loa. Bác nói: *Bác không còn gì để đối chiếu* cháu ạ.
+trung | BI.dung.xiu@0^may1.9^run | Ngày thứ ba, lông mày Bi... *run bần bật*.
 # lang
-trung | BI.ngoi.buon@0 | Bi ngồi trước hiên. Hay là mình hỏng thật?
-can | BI.dung.buon | Bi mở quyển vở nhỏ ra xem lại.
+trung | BI.ngoi.buon@0^may1.2 | Bi ngồi trước hiên. Hay là mình hỏng thật?
+can | BI.dung.buon^may1.2 | Bi mở quyển vở nhỏ ra xem lại.
 # nghi
-trung | BI.viet.nt@-.35 =Nhật_ký@.45,.2*2 | Mùng bốn dựng, mùng bảy bão. Mười hai dựng, *mười lăm bão*.
-can | BI.dung.nn | Hôm đi biển dựng... ba ngày sau, *cũng bão*!
-can | BI.dung.tinh^than | Khoan! Nó đâu có hỏng! Nó báo bão, *trước đúng ba ngày*!
-can | BI.dung.so | Mà hôm nay... *là ngày thứ ba*. !!HÔM NAY!
+trung | BI.viet.nt@-.35^may1.2 =Sách_ôn_thi@.45,.2*1.5^chu=SỔ~LÔNG_MÀY | Mùng bốn dựng, mùng bảy bão. Mười hai dựng, *mười lăm bão*.
+can | BI.dung.nn^may1.2 | Hôm đi biển dựng... ba ngày sau, *cũng bão*!
+can | BI.dung.tinh^than^may1.4 | Khoan! Nó đâu có hỏng! Nó báo bão, *trước đúng ba ngày*!
+can | BI.dung.so^may1.6 | Mà hôm nay... *là ngày thứ ba*. !!HÔM NAY!
 # giai
-QT rong | BI.noi.gao@-.4^song^cam=Nhật_ký TR.dung.nn@.5 | Bi chạy như bay tới quảng trường, giơ quyển vở lên.
-trung | TR.dung.nn@0 | Bác trưởng thôn đọc. Đọc một lần. *Đọc hai lần*.
-trung! | TR.noi.gao@0^song^cam=Loa_cầm_tay^cocam.62 | Rồi bác chộp lấy cái loa: *Toàn phố nghe đây! Bão! Bão lớn!* !!BÃO LỚN!
+QT rong | BI.noi.gao@-.4^song^may1.7 TR.dung.nn@.5^khongmay | Bi chạy như bay tới quảng trường, giơ quyển vở lên.
+trung | TR.dung.nn@0^khongmay | Bác trưởng thôn đọc. Đọc một lần. *Đọc hai lần*.
+trung! | TR.noi.gao@0^song^khongmay^cam=Loa_cầm_tay^cocam.62 | Rồi bác chộp lấy cái loa: *Toàn phố nghe đây! Bão! Bão lớn!* !!BÃO LỚN!
 rong | HX.chay.gi@-.8^doi=Ô_che_mưa^di.6 N6.dung.nt@.4 N8.dung.nt@1 | Người ta còn ngần ngừ. Ông hàng xóm hét: *Tôi mặc áo mưa mười năm nay, tôi tin nó!*
 SB rong | ND.vay.so@.1,0/.45 =Thuyền_gỗ@0,-.2^lac TEH.trong.gao@-.9,.3 | Tèo chạy ra bến, đánh trống liên hồi, *gọi thuyền quay về*.
 CV rong | CG.chay.so@-.5^di.7 H1.chay.so@.1^di.7 H5.chay.so@.7^di.7 | Cô giáo dỡ lều, dắt bọn trẻ lên đồi.
-PC~u rong *gio | BO.day.da@-.6 =Bao_muối@.1,.1*1.5 =Bao_muối@.5,.1*1.5 N5.day.da@1 | Nhà nhà chằng mái, chèn cửa.
-xa *gio *mua *set | =Đèn_đường@-.7,-.3^lac =Cây_cổ_thụ@.7,-.8^lac | Chiếc thuyền cuối cùng vừa cập bến, thì trời... *đen kịt lại*. !!ẦM!
+PC~u rong *gio | BO.day.da@-.6 =Bao_muối@.2,.2*1.5 N5.day.da@1 | Nhà nhà chằng mái, chèn cửa.
+PC~bao xa *gio *mua *set | =Đèn_đường@-.7,-.3^lac =Cây_cổ_thụ@.7,-.8^lac | Chiếc thuyền cuối cùng vừa cập bến, thì trời... *đen kịt lại*. !!ẦM!
 PK~bao trung | MI.om.so@-.35 ME.om.cm@.3 | Bão gầm suốt một đêm. Cây đổ, mái bay.
 PC~sang rong | N1.om.kh@-.8 N8.om.kh@0 ND.om.ct@.8 | Mà sáng ra đếm lại, cả phố, *không thiếu một ai*.
 trung | N6.cui.ng@-.45 BI.dung.ng@.45 | Người hôm nọ cười to nhất, cúi đầu: Cảm ơn cháu, *cái đài xịn nhất phố*.
 # ket
-QT rong | BI.dung.th@0/.35 =Bục_phát_biểu@0,.35 TR.votay.ct@-1,.2 TEH.votay.ct@1,.2 | Bi được phong làm *trạm khí tượng quốc gia*.
-trung | TR.dung.nt@-.4 BI.dung.ct@.45 | Bác trưởng thôn hơi buồn, lông mày bác mới mọc được *hai sợi*.
+QT rong | BI.dung.th@0/.35 =Bục_phát_biểu@0,.35 TR.votay.ct@-1,.2^khongmay TEH.votay.ct@1,.2 | Bi được phong làm *trạm khí tượng quốc gia*.
+trung | TR.dung.nt@-.4^khongmay BI.dung.ct@.45 | Bác trưởng thôn hơi buồn, lông mày bác mới mọc được *hai sợi*.
 SN trung | ME.dung.cm@-.45 BI.dung.ng@.45 | Từ đó, sáng nào mẹ cũng ngắm lông mày Bi một lần.
 trung | MI.cam.cg@-.3 BI.ngu.nguu@.45^zz | Trưa hôm đó, Bi ngủ say. Mít cầm *cái bút lông* rón rén lại gần...
 PC rong! | N4.chay.gao@-.9^di1 N6.chay.gao@-.1^di1 N8.chay.gao@.7^di.8 | Chiều, cả phố hoảng loạn: *Trời ơi! Bão gì mà dựng tới tận trán!* !!CHẠY!
-trung | BI.dung.nt@0 | Bi ngơ ngác: Ủa, *có gì đâu*?
+trung | BI.dung.nt@0^may2 | Bi ngơ ngác: Ủa, *có gì đâu*?
 can! | MI.dung.cg^cam=Bút_chì | Mít giấu cây bút sau lưng: Em chỉ... *kẻ cho anh đẹp hơn* thôi mà! +.5s
