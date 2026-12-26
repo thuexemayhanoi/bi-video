@@ -1,2 +1,1 @@
-# Các tập cần máy GitHub quay, mỗi tập 3 chữ số. Sửa file này trên nhánh lo-1 là chạy. 000 = đo tốc độ máy.
-000
+# Các tập cần máy GitHub quay, mỗi tập 3 chữ số, ví dụ: 051 052 053. Sửa file này trên nhánh lo-1 là chạy. 000 = đo tốc độ máy.

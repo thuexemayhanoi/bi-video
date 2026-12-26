@@ -90,3 +90,5 @@ Luật lạ → vài ví dụ buồn cười → chỗ dở của Bi → rắc r
 ### Quay bằng máy GitHub
 
 Ghi số tập vào `xuong/hang-doi.txt` rồi đẩy lên nhánh `lo-1`: mỗi tập một máy, tối đa 10 máy cùng lúc (`.github/workflows/quay-phim.yml`). Mỗi máy chạy `xuong/lam-mot.sh`: đọc giọng, quay, ghép, kiểm. Phim, phụ đề, ảnh bìa và bảng kiểm nằm trong Artifacts của lượt chạy, giữ 7 ngày. Máy chỉ đọc repo.
+
+Một tập mất 35–90 phút trên máy GitHub, còn máy 2 nhân Intel mất khoảng 17 phút. Đo ngày 27/12/2026 (`xuong/do-may.sh`, kết quả của lượt `000`): mọi khâu nhanh ngang nhau, chỉ hai lượt tô màu chậm hơn 2–11 lần. Hai lượt này đọc ảnh vân, bóng đổ và ánh sáng môi trường nhiều nhất, nên muốn nhanh hơn thì giảm số lần đọc ảnh ở đó. Phiên bản Chrome không ảnh hưởng.

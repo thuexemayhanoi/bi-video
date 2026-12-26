@@ -59,13 +59,13 @@ jobs:
         if: steps.giong.outputs.cache-hit != 'true'
         run: sh cong-cu/vieneu/scripts/install.sh --with-asr --asr-model small
       - name: Làm phim
-        # chia tạm 2, 3, 4 luồng theo số tập để đo xem máy GitHub quay nhanh nhất với mấy luồng; 000 là lượt đo tốc độ
+        # một luồng là nhanh nhất trên máy GitHub (đo ngày 27/12/2026: 145 giây, bốn luồng 165 giây); 000 là lượt đo tốc độ
         run: |
           if [ "$TAP" = 000 ]; then
             export PLAYWRIGHT_BROWSERS_PATH="$RUNNER_TEMP/trinh-duyet"; (cd "$RUNNER_TEMP/pw" && npx playwright install --no-shell chromium >/dev/null)
             export CHROME2=$(find "$PLAYWRIGHT_BROWSERS_PATH" -type f -name chrome | head -1); mkdir -p "$RUNNER_TEMP/ra"; bash xuong/do-may.sh "$RUNNER_TEMP/tam" "$RUNNER_TEMP/ra/do.txt"; cat "$RUNNER_TEMP/ra/do.txt"; exit
           fi
-          export LUONG=$((2 + 10#$TAP % 3)); echo "số luồng $LUONG"; bash xuong/lam-mot.sh "$TAP" "$RUNNER_TEMP/tam" "$RUNNER_TEMP/ra"
+          LUONG=1 bash xuong/lam-mot.sh "$TAP" "$RUNNER_TEMP/tam" "$RUNNER_TEMP/ra"
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: tap-${{ matrix.tap }}

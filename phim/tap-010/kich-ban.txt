@@ -87,4 +87,4 @@ trung | CG.di.cm@0 | Cô bước vào, cười rất hiền, thì thầm với t
 can | TIH.nhin.so | Cả lớp ngẩng lên đọc.
 rong! | CG.dung.cg "KIỂM_TRA_MỘT_TIẾT"@0,.1/2.1*.8 TN.dung.cg@.9,-.3 | *Kiểm tra một tiết. Ngay bây giờ.* !!KIỂM TRA!
 rong! | H1.nga.xiu TIH.nga.xiu BIH.nga.xiu H3.nga.xiu | Bịch, bịch, bịch! Ngất nguyên cả lớp.
-can! | BIH.noi.xiu "CÔ_ƠI_ĐỪNG_MÀ"@0,.1/1.95*.7 | Bi thì thầm lần cuối: *Cô ơi, đừng mà*... +.5s
+can! | BIH.noi.xiu "CÔ_ƠI_ĐỪNG_MÀ"@0,.1/1.95*.7 | Bi thì thầm lần cuối: *Cô ơi, đừng mà*... +1.7s
