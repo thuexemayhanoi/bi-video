@@ -78,6 +78,9 @@ Luật lạ → vài ví dụ buồn cười → chỗ dở của Bi → rắc r
 | `^gia`, `^tre`, `^tre.8` | hóa già (tóc bạc, kính, lưng còng), hóa em bé ngậm ti, hóa trẻ con cỡ .8 |
 | `^taydai=1.3~20` | cánh tay dài thêm 1.3, hướng 20 độ (0 phải, 90 lên, 180 trái); thêm `~1` vươn rồi rụt, `~2` với hụt, `~3` dài sẵn. Dài từ 3 trở lên thì khung hình không ôm theo |
 | `^cala`, `^chumbong`, `^chumbong1` | cầm chiếc lá, ngồi giỏ mây dưới chùm bóng bay, chỉ cầm chùm bóng |
+| `^mui=Ổ_bánh_mì`, `^mui=mam` | thơm mùi món đồ bất kỳ trong kho, bốc mùi mắm tôm |
+| `^re1`, `^re2`, `^re3` | chân mọc rễ, từ mức 2 trở lên có tán lá trên đầu; `^re=cachua`, `duahau`, `tochim`, `hoa` ra quả, có tổ chim, nở hoa |
+| `^kepmui` | kẹp cái kẹp phơi đồ lên mũi |
 | `^son#mã` | đổi hẳn màu; `^mau#mã` đổi màu dần |
 
 ### Hiệu ứng cả cảnh (ghi sau cỡ cảnh)

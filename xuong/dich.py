@@ -33,13 +33,18 @@ def mon(tk):
         elif k in ('mau', 'sang', 'khoi', 'son') and v.startswith('#'): pass
         elif k == 'taydai':
             if not re.fullmatch(r'[\d.]+(~-?\d+(~[123])?)?', v): raise Loi(f'tay dài lạ {v}')
+        elif k == 'mui':
+            v = v.replace('_', ' ')
+            if v != 'mam' and v not in DV: raise Loi(f'mùi lạ {v}')
+        elif k == 're' and v:
+            if v not in ('1', '2', '3', 'cachua', 'duahau', 'tochim', 'hoa'): raise Loi(f'rễ lạ {v}')
         elif k == 'cai':
             v = v or '0'
             if not re.fullmatch(r'khan|xoay(~-?\d+)?|-?\d+(~-?\d+)*', v): raise Loi(f'ngón cái lạ {v}')
         elif v: v = float(v)
         else: v = True
         if k == 'phu': o['phu'] = 1
-        elif k not in ('to', 'nho', 'no', 'bien', 'nang', 'roi', 'nhay', 'run', 'lac', 'xoay', 'quay', 'nghieng', 'lo', 'bay', 'nam', 'di', 'toi', 'sang', 'mau', 'song', 'not', 'tim', 'hoi', 'than', 'bong', 'zz', 'ngu', 'khoi', 'lua', 'dien', 'gio', 'cam', 'doi', 'cocam', 'codoi', 'd2', 'm2', 'chu', 'ghe', 'bet', 'toc', 'tocbay', 'moc', 'khet', 'bitmui', 'co', 'rang', 'son', 'am', 'lanh', 'hoabong', 'may', 'khongmay', 'ho', 'mon', 'banh', 'cai', 'kinh', 'cay', 'gia', 'tre', 'taydai', 'cala', 'chumbong'): raise Loi(f'thuộc tính lạ ^{k}')
+        elif k not in ('to', 'nho', 'no', 'bien', 'nang', 'roi', 'nhay', 'run', 'lac', 'xoay', 'quay', 'nghieng', 'lo', 'bay', 'nam', 'di', 'toi', 'sang', 'mau', 'song', 'not', 'tim', 'hoi', 'than', 'bong', 'zz', 'ngu', 'khoi', 'lua', 'dien', 'gio', 'cam', 'doi', 'cocam', 'codoi', 'd2', 'm2', 'chu', 'ghe', 'bet', 'toc', 'tocbay', 'moc', 'khet', 'bitmui', 'co', 'rang', 'son', 'am', 'lanh', 'hoabong', 'may', 'khongmay', 'ho', 'mon', 'banh', 'cai', 'kinh', 'cay', 'gia', 'tre', 'taydai', 'cala', 'chumbong', 'mui', 'kepmui', 're'): raise Loi(f'thuộc tính lạ ^{k}')
         else: f.append([k, v])
     dm = con.split('^')[0].split('.')[1:]
     if yy: o['y'] = float(yy[1])
