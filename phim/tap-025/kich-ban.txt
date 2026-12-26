@@ -6,7 +6,7 @@ tukhoa: chuông cửa đoán người, bi đến rồi, phim hoạt hình 3d, tr
 hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #AmAp #Shorts
 ghim: Bấm chuông nhà bạn bây giờ, nó sẽ kêu thế nào? Của tôi: Đói... đói... đói... 🔔
 bia: CHUÔNG CỬA/BIẾT KHÓC
-bia_canh: 4
+bia_canh: 18
 # mo
 PC rong+ | N4.gocua.ct@-.3 =Cửa_gỗ@.5,-.2 | Kính coong! Đoán xem ai đang đứng ngoài cửa?
 trung | =Chuông_cửa@0*2.4 | Ở nhà bạn thì phải ra mở mới biết.
@@ -36,8 +36,8 @@ trung | ME.noi.gi@-.45 BI.dung.ng@.45 | Mẹ mắng: Con đừng có đi làm ph
 can | BI.dung.buon | Bi buồn. Hay là mình *phiền* thật?
 # rac
 NX:hoa rong | BI.di.nt@-.6^di.6 =Cửa_gỗ@.7,-.4 | Cuối phố, có một căn nhà nhỏ, trồng đầy hoa giấy.
-trung | OC.ngoi.buon@0 | Trong nhà có ông cụ, *sống một mình*.
-trung | =Chuông_cửa@0*2.4^run | Lạ lắm nhé. Ngày nào, đúng sáu giờ chiều, chuông nhà ông cũng reo.
+NX trung | OC.ngoi.buon@0 | Trong nhà có ông cụ, *sống một mình*.
+NX:hoa trung | =Chuông_cửa@0*2.4^run | Lạ lắm nhé. Ngày nào, đúng sáu giờ chiều, chuông nhà ông cũng reo.
 can | =Chuông_cửa@0*2.4 | Mà nó reo như thế này: *Hu... hu... hu...*
 trung | N2.nhin.nt@-.4 =Cửa_gỗ@.5,-.2 | Hàng xóm chạy ra xem. Ngoài cửa, *không có ai hết*.
 trung | N2.noi.so@-.45 N6.dung.so@.45 | Người ta đồn: Nhà đó *có ma*! Thế là chẳng ai dám tới gần.
@@ -46,14 +46,14 @@ trung | BI.dung.nt@-.4 TI.dung.so@.45 | Tí run run: Hay thôi, mình *đổi đ
 can | BI.dung.nt | Bi nghĩ mãi: Ma gì mà... *khóc đúng giờ* thế?
 # khung
 PC:tet~dem rong *phao | N1.di.ct@-.9^cam=Cành_đào^di.6 N4.di.ct@.3^cam=Hộp_quà^di.5 | Rồi tới chiều ba mươi Tết.
-trung | =Chuông_cửa@0*2^lac^sang | Khắp phố, chuông reo ríu rít: *Con về rồi! Con về rồi!*
-trung | N8.om.kh@-.25 N5.om.kh@.3 | Người đi xa, bao nhiêu cũng về. Va li để *chật cả ngõ*.
-PK:tet rong | ME.dung.ct@-.9 BO.dung.ct@-.2,-.2 HA.dung.ct@.6 MI.nhay.ct@1.2^nhay | Nhà nào cũng đông đủ, cũng rộn ràng.
+trung *lapl | =Chuông_cửa@0*2^lac | Khắp phố, chuông reo ríu rít: *Con về rồi! Con về rồi!*
+trung | N8.om.kh@-.25 N3.om.kh@.3 | Người đi xa, bao nhiêu cũng về. Va li để *chật cả ngõ*.
+PK:tet rong | ME.dung.ct@-.9 BO.dung.ct@-.2,-.2 ON.dung.ct@.6 MI.nhay.ct@1.2^nhay | Nhà nào cũng đông đủ, cũng rộn ràng.
 NX~dem trung | OC.dung.sm@0 =Mâm_cỗ_Tết@.5,.2*1.2 | Ông cụ cũng dọn mâm. Ông dọn *bốn cái bát*.
 trung | OC.ngoi.cm@-.3 =Bát_đũa@.4,.3*1.8 | Ông ngồi nhìn ra cửa. Con cháu ông, đi làm xa, *ba năm* rồi chưa về.
 can | OC.ngoi.buon | Bảy giờ. Tám giờ. Canh nguội rồi.
 trung | =Điện_thoại_bàn@0*2 | Cái điện thoại bàn, ông lau sạch bóng. Nó cũng *im lìm*.
-NX~dem trung | OC.di.buon@-.5^di.7 =Cửa_gỗ@.7,-.3 | Rồi ông đứng lên, đi ra ngoài cửa. Ông giơ tay lên...
+NX:hoa~dem trung | OC.di.buon@-.5^di.7 =Cửa_gỗ@.7,-.3 | Rồi ông đứng lên, đi ra ngoài cửa. Ông giơ tay lên...
 can | =Chuông_cửa@0*2.4^run | *Hu... hu... hu...*
 trung | BI.dung.nn@0 | Bi đi ngang, đứng chết lặng.
 can | BI.dung.kh | Không có ma nào hết. Là ông... *tự bấm chuông nhà mình*.
@@ -69,19 +69,19 @@ PK:tet trung | BI.chay.gao@-.5^song ME.dung.nn@.4 BO.dung.nn@1,-.2 | Bi phóng v
 PC:tet~dem rong | BI.chay.ct@-1^di.8 ME.cam.ct@0^cam=Mâm_cỗ_Tết^di.7 BO.cam.ct@.8^cam=Nồi_bánh_chưng_khổng_lồ^cocam.7^di.6 | Rồi Bi đi gõ cửa từng nhà.
 trung | HX.dung.nt@-.4 BI.noi.ct@.45 | Tới cả ông hàng xóm khó tính cũng bị lôi đi. Ông hừ một tiếng, rồi xách theo *hũ dưa hành*.
 trung | TI.dung.so@-.45 BI.noi.ct@.45 | Tí thò đầu ra: Nhà có ma mà! Bi nói: Ma đó, *biết nấu canh*!
-NX~dem rong | BI.dung.ct@-.3 ME.dung.ct@-1,-.2 BO.dung.ct@.4,-.3 HX.dung.ng@1.1,-.1 | Mười mấy người, đứng trước cửa nhà ông cụ.
+NX:hoa~dem rong | BI.dung.ct@-.3 ME.dung.ct@-1,-.2 BO.dung.ct@.4,-.3 HX.dung.ng@1.1,-.1 | Mười mấy người, đứng trước cửa nhà ông cụ.
 trung | BI.gocua.ct@-.3 =Chuông_cửa@.5,.2*2.4 | Bi hít một hơi, bấm chuông.
-can! *lapl | =Chuông_cửa@0*2.4^lac^sang | *BI ĐẾN RỒI! BI ĐẾN RỒI!* !!BI ĐẾN RỒI!
+can! *lapl | =Chuông_cửa@0*2.4^lac | *BI ĐẾN RỒI! BI ĐẾN RỒI!* !!BI ĐẾN RỒI!
 trung | OC.dung.nn@.2 =Cửa_gỗ@-.5,-.3 | Ông cụ giật mình, mở cửa.
 trung | N2.gocua.ng@-.4 =Chuông_cửa@.4,.2*2 | Người thứ hai bấm: *Cháu xin lỗi ông.*
 trung | ME.gocua.sm@-.4^tim =Chuông_cửa@.4,.2*2^tim | Mẹ bấm: *Ăn cơm chưa bác?*
 trung | HX.gocua.ng@-.4 =Chuông_cửa@.4,.2*2 | Ông hàng xóm bấm. Chuông kêu: Hừ... *nhớ ông quá đi chứ*.
-can! *lapl | =Chuông_cửa@0*2.4^lac^sang | Cả phố thay nhau bấm. Cái chuông reo *không kịp thở*.
+can! *lapl | =Chuông_cửa@0*2.4^lac | Cả phố thay nhau bấm. Cái chuông reo *không kịp thở*.
 can | OC.dung.kh | Ông đứng giữa cửa, cười mà nước mắt rơi lã chã.
 NX~dem rong *phao | OC.ngoi.sm@0 BI.ngoi.ct@-.6,.2 MI.ngoi.ct@.6,.2 ME.ngoi.ct@-1.2,-.2 HX.ngoi.ct@1.2,-.2 =Mâm_cỗ_Tết@0,.5 | Bốn cái bát, đêm đó phải mượn thêm *hai mươi sáu cái nữa*.
 # ket
 PC~sang trung | HA.gocua.kh@-.3^cam=Vali =Chuông_cửa@.5,.2*2 | Sáng mùng một, chuông lại reo. Tiếng này *chưa nghe bao giờ*.
-can | =Chuông_cửa@0*2.4^sang | *Bố ơi... con về rồi.*
+can *lapl | =Chuông_cửa@0*2.4 | *Bố ơi... con về rồi.*
 trung | OC.om.kh@-.25 HA.om.kh@.3 | Ông ôm con, ôm mãi không buông.
 trung | HA.noi.kh@0 | Anh ấy nói: Đêm qua, con đứng xa thế, mà *nghe thấy chuông* nhà mình.
 SN trung | OC.vay.ct@-.4 BI.dung.ct@.45 | Từ đó, chiều nào Bi cũng sang bấm chuông nhà ông một cái.

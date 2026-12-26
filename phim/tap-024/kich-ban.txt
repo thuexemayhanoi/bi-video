@@ -10,10 +10,10 @@ bia_canh: 3
 # mo
 PC rong+ | N1.dung.cg@-.8 N4.dung.cg@0 N6.dung.cg@.8 | Người ta nói: Im lặng là vàng.
 trung | =Hũ_tiền_xu@0*2 | Ở chỗ khác, đó là nói cho vui. Ở thị trấn của Bi, đó là *thật*!
-trung *xu | N6.dung.ct@-.3 =Hũ_tiền_xu@.45,.1*1.8 | Im một phút, *leng keng*, rơi xuống một đồng! !!LENG KENG!
+trung *xu | N6.dung.cm@-.3 =Hũ_tiền_xu@.45,.1*1.8 | Im một phút, *leng keng*, rơi xuống một đồng! !!LENG KENG!
 # vd
-NH trung | NVN.dung.cm@-.4 =Hũ_tiền_xu@.45,.1*1.6 | Người giàu nhất phố, là anh nhân viên ngân hàng.
-can | NVN.dung.nguu | Anh ngủ *mười hai tiếng một ngày*. Ngủ cũng tính là im.
+NH trung | NVN.dung.cm@-.4 =Hũ_tiền_xu@.45,.1*1.6 | Người giàu nhất phố, là cô nhân viên ngân hàng.
+can | NVN.dung.nguu | Cô ngủ *mười hai tiếng một ngày*. Ngủ cũng tính là im.
 PK trung | HX.dung.th@-.4 =Hũ_tiền_xu@.45,.0*2 | Ông hàng xóm khó tính cũng giàu. Tại có ai chơi với ông đâu mà nói.
 PK~toi trung | N4.dung.th@-.4 N5.dung.th@.45 =Hũ_tiền_xu@0,.3*1.4 | Có hai vợ chồng giận nhau ba tháng, xây được *cái nhà hai tầng*.
 CH trung | BC.dung.da@0^run | Khổ nhất là bà bán cá.
@@ -34,7 +34,7 @@ trung | TI.noi.nt@-.45 BI.dung.ng@.45 | Tí khuyên: Cậu im đi một buổi t
 trung | BI.dung.da@0^run =Đồng_hồ_bấm_giờ@.6,.2*2 | Bi thử im. Được *bốn giây*.
 # rac
 NH rong | TR.dung.nn@-.5 NVN.dung.ct@.5 | Rồi một hôm, ngân hàng *tăng giá*.
-can | NVN.cam.cg^cam=Tấm_bảng_viết_tay^cocam.7^chu=IM_1_PHÚT~10_ĐỒNG | Một phút im lặng, từ một đồng, lên *mười đồng*!
+trung | NVN.cam.cg@0^cam=Tấm_bảng_viết_tay^cocam1.2^chu=IM_1_PHÚT~10_ĐỒNG | Một phút im lặng, từ một đồng, lên *mười đồng*!
 PC rong | N1.dung.cg N4.dung.cg N6.dung.cg N8.dung.cg | Cả phố bắt đầu câm như hến.
 PC trung | SH.gocua.cg@-.4 N7.dung.nt@.45 | Anh giao hàng tới cửa, không gọi, chỉ đứng *nhìn chằm chằm* vào nhà người ta.
 QB trung | N3.chi.ct@-.4 ME.gat.ct@.45 | Ăn bún, người ta *chỉ tay*. Mua rau, người ta *gật đầu*.
@@ -55,21 +55,21 @@ can | N4.dung.so | Ai cũng muốn kêu lên.
 trung | N1.dung.da@-.45 =Đồng_hồ_bấm_giờ@.45,.2*2.2^run | Mà ai cũng nhìn đồng hồ. Năm mươi ba giây. *Bảy giây nữa* là có tiền.
 trung | N1.nhin.nt@-.8 N4.nhin.nt@0 N6.nhin.nt@.8 | Người này nhìn người kia: Chắc... *có người khác* gọi.
 can | N6.dung.nt | Mà ai cũng nghĩ y như vậy.
-trung! | EB.di.ct@.0,.1^di.5 =Cầu_ao@.5,-.1 | Em bé bước lên cầu ao. Một bước. *Hai bước*.
+can! | EB.di.ct@.0,-.1/.56^di.4 =Cầu_ao@.5,-.1 | Em bé bước lên cầu ao. Một bước. *Hai bước*.
 can | N4.dung.so^run | Năm cái miệng, há ra, rồi lại *ngậm vào*.
-trung! | EB.dung.so@0^nghieng18 =Cầu_ao@.3,-.1^lac | Tấm ván cọt kẹt. Em bé *nghiêng người*...
+can! | EB.dung.so@.1,-.1/.56^nghieng14 =Cầu_ao@.3,-.1 | Tấm ván cọt kẹt. Em bé *nghiêng người*...
 # lang
 trung | BI.dung.nn@0 | Bi đứng tít trên dốc. Xa lắm, chạy không kịp.
 # nghi
 can | BI.dung.tinh^than | Chạy không kịp. Nhưng *tiếng nói* thì kịp!
 # giai
 thap! | BI.noi.gao^song^to1.2 | *EM BÉ! NGỒI XUỐNG!* !!NGỒI XUỐNG!!!
-trung! | EB.ngoi.nn@0 =Cầu_ao@.3,-.1 | Em bé giật mình, *ngồi bệt* xuống tấm ván.
-can | EB.dung.nt | Em ngẩng lên, tìm xem ai mà *ồn thế*.
+can! | EB.ngoi.nn@.1,-.1/.56 =Cầu_ao@.3,-.1 | Em bé giật mình, *ngồi bệt* xuống tấm ván.
+can | EB.dung.nt@.1,-.1/.56 =Cầu_ao@.3,-.1 | Em ngẩng lên, tìm xem ai mà *ồn thế*.
 rong | BI.noi.gao@-1^song^di.7 | Bi vừa chạy vừa hét, không ngừng một giây: *Ngồi yên nhé! Anh kể chuyện cho nghe!*
 trung | BI.noi.gao@0^song^run | Ngày xửa ngày xưa có con rùa! Nó tên là Rùa! *Nó cũng ngồi yên!*
-trung | EB.dung.ct@-.1 =Quả_bóng_đá@.5,.2 | Em bé ngồi nghe, vỗ tay, *không nhúc nhích*.
-rong! | BI.nhay.gao@-.4^di.5 EB.ngoi.ct@.3 | Mười bước. Năm bước. Ba bước...
+can | EB.ngoi.ct@.1,-.1/.56 =Cầu_ao@.3,-.1 | Em bé ngồi nghe, vỗ tay, *không nhúc nhích*.
+trung! | BI.chay.gao@-.7,.25^di.5 EB.ngoi.ct@.6,-.1/.56 =Cầu_ao@.8,-.1 | Mười bước. Năm bước. Ba bước...
 trung *lapl | BI.be.kh@0 | *Bế được rồi!* Bi ôm em, ngồi thụp xuống cỏ.
 rong | N1.dung.kh@-.9 N4.dung.kh@0 N6.dung.kh@.9 | Năm người lớn đứng đó. Không ai *nhìn ai*.
 trung *xu | N1.dung.buon@-.3 =Hũ_tiền_xu@.45,.1*1.8 | Leng keng. Năm đồng tiền rơi xuống. Nghe mà *lạnh cả người*.
@@ -82,7 +82,7 @@ PK~toi rong | BO.noi.ct@-.8 ME.noi.ct@0,-.2 MI.noi.ct@.8 | Tối đó, Mít kể
 PC trung | HX.noi.ng@-.45 BI.dung.ct@.45 | Tới ông hàng xóm cũng sang gõ cửa: Ông... ông sang *nói chuyện* tí.
 trung | TR.noi.ct@0/.35 =Bục_phát_biểu@0,.35 | Bác trưởng thôn khỏe hẳn. Bác phát biểu bù *ba ngày liền*.
 NH trung | NVN.dung.so@-.4 BI.noi.ct@.45 | Còn cái ngân hàng thì ế, ế quá, họ mời Bi tới.
-trung | NVN.noi.so@0 | Họ năn nỉ: Cháu ơi, cháu im giùm *một tiếng*, chú trả một trăm!
+trung | NVN.noi.so@0 | Họ năn nỉ: Cháu ơi, cháu im giùm *một tiếng*, cô trả một trăm!
 can | BI.dung.nt | Bi nghĩ. Một trăm đồng. *Hai mươi cây kem*.
 trung | BI.dung.da@0^run =Đồng_hồ_bấm_giờ@.55,.2*2 | Bi mím môi. Năm mươi chín phút... Năm mươi chín phút, *năm mươi chín giây*...
-can! | BI.noi.gao^song | *CHÚ ƠI SẮP ĐƯỢC CHƯA?* !!SẮP ĐƯỢC CHƯA? +.5s
+can! | BI.noi.gao^song | *CÔ ƠI SẮP ĐƯỢC CHƯA?* !!SẮP ĐƯỢC CHƯA? +.5s

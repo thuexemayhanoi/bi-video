@@ -1,11 +1,11 @@
 // Sân khấu tự động: nhận một cảnh đã dịch từ kịch bản (phim.json) và dựng hình. Cú pháp kịch bản ở xuong/README.md
 import {L,THREE,dung,rng,vat,hat,chu3D,quang,SV,Nv,Canh,V,kep,em,doan,nay,tron,MAT,sin,cos,PI,min,max,abs} from '../phim/may-phim.js';
 import {VAI} from '../tai-san/kho/dan-vai.js';
-import {vaiDien} from '../tai-san/kho/nhan-vat.js';
+import {vaiDien,PHUC} from '../tai-san/kho/nhan-vat.js';
 import {DOCU,doiMat} from '../tai-san/kho/bo-khung.js';
 const HONG=.50,D2=PI/180,cau=new THREE.SphereGeometry(1,14,10),hop=new THREE.BoxGeometry(1,1,1),la=new THREE.SphereGeometry(1,8,6),dong=new THREE.CylinderGeometry(1,1,.16,18);
 // người qua đường N1-N10, học sinh H1-H6
-const DAN=[['nguoiLon','tóc ngắn rẽ ngôi','#2a1a12','#eab083','áo phông quần soóc'],['nguoiLon','tóc búi','#1c1210','#f0b88a','đồ bộ ở nhà'],['nguoiLon','tóc xoăn','#3a2114','#c98a5a','sơ mi quần tây'],['nguoiLon','tóc dài thẳng','#17131a','#f3c39a','váy xòe'],['nguoiLon','đầu đinh','#17131a','#d99a68','đồ công nhân'],['già','tóc bạc ngắn','#d8d8d8','#e0a878','áo bà ba'],['nguoiLon','tóc đuôi ngựa','#3a2114','#efae7c','tạp dề người bán hàng'],['nguoiLon','tóc dài thẳng','#6b3a1c','#efae7c',{ao:'#38a39a',quan:'#2f6f8a',vay:true,tayDai:true}],['già','tóc bạc búi','#e4e4e4','#eab48a','áo dài'],['nguoiLon','tóc xù','#5a2f16','#efae7c','đồ thể thao']];
+const DAN=[['nguoiLon','tóc ngắn rẽ ngôi','#2a1a12','#eab083','áo phông quần soóc'],['nguoiLon','tóc búi','#1c1210','#f0b88a','đồ bộ ở nhà'],['nguoiLon','tóc xoăn','#3a2114','#c98a5a','sơ mi quần tây'],['nguoiLon','tóc dài thẳng','#17131a','#f3c39a','váy xòe'],['nguoiLon','đầu đinh','#17131a','#d99a68','đồ công nhân'],['già','tóc bạc ngắn','#d8d8d8','#e0a878','áo bà ba'],['nguoiLon','tóc đuôi ngựa','#3a2114','#efae7c','tạp dề người bán hàng'],['nguoiLon','tóc dài thẳng','#6b3a1c','#efae7c',{ao:'#38a39a',quan:'#2f6f8a',vay:true,tayDai:true}],['già','tóc bạc búi','#e4e4e4','#eab48a','áo dài'],['nguoiLon','tóc xù','#5a2f16','#efae7c','đồ thể thao'],['nguoiLon','tóc vuốt ngược','#17131a','#f0c49a',{...PHUC['com lê'],ao:'#7a4f9e',quan:'#4a3366'}]];   // N11: khách lạ mặc vest tím
 DAN.forEach(([k,toc,tocMau,da,phuc],i)=>VAI['N'+(i+1)]=()=>vaiDien({khung:k==='già'?'người già':i%2?'người lớn dáng tròn':'người lớn dáng gầy',toc,tocMau,da,phuc,seed:20+i,mat:{mieng:'cuoiTo'}}));
 [['tóc nấm','#efae7c'],['tóc bím hai bên','#f3c39a'],['đầu đinh','#c98a5a'],['tóc mái bằng','#f0b88a'],['tóc xù','#d99a68'],['tóc đuôi ngựa','#eab083']].forEach(([toc,da],i)=>VAI['H'+(i+1)]=()=>vaiDien({toc,tocMau:i%3?'#17131a':'#4a2a16',da,phuc:'đồng phục học sinh',seed:40+i,mat:{mieng:'cuoiTo'}}));
 export {VAI};

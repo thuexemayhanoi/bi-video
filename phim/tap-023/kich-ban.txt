@@ -6,7 +6,7 @@ tukhoa: từ khó bị phạt, bi đến rồi, phim hoạt hình 3d, truyện g
 hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #NacCut #Shorts
 ghim: Từ nào bạn từng gật đầu lia lịa mà chẳng hiểu gì? Hức! 🫢
 bia: NÓI KHÔNG HIỂU/LÀ NẤC CỤT
-bia_canh: 6
+bia_canh: 5
 # mo
 VP rong+ | GD.noi.th@-.4 =Ghế_giám_đốc@.5,-.3 | Có những người, nói chuyện nghe *sang* lắm.
 trung | GD.noi.th@0 | Nhưng ở thị trấn của Bi, nói sang cũng phải cẩn thận.
@@ -16,7 +16,7 @@ VP trung | GD.noi.th@-.4 N1.dung.nt@.45 | Ông giám đốc họp, nói: Chúng 
 trung! | GD.dung.nn@0^nhay | Hức! Hức! *Hức!*
 rong | N1.ngoi.nt@-.9 GD.dung.ng@0^nhay N4.ngoi.nt@.9 | Cuộc họp hai tiếng, ông nấc hết *một tiếng rưỡi*.
 trung | N4.viet.nt@0 | Cô thư ký ghi biên bản, trang nào cũng toàn chữ: Hức.
-PC trung | N5.noi.th@-.4 =Tủ_kính_quán@.5,-.3 | Quán nước đầu ngõ, bán: Trà *thượng hạng nhập khẩu tinh túy*.
+PC trung | N5.noi.th@-.4 =Ấm_trà@.5,.1*2.2 | Quán nước đầu ngõ, bán: Trà *thượng hạng nhập khẩu tinh túy*.
 trung! | N5.dung.nn@-.2^nhay =Cốc_nước@.5,.3*2^nhay | Hức! Ông chủ nấc đổ hết trà.
 TV trung | N7.noi.th@-.4 =Cuốn_từ_điển@.5,.2*2 | Cô thủ thư thì khôn, đi đâu cũng ôm theo *cuốn từ điển*, nặng bốn ký.
 CV trung | N3.quy.sm@-.4^tim^cam=Bình_hoa N4.dung.sm@.45 | Có anh kia tỏ tình: Em ơi, anh yêu em *vô điều kiện, vô biên giới*...
@@ -36,22 +36,22 @@ trung | BIH.noi.nt@0 | Bi hỏi: Thế cậu biết không? Tèo nói: Biết ch
 BE trung | BO.noi.ct@-.45 BI.dung.nt@.45 | Ở nhà, bố cũng dặn: Người lớn nói chuyện, con đừng hỏi hoài, *ngại* lắm.
 can | BI.dung.buon | Nên dạo này, Bi cố... ít hỏi lại.
 # rac
-QB rong | GD.noi.ct@-.4 ME.dung.nn@.35 BO.dung.nn@1 | Rồi một hôm, có người khách lạ, thắt cà vạt, bước vào quán bún.
-trung | N10.noi.cg@0^cam=Hợp_đồng | Ông ta khen bún ngon, rồi rút ra một tờ giấy.
-trung | N10.noi.cg@0 | Ông nói: Tôi mời anh chị *ký hợp tác*. Giàu to!
+QB rong | N11.noi.ct@-.4 ME.dung.nn@.35 BO.dung.nn@1 | Rồi một hôm, có người khách lạ, thắt cà vạt, bước vào quán bún.
+trung | N11.noi.cg@0^cam=Hợp_đồng | Ông ta khen bún ngon, rồi rút ra một tờ giấy.
+trung | N11.noi.cg@0 | Ông nói: Tôi mời anh chị *ký hợp tác*. Giàu to!
 trung | =Hợp_đồng@0*2.4 | Tờ giấy dày đặc chữ. Câu nào cũng dài *ba dòng*.
 trung | BO.dung.nt@-.4^cam=Hợp_đồng ME.nhin.nt@.45 | Bố đọc. Bố không hiểu gì hết. Mà bố *ngại hỏi*.
 can | BO.noi.th | Bố gật gù: À... ừ... *nhượng quyền bất khả hồi*...
 trung | MI.noi.nt@-.45 BO.dung.ng@.45 | Mít hỏi: Bố ơi, chữ đó nghĩa là gì? Bố nói: *Suỵt*, để người lớn làm việc.
 can! | BO.dung.nn^nhay | Hức! !!HỨC!
-trung | N10.noi.cg@-.4 BO.dung.ng@.45^nhay | Người kia cười: Anh chỉ cần *ký* thôi, đâu cần hiểu.
+trung | N11.noi.cg@-.4 BO.dung.ng@.45^nhay | Người kia cười: Anh chỉ cần *ký* thôi, đâu cần hiểu.
 # khung
 QB trung | BO.viet.ng@-.3^nhay =Hợp_đồng@.45,.3*2 | Bố cầm bút. Vừa nấc, vừa run.
 trung | ME.noi.so@-.4 BO.dung.ng@.45 | Mẹ thì thầm: Anh hiểu hết không anh? Bố nói: *Hiểu* mà! Hức! Hức!
 trung! | BO.nhay.nn@0,0/.2^nhay =Tô_bún@.6,.4*1.4^nhay | Bố nấc mạnh tới mức, tô bún nhảy khỏi bàn.
-trung | HX.noi.nt@-.45 BR.dung.nt@.45 | Hàng xóm đứng ngoài nhìn vào, chẳng ai nói gì. Vì hỏi ra, họ cũng *ngại*.
+PC trung | HX.nhin.nt@-.45 BR.nhin.nt@.45 | Hàng xóm đứng ngoài nhìn vào, chẳng ai nói gì. Vì hỏi ra, họ cũng *ngại*.
 can | HX.dung.ng | Ông hàng xóm còn gật gù ra vẻ hiểu. Hức. *Ông cũng nấc*.
-can | N10.dung.cg | Người kia xoa tay: Nhanh đi anh, tôi còn *hai mươi quán* nữa.
+QB can | N11.dung.cg | Người kia xoa tay: Nhanh đi anh, tôi còn *hai mươi quán* nữa.
 trung | ME.dung.so@-.35 =Bảng_giá@.5,-.2 | Mẹ nhìn cái bảng hiệu cũ. Mẹ mở quán này, *mười hai năm* rồi.
 trung | BO.viet.xiu@-.2 =Hợp_đồng@.45,.3*2^sang | Ngòi bút chạm xuống giấy...
 # lang
@@ -63,20 +63,20 @@ can | BI.dung.tinh^than | Khoan! Bố nấc, tức là *bố không hiểu*!
 trung | BI.dung.th^sang | Mà không hiểu, thì phải *có người hỏi*!
 # giai
 QB trung! | BI.chi.th@-.45 BO.dung.nn@.45 | Bi chạy ra, giữ tay bố lại: *Chờ chút!*
-trung | BI.noi.nt@-.45 N10.dung.cg@.45 | Bi chỉ vào tờ giấy: Chú ơi, *bất khả hồi* là gì ạ?
-trung | N10.noi.cg@0 | Người kia cười: Cháu bé quá, không hiểu đâu.
-trung | BI.noi.nt@-.45 N10.dung.nt@.45 | Vậy chú nói cho cháu hiểu đi. *Nhượng quyền* là gì ạ?
-can | N10.dung.nt | Ông ta chớp mắt, nhìn trái, nhìn phải.
-can | N10.dung.so | Ông ta đổ mồ hôi: Thì... thì là một thủ tục *pháp lý chuyên sâu*...
-can! | N10.dung.nn^nhay | *HỨC!* !!HỨC!!!
-rong | ME.dung.nn@-.9 BO.dung.nn@0 N10.dung.so@.9^nhay | Cả quán quay lại nhìn. Ông ta... *cũng không hiểu*!
+trung | BI.noi.nt@-.45 N11.dung.cg@.45 | Bi chỉ vào tờ giấy: Chú ơi, *bất khả hồi* là gì ạ?
+trung | N11.noi.cg@0 | Người kia cười: Cháu bé quá, không hiểu đâu.
+trung | BI.noi.nt@-.45 N11.dung.nt@.45 | Vậy chú nói cho cháu hiểu đi. *Nhượng quyền* là gì ạ?
+can | N11.dung.nt | Ông ta chớp mắt, nhìn trái, nhìn phải.
+can | N11.dung.so | Ông ta đổ mồ hôi: Thì... thì là một thủ tục *pháp lý chuyên sâu*...
+can! | N11.dung.nn^nhay | *HỨC!* !!HỨC!!!
+rong | ME.dung.nn@-.9 BO.dung.nn@0 N11.dung.so@.9^nhay | Cả quán quay lại nhìn. Ông ta... *cũng không hiểu*!
 trung | BI.noi.nt@0 | Bi hỏi tiếp: Thế nếu ký rồi, thì cái quán này là *của ai* ạ?
-can | N10.dung.so | Câu này thì ông ta hiểu. Nên ông ta *không nấc*. Mà ông ta im.
+can | N11.dung.so | Câu này thì ông ta hiểu. Nên ông ta *không nấc*. Mà ông ta im.
 can | ME.dung.gi | Mẹ hiểu rồi. Mẹ hiểu *hết sạch*.
-trung! | ME.chi.gi@-.4 N10.chay.so@.6^di.8 | Mẹ mở cửa: *Mời anh về cho!*
-rong | HX.votay.ct@-.9 BR.votay.ct@0 N3.votay.ct@.9 | Bên ngoài, cả xóm vỗ tay ầm ầm.
+trung! | ME.chi.gi@-.4 N11.chay.so@.6^di.8 | Mẹ mở cửa: *Mời anh về cho!*
+PC rong | HX.votay.ct@-.9 BR.votay.ct@0 N3.votay.ct@.9 | Bên ngoài, cả xóm vỗ tay ầm ầm.
 trung | HX.noi.th@-.45 BR.dung.nt@.45 | Ông hàng xóm khoe: Tôi *biết ngay từ đầu*! Hức!
-trung | BO.quy.ng@-.35 BI.dung.cm@.4 | Bố ngồi xuống, nhìn Bi: Bố xin lỗi. Bố *không hiểu*, mà bố không dám nói.
+QB trung | BO.quy.ng@-.35 BI.dung.cm@.4 | Bố ngồi xuống, nhìn Bi: Bố xin lỗi. Bố *không hiểu*, mà bố không dám nói.
 can | BO.dung.nn | Nói xong câu đó, cơn nấc của bố... *tự hết*.
 trung | BO.om.kh@-.25 BI.om.ct@.3 | Hóa ra, nói mình không hiểu, *nhẹ cả người*!
 # ket
