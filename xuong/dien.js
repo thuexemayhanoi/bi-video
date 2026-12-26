@@ -69,7 +69,7 @@ class Mon{
  mieng(){return this.a?this.a.noi('dau',.02,.14,.34):this.g.localToWorld(V(0,(this.cao||1)*.6,.2));}
  ve(t,d){const{o,f,c,g}=this,U=(a,b)=>em(doan(t,a*d,b*d));let x=this.x,y=this.y,z=this.z,ry=this.ry,k=this.k0,sx=1,sy=1,rz=0,rx=0,di=o.d,m=o.m;
   if(f.d2&&t>d*.5)di=f.d2;if(f.m2&&t>d*.5)m=f.m2;
-  if('di'in f){const u=kep(t/d*1.02);const x1=f.di;x=tron(this.x,x1,u);ry=(x1>this.x?1:-1)*1.15;if(!o.d||o.d==='đứng thở')di=abs(x1-this.x)/d>1.1?'chạy':'đi';}
+  if('di'in f){const u=kep(t/d*1.02);const x1=f.di;x=tron(this.x,x1,u);if('nam'in f)ry=0;else ry=(x1>this.x?1:-1)*1.15;if(!('nam'in f)&&(!o.d||o.d==='đứng thở'))di=abs(x1-this.x)/d>1.1?'chạy':'đi';}
   if('toi'in f){z=tron(this.z,f.toi,U(0,1));if(!o.d||o.d==='đứng thở')di='đi';}
   for(const q of['to','nho'])if(q in f){const u=nay(doan(t,.22*d,.22*d+.42));k*=1+(f[q]-1)*u;if(u<1&&u>0){const e=.06*sin(t*50)*(1-u);sx-=e;sy+=e;}}
   if('no'in f){const u=nay(doan(t,.12*d,.12*d+.3));k*=max(.001,u);}

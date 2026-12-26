@@ -6,7 +6,7 @@ tukhoa: ngủ gật là bay, bi đến rồi, phim hoạt hình 3d, truyện gi�
 hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #NguGat #Shorts
 ghim: Bạn từng ngủ gật ở chỗ nào kỳ nhất? Nhớ buộc dây trước khi trả lời 😴🎈
 bia: NGỦ GẬT/LÀ BAY
-bia_canh: 3
+bia_canh: 32
 # mo
 LH rong+ | H1.dung.bn@-.8 H3.dung.bn@0 H5.dung.bn@.8 | Tiết bốn, buổi trưa, trời nóng, thầy giảng đều đều...
 trung | H3.dung.nguu@0^zz | Có đứa gục đầu xuống. Một cái. *Hai cái*.
@@ -22,17 +22,17 @@ BE~toi trung | ME.dung.gi@-.4 BO.dung.nguu@.45,0/1.0^nam1^zz | Bố hứa rửa 
 VP rong | N1.dung.nguu@-.7,0/1.1^nam1^zz GD.dung.nguu@.1,-.2/1.4^nam1.1^zz N4.dung.nguu@.9,0/1.0^nam.9^zz | Ông giám đốc họp ba tiếng. Cuối buổi, cả phòng họp, *kể cả ông*, dính trên trần.
 XB trung | N6.dung.nguu@-.3,0/.6^nam.9^zz N8.dung.nguu@.5,0/.8^nam1^zz | Trên xe buýt, người ta ngủ quên, bay qua đầu nhau, xuống *nhầm bến* hết.
 PN~dem trung | HX.dung.nguu@0,0/.8^nam1.1^zz =Giường@0,-.3 | Ông hàng xóm khó tính thì tối nào cũng *cột chân vào giường*.
-trung | HX.dung.gi@0 | Có bữa quên cột, sáng dậy, ông ở *trên ngọn cây*, vẫn đắp chăn.
+SN rong | HX.dung.gi@0,.35/1.45*.8^phu =Cây_phượng@0,-.4*.8 | Có bữa quên cột, sáng dậy, ông ở *trên ngọn cây*, vẫn đắp chăn.
 # bi
 LH can | BIH.dung.bn | Còn Bi, Bi là *vô địch ngủ gật*.
 trung | BIH.dung.nguu@0,0/.7^nam.9^zz | Thầy chưa nói hết câu: Các em mở sách ra... Bi đã *bay*.
 trung | TN.noi.gi@-.45 BIH.dung.ng@.45^cam=Dây_buộc | Thầy Nghiêm bắt Bi buộc một sợi dây vào cổ chân, đầu kia cột vào *cái bàn*.
 rong | BIH.dung.nguu@0,0/1.2^nam1^zz =Bàn_học@0,-.1/.6^lo.4 | Bi ngủ, cái bàn *cũng bay theo*.
-trung | BI.dung.nguu@0,0/1.6^nam1^zz %Chim_sẻ@.6,-.1/2.0 | Có hôm, Bi ngủ gật trên đường về, chim đậu lên bụng, *tưởng cái tổ*.
+DL trung | BI.dung.nguu@0,0/1.6^nam1^zz %Chim_sẻ@.6,-.1/2.0 | Có hôm, Bi ngủ gật trên đường về, chim đậu lên bụng, *tưởng cái tổ*.
 trung | BI.dung.cm@0,0/1.6^nam.7 | Nhưng nhờ vậy, Bi biết một điều không ai biết: *cách bay*.
 trung | BI.dung.nn@0,0/1.6^nam.7 %Chim_sẻ@.7,-.1/2.0 | Lúc đầu Bi cũng đâm vào cây, đâm vào cột, đâm vào *đàn vịt trời*.
 trung | BI.dung.cm@0,0/1.5^nam.9^di.8 | Lim dim một nửa, nghiêng vai trái, là rẽ trái. Nghiêng vai phải, là rẽ phải.
-trung | TIH.dung.nt@-.45 BIH.dung.th@.45 | Tí bĩu môi: Biết cái đó *để làm gì*?
+LH trung | TIH.dung.nt@-.45 BIH.dung.th@.45 | Tí bĩu môi: Biết cái đó *để làm gì*?
 can | BIH.dung.ng | Ừ... để làm gì nhỉ?
 # rac
 LH rong | TN.dung.xiu@0 =Bảng_đen@0,-.9 | Dạo này, thầy Nghiêm trông *mệt lắm*.
@@ -69,9 +69,9 @@ can | TIH.dung.nn | Bảng cửu chương mà cũng ngủ được, đúng là *
 rong! *gio | BIH.dung.nguu@0,0/1.4^nam.8^zz^lo1 | *Vút!* Bi bay lên như diều gặp gió! !!VÚT!
 trung *gio | BIH.dung.bn@0,0/1.8^nam.9^di.9 | Bi lim dim một nửa. Nghiêng vai trái. *Rẽ*. Nghiêng vai phải. *Rẽ*.
 trung *gio | BIH.dung.tinh@-.45,0/1.6^nam.8 TN.dung.nguu@.35,0/1.5^nam1.2^zz | Bi *chộp được* tay áo thầy, cách đường dây đúng một mét!
-can *gio | BIH.noi.cm | Bi thì thầm: Thầy ơi, *về lớp thôi*.
-rong! *gio | H1.day.da@-1 TIH.day.da@-.3 TEH.day.da@.4 HP.day.da@1.1 =Dây_kéo_co@0,.3*2 | Dưới đất, cả lớp cùng kéo: *Hai, ba! Hai, ba!*
-ST trung | TN.dung.nn@-.3 BIH.dung.xiu@.4 | *Bịch!* Hai thầy trò rơi trúng đống lá khô. Thầy giật mình tỉnh dậy: Tam giác... có ba cạnh! !!BỊCH!
+can *gio | BIH.noi.cm@0,0/1.8 | Bi thì thầm: Thầy ơi, *về lớp thôi*.
+rong! *gio | H1.day.da@-1 TIH.day.da@-.3 TEH.day.da@.4 HP.day.da@1.1 =Dây_kéo_co@0,.5/.42*1.3 | Dưới đất, cả lớp cùng kéo: *Hai, ba! Hai, ba!*
+ST trung *la | TN.dung.nn@-.3 BIH.dung.xiu@.4 | *Bịch!* Hai thầy trò rơi trúng đống lá khô. Thầy giật mình tỉnh dậy: Tam giác... có ba cạnh! !!BỊCH!
 trung | TEH.om.kh@-.5 TN.om.nn@0 H2.om.kh@.5 | Cả lớp ôm chầm lấy thầy, đứa nào cũng khóc.
 trung | TIH.noi.kh@-.45 TN.dung.sm@.45 | Thầy ơi, từ mai, bọn em *chấm bài phụ thầy* nhé.
 # ket
