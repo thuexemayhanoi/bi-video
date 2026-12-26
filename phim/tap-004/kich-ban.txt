@@ -6,7 +6,7 @@ tukhoa: câu chào đổi thời tiết, bi đến rồi, phim hoạt hình 3d, 
 hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #ChaoBuoiSang #Shorts
 ghim: Trời chỗ bạn hôm nay thế nào? Chắc sáng nay có ai chào cau có rồi 😆⛈️
 bia: CÂU CHÀO/GÂY BÃO
-bia_canh: 37
+bia_canh: 52
 # mo
 PC~sang rong+ | BI.noi.ct@-.6 N4.vay.ct@.6 | Phố nhà Bi không cần dự báo thời tiết.
 trung | N4.vay.ct N8.vay.ct | Muốn biết hôm nay nắng hay mưa,

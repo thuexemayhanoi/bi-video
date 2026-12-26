@@ -13,7 +13,7 @@ can | =Cuộn_dây_phát_sáng@0^sang | Vì ở phố của Bi, mỗi lời hứ
 trung | N4.cam.nn@-.5^cam=Cuộn_dây_phát_sáng XO.cam.nn@.5^cam=Cuộn_dây_phát_sáng | Nó buộc hai người lại, làm xong mới *tháo ra được*!
 # vd
 PK trung | BO.dung.ng@-.4 =Cuộn_dây_phát_sáng@.45,.1*2.4 | Bố hứa sửa cái vòi nước cho mẹ, từ *ba năm trước*.
-rong | BO.di.ng@.9^di.5 ME.dung.gi@-.9 =Cuộn_dây_phát_sáng@0,.2*2.6 | Giờ dây dài quấn quanh nhà ba vòng. Bố đi đâu, mẹ cũng biết.
+rong | BO.di.ng@.9^di.5 ME.dung.gi@-.9 =Cuộn_dây_phát_sáng@.9,0/.42*3.2^di.5 | Giờ dây dài quấn quanh nhà ba vòng. Bố đi đâu, mẹ cũng biết.
 trung | ME.day.gi@0 | Lâu lâu, mẹ *giật* một cái cho bố nhớ.
 PC trung | N5.ngu.nguu@0^zz =Cuộn_dây_phát_sáng@.6,.2*2 | Chú thợ xây thì hứa với khách: Mai cháu làm!
 rong! | N5.nga.gao@0,0/.3^bay.5^run | Sáng mai chưa dậy, là bị sợi dây *lôi từ trên giường* ra tới công trường. !!SỘT!
@@ -26,7 +26,7 @@ SN can | BI.dung.ct | Còn Bi, ai nhờ gì, Bi cũng gật.
 trung | TI.noi.ct@-.45 BI.gat.ct@.45 | Cho tớ mượn truyện nhé! *Ừ, hứa!*
 trung | HX.noi.gi@-.45 BI.gat.ct@.45 | Mai quét lá cho ông! Dạ, *hứa*!
 trung | EB.dung.sm@-.4 BI.gat.ct@.45 | Em bé nhà bên nói bập bẹ cái gì đó, Bi nghe không hiểu, cũng *hứa luôn*.
-rong | BI.dung.ng@0^run =Cuộn_dây_phát_sáng@-.6,.1*2.6 =Cuộn_dây_phát_sáng@.6,.1*2.6 | Thế là Bi có *năm mươi bảy sợi dây*, quấn từ đầu tới chân.
+rong | BI.dung.ng@0 =Cuộn_dây_phát_sáng@0,0/.02*3.2 =Cuộn_dây_phát_sáng@0,0/.46*3.0 | Thế là Bi có *năm mươi bảy sợi dây*, quấn từ đầu tới chân.
 trung | BI.nhay.ng@0^nhay | Bi không đi được nữa, phải *nhảy lò cò* như con nhộng.
 LH trung | TN.dung.nt@-.45 BIH.dung.ng@.45 | Thầy Nghiêm hỏi: Bài tập đâu? Bi nói: Mai em nộp, em hứa!
 can | BIH.dung.xiu | Bụp. *Năm mươi tám*. !!SỢI THỨ 58!
@@ -50,7 +50,7 @@ rong *phao | N6.votay.ct@-.7,.3 MI.khoc.kh@0 N3.votay.ct@.7,.3 | Mà xung quanh,
 trung | BO.noi.gao@-.45^song ME.noi.gao@.45^song | Bố gọi, mẹ gọi. Mà pháo nổ đùng đùng, *chẳng ai nghe thấy ai*.
 trung *phao | BV.noi.so@0^cam=Loa_cầm_tay^cocam.62 | Bác bảo vệ bắc loa, tiếng loa cũng chìm nghỉm.
 trung | ME.khoc.kh | Mẹ run tới mức, đứng không vững nữa.
-can | BI.dung.kh^run | Bi muốn chạy, mà năm mươi mấy sợi dây *kéo ngược* Bi lại.
+trung | BI.dung.kh =Cuộn_dây_phát_sáng@0,0/.02*3.2 =Cuộn_dây_phát_sáng@0,0/.46*3.0 | Bi muốn chạy, mà năm mươi mấy sợi dây *kéo ngược* Bi lại.
 # lang
 trung | BI.quy.kh@0 =Vé_xem_pháo_hoa@.5,.3*1.8 | Bi ngồi thụp xuống, nắm chặt tấm vé.
 can | BI.dung.kh | Hứa với cả phố, mà quên mất người *đang chờ mình*.
@@ -58,7 +58,7 @@ can | BI.dung.kh | Hứa với cả phố, mà quên mất người *đang chờ
 can | BI.dung.nn | Khoan đã. Hứa với Mít... thì phải có *dây*!
 trung | BI.dung.tinh^than@-.3 =Cuộn_dây_phát_sáng@.45,.1*2.4^sang | Đầu này buộc tay Bi. Đầu kia, *buộc tay Mít*!
 # giai
-rong | BI.quy.da@0^run =Cuộn_dây_phát_sáng@-.6,.1*2.4 =Cuộn_dây_phát_sáng@.6,.1*2.4 | Mà dây nào là dây của Mít? Năm mươi tám sợi, *rối như tơ vò*.
+rong | BI.dung.da@0^run =Cuộn_dây_phát_sáng@0,0/.30*3.2 =Cuộn_dây_phát_sáng@.95,.2*2.2 =Cuộn_dây_phát_sáng@-.95,.2*2.2 | Mà dây nào là dây của Mít? Năm mươi tám sợi, *rối như tơ vò*.
 trung | BI.quy.da@-.45 HX.quy.da@.45 | Ông hàng xóm ngồi xuống gỡ phụ: Dây của ông, *xong rồi*, tháo ra!
 trung | TI.quy.da@-.45 BI.quy.da@.45 | Tí cũng chạy tới: Truyện tớ nhận rồi, tháo ra!
 rong | N1.quy.ct N5.quy.ct BR.quy.ct TR.quy.ct | Rồi cả phố xúm lại: Dây của tôi, *khỏi cần nữa*, cháu đi tìm em đi!

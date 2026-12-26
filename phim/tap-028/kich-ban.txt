@@ -12,7 +12,7 @@ PC rong+ | N1.dung.nt@-.5 =Thước_đo_chiều_cao@.5,-.2 | Muốn cao thì u�
 trung | BI.noi.cg@0 | Ở phố của Bi, không cần.
 trung! | N1.dung.ct@0^to1.35 | Chỉ cần làm *một việc tốt*, là cao thêm *một phân*! !!VỌT!
 # vd
-PC rong | N1.day.ct@-.8 N6.day.ct@0,-.2 N3.day.ct@.7 BL.dung.nn@.2,.4 | Nên ở đây, có bà cụ nào đứng gần đường, là *ba thanh niên* xông tới dắt.
+PC rong | N1.day.ct@-.8 N5.day.ct@0,-.2 N3.day.ct@.7 BL.dung.nn@.2,.4 | Nên ở đây, có bà cụ nào đứng gần đường, là *ba thanh niên* xông tới dắt.
 trung | BL.noi.nt@0 | Bà nói: Ơ, tôi *đứng chờ xe buýt* mà!
 trung | BL.dung.xiu@0 | Một buổi sáng, bà bị dắt qua đường *mười bốn lần*.
 CH trung | BR.dung.nn@-.3 N10.cam.ct@.45^cam=Túi_rau^to1.3 | Có anh xách đồ giùm người ta, xách nhanh quá, người ta tưởng *cướp*.

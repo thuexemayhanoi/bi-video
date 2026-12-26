@@ -85,7 +85,23 @@ def doc(f):
         for o, (x, z) in zip(tu, S): o['x'], o['z'] = x, z
         for o in q['mon']:
             if o.get('r') is None: o['r'] = round(-o['x'] * 16, 1) if o['loai'] != 'chu' else 0
+        gian(q['mon'])
     return D, C
+def gian(M):
+    """nhiều người cùng đi trong một cảnh: giữ thứ tự và khoảng cách ở điểm dừng, khỏi chập vào nhau"""
+    N = sorted([o for o in M if o['loai'] == 'nv' or (o['loai'] == 'con' and not re.search('Đom|Chim|Quạ|Bướm|Cá|Vẹt|Ong', o['ten']))], key=lambda o: o['x']); f = lambda o: dict(o.get('f') or [])
+    cuoi = lambda o: f(o).get('di', o['x']) if isinstance(f(o).get('di', o['x']), (int, float)) else o['x']
+    def dat(o, x):   # nếu dừng sớm quá thì cho đi vòng ra sau lưng người kia, vẫn tới đích cũ
+        if abs(x - o['x']) < .35 and abs(cuoi(o) - o['x']) >= .7: o['z'] = round((o.get('z') or 0) - .85, 2); return
+        o['f'] = [[k, round(x, 2)] if k == 'di' else [k, v] for k, v in o['f']]
+    if len(N) < 2 or not any('di' in f(o) for o in N) or any(o.get('d') in ('ôm', 'bế em bé') for o in N): return
+    for i in range(len(N) - 2, -1, -1):
+        for b in N[i + 1:]:
+            a = N[i]; hep = .72 * max(1, ((a.get('k') or 1) + (b.get('k') or 1)) / 2)
+            if abs((a.get('z') or 0) - (b.get('z') or 0)) > .75 or cuoi(b) - cuoi(a) >= hep - .05 or b['x'] - a['x'] < .3: continue
+            if 'di' in f(b) and cuoi(b) < b['x'] and 'di' not in f(a): dat(b, cuoi(a) + hep)
+            elif 'di' in f(a) and not ('di' in f(b) and cuoi(b) < b['x']): dat(a, cuoi(b) - hep)
+            elif 'di' in f(b): dat(b, cuoi(a) + hep)
 am = lambda s: len(re.findall(r'[^\W\d_]+', s))
 sach = lambda s: s.replace('*', '')
 def cum(C):
@@ -156,7 +172,7 @@ def phu_de(C, dai):
     if R: R[-1]['het'] = round(min(dai, R[-1]['t'] + R[-1]['d'] + .5), 3)
     return R
 TIENG = {'to': ('AT017', .22, -5), 'nho': ('AT065', .2, -5), 'bay': ('AT031', .12, -6), 'nam': ('AT031', .05, -9), 'nang': ('AT048', .22, -2), 'roi': ('AT139', .33, -2), 'no': ('CH11', .12, -2), 'bien': ('AT072', .5, -6), 'sang': ('AT002', .1, -8), 'mau': ('AT025', .2, -6), 'song': ('AT008', .05, -9), 'bong': ('AT056', .15, -7), 'zz': ('AT033', .05, -9), 'lua': ('AT035', .1, -4), 'dien': ('AT019', .1, -5), 'hoi': ('CH24', .12, -5), 'than': ('CH12', .12, -5), 'tim': ('CH35', .1, -7), 'nhay': ('AT137', .05, -10), 'lac': ('AT060', .1, -9), 'khoi': ('AT024', .1, -10)}
-PHU = {'mua': ('AT014', -10), 'la': ('AT034', -10), 'laxanh': ('AT034', -10), 'tuyet': ('AT053', -10), 'keo': ('AT052', -8), 'hoa': ('AT083', -9), 'giay': ('AT037', -8), 'xu': ('AT030', -7), 'gio': ('AT021', -8), 'phao': ('AT037', -5), 'set': ('AT074', -4), 'sao': ('AT061', -9), 'lapl': ('CH35', -7), 'bong': ('AT056', -8), 'suong': ('AT022', -10), 'cauvong': ('AT051', -8), 'da': ('AT090', -7), 'bui': ('AT085', -7), 'rung': ('AT044', -4)}
+PHU = {'mua': ('AT014', -10), 'la': ('AT034', -10), 'laxanh': ('AT034', -10), 'tuyet': ('AT053', -10), 'keo': ('AT052', -8), 'hoa': ('AT083', -9), 'giay': ('AT037', -8), 'xu': ('AT030', -7), 'gio': ('AT021', -8), 'phao': ('AT037', -5), 'set': ('AT074', -4), 'sao': ('AT061', -9), 'lapl': ('CH35', -7), 'bong': ('AT056', -8), 'suong': ('AT022', -10), 'cauvong': ('AT051', -8), 'da': ('AT090', -7), 'bui': ('AT085', -7), 'rung': ('AT044', -4), 'ngap': ('AT021', -14)}
 DT = {'vỗ tay': ('AT145', -8), 'khóc': ('AT146', -9), 'cười ôm bụng': ('AT143', -10), 'ngã': ('AT140', -6), 'gõ cửa': ('AT151', -5), 'đánh trống': ('AT154', -6), 'huýt sáo': None, 'ngủ': ('AT142', -9), 'chạy': ('AT148', -10), 'quét nhà': None, 'ngạc nhiên lùi lại': ('AT144', -12)}
 CON = {'Mèo mướp': 'AT028', 'Đàn chuột': 'AT050', 'Tương, chó của Bi': 'AT062', 'Chim sẻ': 'AT067', 'Gà trống và gà mái': 'AT076', 'Vịt': 'AT081', 'Mèo đen': 'AT087', 'Vẹt': 'AT089', 'Trâu và nghé': 'AT097', 'Quạ': 'AT101', 'Chim lớn kỳ lạ': 'AT077'}
 def tieng(C, tap):

@@ -34,7 +34,7 @@ trung | BI.dung.buon@0 | Mà nến, thì người ta thổi cho *tắt*, chứ a
 can | BI.dung.buon | Nên nhà Bi ai cũng có phần nhóm bếp, *trừ Bi*.
 # rac
 NB rong | BA.vay.cm@-.5 BI.chay.ct@.6^di-.4 | Mùa mưa năm đó, cả nhà về quê thăm bà ngoại.
-NB~mua rong *mua | BA.dung.cm@0 | Mưa ba ngày liền. Nước *ngập cả sân*, tràn vào tới bếp.
+NB~mua rong *mua *ngap | BA.dung.cm@0 | Mưa ba ngày liền. Nước *ngập cả sân*, tràn vào tới bếp.
 BE:cui trung | ME.quy.buon@-.3 =Bếp_củi@.5,-.2 | Củi ướt sũng. Diêm ướt sũng. Bếp *nguội ngắt*.
 trung *mua | BO.cam.xiu@0^cam=Xô_nước | Đường ra trạm xá thì nước chảy xiết, *không ai đi được*.
 PN~dem trung | BA.ngu.xiu@0^run =Chăn_bông@0,-.2*1.1 | Đêm thứ ba, bà bị cảm lạnh, *run cầm cập*.

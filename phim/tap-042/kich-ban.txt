@@ -14,7 +14,7 @@ trung! | N1.dung.nn@-.2 =Bánh_xe_chân@.45,.1*1.8^xoay3 | Coi chừng. Ở ph�
 # vd
 PC trung | XO.dung.ct@-.3^di.8 =Bánh_xe_chân@-.3,.35*.9^xoay4^di.8 | Bác xe ôm là người đầu tiên. Bác lăn đi chợ, *khỏi cần xe*.
 trung | XO.dung.nn@0^di1.2 | Chỉ có điều, xuống dốc thì... *không có phanh*. !!TRÁNH RA!
-rong | N4.dung.ct@-.9^di.9 N6.dung.ct@-.1,-.3^di.9 N8.dung.ct@.6^di.9 | Rồi tới anh giao hàng, cô bán xôi, bác tổ trưởng. *Cả phố lăn vèo vèo*.
+rong | SH.dung.ct@-.9^di.9 N8.dung.ct@-.1,-.3^di.9 N5.dung.ct@.6^di.9 | Rồi tới anh giao hàng, cô bán xôi, bác tổ trưởng. *Cả phố lăn vèo vèo*.
 NT trung | BV.noi.gi@-.4^cam=Còi N8.dung.ng@.45 | Bác bảo vệ thổi còi: Chị kia! *Vượt đèn đỏ bằng chân* hả?
 XM trung | BO.quy.ct@-.35 =Bánh_xe_chân@.45,.1*1.6 | Bố đổi nghề, từ sửa xe, sang *sửa chân*.
 trung | BO.noi.ct@-.4^cam=Hộp_đồ_nghề N5.dung.nt@.45 | Bố hỏi: Anh *vá* hay *thay lốp mới* luôn?

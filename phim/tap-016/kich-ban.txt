@@ -6,7 +6,7 @@ tukhoa: tiếng bước chân kể chuyện, bi đến rồi, phim hoạt hình 
 hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #AmAp #Shorts
 ghim: Bước chân của bạn lúc đi học hoặc đi làm sáng nay nói gì? 👣 Của tôi là: ngủ tiếp, ngủ tiếp...
 bia: BƯỚC CHÂN/BIẾT NÓI
-bia_canh: 4
+bia_canh: 16
 # mo
 PC rong+ | N1.di.bt@-1^di1.2 N4.di.bt@.6^di.6 | Bạn thử lắng nghe tiếng bước chân của mình đi.
 trung | BI.dung.nt | Ở chỗ khác, nó kêu cộp, cộp, cộp.
@@ -33,16 +33,16 @@ ST trung | BIH.di.cg@0^di.5 H4.dung.nt@.8,-.2 | Có quà bất ngờ cho ai, ch�
 trung | BI.ngoi.buon =Đôi_dép_tổ_ong@.6,.2*1.7 | Bi ghét hai cái chân này kinh khủng.
 # rac
 PC rong | OC.ngoi.cm@0^cam=Gậy_dò_đường =Ghế_đá@0,-.1 | Đầu phố có một ông cụ, *không nhìn thấy đường*.
-trung | OC.ngoi.cm@0 | Ông sống một mình. Chiều nào, ông cũng ra ghế đá ngồi.
-trung | OC.ngoi.sm@-.4 N5.di.bt@.6^di.6 | Ông không thấy ai, nhưng ông nghe chân, là biết hết.
+trung | OC.ngoi.cm@0 =Ghế_đá@0,-.1 | Ông sống một mình. Chiều nào, ông cũng ra ghế đá ngồi.
+trung | OC.ngoi.sm@-.4 =Ghế_đá@-.4,-.1 N5.di.bt@.3,.55^di1.1 | Ông không thấy ai, nhưng ông nghe chân, là biết hết.
 trung | OC.noi.ct@-.45 N1.dung.nn@.5 | Vợ cháu sắp đẻ hả? *Chúc mừng nhé!*
 trung | OC.noi.ct@-.45 BI.dung.ng@.5 | Bi, cháu lại chưa học bài à? Ông cười khà khà.
-can | OC.ngoi.cm | Ông bảo: Tiếng chân người ta, là *cái tivi* của ông.
+can | OC.ngoi.cm =Ghế_đá@0,-.1 | Ông bảo: Tiếng chân người ta, là *cái tivi* của ông.
 trung | OC.noi.cm@-.4 EB.di.ct@.45^di.3 | Em bé tập đi, chân kêu bi bô, ông ngồi nghe *cả buổi* không chán.
 PC~chieu rong | N2.di.gi@-1^di1 N6.di.gi@0,-.3^di1 N8.di.gi@.8^di.6 | Nhưng rồi ai cũng bận. Bận kiếm tiền, bận cáu nhau.
-trung | OC.ngoi.buon@-.4 N2.di.gi@.6^di.5 "LẠI_ÔNG_ẤY"@.5,-.2/2.2*.55 | Đi ngang ông, chân người ta kêu: Lại ông ấy, *đi nhanh lên*.
-trung | OC.ngoi.buon@-.4 N6.di.gi@.6^di.5 "PHIỀN_QUÁ"@.5,-.2/2.2*.6 | Người kế tiếp: Phiền quá, phiền quá.
-can | OC.ngoi.buon | Miệng thì họ vẫn chào: Cháu chào ông ạ.
+trung | OC.ngoi.buon@-.4 =Ghế_đá@-.4,-.1 N2.di.gi@.2,.55^di1.0 "LẠI_ÔNG_ẤY"@.5,-.2/2.2*.55 | Đi ngang ông, chân người ta kêu: Lại ông ấy, *đi nhanh lên*.
+trung | OC.ngoi.buon@-.4 =Ghế_đá@-.4,-.1 N6.di.gi@.2,.55^di1.0 "PHIỀN_QUÁ"@.5,-.2/2.2*.6 | Người kế tiếp: Phiền quá, phiền quá.
+can | OC.ngoi.buon =Ghế_đá@0,-.1 | Miệng thì họ vẫn chào: Cháu chào ông ạ.
 can | OC.dung.buon | Mà ông thì nghe *cái chân*.
 # khung
 PC~dem trung | OC.dung.buon@0^cam=Gậy_dò_đường =Ghế_đá@.6,-.2 | Tối đó, ông đứng dậy, dò dẫm từng bước.

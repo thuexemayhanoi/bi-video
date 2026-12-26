@@ -6,7 +6,7 @@ tukhoa: gọi to thì lớn, bi đến rồi, phim hoạt hình 3d, truyện gi�
 hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #KhongLo #Shorts
 ghim: Mẹ gọi tên bạn to cỡ nào? Tính ra giờ bạn cao mấy mét rồi? 📏😂
 bia: CÀNG GỌI TO/CÀNG CAO
-bia_canh: 34
+bia_canh: 35
 # mo
 ST rong+ | TIH.noi.gao@-.7^song BIH.dung.nn@.5 | Coi chừng nhé, ở trường này đừng có gọi tên nhau *to quá*!
 trung | H1.dung.nn@0^to1.5 | Vì ai bị gọi tên to, người đó sẽ... *lớn vọt lên*!
@@ -17,7 +17,7 @@ PK thap | BO.cui.ng@0*1.5 | Nên bố cao đụng trần, đi đâu trong nhà c
 SN trung | %Tương,_chó_của_Bi@0*1.0^to2.0 | Con Tương hay ăn vụng, một ngày bị gọi tên bốn chục lần. Giờ nó to bằng *con bò*.
 trung | %Tương,_chó_của_Bi@-.3*1.9 BO.day.da@.8 | Tối nó ngủ, cả nhà phải nằm *dẹp vào mép giường*.
 PC trung | SH.noi.gao@-.4^song N4.dung.nn@.5^to1.35 | Anh giao hàng đứng ngoài ngõ gọi: Chị Lan ơi, có hàng!
-rong | N4.dung.ng@-.6*1.5 N8.dung.nt@.4 N6.dung.nt@1.1 | Cả ngõ có bốn chị Lan. Cả bốn chị cùng cao.
+rong | N4.dung.ng@-.9*1.5 N8.dung.ng@0,-.2*1.5 N7.dung.ng@.9*1.5 | Cả ngõ có bốn chị Lan. Cả bốn chị cùng cao.
 trung | HX.dung.gi@0 | Ông hàng xóm khó tính thì ngược lại. Chẳng ai gọi, nên *mỗi năm mỗi lùn*.
 can | HX.dung.th | Ông bảo: Khỏe, đỡ tốn vải may quần.
 DR trung | NO.noi.gao@-.5^song %Rùa_nhỏ@.5,.2*2^to1.5 | Có bác nông dân gọi rùa về ăn, giờ con rùa *cõng được cả bác*.

@@ -6,7 +6,7 @@ tukhoa: tiếng ngáy làm gió, bi đến rồi, phim hoạt hình 3d, truyện
 hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #NguNgay #Shorts
 ghim: Khai thật đi, nhà bạn ai ngáy to nhất? Gió cấp mấy? 💨😆
 bia: TIẾNG NGÁY/CẤP 12
-bia_canh: 11
+bia_canh: 62
 # mo
 DL rong+ *gio | BI.noi.ct@-.6 =Cối_xay_gió@.7,-.9*1.2 | Làng của Bi không có gió trời.
 PN~dem trung *gio | BO.dung.nguu^nam1.0^zz | Gió ở đây, là từ *tiếng ngáy* mà ra!
@@ -16,8 +16,8 @@ SN trung *gio | MI.dung.nguu@-.35^ngu =Dây_phơi@.5,-.3 | Mít ngáy nhè nhẹ
 DL trung *gio | ME.dung.nguu@-.45^ngu =Con_diều@.6,0/1.6^lo.2 | Mẹ ngáy êm êm, đủ thả một con diều.
 SB rong *gio | BO.dung.nguu@.1/.12^ngu =Thúng_chai@.1,-.15*1.1^lac | Bố ngáy thì đẩy được cái thúng ra giữa sông.
 trung | BO.dung.tinh@.2^than =Thúng_chai@.2,-.2 | Có điều bố ngủ quên trong thúng, nên bố cũng ra giữa sông luôn.
+SB trung | ME.noi.gi^song@-.45 MI.omb.ct@.45 | Mẹ phải đứng trên bờ gọi về ăn cơm.
 SN trung *gio | BA.dung.nguu@-.45^ngu =Quạt_nan@.5,.3*1.8^lo.3 | Bà ngoại ngáy khe khẽ, khỏi cần quạt nan.
-trung | ME.noi.gi^song@-.45 MI.omb.ct@.45 | Mẹ phải đứng trên bờ gọi về ăn cơm.
 DL~dem thap | HX.dung.th | Nhưng ngáy to nhất làng, là *ông hàng xóm khó tính*.
 trung! *gio *bui | HX.dung.nguu/.3^nam1.2^zz =Võng@0,-.25*1.2 | Ông ngáy một phát, là mái tôn kêu rầm rầm! !!RẦM RẦM!
 DL rong *gio | NO.dung.ct@-.7 =Cối_xay_gió@.7,-.9*1.2 | Tiếng ngáy của ông quay được *cối xay gió*, xay gạo cho cả làng.
