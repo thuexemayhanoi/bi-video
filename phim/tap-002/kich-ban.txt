@@ -6,7 +6,7 @@ tukhoa: hắt hơi ra màu, bi đến rồi, phim hoạt hình 3d, truyện gi�
 hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #HocTro #Shorts
 ghim: Hắt xì! Thứ gần bạn nhất vừa đổi sang màu gì rồi? 🌈
 bia: HẮT HƠI/RA MÀU
-bia_canh: 61
+bia_canh: 68
 # mo
 PC rong+ | N6.dung.ct@-.55 =Xe_máy@.6,-.1 | Ở phố của Bi, hễ ai *hắt hơi*,
 trung! | N6.noi.gao@-.55 =Xe_máy@.6,-.1^mau#ff6fb5 | Hắt xì! !!HẮT XÌ!

@@ -19,7 +19,7 @@ trung | HX.quet.th@0 | Ông hàng xóm khó tính ngày nào cũng quét sân, n
 rong | HX.dung.ng@0*1.3 =Cửa_gỗ@0,-.4 | Ông đi qua cửa, phải đi *nghiêng*.
 VP trung | GD.dung.buon@0 | Còn ông giám đốc, nhà có ba người giúp việc.
 trung | GD.day.da@-.3^run =Bút_chì@.5,.2*2.4 | Ông nhấc *cây bút chì*, mà run cả hai tay.
-PC rong | LS.quy.nt@-.6 BR.quet.ct@.6 | Cái phòng gym đầu phố, giờ đổi biển: Phòng tập *Rửa Bát Chuyên Nghiệp*.
+PC rong | LS.quy.nt@-.6 BR.quet.ct@.6^cam=Bát_đũa | Cái phòng gym đầu phố, giờ đổi biển: Phòng tập *Rửa Bát Chuyên Nghiệp*.
 trung | LS.cam.da@0^cam=Chảo_muối | Đóng hai trăm nghìn, được rửa *ba trăm cái chảo*.
 can | LS.dung.th | Ai cũng khen: Đáng đồng tiền!
 # bi

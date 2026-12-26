@@ -55,7 +55,7 @@ rong *gio | CG.chay.so@-.8^di.7 HP.chay.so@0^di.7 BV.chay.so@.8^di.5 | Cả trư
 trung | HP.noi.so@0^song | Thầy hiệu trưởng hét: Phía trước là *đường dây điện*! !!ĐIỆN!
 trung | TIH.dung.kh@-.45 TEH.dung.kh@.45 | Thằng Tèo mếu máo: Em xin lỗi thầy, em *không nên cười*.
 trung | H2.cam.kh@0^cam=Bài_kiểm_tra | Có đứa nhặt được xấp bài của thầy rơi xuống. Bài nào thầy cũng ghi *kín cả lời dặn*.
-can | =Bài_kiểm_tra@0*2.4 | Em *tiến bộ rồi*. Cố lên nhé. Thầy tin em.
+can | =Bài_kiểm_tra@0*2.4^chu=CỐ_LÊN~NHÉ_EM | Em *tiến bộ rồi*. Cố lên nhé. Thầy tin em.
 # lang
 trung *gio | BIH.dung.buon@0 | Bi nhìn cái bóng nhỏ xíu của thầy, trên trời cao.
 can | BIH.dung.buon | Không ai bay lên đó được. Trừ khi... *đang ngủ*.

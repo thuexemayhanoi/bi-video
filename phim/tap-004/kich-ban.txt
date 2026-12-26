@@ -56,17 +56,17 @@ SB~bao rong *gio | XO.dung.th@0,0/.45 =Thuyền_gỗ@0,-.2*1.1^lac | Tới thứ
 PK~mua trung | ME.dung.buon BO.cam.buon^cam=Xô_nước | Nhà nào cũng tát nước.
 trung | MI.ngoi.ct@0/.1 =Thúng_chai@0,.05 | Mít thì ngồi thúng, chèo từ phòng khách xuống bếp.
 rong! | TR.day.so@-.5 HX.dung.gi@.5 | Bác trưởng thôn xin đổi người khác,
-trung | TR.dung.xiu@-.4 =Tờ_lịch@.5,.3*1.8 | nhưng luật là luật, đã bốc thăm thì phải đủ *bảy ngày*.
+trung | TR.dung.xiu@-.4 =Tờ_lịch@.5,.3*1.8^chu=THỨ_TƯ~5 | nhưng luật là luật, đã bốc thăm thì phải đủ *bảy ngày*.
 can | TR.noi.so | Mưa thêm bốn hôm nữa, là trôi luôn cả phố!
 # lang
 PC~mua trung *gio | BI.dung.buon@0^doi=Ô_che_mưa^codoi2.2 | Bi đứng nhìn sang nhà ông.
 can | BI.dung.buon | Bi cũng muốn chào ông lắm. Mà mở miệng ra, là lại *tắc*.
 # nghi
 PN trung | BI.dung.tinh^than | Khoan. Nói không được, thì mình *viết*!
-trung | BI.viet.ct@-.4 =Tấm_bảng_viết_tay@.45,-.1 | Bi lấy tấm bảng, viết thật to:
-can | =Tấm_bảng_viết_tay@0 | *Cháu chào ông ạ!* !!CHÁU CHÀO ÔNG!
-PC~bao rong! *gio | BIM.dung.da@-.3^gio^run =Tấm_bảng_viết_tay@.5,.2^lac | Sáng thứ năm, Bi ra đứng trước cửa nhà ông, giữa cơn bão.
-trung *gio | BIM.day.da@-.2^gio^run =Tấm_bảng_viết_tay@.5,.2 | Gió giật muốn bay, Bi vẫn ôm chặt tấm bảng.
+trung | BI.viet.ct@-.4 =Tấm_bảng_viết_tay@.45,-.1^chu=CHÁU~CHÀO_ÔNG_Ạ! | Bi lấy tấm bảng, viết thật to:
+can | =Tấm_bảng_viết_tay@0^chu=CHÁU~CHÀO_ÔNG_Ạ! | *Cháu chào ông ạ!* !!CHÁU CHÀO ÔNG!
+PC~bao rong! *gio | BIM.dung.da@-.3^gio^run =Tấm_bảng_viết_tay@.5,.2^lac^chu=CHÁU~CHÀO_ÔNG_Ạ! | Sáng thứ năm, Bi ra đứng trước cửa nhà ông, giữa cơn bão.
+trung *gio | BIM.day.da@-.2^gio^run =Tấm_bảng_viết_tay@.5,.2^chu=CHÁU~CHÀO_ÔNG_Ạ! | Gió giật muốn bay, Bi vẫn ôm chặt tấm bảng.
 can | BIM.dung.so^run | Chữ nhòe hết phân nửa, Bi lại lấy tay *che mưa* cho chữ.
 # giai
 trung | HX.dung.gi | Cánh cửa mở ra. Ông định gắt.
@@ -85,7 +85,7 @@ rong *giay | TR.nhay.ct^nhay CS.mua.ct BR.nhay.ct^nhay | Cả phố nhảy múa 
 trung | HX.om.kh@-.3 BIM.om.ng@.3 | Ông ôm Bi, ôm luôn cả tấm bảng.
 trung | BS.cam.ct@-.45 HX.dung.sm@.45 | Bác sĩ tặng ông cái máy trợ thính, to bằng cái nút áo.
 # ket
-PC rong | N2.vay.ct@-.95^cam=Tấm_bảng_viết_tay HX.dung.ct@0 N7.vay.ct@.95^cam=Tấm_bảng_viết_tay | Từ đó, ai gặp ông cũng *giơ bảng* lên chào.
+PC rong | N2.vay.ct@-.95^cam=Tấm_bảng_viết_tay^chu=CHÀO_ÔNG_Ạ! HX.dung.ct@0 N7.vay.ct@.95^cam=Tấm_bảng_viết_tay | Từ đó, ai gặp ông cũng *giơ bảng* lên chào.
 trung | HX.vay.ct^not | Ông vui quá. Ông chào sáng, chào trưa, chào chiều.
 rong | HX.vay.ct@-.6 %Gà_trống_và_gà_mái@.6*1.3 | Ông chào cả người, chào luôn cả gà.
 PC~trua rong | N5.dung.da N2.dung.da N8.dung.xiu | Trời nắng một tháng trời, *không một giọt mưa*.

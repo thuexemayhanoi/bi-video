@@ -34,7 +34,7 @@ trung | TI.noi.nt@-.45 BI.dung.ng@.45 | Tí khuyên: Cậu im đi một buổi t
 trung | BI.dung.da@0^run =Đồng_hồ_bấm_giờ@.6,.2*2 | Bi thử im. Được *bốn giây*.
 # rac
 NH rong | TR.dung.nn@-.5 NVN.dung.ct@.5 | Rồi một hôm, ngân hàng *tăng giá*.
-can | NVN.cam.cg^cam=Tấm_bảng_viết_tay^cocam.7 | Một phút im lặng, từ một đồng, lên *mười đồng*!
+can | NVN.cam.cg^cam=Tấm_bảng_viết_tay^cocam.7^chu=IM_1_PHÚT~10_ĐỒNG | Một phút im lặng, từ một đồng, lên *mười đồng*!
 PC rong | N1.dung.cg N4.dung.cg N6.dung.cg N8.dung.cg | Cả phố bắt đầu câm như hến.
 PC trung | SH.gocua.cg@-.4 N7.dung.nt@.45 | Anh giao hàng tới cửa, không gọi, chỉ đứng *nhìn chằm chằm* vào nhà người ta.
 QB trung | N3.chi.ct@-.4 ME.gat.ct@.45 | Ăn bún, người ta *chỉ tay*. Mua rau, người ta *gật đầu*.

@@ -6,7 +6,7 @@ tukhoa: hát lạc là lạc đường, bi đến rồi, phim hoạt hình 3d, t
 hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #HatDo #Shorts
 ghim: Bạn hát dở tới cỡ nào? Chấm điểm từ 1 tới lạc sang nước khác 😂🎤
 bia: HÁT SAI/LÀ BIẾN MẤT
-bia_canh: 6
+bia_canh: 57
 # mo
 QT rong+ | N3.mua.ct^not | Ở vùng này, đừng có dại mà hát *sai nhạc*.
 trung | N3.mua.ct^not^cam=Micro | Đang hát rất hăng, mà lạc một nốt thôi...
@@ -15,7 +15,7 @@ DR rong! *bui | N3.dung.nn^no %Trâu_và_nghé@.9,-.4 | Bạn *bay sang chỗ kh
 # vd
 PT trung | BO.mua.ct^not | Bố tắm, bố hát. Tới đoạn cao trào, bố lên không nổi.
 trung! | BO.mua.gao^bien | Vút! !!VÚT!
-CH rong! | BO.dung.ng@0^no BR.lui.nn@-.95 N4.omb.ct@.95 | Bố đứng *giữa chợ*, trên người quấn mỗi cái khăn tắm.
+CH rong! *bong | BO.dung.ng@0^no BR.lui.nn@-.95 N4.omb.ct@.95 | Bố đứng *giữa chợ*, trên tóc còn nguyên một đống bọt xà phòng.
 can | BO.vay.ng | Bố cười trừ: Chào bà con, tôi đi mua... mớ rau.
 PK trung | ME.ngoi.sm^not =Điện_thoại@.5,.4*2.4 | Mẹ hát ru Mít, sai có nửa nốt.
 PC rong! | ME.ngoi.nn^no@-.4 =Sofa_gỗ@0,-.3 HX.lui.nn@1.0,.2 | Vút! Cả mẹ, cả ghế, sang ngồi giữa sân nhà ông hàng xóm.
@@ -57,7 +57,7 @@ trung | TR.noi.ct@0^cam=Loa_karaoke | Bác trưởng thôn khiêng ra cái loa t
 trung | CS.mua.da^not | Cô hát. Cô cố hát sai. Mà cô hát hay quá, *sai không nổi*!
 rong! | TR.mua.gao@-1^bien N1.mua.gao@0^bien BO.mua.gao@1^bien | Mấy người khác hát đại. Vút! Vút! Vút!
 HO rong! | TR.boi.gao@0/-.45^no | Bác trưởng thôn rơi xuống *ao*.
-MN rong! | BO.dung.ng^no | Bố lại lên nóc nhà. May mà lần này bố mặc đủ đồ.
+MN rong! | BO.dung.ng^no | Bố lại lên nóc nhà. May mà lần này bố *tắm xong* rồi.
 CH~dem rong! | XO.dung.xiu^no@0 =Sạp_cá@.7,-.3 | Bác xe ôm cắm đầu vào sạp cá.
 PC~dem trung | N4.quy.kh | Mẹ em bé khuỵu xuống, khóc không thành tiếng.
 # lang
@@ -85,7 +85,7 @@ can | ME.dung.nn | Mẹ rơi luôn cái muôi.
 trung | EB.an.sm@0 =Tô_bún@.0,.45 | Mẹ chưa kịp hiểu gì, em bé đã húp hết nửa tô.
 PC~dem rong *giay | N4.om.kh@-.3 EB.om.ct@.2 TR.votay.ct@1.0 | Cả phố vỡ òa. Mẹ em ôm em, ôm luôn cả Bi.
 # ket
-PC rong | BI.noi.th@-.45 =Tấm_bảng_viết_tay@.45,-.1 | Từ đó, Bi mở dịch vụ: *Xe ôm bằng miệng*.
+PC rong | BI.noi.th@-.45 =Tấm_bảng_viết_tay@.45,-.1^chu=XE_ÔM~BẰNG_MIỆNG | Từ đó, Bi mở dịch vụ: *Xe ôm bằng miệng*.
 trung | N2.vay.ct@-.45^cam=Vali BI.mua.gao@.45^cam=Micro | Muốn đi đâu, chỉ cần nắm tay Bi, nghe một câu.
 trung | N2.dung.da^bien | Tới nơi an toàn. Có điều hơi *đau tai*.
 QT rong | CS.dung.cm@-.45 BI.dung.ng@.45 | Người khách thích nhất, là cô ca sĩ.

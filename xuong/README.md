@@ -51,3 +51,12 @@ Danh sách mã bối cảnh, vai, động tác, nét mặt nằm ở đầu `dic
 ## Công thức kể chuyện
 
 Luật lạ → vài ví dụ buồn cười → chỗ dở của Bi → rắc rối → lúc nguy → chỗ dở hóa ra lại là cách giải → kết ấm hoặc bất ngờ. Khoảng 730–770 chữ, 65–80 cảnh. Không chê ngoại hình, vùng miền, bệnh tật; không có việc nguy hiểm để trẻ bắt chước.
+
+## Ghi thêm
+
+- `=Tấm_bảng_viết_tay@.6,0^chu=HÉT_HỘ~MIỄN_PHÍ`: ghi chữ riêng lên biển, bảng, lá thư, tờ lịch (`ngày~thứ~tháng`), bộ đếm. Dấu `~` là xuống dòng.
+- `"CÔ_ƠI"@0,.1/2.0*.8`: chữ nổi. Chữ dài tự bẻ dòng, tự nâng lên trên đầu người và tự thu cho vừa khung.
+- Đồ đi liền với động tác được tự thêm: `xemay` có xe máy, `dapxe` có xe đạp, `quet` có chổi (trừ khi đã `^cam=` món khác), `trong` có trống, `be` có em bé.
+- `ngoi`: trong nhà tự có ghế, ngoài trời tự ngồi bệt; đặt cạnh ghế, sofa, giường, võng, thuyền… thì ngồi lên món đó. Ép bằng `^ghe` hoặc `^bet`.
+- Thuyền, thúng chai, phao, cảnh bơi: sân khấu tự dời ra mặt nước.
+- `may-nhanh.js`: trong một cảnh máy quay đứng yên, nên nền và bóng của nền chỉ vẽ một lần; mỗi khung chỉ tô lại vùng có vật động. Ảnh khớp từng điểm ảnh với cách vẽ đủ.

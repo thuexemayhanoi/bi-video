@@ -27,11 +27,12 @@ def mon(tk):
             if v not in DV: raise Loi(f'không có đồ vật: {v}')
         elif k == 'd2': v = DIEN[v]
         elif k == 'm2': v = MAT[v]
+        elif k == 'chu': v = v.replace('_', ' ').replace('~', '\n')
         elif k in ('mau', 'sang', 'khoi') and v.startswith('#'): pass
         elif v: v = float(v)
         else: v = True
         if k == 'phu': o['phu'] = 1
-        elif k not in ('to', 'nho', 'no', 'bien', 'nang', 'roi', 'nhay', 'run', 'lac', 'xoay', 'quay', 'nghieng', 'lo', 'bay', 'nam', 'di', 'toi', 'sang', 'mau', 'song', 'not', 'tim', 'hoi', 'than', 'bong', 'zz', 'ngu', 'khoi', 'lua', 'dien', 'gio', 'cam', 'doi', 'cocam', 'codoi', 'd2', 'm2'): raise Loi(f'thuộc tính lạ ^{k}')
+        elif k not in ('to', 'nho', 'no', 'bien', 'nang', 'roi', 'nhay', 'run', 'lac', 'xoay', 'quay', 'nghieng', 'lo', 'bay', 'nam', 'di', 'toi', 'sang', 'mau', 'song', 'not', 'tim', 'hoi', 'than', 'bong', 'zz', 'ngu', 'khoi', 'lua', 'dien', 'gio', 'cam', 'doi', 'cocam', 'codoi', 'd2', 'm2', 'chu', 'ghe', 'bet'): raise Loi(f'thuộc tính lạ ^{k}')
         else: f.append([k, v])
     dm = con.split('^')[0].split('.')[1:]
     if yy: o['y'] = float(yy[1])
@@ -210,7 +211,12 @@ def main(thu, tam=None):
                 if re.search(r'[,.!?:;…]["”]?$', x[0]): break
             if het and (n >= 16 or i + 1 == len(W) or n + sau > 72) or phay and n + sau > 72 or n + (len(W[i + 1][0]) if i + 1 < len(W) else 0) > 78: S.append([cu[0][1], b, ' '.join(x[0] for x in cu)]); cu = []
         if cu: S.append([cu[0][1], cu[-1][2], ' '.join(x[0] for x in cu)])
+        i = 1
+        while i < len(S):   # phụ đề quá ngắn thì nhập vào câu trước
+            if (S[i][1] - S[i][0] < .8 or S[i - 1][1] - S[i - 1][0] < .6) and len(S[i - 1][2]) + len(S[i][2]) < 88: S[i - 1][1] = S[i][1]; S[i - 1][2] += ' ' + S[i][2]; del S[i]
+            else: i += 1
         for a, b in zip(S, S[1:]): a[1] = min(b[0] - .02, max(a[1] + .25, a[0] + .9))
+        if S: S[-1][1] = min(dai, S[-1][1] + .8)
         def dong(s):
             if len(s) <= 42: return s
             w = s.split(); k = min(range(1, len(w)), key=lambda k: abs(len(' '.join(w[:k])) - len(' '.join(w[k:])))); return ' '.join(w[:k]) + '\n' + ' '.join(w[k:])

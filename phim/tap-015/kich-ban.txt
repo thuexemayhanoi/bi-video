@@ -81,7 +81,7 @@ PC~sang rong | N2.quet.ct@-.8 BI.dung.cm@0 XO.quet.ct@.8 | Nước rút. Cả ph
 trung | BI.noi.nt | Còn Bi thì mất tiếng, nói phều phào *cả tháng*.
 PC trung | ME.nhay.ct@-.4^nhay BO.nhay.ct@.45^nhay | Nhà Bi tụt xuống còn *một tầng*. Bố mẹ mừng muốn khóc.
 trung | BO.dung.sm@0 | Từ nay đi vệ sinh, có *ba bước chân*!
-trung | MI.noi.cg@-.4 BI.dung.cm@.45^cam=Tấm_bảng_viết_tay | Mít còn tiếc: Giá mà anh Bi mất tiếng *sớm hơn* mấy tầng.
+trung | MI.noi.cg@-.4 BI.dung.cm@.45^cam=Tấm_bảng_viết_tay^chu=CON~XIN_LỖI_MẸ | Mít còn tiếc: Giá mà anh Bi mất tiếng *sớm hơn* mấy tầng.
 MN rong | BL.ngoi.sm@-.4 %Mèo_đen@.4*1.2 | Bà cụ thì ở tầng ba mươi, ngắm cảnh, thích lắm.
 trung | HX.noi.gao@0^song | Chỉ có điều, bây giờ muốn hỏi thăm bà, cả phố phải *hét lên*.
 PC xa! | =Nhà_mọc_tầng@-.7,-.9*1.5^to1.15 =Nhà_mọc_tầng@.7,-.9*1.4^to1.2 | Bà ơi! *Bà ăn cơm chưa?* Bụp! Bụp! Bụp!

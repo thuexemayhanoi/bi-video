@@ -12,7 +12,7 @@ LH rong+ | H1.dung.nt@-.8 H3.dung.nt@0 H5.dung.nt@.8 | Khịt khịt... Có mùi
 trung | H1.nhin.nt@0 | Ở chỗ khác, là có ai quên tắt bếp.
 trung | H4.dung.buon@0^khoi | Còn ở trường của Bi, là có ai đó đang... *buồn*! !!KHÉT!
 # vd
-LH trung | H4.dung.kh@-.3^khoi^cam=Bài_kiểm_tra | Bị hai điểm: mùi *cơm cháy*.
+LH trung | H4.dung.kh@-.3^khoi^cam=Bài_kiểm_tra^chu=2 | Bị hai điểm: mùi *cơm cháy*.
 trung | TEH.dung.buon@0^khoi | Bị mẹ thu điện thoại: mùi *cao su cháy*.
 rong | H1.dung.buon@-.9^khoi H2.dung.buon@0^khoi H6.dung.buon@.9^khoi | Hôm trả bài thi giữa kỳ, cả trường khét lẹt, *xe cứu hỏa* chạy tới hai lần.
 PC trung | N3.dung.kh@0^khoi | Anh kia bị người yêu bỏ. Khét cả một dãy phố.

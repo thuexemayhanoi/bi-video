@@ -37,8 +37,8 @@ trung | SH.dung.xiu@-.3 =Bậc_thang_đá@.5,-.3*1.2 | Hồi trước, anh đưa
 trung | SH.noi.ng@0 | Anh nói vọng lên: Bà ơi, *khi nào có thang máy* cháu lên nhé!
 trung | BL.ngoi.buon@0 | Ba tháng rồi, bà không nhận được lá thư nào.
 PC trung | =Hòm_thư@0,-.1*1.4 | Thư của bà, *đầy ắp* cả cái hòm ở chân dốc.
-trung | SH.cam.so@0^cam=Lá_thư | Rồi một hôm, có lá thư viền đỏ. Ngoài ghi: *Khẩn*!
-trung | SH.noi.so@-.45^cam=Lá_thư TR.dung.so@.45 | Bác trưởng thôn đọc dấu bưu điện: Con trai bà về, tàu ghé ga *đúng mười phút*, chiều nay!
+trung | SH.cam.so@0^cam=Lá_thư^chu=KHẨN! | Rồi một hôm, có lá thư viền đỏ. Ngoài ghi: *Khẩn*!
+trung | SH.noi.so@-.45^cam=Lá_thư^chu=KHẨN! TR.dung.so@.45 | Bác trưởng thôn đọc dấu bưu điện: Con trai bà về, tàu ghé ga *đúng mười phút*, chiều nay!
 # khung
 PC~chieu trung | TR.noi.gao@0^cam=Loa_cầm_tay^cocam.62^song | Bác bắc loa gọi: *Bà ơi! Con bà về!* Mà gió trên đồi to quá, bà không nghe.
 PC:doc~chieu rong | XO.day.da@-.6 =Bậc_thang_đá@.5,-.3*1.3 | Bác xe ôm lấy đà, phóng lên!

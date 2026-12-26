@@ -14,7 +14,7 @@ trung! *gio | BO.dung.nguu^nam1.0^zz =Gối@.8,.1/.4^lo.5 | Khò một cái, là
 # vd
 SN trung *gio | MI.dung.nguu@-.35^ngu =Dây_phơi@.5,-.3 | Mít ngáy nhè nhẹ, vừa đủ phơi khô đồ.
 DL trung *gio | ME.dung.nguu@-.45^ngu =Con_diều@.6,0/1.6^lo.2 | Mẹ ngáy êm êm, đủ thả một con diều.
-SB rong *gio | BO.dung.nguu@-.5^ngu =Thúng_chai@.7,-.1^lac | Bố ngáy thì đẩy được cái thúng ra giữa sông.
+SB rong *gio | BO.dung.nguu@.1/.12^ngu =Thúng_chai@.1,-.15*1.1^lac | Bố ngáy thì đẩy được cái thúng ra giữa sông.
 trung | BO.dung.tinh@.2^than =Thúng_chai@.2,-.2 | Có điều bố ngủ quên trong thúng, nên bố cũng ra giữa sông luôn.
 SN trung *gio | BA.dung.nguu@-.45^ngu =Quạt_nan@.5,.3*1.8^lo.3 | Bà ngoại ngáy khe khẽ, khỏi cần quạt nan.
 trung | ME.noi.gi^song@-.45 MI.omb.ct@.45 | Mẹ phải đứng trên bờ gọi về ăn cơm.
@@ -38,7 +38,7 @@ DL trung | N8.noi.gi^song@-.45 N2.dung.gi@.45 | Rồi một bữa, có người 
 can | N8.noi.gi | Ông đó ngáy gì mà *điếc cả tai*!
 trung | N2.noi.gi N5.gat.gi | Người thứ hai nói theo. Rồi người thứ ba.
 rong | N2.chi.gi@-1.0 N8.chi.gi@-.35,-.3 N5.chi.gi@.35,.2 HX.dung.buon@1.1 | Cả làng kéo nhau tới, bắt ông phải ngủ cho *im*.
-trung | TR.viet.gi@-.45 =Tấm_bảng_viết_tay@.45,-.1 | Còn treo cả tấm bảng: Cấm ngáy sau chín giờ!
+trung | TR.viet.gi@-.45 =Tấm_bảng_viết_tay@.45,-.1^chu=CẤM_NGÁY~SAU_9_GIỜ! | Còn treo cả tấm bảng: Cấm ngáy sau chín giờ!
 trung | EB.dung.nguu/.1^zz@0 =Nôi_em_bé@.0,-.35*1.2 | Em bé trong nôi nghe vậy, sợ quá cũng nín ngáy luôn.
 can | HX.dung.buon | Ông không cãi câu nào.
 trung | HX.dung.buon^quay | Ông lẳng lặng đi vào nhà, đóng cửa lại.
@@ -47,7 +47,7 @@ trung | HX.ngoi.xiu@-.2 =Ấm_trà@.5,.3*1.6 | Uống trà đặc mà thức. Ng
 can | HX.dung.xiu | Lấy tay banh hai con mắt ra, mà thức.
 # khung
 DL rong | NO.dung.nn@-.7 =Cối_xay_gió@.7,-.9*1.2 | Sáng ra, *cối xay gió* đứng im.
-SB rong | ND.day.da@-.9 =Thuyền_gỗ@.4,-.2*1.1 | Mười chiếc thuyền nằm lì một chỗ.
+SB rong | ND.dung.buon@.1,0/.45 =Thuyền_gỗ@0,-.2*1.1 | Mười chiếc thuyền nằm lì một chỗ.
 SN trung | MI.dung.da@-.45 =Con_diều@.5,.2*1.2 | Diều của Mít nằm bẹp dưới đất như cái bánh đa.
 DL~trua rong | N2.dung.da N5.dung.da N7.dung.da | Trời nóng như cái lò, không một ngọn gió.
 BE trung | ME.dung.buon@-.4 =Nồi_cơm@.45,.1*1.4 | Nhà nào cũng hết gạo, hết cá.
@@ -59,7 +59,7 @@ trung | HX.ngoi.tinh | Nhưng mà lâu quá không ngủ, ông *quên cách ng�
 NX~dem trung | CS.mua.ct^not@-.45 HX.dung.tinh@.45 | Cô ca sĩ hát ru. Ông vỗ tay theo.
 trung | BA.quet.cm@-.45^cam=Quạt_nan HX.dung.tinh@.45 | Bà ngoại quạt cho ông. Ông khen mát quá, rồi thức tiếp.
 trung | %Thỏ@-.55*1.4^nhay HX.dem.tinh@.4 | Đếm cừu không có cừu, phải đếm đỡ thỏ. Tới con thứ *hai ngàn*, vẫn tỉnh queo.
-trung | NS.noi.nt@-.45 HX.dung.tinh@.45 | Mời cả bác nhé sĩ tới, vì ông há miệng to quá, tưởng đau răng.
+trung | NS.noi.nt@-.45 HX.dung.tinh@.45 | Mời cả bác nha sĩ tới, vì ông há miệng to quá, tưởng đau răng.
 # lang
 trung | MI.khoc.kh BI.dung.buon | Mít khóc: Anh Bi ơi, em đói.
 can | BI.dung.buon | Bi nhìn đôi mắt thâm quầng của ông, mà thương.
@@ -82,7 +82,7 @@ SB rong *gio | ND.vay.ct@.1,0/.45^run =Thuyền_gỗ@0,-.2*1.1^lac | Mười chi
 DR rong *gio | %Đàn_chuột@.2,0/.6^bay2.2^run*1.5 | Lũ chuột bay thẳng qua *làng bên*.
 trung | N3.omb.ct =Dây_phơi@0,-.35 N6.vay.ct | Quần áo khô trong ba giây. Có điều, khô xong thì bay mất.
 DL rong *gio | NO.omb.ct@-1 TR.omb.ct@0,-.2 N7.votay.ct@1 | Cả làng ôm nhau reo hò.
-trung | TR.viet.ct@-.45 =Tấm_bảng_viết_tay@.45,-.1 | Bác trưởng thôn viết lại tấm bảng: *Giữ yên lặng, cho ông ngủ*.
+trung | TR.viet.ct@-.45 =Tấm_bảng_viết_tay@.45,-.1^chu=SUỴT!~ÔNG_ĐANG_NGỦ | Bác trưởng thôn viết lại tấm bảng: *Giữ yên lặng, cho ông ngủ*.
 # ket
 NX~dem trung | N2.cam.sm^cam=Tô_bún HX.dung.sm N7.cam.sm^cam=Bánh_sinh_nhật | Từ đó, nhà nào nấu món ngon cũng mang sang cho ông.
 can | HX.dung.ng | Ông vẫn khó tính lắm, nhưng mà ngủ thì *cười mỉm*.

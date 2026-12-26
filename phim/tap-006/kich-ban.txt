@@ -6,7 +6,7 @@ tukhoa: tiếng cười mua kẹo, bi đến rồi, phim hoạt hình 3d, truy�
 hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #TiemKeo #Shorts
 ghim: Tiếng cười của bạn nghe giống cái gì? Tả thử xem 😂🍬
 bia: MUA KẸO BẰNG/TIẾNG CƯỜI
-bia_canh: 47
+bia_canh: 55
 # mo
 TH rong+ | CK.vay.ct@-.45 =Quầy_hàng@.5,-.3 =Hũ_kẹo@.5,-.2/.95*1.2 | Đầu phố có một tiệm kẹo rất lạ.
 trung | N1.dung.nn@-.45^cam=Ví CK.gat.cm@.45 | Đưa tiền, cô chủ *không lấy*.
@@ -49,7 +49,7 @@ trung | CK.dung.buon@-.4 =Hũ_kẹo@.45,-.1*1.7^mau#7a7a6a | Kẹo trong hũ cũ
 # khung
 TH rong | CK.dung.buon@0 =Quầy_hàng@.0,-.6 | Tiệm vắng tanh, không còn ai tới.
 can | CK.dung.kh | Cô chủ tiệm cũng quên mất cười là thế nào.
-trung | CK.noi.buon@-.45 =Tấm_bảng_viết_tay@.45,-.1 | Cô treo bảng: Mai *đóng cửa*.
+trung | CK.noi.buon@-.45 =Tấm_bảng_viết_tay@.45,-.1^chu=MAI~ĐÓNG_CỬA | Cô treo bảng: Mai *đóng cửa*.
 CV rong | TR.noi.so@-1 N1.dung.buon@0,-.2 N4.dung.buon@1 | Cả phố hoảng hồn. Phố mà không có tiệm kẹo thì còn gì là phố?
 trung | HX.noi.buon | Tới ông hàng xóm khó tính cũng nói: Kẹo gừng của tôi thì sao?
 trung | NHS.vay.ct | Bác trưởng thôn mời hẳn *nghệ sĩ hài* về.
@@ -89,6 +89,6 @@ trung | %Vịt@0*1.6^nhay | Con vịt nhà bên cũng được thuê, làm *ca s
 LH trung | H1.noi.ng BIH.dung.ct | Tụi bạn giờ còn xin Bi dạy cách cười *éc* sao cho đúng.
 SN trung | BI.an.ct@0 =Hũ_kẹo@-.7,-.1*1.5 =Hũ_kẹo@.7,-.1*1.5 | Bi ăn kẹo sáng, ăn kẹo trưa, ăn kẹo tối.
 can | BI.dung.da | Tới cuối tháng... Bi ôm má: *Ui da!*
-TX trung | NS.noi.ct@-.45 BI.dung.so@.45 | Bi đi nhé sĩ. Hỏi khám răng hết bao nhiêu tiền?
+TX trung | NS.noi.ct@-.45 BI.dung.so@.45 | Bi đi nha sĩ. Hỏi khám răng hết bao nhiêu tiền?
 can | NS.dung.cg | Nha sĩ cười: Ở đây chú không nhận tiền.
 can! | BI.khoc.kh | Chú chỉ nhận... *tiếng khóc*! !!HU HU HU! +.5s

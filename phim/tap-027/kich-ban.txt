@@ -71,7 +71,7 @@ trung | MI.dung.kh@.2^mau#9ccf86 =Luống_rau@-.6,-.3 | Rồi chiếc lá ấy h
 trung! *lapl | MI.khoc.kh@.3^di-.2 BI.dung.ct@-.4 | *Anh Bi!* Mít nhào ra, hồng rực! !!MÍT ĐÂY RỒI!
 trung | BI.om.kh@-.2 MI.om.kh@.25 | Bi ôm em: Từ giờ em xanh, em *nói anh nghe* nhé.
 trung | ME.om.kh@-.3 MI.om.kh@.15 BO.om.kh@.6 | Mẹ xin lỗi Mít. Bố xin lỗi Mít. Bà ngoại dúi cho Mít *hai cái bánh*.
-rong | BI.dapxe.ct@-.1 MI.ngoi.ct@.5,-.05/.35 | Bi chở Mít một vòng khắp phố. Mít ngồi sau, *bấm chuông không ngừng*!
+rong | BI.dapxe.ct@-.1 MI.ngoi.ct@.30,-.34/.40 | Bi chở Mít một vòng khắp phố. Mít ngồi sau, *bấm chuông không ngừng*!
 # ket
 PC rong | N1.noi.ng@-.45 N6.dung.nn@.45 | Từ đó, ai thấy mình xanh xanh, thì nói thẳng: *Tớ ghen với cậu đấy!*
 trung | N1.omb.ct@-.45 N6.omb.ct@.45 | Nói xong, hết xanh. Lạ thật.

@@ -8,27 +8,27 @@ ghim: Cho mượn tên một ngày, bạn đổi tên với ai? Tôi thì đổi
 bia: CHO MƯỢN TÊN/MẤT LUÔN
 bia_canh: 41
 # mo
-PC rong+ | TI.noi.ct@-.45 TEH.noi.ct@.45 =Bảng_tên_phát_sáng@0,-.2 | Cho tớ mượn cục tẩy nhé! Ừ. Cho tớ mượn cái tên nhé! *Ừ*.
-can | =Bảng_tên_phát_sáng@0^sang | Bạn không nghe nhầm đâu. Ở phố của Bi, *tên cũng cho mượn được*!
+PC rong+ | TI.noi.ct@-.45 TEH.noi.ct@.45 =Bảng_tên_phát_sáng@0,-.2^chu=TÊN_TỚ | Cho tớ mượn cục tẩy nhé! Ừ. Cho tớ mượn cái tên nhé! *Ừ*.
+can | =Bảng_tên_phát_sáng@0^sang^chu=BI | Bạn không nghe nhầm đâu. Ở phố của Bi, *tên cũng cho mượn được*!
 trung | BI.noi.ct@0 | Tháo ra, đeo vào, dùng *đúng một ngày*.
 # vd
 LH trung | TEH.noi.cg@-.45 H1.dung.th@.45 | Thằng Tèo chưa học bài, mượn tên bạn lớp trưởng.
 trung | TN.noi.nt@-.45 TEH.dung.so@.45 | Thầy gọi: Lớp trưởng! Lên bảng, *giải bài khó nhất*!
 can | TEH.dung.xiu | Nó quên mất chuyện đó.
-PC trung | N1.noi.cg@-.4^cam=Bảng_tên_phát_sáng^cocam.6 GD.dung.th@.5 | Có anh nhân viên, mượn tên ông giám đốc để đi trễ.
+PC trung | N1.noi.cg@-.4^cam=Bảng_tên_phát_sáng^cocam.6^chu=GIÁM_ĐỐC GD.dung.th@.5 | Có anh nhân viên, mượn tên ông giám đốc để đi trễ.
 rong | N1.dung.xiu@0 N2.chi.gi@-.9 N5.chi.gi@.9 N8.chi.gi@.4,-.4 | Vừa tới cổng, *hai mươi người* chạy ra đòi nợ.
 BE trung | BO.noi.ct@-.4 ME.dung.th@.45 | Bố thì mượn tên mẹ, để thử làm mẹ một ngày.
 rong | MI.noi.gao@-1^song BI.noi.gao@-.4,-.2^song BO.dung.xiu@.6 | Mẹ ơi cái tất! Mẹ ơi cái bút! Mẹ ơi *nó đánh con*!
 can | BO.dung.xiu | Chín giờ sáng, bố *xin trả lại*.
 PC trung | N4.noi.cg@-.45 N7.dung.gi@.45 | Có cô mượn tên cô hoa hậu, đi tới đâu cũng bị *xin chữ ký*, tới gãy cả bút.
-PC trung | HX.dung.gi@-.35 =Bảng_tên_phát_sáng@.5,.1*1.4 | Ông hàng xóm khó tính thì treo bảng: Tên cho thuê, *năm nghìn một giờ*.
+PC trung | HX.dung.gi@-.35 =Bảng_tên_phát_sáng@.5,.1*1.4^chu=5_NGHÌN~MỘT_GIỜ | Ông hàng xóm khó tính thì treo bảng: Tên cho thuê, *năm nghìn một giờ*.
 trung | HX.dung.buon@0 | Tới giờ chưa ai thuê.
 # bi
 SN can | BI.dung.ct | Còn Bi, ai mượn gì, Bi cũng cho.
 LH trung | BIH.dung.ct@-.45 TIH.dung.ct@.45 | Mượn bút, cho. Mượn dép, cho. Mượn *phần bánh*, cũng cho.
 trung | BIH.di.ng@0^di.5 | Có hôm Bi đi học về, chỉ còn mỗi cái áo với *một chiếc dép*.
-trung | TIS.noi.ct@-.45 BIH.dung.ng@.45 =Bảng_tên_phát_sáng@0,.3 | Tí mượn tên Bi, để được đá trận thứ hai.
-trung | H4.noi.cg@-.45 BIH.dung.ng@.45 =Bảng_tên_phát_sáng@0,.3 | Thằng khác mượn tên Bi, để bị phạt thay cho nó.
+trung | TIS.noi.ct@-.45 BIH.dung.ng@.45 =Bảng_tên_phát_sáng@0,.3^chu=BI | Tí mượn tên Bi, để được đá trận thứ hai.
+trung | H4.noi.cg@-.45 BIH.dung.ng@.45 =Bảng_tên_phát_sáng@0,.3^chu=BI | Thằng khác mượn tên Bi, để bị phạt thay cho nó.
 trung | ME.noi.nt@-.45 BI.dung.ct@.45 | Mẹ dặn: Cái gì cho mượn, *nhớ đòi về* nghe con.
 can | BI.gat.ng | Bi gật đầu, rồi quên luôn mẹ vừa dặn gì.
 # rac

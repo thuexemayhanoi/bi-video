@@ -6,10 +6,10 @@ tukhoa: lời xin lỗi có hạn, bi đến rồi, phim hoạt hình 3d, truy�
 hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #XinLoi #Shorts
 ghim: Nếu cả đời chỉ còn 1 lời xin lỗi, bạn để dành cho ai? 🥺
 bia: CÒN ĐÚNG/1 LỜI XIN LỖI
-bia_canh: 42
+bia_canh: 1
 # mo
-PC rong+ | BI.noi.ct@-.5 =Bộ_đếm_trên_cổ_tay@.5,.2*2.6 | Ở phố của Bi, ai sinh ra cũng có một cái máy đếm trên tay.
-can | =Bộ_đếm_trên_cổ_tay@0^sang | Trong đó có đúng *một trăm lời xin lỗi*.
+PC rong+ | BI.noi.ct@-.5 =Bộ_đếm_trên_cổ_tay@.5,.2*2.6^chu=100 | Ở phố của Bi, ai sinh ra cũng có một cái máy đếm trên tay.
+can | =Bộ_đếm_trên_cổ_tay@0^sang^chu=100 | Trong đó có đúng *một trăm lời xin lỗi*.
 trung | BI.dung.so | Dùng hết là hết. Cả đời, *không nói được nữa*! !!HẾT LÀ HẾT!
 # vd
 PC trung | XO.cui.ng@-.3 =Xe_máy@.6,-.1 | Bác xe ôm hiền quá, đi trễ một phút cũng xin lỗi.
@@ -28,27 +28,27 @@ trung | BI.cui.ng@-.4 %Đàn_chuột@.5,.2*1.2 | Bi xin lỗi con chuột, vì l
 PC trung | BI.cui.ng@-.4 =Cột_điện@.4,-.1 | Bi đâm vào cột điện, cũng xin lỗi *cột điện*.
 BE trung | BI.cui.ng@-.4 =Nồi_cơm@.45*1.5 | Bi làm cháy cơm, Bi xin lỗi... *cái nồi*.
 trung | BI.cui.ng@-.45 BD.cui.bt@.5 | Có hôm Bi giẫm phải cái bóng của mình, Bi xin lỗi luôn cả nó.
-can | =Bộ_đếm_trên_cổ_tay@0^run | Mới mười tuổi, máy đếm của Bi còn đúng... *hai*.
+can | =Bộ_đếm_trên_cổ_tay@0^run^chu=2 | Mới mười tuổi, máy đếm của Bi còn đúng... *hai*.
 SN trung | ME.noi.so@-.45 BI.dung.so@.45 | Mẹ dặn: Từ giờ đi đứng cho cẩn thận nghe con!
 rong | BI.ron.so@-.8^di.8 =Bình_hoa@.9,-.2 | Bi đi rón rén. Ăn rón rén. Thở cũng rón rén.
 trung! | BI.nga.nn@0 HX.dung.gi@.8,-.2 | Rồi Bi vấp cục đá, ngã trúng chân ông hàng xóm.
-can | =Bộ_đếm_trên_cổ_tay@0^lac | Tách! Còn đúng *một*. !!CÒN 1!
+can | =Bộ_đếm_trên_cổ_tay@0^lac^chu=1 | Tách! Còn đúng *một*. !!CÒN 1!
 # rac
 PK rong | =Bình_gốm_lớn@.6,-.4*.8 ME.dung.sm@-.4 | Trong nhà Bi có một cái bình rất quý.
 trung | ME.om.sm@0 =Bình_gốm_lớn@.65,-.1*.6 | Đó là quà bà ngoại tặng mẹ, ngày mẹ đi lấy chồng.
 trung | TI.chay.ct@-.7 BI.chay.ct@.2 =Quả_bóng_đá@.8,.3^nhay | Chiều đó, Tí sang chơi. Hai đứa đá bóng *trong nhà*.
 trung! | BI.dabong.ct@-.4 =Quả_bóng_đá@.3,.2/.9^xoay3 | Bi sút một cú rất đẹp.
-trung! | =Bình_gốm_lớn@0*.8^no BI.lui.so@.95,-.2 | *Choang!* !!CHOANG!
+trung! | =Bình_gốm_lớn@0*.8^bien BI.lui.so@.95,-.2 | *Choang!* !!CHOANG!
 can | BI.dung.so^run | Tim Bi rớt xuống tận gót chân.
 rong | ME.dung.nn@-.9 TI.dung.so@.1 BI.dung.so@.9 | Mẹ chạy ra. Mẹ nhìn đống mảnh vỡ, run run hỏi: Ai làm?
-can | =Bộ_đếm_trên_cổ_tay@0^sang | Bi nhìn cổ tay. Còn *một lời* thôi.
+can | =Bộ_đếm_trên_cổ_tay@0^sang^chu=1 | Bi nhìn cổ tay. Còn *một lời* thôi.
 can | BI.dung.so | Lỡ sau này còn chuyện to hơn thì sao?
 can | BI.dung.so^run | Miệng Bi mở ra, rồi lại ngậm vào.
 trung | BI.chi.so@-.45 TI.lui.nn@.45 | Thế là Bi... chỉ sang *Tí*.
 # khung
 trung | TI.dung.kh@0 | Tí há hốc miệng. Tí chưa hề chạm vào quả bóng.
 trung | TI.cui.kh@.4 ME.dung.buon@-.45 | Mà Tí cúi đầu: Cháu... cháu *xin lỗi cô*.
-trung | TI.di.buon@.3^di1.1 =Bộ_đếm_trên_cổ_tay@-.55,.3*2 | Tí mất một lời, thay cho Bi. Rồi Tí lẳng lặng đi về.
+trung | TI.di.buon@.3^di1.1 =Bộ_đếm_trên_cổ_tay@-.55,.3*2^chu=56 | Tí mất một lời, thay cho Bi. Rồi Tí lẳng lặng đi về.
 PN~dem trung | BIN.ngoi.tinh | Đêm đó, Bi không ngủ được.
 LH rong | TIH.ngoi.buon@-1 BIH.ngoi.buon@1 | Hôm sau, Tí *dọn sang bàn khác* ngồi.
 trung | BIH.cam.ng@-.45^cam=Gói_kẹo TIH.dung.buon@.45^quay | Bi chìa kẹo ra. Tí không lấy.
@@ -57,7 +57,7 @@ PK~toi trung | ME.quy.buon@0 =Bình_gốm_lớn@.6,-.2*.35 | Ở nhà, mẹ ng�
 can | ME.dung.kh | Mẹ không mắng ai. Mẹ chỉ sụt sịt một mình.
 trung | BI.dung.kh@-.3^bong | Bi đứng sau cánh cửa, thấy mình *nhỏ xíu*.
 # lang
-SN~dem can | BI.dung.buon =Bộ_đếm_trên_cổ_tay@.75,.2*2 | Một lời xin lỗi. Mà có tới *hai người* phải xin.
+SN~dem can | BI.dung.buon =Bộ_đếm_trên_cổ_tay@.75,.2*2^chu=1 | Một lời xin lỗi. Mà có tới *hai người* phải xin.
 trung | BI.ngoi.buon | Chia đôi ra, cũng đâu có được.
 # nghi
 can | BI.dung.nt | Rồi Bi nhớ tới bó rau của bác xe ôm.
@@ -76,7 +76,7 @@ trung | ME.noi.kh | Mẹ nói: Giờ nó còn quý hơn hồi chưa vỡ.
 SN trung | TI.noi.gi@-.45 BI.dung.so@.45 | Tí đứng ngoài cửa, nghe hết. Tí khoanh tay: Hừ.
 can | TI.dung.cm | Mà cặp của tớ nặng lắm, mai *xách tiếp* nhé.
 trung | BI.om.kh@-.2 TI.om.ct@.2 | Hai đứa ôm nhau cười, nước mũi tèm lem.
-trung! *lapl | =Bộ_đếm_trên_cổ_tay@0*1.3^sang^to1.2 | Cổ tay Bi bỗng kêu: Tách! Từ một, *nhảy lên hai*! !!CÒN 2!
+trung! *lapl | =Bộ_đếm_trên_cổ_tay@0*1.3^sang^to1.2^chu=2 | Cổ tay Bi bỗng kêu: Tách! Từ một, *nhảy lên hai*! !!CÒN 2!
 can | BI.dung.nn | Hóa ra, cứ sửa được một lỗi, là có lại một lời.
 # ket
 PC rong | N1.cam.ct^cam=Xô_nước N4.cam.ct^cam=Chổi XO.dung.kh | Cả phố nghe tin, đua nhau đi sửa lỗi cũ.
@@ -85,7 +85,7 @@ trung | HX.dung.nt@.35 BI.dung.ng@-.45 | Chỉ có ông hàng xóm, tối đó s
 can | HX.dung.ng | Ông đứng ấp a ấp úng, mặt đỏ gay.
 trung | HX.noi.ng =Bình_gốm_lớn@.65,-.1*.35 | Cái bình đó... hôm trước *ông sang mượn chổi*, ông có làm nứt sẵn rồi.
 can | HX.cui.ng | Ông... *xin lỗi*.
-can | =Bộ_đếm_trên_cổ_tay@0^lac | Tách! Chín mươi chín.
+can | =Bộ_đếm_trên_cổ_tay@0^lac^chu=99 | Tách! Chín mươi chín.
 trung | HX.dung.ct^sang | Ông sờ ngực: Ơ, nói ra *nhẹ cả người*!
 trung | BI.lui.nn@.5 HX.dung.sm@-.3 | Bi mừng quá, lùi lại một bước, giẫm trúng con Tương.
 can | BI.dung.so | Cháu xin...

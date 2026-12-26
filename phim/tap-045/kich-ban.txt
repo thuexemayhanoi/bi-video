@@ -62,7 +62,7 @@ trung | BI.nhin.nn@-.35 =Biển_hiệu@.45,-.2/.3 | Đằng xa, cuối con phố
 can | BI.dung.tinh^than | Không ai đọc được. Nhưng mà... *Bi đọc được*! !!KHOAN!
 # giai
 rong! | BI.chay.gao@-.7^di1.2 TIH.chay.nt@.2^di1 TN.chay.nt@1^di.8 | *Mọi người ơi! Lại đây!* Bi kéo cả phố chạy tới.
-trung | =Tấm_bảng_viết_tay@0,-.1*1.4 | Trên giấy viết: Ngày mai, *khai trương rạp chiếu phim*. Mời cả phố, miễn phí, suốt từ sáng tới tối.
+trung | =Tấm_bảng_viết_tay@0,-.1*1.4^chu=KHAI_TRƯƠNG~RẠP_PHIM | Trên giấy viết: Ngày mai, *khai trương rạp chiếu phim*. Mời cả phố, miễn phí, suốt từ sáng tới tối.
 trung | TB.dung.nn@-.45 TN.dung.nn@.45 | Mấy người đeo kính nhìn nhau. *Rạp... chiếu phim*?
 can | TIH.dung.nn | Khoan. Trong rạp thì...
 rong | TIH.dung.nn@-.8 TB.dung.nn@0 N4.dung.nn@.8 | Trong rạp thì *TẮT ĐÈN*! !!TẮT ĐÈN!
