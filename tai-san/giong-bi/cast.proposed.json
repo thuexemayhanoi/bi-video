@@ -1,0 +1,10 @@
+{
+  "_note":"Đề xuất để nghe thử, không phải voice bible đã duyệt. Giọng Bi là giọng tổng hợp nam trẻ, không phải giọng thu của trẻ em.",
+  "BI":{"lang":"vi","gender":"male","age":"child","role":"comic","region":"north","voice":"Adam bựa","speed":1.06,"pitch":1.2,"laugh":"Hí hí hí!"},
+  "MÍT":{"lang":"vi","gender":"female","age":"child","role":"child","region":"north","voice":"Quỳnh Anh","speed":1.04,"pitch":0.6},
+  "MẸ":{"lang":"vi","gender":"female","age":"adult","role":"mother","region":"north","voice":"Ngọc Linh"},
+  "BỐ":{"lang":"vi","gender":"male","age":"adult","role":"father","region":"north","voice":"Phạm Tuyên"},
+  "ÔNG NỘI":{"lang":"vi","gender":"male","age":"elder","role":"elder","region":"north","voice":"Thiền Tâm Đức","speed":0.95},
+  "THẦY NGHIÊM":{"lang":"vi","gender":"male","age":"adult","role":"teacher","region":"north","voice":"Minh Đức"},
+  "BÁC TRƯỞNG THÔN":{"lang":"vi","gender":"male","age":"adult","role":"official","region":"south","voice":"Thái Sơn"}
+}
