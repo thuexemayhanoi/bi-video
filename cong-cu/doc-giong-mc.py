@@ -64,7 +64,7 @@ def doc_cau(may, giong, mau, asr, lex, chu):
             tot = (diem, x, dict(seed=seed, f0=round(f0), giong_mau=round(giong_mau, 2), sai_loi=round(sai, 2), dat=bool(diem == 0)))
         if diem == 0: break
     x = rut_nghi(tot[1]); so = tp.count_syllables(chuan_hoa)
-    x = aq.stretch(x, SR, float(np.clip(CH['chu_moi_giay'] * len(x) / SR / so, 1.0, 1.13)))   # nhanh hơn giọng gốc trung bình 5%
+    x = aq.stretch(x, SR, float(np.clip(CH['chu_moi_giay'] * len(x) / SR / so, 1.09, 1.25)))   # nhanh hơn giọng gốc trung bình 15%
     return np.asarray(x, np.float32), tot[2]
 
 
