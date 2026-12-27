@@ -42,8 +42,8 @@
  "ngon_ngu": "vi",
  "ngon_ngu_tieng": "vi",
  "danh_muc": {
-  "id": 24,
-  "ten": "Giải trí"
+  "id": 1,
+  "ten": "Phim và hoạt hình"
  },
  "dinh_dang": "YouTube Shorts dọc 9:16",
  "do_phan_giai": "1080x1920",
@@ -51,8 +51,12 @@
  "phu_de": "phu-de.srt",
  "thumbnail": "thumbnail.jpg",
  "noi_dung_ai": true,
- "danh_cho_tre_em": null,
- "ghi_chu": "danh_cho_tre_em để trống: chủ kênh tự chọn khi đăng. Bật nhãn nội dung AI.",
+ "danh_cho_tre_em": false,
+ "ghi_chu": "Chủ kênh chọn: nội dung không dành cho trẻ em. Bật nhãn nội dung AI.",
  "binh_luan_ghim": "Bạn ngồi lướt được mấy tiếng rồi? Nhấc chân lên thử xem có rễ chưa 🌱😂",
- "cau_hoi": "Bạn ngồi lướt được mấy tiếng rồi? Nhấc chân lên thử xem có rễ chưa 🌱😂"
+ "cau_hoi": "Bạn ngồi lướt được mấy tiếng rồi? Nhấc chân lên thử xem có rễ chưa 🌱😂",
+ "youtube": {
+  "ma_video": "Ii_7aSCf1TQ",
+  "lich_dang": "2027-01-21T18:30:00+07:00"
+ }
 }

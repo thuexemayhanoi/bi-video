@@ -11,7 +11,7 @@ Một tập phim = một file chữ `phim/tap-XXX/kich-ban.txt`. Các bước d�
 | `thumbnail.jpg` | Ảnh bìa 1080×1920 |
 | `seo.json` | Tiêu đề, mô tả, từ khóa, hashtag, bình luận ghim, thông tin đăng |
 
-MP4 không để trong repo vì nặng. `seo.json` để trống ô `danh_cho_tre_em`: chủ kênh tự chọn khi đăng. Nhớ bật nhãn nội dung AI, vì giọng đọc là giọng AI.
+MP4 không để trong repo vì nặng. Chủ kênh đã chọn (27/12/2026): toàn kênh không dành cho trẻ em, nên `danh_cho_tre_em` là `false`. Nhớ bật nhãn nội dung AI, vì giọng đọc là giọng AI.
 
 ## Các bước
 
@@ -25,6 +25,15 @@ python3 xuong/am.py $T                                # trộn giọng, nhạc, 
 node xuong/chu.mjs $T phim/tap-001/thumbnail.jpg      # chữ chạy và ảnh bìa
 python3 xuong/ghep.py $T "Tập 001.mp4"                # ghép thành phim
 ```
+
+Trước khi đăng, gắn nút ĐĂNG KÝ động vào gần cuối phim:
+
+```sh
+node xuong/nut-dang-ky.mjs nut                        # vẽ nút một lần, dùng cho mọi tập
+python3 xuong/gan-nut.py $T/phim.json "Tập 001.mp4" nut "Tập 001 có nút.mp4"
+```
+
+Chỉ đoạn vài giây có nút bị nén lại; công cụ tự kiểm phần hình còn lại giữ nguyên từng gói. Nó tự tránh cảnh cận mặt; muốn chọn chỗ khác thì ghi thêm số giây ở cuối lệnh. Lịch đăng và mã video YouTube của từng tập nằm trong `phim/lich-dang.csv`.
 
 Xem thử nhanh: `node xuong/quay.mjs $T/phim.json $T/xem --mau 1 --w 360 --h 640 --N 1` rồi `python3 xuong/bang.py $T/xem bang.jpg`. Chia việc cho nhiều máy: thêm `--phan i/n`.
 
