@@ -29,7 +29,7 @@ trung | BIH.noi.gi@0 | Bi ngán lắm rồi. Bi đập ống heo: *Con mua bảo
 VP trung! | BI.viet.ct@-.4 GD.dung.cg@.45^cam=Hợp_đồng | Ông giám đốc chìa hợp đồng, dài mười hai trang. Bi lật trang cuối, *ký cái rẹt*. !!RẸT!
 PC trung | BI.di.ct@0^di.3 | Trời ơi, đời khác hẳn! Vỏ chuối tự lăn qua một bên. *Con ong bay ngang, cúi chào*.
 LH trung | BIH.dung.th@-.4^cam=Bài_kiểm_tra TN.dung.nt@.45 | Bi khoanh đại mười câu, *trúng mười*. Thầy đo nhiệt độ cho Bi.
-trung | BI.dabong.ct@0 | Bi sút banh ra ngoài. Banh đụng cây, đụng xe, đụng con chó, *lăn vô lưới*.
+SC trung | BI.dabong.ct@0 | Bi sút banh ra ngoài. Banh đụng cây, đụng xe, đụng con chó, *lăn vô lưới*.
 ST trung! | TIH.nga.da@-.1,.5 BIH.dung.nn@-.75 | Đúng lúc đó, sau lưng Bi có tiếng *cái oạch*. Tí té. !!OẠCH!
 trung | TIH.dung.xiu@-.4^doi=Xô_nước BIH.dung.nt@.45 | Bữa sau, xô nước rớt trúng Tí. Bữa sau nữa, *nguyên tổ ong*.
 # khung
@@ -60,6 +60,6 @@ trung | BL.noi.cm@0 | Bà cụ nói: Xui mà chia ra thì *nhỏ xíu à*. Hồi
 QT trung | TR.noi.ct@-.4 =Tấm_bảng_viết_tay@.45,.0*1.2^chu=AI_XUI~THÌ_KÊU | Từ đó phố dẹp bảo hiểm. Chỉ treo một tấm bảng: *Ai xui thì kêu*.
 ST trung | BIH.day.ct@-.4 TIH.dung.ct@.45 | Tí té, Bi kéo. Bi té, Tí kéo. *Có bữa hai đứa té chung*, thì nằm luôn, coi mây.
 trung | TEH.nga.da@-.1,.5 BIH.dung.ct@-.75 | Vỏ chuối trong sân trường giờ thất nghiệp. *Nó chỉ còn thằng Tèo*.
-VP trung | GD.dung.buon@0 | Công ty bảo hiểm ế, phải đóng cửa. Ông giám đốc bước ra ngoài, *nhìn lên tấm bảng hiệu*.
-trung! | GD.dung.nn@-.4 =Biển_hiệu@.45,-.1/1.2^nghieng.5 | Tấm bảng kêu cái *rắc*. !!RẮC!
+PC trung | GD.dung.buon@0 | Công ty bảo hiểm ế, phải đóng cửa. Ông giám đốc bước ra ngoài, *nhìn lên tấm bảng hiệu*.
+trung! | GD.dung.nn@-.4 =Tấm_bảng_viết_tay@.4,-.2/.3*1.5^nghieng.5^chu=BẢO_HIỂM~XUI_XẺO | Tấm bảng kêu cái *rắc*. !!RẮC!
 can! | GD.dung.xiu | Bán bảo hiểm cả đời. Mà ông... *quên mua cho mình*! !!BỐP! +.5s

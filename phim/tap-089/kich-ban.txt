@@ -45,7 +45,7 @@ trung | HX.dung.th@-.4^cam=Bút_chì BI.noi.so@.45 | Ông hàng xóm có một h
 PC trung | BI.ngoi.buon@0 | Bi ngồi xuống lề đường. Sáu trăm chữ chép phạt. *Ba trăm chữ Bi đẹp trai*.
 can | BI.dung.buon^than | Giá mà mình *để dành lại một ít*.
 # nghi
-trung | BI.dung.nt@-.4 =Bài_kiểm_tra@.45,.0*2 | Bi giở tập của mình ra. Trang nào cũng có chữ của Cốm. *Cốm chép từng chữ, từng chữ*.
+trung | BI.dung.nt@-.4 =Nhật_ký@.45,.0*1.8^chu=TẬP~CỦA~BI | Bi giở tập của mình ra. Trang nào cũng có chữ của Cốm. *Cốm chép từng chữ, từng chữ*.
 can! | BI.dung.nn^sang | Khoan! Cốm có nói gì đâu. Mà *mình vẫn biết bạn thương mình*. Đâu phải cứ nói mới được!
 # giai
 PC trung! | BI.chay.gao@0^di.6 | Bi chạy! Chạy về phía cái xe tải! *Vừa chạy vừa viết*! !!NHANH LÊN!

@@ -23,7 +23,7 @@ BE can | BI.dung.ct | Còn Bi, Bi là đứa *ăn mặn nhất làng*.
 trung | BI.an.sm@-.4 =Đĩa_rau@.45,.2*1.6 | Dưa hấu cũng chấm muối. Ổi cũng chấm muối. *Bánh kem cũng rắc một chút*.
 trung | ME.noi.gi@-.4 BI.dung.ng@.45 | Mẹ la: Con định *ướp xác* hả? Bi liếm ngón tay: Dạ thiếu chút nữa mẹ.
 trung | MI.dung.nt@-.4 BI.dung.th@.45^cam=Lọ_muối | Đi học, Bi đem theo hũ muối nhỏ. *Như người ta đem khăn tay*.
-trung | %Trâu_và_nghé@.3,.0*1 BI.dung.ng@-.6 | Con trâu của bác nông dân gặp Bi là *liếm mặt*. Vì mặt Bi mặn.
+DL trung | %Trâu_và_nghé@.3,.0*1 BI.dung.ng@-.6 | Con trâu của bác nông dân gặp Bi là *liếm mặt*. Vì mặt Bi mặn.
 # rac
 QT trung | TR.noi.so@0 | Rồi năm nay, bác trưởng thôn mở lá thăm ra. *Tay bác run run*.
 can! | TR.noi.gao | Năm nay... *muối*! !!MUỐI!

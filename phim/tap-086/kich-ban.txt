@@ -17,7 +17,7 @@ trung | N4.dung.xiu@-.6 =Hộp_quà@.3,.0*3 | Tới nơi, hộp *không lọt qu
 trung | LS.dung.xiu@-.5 =Hộp_quà@.4,.1*2.6 | Chú lực sĩ nhận quà của mẹ. Hộp nhỏ xíu mà nhấc không lên. *Bên trong là bí đao*, mười ký.
 VP trung | GD.dung.th@-.4 N5.dung.nt@.45 | Ông giám đốc tặng quà cuối năm cho cả công ty. *Mỗi người một hộp*.
 trung | N5.dung.xiu@0 =Hộp_quà@.45,.2*.3 | Hộp nhỏ bằng bao diêm. Có người *hắt xì một cái*, bay mất tiền thưởng.
-SN trung | BL.dung.cm@-.55^cam=Gậy_tre =Hộp_quà@.35,.0*2.8 | Bà cụ gửi cho cháu gói muối vừng. Hộp to bằng *cái xe tải*. Ông bưu tá khóc ròng.
+SN trung | BL.dung.cm@-.8,.6^cam=Gậy_tre =Hộp_quà@.45,-.3*2.4 | Bà cụ gửi cho cháu gói muối vừng. Hộp to bằng *cái xe tải*. Ông bưu tá khóc ròng.
 NX trung | HX.dung.gi@-.4 =Hộp_quà@.45,.2*.4 | Ông hàng xóm tặng quà cưới. Người ta tìm hoài không thấy. *Nó dính dưới đế giày*.
 # bi
 PK can | BI.dung.ct | Còn Bi, Bi *khoái mấy cái hộp to*.
