@@ -1,0 +1,79 @@
+tap: 54
+ten: Ngủ ngược
+tieude: Mỗi đêm ngủ dậy là trẻ đi một ngày, tới lượt bà ngoại nhỏ xíu 👵➡️👶 Bi Đến Rồi tập 54
+mota: Ở làng này, ngủ một đêm là trẻ lại một ngày. Ai cũng mê ngủ, tới mức bà ngoại ngủ thành cô bé, rồi thành em bé. Nếu bà ngủ thêm một đêm nữa thì sao?\nNếu được trẻ lại, bạn muốn dừng ở tuổi mấy?
+tukhoa: ngủ dậy trẻ lại, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, phim ngắn 3d, shorts hoạt hình, bà ngoại, tuổi thơ của bà
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #BaNgoai #Shorts
+ghim: Nếu mỗi đêm trẻ lại một ngày, bạn sẽ dừng ở tuổi mấy? Tôi dừng ở tuổi chưa biết trả hóa đơn 😴
+bia: NGỦ DẬY/TRẺ LẠI
+bia_canh: 5
+# mo
+PC rong+ | N1.ngu.bn@-.5 N5.dung.ct@.5 | Người ta nói: Ngủ nhiều cho nó *trẻ người ra*.
+trung | N7.ngu.bn@0^gia | Ở phố của Bi, câu đó là *thật*.
+trung! *sang | N7.nhay.ct@0^nhay | Ngủ một đêm, dậy... *trẻ đi một ngày*! !!Ò Ó O!
+can | N7.dung.sm | Nếp nhăn bớt một cái. *Cái gối mòn một chút*.
+# vd
+PC~sang rong | N1.ngu.sm@-.8 N4.ngu.sm@0 N6.ngu.sm@.8 | Nên ở đây, ai cũng *siêng ngủ*.
+trung | BA.dung.ct@0^tre.8 | Ngủ một năm liền, trẻ một tuổi. Ngủ ngày nữa thì *nhân đôi*.
+CH trung | BC.noi.ct@-.4 BR.noi.ct@.45 | Ngoài chợ, người ta không chào *ăn cơm chưa*. Người ta chào: *Chị ngủ tới đâu rồi*?
+VP trung | GD.dung.ct@0^tre.8 | Ông giám đốc họp là ngủ. Họp nhiều quá, giờ ông *mười hai tuổi*.
+trung | GD.noi.gi@-.4^tre.8 N3.dung.xiu@.45 | Ông vẫn mắng nhân viên. Có điều, mắng xong phải *trèo xuống ghế*.
+PC trung | N4.noi.gi@-.4 N3.dung.ng@.45^tre.8 | Có anh ngủ nướng quá, vợ dắt đi chợ, người ta khen: *Con chị ngoan ghê*.
+TX trung | N7.noi.nt@-.4^tre.8 BS.dung.nt@.45 | Có ông tới khám đau lưng. Khám xong, ông hỏi: Cháu... *được phát kẹo không*?
+TX trung | BS.noi.nt@0 | Bác sĩ dặn: Mỗi ngày *một viên thuốc thức*. Quên là *đi lại từ đầu*.
+LH trung | TN.noi.gi@0^tre.8 | Thầy Nghiêm chấm bài khuya, gục có mấy hôm, giờ học trò gọi thầy là *em*.
+trung | TN.noi.gi@-.4^tre.8 H3.omb.ct@.45 | Thầy bảo: Các em trật tự! Cả lớp dỗ: *Em nín đi, cô giáo sắp tới rồi*.
+# bi
+PN trung | BIN.ngoi.tinh@0 =Giường@0,-.3 | Còn Bi, Bi *không ngủ được*.
+trung | BIN.nhay.ct@0^nhay =Giường@0,-.3 | Tối nào Bi cũng *nhảy trên giường* tới khuya.
+trung | BIN.chay.ct@0^di.4 | Uống sữa nóng: tỉnh. Tắt đèn: tỉnh. *Nghe thầy giảng bài: hơi hơi*.
+trung | BIN.dung.ct@-.4 MIN.ngu.bn@.45 | Đếm cừu thì Bi đếm luôn ra *tên từng con*.
+LH trung | TI.noi.nt@-.4 BI.dung.ng@.45 | Bạn bè ngủ ngon, ai cũng bé tí. Bi thì *cao nhất lớp*.
+trung | TE.omb.ct@-.4^tre.8 BI.dung.buon@.45 | Tèo trêu: *Ông già* Bi ơi!
+trung | BIH.dung.buon@0*1.15 | Bi ngồi bàn đầu thì *che hết bảng*. Ngồi bàn cuối thì *đụng trần*.
+NB trung | BA.noi.ct@-.4 BI.dung.ct@.45 | Chỉ có bà ngoại bênh: Cháu bà thức khuya, để *canh nhà cho bà ngủ*.
+# rac
+NB trung | BA.ngu.sm@0 =Chõng_tre@0,-.2 | Bà thích ngủ lắm. Bà ngủ, để trong mơ *gặp lại ông*.
+trung | ME.noi.nt@-.4^cam=Túi_thuốc BA.dung.ng@.45 | Mẹ gửi thuốc thức về. Bà cất kỹ trong tủ, *để dành cho mẹ*.
+trung | BA.dung.ct@0 | Bà ngủ cả mùa hè. Tóc bà *đen dần*.
+trung | BA.nhay.ct@0^nhay^tre.8 | Hết mùa thu, bà nhảy dây *giỏi hơn Mít*.
+trung | MI.dung.nn@-.4 BA.chay.ct@.45^di.3^tre.8 | Mít khoe với bạn: *Bà ngoại tớ học chung lớp tớ đó*!
+trung | ME.dung.nn@-.4 BA.noi.ct@.45^tre.8 | Mẹ về thăm, thấy một cô bé bảy tuổi chạy ra: *Con về rồi đó hả!*
+trung | ME.dung.so@-.4 BA.ngu.bn@.45^tre.8 | Mẹ hoảng: Mẹ ơi, đừng ngủ nữa! Mà bà... *ngáp một cái*. !!NGÁP!
+# khung
+NB~toi trung | BA.ngoi.bn@0^tre | Tới mùa đông, bà bé bằng *em bé ba tuổi*.
+trung | BA.noi.bn@-.35^tre ME.dung.kh@.45 | Bà nắm tay mẹ, hỏi: *Cô ơi, cô là ai vậy?*
+can | ME.khoc.kh | Mẹ quay mặt đi, vai run run.
+TX trung | BS.noi.buon@0 | Bác sĩ nói nhỏ: Đêm nay mà bà ngủ nữa... sáng mai, bà sẽ về lại *ngày chưa sinh ra*.
+NB~toi rong | BO.dung.so@-.9 ME.dung.so@-.3 ON.dung.so@.3 HX.dung.so@.9 | Cả nhà thề: *Đêm nay, không ai được ngủ*!
+trung | BO.trong.gao@-.4 BA.dung.bn@.45^tre | Bố đánh trống. Bà ngồi *gật theo nhịp*.
+trung | ME.noi.gao@-.4^cam=Quả_bóng_đá BA.dung.bn@.45^tre | Mẹ bày trò chơi trốn tìm. Bà trốn vào chăn... *khỏi tìm luôn*.
+trung | HX.noi.gao@-.4 BA.dung.bn@.45^tre | Ông hàng xóm đọc hóa đơn tiền điện. Bà *càng buồn ngủ*.
+rong | BO.ngu.bn@-.9 ME.ngu.bn@-.3 ON.ngu.bn@.3 HX.ngu.bn@.9 | Mười hai giờ. Bố ngủ. Mẹ ngủ. Ông ngủ. *Ngủ hết sạch*. !!KHÒ KHÒ!
+# lang
+NB~toi trung | BIN.dung.tinh@-.4 BA.ngoi.bn@.45^tre | Cả nhà, chỉ còn một người thức. *Đứa không biết ngủ*.
+can | BA.dung.bn^tre | Mắt bà cứ díp lại. *Díp lại*...
+# nghi
+can | BIN.dung.nt | Bà mê ngủ, vì trong mơ *có ông*. Vậy bà cần gì để... muốn thức?
+can | BIN.dung.tinh^sang | Khoan! Bà quên hết mọi người. Nhưng có một thứ, bà kể Bi nghe *đêm nào Bi mất ngủ*!
+# giai
+NB~toi trung | BIN.noi.cm@-.4 BA.ngoi.bn@.45^tre | Bi ngồi xuống, bắt đầu kể: Ngày xưa, có cô bé tên Lụa, *bán xôi ở bến sông*.
+trung | BA.dung.nn@0^tre | Em bé dụi mắt: Lụa? *Lụa là tên em mà*!
+trung | BIN.noi.ct@-.4 BA.dung.nn@.45^tre | Bữa nọ, có anh lính ăn hết ba gói xôi, rồi thú nhận: *Tôi không có tiền*.
+trung | BA.noi.ct@0^tre | Em bé phì cười: Rồi sao nữa, rồi sao nữa?
+SB~nho rong | N1.dung.ng@-.4 BA.dung.ct@.4^tre.8 | Anh lính hẹn: Mai tôi trả. Rồi ngày nào anh cũng quên ví, *để mai còn được tới*.
+can | BA.dung.ng^tre.8 | Em bé đỏ mặt: *Ông này gian ghê*!
+NB~toi trung | BA.dung.sm@0^tre.8 | Bà nghe, mắt sáng dần. Mà lạ chưa... bà *lớn lên một chút*!
+trung | BIN.noi.ct@-.4 BA.dung.ct@.45^tre.8 | Bi kể tới đám cưới, bà hai mươi. Kể tới ngày sinh mẹ, bà *ba mươi*.
+trung | BA.noi.cm@0 | Có đoạn Bi kể sai, bà cãi: Không phải áo xanh. *Áo mẹ may, màu mận chín*!
+trung | BIN.dung.ng@-.4 BA.noi.ct@.45 | Bi gật lia lịa: Dạ, mận chín. *Bà kể tiếp đi bà*!
+rong *lapl | BIN.dung.ct@-.5 BA.dung.ct@.4 | Bà kể tiếp, Bi nghe. Kể tới đâu, *nếp nhăn về tới đó*. !!Ò Ó O!
+# ket
+NB~sang rong | ME.dung.nn@-.6 BA.dung.cm@.1 BO.dung.nn@.8 | Trời sáng. Cả nhà giật mình tỉnh dậy.
+trung | BA.noi.cm@0 | Bà ngồi đó, tóc bạc, lưng còng, cười: *Mấy đứa ngủ gì mà lắm thế*!
+trung | ME.om.kh@-.2 BA.om.cm@.25 | Mẹ ôm bà. *Mỗi nếp nhăn là một câu chuyện*, mất cái nào cũng tiếc.
+trung | BA.noi.sm@-.4 BI.dung.ct@.45 | Bà bảo: Trẻ thì thích thật. Nhưng trẻ quá, thì *chưa kịp gặp ông, chưa kịp có tụi con*.
+NB~toi trung | BI.ngu.sm@-.35 BA.noi.cm@.45^cam=Quạt_nan | Từ đó tối nào bà cũng thức kể chuyện. Và Bi, lần đầu tiên, *ngủ ngon lành*.
+PN~sang trung | ME.noi.gao@-.45 BIN.ngu.bn@.4 =Giường@.4,-.3 | Ngủ ngon tới mức... *ba ngày chưa chịu dậy*.
+trung! | ME.dung.xiu@-.4 BIN.dung.ct@.4^tre | Mẹ lật chăn ra. !!ỐI!
+can | BIN.dung.ct^tre | Trong chăn, có một em bé, nhe hai cái răng: *Mẹ... bế!* +.5s

@@ -1,0 +1,80 @@
+tap: 59
+ten: Ngủ chung giấc
+tieude: Bạn thân thì ngủ chung một giấc mơ, giận nhau là mơ một mình 😴🤝 Bi Đến Rồi tập 59
+mota: Ở phố này, hai đứa đã là bạn thân thì đêm nào cũng gặp nhau trong cùng một giấc mơ. Bi và Tí giận nhau, giấc mơ nứt làm đôi, và đêm đó Bi bị trôi ra giữa biển một mình...\nNếu ngủ chung giấc mơ, bạn muốn gặp ai?
+tukhoa: bạn thân, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, phim ngắn 3d, shorts hoạt hình, giấc mơ chung, làm hòa
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #BanThan #Shorts
+ghim: Tag người bạn muốn ngủ chung giấc mơ. Nhớ dặn nó mang theo đồ ăn 😴🍗
+bia: BẠN THÂN/CHUNG GIẤC MƠ
+bia_canh: 4
+# mo
+PN~toi trung+ | N1.ngu.bn@0 =Giường@0,-.3 | Tối bạn ngủ, bạn gặp ai trong mơ?
+trung | TIH.dung.nt@-.4 BI.dung.ct@.45 | Ở phố của Bi, muốn biết ai là *bạn thân*, dễ lắm.
+GM rong! *sao | TI.nhay.ct@-.5^nhay BI.nhay.ct@.5^nhay | Bạn thân, thì ngủ *chung một giấc mơ*! !!HÙ!
+# vd
+GM trung | N2.dung.ct@-.4 N4.dung.ct@.45 | Hai cô bạn thân, ban ngày nói chuyện chưa đủ. Đêm vào mơ *nói tiếp*.
+PC trung | N2.dung.bn@-.4 N4.dung.bn@.45 | Sáng ra, hai cô *khản cả tiếng*.
+GM trung | XO.ngoi.ct@-.4 BV.ngoi.ct@.45 =Ghế_đá@0,-.4 | Bác xe ôm với bác bảo vệ, mười năm nay *đánh dở một ván cờ* trong mơ.
+trung | XO.noi.gi@-.4 BV.noi.gi@.45 | Bác nào cũng đòi *đi lại một nước*. Nên mười năm chưa xong.
+trung | BO.dung.nt@0 | Có cặp vợ chồng cưới đã lâu. Đêm nọ chồng gặp vợ trong mơ, mừng quá.
+trung | ME.noi.gi@-.4 BO.dung.xiu@.45 | Vợ hỏi: *Anh đổ rác chưa*?
+NX~toi trung | HX.ngu.buon@0 | Ông hàng xóm thì mơ một mình. Giấc mơ của ông rộng lắm. *Mà vắng*.
+LH trung | H1.noi.ct@-.7 H2.noi.ct@0 H3.noi.ct@.7 | Ở trường, sáng nào cũng rộn ràng: *Đêm qua tụi mình bay cao ghê*!
+trung | CO.dung.buon@0 | Chỉ có Cốm, bạn mới chuyển tới, là *không kể gì*.
+# bi
+GM trung | BI.chay.ct@-.4^di.5 TI.chay.so@.4^di.5 | Còn Bi, Bi với Tí *chung giấc từ mẫu giáo*.
+trung | TI.dung.gi@-.4 BI.omb.ct@.45 | Mà ngủ chung với Bi thì... *mệt lắm*.
+trung | TI.chay.so@-.35^di.5 =Dưa_hấu@.55,-.2*1.5^xoay | Tí mơ đi biển nằm nghỉ. Bi bước vào, là *dưa hấu rượt*.
+trung | TI.dung.sm@-.4 =Que_kem@.45,.1*3 | Tí mơ được ăn kem. Vừa há miệng...
+trung! | TI.dung.xiu@-.4 BI.an.ct@.45^cam=Que_kem | Bi *ăn trước rồi*! !!TÕM!
+trung | BI.noi.sm@-.4 TI.dung.gi@.45 | Chưa hết. Bi còn *nói mớ trong mơ*.
+PN~toi trung | BIN.ngu.ct@0 =Giường@0,-.3 | Và Bi ngáy. Ngáy to tới mức giấc mơ *rung như động đất*.
+trung | TIH.dung.bn@-.4 H2.noi.nt@.45 | Sáng nào Tí cũng thâm mắt. Bạn hỏi: Thức khuya hả? Tí đáp: Không. *Ngủ khuya*.
+# rac
+GM trung | TI.dung.ct@0^cam=Cúp | Tối thứ sáu, Tí mơ giấc mơ đẹp nhất đời: *Vô địch bóng đá thế giới*.
+trung | TI.noi.kh@0^cam=Cúp | Tí nâng cúp. Cả sân hô tên Tí. Tí bắt đầu phát biểu...
+rong! | BI.chay.ct@-.2^di.6 %Trâu_và_nghé@.6,-.2 TI.dung.xiu@-.8 | Bi *cưỡi trâu xông vào*! Giẫm bẹp cái cúp! !!RẦM!
+can | TI.dung.xiu | Tí còn chưa kịp *cảm ơn ba mẹ*.
+ST trung | TI.noi.gi@-.4 BI.dung.nn@.45 | Sáng ra, Tí đỏ mặt: Giấc mơ của tớ mà! *Lúc nào cậu cũng phá*!
+trung | BI.noi.gi@-.4 TI.dung.gi@.45 | Bi cãi: Mơ thôi chứ có thật đâu! *Đồ keo kiệt*!
+can | TI.noi.gi | Tí nói: Vậy từ nay... *mơ ai nấy ngủ*!
+GM rong! *chop | TI.dung.gi@-.7 BI.dung.gi@.7 =Đá_tảng@0,.0*1.4 | Đêm đó, giấc mơ chung... *nứt làm đôi*! !!RẮC!
+# khung
+GM trung | BI.dung.ct@0 | Bi khoanh tay: Càng tốt! Rộng rãi. *Kem ăn một mình*!
+trung | BI.an.buon@0^cam=Que_kem | Ăn được một que. *Sao nó nhạt nhạt*.
+trung | BI.noi.ct@0 | Bi kể chuyện cười. Kể xong, Bi... *tự cười*. Tự vỗ tay.
+GM~bao trung *nuoc | BI.dung.so@0 | Rồi kem tan. Tan mãi. Tan thành *biển*.
+SB~bao trung! *mua | BI.boi.so@0 =Phao_bơi@.6,.1 | Nước dâng tới cổ. Mà Bi, *Bi không biết bơi*! !!CỨU!
+trung | BI.boi.gao@0 | Bi hét: Tí ơi! Bên này, tiếng Bi chỉ *vọng lại tiếng Bi*.
+PN~toi trung | ME.noi.so@-.35 BIN.ngu.so@.4 =Giường@.4,-.3 | Ngoài đời, Bi vùng vẫy. Mẹ lay. Bố lay. *Lay không dậy*.
+trung | BS.noi.so@0 | Bác sĩ nói: Lạc sâu quá rồi. Chỉ *bạn chung giấc* mới vào kéo ra được!
+trung | ME.chay.so@0^di.6 | Mẹ chạy sang nhà Tí, gõ cửa thình thình.
+PN~toi trung | TI.ngoi.buon@0 =Giường@0,-.3 | Tí nằm trên giường. Mở mắt thao láo. *Giận quá, không ngủ được*.
+# lang
+trung | TI.dung.so@-.4 ME.noi.kh@.45 | Nghe chuyện, Tí nhắm tịt mắt. Ngủ đi! Ngủ đi! *Mà càng ép, càng tỉnh*.
+can | TI.khoc.kh | Tí bật khóc: Con lỡ nói... *mơ ai nấy ngủ*.
+# nghi
+GM~bao trung *mua | BI.boi.buon@0 | Trong mơ, Bi uống no nước. Bi nghĩ: Lần nào vui nhất, *cũng có Tí*.
+can | BI.dung.tinh^sang | Khoan! Giấc mơ là của Bi. Mà của Bi, thì... *chừa chỗ cho Tí được mà*!
+# giai
+GM~bao trung *mua | BI.noi.gao@0 | Bi hét vào sóng: Tí ơi! *Cúp của cậu đây! Cậu phát biểu tiếp đi*!
+trung! | =Cúp@0,.0/.6*4^sang | Bùm! Giữa biển, nổi lên *chiếc cúp vàng to bằng cái thuyền*! !!BÙM!
+PN~toi trung | TI.ngu.cm@0 =Giường@0,-.3 | Ngoài kia, tự nhiên Tí thấy ấm trong bụng. *Mí mắt nặng dần*...
+GM~bao rong! *mua | TI.lolung.ct@.35/.7^bay BI.boi.nn@-.4 | *Ào!* Tí rơi xuống ngay giữa biển, ôm theo cái phao! !!TÕM!
+trung | TI.noi.gi@-.35^cam=Phao_bơi BI.dung.kh@.45 | Tí vừa kéo vừa mắng: *Mơ biển mà không học bơi hả*?
+trung | BI.noi.kh@-.4 TI.dung.cm@.45 | Bi nói: Tớ xin lỗi. Tớ phá giấc mơ đẹp nhất của cậu.
+trung | TI.noi.ng@0 | Tí quệt mũi: Thật ra... lúc cậu cưỡi trâu vào, *tớ mắc cười muốn chết*.
+rong! *lapl | BI.omb.ct@-.5 TI.omb.ct@.5 | Hai đứa cười. Sóng lặng. Vết nứt *khép lại*. !!HA HA HA!
+GM trung | BI.dung.nt@-.4 TI.dung.nn@.45 | Đúng lúc đó, Bi nghe có tiếng ai thút thít, *ở giấc mơ bên cạnh*.
+trung | CO.ngoi.kh@0 | Là Cốm. Ngồi giữa một sân trường *trống không*.
+trung | BI.noi.ct@-.7 TI.vay.ct@0 CO.dung.nn@.7 | Bi thò đầu qua: Ê, bên này có dưa hấu rượt. *Qua chơi không*?
+rong *hoa | CO.chay.ct@-.7^di.5 BI.chay.ct@0^di.5 TI.chay.ct@.7^di.5 | Đêm đó, dưa hấu có tới *ba đứa để rượt*.
+trung | =Dưa_hấu@0,.1*1.6^nhay | Nó rượt đứa này, sót đứa kia. *Tội nghiệp trái dưa*.
+# ket
+LH trung | CO.noi.ct@0 | Sáng ra, người kể to nhất lớp là Cốm: *Đêm qua tụi mình*...
+trung | TI.noi.ct@-.4 BI.dung.ct@.45 | Bi với Tí ra luật mới: Giấc của ai người đó *được phát biểu xong đã*.
+PN~toi trung | HX.ngu.nn@0 | Còn ông hàng xóm, tự nhiên thấy ba đứa nhóc *lăn dưa hấu qua sân mình*.
+trung | HX.omb.ct@0 | Ông quát cho có lệ. Rồi ông... *rượt theo*.
+GM rong | BI.nhay.ct@-.7^nhay TI.nhay.ct@0^nhay CO.nhay.ct@.7^nhay | Giấc mơ càng ngày càng đông vui. Cho tới một đêm...
+trung | TN.dung.cm@0^cam=Cặp_sách | Có người mặc đồ ngủ, ôm cặp, bước vào: *Chào các em*!
+can! | TN.noi.ct | Thầy Nghiêm cười hiền: Thầy cũng coi các em là *bạn thân* mà. *Mở sách ra*! !!TRỜI ƠI! +.5s

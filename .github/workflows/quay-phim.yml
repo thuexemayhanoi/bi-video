@@ -1,9 +1,9 @@
-# Quay các tập ghi trong xuong/hang-doi.txt. Chỉ chạy khi file đó đổi trên nhánh lo-1.
+# Quay các tập ghi trong xuong/hang-doi.txt. Chỉ chạy khi file đó đổi trên nhánh lo-1, lo-2.
 # Chỉ đọc repo, không ghi gì vào repo; phim nằm trong mục Artifacts của lượt chạy, giữ 7 ngày.
 name: Quay phim Bi Đến Rồi
 on:
   push:
-    branches: [lo-1]
+    branches: [lo-1, lo-2]
     paths: [xuong/hang-doi.txt]
 permissions:
   contents: read

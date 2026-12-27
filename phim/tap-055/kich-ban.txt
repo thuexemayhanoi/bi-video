@@ -1,0 +1,81 @@
+tap: 55
+ten: Hôm qua ghé thăm
+tieude: Mỗi tối, chính bạn của hôm qua gõ cửa vào hỏi tội 🚪😳 Bi Đến Rồi tập 55
+mota: Ở phố này, cứ tám giờ tối là "hôm qua" của bạn gõ cửa vào chơi. Ai hứa mà chưa làm thì xấu hổ lắm. Bi trốn Bi hôm qua suốt cả tháng, cho tới tối nọ mở cửa ra chẳng thấy ai...\nNếu gặp bạn của hôm qua, bạn sẽ nói gì?
+tukhoa: gặp lại chính mình hôm qua, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, phim ngắn 3d, shorts hoạt hình, lời hứa, trì hoãn
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #HomQua #Shorts
+ghim: Hôm qua bạn hứa gì mà hôm nay chưa làm? Khai ra đi, 8 giờ tối nó tới đó 🚪👀
+bia: HÔM QUA/GÕ CỬA
+bia_canh: 3
+# mo
+PK~toi trung+ | N1.ngoi.bt@0 =Đồng_hồ_treo_tường@.7,-.3/1.4*2 | Tám giờ tối. Bạn đang ngồi chơi.
+can | N1.dung.nn | Cốc, cốc, cốc! !!CỐC CỐC!
+trung! | N1.lui.nn@-.4 N1.vay.ct@.5 | Mở cửa ra. Ngoài đó là... *bạn của hôm qua*!
+trung | N1.noi.nt@-.4 N1.dung.ng@.45 | Nó nhìn bạn từ đầu tới chân, rồi hỏi: *Sao? Hứa gì làm tới đâu rồi?*
+# vd
+PC~dem rong | N3.gocua.ct@-.8 N5.gocua.ct@0 N7.gocua.ct@.8 | Ở phố của Bi, tối nào *hôm qua* cũng ghé vào chơi.
+PK~toi trung | N4.noi.nt@-.4 N4.dung.ng@.45 | Hôm qua hỏi: Chị ơi, *giảm cân tới đâu rồi*?
+can | N4.an.ng^cam=Đĩa_bánh | Hôm nay vội giấu *đĩa bánh kem* ra sau lưng.
+trung | LS.noi.gi@-.4 LS.dung.ng@.45 | Chú lực sĩ hôm qua hứa chạy mười vòng. Hôm nay khai: Có chạy... *ra mua trà sữa*.
+VP~toi trung | GD.noi.gi@-.4 GD.dung.xiu@.45 | Hôm qua ông giám đốc hứa: *Mai tăng lương*.
+trung | GD.chay.so@0^di.5 | Nên tối nào ông cũng *trốn mình* dưới gầm bàn.
+NX~toi trung | HX.noi.gi@-.4 HX.noi.gi@.45 | Ông hàng xóm hai người gặp nhau, *cãi nhau tới khuya*.
+trung | HX.noi.th@0 | Mà ông khoe: Cuối cùng cũng có người *nói chuyện hợp với tôi*.
+PC~dem trung | N3.quy.ct@-.35^cam=Bình_hoa N4.dung.nn@.45 | Có anh kia, hôm qua chưa dám tỏ tình. Hôm nay bị chính mình *xô ra cửa*.
+trung | CG.om.cm@-.2 CG.om.cm@.25 | Có cô kia hôm qua khóc. Hôm nay mở cửa, ôm mình một cái: *Qua rồi nha*.
+# bi
+PK~toi trung | BI.ngoi.ct@0^cam=Truyện_tranh | Còn Bi, Bi có một câu cửa miệng: *Để mai*!
+LH trung | TN.noi.gi@-.4 BIH.dung.ct@.45 | Bài tập hả thầy? *Để mai em nộp*!
+BE trung | ME.noi.gi@-.4 BI.chay.ct@.45^di.3 | Rửa bát hả mẹ? *Để mai con rửa*!
+trung | BI.dung.xiu@-.4 =Chồng_bát@.45,.1*2.6 | Chồng bát cao tới mức mẹ phải *treo biển cảnh báo*.
+PC trung | TI.dung.buon@-.4 BI.noi.ct@.45 | Trả Tí quyển truyện hả? *Để mai*!
+PK~toi trung! | BIS.noi.gi@-.4 BI.dung.ng@.45 | Nên tối nào Bi hôm qua cũng tới, chống nạnh: *Mai là hôm nay đó*! !!Ê!
+trung | BI.treo.so@0 =Tủ_kệ@0,-.4 | Bi xấu hổ quá, *trốn lên nóc tủ*.
+can | BI.dung.so | Nín thở. *Nhịn hắt hơi*.
+trung | BIS.nhin.nt@-.4 BI.ron.cg@.6,-.4 | Bi hôm qua tìm mãi không ra. Vì Bi hôm qua *cũng ngố như Bi*.
+trung | BIS.nhin.nt@0 | Nó tìm trong tủ lạnh, tìm dưới thảm, *tìm trong nồi cơm*.
+trung | BI.omb.ct@0 | Trốn được một tháng, Bi khoái lắm: *Khỏe re*!
+# rac
+SN trung | ON.noi.ct@-.4^cam=Con_diều BI.dung.ct@.45 | Chủ nhật, ông nội cầm con diều sang: *Bi ơi, thả diều với ông không?*
+trung | BI.noi.ct@0^cam=Truyện_tranh | Bi đang đọc dở quyển truyện: Để mai nha ông!
+trung | ON.dung.cm@0^cam=Con_diều | Ông cười: Ừ, *để mai*.
+SN~chieu trung | ON.noi.cm@-.4^cam=Con_diều BI.dung.ct@.45 | Hôm sau ông lại hỏi. Bi lại: *Để mai*.
+trung | BI.noi.ct@0 | Mai có phim hay. Mai Tí rủ đá bóng. Mai... *mai tính*!
+rong | ON.di.buon@-.3^di.4^cam=Con_diều | Bảy lần để mai. Rồi ông *không hỏi nữa*.
+trung | =Con_diều@0,-.2/.9*2 | Con diều dựa ở góc hiên. *Bụi bám một lớp*.
+# khung
+PK~toi trung | BI.ngoi.ct@0 =Đồng_hồ_treo_tường@.7,-.3/1.4*2 | Tối đó, tám giờ. Bi leo sẵn lên nóc tủ. *Chờ tiếng gõ cửa*.
+can | BI.dung.nt | Tám giờ năm. Tám giờ mười. *Im re*.
+trung | BI.dung.so@0 | Bi mở cửa ra. *Ngoài đó không có ai*. !!VẮNG TANH!
+PC~dem trung! | BI.chay.so@0^di.5 | Bi chạy đi tìm. Hỏi hết phố, *không ai thấy*.
+trung | HX.noi.gi@-.4 HX.noi.gi@.1 BI.dung.so@.7 | Hai ông hàng xóm dừng cãi nhau, lắc đầu: *Không thấy nó*!
+trung | TR.noi.buon@-.4 BI.dung.so@.45 | Bác trưởng thôn thở dài: Hôm qua mà không tới, là vì hôm qua... *chẳng còn gì để chờ*.
+trung | ME.noi.so@-.4^cam=Điện_thoại BI.dung.so@.45 | Đúng lúc đó, mẹ chạy ra: Bi ơi! *Ông nội vào trạm xá rồi*!
+TX trung | ON.ngu.xiu@0 =Giường_bệnh@0,-.2 | Ông nằm đó, nhắm mắt. Đầu giường, *dựng con diều*.
+trung | BS.noi.cm@-.4 BI.dung.kh@.45 | Bác sĩ nói nhỏ: Ông yếu rồi. Cháu có gì muốn nói với ông, *thì nói đi*.
+# lang
+TX trung | BI.dung.kh@-.4 ON.ngu.xiu@.4 =Giường_bệnh@.4,-.2 | Bi nắm tay ông. Bi muốn nói: Mai mình đi thả diều nha.
+can | BI.khoc.kh | Mà hai chữ *để mai*, Bi... *không dám nói nữa*.
+# nghi
+TX~toi trung | BI.ngoi.buon@0 | Gần tám giờ. Bi nhìn cái đồng hồ, rồi nhìn ông.
+can | BI.dung.nt | Mỗi người đều có một hôm qua gõ cửa. *Ông cũng có*!
+can | BI.dung.tinh^sang | Khoan! Hôm qua của Bi giận Bi. Nhưng *hôm qua của ông*, thì vẫn đang chờ Bi!
+# giai
+TX~toi trung | BI.dung.tinh@0^cam=Con_diều | Đúng tám giờ. Cốc, cốc, cốc! Bi không trốn. *Bi chạy ra mở cửa*! !!CỐC CỐC!
+trung | ON.dung.cm@.4^cam=Con_diều BI.dung.nn@-.45 | Ngoài cửa, là ông nội của hôm qua, tay cầm con diều.
+trung | ON.noi.cm@0^cam=Con_diều | Ông hỏi, y như bảy lần trước: *Bi ơi, thả diều với ông không?*
+trung | BI.noi.gao@-.4 ON.dung.nn@.45^cam=Con_diều | Bi hét lên: Có! *Ngay bây giờ*!
+trung | BI.chay.ct@.3^di.5 ON.chay.nn@-.4^di.5 | Ông ngạc nhiên: Tối rồi mà cháu? Bi kéo tay ông: *Tối cũng có gió*!
+SN~dem rong *gio | BI.chay.ct@-.5^di.6 ON.chay.ct@.4^di.6 =Con_diều@.9,-.4/1.7*1.6^lo.2 | Hai ông cháu chạy giữa sân trạm xá, *thả diều lúc tám giờ tối*. !!VÙÙÙ!
+trung | ON.omb.ct@-.4 BI.omb.ct@.45 | Bác bảo vệ rọi đèn pin ra hỏi. Rồi bác... *cầm luôn cuộn dây*.
+trung | ON.dung.cm@0^cam=Con_diều | Ông của hôm qua cười, cười mãi. Bảy ngày chờ, *gom lại một buổi tối*.
+rong *sao | ON.vay.cm@0^sang | Chín giờ. Ông của hôm qua mỏng dần, vẫy tay: *Ông hết chờ rồi nha*.
+TX trung | ON.ngoi.cm@.35 =Giường_bệnh@.35,-.2 BI.dung.nn@-.45 | Trên giường, ông mở mắt. Ông nói: Ủa... ông vừa mơ thấy *hai ông cháu mình thả diều*.
+trung | BI.om.kh@-.2 ON.om.cm@.25 | Bi ôm ông, khóc mà cười: *Không phải mơ đâu ông*!
+# ket
+SN~chieu rong | BI.chay.ct@-.4^di.5 ON.ngoi.ct@.5 =Con_diều@.9,-.4/1.7^lo.2 | Ông khỏe. Ngày nào Bi cũng thả diều với ông. *Hôm nay*, chứ không để mai.
+BE trung | BI.dung.th@-.4 ME.dung.nn@.45 =Chồng_bát@0,.3 | Bát thì rửa liền. Bài tập nộp *sớm một ngày*. Mẹ tưởng Bi ốm.
+PK~toi trung | BIS.gocua.ct@.4 BI.dung.ct@-.45 | Tám giờ tối, cốc cốc. *Bi hôm qua tới rồi*!
+trung | BIS.om.ct@-.2 BI.om.ct@.25 | Hai đứa đập tay nhau. Chẳng ai phải trốn ai.
+trung | BIS.noi.ct@-.4 BI.dung.nt@.45 | Bi hôm qua cười gian: À, hôm qua tớ có hứa một chuyện.
+can | BIS.noi.cg | Tớ hứa với Mít: *Hôm nay cậu làm ngựa* cho nó cưỡi. +.5s

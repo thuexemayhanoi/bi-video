@@ -1,0 +1,77 @@
+tap: 60
+ten: Thuê lại tuổi thơ
+tieude: Người lớn trả tiền để thuê lại một giờ tuổi thơ, Bi cho thuê hết sạch 🪁💰 Bi Đến Rồi tập 60
+mota: Ở phố này, người lớn được thuê lại một giờ làm trẻ con. Bi thấy dễ kiếm tiền quá nên cho thuê luôn tuổi thơ của mình, tới lúc soi gương thì đã đeo cà vạt...\nNếu được thuê một giờ tuổi thơ, bạn làm gì đầu tiên?
+tukhoa: thuê lại tuổi thơ, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, phim ngắn 3d, shorts hoạt hình, ô ăn quan, thả diều
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #TuoiTho #Shorts
+ghim: Một giờ làm trẻ con lại, việc đầu tiên bạn làm là gì? Tôi ngủ trưa, hồi nhỏ ngu quá không chịu ngủ 🪁😭
+bia: CHO THUÊ/TUỔI THƠ
+bia_canh: 4
+# mo
+PC trung+ | N3.dung.buon@0^cam=Hóa_đơn | Làm người lớn, mệt không?
+trung | N3.dung.nn@-.4 =Quầy_cho_thuê@.45,-.2 | Ở phố của Bi, mệt quá, thì ra quầy này, *thuê*.
+trung! *sang | N3.nhay.ct@0^nhay^tre.8 | Trả tiền xong, *bùm*, được làm trẻ con lại *đúng một giờ*! !!BÙM!
+can | N3.dung.ct^tre.8 | Hết lo, hết nợ. Chỉ còn đúng một câu hỏi: *Chơi gì trước*?
+# vd
+CV trung | N3.chay.ct@-.3^di.5^tre.8 =Con_diều@.6,-.2/1.5^lo.2 | Anh nhân viên thuê một giờ, *thả diều*.
+trung | N4.nhay.ct@0^nhay^tre.8 | Cô kế toán thuê một giờ, chỉ để *nhảy vào vũng nước*.
+trung | N4.dung.xiu@0 | Hết giờ, cô nhìn đôi giày. *Khóc bằng tiền thật*.
+trung | XO.khoc.kh@-.4^tre.8 BR.dung.nt@.45 | Bác xe ôm thuê một giờ, để được *khóc to ngoài đường*, mà không ai cười.
+trung | HX.noi.gi@-.4 CK.dung.ct@.45 | Ông hàng xóm hỏi: Thuê *nửa giờ* thì có được *nửa que kem* không?
+trung | LS.chay.ct@0^di.4^tre.8 | Chú lực sĩ thuê một giờ để... *trốn ngủ trưa*. Hồi nhỏ chú chưa trốn được lần nào.
+TX trung | OC.dung.cm@0^tre.8 | Ông cụ thuê đúng năm phút. Ông chạy ra cổng, gọi to: *Mẹ ơi, con về rồi*!
+can | OC.dung.cm | Rồi ông đứng đó. *Hết năm phút* mới chịu quay vào.
+# bi
+SN can | BI.dung.gi | Còn Bi, Bi *không thèm* tuổi thơ.
+BE trung | ME.noi.gi@-.4 BI.dung.buon@.45 | Làm trẻ con toàn bị sai: Bi, rửa bát! Bi, đi ngủ! *Bi, mặc áo vào*!
+trung | BI.noi.gi@0 | Bi chỉ mong mau lớn. Lớn để thức khuya, để *ăn kem trước bữa cơm*.
+trung | BI.dung.th@0^doi=Kính_lão | Bi hay lấy kính của ông, khoác áo của bố, *đi lại cho oai*.
+trung | BI.noi.th@-.4 MI.dung.nt@.45 | Bi dặn Mít: Từ nay gọi anh là *ông Bi*. Mít gật: Dạ, *ông rửa bát đi ạ*.
+PC trung | BI.dung.nn@-.4 CK.noi.ct@.45 =Quầy_cho_thuê@.9,-.4 | Rồi một bữa, cô chủ quầy than: *Hết hàng rồi*! Khách thì đông, tuổi thơ thì hiếm.
+can | BI.dung.cg^sang | Mắt Bi sáng lên: Cháu có nè! Nguyên một cục. *Chưa xài mấy*! !!TING!
+# rac
+PC trung *xu | BI.dung.ct@0 | Bi cho thuê giờ thứ nhất, được *hai mươi nghìn*.
+trung | BI.dung.nn@0*1.2 | Cho thuê xong, tự nhiên Bi... *cao lên một chút*.
+trung | BI.dung.th@0*1.35 | Thêm một giờ. Giọng Bi trầm xuống. *Có cọng râu*.
+trung | BI.dung.sm@0*1.35 =Que_kem@.6,.1*2.4 | Bi mua hẳn mười que kem. Ăn được một que, tự nhiên... *ê răng*.
+trung | TI.noi.ct@-.4^cam=Quả_bóng_đá BI.dung.nt@.45*1.35 | Tí rủ đá bóng. Bi xem đồng hồ: Để tớ *sắp xếp lịch*.
+VP trung | GD.noi.sm@-.4 BI.dung.ct@.45*1.35 | Rồi ông giám đốc tới, đập bàn: *Tôi thuê hết*! Trọn gói!
+trung *xu | GD.dung.ct@-.4^cam=Hợp_đồng BI.viet.ct@.45*1.35 | Bi ký cái rẹt. Tiền đầy túi! !!KÝ TÊN!
+# khung
+VP trung! | GD.nhay.ct@-.35^nhay^tre.8 N3.dung.so@.45 | *Bùm!* Ông giám đốc thành cậu bé, chạy một mạch, *không thèm ngoảnh lại*!
+trung | N3.dung.bt@0 =Gương@.55,-.1 | Bi soi gương. Trong đó có một ông, *đeo cà vạt, tóc hói*. !!AI ĐÂY?
+can | N3.dung.xiu | Ông đó... chớp mắt *cùng lúc với Bi*.
+trung | N3.dung.so@-.4 N6.noi.gi@.45^cam=Hóa_đơn | Chưa kịp ăn kem, đã có người chìa tới: Tiền điện. Tiền nước. *Tiền gửi xe*.
+trung | N3.ngoi.xiu@0 =Bàn_làm_việc@0,.3 | Thức khuya được rồi đó. Thức khuya để... *làm sổ sách*.
+trung | N6.noi.gi@-.4^cam=Điện_thoại N3.dung.xiu@.45^cam=Điện_thoại | Điện thoại reo. Sếp gọi. Hàng xóm gọi. Có cả người gọi hỏi: *Anh có nhu cầu vay vốn không*?
+BE trung | ME.dung.nt@-.4 N3.dung.kh@.45 | Bi chạy về nhà: Mẹ ơi! Mẹ lùi lại: Dạ... *chú tìm ai ạ*?
+can | N3.dung.kh | Mẹ gọi Bi bằng *chú*.
+trung | N3.chay.so@0^di.6 | Bi chạy ra quầy: Cháu lấy lại! Cô chủ lật hợp đồng: Thuê trọn gói. *Tới già*!
+# lang
+CV~chieu trung | N3.ngoi.buon@0 =Ghế_xích_đu@0,-.2 | Bi ngồi trên cái xích đu bé xíu. *Mông không vừa*.
+can | N3.dung.buon^than | Túi đầy tiền. Mà *không mua nổi* một câu: Bi ơi, về ăn cơm.
+trung | TI.dabong.ct@-.5 N3.dung.buon@.5 | Phía sân bên kia, Tí với tụi bạn đang đá bóng. *Thiếu một chân thủ môn*.
+# nghi
+trung | GD.nhin.buon@0^tre.8 | Rồi Bi thấy ông giám đốc. Trong hình cậu bé, *đứng một mình* giữa công viên.
+trung | GD.noi.buon@-.4^tre.8 N3.dung.nt@.45 | Ông lầm bầm: Có một giờ, có cả ngày. Mà... *chơi gì bây giờ*? Quên hết rồi.
+trung | GD.dung.kh@0^tre.8 | Hai mươi năm họp hành. Ông chỉ nhớ cách... *chấm công*.
+can | N3.dung.tinh^sang | Khoan! Ông thuê được tuổi thơ, mà ông *không biết chơi*!
+# giai
+CV trung | N3.quy.ct@-.35 =Bàn_ô_ăn_quan@.4,.1*1.4 | Bi nhặt mấy viên sỏi, vẽ mấy ô vuông: Ông biết *ô ăn quan* không?
+trung | GD.quy.nn@-.35^tre.8 =Bàn_ô_ăn_quan@.4,.1*1.4 | Ông ngồi xuống. Tay ông rải sỏi... *tự nhiên như đã biết từ lâu*.
+trung | GD.noi.ct@0^tre.8 | Ông kêu lên: Tôi nhớ rồi! Hồi nhỏ, *tôi vô địch xóm Đình đó*!
+trung | GD.noi.gi@-.4^tre.8 N3.dung.nn@.45 | Ông ăn liền ba ô, cười khoái chí: *Cậu còn non lắm*!
+NB~nho rong | GD.chay.ct@-.5^di.5^tre.8 N1.chay.ct@.3^di.5^tre.8 =Con_diều@.8,-.3/1.5^lo.2 | Ông nhớ cây ổi. Nhớ con diều giấy. Nhớ thằng bạn *hay ăn gian*.
+trung! *sang | GD.dung.nn@0^tre.8^sang | Mỗi thứ nhớ ra, trong túi ông lại *sáng lên một chút*. !!TING!
+can | GD.noi.nn^tre.8 | Ông ngớ người: Ủa... đây là *tuổi thơ của tôi* mà! Nó nằm đây suốt!
+trung | GD.noi.cm@-.4^tre.8 N3.dung.nn@.45 | Ông lấy ra một cục sáng nhỏ, đặt vào tay Bi: *Vậy tôi trả cậu*. Tôi có rồi.
+trung! *lapl | BI.nhay.ct@0^nhay^sang | *Bùm!* Cà vạt bay mất. Bi *lùn xuống*. Chưa bao giờ Bi mừng vì mình lùn như vậy! !!BÙM!
+BE trung | BI.chay.ct@.3^di.4 ME.noi.gi@-.45 | Bi lao về nhà. Mẹ quát: Bi! Đi đâu giờ này! *Vào rửa bát*!
+trung | BI.om.kh@.25 ME.dung.nn@-.2 | Bi ôm mẹ, khóc: Dạ! Con rửa! *Mẹ sai nữa đi mẹ*!
+# ket
+VP trung | GD.quy.ct@-.4 N5.quy.ct@.45 =Bàn_ô_ăn_quan@0,.35*1.3 | Từ đó, công ty của ông có *giờ ra chơi*.
+PC trung | CK.dung.ct@-.4 =Tấm_bảng_viết_tay@.5,.0*1.2^chu=TUỔI_THƠ~MIỄN_PHÍ | Quầy cho thuê đổi thành quầy *cho mượn sỏi, cho mượn diều*.
+PK trung | BI.noi.ct@-.4 BO.dung.ct@.45 | Bi cầm nắm sỏi về: Bố ơi, *chơi với con một ván không*?
+trung | BO.dung.ct@0 | Bố mừng quá, *quăng luôn tờ báo*.
+trung | BO.quy.ct@-.4 BI.quy.nt@.45 =Bàn_ô_ăn_quan@0,.35*1.3 | Chơi được năm phút, Bi đòi nghỉ: Thôi bố. *Bố ăn gian hoài*!
+can! | BO.khoc.kh | Bố giãy nảy: Không! Chơi nữa! *Méc mẹ bây giờ*! !!MẸ ƠI! +.5s

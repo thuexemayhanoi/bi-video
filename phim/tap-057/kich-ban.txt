@@ -1,0 +1,80 @@
+tap: 57
+ten: Lịch xé lung tung
+tieude: Xé tờ lịch nào là cả làng sống ngày đó, Tèo xé luôn cả cuốn 📅🤯 Bi Đến Rồi tập 57
+mota: Ở làng này, ai xé tờ lịch nào thì cả làng phải sống đúng ngày đó. Tèo lỡ tay xé tung cả cuốn, thế là Tết, bão, khai giảng và Trung thu ập xuống cùng một buổi sáng...\nNếu được xé một tờ lịch, bạn muốn sống lại ngày nào?
+tukhoa: xé lịch, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, phim ngắn 3d, shorts hoạt hình, ngày tết, trò nghịch của tèo
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #XeLich #Shorts
+ghim: Được xé đúng một tờ lịch, bạn chọn ngày nào? Tôi chọn ngày lĩnh lương, xé mỗi sáng 📅💸
+bia: XÉ LỊCH/ĐỔI NGÀY
+bia_canh: 4
+# mo
+PK trung+ | BO.dung.bt@-.4 =Tờ_lịch@.45,.0/.8*2.6 | Mỗi sáng, nhà bạn ai xé lịch?
+trung | =Cuốn_lịch@0,.0/.4*3.4^sang | Ở làng của Bi, xé lịch là chuyện *lớn lắm*.
+QT rong! *phao | TR.dung.th@-.5^cam=Tờ_lịch N1.dung.nn@.2 N4.dung.nn@.8 | Vì xé trúng tờ nào, cả làng phải *sống đúng ngày đó*! !!XOẸT!
+# vd
+trung | TR.dung.th@0^cam=Cuốn_lịch | Nên cả làng chỉ có *một cuốn lịch*. Bác trưởng thôn giữ, khóa trong tủ.
+trung | TR.dung.xiu@0^cam=Tờ_lịch | Có bữa bác xé nhầm *hai tờ dính nhau*.
+PC rong | N3.dung.xiu@-.8 N4.dung.xiu@0 N7.dung.xiu@.8 | Cả làng ngủ thứ sáu, thức dậy là... *thứ hai*! Mất toi cái cuối tuần.
+trung | N7.khoc.kh@0 | Có người khóc *từ sáng tới chiều*.
+PC~thu trung | HX.dung.cg@0^cam=Tờ_lịch | Bữa khác, ông hàng xóm lén xé tờ *mùng một, ngày thu tiền nhà*.
+trung | HX.noi.ct@-.4^cam=Hóa_đơn N5.dung.xiu@.45 | Tháng đó ông thu tiền *bốn lần*.
+trung | XO.dung.ct@0 =Tờ_lịch@.6,.1*1.6 | Bác xe ôm xin một tờ *chủ nhật*. Chủ nhật xong, bác xin *thêm chủ nhật nữa*.
+PC:tet rong *phao | MI.nhay.ct@-.5^nhay EB.nhay.ct@.4^nhay | Con nít thì chỉ mong ai đó xé trúng *mùng một Tết*.
+trung | MI.dung.sm@0^cam=Bao_lì_xì | Có năm Tết *ba lần*. Người lớn trốn hết vào nhà.
+trung | BR.dung.xiu@0^cam=Bao_lì_xì | Bà bán rau lì xì hết vốn, phải *lì xì bằng hành*.
+# bi
+PK trung | BI.dung.ng@0 | Còn Bi, Bi *không bao giờ nhớ hôm nay là ngày gì*.
+ST trung | BIH.dung.nn@0 =Cổng_trường@0,-.6 | Chủ nhật, Bi *đeo cặp đi học*. Ngồi chờ thầy tới trưa.
+trung | BV.noi.nt@-.4 BIH.dung.ct@.45 | Bác bảo vệ hỏi: Con chờ gì đó? Bi đáp: Dạ *chờ mọi người đi trễ*.
+LH trung | BIT.dung.ct@-.4 TN.dung.gi@.45 | Thứ tư, Bi mặc *áo Tết* tới lớp.
+BE trung | ME.dung.nn@-.4 BI.noi.ct@.45^cam=Bánh_sinh_nhật | Có bữa Bi chúc mừng sinh nhật mẹ. Mẹ cảm động lắm. Mà sinh nhật mẹ... *tháng sau*.
+trung | ME.noi.gi@-.4 BI.dung.ng@.45 | Mẹ hỏi: Trong đầu con có tờ lịch nào không hả? Bi bảo: Dạ có. *Một tờ thôi*.
+can | BI.dung.ct | Trên đó ghi: *Hôm nay*.
+# rac
+LH trung | TN.noi.ct@0^cam=Bài_kiểm_tra | Hôm đó, thầy báo: *Ngày mai thi học kỳ*!
+trung | TE.dung.so@0 | Tèo tái mặt. Tèo chưa học chữ nào.
+can | TE.noi.cg | Tèo ghé tai Bi: Nếu mai... *không có ngày mai* thì sao?
+QT~dem trung | TE.ron.cg@-.4^di.2 BI.ron.so@.45^di.2 | Đêm đó, Tèo lẻn vào nhà bác trưởng thôn, kéo theo Bi *canh cửa*.
+trung | TE.dung.cg@0^cam=Cuốn_lịch | Tèo định xé đúng một tờ, tờ *nghỉ hè*.
+trung | BI.noi.so@-.4 TE.dung.cg@.45^cam=Cuốn_lịch | Bi thì thầm: Nhẹ tay thôi nha! Tèo gật đầu: *Tớ nhẹ nhất trường mà*!
+trung! | TE.day.gao@0^cam=Cuốn_lịch | Mà cuốn lịch dày quá. Tèo giật. Giật mạnh... *Soạtttt!* !!RÁCH HẾT!
+rong! *giay | TE.dung.so@-.4 BI.dung.so@.4 | *Ba trăm sáu mươi lăm tờ*, bay khắp phòng!
+# khung
+PC:tet rong! *bao | N1.chay.so@-.7^di.5 N5.chay.so@.0^di.5 N4.chay.so@.7^di.5 | Sáng ra. Pháo Tết nổ... *giữa cơn bão*! !!LOẠN NGÀY!
+trung *mua | BO.dung.xiu@0^cam=Bánh_chưng | Bố vừa gói bánh chưng, vừa *tát nước lụt*.
+ST rong *mua | HP.noi.gao@-.5 =Trống_trường@.5,.0 | Thầy hiệu trưởng đánh trống khai giảng, học trò vừa vào lớp, thì... *bế giảng*!
+PC~dem rong | EB.dung.ct@-.7^cam=Đèn_ông_sao MI.dung.ct@0^cam=Đèn_ông_sao N1.dung.nn@.8 | Bên trái đường là đêm Trung thu. Bên phải đường là *trưa hè*.
+trung | SH.dung.xiu@0^cam=Áo_mưa | Anh giao hàng mặc áo mưa, đội nón lá, *đeo khăn quàng*. Cho chắc.
+trung | N3.dung.xiu@0^cam=Bình_hoa | Có anh vừa cưới vợ xong, quay qua, *kỷ niệm mười năm*, mà quên mua quà.
+trung | N4.dung.gi@0 | Vợ anh giận thiệt. *Cưới mới có một phút*!
+NB trung | BA.dung.kh@0^cam=Áo_len_mẹ_may | Bà ngoại mặc áo len, tay phe phẩy quạt, *không biết nóng hay lạnh*.
+trung | CK.dung.xiu@0^cam=Bánh_sinh_nhật | Cô chủ tiệm kẹo thì có tới *mười hai cái sinh nhật*, trước bữa trưa.
+QT trung | TR.quy.so@0 =Tờ_lịch@-.6,.2*1.6 =Tờ_lịch@.6,.2*1.6 | Bác trưởng thôn quỳ xuống nhặt. Mà tờ nào cũng *ướt nhoè hết chữ*.
+trung | TR.noi.so@0 | Bác run run: Không có tờ hôm nay... thì làng mình *kẹt luôn trong này*!
+rong *giay | N1.day.gao@-.8 HX.day.gao@0 N5.day.gao@.8 | Cả làng nhào vô nhặt. Người giữ tờ Tết, người giành tờ lĩnh lương. *Rách thêm*.
+# lang
+trung | TE.khoc.kh@-.4 BI.dung.buon@.45 | Tèo khóc hu hu: Tớ chỉ muốn... *khỏi thi* thôi mà.
+can | BI.dung.buon^than | Bốn bề là hôm qua với ngày mai. *Chẳng ai biết đang đứng ở đâu*.
+# nghi
+can | BI.dung.nt | Thứ mấy, ngày mấy, Bi đâu có biết. Trong đầu Bi chỉ có... *đúng một tờ*.
+can | BI.dung.tinh^sang | Khoan! Tờ đó thì *đâu có rách*!
+# giai
+QT trung | BI.viet.tinh@0 =Hộp_màu_vẽ@.5,.1*2 | Bi lật mặt sau một tờ lịch ướt, cầm bút sáp, viết hai chữ *to đùng*.
+trung! | BI.dung.ct@0 =Tấm_bảng_viết_tay@.5,.0*1.3^chu=HÔM_NAY | *Hôm nay*! !!HÔM NAY!
+trung | TR.noi.nt@-.4 BI.dung.ct@.45 | Bác trưởng thôn ngơ ngác: Hôm nay... là *ngày mấy*?
+trung | BI.noi.ct@0 | Bi gãi đầu: Cháu không biết. Nhưng cháu biết hôm nay *mẹ nấu canh chua*.
+trung | N5.noi.nn@0 | Có người chợt nhớ: Ờ ha. Hôm nay, *con tôi mọc răng*!
+trung | HX.noi.ng@0 | Ông hàng xóm hắng giọng: Hôm nay... *tôi quên thu tiền nhà*.
+trung | BL.noi.cm@0 | Bà cụ nói: Hôm nay, *cây ổi nhà tôi ra hoa*.
+rong | XO.noi.ct@-.8 CG.noi.ct@0 BV.noi.ct@.8 | Người một câu, người một câu. Ai cũng tìm được *một chuyện chỉ hôm nay mới có*.
+rong! *lapl | TR.votay.ct@-.8 BI.nhay.ct@0^nhay TE.nhay.ct@.8^nhay | Mỗi câu nói ra, một cơn bão tan, một tràng pháo tắt. Trời... *trong veo*! !!TẠNH RỒI!
+PC rong | N1.dung.sm@-.8 N4.dung.sm@0 HX.dung.sm@.8 | Cả làng đứng giữa một buổi sáng bình thường. *Đẹp quá trời*.
+trung | TE.dung.ng@-.4 TR.noi.cm@.45 | Tèo cúi đầu xin lỗi. Bác trưởng thôn xoa đầu Tèo: *Lịch thì xé được, chứ ngày thì không*.
+trung | N3.dung.ng@-.4^cam=Bình_hoa N4.dung.cm@.45 | Anh kia chạy đi mua hoa. Tặng vợ, nhân dịp... *thứ ba*.
+# ket
+QT trung | TR.dung.ct@0 =Tấm_bảng_viết_tay@.6,.0*1.2^chu=HÔM_NAY | Bác trưởng thôn không mua lịch mới nữa. Bác treo tờ của Bi, *ngay giữa quảng trường*.
+trung | TE.quet.ng@0 | Tèo thì quét pháo, quét lá, quét kẹo Trung thu, *hết đúng một tháng*.
+trung | TI.noi.ct@-.4 BI.dung.ct@.45 | Tí hỏi: Vậy khỏi có ngày mai hả? Bi cười: *Mai cũng là hôm nay* chứ gì!
+LH trung | TE.dung.ct@0 | Tèo sướng rơn: Khoan! Không có ngày mai... thì *khỏi thi*!
+trung | TN.dung.cg@0^cam=Tờ_lịch | Thầy Nghiêm gật gù: Đúng rồi em. Không có ngày mai.
+can! | TN.noi.ct^cam=Bài_kiểm_tra | Vậy mình thi... *hôm nay*! !!LẤY GIẤY RA! +.5s

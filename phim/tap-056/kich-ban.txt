@@ -1,0 +1,80 @@
+tap: 56
+ten: Phút thừa
+tieude: Làm xong sớm được tặng phút thừa bỏ túi, Bi thì lúc nào cũng trễ ⏱️👜 Bi Đến Rồi tập 56
+mota: Ở phố này, ai làm xong việc sớm thì được tặng phút thừa, bỏ vào túi để dành. Bi chậm nhất phố nên túi lúc nào cũng rỗng. Tới ngày chuyến xe đi thăm bà ngoại sắp chạy, Bi chỉ còn thiếu đúng năm phút...\nNếu có một túi phút thừa, bạn dành cho ai?
+tukhoa: phút thừa, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, phim ngắn 3d, shorts hoạt hình, thời gian, thăm bà ngoại
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #ThoiGian #Shorts
+ghim: Nếu có 10 phút thừa bỏ túi, bạn tặng ai? Tôi tặng cái chuông báo thức cho nó ngủ thêm ⏱️😂
+bia: PHÚT THỪA/BỎ TÚI
+bia_canh: 4
+# mo
+PC rong+ | N1.di.bt@-.6^di.5 N5.di.bt@.5^di.5 | Ai cũng than: *Không có thời gian*!
+trung | =Túi_phút@0,.1*3.4^sang | Ở phố của Bi, thời gian thừa thì... *bỏ túi được*!
+trung! | N1.nhay.ct@0^nhay^cam=Túi_phút | Làm xong việc sớm một phút, là được tặng *một phút*, để dành. !!TING!
+# vd
+QB trung | ME.dung.th@0^cam=Túi_phút | Mẹ thái hành nhanh như máy, ngày để dành *hai mươi phút*.
+trung | XO.dung.ct@0^cam=Túi_phút =Xe_máy@.7,-.2 | Bác xe ôm biết đường tắt, mỗi cuốc dư *nửa phút*. Gom lại, bác đi câu cá.
+PC trung | SH.chay.ct@0^di.6^cam=Túi_phút | Anh giao hàng chạy cả năm, dành được *nguyên một tuần*.
+trung | SH.ngu.bn@0 | Rồi anh lấy ra dùng một lượt. *Ngủ bảy ngày bảy đêm*.
+VP trung | GD.noi.th@-.4^cam=Túi_phút N3.dung.buon@.45 | Ông giám đốc họp xong sớm, mà không cho ai về. Ông *cất phút của cả phòng*.
+NX trung | HX.dung.cg@0 =Túi_phút@.6,.1*2.4 =Túi_phút@-.6,.1*2.4 | Ông hàng xóm để dành ba mươi năm. *Chưa xài phút nào*.
+trung | HX.noi.nt@0 | Hỏi để làm gì? Ông nói: *Để dành*.
+LH trung | TN.noi.ct@0^cam=Đồng_hồ_bấm_giờ | Thầy Nghiêm dạy xong sớm, lấy phút thừa ra... *kiểm tra miệng*.
+rong | H1.dung.so@-.8 H2.dung.so@0 H3.dung.so@.8 | Cả lớp chỉ mong thầy *dạy chậm chậm lại*.
+# bi
+SN can | BI.dung.ng | Còn Bi, Bi là đứa *chậm nhất phố*.
+ST trung | BIH.chay.so@0^di.4 | Đi học trễ. Không phải vì ngủ nướng đâu.
+PC trung | BL.dung.cm@-.4^cam=Gậy_tre BIH.dung.ct@.45 | Tại sáng nào Bi cũng dắt bà cụ *qua đường*. Mà bà đi thì... *từ từ*.
+trung | BIH.quy.ct@-.35 EB.khoc.kh@.45 | Gặp em bé tuột dây giày, Bi ngồi xuống buộc. Buộc *ba lần mới dính*.
+trung | OC.noi.ct@-.4 BIH.ngoi.ct@.45 | Ông cụ kể chuyện ngày xưa, Bi đứng nghe *tới hết*. Mà ông kể lần thứ chín.
+trung | BIH.dung.nn@-.4 %Mèo_mướp@.5,.1*1.4 | Con mèo nằm giữa đường, Bi chờ nó... *nằm xong*.
+can | BIH.dung.ct | Nó duỗi chân. Nó ngáp. Nó... *nằm lại*. Bi chờ tiếp.
+LH trung | TN.noi.gi@-.4 BIH.dung.ng@.45 | Thầy ghi sổ: Bi, *trễ mười hai phút*!
+trung | TI.dung.ct@-.4^cam=Túi_phút BIH.dung.buon@.45 | Túi Tí căng phồng. Túi Bi... có *một cái lỗ*.
+can | TE.omb.ct | Tèo cười: Chậm như cậu, cả đời *không dư nổi một giây*!
+trung | BIH.dung.nt@0 | Bi thò tay vào túi. Tay... *thò ra ngoài luôn*.
+# rac
+PK trung | ME.noi.sm@-.4^cam=Lá_thư BI.dung.ct@.45 | Rồi thư của bà ngoại tới. *Mai là sinh nhật bà*.
+NB~nho trung | BA.dung.cm@0 =Mâm_cơm@.6,.1*1.5 | Bà viết: Năm nay bà không đòi gì. Bà chỉ muốn *thấy mặt cháu*.
+trung | BA.dung.buon@0 | Mùa đông tới, đường về quê ngập. Bà sẽ ở một mình *tới tận mùa xuân*.
+PK trung | BO.noi.nt@-.4 BI.dung.ct@.45 | Bố dặn: Mỗi ngày có đúng một chuyến xe. *Bảy giờ. Không chờ ai*.
+PN~toi trung | BIN.ngoi.th@0 =Đồng_hồ_báo_thức_biết_nói@.6,.1*2 =Đồng_hồ_báo_thức_biết_nói@-.6,.1*2 | Bi chuẩn bị kỹ lắm. Đặt hẳn *ba cái báo thức*.
+# khung
+PC~sang trung | BI.chay.ct@0^di.6^cam=Hộp_quà | Sáu rưỡi, Bi ra khỏi nhà. Lần đầu tiên trong đời... *sớm*!
+trung | BL.dung.so@.4^cam=Gậy_tre BI.dung.nt@-.4^cam=Hộp_quà | Rồi Bi thấy bà cụ. Bà đứng bên kia đường, *chờ ai đó dắt*.
+can | BI.dung.so^cam=Hộp_quà | Bi nhìn đồng hồ. Rồi nhìn bà. Rồi nhìn đồng hồ.
+trung | BI.di.cm@-.35^di.2 BL.di.cm@.35^di.2^cam=Gậy_tre | Bi thở dài. Rồi Bi... *dắt bà qua*. Từ từ.
+trung | BI.quy.ng@-.35 EB.dung.ct@.45 | Qua tới nơi, em bé chìa chân ra. *Dây giày lại tuột*.
+NT trung! | BI.chay.so@0^di.6^cam=Hộp_quà | Bi chạy! Chạy *muốn rớt phổi*! !!NHANH LÊN!
+PC trung | =Xe_buýt@.2,-.3^di.3 BI.dung.so@-.6,.3^cam=Hộp_quà | Tới bến. Xe *vừa nổ máy*.
+trung | TA.noi.gi@-.4 BI.noi.kh@.45^cam=Hộp_quà | Bác tài lắc đầu: Bảy giờ rồi con. Muốn bác chờ, *phải có năm phút thừa*!
+can | BI.dung.xiu | Bi lộn túi ra. *Trống trơn*. Còn đúng cái lỗ. !!0 PHÚT!
+trung | BI.noi.so@-.4 HX.dung.gi@.45^cam=Túi_phút | Bi hỏi xin người trong bến. Ai cũng ôm chặt túi: *Phút của tôi để dành*!
+# lang
+trung | BI.ngoi.kh@0 =Hộp_quà@.5,.1*1.4 | Cửa xe từ từ đóng lại. Bi ngồi thụp xuống, ôm hộp quà.
+can | BI.dung.buon^than | Cả đời Bi làm rơi hết phút, vào *những chuyện không đâu*.
+# nghi
+can | BI.dung.nt | Mà khoan. Rơi vào chuyện không đâu... là *rơi vào ai*?
+trung! | BL.noi.gao@0^cam=Gậy_tre | Từ xa, có tiếng gọi: Bác tài ơi! *Khoan chạy*!
+# giai
+PC trung | BL.dung.cm@-.35^cam=Túi_phút BI.dung.nn@.45 | Bà cụ chống gậy tới, dúi cho Bi *một phút*.
+trung | BL.noi.cm@0 | Bà nói: Ngày nào con cũng dắt, bà khỏi đứng chờ. *Bà dư ra đó*.
+trung | N4.dung.ct@-.4^cam=Túi_phút EB.dung.ct@.45 | Mẹ em bé chạy tới: Cháu buộc giày giùm, cô đỡ được *một phút* nè!
+trung | OC.noi.ct@0^cam=Túi_phút | Ông cụ khoe: Có người nghe chuyện, đêm ông ngủ sớm. *Dư cả đống*!
+trung | %Mèo_mướp@.3,.1*1.6 BI.dung.ct@-.4 | Con mèo cũng tới. Nó không có phút nào. Nó tới *cho vui*.
+trung | TI.chay.ct@-.4^di.4^cam=Túi_phút TE.chay.ng@.45^di.4^cam=Túi_phút | Tí với Tèo thở hồng hộc: Cậu cho tớ *chép bài cả tháng*, tớ dư chứ ai!
+trung | HX.noi.ng@0^cam=Túi_phút | Ông hàng xóm đứng gãi đầu, rồi móc ra một phút: *Cho mượn thôi đó*!
+can! | BI.nhay.ct^nhay^cam=Túi_phút^sang | Một, hai, ba... Không phải năm phút. Mà là *hai trăm phút*! !!TING TING!
+trung | BI.dung.kh@-.4^cam=Túi_phút BL.dung.cm@.45 | Bi nghẹn: Cháu... cháu tưởng cháu *làm mất hết* chứ!
+XB trung | TA.noi.ct@-.4 BI.ngoi.ct@.45 | Bác tài cười: Vậy thì khỏi vội. *Bác chạy chậm cho con ngắm lúa*.
+NB rong *lapl | BI.chay.ct@-.5^di.5^cam=Hộp_quà BA.dung.nn@.5 | Tới quê, bà đang ngồi trước hiên. *Chờ từ sáng sớm*.
+trung | BA.om.kh@-.2 BI.om.ct@.25 | Bà ôm Bi: Bà tưởng... *cháu không kịp*.
+trung *sang | BI.noi.ct@-.4^cam=Túi_phút BA.dung.cm@.45 | Bi mở túi ra: Bà ơi, cháu có hai trăm phút. *Cho bà hết*!
+NB~chieu trung | BA.ngoi.cm@-.4 BI.ngoi.ct@.45 | Hai bà cháu xài sạch. Để làm gì à? Để *không làm gì cả*.
+trung | BA.ngoi.sm@0 %Gà_trống_và_gà_mái@.6,.1 | Ngồi bóc lạc. Xem gà đánh nhau. *Phút nào cũng ngon*.
+# ket
+PC~sang rong | BIH.di.ct@-.2^di.2 BL.di.cm@.4^di.2^cam=Gậy_tre | Về phố, Bi vẫn đi học trễ. Nhưng thầy *không ghi sổ nữa*.
+trung | TN.noi.cm@-.4 BIH.dung.ct@.45 | Thầy bảo: Trễ kiểu của em... *tôi tính là sớm*.
+NX trung | HX.ngoi.cm@-.35 OC.noi.ct@.45 | Ông hàng xóm cũng mở túi. Ông lấy ba mươi năm để dành ra, *đi nghe ông cụ kể chuyện*.
+LH trung | TN.noi.ct@0^cam=Túi_phút | Cuối giờ, thầy Nghiêm hớn hở: Các em ơi, thầy có tin vui!
+trung! | TN.noi.cg@-.4^cam=Bài_kiểm_tra BIH.dung.xiu@.45 | Thầy vừa được tặng *hai trăm phút thừa*. Lấy giấy ra... *kiểm tra*! +.5s

@@ -1,0 +1,80 @@
+tap: 53
+ten: Ký ức trong lọ
+tieude: Ký ức đẹp đóng lọ bán ngoài chợ, bố bán mất lọ quý nhất 🫙😢 Bi Đến Rồi tập 53
+mota: Ở chợ này người ta bán ký ức đóng lọ: ngày cưới, cây kem đầu tiên, buổi chiều thả diều. Bố bán ký ức của mình để mua xe đạp cho Bi, mà bố không nhớ mình vừa bán cái gì...\nNếu phải giữ đúng một ký ức, bạn giữ ngày nào?
+tukhoa: ký ức trong lọ, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, phim ngắn 3d, shorts hoạt hình, bố và con, xe đạp đầu tiên
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #KyUc #Shorts
+ghim: Nếu chỉ được giữ một ký ức, bạn giữ ngày nào? 🫙
+bia: BỐ BÁN/KÝ ỨC
+bia_canh: 3
+# mo
+CH rong+ | BR.noi.ct@-.7 N4.dung.nt@.4 =Sạp_rau@-.7,-.3 | Ở chợ người ta bán rau, bán cá.
+trung | =Lọ_ký_ức@-.55,-.1*2 =Lọ_ký_ức@0,.2*2.4 =Lọ_ký_ức@.55,-.1*2 | Còn ở chợ của Bi, người ta bán... *ký ức*!
+can | N4.dung.sm^cam=Lọ_ký_ức^sang | Mở nắp ra, hít một cái, là *sống lại* đúng ngày đó. !!PHỤP!
+# vd
+CH trung | N3.dung.sm@0^cam=Lọ_ký_ức | Có anh mua lọ: *Ngày đầu tiên đi làm*.
+trung | N3.dung.xiu@0^cam=Lọ_ký_ức | Hít xong khóc luôn. Tại nhớ lại *tháng lương đầu tiên*.
+trung | N8.dung.th@0^cam=Lọ_ký_ức | Ông kia mua lọ: *Vô địch bóng đá làng*. Hít xong, ông đá bay luôn cái dép.
+trung | HX.dung.nt@-.4 BR.noi.ct@.45 | Ông hàng xóm hỏi: Có lọ nào vừa vui *vừa rẻ* không?
+trung | HX.dung.xiu@0^cam=Lọ_ký_ức | Bà bán cho lọ: *Lần đầu cắt móng chân*. Có hai nghìn.
+trung | CG.dung.sm@-.4^cam=Lọ_ký_ức N2.dung.ct@.45^cam=Lọ_ký_ức | Lọ *cây kem mùa hè* thì cháy hàng. Lọ *ngày cưới* thì giảm giá.
+trung | N7.noi.gi@0 | Có ông trả lại ngày cưới. Bảo: *Hít xong nhức đầu*.
+trung | TE.noi.cg@0^cam=Lọ_ký_ức | Tèo thì mua lọ: *Ngày được nghỉ học vì bão*. Mỗi sáng hít một cái.
+trung | BR.noi.bt@0^cam=Lọ_ký_ức | Mà nhớ nha. Ký ức nào bán đi, thì mình... *quên sạch*.
+# bi
+PK trung | BI.dung.ct@0^cam=Lọ_ký_ức | Còn Bi, Bi *không bán được lọ nào*.
+CH trung | BI.dung.ng@-.4^cam=Lọ_ký_ức BR.noi.nt@.45 | Bi mang ra một lọ: Ngày con *ngã xuống mương*.
+trung | BR.dung.xiu@-.4 BI.noi.ct@.45^cam=Lọ_ký_ức | Lọ nữa: Hôm con *tè dầm nhà bà ngoại*. Ai mà mua!
+trung | TE.omb.ct@-.4 BI.dung.buon@.45 | Tèo cười: Ký ức của cậu *toàn đồ lỗi*!
+PN trung | BI.ngoi.cm@0 =Lọ_ký_ức@-.75,.2*1.5 =Lọ_ký_ức@.75,.2*1.5 | Ế quá, Bi đem hết về, xếp *đầy gầm giường*.
+PC trung | TI.dapxe.ct@-.3^di.5 BI.dung.buon@.6 | Bi chỉ mê một thứ: *xe đạp*. Cả lớp có, mình Bi chưa.
+PK trung | BO.dung.buon@-.4 BI.noi.sm@.45 | Bi hay kể với bố. Bố chỉ cười, rồi *lật túi áo ra xem*.
+can | BO.dung.buon | Trong túi có cái cờ lê, với *hai tờ tiền lẻ*.
+# rac
+XM trung | BO.dung.bt@0 =Xe_đạp_cũ@.7,-.2 | Tiệm sửa xe dạo này vắng. Bố đếm tiền, *đếm tới đếm lui*.
+CH trung | BO.noi.buon@-.4^cam=Lọ_ký_ức^d2=dung BR.dung.nn@.45 | Hôm sau, bố ra chợ một mình. *Bán một lọ*.
+trung | BR.dung.sm@0^cam=Lọ_ký_ức^sang | Bà mở ra xem thử, rồi trợn mắt: Lọ này... *đáng giá lắm đó*!
+SN rong! *lapl | BI.nhay.ct@0^nhay =Xe_đạp_trẻ_em@.7,.0*1.2 | Chiều đó, giữa sân nhà Bi, có một chiếc *xe đạp đỏ*! !!XE ĐẠP!
+trung | BI.om.ct@-.3 BO.dung.cm@.35 | Bi ôm chầm lấy bố, nhảy *như con tôm*.
+trung | MI.nhay.ct@-.4^nhay ME.dung.nt@.45 | Mẹ hỏi: Tiền đâu ra vậy anh? Bố gãi đầu: Bán... *mấy thứ linh tinh* ấy mà.
+trung | BI.noi.ct@-.4 BO.dung.nt@.45 | Bi hỏi: Bố, bố dạy con đi, giống hồi *ông nội dạy bố* nha!
+can | BO.dung.nt | Bố đứng im. Rồi bố hỏi: *Ông nội... dạy bố đi xe hả?*
+# khung
+SN trung | BI.dung.nn@0 | Bi ngớ người. Chuyện đó bố kể *cả trăm lần* rồi mà.
+trung | BI.noi.so@-.4 BO.dung.buon@.45 | Chiếc xe ông đẩy, cái dốc bờ đê, cú ngã rụng răng. Bố *không nhớ gì hết*.
+NB trung | ON.noi.ct@-.4 BO.dung.nt@.45 | Bữa đó ông nội qua chơi. Ông kể: Hồi đó, bố mày *ngã khóc hu hu*...
+trung | BO.dung.buon@.4 ON.dung.nn@-.45 | Bố nghe, bố cười lịch sự. Như nghe chuyện *nhà người ta*.
+can | ON.dung.buon | Ông im bặt. *Nụ cười của ông tắt dần*.
+CH trung! | BI.chay.so@0^di.6 | Bi chạy ra chợ: Bà ơi! Cho con *chuộc lại cái lọ*!
+trung | BR.noi.buon@-.4 BI.dung.kh@.45 | Bà lắc đầu: Bán rồi con. Khách phương xa mua, *đi mất rồi*.
+trung | BI.noi.kh@0 | Bi năn nỉ: Con đổi hết lọ của con. *Cả cái tè dầm luôn*!
+trung | BR.dung.buon@0 | Bà chỉ xoa đầu Bi. Có thứ bán đi rồi, *không mua lại được đâu con*.
+# lang
+SN~chieu trung | BI.ngoi.kh@-.35 =Xe_đạp_trẻ_em@.5,.0*1.2 | Bi ngồi cạnh chiếc xe mới. *Chẳng muốn leo lên nữa*.
+can | BI.dung.buon^than | Bố đổi thứ quý nhất của bố, lấy thứ Bi thích nhất. Mà bố *còn không biết mình đã mất gì*.
+# nghi
+PN trung | BI.ngoi.nt@0 =Lọ_ký_ức@-.75,.2*1.5 =Lọ_ký_ức@.75,.2*1.5 | Bi chui xuống gầm giường. Mấy cái lọ ế vẫn nằm đó.
+can | BI.dung.nt^cam=Lọ_ký_ức | Lọ này: Bố kể chuyện *tập xe*, lần thứ nhất. Lọ kia: lần thứ hai...
+can | BI.dung.tinh^cam=Lọ_ký_ức^sang | Khoan! Ký ức của bố mất rồi. Nhưng ký ức của Bi về *lời bố kể*, thì *còn nguyên*!
+# giai
+SN~chieu trung | BI.noi.ct@-.4^cam=Lọ_ký_ức BO.dung.nn@.45 | Bi xếp ra trước mặt bố *bốn mươi bảy cái lọ*.
+trung | BO.noi.nt@-.4 BI.dung.ct@.45 | Bố hỏi: Gì nhiều vậy con? Bi bảo: *Bố kể nhiều chứ ai*!
+trung | BO.dung.sm@0^cam=Lọ_ký_ức^sang | Bố mở lọ đầu tiên, hít một cái. !!PHỤP!
+DR~nho rong | ON.chay.ct@-.5^di.4 BO.dapxe.so@.35^di.4^tre.8 | Có một cậu bé, một chiếc xe cũ, và một ông bố trẻ *chạy theo giữ yên xe*.
+SN~chieu trung | BO.dung.nn@0^cam=Lọ_ký_ức | Bố mở lọ thứ hai. Lần này có thêm *cái dốc bờ đê*.
+trung | BO.omb.ct@0 | Lọ thứ mười, thêm cú ngã. Có điều... lọ này, bố khoe mình ngã *rất đẹp trai*.
+trung | ON.noi.ct@-.4 BO.dung.ng@.45 | Ông nội nghe, vỗ đùi: Đẹp trai cái gì! Mày khóc đòi *đốt cái xe* thì có!
+trung | BO.noi.gi@-.4 ON.noi.gi@.45 | Bố cãi: Con đâu có khóc! Ông hét: *Hàng xóm còn chạy sang hỏi*!
+rong *lapl | ON.omb.ct@-.7 BO.omb.ct@0 BI.omb.ct@.7 | Hai bố con cãi nhau. Mà càng cãi, *ký ức càng rõ*.
+trung | BO.dung.kh@-.3 ON.dung.cm@.4 | Rồi bố khựng lại. Bố quay sang ông: Hồi đó... *bố chạy theo con cả buổi hả?*
+trung | ON.om.cm@-.2 BO.om.kh@.25 | Ông cười: Chứ sao. *Đau lưng tới giờ*.
+SN~chieu rong! | BI.dapxe.ct@-.2^di.5 BO.chay.ct@-.9^di.5 | Chiều đó, Bi leo lên xe đỏ. Bố chạy theo sau, *giữ yên xe*. !!GIỮ CHẶT NHA!
+trung | BI.dapxe.ct@.2^di.4 BO.dung.th@-.6 | Bi hét: Bố đừng buông nha! Mà bố... *buông từ lâu rồi*.
+trung | BO.dung.cm@0 | Bố đứng giữa sân, thở dốc, cười. *Y hệt ông nội ngày xưa*.
+# ket
+CH trung | BR.noi.ct@-.4^cam=Lọ_ký_ức BI.lui.nn@.45 | Hôm sau, bà bán rau dúi cho Bi cái lọ: Khách trả lại đó.
+trung | BR.noi.cm@0^cam=Lọ_ký_ức | Người ta bảo: Hít vào là khóc. Mà khóc vì *nhớ bố mình*, nên không dám giữ.
+PK trung | BO.dung.cm@0 =Lọ_ký_ức@.6,.1*2 | Bố đặt cái lọ lên kệ. Bố *không mở nữa*. Vì bố có đủ rồi.
+trung | BI.noi.ct@-.4^cam=Lọ_ký_ức BO.dung.ct@.45 | Bi đưa thêm một lọ mới tinh: Tặng bố. *Buổi chiều hôm qua*.
+can | BO.dung.sm^cam=Lọ_ký_ức^sang | Bố hít một cái, mắt đỏ hoe...
+trung | BO.dung.nt@-.4^cam=Lọ_ký_ức BI.dung.ng@.45 | Rồi bố khựng lại: Khoan. Sao trong này có cảnh con... *tông đổ hàng rào ông hàng xóm*? +.5s
