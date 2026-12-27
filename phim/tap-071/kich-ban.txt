@@ -26,13 +26,13 @@ TH trung! | BI.chay.ct@.3^di.6^cam=Gói_kẹo CK.noi.gao@-.5 | Mua kẹo cũng c
 trung | BI.noi.ct@0 | Bi vẫy tay, không thèm quay lại: *Khỏi thối cô ơi*!
 SN trung | ME.noi.gi@-.4 BI.dung.ng@.45 | Mẹ la: Con làm rơi thời gian khắp chợ, *biết không hả*? Dạ biết. Mà chưa bao giờ Bi thấy thiếu.
 # rac
-SN trung | ON.dung.cm@-.4^cam=Cần_câu BI.dung.ct@.45 | Hè đó, ông nội ở quê lên chơi. Ông có *cái cần câu*, cũ hơn cả bố.
+SN trung | ON.dung.cm@-.4^cam=Cần_câu^cocam1.8 BI.dung.ct@.45 | Hè đó, ông nội ở quê lên chơi. Ông có *cái cần câu*, cũ hơn cả bố.
 trung | ON.noi.ct@-.4 BI.dung.ct@.45 | Ông hẹn: Bữa nào rảnh, *ông cháu mình đi câu*. Dạ! Mà bữa nào Bi cũng chưa rảnh.
-trung | BI.dabong.ct@-.3 ON.ngoi.cm@.5^cam=Cần_câu | Bữa thì đá bóng. Bữa thì thả diều. *Ông ngồi hiên, chờ*.
+trung | BI.dabong.ct@-.3 ON.ngoi.cm@.5^cam=Cần_câu^cocam1.8 | Bữa thì đá bóng. Bữa thì thả diều. *Ông ngồi hiên, chờ*.
 PK~toi trung | BO.noi.bt@-.4 BI.dung.nn@.45 | Rồi bố nói: *Sáng mai, ông về quê*.
 SN~chieu trung! | BI.chay.gao@0^di.6 | Bi giật mình, chạy ra sân. *Bốn giờ chiều rồi*! Ông ơi! Đi câu! Đi liền!
 # khung
-SB~chieu trung | ON.ngoi.cm@-.4^cam=Cần_câu BI.ngoi.ct@.45^cam=Cần_câu | Hai ông cháu ngồi trên cầu gỗ, thả câu. *Cá đâu, tới đi*!
+SB~chieu trung | ON.ngoi.cm@-.4^cam=Cần_câu^cocam1.8 BI.ngoi.ct@.45^cam=Cần_câu^cocam1.8 | Hai ông cháu ngồi trên cầu gỗ, thả câu. *Cá đâu, tới đi*!
 trung | BI.dung.nt@0 | Năm giờ. Chưa có con nào. Năm rưỡi. *Con cá lội ngang, nhìn mồi, chê*.
 trung | ON.noi.cm@-.4 BI.dung.ct@.45 | Mà vui. Ông kể chuyện hồi bố còn nhỏ, *rớt xuống sông ba lần một buổi*.
 SB~chieu rong | ON.ngoi.cm@-.4 BI.ngoi.nn@.4 | Kể mới tới lần thứ hai, thì mặt trời... *chạm mặt nước*. !!SẮP TỐI!
@@ -40,7 +40,7 @@ trung | ON.dung.cm@-.4 BI.dung.so@.45 | Ông thở nhẹ, cuốn dây câu lại
 trung | BI.noi.so@0 | Bi lục túi. Túi rỗng không. Người ta ai cũng có phút để dành. *Bi thì không có giây nào*.
 # lang
 can | BI.dung.buon^than | Cả mùa hè. Ngày nào ông cũng rảnh. *Chỉ có Bi là bận*.
-trung | ON.di.cm@-.3^di.1^cam=Cần_câu | Bi nhìn theo lưng ông. Lưng ông năm nay, *còng hơn năm ngoái*.
+trung | ON.di.cm@-.3^di.1^cam=Cần_câu^cocam1.8 | Bi nhìn theo lưng ông. Lưng ông năm nay, *còng hơn năm ngoái*.
 # nghi
 can | BI.dung.nt | Phút của mình... mình bỏ đâu hết rồi ta?
 can! | BI.dung.nn^sang | Khoan! Bi đâu có xài. Bi... *để quên ngoài chợ* mà!
@@ -55,7 +55,7 @@ CH~chieu trung | BC.dung.ct@-.5^cam=Túi_phút CBU.dung.ct@.45^cam=Túi_phút | 
 trung | HX.dung.ng@-.4^cam=Túi_phút BI.dung.nn@.45 | Cả ông hàng xóm: Bữa trước cậu làm rơi năm phút trước cổng. *Tôi nhặt. Tôi có đếm*.
 trung! | BI.nhay.ct@0^nhay^cam=Túi_vải_to^sang | Bi ôm một bao tải phút, *chạy ngược ra sông*! !!TING TING TING!
 SB~chieu trung | BI.noi.ct@-.4^cam=Túi_vải_to ON.dung.nn@.45 | Ông ơi! Con có *ba tiếng*! Bi mở bao, đổ hết ra cầu.
-rong *sang | ON.ngoi.ct@-.4^cam=Cần_câu BI.ngoi.ct@.4^cam=Cần_câu | Mặt trời đang lặn, *đứng lại*. Treo trên mặt nước, đỏ như lòng đỏ trứng.
+rong *sang | ON.ngoi.ct@-.4^cam=Cần_câu^cocam1.8 BI.ngoi.ct@.4^cam=Cần_câu^cocam1.8 | Mặt trời đang lặn, *đứng lại*. Treo trên mặt nước, đỏ như lòng đỏ trứng.
 trung | ON.noi.ct@-.4 BI.omb.ct@.45 | Ông kể nốt lần thứ ba. Bi cười muốn *rớt xuống sông theo bố*.
 trung! | BI.day.gao@-.3 ON.day.gao@.4 | Rồi phao chìm! Cá cắn! Hai ông cháu kéo! *Kéo đỏ cả mặt*! !!CẮN RỒI!
 trung | BI.dung.nn@-.4 %Cá@.4,.6*1 | Lên khỏi nước, là một con cá... *bằng ngón tay*.
@@ -63,7 +63,7 @@ rong | ON.omb.ct@-.4 BI.omb.ct@.4 | Hai ông cháu nhìn con cá. Con cá nhìn 
 trung | BI.noi.buon@-.4 ON.dung.cm@.45 | Bi tiếc: Ba tiếng mà được có một con. Ông xoa đầu Bi.
 can | ON.noi.cm | Ông có câu cá đâu. *Ông câu giờ*. Ngồi với con đó chứ.
 # ket
-NB~sang trung | ON.vay.cm@0^cam=Cần_câu | Sáng ra ông về. Trong túi ông có *một cái túi nhỏ*, Bi lén bỏ vô.
+NB~sang trung | ON.vay.cm@0^cam=Cần_câu^cocam1.8 | Sáng ra ông về. Trong túi ông có *một cái túi nhỏ*, Bi lén bỏ vô.
 trung | ON.dung.nn@0^cam=Túi_phút | Trên túi, Bi ghi: Ba mươi phút. *Để dành cho con, hè sau*.
 CH trung | BI.dung.ct@-.4^cam=Túi_phút BR.dung.cm@.45 | Từ đó, Bi mua gì cũng đứng lại: *Dạ, cho con xin tiền thối*.
 trung | HX.noi.th@-.4 CK.dung.nt@.45 | Còn ông hàng xóm thấy lời quá. Ông cầm tờ năm trăm nghìn, ra mua *một viên kẹo*.

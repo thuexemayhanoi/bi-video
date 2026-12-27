@@ -10,7 +10,7 @@ bia_canh: 3
 # mo
 PN~toi trung+ | N4.noi.gi@-.4 H1.dung.nt@.45 | Hồi nhỏ, ai cũng nghe câu này: Ngủ sớm đi, *cho mau lớn*!
 trung | H1.dung.ct@0 | Tưởng người lớn hù thôi hả?
-trung! | H1.nhay.ct@0^nhay^to.5 | Ở phố của Bi, là *thiệt*! Ngủ một đêm, *cao lên liền*! !!VỤT!
+trung! | H1.nhay.ct@-.3*1.3^nhay =Thước_đo_chiều_cao@.6,-.2 | Ở phố của Bi, là *thiệt*! Ngủ một đêm, *cao lên liền*! !!VỤT!
 # vd
 PK~sang trung | EB.dung.ct@.35*1.3 N4.dung.xiu@-.45 | Em bé này ngủ hai mươi tiếng một ngày. Sáng nào mẹ cũng phải *mua tã mới*.
 ST trung | TIH.dung.th@.35*1.25 H2.dung.nn@-.45 | Tí ngủ từ tám giờ tối. Hè xong, đi ngang cổng trường phải *cúi đầu*.
@@ -32,7 +32,7 @@ trung | BIH.dung.nt@0*.8 | Thứ ba, ngồi vô bàn, *chân không chạm đấ
 LH trung | TIH.dung.nn@-.4*1.2 BIH.dung.ct@.45*.65 | Thứ tư, Tí cúi xuống hỏi: Ủa, *cậu đang quỳ hả*?
 trung | BIH.dung.ct@.4*.55 TN.nhin.nt@-.4 | Mà Bi thấy cũng vui. Thầy nhìn quanh lớp, *không thấy Bi đâu mà kêu lên bảng*.
 trung | BIH.dung.th@0*.5 | Đá bóng thì khỏi nói. Bi chui lọt *giữa hai chân thủ môn*.
-BE trung | BI.an.sm@-.35*.55 =Bánh_bao@.4,.1*3 | Một cái bánh bao, *ăn từ sáng tới tối chưa hết*.
+BE trung | BI.an.sm@-.5*.55 =Bánh_bao@.4,.0*1.2 | Một cái bánh bao, *ăn từ sáng tới tối chưa hết*.
 trung | MI.dung.th@-.35 BI.dung.gi@.45*.55 | Chỉ có Mít là vui quá mức. Mít cúi xuống, xoa đầu Bi: Từ nay, gọi là *chị Hai* nha!
 # khung
 LH trung | CG.noi.ct@0*.8^cam=Máy_ảnh | Chiều thứ năm, cô giáo dặn: Sáng mai chụp ảnh cả lớp. *Cả năm chỉ có một tấm*!
@@ -44,7 +44,7 @@ trung | BIN.day.xiu@-.3*.25 =Bàn_chải_đánh_răng@.3,.1*2.4 | Đánh răng t
 trung | ME.nhin.nt@-.4 BO.dung.nt@.45 | Mẹ lật chăn: Ủa, Bi đi học sớm dữ ta? Rồi mẹ *đi mất tiêu*.
 trung! | %Mèo_mướp@0,.1*3.2 | Chỉ có một người thấy Bi. Người đó có ria mép. Và đang *liếm mép*. !!MEO!
 trung! | BIN.chay.gao@-.5*.25^di.6 %Mèo_mướp@.45,.1*2.4 | Chạy! Con mèo tưởng Bi là *đồ chơi mới*!
-trung | BIN.dung.so@0*.25 =Đôi_dép_tổ_ong@.0,.45*2 | Bi chui tọt vô chiếc dép của bố. *Mùi kinh khủng*. Mà mèo cũng chê.
+trung | BIN.dung.so@0*.25 =Đôi_dép_tổ_ong@.35,.1*1.2 | Bi chui tọt vô chiếc dép của bố. *Mùi kinh khủng*. Mà mèo cũng chê.
 ST trung | CG.noi.nt@0*.8^cam=Máy_ảnh | Ở trường, cô giáo đếm: Thiếu một bạn. *Bi đâu rồi các em*?
 # lang
 PN trung | BIN.ngoi.buon@0*.25 | Bi ngồi trong chiếc dép, nhắm tịt mắt. Ngủ đi! Ngủ đi thì mới lớn! Mà càng ép, *mắt càng mở to*.

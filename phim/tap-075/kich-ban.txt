@@ -60,7 +60,7 @@ trung | OC.noi.cm@-.35^cam=Bánh_sinh_nhật MI.dung.ct@.4 | Cái cuối này, *
 trung! *phao | MI.nhay.ct@-.35^nhay OC.dung.ct@.4 | Một, hai, ba... *Phù*! !!PHÙ!
 trung *lapl | BI.om.kh@-.2 MI.om.ct@.25 | Bi ôm Mít: Chúc mừng sinh nhật em. *Câu này không có quà*. Mà Mít cười tươi nhất đêm.
 # ket
-TX~sang trung | N12.dung.kh@-.4^cam=Vali OC.dung.nn@.45 | Sáng ra, có người kéo vali đứng trước cửa: Ba ơi. Con nghe nói tối qua... *con về trễ*.
+TX~sang trung | HA.dung.kh@-.4^cam=Vali OC.dung.nn@.45 | Sáng ra, có người kéo vali đứng trước cửa: Ba ơi. Con nghe nói tối qua... *con về trễ*.
 trung | OC.noi.cm@0 | Ông cụ cười: Trễ gì. Còn miếng bánh. *Ba để dành cho con nè*.
 NH trung | NVN.dung.ct@-.4^cam=Sổ_tiết_kiệm BI.dung.ct@.45 | Còn Bi thì mở một cuốn sổ mới. Không gửi sinh nhật nữa. Bi gửi... *lời chúc*.
 trung | BI.dung.xiu@0*1.05 | Chỉ có điều, đêm đó Bi ăn đủ *ba mươi mốt miếng bánh*.

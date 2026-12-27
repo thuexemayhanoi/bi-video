@@ -1,0 +1,65 @@
+tap: 83
+ten: Ví ăn hóa đơn
+tieude: Ví tiền biết đói, Bi tiêu hoang nên nó phình to rồi nuốt cả nhà 👛🍽️ Bi Đến Rồi tập 83
+mota: Ở phố này, cái ví tiền là một con vật biết đói. Bi mua linh tinh, cho nó ăn toàn hóa đơn, thế là ví phình to bằng cái tủ và bắt đầu nuốt đồ trong nhà...\nMón nào bạn mua về mà chưa xài lần nào?
+tukhoa: ví tiền, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, phim ngắn 3d, shorts hoạt hình, tiêu hoang, mua sắm linh tinh
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #ViTien #Shorts
+ghim: Kể tên món bạn mua về mà chưa xài lần nào đi, tôi trước: máy ép trái cây, 3 năm, còn nguyên tem 👛🙈
+bia: VÍ TIỀN/BIẾT ĐÓI
+bia_canh: 2
+# mo
+PC trung+ | N3.dung.buon@0^cam=Ví | Cuối tháng, bạn mở ví ra. Nó kêu gì?
+trung! | =Ví@0,.1*4^nhay | Ở phố của Bi, nó kêu thiệt đó. *Ọt, ọt*. Vì cái ví... *biết đói*! !!ỌT ỌT!
+trung | N3.dung.so@-.4 =Ví@.45,.1*2.4^nhay | Tiền là cơm của nó. Bạn tiêu hết tiền, là *nó nhịn*.
+# vd
+VP trung | GD.dung.th@-.4 =Ví@.45,.1*3 | Ví của ông giám đốc thì béo. Béo tới mức phải *đi xe đẩy*, thở phì phò.
+PC trung | N6.dung.buon@-.4 =Ví@.45,.1*1.2 | Ví của sinh viên thì ốm tong. Cuối tháng, chủ ăn mì gói, *ví liếm vỏ gói mì*.
+trung | N1.dung.xiu@0^cam=Ví | Đói quá nó gặm bậy. Gặm điện thoại. Gặm áo. *Gặm luôn cái chứng minh thư*.
+NX trung | HX.dung.cg@-.4 =Ví@.45,.1*2.4 | Ví ông hàng xóm béo ú. Mà ông *khóa miệng nó lại*. Nó nhìn người ta mua kem, chảy nước miếng.
+trung | N4.dung.ng@-.4 N3.dung.nt@.45^cam=Ví | Có cặp đang hẹn hò, tới lúc trả tiền, ví của anh *giả bộ ngủ*. Ngáy thiệt to.
+BE trung | ME.dung.cm@-.4 =Ví@.45,.1*1.2 | Còn cái ví của mẹ, lúc nào cũng lép. Có miếng nào nó cũng *nhường cho ví của Bi*.
+# bi
+PK can | BI.dung.ct^cam=Ví | Còn Bi, Tết vừa rồi, ví của Bi *no căng tròn*.
+TH trung | BI.dung.sm@-.4 =Kệ_hàng@.4,-.3 | Bi dắt ví đi chơi. Đi ngang tiệm tạp hóa. *Một món thôi. Món này thôi nha ví*.
+trung | BI.dung.ct@0^cam=Bong_bóng_khổng_lồ | Bong bóng phát sáng. Mắt kính hình trái dứa. *Máy gọt vỏ nho*.
+trung | BI.dung.nt@-.4^cam=Hộp_quà CK.dung.ct@.45 | Bi hỏi: Cái này để làm gì cô? Cô chủ nói: *Cô cũng không biết*. Bi mua hai cái.
+trung | MI.noi.nt@-.4 BI.dung.th@.45^cam=Hộp_quà | Mít hỏi: Mua chi vậy anh Hai? Bi nói: *Tại nó đang giảm giá*. Giảm từ năm chục, xuống bốn chín.
+trung | =Ví@0,.1*3.2 | Ví xẹp dần. Xẹp dần. Nó ngước lên nhìn Bi, *kêu ư ử*.
+# rac
+PK trung | BI.noi.cg@-.4^cam=Hóa_đơn =Ví@.45,.1*2 | Hết tiền rồi. Bi nhìn quanh, thấy tờ hóa đơn. Bi nhét vô miệng nó: *Ăn đỡ đi*.
+trung | =Ví@0,.1*3.6 | Nó nhai nhai. Nó nuốt. Rồi mắt nó... *sáng rực lên*. !!NGON!
+trung | BI.dung.ct@-.4^cam=Hóa_đơn =Ví@.45,.1*2.6 | Bi mừng quá: Vậy là mua đồ xong, *cho ví ăn hóa đơn là huề*! Thiên tài!
+TH trung | BI.dung.sm@0^cam=Hộp_quà | Bi mua thiếu. Mua chịu. *Ghi sổ*. Hóa đơn chất cao như núi.
+PK trung | =Ví@.35,.1*3.6 MI.dung.so@-.55 | Ví ăn hết. Nó to bằng cái gối. *Bằng cái ghế*. Mít hỏi: Anh Hai, nó có cắn không?
+trung | =Ví@-.3,.1*3 TI.dung.xiu@.55 | Tí qua chơi, tưởng cái đi văng mới. *Tí ngồi lên*. Cái đi văng liếm Tí một cái.
+# khung
+PK~toi trung! | =Ví@0,.1*4.6^nhay | Nửa đêm, cả nhà nghe tiếng *ầm ầm*. Cái ví giờ to bằng cái tủ! !!ẦM ẦM!
+trung | =Ví@-.3,.1*3.4^nhay =Tivi@.55,-.2^nghieng.4 | Nó hết hóa đơn rồi. Nó đói. *Nó nuốt cái tivi*! !!ỰC!
+trung | BO.dung.xiu@-.4 =Ví@.45,.1*3 | Nuốt đôi giày của bố. Nuốt cái quạt. *Nuốt nguyên cái nồi cơm đang cắm điện*.
+BE trung | ME.dung.so@-.4 =Ví@.45,.1*3 | Cái ví lép kẹp của mẹ nhảy ra che cho mẹ. *Nó nuốt luôn*.
+trung! | MI.khoc.gao@-.55 =Ví@.3,.1*3.6^nhay | Rồi nó quay qua. Nó nhìn Mít, đang ôm *hộp quà sinh nhật cho mẹ*. !!COI CHỪNG!
+trung! | BI.day.gao@-.3 =Ví@.45,.1*3.4 | Bi nhào tới đẩy Mít ra. *Ực*! Nó nuốt... *Bi*! !!ỰC!
+# lang
+N13~toi trung | BI.dung.so@0 | Trong bụng ví tối thui. Bi quờ tay. Đụng trúng cái gì đó, *phát sáng*.
+rong | BI.dung.buon@0 =Bong_bóng_khổng_lồ@-.8,.2*1 =Hộp_quà@.6,.2*1.4 =Hộp_quà@.9,-.1*1.4 =Vali@-.6,-.3*1.4 | Bong bóng phát sáng. Máy gọt vỏ nho. Toàn là đồ của Bi. *Còn nguyên tem*. Chưa xài món nào.
+can | BI.dung.buon^than | Bi tưởng cái ví tham ăn. Hóa ra... *nó ăn đúng những gì Bi cho*.
+# nghi
+trung | BI.dung.nt@-.4 =Ví@.45,.1*1.2 | Trong góc, cái ví lép của mẹ nằm co ro. Bụng nó xẹp lép. *Mà nó không đói*.
+can! | BI.dung.nn^sang | Khoan! Nó nhịn hoài sao không đói? Vì nó *cho đi* mà! Cho đi thì... *nhẹ bụng*!
+# giai
+N13~toi trung! | BI.noi.gao@0^cam=Loa_giấy | Bi hét ra ngoài: Mít ơi! *Gọi người ta tới đây*! Ai cần gì thì nói!
+PC~sang rong | N1.dung.nn@-.8 EB.dung.nn@-.2 N6.dung.nn@.4 OC.dung.nn@1 | Cả phố kéo tới, đứng trước cái miệng ví *to như cái hang*.
+trung! *lapl | EB.dung.ct@-.4^cam=Bong_bóng_khổng_lồ =Ví@.4,-.2*2.6 | Em bé thích bong bóng! Vèo, *bay ra*! Cái ví ợ một tiếng. Nhỏ lại một chút. !!ỢỢ!
+trung | OC.dung.ct@0^cam=Quạt_điện | Ông cụ cần cái quạt! Cô sinh viên cần cái nồi! *Vèo! Vèo*!
+trung | N7.noi.sm@-.4^cam=Hộp_quà BI.dung.nn@.45 | Có người còn mừng rơi nước mắt: Trời ơi, *máy gọt vỏ nho*! Tôi bán chè nho mười năm nay!
+trung | =Ví@-.3,.1*2 BI.dung.ct@.45^than | Món cuối cùng bay ra... là *Bi*. Dính đầy hóa đơn. !!ỢỢỢ!
+trung | =Ví@0,.1*2 | Cái ví nhỏ xíu lại như cũ. Nó liếm mép, *ngủ khò*. Lần đầu tiên nó ngủ ngon.
+trung | BI.dung.ng@-.4^cam=Ví ME.dung.cm@.45 | Bi trả cái ví lép lại cho mẹ. Rồi bỏ vô đó đồng xu cuối cùng: *Mày ăn trước đi*.
+# ket
+TH trung | BI.dung.nt@-.4^cam=Ví =Kệ_hàng@.45,-.3 | Từ đó, trước khi mua gì, Bi hỏi: Ví ơi, *mình cần không*? Nó gật thì mua. Nó ngáp thì về.
+trung | MI.dung.cm@-.35^cam=Hộp_quà ME.dung.sm@.45 | Hộp quà của Mít cũng được ói ra nguyên vẹn. Mẹ mở: *đôi tất, thủng một lỗ*. Ví ăn mất một miếng.
+trung | BI.dung.ct@-.4^cam=Que_kem =Ví@.45,.1*1.6 | Trừ kem. Kem thì *hai đứa cùng gật*.
+VP trung | GD.dung.nn@.4 =Ví@-.4,.1*2.6^di.3 | Nghe chuyện, cái ví của ông giám đốc cũng *đòi giảm cân*. Sáng nào nó cũng chạy bộ.
+trung | GD.chay.gao@0^di.6 | Mà nó chạy tới đâu, là *cho tiền tới đó*. Ông rượt theo muốn đứt hơi.
+NX trung | HX.dung.so@-.4 =Ví@.45,.1*2.8^nhay | Còn cái ví bị khóa miệng của ông hàng xóm. Tối qua, *nó cắn đứt ổ khóa*.
+can! | HX.dung.xiu | Nó đang ở quán kem. *Gọi ba mươi ly rồi*! !!ỢỢỢ! +.5s

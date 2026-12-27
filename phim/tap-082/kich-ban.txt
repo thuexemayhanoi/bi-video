@@ -1,0 +1,66 @@
+tap: 82
+ten: Chợ đổi tài
+tieude: Chợ đêm cho đổi tài năng một ngày, Bi đổi mất thứ quý nhất mà không biết 🎭🌙 Bi Đến Rồi tập 82
+mota: Mỗi tháng có một phiên chợ đêm cho đổi tài năng với nhau trong một ngày. Bi nghĩ mình chẳng có tài gì nên đổi đại lấy giọng hát hay. Về tới nhà, Mít khóc mãi không ai dỗ được...\nTài lẻ của bạn là gì, có dám đổi không?
+tukhoa: đổi tài năng, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, phim ngắn 3d, shorts hoạt hình, chợ đêm, tài lẻ
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #TaiNang #Shorts
+ghim: Khoe tài lẻ của bạn đi, ai muốn đổi với tài lẻ của tôi là ngủ được ở mọi tư thế không 🎭😴
+bia: CHỢ ĐỔI/TÀI NĂNG
+bia_canh: 3
+# mo
+CH:dem trung+ | N1.dung.nt@0 | Bạn có bao giờ thèm cái tài của người khác không?
+CH:dem trung | =Quầy_đổi_tài@0,-.2*1 N1.dung.nn@-.7,.3 | Ở phố của Bi, mỗi tháng có một phiên chợ đêm. Người ta tới đó... *đổi tài*.
+trung! *sang | N1.nhay.ct@-.4^nhay CS.nhay.ct@.45^nhay | Hai người bắt tay nhau một cái, là *đổi tài năng*! Xài được đúng một ngày! !!TÉN TEN!
+# vd
+SC trung | LS.noi.sm@0^cam=Micro | Chú lực sĩ đổi sức mạnh lấy giọng hát. Hát hay lắm. *Mà mở nắp chai không nổi*.
+SK trung | CS.dung.xiu@0 | Cô ca sĩ thì nâng được cái xe tải. Lúc lên sân khấu, cô cúi chào, *bẻ gãy cái micro*.
+LH trung | TN.mua.ct@0 | Thầy Nghiêm đổi tài dạy học lấy tài *nhảy hip hop*. Cả lớp chưa bao giờ đi học đủ như vậy.
+trung | TN.mua.sm@-.4 HP.dung.xiu@.45 | Thầy hiệu trưởng đi ngang, nhìn vô. *Rồi thầy đi về*.
+PC trung | XO.dung.xiu@-.4 %Rùa_nhỏ@.45,.1*2 | Bác xe ôm say quá, bắt tay nhầm với con rùa. *Hôm sau khách tới nơi là qua ngày*.
+trung | %Rùa_nhỏ@-.1,.1*1.8^di.6 | Còn con rùa thì *lạng lách đánh võng*.
+NX trung | HX.noi.ct@0 | Ông hàng xóm đổi tài đòi nợ lấy tài kể chuyện cười. Ngày đó cả phố *vừa vui vừa khỏi trả tiền*.
+# bi
+CH:dem can | BI.dung.buon | Còn Bi, Bi đứng trước quầy, gãi đầu: Con... *đâu có tài gì đâu mà đổi*.
+trung | BI.dem.nt@0 | Hát thì chó sủa. Vẽ thì thầy tưởng *bản đồ*. Đá bóng thì ghi bàn đều đều, vô lưới nhà.
+trung | NVN.noi.ct@-.4 BI.dung.nt@.45 | Cô chủ quầy đặt tay lên trán Bi: Có chớ! *Cái này quý lắm nha*. Mà cháu không biết hả?
+trung | BI.noi.nn@-.4 NVN.dung.cm@.45 | Bi hỏi: Tài gì cô? Cô cười: *Tự biết mới được*. Bi nhún vai: Vậy chắc tài ngủ.
+trung | TE.noi.cg@-.4 BI.dung.nt@.45 | Đúng lúc đó, Tèo chen vô: Ê! Tớ mới đổi được giọng ca sĩ. *Đổi lại với cái tài vô danh của cậu không*?
+# rac
+CH:dem trung! *sang | BI.dung.ct@-.4 TE.dung.ct@.45 | Đổi liền! Bắt tay! *Bùm*! !!BÙM!
+trung | BI.noi.sm@0^cam=Micro | Bi mở miệng thử một tiếng. Chim trên cây... *rớt xuống nghe*.
+SK~dem trung | BI.noi.sm@0^cam=Micro | Bi lên sân khấu, hát một bài. Cả chợ khóc. *Có người tặng luôn con gà*.
+rong *phao | BI.nhay.ct@0^nhay^cam=Cúp N1.votay.ct@-.7,.2 N4.votay.ct@.7,.2 | Giải nhất! Cúp vàng! *Đời Bi chưa bao giờ sướng vậy*! !!HOAN HÔ!
+PK~sang trung | BI.noi.ct@-.4^cam=Cúp ME.dung.sm@.45 | Sáng ra, Bi hát lúc đánh răng. Hát lúc ăn sáng. *Con Tương đòi xin chữ ký*.
+# khung
+PN:mit trung! | MI.khoc.kh@0 | Rồi Mít té, trầy đầu gối. Mít khóc. !!HU HU HU!
+trung | BI.noi.cm@-.35 MI.khoc.kh@.4 | Bình thường Bi ngồi xuống, nói vài câu là Mít nín. Bữa nay, Bi nói... *Mít khóc to hơn*.
+trung | BI.noi.xiu@0 | Bi hát cho Mít nghe. Giọng hay nhất phố. *Mít bịt tai lại*.
+BE trung | ME.dung.buon@-.4 BI.noi.nt@.45 | Mẹ đi làm về, mệt. Mọi khi Bi hỏi một câu là mẹ cười. Bữa nay Bi hỏi... *mẹ quay đi, thở dài*.
+ST trung | TIH.dung.buon@-.4 BIH.noi.nt@.45 | Tí thi rớt. Bi vỗ vai. Tí nói: *Thôi, cậu đừng nói gì hết*.
+can | BI.dung.nt | Có gì đó... *mất rồi*. Mà Bi không biết là cái gì.
+PC rong | H1.ngoi.ct@-.8 EB.ngoi.ct@-.3 TE.ngoi.nn@.2 MI.ngoi.ct@.7 | Ngoài phố, Tèo đang ngồi. Con nít bu đầy xung quanh. Đứa nào khóc, *lại gần Tèo là nín*.
+trung | OC.noi.cm@-.4 TE.dung.nn@.45 | Người lớn đi ngang cũng ghé lại, *kể chuyện buồn cho Tèo nghe*. Kể xong, nhẹ cả người.
+can! | BI.dung.xiu | Bi chết đứng. Đó là tài của Bi. Tài... *dỗ người ta*!
+# lang
+CH:dem trung! | BI.chay.so@0^di.6 | Mà trời sắp tối. Chợ tan lúc nửa đêm. Không đổi lại, là *mất luôn*! !!NỬA ĐÊM!
+trung | BI.noi.so@-.4 TE.dung.nt@.45 | Bi năn nỉ: Trả cho tớ đi! Tèo lùi lại, ôm ngực: *Không*!
+trung | TE.noi.kh@0 | Tèo nói, mắt đỏ hoe: Trước giờ chưa ai *muốn ngồi gần tớ* hết.
+# nghi
+trung | BI.dung.buon@-.4 TE.khoc.kh@.45 | Còn mười phút. Bi định giật tay Tèo. Mà Tèo đang khóc. *Không ai dỗ được người có tài dỗ*.
+can | BI.dung.nt | Bi hết tài rồi. Giọng ca sĩ thì *dỗ không ai nín*.
+can! | BI.dung.tinh^sang | Khoan! Không có tài, thì *mình vẫn ngồi xuống được mà*.
+# giai
+CH:dem trung | BI.ngoi.cm@-.35 TE.ngoi.kh@.4 | Bi ngồi xuống kế bên Tèo. *Không nói gì hết*. Ngồi thôi.
+trung | BI.ngoi.nt@-.35 TE.ngoi.nt@.4 | Một phút. Hai phút. Bi chìa ra nửa cây kẹo, *dính đầy lông chó*.
+trung | TE.omb.ct@.4 BI.dung.ng@-.35 | Tèo nhìn cây kẹo. Rồi Tèo... *phì cười*. Nước mũi phun ra luôn.
+trung | BI.noi.cm@-.4 TE.dung.nn@.45 | Bi nói: Mai mốt cậu cứ qua ngồi với tớ. *Đâu cần đổi gì đâu*.
+trung! *sang | TE.dung.ct@-.4 BI.dung.ct@.45 | Tèo chùi mắt, chìa tay ra. *Bùm*! Đồng hồ điểm mười hai tiếng. !!BOONG!
+trung | NVN.noi.ct@-.4 BI.dung.nn@.45 | Cô chủ quầy gật gù: Vừa kịp. Mà lạ ghê nha. Sao giờ trong người Tèo... *cũng có một chút*?
+can | NVN.noi.cm | À. Cái tài đó, *học được mà*.
+# ket
+PN:mit trung | BI.noi.cm@-.35 MI.dung.ct@.4 | Bi về nhà, ngồi xuống bên Mít: Đau không? Mít sụt sịt: *Hết rồi*.
+SN trung | BI.noi.xiu@0^cam=Micro | Bi thử hát một câu. Con Tương *sủa liền*. Ừ. Vậy là về đủ rồi đó.
+ST trung | TEH.dung.ct@-.4 CO.dung.cm@.45 | Còn Tèo, sáng nào cũng đi quanh sân trường. Thấy ai buồn, *Tèo ngồi xuống*.
+CH:dem trung | HX.dung.nt@-.4 =Quầy_đổi_tài@.45,-.5 | Phiên chợ tháng sau, ông hàng xóm cũng ra. Ông muốn đổi một cái tài... *khó tính*.
+trung | HX.noi.gi@0 | Ông đứng rao cả đêm. *Không ai thèm đổi*.
+can! | %Mèo_mướp@0,.1*3.6 | Chỉ có một con mèo, đi ngang, *bắt tay ông một cái*. Rồi nó khoanh tay, hừ một tiếng! !!HỪ! +.5s

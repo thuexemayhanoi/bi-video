@@ -18,7 +18,7 @@ trung | N1.dung.nn@.35 =Quả_bóng_đá@-.4,.1*1.6^nhay | Trái bóng xì hơi 
 trung | BV.noi.gao@0^cam=Còi | Bác bảo vệ thổi còi phân luồng: Gấu bông đi bên phải! *Khủng long nhường đường cho người đi bộ*!
 trung | LS.quy.kh@-.35 =Gấu_bông@.45,.1*1.8 | Chú lực sĩ đang đi, đứng khựng lại: *Bông Gòn*? Rồi chú ôm con gấu, khóc giữa ngã tư.
 trung | GD.dung.xiu@.35 =Xe_đạp_trẻ_em@-.4,.1*1.4 | Có chiếc xe ba bánh cứ chạy theo ông giám đốc. Kêu cót két: *Cu Tí ơi! Cu Tí ơi*!
-trung | HX.dung.gi@.4 =Xe_trượt@-.4,.1*1.2 | Ông hàng xóm thấy con ngựa gỗ nhìn mình. Ông *quay mặt đi*: Không quen.
+trung | HX.dung.gi@.45 =Búp_bê@-.4,.1*1.4 | Ông hàng xóm thấy con búp bê váy hồng nhìn mình. Ông *quay mặt đi*: Không quen.
 # bi
 PN can | BI.dung.ct | Còn Bi, Bi là đứa *mau chán nhất phố*.
 trung | BI.dung.sm@-.4 =Ô_tô_đồ_chơi@.45,.1*2.4 | Có món mới, Bi ôm ngủ, ôm ăn, *ôm đi vệ sinh*.
@@ -40,7 +40,7 @@ trung | BI.noi.so@-.4 MI.dung.kh@.45 | Bi hỏi: Nó tên gì? Phải gọi đú
 trung | MI.noi.ng@-.35 BI.dung.nt@.4 | Mít ghé tai Bi, thì thầm. Mắt Bi tròn xoe. *Tên gì kỳ vậy*?
 rong | BI.noi.gao@-.4 MI.noi.gao@.4 | Hai anh em vừa chạy vừa gọi. Năm rưỡi. Năm giờ bốn lăm. *Khản cả tiếng*.
 trung | BV.noi.gao@-.4^cam=Còi BI.dung.so@.45 | Bác bảo vệ la: Coi chừng! Đừng giẫm lên *đoàn quân nhựa*! Tụi nó đi ngang mất mười phút.
-trung | =Tàu_hỏa@.1,-.4*1 =Lính_gỗ@-.7,.3*1.2 | Xa xa, còi tàu vang lên. Đồ chơi bắt đầu *xếp hàng lên tàu*. !!TU TU!
+trung | =Tàu_hỏa@.3,-1.2,90 =Lính_gỗ@-.6,.3*1.2 | Xa xa, còi tàu vang lên. Đồ chơi bắt đầu *xếp hàng lên tàu*. !!TU TU!
 trung | =Búp_bê@-.4,.1*1.8^di.1 =Ô_tô_đồ_chơi@.4,.1*1.8^di.1 | Con nào con nấy, cứ đi một bước lại *ngoái đầu nhìn lại một lần*.
 # lang
 trung | MI.ngoi.kh@-.35 BI.dung.buon@.4 | Mít ngồi thụp xuống lề đường: Nó tưởng em *không thương nó nữa*.
@@ -65,6 +65,6 @@ trung | BI.om.kh@0^cam=Lính_gỗ | Bi ôm nó vô lòng: *Hết ca gác rồi. 
 PN trung | BI.dung.ct@-.4^cam=Hộp_đồ_nghề =Lính_gỗ@.45,.1*1.8 | Tối đó, bố với Bi làm cho Đại tướng *một cái chân mới*. Hơi dài hơn chân kia.
 NT~chieu rong | H1.nhay.ct@-.7^nhay =Búp_bê@-.2,.1*1.6 H2.nhay.ct@.4^nhay =Gấu_bông@.9,.1*1.6 | Còn mấy món không ai gọi, Bi rủ cả lớp ra ngã tư, *đặt tên mới cho từng món*.
 trung | EB.dung.ct@0^cam=Ô_tô_đồ_chơi | Đứa nào chưa có đồ chơi, *dắt một món về*. Chuyến tàu sáu giờ, dần dần chạy không.
-NT~chieu trung | HX.nhin.nt@0 | Chỉ còn một con ngựa gỗ, chiều nào cũng đứng đợi. Rồi bữa đó, có người lén ra ngã tư, *nhìn trước nhìn sau*.
-trung | HX.noi.ng@.35 =Xe_trượt@-.4,.1*1.2 | Ông hàng xóm cúi xuống, nói nhỏ xíu: Phi... *Phi Phi Công Chúa ơi*.
+NT~chieu trung | HX.nhin.nt@0 | Chỉ còn con búp bê váy hồng, chiều nào cũng đứng đợi. Rồi bữa đó, có người lén ra ngã tư, *nhìn trước nhìn sau*.
+trung | HX.noi.ng@.4 =Búp_bê@-.4,.1*1.4 | Ông hàng xóm cúi xuống, nói nhỏ xíu: Phi... *Phi Phi Công Chúa ơi*.
 can! | HX.dung.xiu | Ông ngẩng lên. *Cả phố đang đứng nghe*. !!PHI PHI CÔNG CHÚA! +.5s

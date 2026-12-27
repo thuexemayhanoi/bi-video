@@ -1,0 +1,66 @@
+tap: 85
+ten: Tiền xu nhớ đường
+tieude: Đồng xu tiêu rồi nửa đêm tự lăn về nhà, Bi mua kẹo cả tháng không hết tiền 🪙🌙 Bi Đến Rồi tập 85
+mota: Ở phố này, đồng xu tiêu rồi vẫn nhớ đường, nửa đêm tự lăn về với chủ đầu tiên. Bi có một đồng xu mua kẹo mãi không hết, cho tới sáng tiệm kẹo treo biển đóng cửa...\nĐồng tiền đầu tiên bạn được cho, bạn làm gì với nó?
+tukhoa: đồng xu, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, phim ngắn 3d, shorts hoạt hình, tiệm kẹo, hũ tiền xu
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #DongXu #Shorts
+ghim: Đồng tiền đầu tiên trong đời bạn mua gì? Tôi mua kẹo kéo, rụng luôn cái răng 🪙🍬
+bia: ĐỒNG XU/BIẾT VỀ NHÀ
+bia_canh: 3
+# mo
+TH trung+ | N1.dung.buon@-.4^cam=Ví CK.dung.ct@.45 | Tiền tiêu rồi thì sao? *Mất luôn*, đúng không?
+PC~dem trung | =Hũ_tiền_xu@0,.1*2.6 | Ở phố của Bi thì không. Đồng xu nào cũng *nhớ đường*.
+trung! *xu | =Hũ_tiền_xu@-.4,.1*1.8 N1.dung.nn@.45 | Cứ nửa đêm, nó tự *lăn về* với chủ đầu tiên! !!LENG KENG!
+# vd
+PC~dem rong *xu | %Mèo_mướp@-.6,.1*1.4 =Đèn_đường@.6,-.4 | Mười hai giờ, ngoài đường toàn là xu. Lăn qua cầu. Lăn lên dốc. *Con mèo đứng nhường đường*.
+CH~sang trung | BR.dung.xiu@0^cam=Hũ_tiền_xu | Khổ nhất là người bán hàng. Tối đếm đầy hũ. *Sáng ra trống trơn*.
+trung | BC.noi.gi@-.4^cam=Cá_khô N4.dung.ng@.45 | Bà bán cá khôn hơn. Bà nói: Tôi không lấy tiền. *Chị rửa giùm tôi mười con cá*.
+NX~dem trung | HX.dung.cg@0^cam=Vợt_bắt_ve | Ông hàng xóm thì nửa đêm cầm vợt, đứng ở ngã ba. *Bắt xu đi lạc*.
+PC trung | N3.dung.so@0 | Có anh nuốt nhầm một đồng. Nửa đêm, *anh lăn theo nó tới ba con phố*.
+trung | GD.dung.xiu@0^cam=Ví | Ông giám đốc tưởng mình giàu nhất. Tới nửa đêm mới biết, *toàn là tiền của người khác*.
+trung | OC.dung.cm@0 | Còn ông cụ đầu phố thì sáng nào cũng thấy một đồng xu trước cửa. Của *đứa cháu* gửi về hồi mới đi làm.
+# bi
+PK can | BI.dung.ct | Còn Bi, Bi cũng có một đồng xu. *Đúng một đồng thôi*.
+TH trung | BI.dung.ct@-.4^cam=Gói_kẹo CK.dung.cm@.45 | Sáng, Bi mua một gói kẹo. Nửa đêm, *leng keng*. Đồng xu chui qua khe cửa, về hũ.
+trung | BI.dung.sm@0^cam=Gói_kẹo | Sáng hôm sau, mua tiếp. Hôm sau nữa, mua tiếp. *Kẹo cả đời với một đồng xu*! !!TING!
+trung | TI.noi.nt@-.4 BI.dung.th@.45^cam=Gói_kẹo | Tí hỏi: Cậu làm gì mà giàu vậy? Bi vênh mặt: *Tớ biết đầu tư*.
+trung | BI.dung.xiu@0^cam=Que_kem | Một tháng, Bi ăn ba mươi gói kẹo. *Sâu hai cái răng*. Lỗ rồi.
+trung | NS.dung.sm@-.4 BI.dung.so@.45 | Chú nha sĩ nói: Trám răng hả? Một đồng. *Trả bằng đồng xu đó cũng được*. Khám cả đời luôn.
+# rac
+TH trung | CK.dem.nt@0 | Cô chủ tiệm kẹo thì ngày nào cũng đếm. Đếm hoài. *Đếm lại lần nữa*.
+trung | CK.noi.cm@-.4 BI.dung.ct@.45 | Mà cô vẫn cười: Bi hả con? *Bữa nay lấy vị gì*?
+TH~sang trung | =Cửa_gỗ@.2,-.3 BI.dung.nt@-.6,.2 | Rồi một sáng, cửa tiệm đóng. Có tấm giấy dán: *Nghỉ bán. Hết vốn*. !!ĐÓNG CỬA!
+trung | CK.ngoi.kh@0 | Bi nhìn qua khe. Cô ngồi bên mấy cái hũ kẹo rỗng. *Cô không cười nữa*.
+can | BI.dung.xiu | Ba mươi gói. Một đồng xu. *Bi tính ra rồi*.
+# khung
+TH trung | BI.noi.so@-.4 CK.dung.nn@.45 | Bi chạy vô: Con trả cô! Trả thiệt nè! Cô cười buồn: *Nửa đêm nó lại về với con thôi*.
+PN~toi trung | BIN.dung.nt@-.4 =Hũ_tiền_xu@.45,.1*2 | Bi thử đủ cách. Đêm đầu, Bi dán xu vô quầy bằng keo. *Nó kéo luôn cái quầy về*.
+trung | BIN.dung.xiu@0 | Đêm hai, Bi nhốt nó trong tủ sắt. Sáng ra, *cái tủ sắt nằm trước cửa nhà*.
+TH~dem trung | BIN.noi.gi@-.35 =Hũ_kẹo@.45,.1*1.8 | Đêm ba, Bi ngồi canh ở tiệm, nói với nó: Ở lại đây đi! *Đừng về nữa*!
+PC~dem trung! *xu | BIN.chay.gao@0^di.5 | Leng keng! Nó lách qua chân Bi, lăn đi. *Bi rượt theo*! !!LENG KENG!
+PC~mua rong *mua | BIN.chay.xiu@0^di.5 | Nó lăn qua vũng nước. Rớt xuống cống. Trèo lên. Xe cán qua. *Nó vẫn lăn*.
+trung *mua | BIN.quy.buon@0 | Tới dốc, nó đuối. Lăn lên, tuột xuống. *Mòn vẹt một bên*. Đêm nào nó cũng vậy hả?
+# lang
+trung *mua | BIN.dung.buon@0 | Tự nhiên Bi thấy thương. Một tháng nay, nó đi về *ba mươi lần*. Vì mấy gói kẹo.
+can | BIN.dung.buon^than | Bi thì ngủ ngon. *Cô chủ thì hết vốn*.
+# nghi
+PN~toi trung | BIN.dung.nt@-.4 =Hũ_tiền_xu@.45,.1*2.4 | Bi bế nó về tới nhà. Vừa mở tay ra, nó không nằm yên. Nó nhảy khỏi tay Bi... *chui vô cái hũ*.
+can! | BIN.dung.nn^sang | Khoan! Nó đâu có về với Bi. *Nó về với cái hũ* mà!
+# giai
+PK~sang trung | BI.noi.nt@-.4 ME.dung.cm@.45 | Bi hỏi mẹ. Mẹ nói: Ngày con sinh ra, mẹ bỏ đồng xu đầu tiên vô hũ này. *Nó ở đó từ hồi nào tới giờ*.
+trung | =Hũ_tiền_xu@0,.1*3^sang | Vậy chủ đầu tiên của nó là *cái nhà của nó*. Là cái hũ này.
+trung | BI.dung.nt@-.35 =Hũ_tiền_xu@.45,.1*2 | Bi ôm cái hũ. Mười một năm rồi. *Có cả hình dán hồi mẫu giáo*.
+TH trung! | BI.chay.ct@0^di.5^cam=Hũ_tiền_xu | Rồi Bi ôm nó, *chạy ra tiệm kẹo*!
+trung | BI.noi.ng@-.4^cam=Hũ_tiền_xu CK.dung.nn@.45 | Cô ơi. Con tặng cô *cái hũ này*. Từ nay nhà nó ở đây.
+TH~dem trung | BI.dung.nt@-.5 =Hũ_tiền_xu@.1,.1*2 CK.dung.nt@.6 | Nửa đêm, hai cô cháu nín thở. Leng keng... đồng xu nhúc nhích. *Nó xoay một vòng*.
+trung! *sang | =Hũ_tiền_xu@0,.1*3^sang | Rồi nó nằm xuống. *Ngủ*. !!KHÒ!
+trung | CK.dung.kh@-.4 BI.dung.ct@.45 | Cô chủ bụm miệng khóc. *Đồng tiền đầu tiên chịu ở lại*.
+PC~sang rong | N1.dung.ct@-.8^cam=Hũ_tiền_xu N4.dung.ct@-.1^cam=Hũ_tiền_xu N5.dung.ct@.6^cam=Hũ_tiền_xu | Cả phố làm theo. Mua đồ xong, *tặng luôn cái hũ*. Sáng ra, ai cũng còn nguyên tiền.
+trung | BR.dung.ct@-.4^cam=Hũ_tiền_xu BC.dung.ct@.45^cam=Hũ_tiền_xu | Bà bán rau, bà bán cá *đếm tiền mà rưng rưng*. Tiền biết ở lại, vui dữ vậy đó.
+# ket
+TH trung | CK.noi.ct@-.4^cam=Gói_kẹo BI.dung.ng@.45 | Tiệm kẹo mở lại. Bi phụ cô xếp kẹo *đủ ba mươi buổi chiều*. Trả từng gói một.
+trung | BI.dung.ct@-.4^cam=Chổi =Hũ_tiền_xu@.45,.1*1.8 | Lâu lâu, đồng xu cũ lăn ra khỏi hũ, tới chân Bi, *cọ cọ một cái*. Rồi về ngủ.
+NX~dem trung | HX.dung.so@0 | Chỉ có ông hàng xóm là không vui. Ông có một rương xu, mà nửa đêm nào cũng *lăn đi hết*.
+PC~dem trung! *xu | HXN.chay.gao@0^di.6^cam=Vợt_bắt_ve | Ông mặc đồ ngủ, rượt theo khắp phố. Để coi *chủ đầu tiên là ai*!
+SN~dem trung | %Tương,_chó_của_Bi@0,.1*2.4 | Xu lăn, lăn, lăn... rồi dừng trước *cái chuồng chó*.
+can! | HX.dung.xiu | Hóa ra ngày xưa, con Tương *đào lên trước*! Từ giờ, ông phải xin nó: *Cho tôi vay*... !!GÂU! +.5s
