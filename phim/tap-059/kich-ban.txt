@@ -54,13 +54,13 @@ PN~toi trung | TI.ngoi.buon@0 =Giường@0,-.3 | Tí nằm trên giường. Mở
 trung | TI.dung.so@-.4 ME.noi.kh@.45 | Nghe chuyện, Tí nhắm tịt mắt. Ngủ đi! Ngủ đi! *Mà càng ép, càng tỉnh*.
 can | TI.khoc.kh | Tí bật khóc: Con lỡ nói... *mơ ai nấy ngủ*.
 # nghi
-GM~bao trung *mua | BI.boi.buon@0 | Trong mơ, Bi uống no nước. Bi nghĩ: Lần nào vui nhất, *cũng có Tí*.
+SB~bao trung *mua | BI.boi.buon@0 | Trong mơ, Bi uống no nước. Bi nghĩ: Lần nào vui nhất, *cũng có Tí*.
 can | BI.dung.tinh^sang | Khoan! Giấc mơ là của Bi. Mà của Bi, thì... *chừa chỗ cho Tí được mà*!
 # giai
-GM~bao trung *mua | BI.noi.gao@0 | Bi hét vào sóng: Tí ơi! *Cúp của cậu đây! Cậu phát biểu tiếp đi*!
+SB~bao trung *mua | BI.boi.gao@0 | Bi hét vào sóng: Tí ơi! *Cúp của cậu đây! Cậu phát biểu tiếp đi*!
 trung! | =Cúp@0,.0/.6*4^sang | Bùm! Giữa biển, nổi lên *chiếc cúp vàng to bằng cái thuyền*! !!BÙM!
 PN~toi trung | TI.ngu.cm@0 =Giường@0,-.3 | Ngoài kia, tự nhiên Tí thấy ấm trong bụng. *Mí mắt nặng dần*...
-GM~bao rong! *mua | TI.lolung.ct@.35/.7^bay BI.boi.nn@-.4 | *Ào!* Tí rơi xuống ngay giữa biển, ôm theo cái phao! !!TÕM!
+SB~bao rong! *mua | TI.lolung.ct@.35/.7^bay BI.boi.nn@-.4 | *Ào!* Tí rơi xuống ngay giữa biển, ôm theo cái phao! !!TÕM!
 trung | TI.noi.gi@-.35^cam=Phao_bơi BI.dung.kh@.45 | Tí vừa kéo vừa mắng: *Mơ biển mà không học bơi hả*?
 trung | BI.noi.kh@-.4 TI.dung.cm@.45 | Bi nói: Tớ xin lỗi. Tớ phá giấc mơ đẹp nhất của cậu.
 trung | TI.noi.ng@0 | Tí quệt mũi: Thật ra... lúc cậu cưỡi trâu vào, *tớ mắc cười muốn chết*.

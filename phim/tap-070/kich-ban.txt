@@ -1,0 +1,73 @@
+tap: 70
+ten: Giấc mơ có biển báo
+tieude: Trong mơ cũng có luật giao thông, bay quá tốc độ là bị thổi còi 🚦😴 Bi Đến Rồi tập 70
+mota: Ở phố này, trong giấc mơ cũng có đèn đỏ, biển cấm và cảnh sát. Ông nội là người mơ đúng luật nhất đời, nên đêm nào ông cũng dừng trước tấm biển cấm đi ngược về ngày xưa...\nĐêm qua bạn mơ thấy gì, có phạm luật không?
+tukhoa: giấc mơ, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, phim ngắn 3d, shorts hoạt hình, luật giao thông, ông bà nội
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #LuatGiaoThong #Shorts
+ghim: Đêm qua bạn mơ gì, có vượt đèn đỏ không? Tôi bị phạt vì đậu mơ sai chỗ 🚦😴
+bia: MƠ CŨNG/CÓ LUẬT
+bia_canh: 3
+# mo
+GM trung+ | N1.lolung.ct@0/.4 | Trong mơ thì muốn làm gì cũng được, đúng không?
+GM trung | =Biển_báo_giao_thông@.35,.0*1.4 N1.dung.nn@-.5 | *Sai*. Ở phố của Bi, trong mơ cũng có biển báo.
+trung! | BV.noi.gao@0^cam=Còi | Có cả *cảnh sát giấc mơ*! !!TUÝTTT!
+# vd
+GM trung | N5.lolung.ct@.35/.6 BV.noi.gi@-.45^cam=Còi | Bay quá tốc độ, *phạt*. Bay không đội mũ bảo hiểm, *phạt gấp đôi*.
+trung | N4.dung.sm@-.4 =Đèn_giao_thông@.45,-.2 | Đang mơ gặp người trong mộng, mà đèn đỏ? *Dừng lại*. Chờ. Đèn xanh thì trời sáng.
+trung | GD.dung.th@-.4^doi=Vương_miện BV.noi.gi@.45^cam=Còi | Ông giám đốc mơ làm vua, bị thổi còi: *Vượt cấp*!
+trung | N3.dung.ng@-.4 BV.noi.nt@.45 | Anh kia bị kéo về phường: Sao đêm nào cũng *đậu trước giấc mơ của người yêu cũ*?
+trung | SH.dung.xiu@0^cam=Hóa_đơn | Anh giao hàng bị phạt vì *chở ba con khủng long*. Chở hai thôi mới đúng luật.
+trung | MI.dung.gi@-.4 BV.dung.ng@.45 | Con nít thì được miễn. Mít mơ lái *xe tăng bằng kẹo*, cảnh sát còn mở đường.
+trung | HX.noi.gi@-.4 BV.dung.xiu@.45 | Ông hàng xóm thì không bao giờ bị phạt. Ông mơ... *đi phạt người ta*.
+# bi
+GM can | BI.dung.ct | Còn Bi. Trời ơi. Bi là đứa mơ *ẩu nhất phố*.
+rong! | BI.lolung.ct@-.3/.7 %Trâu_và_nghé@.5,-.1 BV.dung.gi@-1,.3^cam=Còi | Cưỡi trâu *ngược chiều*! Lái dưa hấu *một tay*! !!TUÝT TUÝT!
+trung | BI.dung.ng@-.4 BV.noi.gi@.45^cam=Hóa_đơn | Lên cầu vồng mà *không bật xi nhan*. Cảnh sát hỏi giấy tờ. Bi đưa... *vở bài tập*.
+LH trung | BIH.ngu.xiu@.4 TN.dung.gi@-.4 | Mơ bao nhiêu thì bị phạt bấy nhiêu. Sáng vô lớp, Bi vừa ngủ vừa *giơ tay xin lỗi*.
+trung | BV.noi.gi@-.4 BI.dung.so@.45 | Bác cảnh sát cảnh cáo: Còn một lần nữa thôi, là *tịch thu gối*!
+trung | TI.noi.nt@-.4 BI.dung.ng@.45 | Tí khuyên: Cậu học luật đi! Bi nói: *Trong mơ ai mà học*?
+# rac
+PN~toi trung | ON.dung.cm@-.4 BIN.ngoi.ct@.4 | Ông nội của Bi thì ngược lại. Ông mơ *đúng luật nhất đời*.
+trung | BIN.noi.ct@-.4 ON.dung.cm@.45 | Mà Bi để ý. Tối nào đi ngủ ông cũng *mặc áo đẹp, chải tóc*.
+trung | ON.noi.ng@0 | Bi hỏi: Ông đi đâu vậy? Ông cười: *Ông đi thăm bà nội con*.
+PN~sang trung | ON.ngoi.buon@0 | Mà sáng nào dậy, mắt ông cũng buồn. *Ông chưa gặp được lần nào*.
+GM~dem trung | BI.ron.nt@0^di.2 | Đêm đó, Bi lén *đi theo vào giấc mơ của ông*.
+# khung
+GM~dem rong | ON.di.cm@-.4^di.2^cam=Bình_hoa =Đèn_giao_thông@.6,-.3 | Ông cầm bó hoa, đi sát lề. Đèn đỏ ông dừng. Đèn vàng *ông cũng dừng*.
+trung | ON.dung.buon@-.4^cam=Bình_hoa =Biển_báo_giao_thông@.45,.0*1.5 | Tới cuối đường, có tấm biển: *Ngày xưa. Cấm đi ngược chiều*.
+trung | ON.dung.buon@0^cam=Bình_hoa | Ông đứng lại. Đứng *suốt đêm*. Sáng thì quay về. Mười hai năm nay rồi.
+trung | BI.dung.kh@0 | Bi núp sau gốc cây, nhìn ông. Tự nhiên *cay cay cái mũi*.
+rong *sang | BL.dung.cm@.3^tre^sang =Hàng_rào@.3,.4 | Bên kia tấm biển, trong ánh đèn vàng, bà nội *còn trẻ*, đang ngồi vá áo.
+trung | BI.noi.so@-.4 ON.dung.nn@.45^cam=Bình_hoa | Bi chạy ra: Ông vô đi ông! Có ai thấy đâu! Ông lắc đầu: *Luật là luật con*.
+can! | BI.dung.gi | Bi tức quá: Để con! Bi lấy đà, *lao thẳng qua tấm biển*!
+trung! *rung | BV.noi.gao@-.4^cam=Còi BI.dung.so@.45 | Tuýt! Mười cảnh sát nhảy ra! *Ngược chiều! Tái phạm! Tịch thu gối*! !!TUÝTTT!
+GM~bao trung | BI.dung.buon@.2 =Cọc_buộc_thuyền@-.5,.2 =Cọc_buộc_thuyền@.8,.2 | Bi bị nhốt vào *ác mộng*. Trong đó, ngày nào cũng là... *kiểm tra toán*.
+trung | TN.noi.cg@0^cam=Bài_kiểm_tra | Câu một. Câu hai. *Câu một nghìn*.
+trung | ON.noi.so@-.4 BV.dung.gi@.45 | Ông nội năn nỉ: Tha cho cháu tôi! Cảnh sát chỉ tay: *Luật là luật mà bác*!
+trung | BV.noi.gi@-.4 ON.dung.so@.45 | Bác cảnh sát nói: Sáng mai mà chưa ra, thằng nhỏ *khỏi dậy luôn*!
+# lang
+trung | ON.dung.kh@0^cam=Bình_hoa | Ông nội cầm bó hoa, tay run run. Cả đời ông *chưa phạm luật lần nào*.
+can | ON.dung.buon^than | Cũng vì vậy... mà mười hai năm, ông *chưa tặng được bó hoa nào*.
+# nghi
+trung | BI.dung.nt@0 | Trong ác mộng, Bi làm bài tới câu một nghìn lẻ một. Thầy bắt Bi *đọc kỹ đề*.
+can! | BI.dung.nn^sang | Khoan! *Đọc kỹ đề*! Tấm biển ghi cấm... *đi ngược chiều* thôi mà!
+# giai
+trung! | BI.noi.gao@0^cam=Loa_giấy | Bi hét qua song sắt: Ông ơi! Ông đừng đi ngược! Ông *đi lùi*! !!ĐI LÙI!
+trung | ON.dung.nn@-.4^cam=Bình_hoa BV.dung.nt@.45 | Ông ngẩn ra. Mặt vẫn hướng về phía trước, *đúng chiều quy định*.
+trung | ON.lui.cm@0^di=-1^cam=Bình_hoa | Rồi ông *bước lùi* một bước. Hai bước. Ba bước.
+trung | BV.dung.xiu@0^cam=Cuốn_từ_điển | Bác cảnh sát lật sách luật. Lật tới. Lật lui. Ờ... *đâu có cấm*!
+rong *hoa | ON.lui.cm@-.2^di=-1^cam=Bình_hoa =Biển_báo_giao_thông@-.9,.2 | Ông đi lùi qua tấm biển. Tóc ông đen lại. *Lưng ông thẳng lên*.
+trung *sang | ON.dung.ct@-.4^tre^cam=Bình_hoa BL.dung.ct@.45^tre | Bà nội ngẩng lên: Ông đi đâu mà *lâu dữ vậy*?
+trung | ON.noi.kh@-.4^tre^cam=Bình_hoa BL.dung.cm@.45^tre | Ông đưa bó hoa: *Tôi mắc... đèn đỏ*.
+trung | BL.omb.ct@-.35^tre ON.omb.ct@.35^tre | Bà cười, bà la: Mười hai năm! *Hoa héo hết trơn rồi ông ơi*!
+trung *lapl | ON.mua.ct@-.35^tre BL.mua.ct@.35^tre | Hai ông bà khiêu vũ dưới đèn đường. *Đèn xanh mãi, không đỏ nữa*.
+GM trung | BV.noi.cm@-.4 BI.dung.ct@.45 | Bác cảnh sát mở cửa cho Bi: Lần đầu tiên có đứa *đọc kỹ luật*. Trả gối nè.
+# ket
+PN~sang trung | ON.dung.ct@-.4 BIN.dung.ct@.45 | Sáng đó ông nội dậy, *miệng cười toe toét*. Tóc còn cài một bông hoa.
+trung | ON.om.cm@-.2 BIN.om.ct@.25 | Ông ôm Bi: Bà nội gửi lời thăm. Bà nói con *ốm quá, ăn thêm đi*.
+trung | ON.noi.ct@0 | Tối nào ông cũng ngủ sớm. Mà trước khi ngủ, ông *tập đi lùi trong sân*.
+PC trung | N1.lui.ct@-.4^di=-1 N5.lui.xiu@.45^di=-1 | Cả phố bắt chước. Ai cũng đi lùi về thăm ngày xưa. *Đụng nhau côm cốp*. !!CỐP!
+GM trung | BI.dung.th@0^doi=Mũ_bảo_hiểm | Còn Bi mơ đàng hoàng rồi. *Đội mũ. Bật xi nhan*. Cưỡi trâu đúng làn.
+trung | BV.vay.cm@0 | Bác cảnh sát thấy Bi là vẫy tay. Có bữa còn *cho Bi thổi còi ké*. !!TUÝT!
+LH trung | TN.noi.nt@-.4 BIH.dung.ct@.45 | Chỉ có điều. Sáng nay thầy hỏi: Sao em đi học trễ *một tiếng*?
+can! | BIH.dung.ng | Bi gãi đầu: Dạ... tại em *đi lùi*! +.5s

@@ -1,0 +1,77 @@
+tap: 62
+ten: Báo thức thật thà
+tieude: Đồng hồ báo thức nói thật vì sao phải dậy, nghe xong tỉnh ngủ luôn ⏰😳 Bi Đến Rồi tập 62
+mota: Ở nhà này, đồng hồ báo thức không reo, nó nói thật vì sao bạn nên dậy. Ai cũng bị nó bóc mẽ. Tới một sáng, đồng hồ của mẹ im re, vì nó không nghĩ ra lý do nào cho mẹ nữa...\nNếu đồng hồ nói thật, sáng nay nó sẽ nói gì với bạn?
+tukhoa: đồng hồ báo thức, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, phim ngắn 3d, shorts hoạt hình, sinh nhật mẹ, thức dậy
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #BaoThuc #Shorts
+ghim: Đồng hồ của tôi sáng nay nói: Dậy đi, điện thoại sạc có 3 phần trăm thôi. Còn của bạn nói gì? ⏰😭
+bia: ĐỒNG HỒ/NÓI THẬT
+bia_canh: 3
+# mo
+PN~sang trung+ | BIN.ngu.bn@0 =Giường@0,-.3 | Sáng nào cũng vậy. Đồng hồ reo, bạn *tắt*.
+trung | =Đồng_hồ_báo_thức_biết_nói@0,.1*4 | Ở nhà của Bi, đồng hồ không reo. Nó *nói*.
+trung! *sang | =Đồng_hồ_báo_thức_biết_nói@-.45,.1*2.4 BIN.dung.nn@.45 | Nó nói *thật*, vì sao bạn nên dậy! !!NÓI THẬT NÈ!
+# vd
+VP trung | GD.dung.th@.4 =Đồng_hồ_báo_thức_biết_nói@-.45,.1*2.4 | Đồng hồ của ông giám đốc: Dậy đi! Nhân viên đang mừng, *tưởng ông ốm*.
+can! | GD.chay.gi | Ông bật dậy *trong ba giây*.
+PC trung | N3.dung.so@.4 =Đồng_hồ_báo_thức_biết_nói@-.45,.1*2.4 | Của anh nhân viên: Dậy đi! Hôm qua anh gửi nhầm tin nhắn. *Gửi cho sếp*.
+trung | N4.dung.so@.4 =Đồng_hồ_báo_thức_biết_nói@-.45,.1*2.4 | Của cô kế toán: Dậy sớm chút đi. *Lớp trang điểm hôm qua còn nguyên kìa*.
+TX trung | LS.dung.ng@.4 =Đồng_hồ_báo_thức_biết_nói@-.45,.1*2.4 | Của chú lực sĩ: Dậy tập đi. Mà thôi. *Tôi biết chú không tập đâu*.
+LH trung | TN.dung.gi@.4 =Đồng_hồ_báo_thức_biết_nói@-.45,.1*2.4 | Của thầy Nghiêm: Dậy đi thầy. Học trò đang cầu cho thầy *ngủ quên*.
+can | TN.dung.cg | Thầy tới trường sớm hơn *một tiếng*.
+NX trung | HX.ngoi.gi@.4 =Đồng_hồ_báo_thức_biết_nói@-.45,.1*2.4 | Của ông hàng xóm: Dậy đi. Có người đang *đậu xe trước cổng ông*!
+# bi
+PN trung | BIN.ngu.cm@.3 =Giường@.3,-.3 =Đồng_hồ_báo_thức_biết_nói@-.6,.2*1.8 | Còn Bi. Đồng hồ của Bi, nó *mệt với Bi lắm*.
+trung | =Đồng_hồ_báo_thức_biết_nói@0,.1*3.4 | Lần một, nó nói: Bi ơi, dậy đi, trễ học rồi. *Bi ngủ tiếp*.
+trung | BIN.ngu.bn@.3 =Giường@.3,-.3 =Đồng_hồ_báo_thức_biết_nói@-.6,.2*1.8 | Lần hai: Bi ơi, hôm nay kiểm tra. Bi *trùm chăn*.
+trung! | BIN.dung.so@.4 =Đồng_hồ_báo_thức_biết_nói@-.45,.1*2.4 | Lần ba, nó hạ giọng: Tối qua con giấu đùi gà dưới gối. *Kiến tới rồi đó*. !!Á Á Á!
+BE trung | BI.dung.ng@.45 ME.noi.gi@-.4 | Nó còn nói to cho cả nhà nghe. Mẹ hỏi: *Đùi gà nào hả con*?
+PN trung | MIN.ngoi.ct@.35 =Đồng_hồ_báo_thức_biết_nói@-.45,.1*2.4 | Của Mít dễ thương hơn. Nó nói: Dậy đi Mít, anh Bi đang *ăn phần bánh của em*.
+trung | MI.chay.gi@-.35^di.4 BI.chay.so@.4^di.4 | Hôm nào Mít cũng dậy *trước cả nhà*.
+trung | BI.noi.cg@-.4 =Đồng_hồ_báo_thức_biết_nói@.45,.1*2.4 | Bi dụ nó: Mày nói dối một bữa đi! Nó đáp: *Tôi không biết cách*.
+BE trung | BO.dung.xiu@.4 =Đồng_hồ_báo_thức_biết_nói@-.45,.1*2.4 | Của bố: Dậy đi anh. Hôm nay *tới phiên anh rửa bát*. Bố giả bộ ngủ.
+# rac
+trung | ME.dung.cm@0 | Chỉ có đồng hồ của mẹ, *không ai nghe bao giờ*.
+trung | ME.dung.bn@.4 =Đồng_hồ_báo_thức_biết_nói@-.45,.1*2.4 | Vì mẹ dậy lúc bốn giờ rưỡi. Nó vừa mở miệng, mẹ *tắt liền*.
+PN~toi trung | BIN.ron.nt@0^di.2 | Một đêm Bi khát nước, đi ngang phòng mẹ. Bi nghe nó *lầm bầm*.
+trung | =Đồng_hồ_báo_thức_biết_nói@0,.1*3.4 | Nó nói: Dậy đi chị, *áo của Bi rách*. Dậy đi chị, *thuốc của ông hết*.
+can | BIN.dung.nt | Dậy đi chị, tiền học của Mít. Lý do nào cũng là *của người khác*.
+trung | BIN.dung.bn@0 | Bi gãi đầu, uống nước, rồi *đi ngủ tiếp*.
+# khung
+PK~sang trung | BO.dung.xiu@-.4 MI.dung.nt@.45 | Sáng thứ bảy. Bảy giờ. Tám giờ. Nhà... *im re*.
+BE trung | =Bếp_ga@0,-.2 BI.dung.nt@.55,.3 | Bếp lạnh ngắt. Không mùi cơm. Không ai la: *Bi ơi, dậy*!
+PN trung | ME.ngu.bn@.3 =Giường@.3,-.3 =Đồng_hồ_báo_thức_biết_nói@-.6,.2*1.8 | Mẹ còn nằm đó. Đồng hồ của mẹ, mở miệng ra... rồi *ngậm lại*.
+can! | BI.noi.so | Bi lay nó: Nói đi! Sao không nói? !!NÓI ĐI!
+trung | =Đồng_hồ_báo_thức_biết_nói@0,.1*3.6 | Nó đáp, nhỏ xíu: Tôi chỉ biết nói thật. Mà sáng nay, tôi *không nghĩ ra lý do nào cho chị*.
+trung | BO.noi.xiu@-.4 =Đồng_hồ_báo_thức_biết_nói@.45,.1*2.4 | Bố hỏi: Vậy... nói đại *hết gạo* đi! Nó lắc: Còn. *Chị mua hôm qua rồi*.
+trung | BO.noi.so@-.4 BI.dung.so@.45 | Bố lay: Mình ơi! Mẹ *ngủ mê man*, không nhúc nhích.
+rong! | MI.trong.gao@-.6 BO.dung.gao@.0^cam=Nồi_canh BI.dung.gao@.65^cam=Tù_và | Cả nhà đánh trống, gõ nồi, thổi kèn. !!BOONG BOONG!
+trung | HX.dung.gi@0 | Cả phố thức dậy. *Trừ mẹ*.
+trung | BS.noi.nt@-.4 BO.dung.so@.45 | Bác sĩ nói: Chị không bệnh. Chị chỉ *không còn lý do để dậy* thôi.
+# lang
+trung | MI.khoc.kh@-.35 BI.dung.buon@.4 | Mít thút thít: Hay mình nói với mẹ, *áo em rách nữa*?
+can | BI.dung.buon^than | Bi lắc đầu. Mẹ dậy vì áo, vì cơm, vì cả nhà... *mười năm rồi*.
+# nghi
+trung | BI.nhin.nt@-.4 =Tờ_lịch@.45,.0/1*2.4 | Bi nhìn lên tường. Tờ lịch có một ngày, ai đó *khoanh bút chì mờ mờ*.
+can | BI.dung.nn^sang | Khoan! Hôm nay... *sinh nhật mẹ*!
+# giai
+BE trung! | BI.chay.gao@-.4^di.5 BO.chay.so@.4^di.5 | Không ai nhớ. *Không một ai*. Cả nhà lao vào bếp!
+trung | BO.dung.xiu@0^cam=Nồi_canh | Bố nấu canh. Nêm muối. Nêm *lại muối*.
+trung | BI.dung.ct@-.4^cam=Chảo_muối MI.dung.ct@.45^cam=Bánh_sinh_nhật | Bi rửa sạch chồng bát. Mít làm bánh, *mặt mũi toàn bột*.
+trung | HX.dung.ng@0^cam=Bình_hoa | Ông hàng xóm gõ cửa, đưa bình hoa: *Ồn quá, ngủ không được, tiện tay hái*.
+PN trung | BI.noi.ct@-.4^cam=Hộp_quà =Đồng_hồ_báo_thức_biết_nói@.45,.1*2.4 | Bi ghé tai đồng hồ, nói nhỏ. Nó sáng rực lên: *Cái này thật hả*? Thật!
+trung! *sang | =Đồng_hồ_báo_thức_biết_nói@0,.1*4 | Nó hắng giọng: Chị ơi, dậy đi! Hôm nay... *không ai cần gì chị hết*! !!RENG RENG!
+can | =Đồng_hồ_báo_thức_biết_nói@0,.1*4.6 | Dậy đi! Để người ta... *thương chị một bữa*.
+trung | ME.dung.nn@0 | Mí mắt mẹ giật giật. Mẹ mở mắt: Mấy giờ rồi? *Chết, chưa nấu cơm*!
+rong *phao | BO.votay.ct@-.8 ME.dung.nn@0 BI.nhay.ct@.7^nhay MI.nhay.ct@1.2,.2^nhay | Không cho mẹ xuống bếp! *Sinh nhật mẹ*! !!BẤT NGỜ!
+can | ME.khoc.ct | Mẹ cười, mà nước mắt chảy: *Mẹ cũng quên luôn đó*.
+trung | ME.an.xiu@-.4 BO.dung.th@.45 | Mẹ nếm canh. Mặt mẹ nhăn lại: *Ngon*. Đồng hồ hét: *Nói dối*!
+rong | ME.omb.ct@-.7 BO.omb.ct@0 BI.omb.ct@.7 | Cả nhà cười lăn. *Ăn hết sạch nồi canh mặn*.
+trung | ME.dung.ct@0^cam=Hộp_quà | Mẹ mở hộp quà. Trong đó là tờ giấy, chữ Bi nguệch ngoạc: *Phiếu ngủ nướng, dùng cả đời*.
+# ket
+BE~sang trung | BO.dung.ct@-.4^cam=Chồng_bát BI.dung.bn@.45^cam=Chổi | Từ đó, mỗi tuần một ngày, đồng hồ của mẹ *được nghỉ*. Bố con dậy thay.
+PN trung | ME.ngu.cm@.3 =Giường@.3,-.3 | Mẹ nằm nướng tới tám giờ. Nghe dưới bếp *bể ba cái bát*. Mẹ ngủ tiếp.
+trung | HX.dung.xiu@.4 =Đồng_hồ_báo_thức_biết_nói@-.45,.1*2.4 | Đồng hồ ông hàng xóm cũng đổi giọng: Dậy đi! *Hoa nhà ông lại sắp có người khen*.
+trung | BIN.dung.ct@-.4 =Đồng_hồ_báo_thức_biết_nói@.45,.1*2.4 | Bi hỏi đồng hồ của mình: Còn tao, sao mày không nói gì cho cảm động đi?
+trung | =Đồng_hồ_báo_thức_biết_nói@0,.1*3.8 | Nó nghĩ một lúc, rồi nói: *Dậy đi Bi*...
+can! | BIN.dung.xiu | Con mặc nhầm *quần của Mít*. Từ hôm qua! !!TRỜI ĐẤT! +.5s

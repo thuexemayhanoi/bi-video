@@ -1,0 +1,72 @@
+tap: 68
+ten: Năm mất tích
+tieude: Cứ mười năm cả làng quên đúng một năm, hai người già đợi nhau suốt 🌳📖 Bi Đến Rồi tập 68
+mota: Ở làng này, cứ mười năm là cả làng quên sạch đúng một năm. Chiều nào ông nội Bi cũng ra gốc đa đứng đợi, mà ông không nhớ mình đợi ai. Rồi Bi vòng ra phía sau gốc cây...\nNếu phải quên một năm trong đời, bạn chọn năm nào?
+tukhoa: năm mất tích, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, phim ngắn 3d, shorts hoạt hình, cây đa, ông nội
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #OngNoi #Shorts
+ghim: Phải quên đúng một năm, bạn chọn năm nào? Tôi chọn cái năm để kiểu tóc đó 🌳✂️
+bia: CẢ LÀNG/QUÊN 1 NĂM
+bia_canh: 3
+# mo
+DA trung+ | N1.dung.nt@0 | Bạn có nhớ năm ngoái mình làm gì không?
+rong | TR.dung.nt@-.7 N5.dung.nt@0 N4.dung.nt@.7 | Ở làng của Bi, không ai chắc hết. Vì cứ mười năm...
+rong! *giay | TR.dung.xiu@-.7 N5.dung.xiu@0 N4.dung.xiu@.7 | Là cả làng quên sạch *đúng một năm*! !!PHỤT!
+# vd
+QT trung | TR.dung.nt@0^cam=Cuốn_lịch | Lịch làng nhảy thẳng từ năm thứ bảy, *qua năm thứ chín*.
+trung | N4.dung.ct@0 | Có cô mê lắm. Cô nói: Năm đó tôi có già thêm đâu. *Tôi vẫn hai mươi tám*!
+trung | N3.dung.so@-.4 N7.dung.gi@.45 | Có anh ngủ dậy, thấy trong nhà có *một người vợ*. Anh hỏi: Chị... tìm ai?
+trung | N7.noi.gi@0 | Cô nói: Tôi cũng đang định hỏi anh. *Mà ảnh cưới treo kia kìa*.
+NX trung | HX.dung.gi@0^cam=Hóa_đơn | Ông hàng xóm có tờ giấy nợ. *Không biết ai nợ ai*. Ông đi hỏi từng nhà.
+trung | %Tương,_chó_của_Bi@-.35,.1*1.8 BO.dung.nt@.45 | Con chó nhà Bi, cũng không ai nhớ *nhặt ở đâu về*. Hỏi nó, nó liếm.
+XM trung | BO.dung.nt@-.4 =Người_tuyết@.45,.0*1.4 | Trong kho của bố có một con... *người tuyết bằng sắt*. Bố không dám hỏi mình đã nghĩ gì.
+QT trung | =Nhà_mọc_tầng@.2,-.3 N5.dung.xiu@-.6,.2 | Còn giữa làng có cái tháp xây dở. *Không ai nhớ xây để làm chi*.
+# bi
+PN trung | BI.dung.ct@0^cam=Nhật_ký | Vậy nên thầy dạy: Ai cũng phải *viết nhật ký*.
+trung | =Nhật_ký@0,.1*4 | Nhật ký của Bi, trang một: Hôm nay ăn phở. Trang hai: *Hôm nay ăn phở*.
+can | BI.dung.ng | Trang ba bỏ trống. Vì hôm đó *ăn bún*, Bi không biết viết chữ bún.
+LH trung | TN.noi.gi@-.4 BIH.dung.ng@.45 | Thầy than: Sau này đọc lại, em chỉ biết mình *đói*.
+trung | BIH.noi.ct@0 | Bi cãi: Nhớ trong đầu là được rồi thầy. *Đầu em còn trống nhiều lắm*!
+# rac
+SN~chieu trung | ON.di.buon@0^di.2^cam=Gậy_tre | Nhà Bi có ông nội. Chiều nào cũng vậy, năm giờ, ông chống gậy *đi ra gốc đa*.
+DA~chieu trung | ON.dung.nt@-.35^cam=Gậy_tre =Ghế_đá@.4,-.4 | Ông đứng đó, nhìn ra đường. Trời tối thì ông về. *Chín năm nay rồi*.
+trung | HX.dung.nt@-.4 ON.dung.cm@.45 | Mưa ông cũng ra. Có bữa ông hàng xóm che dù cho ông, hỏi: *Ông trồng cây hả*?
+trung | BI.noi.nt@-.4 ON.dung.buon@.45 | Bi hỏi: Ông đợi ai vậy ông? Ông nghĩ thiệt lâu. Rồi ông nói...
+can | ON.noi.buon | *Ông không nhớ*. Chỉ biết là... *phải đợi*.
+trung | BI.dung.buon@0 | Bi thương ông quá. Bi quyết định: *Mình phải tìm ra người đó*.
+# khung
+QT trung | BI.noi.gao@-.4 TR.dung.nt@.45 | Bi hỏi bác trưởng thôn. Bác gãi đầu: Ông nội cháu hả? *Bác còn quên mình lên chức hồi nào*.
+CH trung | BI.noi.nt@-.4 BR.dung.nt@.45 | Bi hỏi bà bán rau, hỏi bác xe ôm. Ai cũng nói: *Hỏi năm khác đi*!
+trung | TR.noi.so@0^cam=Loa_cầm_tay | Rồi bác trưởng thôn giật mình coi lịch: Chết rồi! *Tối mai là đủ mười năm*!
+rong! | N1.chay.so@-.7^di.5 N5.chay.so@0^di.5 N4.chay.so@.7^di.5 | Cả làng nháo nhào! Năm nay, năm này nè, *sắp bay mất*! !!CÒN 1 ĐÊM!
+trung | N3.dung.so@-.4^cam=Khung_ảnh N7.dung.so@.45^cam=Khung_ảnh | Vợ chồng anh kia dán hình lên trán nhau: *Vợ anh. Chồng em*.
+SN trung | BI.dung.so@-.4 ON.dung.cm@.45 | Bi nhìn ông. Năm nay ông dạy Bi thả diều, ông kể chuyện ma. *Mai là quên hết*?
+trung | BI.viet.xiu@0^cam=Nhật_ký | Bi chụp cuốn nhật ký, viết điên cuồng. Viết tới *gãy hai cây bút*.
+DA~chieu trung | BI.nga.da@-.3 =Cây_đa@.4,-.5 | Bi chạy ra gốc đa tìm ông. Vấp rễ cây, té cái oạch. *Tay chạm vô cái hốc*. !!OẠCH!
+trung | BI.dung.nn@0^cam=Nhật_ký | Trong hốc có một cuốn sổ mốc meo. Của *năm mất tích*!
+# lang
+trung | BI.dung.buon@-.4 =Nhật_ký@.45,.1*2.4 | Bi mở ra. Mưa nắng chín năm. Chữ... *trôi hết rồi*.
+can | BI.dung.buon^than | Hóa ra viết xuống giấy, *cũng mất*.
+# nghi
+trung | ON.di.buon@0^di.2^cam=Gậy_tre | Xa xa, ông nội đang đi tới. Đúng năm giờ. Chân ông đi, *mà đầu ông đâu có nhớ*.
+can! | BI.dung.nn^sang | Khoan! Cái đầu quên. Mà *cái chân thì nhớ*! Vậy người kia...
+# giai
+trung! | BI.chay.gao@0^di.6 | Cũng phải *đang đợi ở đâu đây*! Bi chạy vòng ra phía sau gốc đa!
+trung | BL.dung.buon@.35^cam=Gậy_tre =Cây_đa@-.3,-.6 | Bà cụ đứng đó. Cũng chống gậy. Cũng *nhìn ra đường*.
+trung | BI.noi.nn@-.4 BL.dung.nt@.45 | Bi lắp bắp: Bà... bà đợi ai vậy bà? Bà cười buồn: *Bà không nhớ. Chín năm rồi*.
+rong *la | ON.dung.buon@-.8 =Cây_đa@0,-.6 BL.dung.buon@.8 | Chín năm. Hai người, *hai bên một gốc cây*. Cây to quá, không ai thấy ai!
+trung | BI.day.ct@-.2 ON.dung.nn@.4 | Bi nắm tay ông, *kéo một vòng quanh cây*.
+trung | ON.dung.nn@-.4 BL.dung.nn@.45 | Hai người già nhìn nhau. Lâu thiệt lâu.
+trung | ON.noi.ng@-.4 BL.dung.ct@.45 | Ông nói: Tôi không nhớ bà là ai. Mà... *bà tới trễ quá*.
+trung | BL.noi.ct@0 | Bà cười, nước mắt rưng rưng: *Ông cũng vậy đó*.
+trung *hoa | ON.huyt.cm@-.4 BL.mua.ct@.45 | Rồi ông huýt sáo một điệu. Bà *hát theo*. Trúng từng nhịp. Hóa ra là đội văn nghệ!
+QT trung | BI.noi.gao@0^cam=Loa_cầm_tay | Tối đó, Bi hét khắp làng: Bà con khỏi viết nữa! *Tập cho cái chân nhớ*!
+trung | HX.dung.nt@-.4 BI.dung.ct@.45 | Ông hàng xóm hỏi: Chân thì biết gì? Bi đáp: *Chân ông tối nào chẳng tự đi mở tủ lạnh*!
+DA~dem rong *sao | N1.di.ct@-.8^di.3 HX.di.ct@0^di.3 N4.di.ct@.8^di.3 | Cả làng đi ra gốc đa. Đi về. Đi ra. *Đi tới rã chân*. Rồi nửa đêm... !!PHỤT!
+# ket
+DA~sang trung | N1.dung.nt@-.4 N5.dung.nt@.45 | Sáng ra, cả làng quên sạch một năm. Không ai biết hôm qua có gì.
+rong | HX.dung.nt@-.8^cam=Nồi_canh TR.dung.nt@0 BR.dung.nt@.8^cam=Túi_rau | Mà tới năm giờ chiều, *cả làng đứng đầy dưới gốc đa*. Ủa? Mình ra đây chi vậy?
+rong *lapl | ON.ngoi.ct@-.5 BL.ngoi.ct@.2 BI.ngoi.ct@.9 | Thôi, lỡ ra rồi, *trải chiếu ngồi chơi*. Ông nội thổi sáo. Bà cụ hát.
+trung | BI.noi.ct@-.4 ON.dung.cm@.45 | Bi hỏi: Ông ơi, ông đợi ai? Ông chỉ một vòng: *Đợi mấy người này nè*.
+NX trung | HX.dung.nt@0 | Chỉ có ông hàng xóm hơi khổ. Sáng nào chân ông cũng tự đi, *tới nhà người ta đòi tiền*.
+ST trung | BIH.dung.xiu@0 | Còn chân của Bi. Chủ nhật, bảy giờ sáng...
+can! | BIH.dung.gao | Nó tự đi... *tới trường*! !!KHÔNGGG! +.5s

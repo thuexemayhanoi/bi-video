@@ -1,0 +1,74 @@
+tap: 66
+ten: Giấc ngủ gửi ngân hàng
+tieude: Gửi giấc ngủ vào ngân hàng, Bi mở sổ ra thấy tên người gửi là mẹ 😴🏦 Bi Đến Rồi tập 66
+mota: Ở thị trấn này, giấc ngủ dư được gửi vào ngân hàng, lúc cần thì rút. Sổ của Bi dày nhất phố mà Bi không hiểu vì sao. Tới ngày mẹ kiệt sức, Bi mới đọc kỹ tên người gửi...\nAi trong nhà bạn đang thiếu ngủ nhất?
+tukhoa: thiếu ngủ, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, phim ngắn 3d, shorts hoạt hình, ngân hàng giấc ngủ, thương mẹ
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #ThieuNgu #Shorts
+ghim: Sổ ngủ của bạn đang dư hay đang âm? Của tôi âm từ hồi có điện thoại 😴📉
+bia: NGÂN HÀNG/GIẤC NGỦ
+bia_canh: 3
+# mo
+PC~trua trung+ | N1.dung.bn@0 | Có ngày bạn ngủ dư, có ngày bạn *thèm ngủ muốn khóc*.
+NH trung | N1.dung.ct@-.4^cam=Gối NVN.dung.cm@.45 | Ở thị trấn của Bi, ngủ dư thì đem ra ngân hàng... *gửi*.
+trung! *sang | =Sổ_tiết_kiệm@0,.1*4.4 | Lúc nào cần, rút ra *ngủ tiếp*! !!KHÒ KHÒ!
+# vd
+NH trung | EB.dung.th@-.35^cam=Sổ_tiết_kiệm NVN.cui.cm@.45 | Đại gia lớn nhất thị trấn là *một em bé*. Ngày ngủ mười tám tiếng, gửi đều.
+trung | NVN.cui.ct@0 | Em bé bước vô, cả ngân hàng *đứng dậy chào*.
+trung | N6.noi.xiu@-.4 NVN.dung.nt@.45^cam=Hợp_đồng | Sinh viên thì toàn đi vay. Vay một đêm, trả góp *ba tháng ngủ trưa*.
+VP trung! | N3.ngu.ct@-.4 GD.noi.gi@.45 | Có anh rút nhầm *giữa cuộc họp*. Đang trình bày, đổ cái rầm. !!KHÒOO!
+XB trung | TA.dung.ct@0 | Bác tài xe buýt thì phải có sổ dày mới được lái. *Luật đó hay*.
+NX trung | HX.dung.th@0^cam=Sổ_tiết_kiệm | Ông hàng xóm gửi ba mươi năm, chỉ ăn *lãi*. Lãi là... mấy cái ngáp.
+PC trung | HX.ngap.ngap@-.4 N4.dung.ngap@.45 | Ông ngáp cả ngày. Ai đứng gần, *ngáp theo*.
+trung | BC.noi.ct@0^cam=Sổ_tiết_kiệm | Còn bà bán cá thì *chuyên cho vay nóng*. Mượn một tiếng, trả một tiếng rưỡi.
+# bi
+NH can | BI.dung.ct | Còn Bi, Bi có cuốn sổ *dày nhất trường*.
+PN~trua trung | BIN.ngu.ct@0 =Giường@0,-.3 | Mà lạ. Bi ngủ nướng tới trưa. *Có dư giọt nào đâu*.
+LH trung | TN.noi.gi@-.4 BIH.ngu.ct@.45 | Vô lớp Bi còn ngủ gật. Thầy gõ bàn: Bi! *Tối qua em không ngủ hả*? Dạ có. Ngủ thêm.
+trung | TI.noi.nt@-.4 BI.dung.th@.45^cam=Sổ_tiết_kiệm | Tí hỏi: Sao sổ cậu dày vậy? Bi vênh mặt: *Tại tớ có năng khiếu*.
+PC trung | BI.dung.cg@-.4^cam=Sổ_tiết_kiệm TE.dung.nn@.45 | Bi còn khoe, cho Tèo mượn hai tiếng. Tèo ngủ quên, *lỡ buổi kiểm tra*. Tèo cảm ơn rối rít.
+trung | MI.dung.nt@-.4^cam=Sổ_tiết_kiệm BI.dung.th@.45 | Sổ của Mít cũng dày. Mít hỏi: Ai gửi cho mình vậy anh? Bi nói: *Chắc bà tiên*.
+# rac
+BE~toi trung | ME.dung.bn@0 | Chỉ có mẹ là *mắt lúc nào cũng thâm*.
+trung | ME.viet.bn@-.35 =Chồng_bát@.5,.1*1.3 | Mười một giờ, mẹ rửa bát. Mười hai giờ, mẹ vá áo. *Một giờ, mẹ tính tiền chợ*.
+trung | BI.noi.nt@-.4 ME.dung.cm@.45 | Bi hỏi: Mẹ không buồn ngủ hả? Mẹ cười: *Mẹ quen rồi*.
+trung | ME.dung.xiu@0 | Hôm đó, mẹ *bỏ muối vào ly cà phê của bố*. Hôm sau, bỏ điện thoại vô tủ lạnh.
+trung | BO.dung.nt@-.4 ME.dung.cm@.45 | Bố nói: Em ngủ sớm đi! Mẹ dạ. Bố ngủ rồi, *đèn bếp lại sáng*.
+BE~sang trung! | ME.nga.xiu@0 =Nồi_canh@.6,.1*1.6 | Rồi sáng thứ hai, mẹ đang nấu canh. *Mẹ khuỵu xuống*. !!RẦM!
+# khung
+TX trung | ME.dung.xiu@.3 =Giường_bệnh@.3,-.2 BS.dung.nt@-.5 | Bác sĩ nhìn mẹ, lắc đầu: Người gì mà... *không còn một phút ngủ nào*!
+trung | BS.noi.so@0^cam=Sổ_tiết_kiệm | Bác sĩ lật sổ của mẹ: Trắng tinh. Chị này *âm giấc ngủ*, tới mười một năm!
+trung | ME.dung.bn@0 | Lạ nhất là, mệt vậy mà mẹ *không ngủ được*. Mắt cứ mở trừng trừng.
+NH trung! | BI.chay.so@0^di.6^cam=Sổ_tiết_kiệm | Bi chụp cuốn sổ, chạy một mạch ra ngân hàng: *Rút hết cho mẹ con*! !!RÚT HẾT!
+trung | NVN.noi.buon@-.4 BI.dung.so@.45 | Cô nhân viên lắc đầu: Giấc ngủ đứng tên ai, *người đó ngủ*. Không chuyển được em ơi.
+trung | BI.noi.gi@-.4 NVN.dung.buon@.45 | Bi đập bàn: Sao kỳ vậy! Con có dư cả đống! *Từ đâu ra con cũng không biết*!
+trung | NVN.dung.nt@0^cam=Sổ_tiết_kiệm | Cô mở sổ của Bi ra. Cô nhìn dòng người gửi. Rồi cô... *im lặng*.
+can | BI.dung.nn | Em chưa đọc hả? *Trang nào cũng ghi*.
+trung! *sang | =Sổ_tiết_kiệm@0,.1*5 | Người gửi: *Mẹ*. Mỗi đêm hai tiếng. Từ ngày Bi... *mới sinh ra*.
+trung | MI.dung.kh@0^cam=Sổ_tiết_kiệm | Cả sổ của Mít cũng vậy. *Không có bà tiên nào hết*.
+# lang
+can | BI.dung.kh | Mười một năm. Đêm nào mẹ cũng thức, để giấc ngủ của mẹ... *qua tên con*.
+trung | BI.ngoi.kh@0 | Bi ngồi bệt giữa ngân hàng. *Năng khiếu gì đâu*.
+# nghi
+trung | HX.ngap.ngap@-.4 NVN.dung.nt@.45 | Đúng lúc đó, ông hàng xóm bước vô nhận lãi. Ông há miệng... *ngáp một cái*.
+trung | NVN.dung.ngap@-.4 BI.dung.ngap@.45 | Cô nhân viên ngáp theo. Bi cũng *ngáp theo*. !!OÁPPP!
+can | BI.dung.tinh^sang | Khoan! Giấc ngủ không chuyển được. Mà cái ngáp... *lây được mà*!
+# giai
+TX rong! | BI.chay.ct@-.5^di.6 HX.chay.xiu@.4^di.6 | Bi kéo tay ông hàng xóm, *lôi vô trạm xá*: Ông ngáp đi! Ngáp hết ba mươi năm luôn!
+trung | HX.dung.ng@0 | Ông gãi đầu: Lãi của tôi mà... Thôi được. *Cho mượn*.
+trung! | HX.ngap.ngap@0 | Ông hít sâu. Ông ngáp một cái, *kính cửa sổ rung rinh*! !!OÁPPPPP!
+trung | BS.dung.ngap@-.4 N7.dung.ngap@.45 | Bác sĩ ngáp. Y tá ngáp. Bệnh nhân giường bên, *ngáp trào nước mắt*.
+rong | XO.dung.ngap@-.8 BR.dung.ngap@0 TI.dung.ngap@.8 | Người ta nghe chuyện, kéo tới. Cả phố đứng quanh giường mẹ, *thi nhau ngáp*.
+trung | ME.dung.nt@0 | Mẹ nhìn mọi người. Môi mẹ mím lại. *Run run*...
+trung! | ME.ngap.ngap@0^sang | Rồi mẹ... *ngáp*! Cái ngáp đầu tiên, sau mười một năm! !!OÁPPP!
+trung | BI.noi.cm@-.4 ME.dung.bn@.45 | Bi kéo chăn cho mẹ, hát bài mẹ hay ru. *Hát sai lời*. Mà kệ.
+trung *hoa | ME.ngu.cm@.3 =Giường_bệnh@.3,-.2 BI.dung.cm@-.5 | Mí mắt mẹ sụp xuống. *Mẹ ngủ rồi*.
+rong | BS.ngu.ct@-.8 HX.ngu.ct@0 N7.ngu.ct@.8 | Mà nguyên cái trạm xá... *cũng ngủ luôn*. !!KHÒ KHÒ KHÒ!
+trung | %Mèo_mướp@0,.1*2.4 | Con mèo nằm trên nóc tủ thuốc nhìn xuống. Nó *cũng thôi*, cuộn lại.
+# ket
+NH trung | BI.noi.ct@-.4^cam=Sổ_tiết_kiệm NVN.dung.cm@.45 | Mẹ ngủ ba ngày. Trong lúc đó, Bi ra ngân hàng, *mở một cuốn sổ mới*.
+trung | =Sổ_tiết_kiệm@0,.1*4.4^sang | Người gửi: *Bi*. Người nhận: *Mẹ*. Mỗi tuần, một buổi sáng chủ nhật.
+BE~sang trung | BI.dung.xiu@-.4^cam=Chồng_bát BO.dung.xiu@.45^cam=Chổi | Sáng đó bố với Bi làm hết. Bát thì bể. Cơm thì khê. *Mẹ thì ngủ ngon*.
+PK trung | ME.dung.ct@-.4 BI.dung.ng@.45 | Mẹ dậy, da mặt hồng hào: Ủa, *ai lau nhà sạch vậy*? Bi ngáp: Dạ con.
+NH~dem trung | N12.ron.cg@0^di.2 | Còn ngân hàng thì sao? Đêm đó, có *một tên trộm* lẻn vào két giấc ngủ.
+trung | N12.dung.cg@0^cam=Túi_vải_to | Hắn mở két ra. Thấy đầy quá, hắn thử... *một tiếng thôi*.
+can! | N12.ngu.ct | Sáng ra, công an tới. Hắn *vẫn chưa dậy*. !!KHÒOOO! +.5s

@@ -1,0 +1,80 @@
+tap: 61
+ten: Ngày dài theo nụ cười
+tieude: Mỗi lần có người cười, ngày dài thêm một phút để giữ bạn ở lại 😂🌇 Bi Đến Rồi tập 61
+mota: Ở phố này, cứ có người cười là ngày dài thêm một phút. Chiều nay Tí dọn nhà, xe tải chạy lúc mặt trời lặn, nên Bi phải chọc cho cả phố cười, kể cả ông hàng xóm chưa cười bao giờ...\nAi là người hay làm bạn cười nhất?
+tukhoa: chọc cười, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, phim ngắn 3d, shorts hoạt hình, bạn thân chuyển nhà, tiếng cười
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #TiengCuoi #Shorts
+ghim: Tag đứa hay làm bạn cười nhất, cho ngày nó dài thêm một phút 😂🌇
+bia: CƯỜI LÀ/NGÀY DÀI RA
+bia_canh: 4
+# mo
+PC~chieu trung+ | N1.dung.buon@0 | Có bao giờ bạn thấy một ngày... *ngắn quá* không?
+rong | =Đồng_hồ_tháp@.3,-.6 N1.dung.nn@-.6 | Ở phố của Bi, ngày dài ngắn là *do cái miệng*.
+rong! *sang | N1.omb.ct@-.6 N5.omb.ct@.1 N4.omb.ct@.8 | Cứ có một người cười, là ngày *dài thêm một phút*! !!HA HA!
+# vd
+VP trung | GD.dung.gi@-.4 N3.dung.bn@.45 | Nên ở công ty, cấm cười. Cười một cái, là *tan làm trễ*.
+trung | N3.dung.xiu@0^d2=omb^m2=ct | Có anh nhớ chuyện vui, nhịn không nổi. Cả phòng *tăng ca hai tiếng*.
+CV trung | N1.ngoi.sm@-.4 N4.ngoi.sm@.45 | Mấy cặp hẹn hò thì khác. Kể chuyện cười suốt, *khỏi về luôn*.
+trung | N6.dung.xiu@0^cam=Điện_thoại | Có cô coi hài trên điện thoại. Cô cười một mình, *cả phố thức theo*.
+CH trung | BR.noi.gi@0 | Bà bán rau ghét nhất trời nắng lâu: *Rau tui héo hết rồi, cười gì mà cười*!
+SK trung | NHS.noi.ct@0^cam=Micro | Có lần chú hề về làng diễn. Hôm đó, mặt trời lặn lúc... *mười một giờ đêm*.
+trung | %Gà_trống_và_gà_mái@-.4,.1 N5.dung.xiu@.45 | Con gà đứng ngủ gật. *Không ai báo cho nó*.
+# bi
+PC can | BI.dung.ct | Còn Bi, Bi là đứa... *cười vô duyên nhất phố*.
+LH trung | BIH.omb.ct@.4 TN.dung.gi@-.4 | Thầy rớt viên phấn, cười. Con ruồi đậu trên bảng, *cũng cười*.
+trung | TN.noi.gi@0 | Thầy Nghiêm than: Có em trong lớp, tiết toán của tôi dài *bằng một học kỳ*!
+PK trung | ME.noi.gi@-.4 BI.omb.ct@.45 | Mẹ la, Bi cũng cười. Bị la vì cười, *lại cười tiếp*.
+trung | BI.noi.ng@0 | Bi thề: Con đâu có muốn cười. *Tại cái miệng nó tự làm*!
+SN trung | TI.omb.ct@-.45 BI.omb.ct@.45 | Mà cười đã nhất, là cười với Tí. Hai đứa cười *không cần lý do*.
+trung | TI.noi.ct@-.4 BI.omb.ct@.45 | Tí chỉ cần nói: Dưa hấu. Vậy thôi. *Lăn ra cười*.
+# rac
+PC~sang rong | =Xe_tải_chuyển_nhà@.2,-.2 BI.dung.nn@-.7,.3 | Rồi một buổi sáng, trước nhà Tí có *một cái xe tải*.
+trung | TI.dung.buon@-.4 BI.dung.nt@.45 | Tí ôm con gấu, nói nhỏ xíu: *Nhà tớ dọn đi*.
+trung | BI.noi.so@0 | Đi đâu? Bao giờ? Tí cúi mặt: *Mặt trời lặn là xe chạy*.
+rong | N5.day.bt@-.7 N1.day.bt@0 =Tủ_lạnh@.7,.1 | Người ta khiêng cái tủ. Khiêng cái giường. Khiêng luôn... *mấy năm chơi chung*.
+trung | ME.om.buon@-.25 N2.om.buon@.25 | Hai bà mẹ ôm nhau. Dặn đi dặn lại *cách kho cá*.
+can | BI.dung.tinh^sang | Bi siết tay: Vậy thì mặt trời... *khỏi lặn*!
+# khung
+PC trung! | BI.nhay.ct@0^nhay^cam=Loa_giấy | Bi leo lên thùng, hét: Bà con ơi! Hôm nay *ai cũng phải cười*!
+trung | BI.dung.xiu@0^doi=Xô_nước | Bi đội cái xô lên đầu, đâm vô cột điện. *Cười, được mười phút*. !!BOONG!
+CH trung | BI.nga.da@.3 =Vỏ_chuối@-.4,.3*1.6 | Bi đạp vỏ chuối, năm lần. *Lần thứ sáu là té thiệt*.
+trung | BR.omb.ct@-.4 BC.omb.ct@.45 | Cả chợ cười. *Được nửa tiếng*!
+trung | LS.omb.ct@0 | Chú lực sĩ cười tới *rách áo*. Thấy áo rách, cả phố cười thêm mười phút.
+PC trung | XO.omb.ct@-.4 BI.mua.ct@.45 | Bi múa. Bi hát. Bi nhại tiếng con vịt đang *cãi nhau với con vịt*.
+rong | =Đồng_hồ_tháp@.2,-.6 BI.dung.ct@-.6 | Tám giờ tối, trời vẫn sáng. Mặt trời treo đó, *ngơ ngác*.
+trung | N5.dung.xiu@-.4 N1.dung.bn@.45 | Mà người ta bắt đầu mệt. Trò cũ rồi. *Té nữa cũng không ai cười*.
+trung | EB.khoc.kh@0 | Em bé buồn ngủ, khóc nhè. Trời sáng quá, *ngủ không được*.
+trung | N5.noi.gi@0 | Bác thợ gắt: Cậu nhỏ, cho tôi *về với vợ con* đi chứ!
+PC~chieu rong | =Đồng_hồ_tháp@.2,-.6 | Rồi không ai cười nữa. Mặt trời, từ từ... *tụt xuống*. !!CÒN 1 PHÚT!
+trung | BI.noi.so@0 | Còn đúng một người Bi chưa hỏi. Người đó... *chưa cười bao giờ*.
+NX~chieu trung | HX.dung.gi@-.4 BI.mua.xiu@.45 | Ông hàng xóm khoanh tay. Bi làm đủ trò. Mặt ông... *y như cái cổng*.
+trung | HX.noi.gi@0 | Ông hỏi: *Xong chưa*?
+# lang
+can | BI.dung.buon | Bi hết trò rồi. Bi mở miệng, định cười đại một cái.
+can | BI.khoc.kh | Mà đứa hay cười nhất phố... *không cười nổi*.
+# nghi
+trung | TI.dung.cm@-.4 BI.khoc.kh@.45 | Tí đứng sau lưng từ lúc nào. Tí kéo áo Bi: *Dưa hấu*.
+can | BI.dung.nn^sang | Khoan! Cả ngày nay, Bi chọc cho cả phố cười. Mà *chưa cười với Tí cái nào*!
+# giai
+SN~chieu trung | BI.omb.ct@-.45 TI.omb.ct@.45 | Bi phì một cái. Tí cũng phì. Rồi hai đứa *lăn ra cỏ*. !!HA HA HA!
+trung | BI.noi.ct@-.4 TI.omb.ct@.45 | Nhớ bữa cưỡi trâu không? Nhớ! Nhớ bữa *cậu tè dầm trại hè* không? Ê!
+trung | BI.dabong.ct@-.5 TI.dabong.ct@.5 | Hai đứa đá bóng. Trèo cây. Chia nhau *nửa que kem cuối cùng*.
+trung | TI.noi.cm@-.4^cam=Gấu_bông BI.dung.cm@.45 | Tí chia cho Bi nửa số bi ve. *Nửa kia Tí giữ, khỏi quên*.
+trung | HX.dung.ng@0 | Ông hàng xóm nhìn qua hàng rào. Khóe miệng ông... *giật giật*.
+can! *rung | HX.omb.ct | Rồi ông cười. Cười như *sấm nổ*! Ba mươi năm dồn lại một lần! !!HA HA HA HA!
+rong *sang | =Đồng_hồ_tháp@.2,-.6 N1.dung.nn@-.7 | Mặt trời giật mình, *nhảy ngược lên*! Thêm nguyên một buổi chiều!
+SN~chieu trung | BI.ngoi.cm@-.4 TI.ngoi.cm@.45 | Chơi hết trò, hai đứa ngồi thở. Bi nói: *Thôi. Cho nó lặn đi*.
+trung | TI.noi.nn@0 | Tí hỏi: Cậu không giữ tớ nữa hả?
+trung | BI.noi.cm@0 | Bi lắc đầu: Ngày hôm nay *đủ dài rồi*. Tớ nhớ tới già cũng được.
+trung | BI.om.ct@-.2 TI.om.kh@.25 | Hai đứa ôm nhau. Mặt trời lặn. *Đẹp quá trời*.
+# ket
+PC~dem rong | =Xe_tải_chuyển_nhà@.1,-.2^di.4 BI.vay.kh@-.7,.3 | Xe tải nổ máy. Bi chạy theo, vẫy muốn rớt tay: *Nhớ viết thư nha*!
+trung | =Xe_tải_chuyển_nhà@.35,-.3 BI.dung.nn@-.5,.2 | Xe quẹo trái. Quẹo trái nữa. Rồi... *dừng lại*. !!KÍTTT!
+trung | TI.noi.ng@-.4 BI.dung.nn@.45 | Tí thò đầu ra: Ủa? Nhà mới của tớ... *sau lưng nhà cậu*!
+can | BI.dung.xiu | Bi lau nước mắt, hỏi: Vậy sao cậu nói... *dọn đi*?
+trung | TI.noi.ng@0 | Tí gãi đầu: Thì cũng... *dọn đi* mà.
+trung | ME.omb.ct@-.4 N2.omb.ct@.45 | Hai bà mẹ đứng đó, cười chảy nước mắt. Ủa, *vậy nãy khóc chi*?
+SN trung | BI.omb.ct@-.45 TI.omb.ct@.45 | Hai đứa nhìn nhau. Rồi *lại lăn ra cười*.
+NX trung | HX.omb.ct@0 | Từ đó, ông hàng xóm cứ chiều chiều lại hé cửa. *Chờ chuyện cười mới*.
+LH trung | TN.dung.cm@0 | Hôm sau, thầy Nghiêm vào lớp. Thầy nhớ lại chuyện hai đứa.
+can! | TN.omb.ct | Thầy cười. Cười hoài, cười hoài... Tiết toán, *dài tới tối*! !!TRỜI ƠI! +.5s

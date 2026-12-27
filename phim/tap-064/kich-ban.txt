@@ -1,0 +1,75 @@
+tap: 64
+ten: Thú cưng giữ giờ
+tieude: Thú cưng quyết định giờ giấc của chủ, nuôi rùa thì đi làm cả tuần 🐶⏰ Bi Đến Rồi tập 64
+mota: Ở phố này, bạn nuôi con gì thì sống theo giờ của con đó. Nuôi mèo ngủ hai mươi tiếng, nuôi gà dậy bốn giờ sáng. Bi đổi chó Tương lấy mèo để được ngủ nướng, và đêm đó khói bốc lên từ nhà bên...\nNhà bạn nuôi con gì, mấy giờ nó gọi bạn dậy?
+tukhoa: thú cưng, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, phim ngắn 3d, shorts hoạt hình, chó mèo, ngủ nướng
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #ThuCung #Shorts
+ghim: Bạn nuôi con gì và mấy giờ nó gọi bạn dậy? Mèo nhà tôi 4 giờ sáng ngồi lên mặt tôi 🐱⏰
+bia: THÚ CƯNG/GIỮ GIỜ
+bia_canh: 3
+# mo
+PN trung+ | N1.ngu.bn@.2 =Giường@.2,-.3 %Mèo_mướp@-.6,.2*1.4 | Nhà bạn, ai quyết định mấy giờ dậy?
+PC trung | N1.dung.xiu@-.4 %Mèo_mướp@.5,.1*1.8 | Ở phố của Bi, là *con thú cưng*.
+trung! | %Tương,_chó_của_Bi@0,.1*2.6^sang | Nuôi con gì, là sống theo *giờ của con đó*! !!GÂU!
+# vd
+PC trung | N4.ngu.bn@.3 %Mèo_mướp@-.45,.1*1.8 | Cô này nuôi mèo. Mỗi ngày ngủ *hai mươi tiếng*. Bốn tiếng còn lại, *nằm nghỉ*.
+SN~dem trung | N5.dung.xiu@.4 %Gà_trống_và_gà_mái@-.45,.1*1.3 | Bác này nuôi gà. Bốn giờ sáng, *dậy gáy*. !!Ò Ó O!
+PC trung | N3.di.bn@.3^di.1 %Rùa_nhỏ@-.45,.1*2 | Anh này nuôi rùa. Thứ hai đi làm, *thứ sáu tới nơi*.
+trung | GD.noi.gi@-.4 N3.dung.nn@.45 | Tới nơi thì sếp nói: *Về đi, cuối tuần rồi*.
+QT~dem trung | N1.dung.nn@.4 %Mèo_đen@-.4,.1*1.6 | Nuôi mèo đen, là *chỉ thức ban đêm*. Đi chợ lúc hai giờ sáng, *chợ có mỗi mình*.
+TH trung | CK.dung.ct@.4 %Vẹt@-.4,.7*1.6 | Cô tiệm kẹo nuôi vẹt. Cái gì cũng *làm hai lần*. Ăn trưa hai lần. *Ăn trưa hai lần*.
+PC trung | N6.dung.nt@.4 =Bể_cá@-.45,.2*1.8 | Có người nuôi cá vàng. Cứ ba giây lại hỏi: *Mấy giờ rồi*? Mấy giờ rồi?
+trung | BS.dung.xiu@.4 %Thỏ@-.4,.1*1.8 | Bác sĩ nuôi thỏ. Khám bệnh nhân nào cũng *mười giây là xong*. Người tiếp theo!
+NX trung | HX.ngu.gi@.3 %Mèo_mướp@-.5,.1*1.6 | Ông hàng xóm cũng nuôi mèo. Ông ngủ say tới mức... *sấm nổ không hay*.
+# bi
+SN trung | BI.dung.ct@-.4 %Tương,_chó_của_Bi@.45,.1*2 | Còn Bi, Bi nuôi Tương. Mà Tương là con chó *siêng nhất phố*.
+SN~sang trung! | %Tương,_chó_của_Bi@-.3,.1*1.8^nhay BI.dung.bn@.45 | Năm giờ sáng: *Đi dạo*! Năm giờ rưỡi: *Đi dạo nữa*! !!GÂU GÂU!
+PC trung | %Tương,_chó_của_Bi@-.4,.1*1.6^di.5 BI.chay.xiu@.4^di.5 | Bảy giờ, rượt mèo. Tám giờ, rượt xe máy. Chín giờ, *rượt cái đuôi của nó*.
+trung | XO.dung.gi@-.4 BI.dung.ng@.45 | Bác xe ôm la: Sáng nào con chó nhà cậu cũng *đua với xe tôi*! Mà nó toàn thắng.
+trung | BI.dung.xiu@0^xoay | Bi cũng phải *xoay vòng vòng theo*.
+BE trung | BI.an.xiu@-.4 %Tương,_chó_của_Bi@.45,.1*1.6 | Một ngày, Tương ăn tám bữa. Bữa nào cũng tưởng là *bữa đầu tiên*.
+PC~trua trung | BI.ngoi.ct@-.35 %Tương,_chó_của_Bi@.4,.1*1.8 BO.dung.nn@.9,-.4 | Mười giờ trưa, bố đi ngang. Tương mừng như *mười năm mới gặp*. Bi cũng nhảy cẫng lên.
+LH trung | BIH.ngu.bn@.35 TN.dung.gi@-.4 | Vô lớp là Bi gục. Thầy gõ thước: *Tối qua em làm gì*? Dạ, *đuổi cái đuôi*.
+# rac
+SN trung | BI.noi.gi@-.4 %Tương,_chó_của_Bi@.45,.1*1.6 | Bi chịu hết nổi: Tương! Tao chỉ muốn... *ngủ một bữa cho đã*!
+NX trung | BI.dung.sm@-.4 %Mèo_mướp@.45,.1*2 | Bi nhìn con mèo nhà bên. Nó nằm. Nó ngáp. *Nó ngủ tiếp*. Sướng quá trời.
+trung | BI.noi.cg@-.4 HX.dung.nt@.45 | Bi nói với ông hàng xóm: Ông ơi, mình *đổi thú một đêm* nha?
+trung | HX.dung.nt@-.4 %Tương,_chó_của_Bi@.45,.1*1.6 | Ông gật đại. Tương bị cột ngoài sân nhà ông. Nó nhìn Bi, *kêu ư ử*.
+trung | BI.noi.ng@0 | Bi quay đi: Có một đêm thôi mà. *Đừng nhìn tao kiểu đó*.
+PN~toi trung | BIN.ngu.ct@.3 =Giường@.3,-.3 %Mèo_mướp@-.5,.1*1.6 | Bi ôm mèo, leo lên giường. Ngủ! *Ngủ như chưa từng được ngủ*! !!KHÒ KHÒ!
+# khung
+SN~dem trung! | %Tương,_chó_của_Bi@0,.1*2.4^nhay | Ba giờ sáng. Tương sủa. *Sủa dữ dội*! !!GÂU GÂU GÂU!
+MN~dem rong | N1.noi.gi@-.6 N5.noi.gi@.5 | Cả phố hé cửa sổ, càu nhàu: *Chưa tới giờ mà! Im coi*!
+PN~toi trung | BIN.ngu.bn@.3 =Giường@.3,-.3 | Bi cũng nghe, mơ mơ màng màng: *Tương ơi, để mai rượt đuôi*...
+trung | BIN.dung.bn@0 | Mí mắt Bi nặng như chì. Giờ của mèo mà. *Còn mười sáu tiếng nữa*.
+NX~dem rong | =Cửa_gỗ@0,-.2^khoi | Mà dưới khe cửa nhà ông hàng xóm, có cái gì đó... *xám xám bò ra*.
+trung | %Mèo_mướp@0,.1*2.8 | Con mèo trên giường Bi hé một mắt. Thấy khói. Rồi... *nhắm lại*.
+can! *rung | %Tương,_chó_của_Bi@0,.1*3.4^nhay | Tương cào cửa. Tương kéo dây. *Kéo muốn đứt cổ*!
+NX~toi trung | HX.ngu.bn@.3 =Bếp_ga@-.5,-.1^lua | Ông quên tắt bếp. Khói đầy nhà. Mà ông thì... *vẫn ngủ*. !!CHÁY!
+# lang
+PN~toi trung | BIN.dung.bn@0 | Tiếng sủa nhỏ dần. *Khàn đặc*. Rồi im bặt.
+can | BIN.dung.nt | Trong bóng tối, Bi mở mắt. Có gì đó... *sai sai*.
+# nghi
+trung | BIN.dem.nt@0 | Năm giờ đi dạo. Bảy giờ rượt mèo. Tám bữa ăn. Bi thuộc *từng phút của nó*.
+can! | BIN.dung.nn^sang | Khoan! Ba giờ sáng, Tương *chưa bao giờ thức*! Nó không rủ chơi. *Nó đang gọi*!
+# giai
+SN~dem trung! | BIN.chay.so@0^di.6 | Bi tự vả một cái cho tỉnh, nhào ra khỏi giường! !!DẬY!
+NX~dem trung | BIN.dung.so@-.4 %Tương,_chó_của_Bi@.45,.1*1.8^nhay | Tương thấy Bi, *quẫy đuôi một cái*, rồi lao thẳng vô cửa!
+trung! | BIN.noi.gao@0^cam=Loa_cầm_tay | Bi hét khắp phố: *Cháy! Cháy nhà! Dậy đi bà con*! !!CHÁY!
+trung! | MEN.chay.so@-.4^di.5^cam=Xô_nước MIN.chay.so@.45^di.5^cam=Cốc_nước | Mẹ xách xô nước. Mít xách... *ly nước*. Có gì xài nấy!
+PC~dem rong! | N5.chay.so@-.7^di.5^cam=Xô_nước N1.chay.so@0^di.5^cam=Xô_nước BO.chay.so@.7^di.5^cam=Bình_chữa_cháy | Người nuôi gà dậy trước. Người nuôi mèo dậy sau. *Người nuôi rùa... đang tới*.
+NX~toi trung! | BO.dung.gao@-.35^cam=Bình_chữa_cháy =Bếp_ga@.45,-.1^khoi | Bố xịt! Lửa *tắt ngúm*! !!XÈOOO!
+trung | %Tương,_chó_của_Bi@-.4,.1*1.8 HX.dung.xiu@.45^khet | Tương cắn ống quần ông hàng xóm, *lôi ra tận sân*.
+SN~dem trung | HX.dung.nn@0^khet | Ông dụi mắt: *Ai... ai gọi tôi dậy vậy*?
+trung | BIN.dung.kh@-.4 %Tương,_chó_của_Bi@.45,.1*2 | Mọi người chỉ xuống. Tương ngồi đó, khàn giọng: *Gâu*. Nhỏ xíu.
+trung *hoa | HX.quy.kh@-.35 %Tương,_chó_của_Bi@.4,.1*2 | Ông hàng xóm ngồi xuống, ôm nó. *Ôm lâu thiệt lâu*.
+trung | HX.noi.ng@0^khet | Ông nói lí nhí: Vậy mà hồi chiều, ông *còn chê nó ồn*.
+trung | BIN.quy.kh@-.35 %Tương,_chó_của_Bi@.4,.1*2 | Bi vùi mặt vô cổ nó: Tao xin lỗi. Mày *gọi giờ nào tao cũng dậy*.
+# ket
+PC~sang trung | BI.chay.ct@-.3^di.5 %Tương,_chó_của_Bi@.4,.1*1.6^di.5 | Từ đó, năm giờ sáng Bi *dậy trước cả Tương*. Đuôi ai nấy rượt.
+trung | N1.chay.ct@-.7^di.4 N4.chay.ct@0^di.4 BO.chay.ct@.7^di.4 | Cả phố thấy vui quá, *chạy theo*. Riết thành câu lạc bộ rượt đuôi.
+trung | N3.di.ct@.3^di.1 %Rùa_nhỏ@-.45,.1*2 | Anh nuôi rùa cũng tham gia. *Tuần sau là tới vạch xuất phát*.
+NX trung | HX.noi.th@-.4 BI.dung.ct@.45 | Còn ông hàng xóm nói: Ngủ như mèo nguy hiểm quá. Tôi quyết định rồi. Tôi *nuôi thêm một con*!
+trung | BI.noi.ct@0 | Bi mừng: Nuôi chó hả ông? Ông lắc đầu: *Không. Con này dậy sớm hơn*.
+PC~dem trung | HX.dung.th@.4 %Gà_trống_và_gà_mái@-.4,.1*1.6 | Bốn giờ sáng hôm sau, cả phố nghe tiếng gà. Rồi nghe...
+can! | HX.dung.gao | Tiếng ông hàng xóm. *Gáy theo*! !!Ò Ó O O O! +.5s

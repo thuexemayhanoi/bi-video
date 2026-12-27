@@ -1,0 +1,74 @@
+tap: 69
+ten: Đồng hồ đứng khi ôm
+tieude: Hai người ôm nhau thì thời gian đứng lại, Bi phải ôm ông hàng xóm khó tính 🤗🕰️ Bi Đến Rồi tập 69
+mota: Ở phố này, khi hai người ôm nhau, thời gian quanh họ đứng yên. Bi thì ngại ôm nhất phố. Tới lúc cái đồng hồ tháp rơi xuống, người đứng gần Bi nhất lại là ông hàng xóm khó tính...\nBạn ôm ai gần đây nhất?
+tukhoa: cái ôm, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, phim ngắn 3d, shorts hoạt hình, thời gian đứng lại, ông hàng xóm
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #CaiOm #Shorts
+ghim: Lần cuối bạn ôm một người là hôm nào? Xem xong đi ôm người ta liền nha 🤗
+bia: ÔM LÀ/GIỜ ĐỨNG IM
+bia_canh: 3
+# mo
+CV trung+ | N3.om.cm@-.2 N4.om.cm@.25 | Có cái ôm nào mà bạn thấy *thời gian như ngừng lại* chưa?
+PC trung | =Đồng_hồ_tháp@.3,-.6 N1.dung.nt@-.5,.2 | Ở phố của Bi, nó *ngừng thiệt*.
+trung! *sang | N3.om.ct@-.2 N4.om.ct@.25 | Hai người ôm nhau, là thời gian quanh họ *đứng im*! !!TÍCH!
+# vd
+XB trung | TA.noi.gi@-.4 N3.dung.ng@.45 | Có cặp ôm nhau ở bến xe. Ôm lâu quá, *xe buýt trễ hai ngày*.
+ST trung | ME.om.cm@-.2 H2.om.kh@.25 | Ngày khai giảng là mệt nhất. Bé nào cũng ôm mẹ. *Trống đánh hoài không xong một tiếng*.
+VP trung | N3.om.so@-.2 N5.om.xiu@.25 | Có anh sắp trễ hạn báo cáo, chạy ra *ôm đại chú thợ điện*.
+trung | N5.noi.nt@0 | Chú thợ hỏi: *Mình quen nhau hả em*?
+PC trung | SH.om.ct@-.2 N6.om.nn@.25 | Anh giao hàng thì đơn nào cũng *đúng giờ*. Tới nơi, anh ôm khách một cái. Trừ đi hai phút.
+SC trung | H1.om.ct@-.5 H3.om.ct@0 TIS.dung.xiu@.6 | Đội bóng đang thắng thì ôm nhau miết. *Trọng tài thổi còi không ra tiếng*.
+CH trung | BC.om.cm@-.2 BR.om.cm@.25 | Hai bà ở chợ gặp nhau, ôm mừng. Cá của bà bán cá *tươi thêm nửa buổi*.
+trung | BO.om.cg@-.2 =Tủ_lạnh@.45,-.1 | Có người còn ôm *cái tủ lạnh* cho kem khỏi chảy. Không được. Phải ôm người.
+NX trung | HX.dung.gi@0 | Riêng ông hàng xóm treo bảng trước cổng: *Cấm ôm. Tốn điện*.
+# bi
+PC can | BI.dung.ng | Còn Bi, Bi là đứa... *sợ ôm nhất phố*.
+PK trung | ME.dung.ct@-.4 BI.lui.so@.45 | Mẹ dang tay ra. Bi *lách qua nách*, chạy mất.
+trung | BA.om.cm@-.2 BI.dung.xiu@.25 | Bà ngoại ôm, Bi cứng đơ như khúc gỗ: Dạ, dạ, *xong chưa bà*?
+ST trung | TI.noi.nt@-.4 BIH.dung.ng@.45 | Tí hỏi: Sao cậu sợ ôm vậy? Bi nói: Ôm xong... *không biết để tay ở đâu*.
+trung | BIH.dung.xiu@-.35 TIH.dung.ct@.45 | Đá bóng ghi bàn, cả đội nhào tới ôm. Bi... *bỏ chạy sang sân đối phương*.
+SN trung | BI.dung.cm@-.35 %Tương,_chó_của_Bi@.4,.1*2 | Bi chỉ ôm đúng một người. *Mà người đó là chó*.
+# rac
+NT rong | =Đồng_hồ_tháp@.2,-.6 BI.di.ct@-.7,.3^di.2 | Trên ngã tư có cái đồng hồ tháp. Già lắm rồi. *Ốc nào cũng lỏng*.
+trung | HX.noi.gi@-.4 TR.dung.nt@.45 | Ông hàng xóm la hoài: Sửa đi! Có ngày nó rớt! Bác trưởng thôn hẹn: *Để mai*.
+trung | HX.dung.gi@0 | Chiều nào ông cũng đứng dưới chân tháp, *canh không cho ai đứng gần*.
+trung | HX.noi.gi@-.4 BI.dung.so@.45 | Bi đi ngang, ông quát: Đi chỗ khác chơi! Bi nghĩ: *Ông già khó ưa*.
+NT~bao rong *gio | =Đồng_hồ_tháp@.2,-.6^nghieng.1 N1.chay.so@-.7,.3^di.5 | Rồi một chiều, bão tới. Gió giật. Cái tháp *kêu ken két*. !!KÉT KÉT!
+# khung
+trung | EB.dung.kh@-.35 =Quả_bóng_đá@.4,.2 | Dưới chân tháp, em bé đang cúi nhặt quả bóng. *Không nghe ai gọi hết*.
+trung! *gio | HX.chay.gao@0^di.6 | Ông hàng xóm *lao ra*, đẩy em bé văng ra xa!
+can! *rung | =Đồng_hồ_tháp@0,-.3^nghieng.35 | Rắc! Trên đầu ông, cái đồng hồ nặng nửa tấn... *rơi xuống*! !!RẮCCC!
+can! | BI.dung.gao | Bi đứng cách ông đúng ba bước!
+trung | N1.dung.so@-.6 N4.dung.so@.0 N7.dung.so@.6 | Người lớn đứng xa quá. Chạy tới *không kịp*. Gần nhất chỉ có mình Bi.
+trung | BI.dung.so@-.4 HX.dung.so@.45 | Chỉ có một cách thôi. Phải có ai... *ôm ông ngay bây giờ*!
+can | BI.dung.xiu | Ôm. Ông. Hàng xóm. *Trời đất ơi*.
+trung! *lapl | BI.om.so@-.2 HX.om.nn@.25^sang | Bi nhắm mắt, nhảy tới! *Ôm chặt cứng*! !!TÍCH!
+# lang
+rong | BI.om.so@-.2,.2 HX.om.nn@.25,.2 =Đồng_hồ_tháp@.2,-.6/.4^nghieng.3 | Gió đứng im. Mưa treo lơ lửng. Cái đồng hồ... dừng *cách đầu hai người một gang tay*.
+trung | HX.noi.gi@.25 BI.om.so@-.2 | Ông lầm bầm: Cậu làm gì vậy? Bi nói: Ông đừng buông! *Buông là bẹp cả hai*!
+trung | HX.dung.nt@.25 BI.om.xiu@-.2 | Mà đâu ôm hoài được. Tay Bi *bắt đầu mỏi*. Lưng ông bắt đầu đau.
+can | BI.dung.buon | Người ngoài kia thì đứng im như tượng. *Không ai cứu được*.
+trung | HX.noi.cm@.25 BI.om.nt@-.2 | Ông nói nhỏ: Thôi, cậu buông ra, chạy đi. *Tôi già rồi*.
+# nghi
+can | BI.dung.nt | Không! Ở trong vòng ôm thì cử động được. Ở ngoài thì đứng im. Vậy...
+can! | BI.dung.tinh^sang | Khoan! Vậy thì *kéo người ta vô trong này*!
+# giai
+trung | BI.om.gao@-.3 HX.om.nn@.15 SH.dung.nn@.75 | Bi với một tay, nắm áo anh giao hàng, *kéo vào ôm chung*!
+trung! | SH.om.nn@.6 XO.om.nn@.1 BI.om.ct@-.4 | Anh giao hàng kéo bác xe ôm. Bác xe ôm kéo bà bán rau. *Kéo nữa! Kéo nữa*!
+trung | BL.dung.ct@-.4 BI.om.ct@.45 | Bà cụ chống gậy bước vô: Ôm hả? *Để bà đứng giữa cho ấm*.
+rong! | XO.om.ct@-1 BR.om.ct@-.5 BI.om.ct@0 HX.om.ng@.5 N5.om.ct@1 | Vòng ôm to dần. Cả phố *ôm thành một cục*! !!ÔM ĐI!
+trung | N5.treo.th@-.35 =Thang_sắt@.4,-.3 | Chú thợ với chú lực sĩ rảnh tay, bắc thang, *buộc dây, vặn ốc*, kê gỗ. Từ từ, có vội gì đâu.
+trung | N5.noi.th@0 | Chú thợ hô: Xong rồi! *Buông được rồi bà con*!
+rong | XO.om.ct@-1 BR.om.sm@-.5 BI.om.cm@0 HX.om.cm@.5 N4.om.ct@1 | Mà... không ai buông. *Thêm một chút nữa đi*.
+trung | BI.noi.nn@-.25 HX.om.kh@.25 | Bi nghe ông hàng xóm nói, nhỏ xíu: Hai mươi năm nay... *chưa ai ôm tôi hết*.
+can | BI.om.cm | Lần này, Bi biết để tay ở đâu rồi. *Để sau lưng người ta. Vậy thôi*.
+trung | HX.dung.ng@0 | Ông quay mặt đi, chùi mắt: *Bụi*. Bụi nhiều quá.
+# ket
+NT~sang rong | =Đồng_hồ_tháp@.2,-.6 HX.dung.th@-.6,.3 | Đồng hồ được bắt ốc mới. Ông hàng xóm *khỏi phải đứng canh nữa*.
+trung | EB.om.ct@-.2 HX.om.ng@.25 | Mà chiều nào ông cũng ra. Tại em bé *đứng đó đòi ôm*.
+trung | BI.om.ct@-.2 TI.om.nn@.25 | Bi thì ôm luôn cả Tí. Tí hỏi: *Cậu có bị gì không*?
+PK trung | ME.om.nn@-.2 BI.om.ct@.25 | Bi về nhà, ôm mẹ một cái. Mẹ hết hồn: *Con làm bể cái gì rồi*?
+trung | BI.noi.ng@0 | Dạ không có. *Ôm chơi thôi*.
+NX trung | HX.dung.cm@0 | Trước cổng ông hàng xóm có tấm bảng mới: *Được ôm. Miễn phí*.
+trung | HX.dung.cg@-.4 N6.dung.nt@.45^cam=Hóa_đơn | Mà coi chừng. Hôm qua, cô thu tiền điện tới nhà...
+can! | HX.om.cg | Ông ôm cô, từ sáng *tới giờ chưa buông*! !!TÍCH! +.5s

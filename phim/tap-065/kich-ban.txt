@@ -1,0 +1,80 @@
+tap: 65
+ten: Nút tạm dừng
+tieude: Mỗi người có một nút tạm dừng dùng một lần, Bi bấm lúc bố lên xe ⏸️🧳 Bi Đến Rồi tập 65
+mota: Ở phố này, ai cũng có một nút tạm dừng, dùng đúng một lần trong đời. Người ta bấm để ăn phở, để ngủ thêm. Bi để dành mãi, tới ngày bố xách vali đi làm xa...\nNếu chỉ được bấm tạm dừng một lần, bạn sẽ bấm lúc nào?
+tukhoa: nút tạm dừng, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, phim ngắn 3d, shorts hoạt hình, dừng thời gian, bố đi làm xa
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #TamDung #Shorts
+ghim: Chỉ được bấm dừng đúng một lần, bạn bấm lúc nào? Tôi bấm lúc 4 giờ 59 chiều chủ nhật ⏸️😭
+bia: NÚT DỪNG/1 LẦN DUY NHẤT
+bia_canh: 3
+# mo
+PC trung+ | N4.dung.sm@0 | Có khoảnh khắc nào bạn muốn nó... *đứng yên* không?
+trung | =Nút_tạm_dừng@0,.1*4^sang | Ở phố của Bi, ai sinh ra cũng có *một cái nút*.
+rong! *lapl | N1.nhay.nn@-.7 N5.chay.nn@0 N4.dung.nn@.7 | Bấm một cái, cả thế giới *tạm dừng*! Mà chỉ được bấm... *một lần trong đời*! !!TÁCH!
+# vd
+QB trung | N5.ngoi.ct@.4 =Tô_bún@-.45,.2*2 | Có bác vừa bưng tô bún nóng ra, thấy đẹp quá, *bấm luôn*. Bác chụp hình... ba tiếng.
+can | N5.dung.xiu | Mở lại, bún vẫn nóng. *Mà bác hết thèm rồi*.
+SC trung | N1.dabong.so@-.4 =Khung_thành@.5,-.5 | Có anh sút phạt đền. Bấm! Anh đi tới khung thành, *đo gió, đo cỏ*, đi về.
+trung | N1.dung.xiu@0 | Sút. *Ra ngoài*.
+trung | N4.dung.gao@-.4 N3.dung.so@.45^cam=Nhẫn_vàng | Có anh đang quỳ cầu hôn, cô gái chưa kịp trả lời. Anh sợ quá, *bấm*. Bấm xong đứng đó... run tiếp.
+VP trung | GD.noi.gi@-.4 N3.ngu.ct@.45 | Có anh nhân viên bấm giữa cuộc họp, ngủ một giấc *mười hai tiếng*. Sếp thấy anh: Ủa, *râu ở đâu ra vậy*?
+LH trung | TEH.dung.cg@-.4 H1.dung.bt@.45^cam=Bài_kiểm_tra | Tèo bấm giữa giờ kiểm tra, đi chép bài đứa ngồi trên.
+trung | TEH.dung.xiu@0^cam=Bài_kiểm_tra | Chép xong mới biết. *Đứa đó cũng không làm được*.
+NX trung | HX.dung.th@-.4 =Nút_tạm_dừng@.45,.1*2.4 | Ông hàng xóm thì để dành. Bọc ba lớp vải, *khóa trong tủ*.
+trung | BL.dung.cm@0 | Bà cụ đầu phố thì bấm rồi. Lúc *cháu bà cười lần đầu tiên*.
+# bi
+PK trung | BI.dung.nt@-.4 =Nút_tạm_dừng@.45,.1*2.4 | Còn Bi, Bi chưa bấm. Vì Bi *vụng tay lắm*, cả nhà ai cũng sợ.
+trung | BI.ngoi.nn@-.3 =Nút_tạm_dừng@.45,.1*1.6 ME.noi.gao@.95,-.3 | Có lần Bi suýt... *ngồi lên nó*. !!COI CHỪNG!
+trung | BI.dung.nt@0 | Bi cũng suy nghĩ dữ lắm. Lúc ăn kem? *Phí*. Lúc nghỉ hè? *Dài quá*.
+trung | TI.noi.nt@-.4 BI.dung.ng@.45 | Tí hỏi: Vậy cậu định bấm lúc nào? Bi nói: *Lúc nào tớ biết, tớ biết*.
+# rac
+PK trung | BO.dung.cm@-.4 =Vali@.45,.1*1.8 | Rồi một buổi sáng, bố kéo cái *vali* ra giữa nhà.
+trung | BO.noi.cm@-.4 BI.dung.nn@.45 | Bố xoa đầu Bi: Bố đi làm xa. *Sáu tháng thôi*. Tết bố về.
+trung | MI.om.buon@-.2 BOX.om.cm@.25 | Mít ôm chân bố, *không cho đi*. Bố cứ thế, kéo theo Mít mà bước.
+can | BI.dung.nt | Sáu tháng. Bi đếm ngón tay. *Đếm không đủ*.
+trung | ME.quy.cm@-.35 =Vali@.45,.1*1.6 | Mẹ xếp áo vô vali. Xếp xong mở ra. *Xếp lại lần nữa*.
+NT~chieu rong | =Xe_buýt@.3,-.4 BOX.di.cm@-.5,.2^di.2 BI.di.buon@-1,.3^di.2 | Năm giờ chiều, cả nhà ra ngã tư. Xe đậu sẵn. *Máy nổ rồi*.
+trung | BOX.noi.cm@-.4^cam=Vali BI.dung.kh@.45 | Bố bước lên bậc xe, quay lại, giơ tay: *Ở nhà ngoan nghe con*!
+can | BI.dung.kh | Bi biết rồi. *Là lúc này*.
+can! *sang | =Nút_tạm_dừng@0,.1*5 | *Tách*! !!TÁCH!
+# khung
+NT~chieu rong | =Xe_buýt@.3,-.4 N1.dung.bt@-.9,-.1 N4.dung.bt@-.4,.1 | Tiếng máy tắt lịm. Người đi đường *đứng sững*. Chiếc lá lơ lửng giữa trời.
+trung | BOX.vay.cm@-.35 BI.om.ct@.3 | Bố còn đó. Tay còn giơ. Bi ôm chầm: *Bố khỏi đi nữa nha*!
+trung | BI.noi.ct@-.4 BOX.dung.cm@.45 | Bi kể chuyện trường. Kể chuyện Tương. *Kể hết luôn*.
+trung | BI.quet.ct@-.4 N1.dung.bt@.45^doi=Xô_nước | Bi còn chạy đi đội cái xô lên đầu người ta. *Chọc cho bố cười*.
+can | BI.dung.nt | Mà bố... *không cười*. Bố không hỏi: Rồi sao nữa con?
+trung | BI.om.buon@-.2 BOX.dung.cm@.25 | Bi ôm lại lần nữa. Tay bố cứng đơ. *Không ôm lại*.
+trung | BI.dung.nt@-.4 =Nút_tạm_dừng@.45,.1*2.4 | Bi nhìn cái nút trong tay. Ngón tay Bi vẫn đang đè. *Buông ra, là hết*.
+trung | BI.di.nt@0^di.2 | Bi vừa đè nút, vừa đi loanh quanh. Rồi Bi *đứng khựng lại*.
+trung! | EB.dung.ct@-.35 =Ô_tô@.55,-.1 =Quả_bóng_đá@-.7,.3 | Giữa ngã tư, em bé đang chạy theo quả bóng. Ngay trước mũi... *một chiếc ô tô*! !!ÔI!
+can | BI.dung.so | Không ai thấy hết. *Chỉ có Bi*. Vì cả thế giới đang dừng.
+trung | BI.run.so@0 | Buông tay ra, là xe *chạy tới*. Mà đè hoài, thì bố... *mãi mãi là tượng*.
+# lang
+can | BI.dung.buon^than | Ngón tay Bi mỏi rã. *Run lên từng chút*.
+can | BI.khoc.kh | Giữ được giờ này. Mà *đâu giữ được bố*.
+# nghi
+trung | BI.nhin.nt@0 | Bi nhìn em bé. Nhìn cái vali. *Nhìn bàn tay còn lại*.
+can | BI.dung.tinh^sang | Khoan! Một tay giữ nút. Vậy còn... *một tay để làm chuyện khác* chứ!
+# giai
+NT~chieu trung | BI.day.gao@-.2 EB.dung.ct@.35 | Bi kẹp em bé vào nách, *kéo lên vỉa hè*. Nặng gì mà nặng dữ!
+trung | BI.dung.ct@-.4 EB.dung.ct@.4^cam=Quả_bóng_đá | Bi đặt quả bóng vào tay em bé. *Xong một chuyện*.
+trung | BI.quy.nt@-.35 =Vali@.45,.1*1.8 | Rồi Bi ngồi xuống, mở vali của bố ra. *Bằng một tay, với răng*.
+trung | BI.dung.ct@-.4^cam=Khung_ảnh =Vali@.45,.1*1.6 | Bi bỏ vào tấm hình cả nhà. Bỏ con gấu của Mít. *Bỏ một chiếc tất của mình*.
+trung | BI.viet.cm@0^cam=Lá_thư | Bi viết: Bố ơi, *lạnh thì mang đỡ*.
+trung | BI.dung.cm@-.4 BOX.dung.cm@.45 | Bi đứng lại đúng chỗ cũ, lau mặt, *cười thật tươi*.
+can | BI.noi.ct | Vì lần cuối bố nhìn, bố phải thấy Bi *đang cười*.
+can! *lapl | BI.dung.ct^sang | Rồi Bi... *buông tay*. !!TÁCH!
+trung! | =Ô_tô@.3,-.1^di.6 EB.dung.nn@-.6,.3 | Vèo! Ô tô chạy qua. *Chỗ đó trống trơn*. !!VÈOOO!
+trung | N4.om.so@-.25 EB.om.ct@.25 | Mẹ em bé ôm con, ngơ ngác: *Ủa, sao con ở đây*?
+trung | BOX.vay.ct@-.4 BI.vay.ct@.45 | Bố cười, vẫy tay. Lần này... *bố cười thật*. Bi vẫy lại, vẫy hết sức.
+rong | =Xe_buýt@.2,-.3^di.5 BI.vay.kh@-.7,.3 ME.dung.cm@-1.1,.2 | Xe chạy. Bi cười tới khi xe khuất. *Rồi mới khóc*.
+trung | ME.om.cm@-.25 BI.om.kh@.25 | Mẹ ngồi xuống ôm Bi. Mẹ hỏi: Con bấm rồi hả? *Bi gật đầu*.
+# ket
+BE~toi trung | BOX.dung.nn@-.4 =Vali@.45,.1*1.8 | Tối đó, ở chỗ trọ, bố mở vali. Thấy *một chiếc tất*, có lỗ thủng.
+can | BOX.khoc.ct | Bố đọc lá thư. Bố cười, *mà mắt ướt nhẹp*.
+PK:tet rong *phao | BOX.dung.ct@-.4 BI.nhay.ct@.3^nhay ME.dung.ct@.9 | Tết, bố về. Bố về *sớm hai ngày*. Chân mang đúng chiếc tất đó.
+trung | BI.noi.ct@-.4 ME.dung.cm@.45 | Bi hỏi mẹ: Mẹ ơi, còn nút của mẹ, *mẹ bấm chưa*?
+trung | ME.dung.cm@-.4 =Nút_tạm_dừng@.45,.1*2.4 | Mẹ lắc đầu: Mẹ đang chờ một lúc *thiệt đáng*.
+BE trung! | BI.nga.so@-.3 =Chồng_bát@.5,.0/.5*1.5^nghieng.4 =Vỏ_chuối@-.7,.3*1.3 | Đúng lúc đó, Bi bưng chồng bát, *đạp trúng vỏ chuối*! !!Á Á Á!
+can! | =Nút_tạm_dừng@0,.1*5^sang | *Tách*! !!TÁCH!
+trung | ME.ngoi.cm@-.35^cam=Cốc_nước BI.nga.so@.45 | Mọi thứ đứng yên. Mẹ kéo ghế ngồi xuống, *uống cho xong ly trà*. +.5s

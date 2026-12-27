@@ -60,7 +60,7 @@ can | BI.dung.nt | Thứ mấy, ngày mấy, Bi đâu có biết. Trong đầu B
 can | BI.dung.tinh^sang | Khoan! Tờ đó thì *đâu có rách*!
 # giai
 QT trung | BI.viet.tinh@0 =Hộp_màu_vẽ@.5,.1*2 | Bi lật mặt sau một tờ lịch ướt, cầm bút sáp, viết hai chữ *to đùng*.
-trung! | BI.dung.ct@0 =Tấm_bảng_viết_tay@.5,.0*1.3^chu=HÔM_NAY | *Hôm nay*! !!HÔM NAY!
+trung! | BI.dung.ct@-.55 =Tấm_bảng_viết_tay@.4,.0*1.3^chu=HÔM_NAY | *Hôm nay*! !!HÔM NAY!
 trung | TR.noi.nt@-.4 BI.dung.ct@.45 | Bác trưởng thôn ngơ ngác: Hôm nay... là *ngày mấy*?
 trung | BI.noi.ct@0 | Bi gãi đầu: Cháu không biết. Nhưng cháu biết hôm nay *mẹ nấu canh chua*.
 trung | N5.noi.nn@0 | Có người chợt nhớ: Ờ ha. Hôm nay, *con tôi mọc răng*!
@@ -72,7 +72,7 @@ PC rong | N1.dung.sm@-.8 N4.dung.sm@0 HX.dung.sm@.8 | Cả làng đứng giữa 
 trung | TE.dung.ng@-.4 TR.noi.cm@.45 | Tèo cúi đầu xin lỗi. Bác trưởng thôn xoa đầu Tèo: *Lịch thì xé được, chứ ngày thì không*.
 trung | N3.dung.ng@-.4^cam=Bình_hoa N4.dung.cm@.45 | Anh kia chạy đi mua hoa. Tặng vợ, nhân dịp... *thứ ba*.
 # ket
-QT trung | TR.dung.ct@0 =Tấm_bảng_viết_tay@.6,.0*1.2^chu=HÔM_NAY | Bác trưởng thôn không mua lịch mới nữa. Bác treo tờ của Bi, *ngay giữa quảng trường*.
+QT trung | TR.dung.ct@-.55 =Tấm_bảng_viết_tay@.45,.0*1.2^chu=HÔM_NAY | Bác trưởng thôn không mua lịch mới nữa. Bác treo tờ của Bi, *ngay giữa quảng trường*.
 trung | TE.quet.ng@0 | Tèo thì quét pháo, quét lá, quét kẹo Trung thu, *hết đúng một tháng*.
 trung | TI.noi.ct@-.4 BI.dung.ct@.45 | Tí hỏi: Vậy khỏi có ngày mai hả? Bi cười: *Mai cũng là hôm nay* chứ gì!
 LH trung | TE.dung.ct@0 | Tèo sướng rơn: Khoan! Không có ngày mai... thì *khỏi thi*!
