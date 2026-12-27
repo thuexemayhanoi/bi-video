@@ -1,0 +1,70 @@
+tap: 86
+ten: Hộp quà đo tình thương
+tieude: Hộp quà to theo tình thương, quà Bi tặng mẹ lại nhỏ bằng hạt đậu 🎁😭 Bi Đến Rồi tập 86
+mota: Ở phố này, hộp quà tự to lên theo tình thương của người tặng. Ông giám đốc tặng cái hộp bằng bao diêm, còn Bi gói quà sinh nhật cho mẹ thì nó cứ teo lại, tới lúc bé bằng hạt đậu...\nMón quà nhỏ nhất mà bạn nhớ nhất là gì?
+tukhoa: hộp quà, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, phim ngắn 3d, shorts hoạt hình, tặng quà mẹ, tình thương
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #TangQua #Shorts
+ghim: Món quà nhỏ xíu mà bạn nhớ hoài là gì? Của tôi là nửa cái bánh nội để dành 🎁
+bia: QUÀ TO THEO/TÌNH THƯƠNG
+bia_canh: 3
+# mo
+PK trung+ | N4.dung.nt@-.4 =Hộp_quà@.45,.1*1.8 | Nhận quà, làm sao biết người ta tặng *thật lòng hay cho có*?
+trung! | =Hộp_quà@0,.1*3^nhay | Ở phố của Bi, dễ lắm. *Nhìn cái hộp*.
+trung! *sang | N4.dung.nn@-.55 =Hộp_quà@.35,.1*2.8 | Vì hộp quà tự to lên, theo *tình thương của người tặng*! !!TO LÊN!
+# vd
+PC trung | N3.day.gao@-.5 =Hộp_quà@.35,.1*2.6 | Anh này tặng bạn gái cái kẹp tóc. Thương quá, phải thuê *hai người khiêng*.
+trung | N4.dung.xiu@-.6 =Hộp_quà@.3,.0*3 | Tới nơi, hộp *không lọt qua cửa*. Cô mở quà ngoài đường.
+trung | LS.dung.xiu@-.5 =Hộp_quà@.4,.1*2.6 | Chú lực sĩ nhận quà của mẹ. Hộp nhỏ xíu mà nhấc không lên. *Bên trong là bí đao*, mười ký.
+VP trung | GD.dung.th@-.4 N5.dung.nt@.45 | Ông giám đốc tặng quà cuối năm cho cả công ty. *Mỗi người một hộp*.
+trung | N5.dung.xiu@0 =Hộp_quà@.45,.2*.3 | Hộp nhỏ bằng bao diêm. Có người *hắt xì một cái*, bay mất tiền thưởng.
+SN trung | BL.dung.cm@-.55^cam=Gậy_tre =Hộp_quà@.35,.0*2.8 | Bà cụ gửi cho cháu gói muối vừng. Hộp to bằng *cái xe tải*. Ông bưu tá khóc ròng.
+NX trung | HX.dung.gi@-.4 =Hộp_quà@.45,.2*.4 | Ông hàng xóm tặng quà cưới. Người ta tìm hoài không thấy. *Nó dính dưới đế giày*.
+# bi
+PK can | BI.dung.ct | Còn Bi, Bi *khoái mấy cái hộp to*.
+trung | BI.dung.sm@-.5 =Hộp_quà@.4,.1*2.4 | Tết, Bi nhận quà không nhìn tên người tặng. Bi *lấy thước ra đo*.
+trung | BI.noi.cg@-.4 MI.dung.nt@.45 | Bi còn nói với Mít: Hộp của bà to hơn hộp của em nha. *Em thương anh ít quá*.
+trung | MI.dung.kh@-.4^cam=Hộp_quà BI.dung.ng@.45 | Mít bé xíu xiu. Hộp của Mít to bằng Mít. *Mít ôm không nổi, lăn nó vô*.
+trung | ME.noi.nt@-.4 BI.dung.ct@.45 | Mẹ hỏi: Con cảm ơn em chưa? Bi nói: *Con đang bận cân*.
+SN trung | TI.noi.gi@-.4 BI.dung.ng@.45 | Tí hỏi: Vậy cậu tặng ai cái gì chưa? Bi nghĩ. *Nghĩ lâu lắm*.
+# rac
+PK trung | =Tờ_lịch@-.3,.0*2 BI.dung.nn@.55 | Rồi tới *sinh nhật mẹ*. Năm nay Bi quyết tâm: Hộp phải to nhất phố!
+TH trung | BI.noi.sm@-.4 CK.dung.ct@.45^cam=Khăn_quàng_khổng_lồ | Bi mua cái khăn đẹp nhất tiệm. *Hết sạch tiền lì xì*.
+PK trung | BI.quy.ct@-.4 =Hộp_quà@.4,.1*1.6 | Bi bỏ khăn vô hộp, thắt nơ, ngồi chờ nó phồng lên. *Phồng đi*! Phồng đi!
+trung! | =Hộp_quà@0,.2*1^nho.6 BI.dung.xiu@-.6 | Mà nó... *teo lại*. Bằng cái bánh. Bằng cái kẹo! !!TEO!
+can | BI.dung.xiu | Bi dụi mắt. Cái hộp giờ... *nhỏ bằng hạt đậu*.
+# khung
+trung | BI.noi.so@-.4 TI.dung.nn@.45 | Bi chạy đi hỏi Tí: Tớ thương mẹ mà! *Hộp hư rồi*! Tí nói: Hộp đâu có hư bao giờ.
+trung | HX.noi.cg@-.4^cam=Kính_lão BI.dung.so@.45 | Ông hàng xóm soi kính lúp, reo lên: Ủa! *Nhỏ hơn cả hộp của tôi*! Ông vui cả buổi sáng.
+PK trung | BI.day.gao@-.45 =Hộp_quà@.4,.2*.5 | Bi thổi. Bi kéo. *Bi bơm xe đạp vô cái hộp*. Nó vẫn bằng hạt đậu.
+PC trung | HX.noi.ct@-.4 BR.dung.nt@.45 | Tin đồn chạy khắp phố: Thằng Bi *thương mẹ có một hạt đậu* thôi hả?
+trung | BI.dung.kh@0 | Bi che cái hộp lại, chạy về nhà. *Mặt nóng như bếp than*.
+PK~toi trung | BO.dung.ct@-.7 ME.dung.sm@0 MI.dung.ct@.6 | Tối đó bánh kem ra rồi. Cả nhà ngồi đủ. Mẹ hỏi: *Quà của Bi đâu con*?
+rong | BO.dung.ct@-.9 =Hộp_quà@-.3,.0*2.2 ME.dung.ct@.4 =Hộp_quà@1,.0*2 | Hộp của bố bằng cái tủ. Hộp của Mít *bằng cái giường*.
+trung | ME.dung.cm@-.4 BI.dung.so@.45 | Mẹ cười với Bi: Không sao, *từ từ cũng được con*. Mẹ càng cười, Bi càng muốn chui xuống đất.
+trung | BI.dung.xiu@0 | Bi nắm chặt tay. Trong tay là hạt đậu. *Bi không dám mở ra*. !!TỚI LƯỢT BI!
+# lang
+PN~toi trung | BI.ngoi.kh@0 | Bi bỏ chạy vô phòng, đóng cửa lại. *Con không có quà gì hết*.
+can | BI.dung.buon^than | Hay là... mình *không thương mẹ thiệt*?
+# nghi
+trung | BI.dung.nt@0 | Bi nhìn cái hộp. Lúc gói nó, Bi nghĩ gì ta? Bi nghĩ... *hộp phải to nhất phố*.
+can! | BI.dung.nn^sang | Khoan! Nguyên lúc đó, Bi *đâu có nghĩ tới mẹ lần nào*!
+# giai
+PN~toi trung | BI.dung.nt@0 | Bi ngồi im. Bi thử nghĩ tới mẹ. *Không nghĩ tới quà nữa*.
+trung | ME.viet.bn@-.4 =Áo_cũ@.45,.1*1.4 | Mẹ có cái áo ấm, vá ba chỗ. Áo của Bi thì *năm nào cũng mới*.
+trung | ME.ngoi.bn@-.35 BIN.ngu.xiu@.4 =Giường@.4,-.3 | Bi sốt, mẹ thức ba đêm. Sáng ra mẹ nói: *Mẹ ngủ rồi*. Mà mắt mẹ thâm như gấu trúc.
+trung | ME.an.cm@-.4^cam=Cá_khô BI.dung.ct@.45 | Ăn cá, mẹ nói mẹ *thích cái đầu*. Bi tin tới bảy tuổi.
+trung! *sang | =Hộp_quà@0,.1*2^sang^nhay | Trong tay Bi, có cái gì... *nhúc nhích*. Hạt đậu nứt ra! !!TÁCH!
+trung | BI.quy.nt@-.45 =Bút_chì@.4,.2*2 | Bi lấy cái khăn ra. Bi viết thêm một tờ giấy, chữ *xiêu vẹo như cua bò*.
+trung! | BI.lui.nn@-.6 =Hộp_quà@.3,.1*2.6^to.6 | Cái hộp phồng lên. Bằng cái ghế! Bằng cái bàn! *Đụng trần nhà*! !!RẦM!
+PK~toi rong! *lapl | BO.dung.nn@-1 MI.dung.nn@-.5 ME.dung.nn@.1 =Hộp_quà@.9,-.4*3 | Vách phòng *kêu răng rắc*. Cả nhà chạy ra sân!
+SN~dem rong! | =Hộp_quà@.2,-1*4.6 BI.dung.ct@-.7,.3 | Cái hộp đội luôn mái nhà lên! *To nhất phố. To nhất tỉnh*!
+SN~dem trung | ME.dung.nn@-.3^cam=Lá_thư BI.dung.ng@.45 | Mẹ leo vô hộp, đi mười phút mới *tới được món quà*. Mẹ mở tờ giấy ra đọc.
+can | ME.khoc.ct | Mẹ ơi. *Từ nay con ăn đầu cá*.
+trung *hoa | ME.om.kh@-.2 BI.om.ct@.25 | Mẹ ôm Bi. *Ôm muốn nghẹt thở*. Khăn thì mẹ quấn chung hai mẹ con.
+# ket
+SN~sang trung | BO.dung.nt@-.5 =Mái_ngói@.4,.0*1 | Sáng ra, bố đi tìm cái mái nhà. *Nó nằm bên phố kế*.
+SN trung | BI.dung.ct@-.4 =Hộp_quà@.4,.1*2.4 | Cái hộp thì giờ thành *phòng chơi* của Bi với Mít.
+PC trung | BI.noi.ct@-.4^cam=Hộp_quà OC.dung.sm@.45 | Bi hết đo hộp của người ta rồi. Bi bận *gói hộp của mình*. Gói cho ông cụ cuối phố trước.
+VP trung | GD.dung.nt@0 | Ông giám đốc nghe chuyện, năm nay cũng thử. Lúc gói quà, ông *nghĩ tới từng người*.
+trung | GD.dung.ng@-.4 N5.dung.sm@.45 | Anh Năm thức đêm trực máy. Chị Tư *đi bộ đi làm*. Ông vừa gói vừa chùi mắt.
+can! | GD.dung.xiu | Sáng ra... *cái công ty bể làm đôi*! !!RẦMMM! +.5s

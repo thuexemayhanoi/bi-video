@@ -1,0 +1,65 @@
+tap: 99
+ten: Hàng tặng kèm
+tieude: Mua gì cũng được tặng kèm một rắc rối, Bi khoái nhất chữ miễn phí 🎁💥 Bi Đến Rồi tập 99
+mota: Ở phố này, mua món gì cũng được tặng kèm một rắc rối miễn phí. Bi mê hàng tặng nên mua một lúc bảy món, và rắc rối cuối cùng là món Bi không ngờ nhất...\nLần nào ham khuyến mãi mà bạn hối hận nhất?
+tukhoa: khuyến mãi, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, phim ngắn 3d, shorts hoạt hình, hàng tặng kèm, rắc rối
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #KhuyenMai #Shorts
+ghim: Kể lần bạn ham khuyến mãi mà hối hận đi, tôi mua 1 tặng 1 mà nhà có một mình 🎁😭
+bia: TẶNG KÈM/1 RẮC RỐI
+bia_canh: 3
+# mo
+TH trung+ | N4.dung.sm@-.4 =Kệ_hàng@.4,-.3 | Thấy chữ *tặng kèm*, bạn có dừng lại không?
+trung | CK.noi.ct@-.4 N4.dung.sm@.45^cam=Hộp_quà | Ở phố của Bi, mua món nào cũng có quà tặng. Khỏi xin. Khỏi quay số. Tặng kèm...
+trung! | N4.dung.xiu@0 | *Một rắc rối*! !!MIỄN PHÍ!
+# vd
+PC trung | N3.dung.xiu@-.4^cam=Ô_che_mưa =Xô_nước@.45,.1*1.4 | Mua cái ô, tặng *một đám mây riêng*. Đi đâu nó theo đó. Mưa trong nhà.
+trung | N5.dung.xiu@-.4^cam=Tai_nghe CS.noi.gao@.45 | Mua tai nghe, tặng một bài hát *kẹt trong đầu*. Kẹt ba tháng.
+PN trung | N1.ngu.xiu@.3 =Giường@.3,-.3 %Gà_trống_và_gà_mái@-.6,.1*1.3 | Mua cái giường êm ơi là êm, tặng *con gà trống*. Nó đứng ở đầu giường. !!Ò Ó O!
+VP trung | GD.dung.xiu@-.4^cam=Đồng_hồ_bấm_giờ N6.noi.ct@.45 | Ông giám đốc mua đồng hồ vàng, tặng một người *cứ mười giây hỏi mấy giờ*.
+CV trung | N4.dung.nt@-.4^cam=Nhẫn_vàng N3.dung.ng@.45 | Có anh mua nhẫn cầu hôn. Tặng kèm... *mẹ vợ dọn tới ở chung*. Anh nói: Dạ, con thích lắm.
+NX trung | HX.noi.cg@-.4 CK.dung.nt@.45 | Ông hàng xóm hỏi: Tôi chỉ lấy hàng tặng, *không mua*, được không? Cô chủ nói: Ông là hàng tặng của tôi rồi.
+# bi
+TH can | BI.dung.sm | Còn Bi, Bi nghe chữ *miễn phí* là chân tự chạy.
+trung | BI.dung.ct@0^cam=Tất_lẻ | Mua đôi tất, tặng con muỗi. *Nó chỉ chích ngón út*. Bi khoe: Muỗi xịn đó!
+trung | BI.dung.xiu@-.4^cam=Que_kem TE.dung.nn@.45 | Mua cây kem, tặng thằng Tèo. *Nó đứng nhìn tới khi được cắn một miếng*. Rồi cắn miếng thứ hai.
+trung | BI.dung.xiu@-.4^cam=Bút_chì MI.dung.nt@.45 | Mua cây bút, tặng cái nấc cụt. Bi vừa viết vừa nấc, chữ nào cũng *có cái đuôi*. !!ỨC!
+trung | ME.noi.gi@-.4 BI.dung.ng@.45 | Mẹ la: Con mua đồ hay mua họa? Bi nói: *Họa được cho không mà mẹ*.
+# rac
+TH trung! | CK.noi.gao@-.4^cam=Loa_giấy BI.dung.sm@.45 | Rồi thứ bảy, tiệm treo bảng đỏ: *Mua bảy món, tặng rắc rối đặc biệt*! !!ĐẶC BIỆT!
+trung | BI.dung.sm@-.4^cam=Quả_bóng_đá CK.dung.nt@.45 | Bi đập ống heo. Bóng. Vợt. Mũ. Diều. Kẹo. Còi. *Và một cái hộp không biết đựng gì*.
+trung | CK.noi.nt@0 | Cô chủ hỏi: Con chắc không? Bi đã *chạy ra tới cửa*.
+trung | BI.dung.th@0^cam=Quả_bóng_đá | Bảy món! Bi ôm không hết, *đội lên đầu một món, ngậm một món*.
+PC trung | BI.dung.nt@0^cam=Hộp_quà | Bi đi được mười bước. Không thấy gì. Hai mươi bước. *Ủa, rắc rối đâu*?
+# khung
+SN trung! | BI.dung.nn@-.4 =Quả_bóng_đá@.45,.1*1.6^nhay | Quả bóng rời tay, *tự nảy*. Nó nảy về phía nhà ông hàng xóm. Choang! !!CHOANG!
+trung | HX.dung.gi@-.4 BI.dung.so@.45 | Bể cửa kính. *Tính tiền*. Con diều kéo sập dây phơi. Tính tiền.
+trung! | %Tương,_chó_của_Bi@-.3,.1*1.6^di.5 BI.chay.gao@.4^di.5 | Cái còi vừa thổi, cả đàn chó trong phố *chạy tới xếp hàng*. Bốn mươi con. !!TUÝT!
+PK trung! | =Tivi@.45,-.2^nghieng.5 BI.dung.xiu@-.5 | Cây vợt đập trúng tivi. Cái mũ *đội vô không gỡ ra được*.
+trung | MI.dung.ct@-.4 BI.dung.xiu@.45 | Mít kéo cái mũ. Mẹ kéo Mít. *Cả nhà xếp hàng kéo như nhổ củ cải*.
+trung | BI.dung.so@-.4 BO.dung.gi@.45 | Bố về tới. Cửa kính, dây phơi, tivi, bốn mươi con chó. Bố hỏi: *Còn gì nữa không*?
+trung | HX.noi.gao@-.4 BO.dung.xiu@.45 | Ông hàng xóm chìa giấy tính tiền ra. *Dài từ cổng vô tới bếp*. Bố đọc xong, ngồi xuống luôn.
+trung | BI.noi.so@0^cam=Hộp_quà | Còn cái hộp chưa mở. Trong đó có gì đang... *cào cào*. !!SỘT SOẠT!
+# lang
+PC trung | TI.noi.gi@-.4 BI.dung.buon@.45 | Tí nói: Thôi, tớ sợ cậu quá. *Bữa sau chơi nha*. Rồi Tí đi mất.
+SN~chieu trung | BI.ngoi.buon@-.4 =Hộp_quà@.45,.1*1.6 | Chiều, Bi ngồi một mình với cái hộp. *Mua bảy món. Mất hết bạn*.
+# nghi
+trung | BI.dung.nt@-.4 =Hộp_quà@.45,.1*1.8 | Trên nắp hộp có hàng chữ nhỏ: *Rắc rối đặc biệt. Không trả lại*. Bi hít một hơi, mở ra.
+trung! | %Mèo_đen@0,.1*1.6 | Trong đó là *một con mèo con*. Đen thui. Một mắt. Ướt nhẹp. Nó kêu: *Meo*. !!MEO!
+can! | BI.dung.nn^sang | Khoan! Rắc rối gì đâu? Nó... *không ai lấy*, nên người ta cho đi kèm!
+# giai
+SN~toi trung | BI.om.cm@-.3 %Mèo_đen@.4,.1*1.2 | Bi quấn nó vô áo. Nó *tè lên áo*. Bi cho nó uống sữa. Nó hất đổ sữa.
+PN~dem trung | BIN.dung.xiu@-.4 %Mèo_đen@.45,.2*1.2 | Hai giờ sáng nó khóc. Ba giờ nó cắn dây sạc. *Bốn giờ nó nằm lên mặt Bi, ngủ*.
+trung | MI.dung.cm@-.4 %Mèo_đen@.45,.2*1.2 | Mít đặt tên nó là *Rắc Rối*. Kêu một tiếng, nó quay lại liền. Chắc quen nghe rồi.
+trung | BIN.ngu.cm@.3 =Giường@.3,-.3 %Mèo_đen@-.4,.4*1 | Bi mệt muốn xỉu. Mà lạ. *Bi không muốn trả lại*.
+trung | ME.dung.nt@-.4 BI.dung.ng@.45 | Sáng ra, mẹ đứng ở cửa. Bi nói: Mẹ ơi, *nó phiền lắm. Con giữ nha mẹ*?
+can | ME.noi.cm | Mẹ nhìn Bi thiệt lâu. Mẹ cười: Ừ. *Hồi mẹ sinh con ra, bà ngoại cũng hỏi mẹ câu đó*.
+SN trung | BI.dung.ng@-.4 HX.dung.gi@.45 | Rồi Bi đi sửa từng thứ. Lắp kính cho ông hàng xóm. *Cột lại dây phơi*. Dắt bốn mươi con chó về nhà.
+trung | BI.dung.xiu@-.4^cam=Xô_nước HX.dung.ng@.45 | Rửa xe cho ông một tháng. Ông đứng coi, rồi chép miệng: *Thằng này phiền mà được việc*.
+trung *lapl | TI.noi.ng@-.4 BI.dung.ct@.45 | Tí đứng ngoài cổng: Tớ nghĩ lại rồi. *Cậu phiền thiệt*. Mà không có cậu, chán lắm.
+trung | BI.omb.ct@-.45 TI.omb.ct@.45 | Bi cười: Vậy là *tụi mình tặng kèm cho nhau* đó.
+# ket
+TH trung | CK.dung.cm@-.4 BI.dung.ct@.45 | Bi quay lại tiệm. Cô chủ hỏi: Trả hàng hả con? Bi nói: Dạ không. *Còn con nào nữa không cô*?
+PC rong | H1.dung.ct@-.9 %Mèo_mướp@-.4,.2*1.2 H2.dung.ct@.1 %Thỏ@.6,.2*1.2 TI.dung.ct@1 | Tuần đó, cái góc *rắc rối đặc biệt* trống trơn. Đứa nào cũng ẵm một con về.
+NX trung | HX.dung.so@-.4 =Tivi@.45,-.1 | Ông hàng xóm cũng đi mua cái tivi mới. Ông dặn trước: *Tôi không lấy hàng tặng nha*!
+trung | HX.dung.nt@0 | Ông mở hộp ra, lục kỹ. Không có gì hết. *Ông thở phào*.
+can! | HX.dung.xiu | *Cốc cốc*. Ngoài cửa, bốn mươi con chó: Ông ơi, *cho coi ké*! !!GÂU GÂU! +.5s

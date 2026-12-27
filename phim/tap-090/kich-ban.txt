@@ -1,0 +1,65 @@
+tap: 90
+ten: Đổi đồ chơi lấy giờ chơi
+tieude: Trẻ con đổi đồ chơi lấy giờ chơi với bố mẹ, Bi gom cả tủ vẫn không đủ 🧸⏰ Bi Đến Rồi tập 90
+mota: Ở phố này, trẻ con được đổi đồ chơi lấy giờ chơi với bố mẹ. Bi có cả tủ đồ chơi bố mua bù, đem đổi hết mà vẫn thiếu một phút...\nHồi nhỏ bạn thích chơi trò gì nhất với bố mẹ?
+tukhoa: chơi với bố, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, phim ngắn 3d, shorts hoạt hình, đồ chơi, giờ chơi
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #ChoiVoiBo #Shorts
+ghim: Hồi nhỏ trò nào bạn chơi với bố mẹ mà nhớ tới giờ? Nhà tôi là cưỡi bố làm ngựa, bố đau lưng tới nay 🧸😂
+bia: ĐỔI ĐỒ CHƠI/LẤY BỐ
+bia_canh: 3
+# mo
+PK trung+ | EB.dung.nt@-.4 =Gấu_bông@.45,.1*1.8 | Hồi nhỏ, bạn thích đồ chơi mới, hay thích *có người chơi cùng*?
+PC trung | =Quầy_cho_thuê@.2,-.4 EB.dung.nn@-.7,.3 | Ở phố của Bi, có một cái quầy. Trẻ con đem đồ chơi tới đó, *đổi lấy giờ*.
+trung! *lapl | EB.dung.ct@-.4^cam=Gấu_bông N4.dung.nn@.45 | Một con gấu, đổi được *mười phút chơi với mẹ*! !!ĐỔI NÈ!
+# vd
+CV trung | EB.dung.ct@-.4 N4.nhay.xiu@.45^nhay | Em bé này đổi hết tủ. Mẹ em *nhảy lò cò tới chiều*. Hôm sau mẹ đi làm bằng nạng.
+VP trung! | GD.nhay.xiu@-.3^nhay N5.dung.nn@.45 | Giờ đã đổi là phải chơi liền. Đang họp, ông giám đốc bỗng... *làm con ngựa*. !!HÍÍÍ!
+trung | GD.dung.ng@-.4 H2.dung.ct@.45 | Con gái ông ngồi trên lưng: *Nhanh lên ba*! Cả phòng họp vỗ tay.
+trung | ME.dung.xiu@-.4^cam=Chảo_muối MI.dung.ct@.45 | Có bà mẹ đang chiên cá, con đổi giờ cái rụp. *Cá cháy. Mà hai mẹ con chơi trốn tìm vui dữ*.
+SC trung | LS.dung.ng@-.4 EB.dung.sm@.45^cam=Búp_bê | Chú lực sĩ thì bị con gái đổi nguyên buổi, chơi *búp bê mặc váy*. Chú mặc váy.
+TX trung | BL.dung.cm@-.4^cam=Ô_tô_đồ_chơi N1.dung.sm@.45 | Có anh lớn rồi, đem xe đồ chơi cũ tới, xin đổi *năm phút với mẹ già*.
+NX trung | HX.dung.gi@-.4 =Bàn_ô_ăn_quan@.45,.1*1.4 | Ông hàng xóm không có ai đổi. Ông ngồi chơi ô ăn quan, *bên này ông, bên kia cũng ông*. Mà ông còn ăn gian.
+# bi
+PN can | BI.dung.ct | Còn Bi, Bi có *nhiều đồ chơi nhất phố*.
+trung | BI.dung.ct@-.55 =Giá_đồ_chơi@.35,-.3 | Xe lửa. Khủng long. Người máy. Chất đầy một phòng, *mở cửa là đổ*.
+trung | BO.noi.ng@-.4^cam=Hộp_quà BI.dung.cm@.45 | Vì bố làm thợ, bận tối mặt. Cứ thất hứa một lần, bố *mua bù một món*.
+trung | BI.noi.nt@-.4 MI.dung.cm@.45^cam=Gấu_bông | Mít hỏi: Anh Hai chơi với ai? Bi chỉ người máy: *Nó*. Người máy nói: Hết pin.
+trung | BI.dung.nt@0 =Hộp_quà@.5,.1*1.6 | Bi đếm đồ chơi. *Hai trăm mười bảy món*. Là hai trăm mười bảy lần bố nói: Để bữa khác.
+# rac
+SN trung | TI.noi.ct@-.4 BI.dung.nt@.45 | Tí khoe: Hôm qua bố tớ dạy tớ *thả diều*! Bi nói: Tớ có con diều điện, có đèn. Mà... *chưa thả lần nào*.
+PN trung! | BI.dung.tinh@0^sang | Vậy thì đổi! *Đổi hết*! Bi khiêng cả tủ đồ chơi ra quầy! !!ĐỔI HẾT!
+PC trung | CK.dem.nt@-.4 BI.dung.ct@.45 | Cô chủ quầy đếm: Hai trăm mười bảy món. *Ba mươi sáu giờ*. Mà muốn trọn ngày sinh nhật con thì...
+trung | CK.noi.buon@0 | Còn thiếu *một phút*. Cháu còn món nào không? !!THIẾU 1 PHÚT!
+# khung
+PN trung | BI.nhin.so@0 | Bi chạy về lục hết phòng. Gầm giường. Hộc tủ. *Trống trơn*.
+trung | BI.dung.nt@-.4 =Gấu_bông@.45,.1*1.6 | Chỉ còn một con gấu cũ. *Của Mít*. Mít ôm nó ngủ từ lúc mới đẻ.
+trung | HX.noi.cg@-.4^cam=Hóa_đơn BI.dung.kh@.45 | Bi hỏi mượn ông hàng xóm một món. Ông nói: *Đồ chơi của tôi là cuốn sổ nợ*. Lấy không?
+trung | MI.dung.cm@-.4^cam=Gấu_bông BI.dung.buon@.45 | Mít chìa ra: *Anh Hai lấy đi*. Bi nhìn tay Mít run run. Bi lắc đầu.
+PC~chieu trung | CK.noi.so@0 | Quầy sắp đóng cửa! Qua sáu giờ, hai trăm mười bảy món kia *cũng mất luôn*! !!6 GIỜ!
+XM trung | BO.day.xiu@-.3 =Xe_máy@.45,.0 | Ngoài tiệm, bố nằm dưới gầm xe. Tay dính đầy nhớt. *Bố không biết gì hết*.
+trung | BI.noi.nt@-.4 BO.noi.bt@.45 | Bi đứng trước cửa: Bố ơi, cho con xin một phút. Bố nói vọng ra: *Để bữa khác nha con*.
+# lang
+PC~chieu trung | BI.di.buon@0^di.2 | Hai trăm mười tám lần. *Lần này không có đồ chơi bù*.
+can | BI.dung.buon^than | Đem cả gia tài đi đổi. Mà vẫn *thiếu bố đúng một phút*.
+# nghi
+XM~chieu trung | BI.nhin.nt@-.35 BO.dung.bt@.45^cam=Hộp_đồ_nghề | Bi quay lại nhìn. Bố đang với tay tìm cái mỏ lết. Với hoài không tới. *Mỗi lần tìm, mất một phút*.
+can! | BI.dung.tinh^sang | Khoan! Xin một phút không được. Vậy thì... *mình cho bố một phút* đi!
+# giai
+XM~chieu trung! | BI.chay.ct@-.4^di.3 =Hộp_đồ_nghề@.45,.1*1.6 | Bi chui xuống gầm xe! *Bố cần gì con đưa*! Mỏ lết số mười! !!CÓ LIỀN!
+trung | BO.dung.nn@-.4 BI.dung.ct@.45^cam=Hộp_đồ_nghề | Bố ngạc nhiên: Ủa, sao con biết số mười? Bi cười: *Con đứng nhìn bố hai trăm lần rồi*.
+trung | BO.noi.ct@-.4 BI.dung.sm@.45 | Bố chỉ Bi vặn ốc. Bi vặn ngược. *Nhớt phun đầy mặt hai bố con*. !!PHỤT!
+trung | BO.omb.ct@-.4 BI.omb.ct@.45 | Bố cười. Lâu lắm rồi, bố mới cười *mà không nhìn đồng hồ*.
+trung! *sang | =Đồng_hồ_treo_tường@-.3,.0/.9*2 BI.dung.nn@.55 | Chiếc xe sửa xong sớm hơn. *Dư ra đúng một phút*! !!TING!
+PC~chieu trung! | BI.chay.gao@-.4^di.6 BO.chay.nn@.4^di.6 | Năm giờ năm mươi chín! Bi kéo tay bố, *chạy ra quầy*!
+trung | CK.dung.ct@-.4 BI.dung.ct@.45 | Đủ rồi! Cô chủ đóng dấu cái cộp: *Trọn một ngày, chơi với bố*! !!CỘP!
+trung | BO.dung.kh@-.4^cam=Giấy_mời_họp BI.dung.ng@.45 | Bố nhìn tờ giấy. Bố nhìn cái quầy, chất *hai trăm mười bảy món đồ chơi còn nguyên hộp*.
+can | BO.noi.kh | Bố quỳ xuống: Con đổi... *hết luôn hả*?
+trung *hoa | BO.om.kh@-.2 BI.om.ct@.25 | Bi ôm cổ bố. Mùi nhớt. *Thơm quá trời*.
+# ket
+CV trung | BO.nhay.ct@-.4^nhay BI.nhay.ct@.4^nhay =Con_diều@.0,-.6/1.7^lo.2 | Sinh nhật Bi, hai bố con thả diều từ sáng. Diều *làm bằng giấy báo*. Bay cao hơn diều điện.
+XM trung | BO.dung.ct@-.4 =Tấm_bảng_viết_tay@.45,.0*1.1^chu=CHIỀU_NGHỈ~CHƠI_VỚI_CON | Từ đó, tiệm của bố có tấm bảng mới. *Khách nào cũng chịu chờ*.
+PC trung | H1.dung.ct@-.7^cam=Ô_tô_đồ_chơi H2.dung.ct@0^cam=Gấu_bông TI.dung.ct@.7^cam=Lính_gỗ | Còn hai trăm mười bảy món kia, Bi chia cho cả xóm. *Mỗi đứa một món*.
+trung | BI.noi.ct@-.4 BO.dung.xiu@.45 | Mà bố chơi nhiều quá, bố ghiền. Tối nào bố cũng gõ cửa phòng Bi: *Con ơi, ra chơi với bố*!
+trung | HX.dung.nt@-.4 =Quầy_cho_thuê@.45,-.4 | Ông hàng xóm cũng ra quầy, đem theo *bộ ô ăn quan*. Ông hỏi nhỏ: Đổi được gì?
+trung | CK.noi.ct@-.4 HX.dung.nn@.45 | Cô chủ nói: Đổi được một tiếng, chơi với... *đứa nào rảnh nhất phố*.
+can! | BI.dung.cg | Ông quay lại. Bi đứng sẵn đó: *Ông ơi, chơi năm mươi nghìn một ván nha*! !!ĂN GIAN! +.5s

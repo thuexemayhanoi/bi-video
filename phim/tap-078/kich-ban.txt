@@ -54,7 +54,7 @@ trung | TI.noi.ng@-.4^cam=Quả_bóng_đá BI.dung.nn@.45 | Tí nói: Bóng rớ
 trung | OC.noi.cm@0 | Ông cụ nói: Đêm nào có ai đó quét lá trước cửa nhà tôi. *Tôi có thấy đôi dép của ổng*.
 NX rong | N4.noi.ct@-.8 TI.noi.ct@-.3 BI.dung.ct@.2 OC.noi.ct@.7 | Cả phố kéo tới, đứng chật cổng. Đồng thanh: *Cảm ơn ông*!
 rong! *sao | HX.dung.nn@0 =Chuông_đồng@-.8,.0 | Keng! Keng! Keng! *Chuông cả phố kêu cùng một lúc*! !!KENG KENG KENG!
-trung | CBU.chay.ct@-.35^di.4^cam=Tô_phở HX.dung.nn@.4 | Nồi nước lèo sôi sùng sục! Cô bưng tới *tô phở to nhất đời*. Hai trứng.
+trung | CBU.dung.ct@-.45^cam=Tô_phở HX.dung.nn@.45 | Nồi nước lèo sôi sùng sục! Cô bưng tới *tô phở to nhất đời*. Hai trứng.
 trung | HX.an.sm@0^cam=Tô_phở | Ông húp một muỗng. Vai ông rung rung. Ông ngẩng lên, *nhìn hết mọi người*.
 can | HX.noi.kh | Môi ông mấp máy: Cảm... cảm...
 trung! *lapl | HX.noi.ct@-.4 BI.dung.ct@.45 | *Cảm ơn*! Nhỏ xíu thôi. Mà cái chuông đầu phố... *rớt xuống luôn*! !!KENGGG!

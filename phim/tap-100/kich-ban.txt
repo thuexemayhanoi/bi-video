@@ -1,0 +1,64 @@
+tap: 100
+ten: Túi áo không đáy
+tieude: Ai cũng có một túi áo không đáy chứa đồ bị quên, Bi thò tay vào và 😳🧥 Bi Đến Rồi tập 100
+mota: Ở phố này, mỗi người có một túi áo không đáy, chứa hết những thứ họ từng quên. Bi thò tay tìm bài tập, lôi ra một lá thư chưa gửi, và người nhận sáng mai là đi xa...\nTúi áo của bạn mà lục hết ra thì có món gì bị quên?
+tukhoa: đồ bị quên, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, phim ngắn 3d, shorts hoạt hình, túi áo, lá thư chưa gửi
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #BiQuen #Shorts
+ghim: Lục túi áo bạn đang mặc xem có gì, kể ở đây. Tập 100 rồi, cảm ơn vì đã nhớ tới Bi 🧥❤️
+bia: TÚI ÁO/KHÔNG ĐÁY
+bia_canh: 2
+# mo
+PK trung+ | N1.dung.nn@0 | Có bao giờ bạn thò tay vô túi áo cũ, thấy *tờ tiền* không? Sướng ha.
+trung! | =Túi_áo_không_đáy@0,.1*3.4 | Ở phố của Bi, ai cũng có một cái túi như vậy. Mà túi này... *không có đáy*! !!SÂU HUN HÚT!
+trung! *sang | N1.dung.xiu@-.4 =Túi_áo_không_đáy@.45,.1*2^nhay | Món gì bạn từng quên, *nó giữ hết ở trong đó*!
+# vd
+PC trung | N3.dung.xiu@0^cam=Áo_mưa | Anh này thò tay tìm chìa khóa. Lôi ra *bốn mươi cái ô*.
+trung | N5.dung.kh@-.4^cam=Kính_lão =Kính_lão@.45,.2*2 | Bác này lôi ra chín cặp kính. *Và cái hẹn với nha sĩ*, năm ngoái.
+CV trung | N4.dung.gi@-.4 N3.dung.xiu@.45^cam=Bình_hoa | Có anh lôi ra bó hoa héo. *Sinh nhật vợ*. Vợ đang đứng kế bên.
+VP trung | GD.dung.nn@-.4^cam=Gấu_bông =Túi_áo_không_đáy@.45,.1*1.8 | Ông giám đốc lôi ra con gấu bông. Ông nhìn nó. *Ông hủy họp luôn*.
+LH trung | TN.dung.nn@0^cam=Con_diều | Thầy Nghiêm lục tìm viên phấn, kéo ra một con diều. Thầy hắng giọng: *Bữa nay học ngoài trời*.
+NX trung | HX.dung.th@0 | Ông hàng xóm thì khoe: Túi tôi trống trơn! Tôi *không quên cái gì hết*. Ai nợ tôi, tôi nhớ.
+# bi
+PK can | BI.dung.ct | Còn túi của Bi. Trời đất ơi. *Nặng nhất phố*.
+trung | BI.di.xiu@0^di.2 | Bi quên nhiều tới mức đi đứng *lệch một bên*. Người ta tưởng Bi bị trẹo lưng.
+trung | BI.dung.xiu@-.5 =Hộp_quà@.1,.3*1 =Tất_lẻ@.45,.1*1.4 =Quả_bóng_đá@.8,.2*1 | Trong đó có mười chín chiếc tất trái. *Nửa ổ bánh mì. Một con ốc sên*. Nó còn sống.
+BE trung | ME.noi.nt@-.4 BI.dung.ng@.45 | Mẹ hỏi: Con quên cái gì nữa không? Bi nói: *Dạ con quên mất con quên gì rồi*.
+trung | BO.dung.xiu@-.4 =Túi_áo_không_đáy@.45,.1*1.8 | Bố cũng lục túi mình. Ra một cái tuốc nơ vít, hai cái tuốc nơ vít. *Bảy cái. Tuần nào bố cũng đi mua*.
+# rac
+LH trung | TN.noi.gi@-.4 BIH.dung.so@.45 | Sáng thứ hai, thầy hỏi bài tập. Bi thò tay vô túi. Thò tới cùi chỏ. *Thò tới vai*.
+trung! | BIH.day.gao@-.4 =Túi_áo_không_đáy@.45,.1*2 | Trúng cái gì rồi! Bi kéo! *Một lá thư*. Cũ mèm. Còn dán kín. !!CÁI GÌ ĐÂY!
+trung | =Lá_thư@0,.1*4 | Ngoài bìa ghi: *Gửi ông Chín xóm đò*. Chữ của ông nội.
+can | BIH.dung.nn | Ba năm trước. Ông nội đưa Bi, dặn: *Chạy qua đưa giùm ông*. Giữa đường, Bi gặp trận đá banh.
+# khung
+SN trung | BI.noi.nt@-.4 ON.dung.buon@.45 | Bi về hỏi khéo: Ông Chín là ai vậy ông? Ông nội im lặng: *Bạn thân nhất của ông. Hồi trước*.
+trung | ON.noi.buon@0 | Ba năm trước hai ông cãi nhau. Ông viết thư *xin lỗi*. Ông Chín... không trả lời.
+trung | ON.noi.ng@0 | Cãi chuyện gì hả? Ông nghĩ mãi: *Con cá. Con cá to hay nhỏ*. Có vậy thôi đó con.
+trung | ON.di.buon@0^di.2^cam=Gậy_tre | Chắc ổng còn giận. *Từ đó hai ông già, hai bờ sông, không ai nhìn ai*.
+can | BI.dung.xiu | Bi muốn độn thổ. Lá thư *nằm trong túi Bi*. Ba năm.
+PC trung | TI.noi.so@-.4 BI.dung.so@.45^cam=Lá_thư | Tí chạy tới: Ông Chín xóm đò hả? Ổng dọn vô thành phố ở với con rồi! *Sáu giờ sáng mai xe chạy*! !!6 GIỜ SÁNG!
+SB~toi trung | BI.dung.so@-.5 =Cầu_gỗ@.4,-.6 | Bi chạy ra sông. Cầu gỗ gãy từ mùa lũ. *Đò thì hết giờ*.
+trung | BI.noi.gao@0 | Bi gọi khản cổ. Bên kia sông chỉ có *một ngọn đèn nhỏ xíu*.
+# lang
+SB~dem trung | BI.ngoi.kh@0^cam=Lá_thư | Bi ngồi thụp xuống bờ sông. Có một trận đá banh thôi. *Mà mất của ông ba năm*.
+can | BI.dung.buon^than | Cái túi nặng trĩu. *Nặng hơn hết mấy món kia cộng lại*.
+# nghi
+trung | BI.dung.nt@-.4 =Túi_áo_không_đáy@.45,.1*2 | Bi nhìn cái túi. Nó không có đáy. Món gì từng bị quên, *nó cũng giữ*...
+can! | BI.dung.nn^sang | Khoan! Cây cầu cũ này... *cả làng cũng quên nó* mà!
+# giai
+SB~dem trung! | BI.day.gao@-.45 =Cầu_gỗ_mới@.4,-.4 | Bi thọc cả hai tay vô túi! Kéo ra một tấm ván! *Hai tấm*! Đinh! Dây thừng! !!KÉO!
+trung | TI.dung.ct@-.4 BI.dung.nn@.45 | Tí lục túi của Tí: Tớ có cái búa! *Mượn của bố cậu năm ngoái*!
+SB~dem rong | N5.day.gao@-.9 BO.day.gao@-.3 LS.day.gao@.3 GD.day.gao@.9 | Người lớn nghe tiếng, chạy ra. Ai cũng thò tay vô túi. *Cả làng xây lại cây cầu, từ những thứ mình từng quên*!
+trung | HX.dung.ng@0^cam=Đèn_lồng_khổng_lồ | Ông hàng xóm đứng im. Rồi ông thò tay vô túi mình. Lôi ra một cái đèn: *Ừ thì... có quên một chút*.
+SB~sang trung! | BI.chay.gao@0^di.6^cam=Lá_thư | Năm giờ rưỡi! Bi chạy qua cầu! *Ông Chín ơi! Khoan đi*! !!KHOANNN!
+SB~sang trung | OC.dung.nn@-.4^cam=Lá_thư BI.dung.kh@.45 | Ông Chín đứng bên va li, mở thư ra. Bi cúi gằm: Dạ... *tại con. Con quên. Ba năm*.
+can | OC.khoc.ct | Ông Chín đọc xong, cười, mà nước mắt chảy: Trời ơi. *Vậy mà tôi tưởng ổng còn giận*!
+trung | OC.dung.ng@-.4^cam=Lá_thư BI.dung.nn@.45 | Rồi ông Chín thò tay vô túi mình, lôi ra... *một lá thư y chang*. Tôi cũng viết. Mà tôi quên gửi.
+trung *hoa | ON.om.kh@-.2 OC.om.kh@.25 | Giữa cây cầu mới, hai ông già ôm nhau. *Cầu rung, mà không gãy*.
+# ket
+SB trung | ON.ngoi.ct@-.4^cam=Cần_câu OC.ngoi.ct@.45^cam=Cần_câu | Ông Chín không đi nữa. Ngày nào hai ông cũng câu cá. *Cãi nhau tiếp*. Mà cãi vui.
+trung | BI.dung.ct@-.4 TI.dung.ct@.45 | Bi hỏi: Vậy con cá đó to hay nhỏ? Hai ông trả lời cùng lúc. *Người to, người nhỏ*. Thôi, Bi chạy.
+PK trung | BI.dung.ct@-.4^cam=Lá_thư ME.dung.cm@.45 | Còn Bi, tối nào cũng lục túi một lần. Trả đồ. Gọi điện. *Xin lỗi mười hai người*.
+trung | BI.nhay.ct@0^nhay | Túi của Bi giờ *nhẹ tênh*. Đi đứng thẳng lưng.
+trung | BI.dung.nt@-.4 =Túi_áo_không_đáy@.45,.1*2 | Chỉ còn một món cuối cùng, nằm sâu tít. Nó mềm mềm. Nó ấm ấm. *Nó đang cựa quậy*.
+trung! | BI.day.gao@-.4 =Túi_áo_không_đáy@.45,.1*2^nhay | Bi kéo ra. Là một cánh tay. Rồi cái đầu. *Rồi nguyên thằng Tèo*! !!TÉN TEN!
+can! | TE.noi.gi | Tèo phủi áo: Chơi trốn tìm, *hè năm ngoái*! Sao giờ mới tìm tớ! !!HẢ! +.5s

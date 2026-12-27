@@ -1,0 +1,66 @@
+tap: 93
+ten: Món đồ không mua được
+tieude: Mỗi năm có một món cả làng không ai mua được, năm nay là muối 🧂🚫 Bi Đến Rồi tập 93
+mota: Ở làng này, mỗi năm có đúng một món đồ không ai mua được dù có bao nhiêu tiền. Năm nay bốc trúng muối, canh nhạt nhẽo, cá của cả làng chài thì sáng mai là hư hết...\nNếu một năm không mua được một món, bạn sợ nhất là món gì?
+tukhoa: muối, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, phim ngắn 3d, shorts hoạt hình, làng chài, món ăn nhạt
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #Muoi #Shorts
+ghim: Một năm không ai mua được đúng một món, bạn sợ nhất món nào? Tôi sợ nhất là wifi 🧂😱
+bia: CÓ TIỀN CŨNG/KHÔNG MUA ĐƯỢC
+bia_canh: 3
+# mo
+CH trung+ | GD.dung.th@0^cam=Ví | Có tiền thì mua gì cũng được, đúng không?
+QT rong | TR.noi.nt@-.5^cam=Loa_cầm_tay =Bảng_thông_báo@.4,-.4 | Ở làng của Bi thì *không*. Đầu năm nào, bác trưởng thôn cũng bốc một lá thăm.
+trung! | TR.noi.gao@0^cam=Loa_cầm_tay | Bốc trúng món gì, là cả năm đó... *không ai mua được món đó*! !!KHÔNG BÁN!
+# vd
+PC trung | N3.dung.xiu@0 | Năm kia, bốc trúng *chiếc tất trái*. Cả làng đi làm, một chân ấm một chân lạnh.
+PC~trua trung | N5.dung.xiu@-.4 N1.dung.xiu@.45 | Năm ngoái, bốc trúng *quạt điện*. Giữa mùa hè. Người ta thay phiên nhau thổi.
+trung | N4.dung.ct@-.4 N3.dung.so@.45^cam=Quạt_nan | Có cô ra điều kiện: Ai quạt cho em hết mùa hè thì *em cưới*. Anh quạt. Cưới thiệt.
+trung | LS.dung.xiu@0 | Năm kia nữa, bốc trúng *cái gương*. Cả năm ai cũng tưởng mình đẹp trai. Năm đó vui nhất.
+NX trung | HX.dung.cg@-.4 =Bao_muối@.45,.1*1.8 | Ông hàng xóm năm nào cũng gom trước. Kho ông *món gì cũng có*. Trừ món bị bốc trúng.
+QT trung | GD.noi.gi@-.4^cam=Vali TR.dung.nt@.45 | Ông giám đốc đem cả va li tiền tới. Bác trưởng thôn lắc đầu: *Không mua được là không mua được*.
+# bi
+BE can | BI.dung.ct | Còn Bi, Bi là đứa *ăn mặn nhất làng*.
+trung | BI.an.sm@-.4 =Đĩa_rau@.45,.2*1.6 | Dưa hấu cũng chấm muối. Ổi cũng chấm muối. *Bánh kem cũng rắc một chút*.
+trung | ME.noi.gi@-.4 BI.dung.ng@.45 | Mẹ la: Con định *ướp xác* hả? Bi liếm ngón tay: Dạ thiếu chút nữa mẹ.
+trung | MI.dung.nt@-.4 BI.dung.th@.45^cam=Lọ_muối | Đi học, Bi đem theo hũ muối nhỏ. *Như người ta đem khăn tay*.
+trung | %Trâu_và_nghé@.3,.0*1 BI.dung.ng@-.6 | Con trâu của bác nông dân gặp Bi là *liếm mặt*. Vì mặt Bi mặn.
+# rac
+QT trung | TR.noi.so@0 | Rồi năm nay, bác trưởng thôn mở lá thăm ra. *Tay bác run run*.
+can! | TR.noi.gao | Năm nay... *muối*! !!MUỐI!
+CH trung | BR.dung.so@-.4 N4.dung.so@.45 =Lọ_muối@.0,.4*1.4 | Mấy hũ muối trên sạp, *bốc hơi ngay tại chỗ*. Hũ của Bi cũng rỗng không.
+BE trung | BO.dung.xiu@-.4^cam=Bát_đũa BI.dung.kh@.45^cam=Bát_đũa | Bữa cơm đầu tiên. Canh nhạt như nước giếng. Cá kho... *nhạt như lời xin lỗi của Tèo*.
+trung | BI.noi.xiu@-.4^cam=Lọ_muối MI.dung.nt@.45 | Đêm, Bi ôm hũ muối rỗng, ngửi cho đỡ thèm. Mít hỏi: Anh Hai khóc hả? Bi nói: *Không. Anh đang nêm*.
+QB trung | CBU.dung.buon@-.4 N5.dung.xiu@.45^cam=Tô_phở | Tuần đầu ai cũng nhịn. Tuần thứ ba, cả làng *hết muốn ăn*. Đi đứng xiêu vẹo.
+# khung
+BI~u trung | ND.dung.so@-.4 =Lưới_cá@.45,.0*1.2 | Mà khổ nhất là làng chài. Cả mùa cá về một lượt. *Mười thuyền đầy ắp*.
+trung | ND.noi.so@-.4^cam=Cá_khô BI.dung.nt@.45 | Bác ngư dân nói: Không có muối thì không ướp được. *Sáng mai là hư hết*! !!SÁNG MAI!
+trung | ND.noi.buon@0 | Cá này là *đồ ăn của cả làng suốt mùa đông*. Mất là đói.
+NX trung | BI.noi.so@-.4 HX.dung.buon@.45 | Bi chạy tới ông hàng xóm. Ông mở kho ra. *Ba bao muối, còn ba cái vỏ bao*. Ông muốn cho cũng không có.
+QT~chieu trung | TR.dung.buon@-.4 GD.dung.buon@.45^cam=Vali | Người có quyền bó tay. Người có tiền *cũng bó tay*.
+trung | GD.noi.xiu@-.4^cam=Vali ND.dung.buon@.45 | Ông giám đốc mở va li: Tôi trả gấp trăm lần! Bác ngư dân lắc đầu: *Tiền có mặn không anh*?
+BI~chieu rong | ND.ngoi.buon@-.6 N1.ngoi.buon@0 N5.ngoi.buon@.6 | Mặt trời lặn. Dân làng ngồi trên cát, nhìn mười thuyền cá. *Không ai nói câu nào*.
+# lang
+BI~chieu trung | BI.ngoi.kh@0 | Bi thương mấy bác quá. Bi khóc. Nước mắt chảy xuống mép. Bi liếm một cái, *theo thói quen*.
+can | BI.dung.nt | Ủa? *Mặn*.
+# nghi
+trung | BI.nhin.nt@0 | Bi quẹt mồ hôi, liếm thử. Cũng mặn. Sóng tạt vô mặt. *Mặn chát*!
+can! | BI.dung.nn^sang | Khoan! Không *mua* được. Chớ có ai nói... *không làm được* đâu!
+# giai
+BI~chieu trung! | BI.nhay.gao@0^nhay | Bi nhảy cẫng lên: Bà con ơi! *Muối nằm đầy trước mặt mình kìa*! !!BIỂN!
+BI~dem rong *set | N1.chay.gao@-.8^di.4^cam=Xô_nước N5.chay.gao@-.1^di.4^cam=Xô_nước ME.chay.gao@.6^di.4^cam=Nồi_canh | Xô! Chậu! Nồi! Bồn tắm! *Có cái gì đựng được nước là đem ra*!
+trung | =Bếp_củi@-.35,.1*1.4^lua BO.dung.gao@.5^cam=Rìu | Bố chẻ củi. Mẹ nhóm lửa. *Một trăm cái bếp, đỏ rực bãi biển*.
+trung | GD.quy.xiu@-.4 =Bếp_củi@.45,.1*1.2^lua | Ông giám đốc quỳ xuống thổi lửa, *mặt đen như cái chảo*. Cái va li tiền để kê nồi.
+trung | BI.noi.gao@-.4 TI.dung.xiu@.45^cam=Xô_nước | Đổ thêm nước! Khuấy! *Đừng ngủ*! Hai giờ sáng rồi! !!KHUẤY ĐI!
+trung | =Chảo_muối@0,.2*2.6^khoi | Nước cạn dần. Cạn dần. Dưới đáy chảo... *có cái gì trắng trắng*.
+trung | HX.noi.nt@-.4 BI.dung.so@.45 | Ông hàng xóm khoanh tay: Lỡ không phải muối thì sao? *Cát thì sao*? Không ai dám trả lời.
+trung! *sang | BI.dung.ct@-.4^cam=Chảo_muối BO.dung.nn@.45 | Bi chấm ngón tay, bỏ vô miệng. Cả bãi biển nín thở. *Mặn*! !!MẶN RỒI!
+BI~sang rong *lapl | ND.dung.kh@-.6^cam=Bao_muối BR.quy.ct@0 N4.quy.ct@.6 | Mặt trời mọc, con cá cuối cùng *vừa ướp xong*. Bác ngư dân ôm bao muối mà khóc.
+trung | ND.noi.kh@-.4 BI.dung.ng@.45 | Bi nói: Bác khóc vô đây nè, *đỡ phí*.
+trung | BL.noi.ct@0 | Bà cụ nói: Hồi xưa làng mình đâu có mua. *Muối là tụi bà nấu*. Lâu quá, ai cũng quên.
+# ket
+BE trung | BI.an.sm@-.4^cam=Bát_đũa ME.dung.sm@.45^cam=Bát_đũa | Bữa cơm hôm đó, canh chua có muối. *Ai cũng im lặng ăn*. Ngon tới mức quên nói chuyện.
+trung | GD.dung.th@0^cam=Lọ_muối | Ông giám đốc cất một hũ muối nhỏ trên bàn làm việc, ghi: *Thứ duy nhất tôi tự làm ra*.
+BI trung | BI.dung.ct@-.4 ND.dung.ct@.45 | Bi thì hết ăn mặn rồi. Biết nấu một muỗng muối *mệt cỡ nào* là hết dám rắc.
+QT trung | TR.noi.nt@0^cam=Loa_cầm_tay | Rồi tới đầu năm sau. Cả làng đứng kín quảng trường. *Không ai dám thở*.
+trung | TR.dung.xiu@-.4 =Bảng_thông_báo@.45,-.3 | Bác trưởng thôn mở lá thăm. Bác nhìn. Bác nhìn lại. Bác hắng giọng...
+can! | TR.noi.gao | Năm nay... *giấy vệ sinh*! !!TRỜI ƠI! +.5s

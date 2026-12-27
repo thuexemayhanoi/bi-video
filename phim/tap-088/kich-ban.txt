@@ -1,0 +1,66 @@
+tap: 88
+ten: Tủ lạnh làm ngân hàng
+tieude: Đồ ăn thừa gửi tủ lạnh sinh lãi, bố Bi gửi một hột cơm thành cả tấn 🍚📈 Bi Đến Rồi tập 88
+mota: Ở nhà này, tủ lạnh là ngân hàng, đồ ăn thừa gửi vào thì sinh lãi. Cả nhà bắt đầu để dành, không ai dám ăn no nữa, cho tới đêm tủ lạnh phát ra tiếng kêu lạ...\nTrong tủ lạnh nhà bạn, món nào nằm lâu nhất?
+tukhoa: tủ lạnh, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, phim ngắn 3d, shorts hoạt hình, đồ ăn thừa, tiết kiệm
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #TuLanh #Shorts
+ghim: Món nằm lâu nhất trong tủ lạnh nhà bạn là gì? Nhà tôi có hũ dưa chuyển nhà cùng 3 lần 🍚😂
+bia: TỦ LẠNH/SINH LÃI
+bia_canh: 3
+# mo
+BE trung+ | N4.dung.nt@-.4 =Tủ_lạnh@.45,-.2 | Ăn không hết, bạn làm gì? *Cất tủ lạnh*, rồi quên.
+BE trung | =Tủ_lạnh@0,-.1*1.2 | Ở phố của Bi, không ai dám quên. Vì tủ lạnh ở đây là... *ngân hàng*.
+trung! *lapl | N4.dung.nn@-.4^cam=Bánh_bao =Tủ_lạnh@.45,-.2 | Gửi vô một cái bánh bao, sáng ra... *thành hai cái*! !!SINH LÃI!
+# vd
+PC trung | N6.dung.ct@0^cam=Tô_phở | Cô sinh viên gửi nửa tô phở. Cuối tháng rút ra, *ăn được cả ký túc xá*.
+trung | N3.dung.xiu@0^cam=Quạt_điện | Anh kia gửi nguyên con cá mà quên đậy nắp. Lãi của anh là... *mùi*. Cả chung cư dọn đi.
+NH trung | NVN.dung.xiu@0 | Ngân hàng thiệt thì vắng hoe. Cô nhân viên ngồi, *lén gửi cơm hộp vô tủ của mình*.
+CH trung | BC.noi.gi@0 | Bà bán cá than: Người ta mua đúng một con, *về gửi ăn cả năm*!
+NX trung | HX.dung.cg@-.4 =Tủ_lạnh@.45,-.2 | Ông hàng xóm gửi mười năm chưa rút. Tủ của ông phải *đóng thêm phòng*.
+trung | LS.dung.sm@0^cam=Ổ_bánh_mì | Chú lực sĩ gửi một ổ bánh mì. Lãi tháng này là *bốn mươi ổ*. Chú mập lên, đổi nghề luôn.
+VP trung | GD.dung.nn@-.4^cam=Tờ_báo N5.dung.nt@.45 | Ông giám đốc đọc báo buổi sáng: *Giá cơm nguội hôm nay tăng hai điểm*.
+# bi
+BE can | BI.dung.ct | Còn Bi, Bi thì ăn *sạch tới cái dĩa*.
+trung | BI.an.sm@-.35 =Chồng_bát@.45,.1*1.3 | Có gì ăn nấy. Còn nước mắm, *chan luôn nước mắm*.
+trung | BO.noi.gi@-.4 BI.dung.ng@.45 | Bố la: Nhà người ta giàu, nhà mình *không có miếng nào để gửi*! Tại cái miệng con!
+trung | BI.noi.ct@0 | Bi vuốt bụng: Con cũng gửi mà. *Con gửi trong này nè*.
+trung | TI.noi.ct@-.4 BI.dung.sm@.45 | Nhà Tí gửi nửa trái dưa hấu. Tí mời Bi qua ăn lãi. Bi ăn hết lãi, *ăn luôn cả vốn*.
+# rac
+BE~toi trung | BO.dung.cg@-.4^cam=Nồi_cơm_đất =Tủ_lạnh@.45,-.2 | Tối đó, bố gửi thử *một hột cơm*. Đúng một hột.
+BE~sang trung! | BO.dung.nn@-.4 =Nồi_cơm@.45,.1*1.8 | Sáng ra, đầy *một chén*! Tối gửi chén, sáng ra một nồi! !!GIÀU RỒI!
+trung | BO.noi.sm@-.4 ME.dung.nt@.45 | Bố tính: Một tháng nữa, nhà mình có *hai tấn cơm*! Mua xe luôn!
+trung | BO.noi.gao@0^cam=Loa_giấy | Từ bữa đó, bố ra luật: *Cấm ăn no*! Ăn nửa bữa, gửi nửa bữa!
+trung | BI.dung.xiu@-.4^cam=Bát_đũa MI.dung.buon@.45^cam=Bát_đũa | Tuần đầu, mỗi đứa nửa chén. Tuần sau, *mỗi đứa ba hột*. Để dành mà!
+trung | BO.viet.cg@0 | Bố ghi lên cửa bếp: *Đói là giàu*. Bố còn đem cân từng cọng rau. Con Tương thấy bố là trốn.
+# khung
+BE trung | ME.dung.buon@-.4 =Tủ_lạnh@.45,-.2 | Mẹ nói: Mình ơi, tủ đầy rồi, *rút ra ăn đi*. Bố nói: Khoan! Đang lời!
+trung | TI.dung.nt@-.4 BI.noi.xiu@.45 | Tí rủ Bi đi đá bóng. Bi nói: Không được. *Chạy là tốn cơm*.
+PN~toi trung | BIN.ngu.xiu@.3 =Giường@.3,-.3 MIN.dung.buon@-.5 | Đêm, bụng Bi kêu. Bụng Mít kêu. *Bụng bố kêu to nhất*, mà bố giả bộ ho.
+LH trung | BIH.nga.xiu@-.1,.5 TN.dung.so@-.7 | Bi xỉu giữa giờ toán. Thầy hỏi: Nhà em nghèo hả? Bi nói: *Dạ không. Nhà em giàu lắm*.
+BE~dem trung! | =Tủ_lạnh@0,-.1*1.3^nhay | Rồi một đêm, cái tủ lạnh rung lên. *Ục. Ục. Ục*. Cánh cửa phồng ra! !!ỤC ỤC!
+trung! | BO.day.gao@-.35 =Tủ_lạnh@.4,-.2*1.1^nghieng.1 | Bố chèn cái ghế. Chèn cái bàn. *Chèn luôn Bi*! Đừng bể nha! Tiền của tao!
+trung | MI.dung.xiu@0 | Mít đói quá, ngồi thụp xuống góc bếp. *Mít thôi khóc rồi*. Mít mệt.
+# lang
+trung | BO.dung.buon@-.4 MI.ngoi.xiu@.45 | Bố quay lại, thấy Mít. Tay chân *ốm nhom như que kem*.
+can | BO.dung.buon^than | Sau lưng bố là hai tấn cơm. Trước mặt bố là *đứa con đói lả*.
+# nghi
+trung | BI.dung.nt@0 | Bi ôm bụng, nhìn cái tủ. Gửi để làm gì ta? Gửi để *mai mốt ăn*. Mà mai mốt là hôm nào?
+can! | BI.dung.nn^sang | Khoan! *Lãi* có nằm trong tủ đâu! Lãi là... *mình được no* mà!
+# giai
+BE~dem trung! | BI.noi.gao@-.4 BO.dung.nn@.45 | Bi hét: Bố! *Rút hết đi*! Rút liền! Mình không ăn, thì nó cũng chỉ là đồ thừa thôi!
+trung | BO.dung.kh@0 | Bố nhìn Mít. Bố nhìn cái ghế chèn cửa. Rồi bố... *đá văng cái ghế*. !!RẦM!
+rong! *keo | =Tủ_lạnh@.6,-.4*1.2 BO.lui.nn@-.6 BI.lui.nn@0 | *Ầm*! Cơm trào ra như núi lửa! Canh! Bánh bao! Cá kho! *Ngập tới đầu gối*! !!ẦMMM!
+trung | BI.boi.ct@0 | Bi bơi trong cơm. *Bơi ngửa*. Vừa bơi vừa ăn. !!NHÓP NHÉP!
+trung | HX.dung.xiu@0 | Cơm tràn qua cửa sổ, chảy xuống đường. Ông hàng xóm mở cửa, *lãnh nguyên một dĩa cá kho vô mặt*.
+trung | BO.dung.kh@-.35^cam=Tô_phở MI.an.ct@.45 | Bố đút cho Mít muỗng đầu tiên. Mít nhai. Mít cười. *Bố khóc, rớt vô tô canh, thành ra vừa mặn*.
+PC~dem trung | BO.noi.gao@0^cam=Loa_cầm_tay | Rồi bố ra giữa phố: Bà con ơi! *Nhà tôi bể tủ rồi! Ra ăn giùm*!
+PC~dem rong *lapl | N6.an.ct@-.9 OC.an.ct@-.3 XO.an.ct@.3 EB.an.ct@.9 | Nửa đêm, cả phố bưng chén chạy ra. Nhà nào cũng *mở tủ theo*. Tiệc dài bằng con đường.
+trung | N1.noi.nn@-.4^cam=Bát_đũa N5.dung.sm@.45 | Có người ngạc nhiên: Ủa, để dành ba năm nay, *giờ mới biết nó ngon vậy*!
+# ket
+BE~sang trung | ME.dung.cm@-.4 =Tủ_lạnh@.45,-.2 | Cái tủ lạnh giờ nhẹ tênh. Mẹ dán tờ giấy: *Chỉ nhận gửi qua đêm*.
+trung | N6.noi.ct@-.4 BO.dung.th@.45 | Có người hỏi mua lại bí quyết. Bố nói: Bí quyết là... *nấu vừa đủ thôi*.
+trung | BO.dung.ct@-.4^cam=Chồng_bát BI.an.ct@.45 | Bố bỏ luật cũ, ra luật mới: *Đứa nào chưa no, không được đứng dậy*.
+trung | BI.noi.xiu@0 | Bi ăn chén thứ năm, xua tay: Bố ơi, *con hết chỗ gửi rồi*.
+NX trung | HX.dung.th@-.4 =Tủ_lạnh@.45,-.2 | Chỉ có ông hàng xóm là không chịu mở. Mười năm lãi mẹ đẻ lãi con. *Ông tính sáng nay mới rút*.
+trung | HX.dung.sm@-.4 =Cửa_gỗ@.45,-.2 | Ông xoa tay, hồi hộp mở cửa tủ ra. Bên trong, có tiếng ai đó... *hắng giọng*.
+can! | HX.dung.xiu | Hũ mắm mười năm bước ra, đeo cà vạt: *Chào ông, tôi là giám đốc ngân hàng*! !!ỐI TRỜI! +.5s

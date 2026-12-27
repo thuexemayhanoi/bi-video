@@ -1,0 +1,66 @@
+tap: 92
+ten: Vé xe buýt là bài hát
+tieude: Xe buýt thu vé bằng một câu hát, Bi hát dở tới mức xe chết máy 🚌🎤 Bi Đến Rồi tập 92
+mota: Ở phố này, muốn đi xe buýt phải hát một câu thay vé, hát hay xe chạy êm, hát dở xe chết máy. Bi hát dở nhất phố, mà đêm nay trên xe chỉ có Bi với một bà cụ mất tiếng...\nBài hát nào bạn hay hát nhất lúc không ai nghe?
+tukhoa: xe buýt, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, phim ngắn 3d, shorts hoạt hình, hát dở, bài hát ru
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #XeBuyt #Shorts
+ghim: Bài nào bạn hay hát lúc tắm? Tôi hát xong hàng xóm gõ tường xin đổi bài 🚌🎤😂
+bia: VÉ XE LÀ/1 CÂU HÁT
+bia_canh: 3
+# mo
+XB trung+ | TA.dung.bt@-.4 N1.dung.bt@.45^cam=Ví | Lên xe buýt, bạn trả tiền vé bằng gì?
+trung | TA.noi.ct@-.4 N1.dung.nn@.45^cam=Micro | Ở phố của Bi, bác tài không lấy tiền. Bác chìa ra... *cái micro*.
+trung! *lapl | N1.noi.ct@0^cam=Micro | Vé xe là *một câu hát*! Vì xe này chạy bằng tiếng hát! !!LÊN XE!
+# vd
+XB trung | N4.noi.sm@-.4^cam=Micro N3.dung.sm@.45 | Hát hay thì xe chạy êm ru. Hát dở thì xe *giật như con ngựa*.
+trung | LS.noi.sm@0^cam=Micro | Chú lực sĩ to như cái tủ, mở miệng ra, giọng *nhỏ như con muỗi*. Xe chạy rón rén.
+trung | GD.dung.ng@-.4 N5.noi.xiu@.45^cam=Micro | Ông giám đốc mướn người hát giùm. Người ta hát hay quá, *xe chạy thẳng về nhà người ta*.
+trung | CS.noi.sm@-.4^cam=Micro TA.dung.sm@.45 | Có lần cô ca sĩ lên xe. Hát xong một bài, *cả xe quên xuống*. Đi tới tỉnh khác luôn.
+trung | HX.noi.gi@0^cam=Micro | Ông hàng xóm tiết kiệm. Ông hát đúng một nốt: *Là*. Xe chạy đúng một trạm.
+trung | EB.noi.ct@-.4 TA.dung.ct@.45 | Em bé thì cứ ê a là được. *Xe cười khúc khích suốt đường*.
+trung | TN.noi.ct@0^cam=Micro | Thầy Nghiêm thì không hát. Thầy *đọc bảng cửu chương có nhạc*. Xe chạy đúng giờ từng giây.
+# bi
+XB can | BI.dung.ct | Còn Bi, Bi hát... *dở nhất phố*.
+trung! | BI.noi.gao@0^cam=Micro | Bi vừa mở miệng, *cục*. Xe chết máy. !!CỤC CỤC!
+PC rong | N1.day.xiu@-.8 N5.day.xiu@-.2 LS.day.xiu@.4 =Xe_buýt@.9,-1.2,90 | Bữa nào có Bi, là hành khách phải *xuống đẩy*. Ai cũng khỏe ra.
+trung | N4.dung.xiu@-.4 N3.dung.xiu@.45 | Khách trên xe thấy Bi bước lên là đồng loạt... *bước xuống*.
+ST trung | TIH.noi.nt@-.4 BIH.dung.th@.45 | Tí hỏi: Cậu hát cái gì vậy? Bi nói: *Bài ca của ếch*. Tí nói: Hèn gì.
+PC trung | TA.noi.buon@-.4 BI.dung.ng@.45 | Bác tài năn nỉ: Con ơi, nhà con cách trường có một cây số. *Đi bộ khỏe chân*.
+# rac
+PC~dem trung | BI.dung.so@0^cam=Cặp_sách | Tối đó Bi học thêm về trễ. Trời mưa lâm râm. Còn đúng *chuyến xe cuối*.
+XB~dem trung | TA.dung.xiu@-.4 BI.dung.ng@.45 | Bác tài thấy Bi, mặt xanh lè: Trời đất. *Bữa nay có ai lên chung không*?
+trung | BL.ngoi.buon@.35 BI.dung.nt@-.4 | Trên xe chỉ có một bà cụ. Bà ôm ngực, *thở khò khè*. Tay cầm tờ giấy khám bệnh.
+trung | BL.dung.buon@-.4 TA.noi.nt@.45 | Bác tài hỏi: Bà hát một câu đi bà. Bà lắc đầu, chỉ vô cổ. Bà... *mất tiếng rồi*.
+trung | TA.noi.so@0 | Bác tái mặt: Trạm xá ở bên kia cầu. Mà xe này *không hát là không chạy*! !!CHUYẾN CUỐI!
+# khung
+XB~dem trung | TA.noi.gao@-.4^cam=Micro BI.dung.xiu@.45 | Bác tài hát. Hát tới khản cổ. Xe ì ạch lên được giữa cầu, *rồi bác cũng tắt tiếng*.
+SB~dem rong *mua | =Xe_buýt@.0,-1,90 | *Cục*. Xe nằm im giữa cầu. Mưa mỗi lúc một to. Không một chiếc xe nào khác.
+trung | BL.ngoi.xiu@.35 BI.dung.so@-.4 | Bà cụ thở gấp hơn. *Tay bà lạnh ngắt*. !!NHANH LÊN!
+trung | TA.dung.buon@-.4 BI.dung.so@.45^cam=Micro | Bác tài không nói được. Bác nhìn Bi. Bác run run... *chìa cái micro*.
+trung | BI.noi.so@0^cam=Micro | Bi hát. *Cục*. Hát nữa. *Cục cục*. Xe còn tuột lùi lại hai mét.
+trung | BI.dung.xiu@0 | Bi càng ráng hát cho hay, *xe càng im*.
+# lang
+trung | BI.dung.buon@-.4 BL.ngoi.buon@.45 | Bi buông micro xuống: Con xin lỗi bà. *Con hát dở lắm*.
+can | BI.dung.buon^than | Bà cụ không trách. Bà chỉ... *vỗ vỗ tay lên tay Bi*. Một, hai. Một, hai.
+# nghi
+trung | BI.dung.nt@0 | Nhịp này... quen quen. Nhịp của *bà ngoại ru Bi ngủ*. Bà ngoại hát cũng lệch tông mà. Sao Bi ngủ ngon vậy?
+can! | BI.dung.nn^sang | Khoan! Vì bà đâu có hát cho hay. Bà hát... *cho mình* mà!
+# giai
+XB~dem trung | BI.quy.cm@-.4 BL.ngoi.nt@.4 | Bi bỏ micro. Bi ngồi xuống, cầm tay bà cụ. *Hát nhỏ xíu*. Vừa đủ một người nghe.
+trung | BI.noi.cm@-.4 BL.ngoi.cm@.45 | Lời sai bét. Khúc nào quên thì *ừ hứ ừ hứ*. Mà Bi nhìn bà, hát cho bà.
+trung! *sang | TA.dung.nn@0 | Rung... rung... *Đèn xe sáng lên*! !!BRỪMMM!
+trung | TA.dung.kh@-.4 BI.noi.cm@.45 | Xe lăn bánh. Chậm thôi. *Êm như cái nôi*. Bác tài vừa lái vừa chùi mắt.
+trung | BL.noi.cm@-.4 BI.dung.nn@.45 | Bà cụ mấp máy môi theo. Không ra tiếng. *Mà Bi nghe được hết*.
+PC~dem rong *mua | =Xe_buýt@0,-1,90^di.2 | Xe đi qua phố. Hát tới câu thứ mười, Bi *khàn đặc*. Xe chậm lại...
+MN~dem trung | N4.noi.nn@-.4 N3.dung.nn@.45 | Trên gác, có người mở cửa sổ: Ủa, *bài này hồi nhỏ mẹ tôi hay hát*.
+MN~dem rong *sao | HX.noi.ng@-.8 N5.noi.cm@-.2 BR.noi.cm@.4 OC.noi.cm@1 | Rồi một nhà hát theo. Hai nhà. *Cả con đường hát theo*. Xe đi tới đâu, tiếng ru nối tới đó.
+PC~dem trung! *sao | =Xe_buýt@0,-1,90^di.5^bay.3 | Bánh xe *nhấc khỏi mặt đường*! Bay qua ngã tư! Bay qua hồ! !!VÙUUU!
+TX~dem trung | BS.dung.cm@-.4 BL.dung.cm@.45 | Tới trạm xá. Bác sĩ nói: *Vừa kịp*. Bà cụ thở lại đều đều.
+trung | BL.noi.kh@-.4 BI.dung.ct@.45 | Bà kéo Bi lại, thều thào: Hồi nhỏ... *thằng con bà cũng hát sai y khúc đó*.
+# ket
+XB~sang trung | TA.noi.ct@-.4 BI.dung.ng@.45 | Từ đó, bác tài bỏ luật hát hay. Luật mới: *Hát cho ai đó nghe*. Ai cũng được.
+rong *lapl | N1.noi.ct@-.9 N4.noi.sm@-.3 XO.noi.ct@.3 BL.dung.ct@.9 | Xe buýt sáng nào cũng rần rần. *Lệch tông tùm lum*. Mà chưa chết máy lần nào.
+trung | HX.noi.ng@-.4^cam=Micro EB.dung.sm@.45 | Ông hàng xóm cũng hát dài hơn. Ông hát ru em bé ngồi cạnh. *Được ba trạm*.
+trung | BI.noi.sm@-.4^cam=Micro TA.dung.sm@.45 | Còn chiếc xe thì *mê giọng của Bi nhất*. Nghe Bi hát là nó không muốn ngừng.
+trung | TIH.dung.so@-.4 BIH.noi.ct@.45^cam=Micro | Sáng nay Bi hát. Xe chạy qua trường. *Chạy qua luôn trường kế bên*.
+can! | TIH.noi.gao | Tí hét: Bi! Im đi! *Tới biển rồi*! !!ÀO ÀO! +.5s

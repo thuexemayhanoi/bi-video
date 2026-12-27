@@ -1,0 +1,67 @@
+tap: 98
+ten: Bước chân đổi bữa ăn
+tieude: Đi đủ 10 nghìn bước mới được ăn cơm, Bi buộc máy đếm vào đuôi chó 👣🍚 Bi Đến Rồi tập 98
+mota: Ở phố này, mỗi người đeo một bộ đếm trên cổ tay, đi đủ mười nghìn bước mới được một bữa ăn. Bi gian lận đủ kiểu, cho tới ngày bạn Cốm trẹo chân, ngồi một chỗ với số không...\nHôm nay bạn đi được bao nhiêu bước rồi?
+tukhoa: đi bộ, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, phim ngắn 3d, shorts hoạt hình, mười nghìn bước, giúp bạn
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #DiBo #Shorts
+ghim: Mở điện thoại xem hôm nay bạn đi được bao nhiêu bước, dưới 500 thì nhịn cơm nha 👣😂
+bia: 10.000 BƯỚC/MỚI CÓ CƠM
+bia_canh: 3
+# mo
+BE trung+ | N3.dung.buon@-.4^cam=Bát_đũa =Nồi_cơm@.45,.1*1.6 | Hôm nay bạn đi bộ được bao nhiêu bước rồi?
+trung | =Bộ_đếm_trên_cổ_tay@0,.1*3.4 | Ở phố của Bi, phải nhớ. Vì cơm không tính bằng tiền. Cơm tính bằng... *bước chân*.
+trung! | N3.chay.gao@-.2^di.3 | Mười nghìn bước, *đổi một bữa ăn*! Thiếu một bước cũng không múc! !!ĐI ĐI!
+# vd
+PC trung | N5.dung.ct@0^cam=Tô_phở | Bác thợ này đi từ sáng. Một ngày *ăn sáu bữa*. Bữa thứ sáu ăn không nổi, đi cho tiêu.
+VP trung | N3.nhay.xiu@-.4^nhay GD.dung.gi@.45 | Văn phòng thì khổ. Họp mà ai cũng *giậm chân tại chỗ*. Nghe như đoàn quân.
+PC trung | N3.di.sm@-.4^di.2 N4.di.sm@.4^di.2 | Mấy cặp yêu nhau thì sướng. Đi dạo một buổi tối, *được ba bữa*. Lên cân đều đều.
+trung | %Rùa_nhỏ@.4,.1*1.8 HX.dung.gi@-.4 | Ông hàng xóm mua con rùa để đi giùm. *Mỗi tháng được một bữa*.
+XB trung | TA.ngoi.xiu@0 | Bác tài xe buýt chạy một trăm cây số mỗi ngày. Bước chân: *mười hai*.
+LH trung | TN.di.ct@0^di.3 | Thầy Nghiêm vừa giảng vừa đi. Tiết nào *bài khó, thầy đi nhiều*. Bữa đó thầy no.
+trung | LS.chay.ct@0^di.4 | Chú lực sĩ thì chạy bộ ra tận ngoại ô. *Ăn hết phần của cả xóm*.
+# bi
+SN can | BI.dung.ct | Còn Bi, Bi *lười đi nhất phố*. Mà ăn thì khỏe nhất.
+trung | BI.ngoi.cg@-.4 %Tương,_chó_của_Bi@.45,.1*1.8 | Bi buộc bộ đếm vô đuôi con Tương. Rồi Bi giơ cục xương lên. *Đuôi vẫy ba nghìn cái*. !!TÍT TÍT TÍT!
+trung | =Quạt_điện@.4,.0 BI.dung.cg@-.4 | Buộc vô cánh quạt, *hai trăm nghìn bước*. Máy báo: Bi vừa đi bộ ra tới biển.
+trung | %Tương,_chó_của_Bi@.3,.1*1.8 BI.dung.ct@-.5 | Con Tương được trả công bằng xương. Nó vẫy tới mức *cái mông đi trước cái đầu*.
+BE trung | ME.dung.nt@-.4 BI.dung.ng@.45^cam=Bát_đũa | Mẹ nhìn bộ đếm. Mẹ nhìn cái bụng tròn của Bi. *Mẹ không nói gì, mẹ múc một muỗng*.
+trung | BI.noi.gi@-.4 TI.dung.ct@.45 | Bi than với Tí: Luật gì mà ác! Tí nói: *Đi với tớ là hết ác liền*.
+trung | BI.dung.xiu@0 | Bi đi thử. Tới cột điện thứ ba, Bi *ngồi xuống xin nước*.
+# rac
+ST trung | CO.di.cm@0^di.2 | Lớp Bi có Cốm. Ngày nào Cốm cũng đi *đúng mười nghìn bước*. Không hơn không kém.
+trung! | CO.nga.da@-.1,.5 BIH.dung.nn@-.75 | Rồi trưa đó, Cốm bước hụt cầu thang. *Rắc*. !!RẮC!
+TX trung | BS.noi.buon@-.4 CO.dung.buon@.45^cam=Nạng | Bác sĩ bó chân cho Cốm: Hai tuần. *Không được bước một bước nào*.
+trung | =Bộ_đếm_trên_cổ_tay@0,.1*3.4 | Bộ đếm của Cốm hiện lên: *Không*. !!0 BƯỚC!
+# khung
+BE~chieu trung | CO.ngoi.buon@.35 =Nồi_cơm@-.4,.1*1.6 | Bữa tối, nồi cơm nhà Cốm *khóa nắp lại*. Luật là luật. Không bước, không cơm.
+trung | N2.dung.kh@-.4 CO.dung.cm@.45 | Mẹ Cốm nhường phần mình. *Cái muỗng tự quay đi*. Của ai người đó ăn.
+trung | BI.noi.nn@-.4^cam=Ổ_bánh_mì CO.dung.cm@.45 | Bi lén giấu ổ bánh mì trong cặp đem cho Cốm. Vừa đưa ra, ổ bánh *hóa cục đá*.
+LH trung | CO.dung.bn@0 | Ngày thứ hai, Cốm nói: *Tớ không đói đâu*. Bụng bạn ấy kêu, cả lớp nghe.
+trung | TIH.noi.so@-.4 BIH.dung.so@.45 | Hai tuần lận! Nhịn sao nổi! *Ngày mai là Cốm xỉu mất*! !!NGÀY MAI!
+SN trung | BI.dung.cg@-.4 %Tương,_chó_của_Bi@.45,.1*1.6 | Bi chạy về lấy con Tương. Buộc bộ đếm của Cốm vô đuôi nó. *Vẫy đi mày*!
+trung! | =Bộ_đếm_trên_cổ_tay@0,.1*3.4^nhay | Máy kêu inh ỏi: *Gian lận! Gian lận*! Khóa thêm một ngày! !!GIAN LẬN!
+# lang
+TX~chieu trung | BI.dung.buon@-.4 CO.dung.cm@.45 | Bi ngồi cạnh Cốm, không dám nhìn. *Cả đời Bi đi gian*. Tới lúc cần đi thiệt thì...
+can | BI.dung.buon^than | Chân Bi thì khỏe. *Mà Bi có dùng nó bao giờ đâu*.
+# nghi
+trung | BI.dung.nt@0 | Bước chân của ai, người đó ăn. Không đi giùm được. Mà Cốm thì không bước được...
+can! | BI.dung.tinh^sang | Khoan! Không đi *giùm*. Mà đi... *chung* được không ta?
+# giai
+PC~chieu trung! | BI.quy.gao@-.3 CO.dung.nn@.35 | Bi ngồi xổm xuống, quay lưng lại: *Leo lên! Tớ cõng*! !!LEO LÊN!
+trung | BI.di.xiu@0^di.2^cam=Ba_lô | Một bước. Hai bước. Bi thở như cái bơm xe. *Bộ đếm của Cốm vẫn số không*.
+trung | CO.noi.kh@-.4 BI.dung.xiu@.45 | Cốm nói: Thôi, thả tớ xuống đi. Bi nói: *Im. Tớ đang đếm*.
+trung | HX.noi.nt@-.5 BI.di.xiu@.35^di.2 | Ông hàng xóm ngồi trước cửa, hỏi: Cõng vậy được trả bao nhiêu? Bi nói: *Dạ... được mỏi*.
+trung! *sang | =Bộ_đếm_trên_cổ_tay@0,.1*3.4^sang | Bước thứ một trăm. *Tít*. Số không nhúc nhích. *Một*! !!TÍT!
+trung | BI.dung.nn@-.4 CO.dung.nn@.45 | Hai cái bộ đếm chạm vô nhau, *sáng lên cùng lúc*. Tim đập chung một nhịp, nó tính là một người!
+PC~chieu rong | BI.chay.gao@-.5^di.3 TI.chay.ct@.1^di.3 TE.chay.ct@.6^di.3 | Bi mệt thì tới Tí. Tí mệt thì tới Tèo. *Cả lớp xếp hàng cõng Cốm*!
+PC~toi rong | BR.dung.ct@-.8 BI.di.xiu@0^di.2 LS.dung.ct@.8 | Đi qua chợ, đi qua cầu, đi qua hồ. *Người ta đứng hai bên đường, đếm theo*. Chín nghìn chín trăm chín mươi tám...
+trung! *lapl | BI.dung.xiu@-.4 CO.dung.ct@.45 | Mười nghìn! *Bi nằm luôn dưới đất*! !!ĐỦ RỒI!
+BE~toi trung | CO.an.ct@-.4^cam=Bát_đũa BI.an.sm@.45^cam=Bát_đũa | Nồi cơm bật nắp. Cốm ăn. Bi ăn. *Bữa đó Bi ăn bằng bước chân thiệt*. Trời ơi, sao mà nó ngon.
+# ket
+ST trung | CO.di.ct@-.4^di.2 BIH.di.ct@.4^di.2 | Hai tuần sau, chân Cốm lành. Mà sáng nào Bi cũng qua rủ: *Đi bộ không*?
+SN trung | %Tương,_chó_của_Bi@0,.1*2.4 | Con Tương thì buồn. Hết ai buộc đuôi. *Hết xương*.
+PC trung | OC.dung.ct@-.4 HX.di.xiu@.4^di.2 | Rồi cả phố nghĩ ra: Ông cụ yếu chân, *thì có người đẩy đi*. Ông hàng xóm cũng đẩy. Để ăn ké.
+trung | TN.dung.ct@0 | Còn thầy Nghiêm thì dời lớp ra ngoài đường. *Bài khó, đi hai vòng hồ*. Bài dễ, một vòng.
+BE trung | ME.dung.sm@-.4 BI.dung.th@.45 | Mẹ xem bộ đếm của Bi: *Hai mươi nghìn*! Bữa nay con được hai phần!
+trung | BI.dung.ct@-.4 =Chồng_bát@.45,.1*1.4 | Bi ngồi vô bàn, xoa tay. Mẹ dọn ra hai phần, *đầy ắp*...
+can! | BI.dung.xiu | Rau luộc! *Mẹ nói đi bộ là phải ăn cho lành mạnh*! !!RAU HẢ! +.5s

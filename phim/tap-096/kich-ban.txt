@@ -1,0 +1,65 @@
+tap: 96
+ten: Lì xì biết lớn
+tieude: Tiền lì xì không tiêu thì lớn dần, bao lì xì của Bi to hơn cái nhà 🧧🐘 Bi Đến Rồi tập 96
+mota: Ở phố này, bao lì xì mà không tiêu thì mỗi ngày một lớn. Bi quyết giữ thật lâu để giàu nhất phố, tới lúc bao lì xì chật cả nhà và bà nội phải ra sân ngủ...\nLì xì hồi nhỏ của bạn, mẹ giữ giùm giờ ở đâu rồi?
+tukhoa: lì xì, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, phim ngắn 3d, shorts hoạt hình, ngày tết, để dành tiền
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #LiXi #Shorts
+ghim: Ai còn đang chờ mẹ trả lại tiền lì xì giữ giùm từ hồi nhỏ, điểm danh 🧧😂
+bia: LÌ XÌ/BIẾT LỚN
+bia_canh: 3
+# mo
+PK:tet trung+ | N1.dung.sm@0^cam=Bao_lì_xì | Hồi nhỏ được lì xì, bạn *tiêu liền*, hay đưa mẹ giữ giùm?
+trung | =Bao_lì_xì@0,.1*3 | Ở phố của Bi, đừng vội. Vì bao lì xì ở đây... *biết lớn*.
+trung! *phao | N1.dung.nn@-.5 =Bao_lì_xì@.35,.0*2.6 | Không tiêu nó, là mỗi ngày nó *to thêm một chút*! !!LỚN KÌA!
+# vd
+PC:tet trung | EB.dung.ct@-.4 =Bao_lì_xì@.45,.1*1.6 | Em bé này quên bao lì xì dưới gối. Mùng năm, *cái gối đội nóc mùng*.
+trung | N6.dung.xiu@0^cam=Bao_lì_xì | Cô sinh viên thì vừa nhận xong là tiêu. Bao của cô nhỏ tới mức... *con kiến tha đi*.
+NH trung | NVN.dung.sm@-.4 =Bao_lì_xì@.45,.0*2 | Ngân hàng ghen tị lắm. Cô nhân viên *lén ấp bao lì xì* trong giờ làm.
+SC trung | LS.day.xiu@-.5 =Bao_lì_xì@.35,.0*2.6 | Chú lực sĩ để dành ba năm. Giờ chú khỏi đi phòng gym. *Chú đẩy nó*.
+VP trung | GD.dung.cg@0^cam=Bao_lì_xì | Ông giám đốc lì xì nhân viên *bao rỗng*. Rỗng thì có lớn cũng là rỗng.
+NX trung | HX.dung.th@-.6 =Bao_lì_xì@.3,-.1*3 | Còn ông hàng xóm có một cái từ hồi sáu tuổi. *Nó chiếm nguyên tầng hai*.
+# bi
+PK:tet can | BIT.dung.ct | Còn Bi, năm nào Bi cũng tiêu sạch trước mùng ba. *Pháo giấy. Kẹo. Pháo giấy*.
+trung | BIT.dung.ng@-.4 MI.dung.th@.45^cam=Bao_lì_xì | Mít thì gom kỹ. Mùng mười, bao của Mít cao bằng Mít. *Bi đứng cạnh, tủi thân*.
+trung | HX.dung.nt@-.4 BIT.dung.th@.45 | Ông hàng xóm vỗ vai Bi: Giữ kỹ nghe cháu. *Tôi giữ từ hồi còn răng sữa đó*.
+trung | BIT.noi.th@-.4 TI.dung.nt@.45 | Năm nay Bi thề: Không tiêu một đồng! *Tớ sẽ có cái to nhất phố*!
+NB trung | BA.dung.cm@-.4^cam=Bao_lì_xì BIT.dung.sm@.45 | Bà ngoại lì xì cho Bi. Bà già yếu rồi, từ quê lên ăn Tết. Bà dặn: *Muốn gì thì mua nha con*.
+# rac
+PK trung | BI.dung.sm@-.45 =Bao_lì_xì@.4,.1*1.4 | Mùng năm, bao lì xì bằng cái gối. *Bi ôm nó đi ngủ*.
+trung | BI.dung.th@-.5 =Bao_lì_xì@.35,.0*2.4 | Rằm tháng giêng, *bằng cái tủ*. Bi lấy thước ra đo, ghi lên tường.
+trung | TI.noi.ct@-.4^cam=Vé_xem_xiếc BI.dung.nt@.45 | Tí rủ đi xem xiếc. Bi lắc đầu: *Tốn tiền*. Mít rủ ăn kem. Tốn tiền.
+trung | BA.noi.cm@-.4 BI.dung.ng@.45 | Bà ngoại nói: Bi ơi, *dắt bà đi ăn chè đầu ngõ* nghe con. Bi nhìn bao lì xì: Dạ... để mai mốt nha bà.
+trung | BA.dung.cm@0 | Bà cười: Ừ. *Mai mốt cũng được*.
+# khung
+PK trung! | =Bao_lì_xì@.2,-.3*3.4 BO.dung.xiu@-.75,.3 | Tháng ba. Bao lì xì *đụng trần nhà*! Cả nhà phải lách người mà đi! !!CHẬT QUÁ!
+trung | ME.dung.xiu@-.5^cam=Nồi_canh =Bao_lì_xì@.45,-.1*2.4 | Mẹ nấu cơm ngoài hiên. *Bố tắm dưới mưa*.
+SN~toi trung | BA.ngoi.cm@-.4 =Chõng_tre@.4,-.2 | Phòng bà ngoại hết chỗ. Bà trải chiếu, *ra sân nằm*. Bà nói: Mát mà con.
+trung | HX.noi.nt@-.4 BI.dung.th@.45 | Ông hàng xóm ngó qua: Được đó. Mà cháu tính chừng nào xài? Bi nói: *Chờ nó to thêm chút nữa*.
+trung | HX.dung.buon@0 | Ông im một lúc: Hồi đó... *tôi cũng nói y vậy*.
+SN~dem trung | BA.dung.xiu@-.35 ME.dung.so@.4 | Rồi một đêm, sương xuống lạnh. Bà ngoại *ho*. Ho mãi không dứt. !!KHỤ KHỤ!
+SN~sang trung | BS.noi.buon@-.4 ME.dung.buon@.45 | Bác sĩ nói: Bà yếu nhiều rồi. Bà thích gì, *gia đình cho bà làm đi*.
+# lang
+SN trung | BI.dung.nt@-.4 BA.ngoi.cm@.45 | Bi hỏi: Bà ơi, bà thích gì? Bà nghĩ một chút: *Chén chè đầu ngõ*. Có bữa đó thôi.
+can | BI.dung.kh | Chén chè... *năm nghìn*. Bi có cái bao to hơn cái nhà.
+# nghi
+PK trung | BI.dung.nt@-.6 =Bao_lì_xì@.3,-.1*3 | Bi đứng trước bao lì xì. Nó to vậy. Mà ba tháng nay, *Bi có vui bữa nào đâu*?
+can! | BI.dung.nn^sang | Khoan! Nó lớn thiệt. Mà *bà thì đâu có trẻ lại*!
+# giai
+PK trung! | BI.day.gao@-.5 =Bao_lì_xì@.35,-.1*2.8 | Bi thọc tay vô! Kéo! *Xé toạc cái bao ra*! !!ROẸTTT!
+rong! *xu | BI.dung.ct@-.5 BA.dung.nn@.5 | Tiền bay như lá mùa thu! Bi chụp tay bà: *Đi ăn chè, bà ơi! Đi liền*!
+PC~chieu trung | BI.day.ct@-.45 BA.ngoi.ct@.35 =Xe_lăn@.7,-.3 | Bi đẩy bà ra đầu ngõ. Bà mặc áo mới, *cài thêm bông hoa*.
+trung | BA.an.sm@-.4^cam=Chè BI.an.ct@.45^cam=Chè | Chén thứ nhất, đậu xanh. Chén thứ hai, đậu đỏ. *Chén thứ ba, bà ăn giùm con*.
+CV~chieu trung | BA.dung.ct@-.4^cam=Bong_bóng_khổng_lồ BI.dung.ct@.45 | Rồi đi xem xiếc. Đi chụp hình. *Bà đòi mua bong bóng*. Bà cột vô cổ tay, sợ bay mất.
+trung | BA.omb.ct@-.4 BI.omb.ct@.45 | Bà cười rụng luôn hàm răng giả vô chén chè. *Hai bà cháu tìm mười phút*.
+trung | BA.noi.cm@-.4 BI.dung.kh@.45 | Bà nói: Bảy mươi tám cái Tết. *Tết này vui nhất*. Mà Tết hết ba tháng rồi con ha.
+SN~toi trung | BA.ngu.cm@.3 =Giường@.3,-.3 BI.dung.cm@-.5 | Tối đó bà ngủ trong phòng ấm. *Hết ho*. Cái bao lì xì xẹp lép, làm mền đắp cho bà.
+trung | BS.dung.nn@-.4 BA.dung.ct@.45 | Bác sĩ tới khám lại, ngạc nhiên: Ủa, bà uống thuốc gì vậy? Bà nói: *Chè đậu đỏ*. Ngày hai chén.
+# ket
+PK trung | BI.dung.ct@-.4^cam=Bao_lì_xì MI.dung.ct@.45 | Bao lì xì của Bi giờ còn đúng *một tờ*. Bi giữ lại. Không phải để nó lớn. Để nhớ thôi.
+NX trung | HX.dung.nt@-.6 =Bao_lì_xì@.3,-.1*3 | Bên nhà kia, ông hàng xóm ngồi nhìn cái bao tầng hai. *Năm mươi năm chưa mở*.
+trung | HX.dung.gao@-.4 =Bao_lì_xì@.45,.0*2.2 | Rồi ông cầm cây kéo. *Ông xé*! Tiền rơi ầm ầm! !!ROẸT!
+PC trung | HX.dung.ct@0^cam=Que_kem | Ông chạy ra phố. Mua kem. *Mua mười cây kem*. Trong bao còn rớt ra một tờ giấy cũ.
+trung | HX.dung.nn@0^cam=Lá_thư | Chữ của mẹ ông, hồi ông sáu tuổi. *Muốn gì thì mua nha con*.
+can | HX.khoc.kh | Ông đứng khóc giữa đường, *kem chảy đầy tay*.
+PK trung | BI.noi.ct@-.4 ME.dung.cm@.45 | Còn Bi, Bi sực nhớ: Mẹ ơi! Vậy tiền lì xì mười năm nay *mẹ giữ giùm con* đâu? Chắc to lắm ha!
+can! | ME.dung.ng | Mẹ nhìn lên trần nhà. Mẹ huýt sáo. *Mẹ đi ra ngoài*! !!MẸ ƠI! +.5s

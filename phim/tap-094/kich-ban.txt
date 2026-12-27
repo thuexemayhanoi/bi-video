@@ -1,0 +1,65 @@
+tap: 94
+ten: Bảo hiểm xui xẻo
+tieude: Mua bảo hiểm là hết xui, Bi không biết cái xui của mình chạy sang ai 🍌📜 Bi Đến Rồi tập 94
+mota: Ở phố này, mua bảo hiểm xui xẻo thì cả ngày không vấp, không ướt, không rớt đồ. Bi mua xong thì hên tới lạ, còn Tí, bạn thân của Bi, thì ngày nào cũng gặp nạn...\nBuổi xui nhất đời bạn là buổi nào?
+tukhoa: xui xẻo, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, phim ngắn 3d, shorts hoạt hình, bảo hiểm, bạn thân
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #XuiXeo #Shorts
+ghim: Kể buổi xui nhất đời bạn đi, chia nhau cho nhẹ. Tôi: quên mang áo mưa, mang rồi thì nắng 🍌😂
+bia: HẾT XUI/NHỜ BẢO HIỂM
+bia_canh: 3
+# mo
+PC trung+ | N3.nga.da@-.1,.5 =Vỏ_chuối@.5,.4*1.4 | Có ngày nào bạn xui từ sáng tới tối chưa?
+VP trung | GD.noi.ct@-.4^cam=Hợp_đồng N3.dung.nn@.45 | Ở phố của Bi, khỏi lo. Người ta bán... *bảo hiểm xui xẻo*.
+trung! *lapl | N3.dung.th@0^cam=Hợp_đồng | Ký một cái, là từ đó *xui không đụng tới bạn*! !!KÝ LIỀN!
+# vd
+PC trung | GD.dung.th@-.4 N5.dung.xiu@.45 | Ông giám đốc mua gói vàng. Chim bay ngang thả bom, *trúng người đứng kế*. Mười lần trúng cả mười.
+PC~mua trung *mua | N3.dung.ct@-.4 N1.dung.xiu@.45 | Anh này mua gói bạc. Xe chạy qua vũng nước, *nước né anh ra*.
+TH trung | N4.dung.sm@0^cam=Que_kem | Cô kia mua gói rẻ. Gói này chỉ bảo hiểm... *lúc ăn kem*. Kem không rớt. Mà răng rớt.
+NX trung | HX.dung.cg@-.4^cam=Hợp_đồng =Cửa_gỗ@.45,-.3 | Ông hàng xóm mua gói gia đình. Nhà ông có một mình ông. *Ông ghi tên thêm mười hai cái ghế*.
+PC trung | BL.dung.cm@0^cam=Gậy_tre | Chỉ có bà cụ đầu phố là không mua. Bà nói: *Xui của bà, bà quen mặt nó rồi*.
+trung | XO.dung.ct@-.4 SH.nga.da@.6,.4 | Bác xe ôm mua gói đi đường. Qua ổ gà, xe bác êm ru. *Anh giao hàng chạy sau, bay lên cột điện*.
+# bi
+SN can | BI.dung.xiu | Còn Bi, Bi là đứa *xui nhất phố*.
+trung | BI.dung.xiu@0^doi=Xô_nước | Bước ra cửa, xô nước rớt. Mở cặp ra, *ong bay ra*. Ngồi xuống, ghế gãy.
+ST trung | BIH.nga.da@-.1,.5 =Vỏ_chuối@.5,.4*1.4 TEH.omb.ct@-.8 | Cả trường có một cái vỏ chuối. *Bi đạp trúng bốn lần*.
+trung | TIH.day.ct@-.4 BIH.dung.ng@.45 | Lần nào Bi té, Tí cũng kéo dậy: *Bữa nay có ba cái thôi. Tiến bộ rồi*.
+trung | BI.dung.xiu@-.4^cam=Que_kem MI.dung.nt@.45 | Mua kem, kem rớt. Cúi xuống nhặt, *cái que cũng bay mất*. Mít nói: Anh Hai đứng im cho lành.
+trung | BIH.noi.gi@0 | Bi ngán lắm rồi. Bi đập ống heo: *Con mua bảo hiểm*! Mua gói mạnh nhất!
+# rac
+VP trung! | BI.viet.ct@-.4 GD.dung.cg@.45^cam=Hợp_đồng | Ông giám đốc chìa hợp đồng, dài mười hai trang. Bi lật trang cuối, *ký cái rẹt*. !!RẸT!
+PC trung | BI.di.ct@0^di.3 | Trời ơi, đời khác hẳn! Vỏ chuối tự lăn qua một bên. *Con ong bay ngang, cúi chào*.
+LH trung | BIH.dung.th@-.4^cam=Bài_kiểm_tra TN.dung.nt@.45 | Bi khoanh đại mười câu, *trúng mười*. Thầy đo nhiệt độ cho Bi.
+trung | BI.dabong.ct@0 | Bi sút banh ra ngoài. Banh đụng cây, đụng xe, đụng con chó, *lăn vô lưới*.
+ST trung! | TIH.nga.da@-.1,.5 BIH.dung.nn@-.75 | Đúng lúc đó, sau lưng Bi có tiếng *cái oạch*. Tí té. !!OẠCH!
+trung | TIH.dung.xiu@-.4^doi=Xô_nước BIH.dung.nt@.45 | Bữa sau, xô nước rớt trúng Tí. Bữa sau nữa, *nguyên tổ ong*.
+# khung
+ST trung | TIH.dung.xiu@-.4^cam=Nạng BIH.dung.so@.45 | Tới thứ sáu, Tí đi học bằng nạng. Tay băng. Trán băng. Mà vẫn cười: *Tớ xui chút thôi*.
+PN~toi trung | BIN.dung.nt@0^cam=Hợp_đồng | Bi thấy lạ. Bi lật hợp đồng ra, đọc *hàng chữ nhỏ như con kiến*.
+trung | BIN.dung.xiu@0^cam=Hợp_đồng | Xui xẻo không mất đi. Nó chỉ... *chuyển sang người đứng gần bạn nhất*. !!NGƯỜI GẦN NHẤT!
+can | BIN.dung.so | Người gần Bi nhất. *Là Tí*.
+VP trung | BI.noi.gao@-.4 GD.noi.cg@.45 | Bi chạy tới: *Con hủy*! Ông giám đốc nhún vai: Hủy thì được. Mà xui để dành bấy lâu, *rớt xuống một lượt* đó nha.
+DL~chieu rong! | TI.di.xiu@-.5^di.1^cam=Nạng =Đá_tảng@.7,-.6*1.4 | Đúng lúc đó, trên đường làng, Tí đang chống nạng về nhà. Trên dốc, có *một tảng đá đang rục rịch*! !!RỤC RỊCH!
+# lang
+DL~chieu trung | BI.dung.xiu@0^cam=Hợp_đồng | Hủy thì xui cả tháng đè lên Bi. Không hủy... *thì đè lên Tí*.
+can | BI.dung.buon^than | Bữa nào mình té, Tí cũng kéo dậy. *Mình thì để nó té giùm*.
+# nghi
+trung! | BI.day.gao@0^cam=Hợp_đồng | Không nghĩ nữa! *Roẹt*! Bi xé hợp đồng! !!ROẸTTT!
+trung | BI.dung.so@0 | Mây đen kéo tới, dừng *ngay trên đầu Bi*. Trong đó có tiếng ong, tiếng xô nước, tiếng đá lăn. Bi nhắm mắt lại.
+can! | BI.dung.nn^sang | Khoan! Xui chuyển sang người đứng gần được. Vậy thì... *đứng gần cho đông vô*!
+# giai
+DL~chieu trung! | BI.noi.gao@0^cam=Loa_giấy | Bi hét: Bà con ơi! Ai cho con *gửi một miếng xui* với! Một miếng nhỏ thôi! !!CHIA GIÙM!
+trung | TI.noi.gao@-.4^cam=Nạng BI.dung.kh@.45 | Tí nhảy lò cò tới đầu tiên: *Tớ quen rồi! Đưa đây*!
+rong | BL.dung.cm@-1 BR.dung.nt@-.5 BI.dung.kh@0 TI.dung.ct@.5 HX.dung.gi@1 | Rồi bà cụ tới. Bà bán rau tới. *Ông hàng xóm cũng tới, vừa đi vừa càm ràm*. Cả phố nắm tay nhau, đứng sát vô.
+rong! *set | N5.dung.so@-1 N1.dung.so@-.5 BI.dung.so@0 N4.dung.so@.5 LS.dung.so@1 | *Ầm*! Đám mây nổ tung! !!ẦMMM!
+trung | N4.dung.nn@0 | Mà... rớt xuống đầu mỗi người, *chỉ còn một chút xíu*.
+trung | N1.dung.ng@-.4 LS.dung.xiu@.45 | Anh này nấc cụt một cái. Chú lực sĩ *đứt cái nút áo*.
+trung | HX.dung.gi@-.4 TA.dung.ct@.45 | Ông hàng xóm bị con chim thả bom. *Một giọt thôi*. Còn tảng đá? Bể ra thành sỏi, rớt vô dép.
+trung *lapl | BI.dung.nn@-.4 TI.omb.ct@.45 | Bi mở mắt ra. Bi chỉ bị... *hắt xì*. Tí cười lăn: Vậy thôi hả!
+trung | BL.noi.cm@0 | Bà cụ nói: Xui mà chia ra thì *nhỏ xíu à*. Hồi xưa tụi bà làm vậy không đó.
+# ket
+QT trung | TR.noi.ct@-.4 =Tấm_bảng_viết_tay@.45,.0*1.2^chu=AI_XUI~THÌ_KÊU | Từ đó phố dẹp bảo hiểm. Chỉ treo một tấm bảng: *Ai xui thì kêu*.
+ST trung | BIH.day.ct@-.4 TIH.dung.ct@.45 | Tí té, Bi kéo. Bi té, Tí kéo. *Có bữa hai đứa té chung*, thì nằm luôn, coi mây.
+trung | TEH.nga.da@-.1,.5 BIH.dung.ct@-.75 | Vỏ chuối trong sân trường giờ thất nghiệp. *Nó chỉ còn thằng Tèo*.
+VP trung | GD.dung.buon@0 | Công ty bảo hiểm ế, phải đóng cửa. Ông giám đốc bước ra ngoài, *nhìn lên tấm bảng hiệu*.
+trung! | GD.dung.nn@-.4 =Biển_hiệu@.45,-.1/1.2^nghieng.5 | Tấm bảng kêu cái *rắc*. !!RẮC!
+can! | GD.dung.xiu | Bán bảo hiểm cả đời. Mà ông... *quên mua cho mình*! !!BỐP! +.5s

@@ -1,0 +1,66 @@
+tap: 89
+ten: Bút chì cạn chữ
+tieude: Mỗi cây bút chì chỉ viết được 1000 chữ, Bi phí hết vào giờ kiểm tra ✏️😱 Bi Đến Rồi tập 89
+mota: Ở phố này, mỗi cây bút chỉ chứa đúng một số chữ, hết là thôi. Bi viết bậy khắp nơi, tới ngày bạn Cốm chuyển nhà thì cây bút của Bi chỉ còn đúng ba chữ...\nNếu chỉ còn ba chữ để viết cho một người, bạn viết gì?
+tukhoa: bút chì, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, phim ngắn 3d, shorts hoạt hình, thư tạm biệt, bạn chuyển nhà
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #ButChi #Shorts
+ghim: Bạn chỉ còn đúng ba chữ để gửi cho một người, bạn viết gì? Tag người đó vào luôn ✏️
+bia: BÚT CHỈ CÒN/3 CHỮ
+bia_canh: 3
+# mo
+LH trung+ | H1.viet.bt@0 | Hồi đi học, cây bút của bạn viết hết mực trước, hay *mất trước*?
+trung | =Bút_chì@0,.1*4 | Ở phố của Bi, mỗi cây bút chỉ chứa *một ngàn chữ*. Viết hết là thôi.
+trung! | H1.dung.xiu@-.4 =Bút_chì@.45,.1*2.6 | Không gọt được. Không châm được. *Hết chữ là câm luôn*! !!CẠN!
+# vd
+VP trung | GD.viet.ct@0 | Ông giám đốc ký tên dài quá. *Ký chín lần là hết một cây*.
+TX trung | BS.viet.cm@0 | Bác sĩ thì tiết kiệm. Ông viết *không ai đọc được*, bút tưởng chưa viết, nên xài hoài không hết.
+PC trung | N3.dung.kh@-.4^cam=Lá_thư N4.dung.nt@.45 | Có anh viết thư tình. Tới khúc quan trọng nhất thì cạn: *Anh yêu em. Anh muốn cưới*... rồi hết.
+trung | N4.dung.gi@0 | Cô hỏi: Cưới *ai*? Giận nhau ba tháng.
+trung | HP.dung.xiu@-.4 =Bút_chì@.45,.1*2 | Thầy hiệu trưởng viết diễn văn. Mới tới *Kính thưa quý vị đại biểu*, hết một hộp bút.
+NX trung | HX.viet.cg@0^cam=Sổ_đen | Ông hàng xóm ghi sổ nợ toàn viết tắt. Giờ ông đọc lại, *không biết ai thiếu mình cái gì*.
+CH trung | BR.dung.ct@-.4 =Tấm_bảng_viết_tay@.45,.0*1.2^chu=RAU | Bà bán rau viết bảng đúng một chữ: *Rau*. Ai không biết thì thôi.
+# bi
+LH can | BI.dung.ct | Còn Bi, Bi *xài chữ như nước*.
+LH trung | BIH.viet.cg@-.35 =Bàn_học@.5,-.1 | Viết lên bàn: *Bi đẹp trai*. Viết lên tường: Bi đẹp trai. Viết lên lưng Tí: Tí *cũng tạm*.
+trung | MI.dung.gi@-.4 BI.dung.cg@.45 | Bi còn viết lên con gấu của Mít: *Đồ ngủ nhiều*. Con gấu buồn cả tuần.
+trung | BIH.viet.xiu@0 | Bị phạt chép: Em không viết bậy nữa. *Một trăm lần*. Bay luôn sáu trăm chữ.
+trung | CG.noi.nt@-.4 BIH.dung.th@.45 | Cô giáo dặn: Để dành chữ cho lúc cần nha em. Bi nói: *Con cần gì viết đâu cô*.
+trung | BI.dung.ct@-.4 TI.noi.nt@.45 | Tí hỏi: Lỡ cần thì sao? Bi nói: Cần thì *nói*. Có cái miệng để làm gì?
+# rac
+LH trung | CO.dung.cm@0 | Lớp Bi có Cốm. Bạn mới chuyển tới. *Ít nói nhất lớp*.
+trung | CO.viet.cm@-.4 BIH.dung.nt@.45 | Vậy mà bữa nào quên tập, Bi mở hộc bàn ra, cũng thấy *bài chép sẵn*. Chữ tròn vo.
+trung | BIH.noi.nt@-.4 TIH.dung.nt@.45 | Bi hỏi: Ai chép cho tớ vậy? Tí nhún vai. Cốm *cúi mặt xuống bàn*.
+ST trung | BIH.dung.nn@-.4^cam=Vở_bài_tập_biết_chạy =Bút_chì@.45,.1*2 | Nguyên một học kỳ. Bi đếm thử. Cốm tốn cho Bi... *bảy cây bút*.
+trung | BIH.noi.ng@0 | Bi định cảm ơn. Mà cứ tới gần là Bi nói: Ê, trời nóng ha. *Bảy lần như vậy*.
+# khung
+PC~sang rong | =Xe_tải_chuyển_nhà@.2,-1,90 BI.dung.nn@-.6,.4 | Rồi sáng thứ bảy, trước nhà Cốm có *một cái xe tải*. !!CHUYỂN NHÀ!
+trung | TI.noi.so@-.4 BI.dung.so@.45 | Tí chạy tới: Cốm đi lại rồi! Bố bạn ấy đổi việc! *Mười giờ xe chạy*!
+PK trung | BI.noi.so@-.5 =Lá_thư@.4,.1*2 | Bi chạy về, chụp tờ giấy. Phải viết cho Cốm! Cảm ơn! Xin lỗi! *Tớ biết là cậu*! Trời ơi viết gì trước!
+trung! | =Bút_chì@0,.1*4 | Bi cầm bút lên. Cây bút run run. *Nó chỉ còn ba chữ*. !!3 CHỮ!
+trung | BI.dung.xiu@0 | Ba chữ thôi. Mà Bi có *cả ngàn chuyện muốn nói*.
+TH trung | BI.noi.gao@-.4 CK.dung.buon@.45 | Bi chạy ra tiệm: Bán con cây bút! Cô chủ lắc đầu: *Mai mới có hàng con ơi*. Mười giờ kém mười. !!10 PHÚT!
+trung | BI.noi.so@-.4 TI.dung.buon@.45^cam=Bút_chì | Bi mượn Tí. Bút của Tí còn đúng một chữ. *Mà chữ đó là chữ Tí*.
+trung | HX.dung.th@-.4^cam=Bút_chì BI.noi.so@.45 | Ông hàng xóm có một hộp bút nguyên. Ông nói: *Cho mượn, một chữ trả mười chữ*. Ký giấy cũng tốn chữ. Thôi.
+# lang
+PC trung | BI.ngoi.buon@0 | Bi ngồi xuống lề đường. Sáu trăm chữ chép phạt. *Ba trăm chữ Bi đẹp trai*.
+can | BI.dung.buon^than | Giá mà mình *để dành lại một ít*.
+# nghi
+trung | BI.dung.nt@-.4 =Bài_kiểm_tra@.45,.0*2 | Bi giở tập của mình ra. Trang nào cũng có chữ của Cốm. *Cốm chép từng chữ, từng chữ*.
+can! | BI.dung.nn^sang | Khoan! Cốm có nói gì đâu. Mà *mình vẫn biết bạn thương mình*. Đâu phải cứ nói mới được!
+# giai
+PC trung! | BI.chay.gao@0^di.6 | Bi chạy! Chạy về phía cái xe tải! *Vừa chạy vừa viết*! !!NHANH LÊN!
+PC~sang trung | =Xe_tải_chuyển_nhà@.3,-1,90^di.2 BI.chay.gao@-.5,.4^di.3 | Xe nổ máy rồi. Bi rượt theo. *Đợi tớ! Đợi tớ với*!
+trung | BI.dung.xiu@-.4^cam=Lá_thư CO.dung.nn@.45 | Cốm thò đầu ra. Bi thở không ra hơi, *đưa tờ giấy*.
+trung | =Tấm_bảng_viết_tay@0,.0*2^chu=TỚ_BIẾT~RỒI | Trên đó đúng ba chữ: *Tớ biết rồi*.
+can | CO.dung.nn | Cốm đọc. Đọc lại. Mắt bạn ấy... *đỏ lên từ từ*.
+trung | CO.noi.kh@-.4 BI.dung.nn@.45 | Bạn ít nói nhất lớp mở miệng: *Biết từ hồi nào*? Bi nói: Từ... *cây bút thứ hai*. Mà tớ mắc cỡ.
+trung | CO.omb.ct@-.4 BI.omb.ct@.45 | Hai đứa cười. *Cười chảy nước mắt nước mũi*.
+trung | CO.noi.ct@-.4 BI.dung.ng@.45 | Cốm nói: Vậy mà tớ tưởng cậu tưởng là *cô tiên chép*. Bi gãi đầu: Lúc đầu thì có.
+trung *lapl | CO.dung.cm@-.4^cam=Bút_chì BI.dung.nn@.45 | Cốm lục cặp, đưa Bi một cây bút mới: *Nguyên một ngàn chữ đó*. Viết thư cho tớ nha.
+# ket
+PK~toi trung | BI.viet.cm@0^cam=Lá_thư | Tối nào Bi cũng viết. Không viết bậy nữa. *Chữ nào cũng nghĩ trước*.
+trung | BI.noi.ct@-.4 MI.dung.sm@.45 | Mít hỏi: Anh viết gì vậy? Bi đọc: *Bữa nay ăn canh chua. Thiếu cậu một ghế*.
+LH trung | TN.noi.ct@0^cam=Bài_kiểm_tra | Tới kỳ kiểm tra, thầy Nghiêm ra đề: Kể về người em quý nhất. *Viết ba trang*!
+trung | TN.dung.gi@-.4 BIH.dung.ct@.45^cam=Bài_kiểm_tra^chu=CỐM | Bi nộp bài. Trên giấy có đúng *một chữ*.
+trung | TN.noi.gi@-.4 BIH.noi.ct@.45 | Thầy hỏi: Phần còn lại đâu? Bi nói: *Dạ em để dành chữ thầy ơi*.
+can! | TN.viet.cg | Thầy gật gù. Thầy cầm bút phê. Cũng đúng *một chữ: Không*! !!0 ĐIỂM! +.5s

@@ -1,0 +1,65 @@
+tap: 87
+ten: Ghế chọn người
+tieude: Ghế tự chọn người ngồi, ghế giám đốc chạy theo cô lao công khắp công ty 🪑🏃 Bi Đến Rồi tập 87
+mota: Ở phố này, không phải người chọn ghế mà ghế chọn người. Ghế giám đốc bỏ ông giám đốc, ghế trong lớp né Bi như né nước. Rồi có một cái xích đu ngoài công viên, ai ngồi nó cũng hất...\nCái ghế bạn thích ngồi nhất nằm ở đâu?
+tukhoa: ghế chọn người, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, phim ngắn 3d, shorts hoạt hình, xích đu, nhường ghế
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #CaiGhe #Shorts
+ghim: Trong nhà bạn, cái ghế nào có chủ mà không ai dám ngồi? Nhà tôi là ghế của bố trước tivi 🪑😂
+bia: GHẾ TỰ/CHỌN NGƯỜI
+bia_canh: 3
+# mo
+PK trung+ | N1.ngoi.ct@0 | Bạn đang ngồi đó hả? Bạn nghĩ là bạn *chọn cái ghế* đúng không?
+trung | =Ghế_gỗ@0,.0*2^nhay | Sai rồi. Ở phố của Bi, *ghế mới là người chọn*.
+trung! | N1.nga.da@-.2,.5 =Ghế_gỗ@.6,.0*1.2^di.3 | Nó thích thì cho ngồi. Không thích là... *né*! !!OẠCH!
+# vd
+VP trung | GD.nga.xiu@-.2,.5 =Ghế_giám_đốc@.55,.0^di.3 | Sáng thứ hai, ông giám đốc ngồi xuống. Cái ghế *lùi một bước*. Ông ngồi luôn dưới đất.
+trung | =Ghế_giám_đốc@-.45,.0^di.3 N7.chay.so@.4^di.3^cam=Chổi | Nó chạy theo cô lao công, khắp ba tầng lầu. Cô la: *Tôi còn phải lau nhà*!
+XB trung | BL.ngoi.cm@.3 LS.dung.ng@-.45 | Trên xe buýt, ghế thấy bà cụ là *tự ngả ra mời*. Thấy chú lực sĩ, nó gập lại cái rụp.
+SK trung | HX.dung.gi@-.4 =Ghế_nhựa@.45,.0 | Coi hát, ông hàng xóm giành ngồi hàng đầu. Cái ghế cõng ông... *ra tuốt bãi giữ xe*.
+QB trung | N3.ngoi.ct@-.4 N4.ngoi.ng@.45 | Quán bún thì có hai cái ghế *thích làm mai*. Cứ tự xích lại gần nhau. Tháng rồi được ba đám cưới.
+trung | TA.ngoi.gi@0 | Bác tài xe buýt thì khỏi giành. Ghế tài xế *chỉ yêu một mình bác*. Bác nghỉ phép nó cũng nghỉ.
+BE trung | BO.dung.xiu@-.4 =Ghế_gỗ@.45,.0 | Còn cái ghế ở nhà, hễ bố chưa rửa tay, là nó *khoanh chân lại*.
+# bi
+LH can | BI.dung.ng | Còn Bi, Bi là đứa bị ghế *ghét nhất trường*.
+LH trung | BIH.ngoi.cg@0 =Ghế_học_sinh@.6,.0 | Tại Bi ngồi ngả ra sau, *hai chân ghế chổng lên trời*. Kẹo cao su thì dán ở dưới.
+trung | BIH.dung.xiu@-.4 =Ghế_học_sinh@.45,.0^di.2 | Vô lớp, Bi bước tới đâu, *cả dãy ghế né ra* tới đó. Như nước rẽ.
+trung | TN.noi.gi@-.4 BIH.dung.ng@.45 | Thầy hỏi: Sao em đứng? Bi nói: *Dạ em thích đứng*. Đứng ba tuần rồi.
+ST trung | TIH.ngoi.ct@-.4 BIH.dung.buon@.45 | Tí ngồi đâu ghế cũng ôm. Bi nhìn Tí ngồi, *nuốt nước miếng*.
+# rac
+CV trung | =Ghế_xích_đu@.1,-.4 BI.dung.nn@-.7,.3 | Chiều đó, Bi mỏi chân quá, lết ra công viên. Ở góc vườn có *một cái xích đu*.
+trung | N1.nga.da@-.2,.5 =Ghế_xích_đu@.4,-.6 | Người ta nói nó khó tính lắm. Ai ngồi lên, *nó hất cho văng*. !!HỰ!
+trung | LS.dung.gao@-.5 =Ghế_xích_đu@.4,-.6 | Chú lực sĩ thử. Hất. Ông giám đốc trả tiền để ngồi. *Hất xa hơn*.
+trung | BI.dung.nt@-.55 =Ghế_xích_đu@.35,-.5 | Bi rón rén tới gần. Nó quay mặt đi. Mà... *nó có quay hẳn đâu*.
+# khung
+QT trung | TR.noi.nt@0^cam=Loa_cầm_tay | Rồi bác trưởng thôn báo: Sáng mai dẹp công viên. *Cái xích đu hư đó, đem bán ve chai*! !!SÁNG MAI!
+CV trung | BI.noi.so@-.55 =Ghế_xích_đu@.35,-.5 | Bi chạy ra: Mày cho người ta ngồi đi! *Không thôi người ta bỏ mày đó*!
+trung | =Ghế_xích_đu@.1,-.3 BI.dung.gi@-.7,.3 | Nó đứng im. Nó quay ra đường. *Lúc nào cũng quay ra đường*.
+trung | MI.nga.kh@-.2,.5 =Ghế_xích_đu@.4,-.6 | Mít leo lên thử. Nó hất. Mà hất nhẹ thôi. *Hất vô đống lá*.
+CV~chieu trung | N5.day.gao@-.5 =Ghế_xích_đu@.35,-.5 | Chiều xuống, thợ tới trước, nhổ thử cái chân. Cái xích đu *kêu lên một tiếng dài*. !!KÉÉÉT!
+trung | BI.dung.kh@0 | Bi bịt tai lại. *Bi biết tiếng đó*. Tiếng của ai bị đuổi khỏi chỗ của mình.
+# lang
+CV~chieu trung | BI.ngoi.buon@-.4 =Ghế_xích_đu@.45,-.5 | Bi ngồi bệt xuống đất, cạnh nó. Hai đứa *không ai ngồi lên ai*.
+can | BI.dung.buon^than | Tao thì không ghế nào cho ngồi. Mày thì *không cho ai ngồi*. Kỳ ha.
+# nghi
+trung | BI.nhin.nt@-.4 =Ghế_xích_đu@.45,-.5 | Bi sờ tay lên mặt ghế. Nó mòn một chỗ. *Chỉ mòn đúng một chỗ*, vừa một người.
+can! | BI.dung.nn^sang | Khoan! Nó không khó tính! Nó đang... *để dành chỗ cho ai đó*!
+# giai
+PC~chieu trung! | BI.chay.gao@0^di.6 | Mà ai? Nó nhìn ra đường. Đường đó dẫn tới... *trạm xá*! !!CHẠY!
+TX trung | BI.noi.so@-.4 OC.ngoi.cm@.45 | Bi hỏi từng người: Ông bà nào hồi trước hay ra công viên? Một ông cụ ngẩng lên: *Xích đu góc vườn hả cháu*?
+trung | OC.noi.buon@0 | Hồi còn đi được, chiều nào ông cũng ngồi đó. *Chờ bà nhà tan ca*. Giờ chân ông yếu rồi.
+trung | OC.noi.cm@0 | Nó còn đó hả? *Ông tưởng nó có người khác rồi*.
+TX trung! | BI.day.gao@-.45 OC.ngoi.nn@.35 =Xe_lăn@.75,-.3 | Bi đẩy cái xe lăn, *chạy như đua xe*! Bác sĩ rượt theo: Có đội mũ chưa! !!VÙ VÙ!
+CV~chieu trung | =Ghế_xích_đu@.35,-.5^nhay OC.dung.sm@-.4 | Từ xa, cái xích đu thấy ông. Nó run lên. *Nó lắc qua lắc lại như con chó thấy chủ*.
+trung | N5.dung.nn@-.4 OC.dung.cm@.45 | Mấy anh thợ buông búa. Ông cụ đứng dậy. Một bước. *Hai bước*.
+trung *hoa | OC.ngoi.sm@0 =Ghế_xích_đu@0,-.5 | Ông ngồi xuống. Vừa khít. Nó ngả ra, đung đưa, *ru ông như ru em bé*.
+trung | OC.noi.ct@-.4 BI.dung.cm@.45 | Ông vỗ vỗ bên cạnh: Bà nhà ông hay ngồi chỗ này. *Cháu ngồi đi, nó chịu đó*.
+can | BI.dung.nn | Bi rón rén ngồi xuống. Nhắm mắt chờ bị hất. *Một. Hai. Ba*...
+trung! *lapl | BI.ngoi.ct@.35 OC.ngoi.ct@-.35 =Ghế_xích_đu@0,-.5 | Nó *không hất*! Ghế đầu tiên trong ba tuần! !!NGỒI ĐƯỢC RỒI!
+# ket
+CV trung | TR.dung.ct@-.4 =Tấm_bảng_viết_tay@.45,.0*1.1^chu=GHẾ_CỦA~ÔNG_CỤ | Công viên khỏi dẹp. Chiều nào xe lăn của ông cũng đậu ở đó. *Có biển đàng hoàng*.
+LH trung | BIH.quy.ct@-.4 =Ghế_học_sinh@.45,.0 | Còn Bi, Bi cạy hết kẹo cao su. *Lau từng cái ghế*, xin lỗi từng cái chân.
+trung | BIH.ngoi.sm@0 | Sáng hôm sau, có một cái ghế... *nhích lại gần Bi*. Nửa bước.
+VP trung | GD.ngoi.ct@0 | Ông giám đốc thì biết cách rồi. Ông tự lau nhà với cô lao công. *Ghế cho ngồi lại, hai tiếng một ngày*.
+SK trung | HX.dung.gi@0 | Riêng ông hàng xóm. Ghế nào cũng chê ông. Ông tức, ông đi mua *một cái ghế mới tinh*.
+trung | HX.dung.th@-.4 =Ghế_gỗ@.45,.0 | Ông nói với nó: Tao trả tiền rồi. *Mày phải nghe tao*.
+can! | HX.dung.xiu | Cái ghế nhìn ông từ trên xuống dưới. Rồi nó... *trả lại tiền*! !!TING! +.5s

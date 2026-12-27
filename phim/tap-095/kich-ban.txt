@@ -1,0 +1,64 @@
+tap: 95
+ten: Giày đổi chủ
+tieude: Mỗi tháng giày tự đi tìm chủ mới, Bi mang trúng đôi dép rách của Tí 👟🚶 Bi Đến Rồi tập 95
+mota: Ở phố này, đêm cuối tháng giày dép tự ra khỏi nhà đi tìm chủ mới, mang giày của ai thì chân tự đi con đường của người đó. Bi mất đôi giày phát sáng, sáng ra chỉ còn đôi dép rách...\nBạn muốn mang thử giày của ai một ngày?
+tukhoa: đôi giày, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, phim ngắn 3d, shorts hoạt hình, dép rách, hiểu bạn
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #DoiGiay #Shorts
+ghim: Một ngày mang giày của người khác, bạn chọn ai? Tôi chọn mẹ, chắc mỏi chân lắm 👟❤️
+bia: GIÀY TỰ/TÌM CHỦ MỚI
+bia_canh: 3
+# mo
+PC~toi trung+ | =Đôi_dép_tổ_ong@0,.1*2.6 | Tối nay đi ngủ, bạn nhớ nhìn đôi giày của mình lần cuối.
+PC~dem rong | =Giày_biết_đi@-.6,.0*1.4^di.3 =Đôi_dép_tổ_ong@.1,.1*1.4^di.3 =Giày_biết_đi@.8,.0*1.4^di.3 | Vì ở phố của Bi, đêm cuối tháng, giày dép tự bước ra cửa...
+trung! | =Giày_biết_đi@0,.1*2.4^di.5 | *Đi tìm chủ mới*! !!CỘP CỘP CỘP!
+# vd
+VP~sang trung | GD.dung.xiu@-.4 =Đôi_dép_tổ_ong@.45,.1*1.4 | Sáng ra, ông giám đốc mở tủ. Giày da đâu? Còn đúng *đôi dép lào, một chiếc đứt quai*.
+trung | GD.di.xiu@0^di.3^cam=Chổi | Mang vô mới lạ. Chân ông tự đi. *Đi quét rác từ bốn giờ sáng*. Dép của cô lao công mà.
+PC trung | N7.di.sm@0^di.2 | Còn cô lao công mang giày giám đốc. Chân cô tự bước vô *quán cà phê, ngồi ba tiếng*.
+SK trung | LS.mua.ct@0 | Chú lực sĩ mang trúng giày múa. *Chú xoay hai mươi vòng*, rớt nước mắt.
+LH trung | TN.chay.xiu@0^di.5 | Thầy Nghiêm mang giày của Tèo. Chân thầy tự... *trốn học*. Thầy không kìm được.
+NX trung | HX.nhay.xiu@0^nhay | Ông hàng xóm mang trúng ủng con nít. Hễ thấy vũng nước là *nhảy vô*. !!BÕM!
+trung | BO.dung.xiu@-.4 ME.dung.ct@.45 | Có tháng bố mang trúng dép của mẹ. Chưa tới trưa, bố gọi về: Em ơi, *một ngày em đi bao nhiêu cây số vậy*?
+# bi
+PC can | BI.dung.th | Còn Bi, Bi mới có một đôi giày *phát sáng*.
+ST trung | BIH.nhay.ct@0^nhay | Bước một bước, nháy đèn đỏ. Bước hai bước, nháy đèn xanh. *Bi đi tới đi lui cả giờ ra chơi*.
+trung | BIH.omb.ct@-.4 TIH.dung.ng@.45 | Bi nhìn xuống chân Tí: Dép gì *vá ba lần* vậy? Sao cậu không mua đôi mới? Tí cười trừ.
+LH trung | TIH.ngu.bn@-.4 BIH.omb.ct@.45 | Tí hay ngủ gật. Bi chọc: *Cú đêm*! Tí hay về trước. Bi chọc: *Đồ nhát chơi*!
+trung | TIH.dung.cm@0 | Tí không cãi. Tí chỉ cười, *rồi giấu hai chân dưới gầm bàn*.
+# rac
+PN~toi trung | BIN.ngu.ct@.3 =Giường@.3,-.3 =Giày_biết_đi@-.6,.2*1.2 | Đêm cuối tháng, Bi cột đôi giày vô chân giường. *Hai vòng dây*.
+PN~sang trung | BIN.dung.xiu@-.4 =Đôi_dép_tổ_ong@.45,.1*1.6 | Sáng ra, dây còn đó. Giày thì không. Chỗ đó là... *đôi dép vá ba lần*. !!KHÔNGGG!
+trung | BIN.noi.gi@0 | Bi tức muốn khóc: Trời ơi, *dép thằng Tí*!
+trung | BI.dung.nn@0 | Mà chân trần thì đau. Bi đành xỏ vô. Vừa xỏ xong, *hai bàn chân tự bước đi*.
+# khung
+DL~dem trung | BI.di.nt@0^di.3 | Bốn giờ sáng. Trời tối thui. Đôi dép dắt Bi đi... *gánh nước*. Mười hai gánh.
+trung | BI.dung.xiu@0^cam=Xô_nước | Bi thở hồng hộc: Ủa, nhà nó *không có vòi nước hả ta*? Vậy mà mình không biết.
+PC~sang trung | BI.di.xiu@0^di.3^cam=Tờ_báo | Năm giờ, đi giao báo. Tám mươi nhà. *Nhà cuối cùng ở trên dốc*.
+trung | BI.chay.xiu@0^di.5 | Sáu giờ rưỡi, chạy năm cây số tới trường. *Lần đầu tiên Bi biết đường này dài vậy*.
+LH trung | BIH.ngu.xiu@.4 TN.dung.nt@-.4 | Vô lớp, ngồi xuống ghế, Bi... *ngủ gật*. Cả lớp cười. Bi hết thấy mắc cười.
+DL~u trung | BI.di.nt@0^di.3 | Tan học, bạn rủ đá bóng. Hai chân không chịu ở lại. Nó đi thẳng tới *tiệm thuốc*.
+NB~u trung | BL.ngoi.xiu@.3 BI.dung.nn@-.45^cam=Túi_thuốc | Rồi nó dừng trước căn nhà nhỏ cuối làng. Bà nội của Tí nằm đó, *ho không dứt*.
+trung | BL.noi.xiu@0 | Bà hỏi: Tí về đó hả con? Bi nghẹn ngang: *Dạ... con về nè bà*.
+DL~bao trung! *mua | BI.chay.so@0^di.5 | Thuốc hết rồi! Phải chạy ra trạm xá trước khi đóng cửa! Mưa ầm ầm. *Phựt*! Quai dép đứt! !!PHỰT!
+# lang
+trung *mua | BI.quy.buon@-.4 =Đôi_dép_tổ_ong@.45,.1*1.8 | Bi ngồi xuống bùn, cầm chiếc dép. *Vết vá thứ ba, vết vá thứ hai, vết vá thứ nhất*.
+can | BI.dung.buon^than | Ngày nào Tí cũng đi con đường này. *Mà có thấy nó than bao giờ đâu*.
+# nghi
+trung | BI.dung.nt@0 | Không có dép thì chân hết tự đi. Bi về nhà được rồi đó. *Khỏe rồi*.
+can! | BI.dung.tinh^sang | Khoan! Vậy thì từ đây... *là tự Bi đi*!
+# giai
+DL~bao trung! *mua | BI.chay.gao@0^di.6^cam=Đôi_dép_tổ_ong | Bi chạy chân trần! Sình tới đầu gối! Đá đâm đau điếng! *Kệ*! !!CHẠY!
+TX trung | BI.noi.gao@-.4 BS.dung.nn@.45 | Cửa trạm xá đang khép. Bi thò cái chân lấm bùn vô chặn: *Bán con gói thuốc*!
+NB~toi trung | BI.dung.ct@-.4^cam=Túi_thuốc BL.dung.cm@.45 | Bà uống thuốc, cơn ho dịu xuống. Bà sờ đầu Bi: Tí của bà bữa nay... *tóc sao dựng dữ vậy con*?
+trung! | TI.dung.nn@-.4 BI.dung.ng@.45 | Đúng lúc đó, cửa mở. Tí đứng đó, chân mang *đôi giày phát sáng*.
+trung | TI.noi.kh@-.4 BI.dung.nn@.45 | Tí nói: Giày cậu dắt tớ về nhà cậu. Mẹ cậu ôm tớ. *Tớ được ngủ trưa*. Lần đầu tiên.
+can | TI.noi.ng | Mà tớ ngồi không yên. *Tớ lo cho bà*.
+trung *hoa | BI.om.kh@-.2 TI.om.kh@.25 | Bi ôm Tí: Cú đêm gì đâu. *Cậu là siêu nhân*.
+# ket
+SN trung | BI.dung.ct@-.4^cam=Đôi_dép_tổ_ong TI.dung.ct@.45 | Bi vá đôi dép. Vết vá thứ tư, *xấu nhất*. Rồi hai đứa chia nhau, mỗi đứa mang một chiếc dép, một chiếc giày.
+PC~sang rong | BI.chay.ct@-.5^di.5^cam=Tờ_báo TI.chay.ct@.4^di.5^cam=Tờ_báo | Bốn giờ sáng, hai đứa giao báo chung. *Nửa tiếng là xong*. Đi học, khỏi đứa nào ngủ gật.
+VP trung | GD.dung.kh@-.4 N7.dung.sm@.45 | Ông giám đốc trả giày cho cô lao công, kèm theo *lương mới*. Ông nói: Bốn giờ sáng lạnh quá.
+trung | N7.noi.ct@0 | Cô nói: Giày anh thì êm. *Mà ngồi quán hoài, chán*.
+NX~sang trung | HX.dung.nt@-.4 =Tất_lẻ@.45,.1*1.8 | Tới cuối tháng sau, ông hàng xóm mở cửa. Trước thềm có *bốn chiếc giày nhỏ xíu*.
+trung | HX.dung.so@-.4 %Tương,_chó_của_Bi@.45,.1*1.8 | Ông xỏ thử hai chiếc. Rồi ông thấy con Tương ngồi trước cổng, *nhìn ông tha thiết*.
+can! | HX.chay.gao | Một chiếc xe máy chạy ngang. Chân ông... *tự rượt theo*! !!GÂU GÂU! +.5s

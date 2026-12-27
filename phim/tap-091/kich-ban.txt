@@ -1,0 +1,66 @@
+tap: 91
+ten: Gương đòi tiền
+tieude: Soi gương quá 3 lần là bị tính phí, Bi nợ tới mức mất luôn cái bóng 🪞💸 Bi Đến Rồi tập 91
+mota: Ở phố này, mỗi ngày chỉ được soi gương ba lần, quá là gương in hóa đơn. Bi soi bốn mươi lần một buổi sáng, thế là gương xiết nợ bằng chính hình bóng của Bi...\nMỗi ngày bạn soi gương mấy lần?
+tukhoa: soi gương, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, phim ngắn 3d, shorts hoạt hình, tự ti ngoại hình, bạn thân
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #SoiGuong #Shorts
+ghim: Một ngày bạn soi gương mấy lần, khai thật đi? Tôi tính cả soi bằng màn hình điện thoại tắt 🪞😂
+bia: SOI GƯƠNG/BỊ TÍNH TIỀN
+bia_canh: 3
+# mo
+PN trung+ | N4.dung.sm@-.4 =Gương@.45,-.1 | Sáng nay bạn soi gương mấy lần rồi?
+trung | =Gương@0,-.1*1.4 | Ở phố của Bi, phải đếm cho kỹ. Mỗi ngày chỉ được soi *ba lần* thôi.
+trung! | N4.dung.xiu@-.4^cam=Hóa_đơn =Gương@.45,-.1 | Lần thứ tư, gương thè ra... *cái hóa đơn*! !!RẸT RẸT!
+# vd
+PC trung | N3.dung.ng@-.4 =Ô_tô@.6,-.8,90 | Có anh soi ké cửa kính xe người ta. *Cái xe tính tiền anh luôn*.
+SC trung | LS.dung.th@-.4 =Gương@.45,-.1 | Chú lực sĩ thì khỏi nói. Lương bao nhiêu, *nộp hết cho cái gương phòng tập*.
+TX trung | BL.dung.cm@-.4^cam=Gậy_tre =Gương@.45,-.1 | Bà cụ một tuần soi một lần. Gương thương quá, *giảm giá người cao tuổi*. Xóa giùm mấy nếp nhăn.
+VP trung | GD.dung.cg@-.4 N5.dung.xiu@.45 | Ông giám đốc tiếc tiền, mướn anh thợ đứng trước mặt, *giả làm ông*. Ông chải tóc cho anh.
+NX trung | HX.dung.th@0 | Ông hàng xóm chưa soi gương hai mươi năm. *Ông tưởng ông vẫn còn tóc*.
+trung | HX.dung.nt@-.4 BI.omb.ct@.45 | Ai nhìn ông mà cười, ông nói: *Ghen tị hả*?
+trung | CS.dung.xiu@-.4^cam=Hóa_đơn =Gương@.45,-.1 | Cô ca sĩ trang điểm một tiếng. Hát một bài. *Tiền hát không đủ trả tiền gương*.
+# bi
+PN can | BI.dung.ct | Còn Bi, hồi trước Bi soi có một lần. *Xem mũi có dơ không*. Vậy thôi.
+trung | BI.dung.so@-.4 =Gương@.45,-.1 | Rồi một sáng, Bi soi. Giữa hàm răng có *một cái lỗ to tướng*. Răng cửa rụng rồi!
+ST trung | TEH.omb.ct@-.4 BIH.dung.buon@.45 | Tới trường, Tèo la lên: *Ê, cổng làng kìa*! Cả đám cười.
+PN trung | BI.dung.nt@-.4 =Gương@.45,-.1 | Bi về soi lại. Răng thì sún. Tóc thì dựng. *Lỗ tai sao một bên to hơn*?
+trung | BI.dung.buon@-.4 =Gương@.45,-.1 | Càng soi, càng thấy xấu. Mà càng xấu... *càng phải soi*.
+# rac
+PN trung | BI.dem.xiu@-.4 =Gương@.45,-.1 | Lần thứ mười. Lần thứ hai mươi. Một buổi sáng, *bốn mươi lần*. !!RẸT RẸT RẸT!
+trung | BI.dung.so@-.4^cam=Hóa_đơn =Gương@.45,-.1 | Hóa đơn tuôn ra, dài từ phòng ngủ tới nhà bếp. *Bảy trăm nghìn*!
+trung | BO.noi.nt@-.4^cam=Hóa_đơn BI.dung.ng@.45 | Bố cầm hóa đơn, hỏi: Con soi cái gì mà hết tiền hai cái lốp xe? Bi nói: *Dạ... cái lỗ*.
+trung | MI.dung.nt@-.4 BI.noi.so@.45 | Bi đập con heo đất: Có mười hai nghìn. *Với một cái nút áo*.
+trung! *sang | =Gương@0,-.1*1.5^sang | Cái gương hắng giọng: Không đủ tiền thì... *tôi giữ đồ*! !!VÙUUU!
+can | BI.dung.xiu | Bi nhìn vô gương. Có cái giường. Có cái đèn. *Không có Bi*. !!MẤT BÓNG!
+# khung
+ST trung | BIH.dung.so@-.4 TIH.dung.ct@.45 | Mới đầu Bi mừng: Khỏi thấy cái răng sún! *Khỏe re*!
+PC trung | BI.dung.nt@0 =Ghế_đá@0,-.5 | Vũng nước, không có Bi. Cửa kính, không có Bi. *Chụp hình lớp, chỗ của Bi trống trơn*.
+trung | BI.dung.nt@0 | Rồi Bi bắt đầu quên. Ủa... *mắt mình một mí hay hai mí ta*?
+PN~toi trung | BIN.noi.so@-.4 =Gương@.45,-.1 | Bi hỏi gương: Trả tao đi! Gương nói: Mặt trời mọc là tôi *bán thanh lý*. Muốn lấy lại thì vô kho mà tìm! !!SÁNG MAI!
+HT~toi rong *sang | =Gương@-.9,-.3 =Gương@-.3,-.6 =Gương@.3,-.6 =Gương@.9,-.3 | Trong kho, có *một trăm tấm gương*. Tấm nào cũng có một thằng Bi.
+trung | BIT.dung.th@-.4 =Gương@.45,-.3 | Có Bi đủ răng, trắng bóc. Có Bi tóc vuốt keo. Có Bi *cao một mét tám*.
+trung | BIS.dung.th@-.4 BI.dung.nt@.45 | Đứa nào cũng nói: *Tớ nè! Chọn tớ đi*! Lấy nhầm là mang mặt nhầm cả đời!
+# lang
+HT~toi trung | BI.dung.buon@0 | Bi đứng giữa kho. Bốn mươi lần soi gương. Mà *không nhớ nổi mặt mình*.
+can | BI.dung.buon^than | Bi chỉ nhớ có cái lỗ răng. *Với cái lỗ tai*.
+# nghi
+trung | BI.dung.nt@0 | Gương thì phải trả tiền mới cho nhìn. Có ai... *nhìn mình cả ngày mà không lấy tiền* không ta?
+can! | BI.dung.nn^sang | Khoan! *Thằng Tí*!
+# giai
+HT~toi trung! | BI.noi.gao@0^cam=Điện_thoại | Bi gọi điện, ba giờ sáng: Tí ơi! *Mặt tớ ra sao*? !!A LÔ!
+PN~toi trung | TI.dung.bn@0^cam=Điện_thoại | Tí ngái ngủ: Hả? Mặt cậu hả? Thì... *lúc cười là híp mắt lại, không thấy đường*.
+trung | TI.noi.bn@0^cam=Điện_thoại | Tóc thì dựng một chùm, *như cây cỏ mọc trên đá*. Nói dối là lỗ tai đỏ lên. Tai trái.
+HT~toi trung | BI.chay.nn@0^di.4 =Gương@.8,-.8 | Bi chạy dọc hàng gương. Đứa này không híp mắt. *Đứa kia tai không đỏ*.
+trung | TI.noi.cm@0^cam=Điện_thoại | À, với cái răng sún nữa. *Tớ thích cái răng đó*. Cậu huýt sáo qua đó, nghe vui dữ lắm.
+can | BI.dung.kh^cam=Điện_thoại | Bi đứng lại. *Thích hả*? Thiệt hả?
+trung | BI.dung.nt@-.4 =Gương@.45,-.3 | Tận góc kho, có một tấm gương bụi bặm. Trong đó có một thằng nhóc ngồi quay lưng, *huýt sáo khe khẽ*.
+trung! *lapl | BI.dung.ct@-.4 =Gương@.45,-.2^sang | Bi cười. Nó quay lại. *Nó cũng cười*. Híp mắt. Sún răng. !!LÀ NÓ!
+trung | BI.omb.ct@0 | Bi ôm tấm gương: Trời ơi, *nhớ mày muốn chết*. Xấu vậy mới đúng là tao!
+trung | =Gương@0,-.1*1.4 | Gương hừ một tiếng: Còn bảy trăm nghìn thì sao? Bi nói: *Từ nay tôi có gương khác rồi*.
+# ket
+ST~sang trung | TIH.noi.ct@-.4 BIH.dung.ct@.45 | Sáng nào gặp nhau, Tí cũng nhìn Bi một cái: *Ổn. Đi*. Bi cũng nhìn Tí: Ổn. Miễn phí.
+trung | TEH.dung.ng@-.4 BIH.noi.ct@.45 | Tuần sau, Tèo cũng rụng răng, lấy tay che miệng. Bi nói: *Ê, giờ hai đứa mình huýt sáo bè được rồi*.
+PC rong *lapl | N4.noi.ct@-.8 N3.dung.ct@-.2 BR.noi.ct@.4 LS.dung.th@.9 | Cả phố bỏ gương. Người ta đứng trước mặt nhau, nói: *Bữa nay chị tươi ghê*.
+NX trung | HX.dung.th@-.4 BI.dung.so@.45 | Rồi ông hàng xóm hỏi Bi: Cậu thấy *tóc tôi* sao? Bi nuốt nước miếng. Tai trái đỏ lên.
+ST trung | BIH.dung.th@-.4 TIH.dung.nt@.45 | Còn Bi, cả ngày hôm đó đi đâu cũng cười thiệt tươi. *Chào hết cả trường*. Chiều, Tí ghé tai nói nhỏ.
+can! | TIH.noi.ng | Cậu... dính cọng rau trên răng. *Từ hồi sáng*! !!SAO GIỜ MỚI NÓI! +.5s
