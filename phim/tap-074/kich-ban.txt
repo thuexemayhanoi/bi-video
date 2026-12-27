@@ -1,0 +1,70 @@
+tap: 74
+ten: Giờ cao điểm của đồ chơi
+tieude: 5 giờ chiều đồ chơi cũ xuống đường đi dạo, kẹt xe cả thành phố 🧸🚦 Bi Đến Rồi tập 74
+mota: Ở phố này, giờ cao điểm là lúc đồ chơi cũ xuống đường đi dạo tìm chủ. Mít mất con gấu bông, hai anh em chạy đi tìm giữa hàng nghìn món đồ chơi, và Bi gặp lại một người lính gỗ chỉ còn một chân...\nMón đồ chơi cũ nào bạn nhớ nhất, nó tên gì?
+tukhoa: đồ chơi cũ, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, phim ngắn 3d, shorts hoạt hình, gấu bông, lính gỗ
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #DoChoiCu #Shorts
+ghim: Món đồ chơi cũ bạn nhớ nhất tên gì? Gọi tên nó ở đây, biết đâu 5 giờ chiều nó về 🧸
+bia: ĐỒ CHƠI/ĐI DẠO
+bia_canh: 3
+# mo
+NT~chieu trung+ | TA.dung.bn@0 | Năm giờ chiều. Kẹt xe. Bạn nghĩ tại ai?
+NT~chieu rong | =Gấu_bông@-.7,.1*1.8 =Ô_tô_đồ_chơi@0,.2*1.8 =Lính_gỗ@.7,.1*1.6 | Ở phố của Bi, là tại... *mấy người này*.
+rong! | =Gấu_bông@-.6,.1*1.8^nhay =Búp_bê@0,.2*1.8^nhay =Lính_gỗ@.7,.1*1.6^nhay | Đúng năm giờ, *đồ chơi cũ xuống đường đi dạo*! !!TÍT TÍT!
+# vd
+NT~chieu trung | =Búp_bê@-.35,.1*2 TA.noi.xiu@.45 | Con búp bê một mắt qua đường. Nó đi *từng bước, từng bước*. Xe buýt phải chờ.
+trung | =Ô_tô_đồ_chơi@-.3,.2*2 =Ô_tô@.6,-.4 | Xe đồ chơi chạy chung làn với xe thiệt. *Mà nó còn bóp kèn trước*.
+trung | N1.dung.nn@.35 =Quả_bóng_đá@-.4,.1*1.6^nhay | Trái bóng xì hơi lăn từng chút. Lăn mệt quá, nó *xin quá giang*.
+trung | BV.noi.gao@0^cam=Còi | Bác bảo vệ thổi còi phân luồng: Gấu bông đi bên phải! *Khủng long nhường đường cho người đi bộ*!
+trung | LS.quy.kh@-.35 =Gấu_bông@.45,.1*1.8 | Chú lực sĩ đang đi, đứng khựng lại: *Bông Gòn*? Rồi chú ôm con gấu, khóc giữa ngã tư.
+trung | GD.dung.xiu@.35 =Xe_đạp_trẻ_em@-.4,.1*1.4 | Có chiếc xe ba bánh cứ chạy theo ông giám đốc. Kêu cót két: *Cu Tí ơi! Cu Tí ơi*!
+trung | HX.dung.gi@.4 =Xe_trượt@-.4,.1*1.2 | Ông hàng xóm thấy con ngựa gỗ nhìn mình. Ông *quay mặt đi*: Không quen.
+# bi
+PN can | BI.dung.ct | Còn Bi, Bi là đứa *mau chán nhất phố*.
+trung | BI.dung.sm@-.4 =Ô_tô_đồ_chơi@.45,.1*2.4 | Có món mới, Bi ôm ngủ, ôm ăn, *ôm đi vệ sinh*.
+trung | BI.dung.bn@-.4 =Hộp_quà@.45,.1*1.8 | Ba ngày sau, có món mới hơn. Món cũ... *lăn vô gầm giường*.
+trung | %Đàn_chuột@.3,.1*1.4 =Ô_tô_đồ_chơi@-.4,.1*1.8 | Dưới gầm giường của Bi, có cả *một thành phố*. Có thị trưởng luôn.
+trung | ME.noi.gi@-.4 BI.dung.ng@.45 | Mẹ hỏi: Đồ chơi đâu hết rồi? Bi nói: *Chắc nó tự đi*. Mà thiệt, nó tự đi thiệt.
+PN:mit trung | MI.dung.sm@0^cam=Gấu_bông | Mít thì khác. Mít có đúng *một con gấu*. Sáu năm. Sứt một tai.
+# rac
+PN:mit~toi trung | BI.dung.nt@-.4^cam=Gấu_bông MI.dung.ct@.45 | Bữa đó Bi dọn phòng. Thấy con gấu cũ mèm, Bi tưởng đồ bỏ, *cất luôn vô kho*.
+PN:mit~sang trung! | MI.khoc.kh@0 | Sáng ra, Mít khóc *muốn sập nhà*: Gấu của em đâu! !!HU HU HU!
+trung | BI.dung.xiu@0 | Bi chạy ra kho. Cửa kho mở toang. *Con gấu không còn ở đó*.
+trung | BI.noi.so@-.4 TI.dung.nn@.45 | Tí nói: Chết! Đồ chơi mà bị bỏ vô kho là nó tưởng *mình thành đồ cũ rồi*. Năm giờ nó sẽ ra đường!
+trung | TI.noi.so@0 | Mà đúng sáu giờ, *chuyến tàu cuối* sẽ chở hết đồ chơi không ai gọi... đi mất. !!6 GIỜ!
+# khung
+NT~chieu rong! | BI.chay.gao@-.6^di.5 MI.chay.kh@0^di.5 TI.chay.so@.6^di.5 | Năm giờ. Ba đứa lao ra ngã tư. Và... *ôi trời ơi*.
+rong | =Gấu_bông@-.9,.1*1.6 =Gấu_bông@-.3,-.1*1.6 =Gấu_bông@.3,.1*1.6 =Gấu_bông@.9,-.1*1.6 | Gấu. Gấu. Toàn là gấu! Con nào cũng *sứt một tai*!
+trung | MI.noi.gao@0 | Mít gọi: Gấu ơi! *Bốn trăm con quay lại*.
+trung | BI.noi.so@-.4 MI.dung.kh@.45 | Bi hỏi: Nó tên gì? Phải gọi đúng tên nó mới về! Mít mếu máo: Em hứa *không nói cho ai biết*.
+trung | MI.noi.ng@-.35 BI.dung.nt@.4 | Mít ghé tai Bi, thì thầm. Mắt Bi tròn xoe. *Tên gì kỳ vậy*?
+rong | BI.noi.gao@-.4 MI.noi.gao@.4 | Hai anh em vừa chạy vừa gọi. Năm rưỡi. Năm giờ bốn lăm. *Khản cả tiếng*.
+trung | BV.noi.gao@-.4^cam=Còi BI.dung.so@.45 | Bác bảo vệ la: Coi chừng! Đừng giẫm lên *đoàn quân nhựa*! Tụi nó đi ngang mất mười phút.
+trung | =Tàu_hỏa@.1,-.4*1 =Lính_gỗ@-.7,.3*1.2 | Xa xa, còi tàu vang lên. Đồ chơi bắt đầu *xếp hàng lên tàu*. !!TU TU!
+trung | =Búp_bê@-.4,.1*1.8^di.1 =Ô_tô_đồ_chơi@.4,.1*1.8^di.1 | Con nào con nấy, cứ đi một bước lại *ngoái đầu nhìn lại một lần*.
+# lang
+trung | MI.ngoi.kh@-.35 BI.dung.buon@.4 | Mít ngồi thụp xuống lề đường: Nó tưởng em *không thương nó nữa*.
+can | BI.dung.buon^than | Bi nhìn dòng đồ chơi đi ngang. Tự hỏi, trong đó... *có bao nhiêu món là của mình*.
+# nghi
+trung | BI.dung.nt@0 | Nó không đi dạo cho vui. Nó đi *tìm chủ*. Vậy nó sẽ đi đâu?
+can! | BI.dung.nn^sang | Khoan! Nó đi tới *chỗ hồi đó mình hay chơi*!
+# giai
+CV~chieu rong! | BI.chay.gao@-.4^di.6 MI.chay.gao@.4^di.6 | Công viên! Cái *cầu trượt* màu đỏ!
+CV~chieu trung | =Cầu_trượt@.1,-.6 =Gấu_bông@-.4,.3*1.4 | Dưới chân cầu trượt, có một con gấu ngồi một mình. *Sứt tai trái*.
+trung! | MI.noi.gao@0 | Mít hét cái tên bí mật, giữa công viên: *Anh Hai Bi*! !!ANH HAI BI!
+trung *hoa | MI.om.ct@0^cam=Gấu_bông | Con gấu nhảy vô lòng Mít. Bi đứng hình. *Con gấu... tên là Bi hả*?
+trung | MI.noi.ct@-.4^cam=Gấu_bông BI.dung.nn@.45 | Mít cười: Tại hồi em mới đẻ, anh đi học. *Em ôm nó cho đỡ nhớ anh*.
+can | BI.dung.kh | Bi quay mặt đi. *Bụi quá*.
+trung | BI.dung.nn@.4 =Lính_gỗ@-.4,.1*1.6 | Rồi Bi thấy sau gốc cây, có một người lính gỗ. *Còn một chân*. Đứng gác, thẳng tưng.
+trung | BI.quy.nt@.4 =Lính_gỗ@-.35,.1*1.8 | Bi lại gần. Trên áo nó có chữ khắc nguệch ngoạc: *Của Bi. Cấm lấy*.
+trung | BI.noi.so@0 | Tên nó là gì? Còi tàu hú lần cuối. Tên gì ta? *Tên gì ta*! !!TU TU TU!
+can! | BI.noi.gao | *Đại tướng Cơm Nguội*! !!CƠM NGUỘI!
+trung *sang | =Lính_gỗ@-.35,.1*2^nhay BI.dung.kh@.45 | Người lính gỗ giật mình. Nó giơ tay lên trán. *Chào*. Năm năm rồi, nó vẫn gác đúng chỗ đó.
+trung | BI.om.kh@0^cam=Lính_gỗ | Bi ôm nó vô lòng: *Hết ca gác rồi. Về nhà*.
+# ket
+PN trung | BI.dung.ct@-.4^cam=Hộp_đồ_nghề =Lính_gỗ@.45,.1*1.8 | Tối đó, bố với Bi làm cho Đại tướng *một cái chân mới*. Hơi dài hơn chân kia.
+NT~chieu rong | H1.nhay.ct@-.7^nhay =Búp_bê@-.2,.1*1.6 H2.nhay.ct@.4^nhay =Gấu_bông@.9,.1*1.6 | Còn mấy món không ai gọi, Bi rủ cả lớp ra ngã tư, *đặt tên mới cho từng món*.
+trung | EB.dung.ct@0^cam=Ô_tô_đồ_chơi | Đứa nào chưa có đồ chơi, *dắt một món về*. Chuyến tàu sáu giờ, dần dần chạy không.
+NT~chieu trung | HX.nhin.nt@0 | Chỉ còn một con ngựa gỗ, chiều nào cũng đứng đợi. Rồi bữa đó, có người lén ra ngã tư, *nhìn trước nhìn sau*.
+trung | HX.noi.ng@.35 =Xe_trượt@-.4,.1*1.2 | Ông hàng xóm cúi xuống, nói nhỏ xíu: Phi... *Phi Phi Công Chúa ơi*.
+can! | HX.dung.xiu | Ông ngẩng lên. *Cả phố đang đứng nghe*. !!PHI PHI CÔNG CHÚA! +.5s

@@ -1,0 +1,68 @@
+tap: 75
+ten: Sinh nhật gửi tiết kiệm
+tieude: Gửi sinh nhật vào ngân hàng, ông cụ để dành 31 cái chưa thổi nến 🎂🏦 Bi Đến Rồi tập 75
+mota: Ở thị trấn này, ngày sinh nhật được gửi tiết kiệm để dành. Bi dụ Mít gửi sinh nhật lấy lãi, rồi gặp ông cụ có cuốn sổ 31 cái sinh nhật chưa xài, mà nửa đêm nay là hết hạn...\nSinh nhật gần nhất của bạn, ai chúc bạn đầu tiên?
+tukhoa: sinh nhật, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, phim ngắn 3d, shorts hoạt hình, ông cụ neo đơn, tiết kiệm
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #SinhNhat #Shorts
+ghim: Ai có sinh nhật tháng này điểm danh, cả xóm vô chúc nè 🎂🎉
+bia: SINH NHẬT/GỬI TIẾT KIỆM
+bia_canh: 3
+# mo
+PK trung+ | N3.dung.buon@-.35 =Bánh_sinh_nhật@.45,.2*1.8 | Có năm nào sinh nhật bạn mà... *ai cũng bận* không?
+NH trung | N3.dung.ct@-.4^cam=Bánh_sinh_nhật NVN.dung.cm@.45 | Ở thị trấn của Bi, không sao hết. Đem ra ngân hàng, *gửi lại*.
+trung! *phao | N3.nhay.ct@0^nhay | Bữa nào vui, rút ra *ăn sinh nhật tiếp*! !!TING!
+# vd
+NH trung | N4.dung.sm@0^cam=Sổ_tiết_kiệm | Cô này gửi mười năm liền. Hỏi tuổi, cô nói: *Hai mươi tám*. Sổ còn đây, đếm đi.
+trung | TE.dung.ct@-.4 NVN.dung.nt@.45 | Tèo cũng gửi. Vì thêm một tuổi là phải *lên lớp*. Tèo thấy lớp này được rồi.
+SC trung | LS.an.sm@-.35 =Bánh_sinh_nhật@.5,.1*1.8 | Chú lực sĩ để dành cả năm, rút một lượt. *Để được ăn bánh kem mà không ai la*.
+NX trung | HX.dung.th@0^cam=Sổ_tiết_kiệm | Ông hàng xóm gửi để lấy lãi. Mười năm, lãi được thêm *ba cái sinh nhật*.
+trung | HX.ngoi.buon@-.35 =Bánh_sinh_nhật@.45,.2*1.5 | Ông mở tiệc luôn ba ngày. *Không ai tới*. Tại ông thu vé.
+VP trung | GD.noi.ct@-.4 N5.dung.xiu@.45 | Còn ông giám đốc, tuần nào cũng rút. Nhân viên góp quà *tới cháy túi*.
+trung | BL.dung.cm@0^cam=Sổ_tiết_kiệm | Bà cụ gửi một cái, để dành cho ông. Vì hai ông bà *thích thổi chung*.
+# bi
+PK can | BI.dung.ct | Còn Bi, với Bi thì sinh nhật là... *quà*.
+trung | BI.dem.sm@-.4 =Hộp_quà@.45,.1*2.2 | Người ta hát, Bi nhìn quà. Người ta chúc, *Bi lắc thử hộp quà*.
+trung | TI.noi.gi@-.4 BI.dung.ng@.45 | Tí hỏi: Hôm qua tớ chúc cậu câu gì? Bi nói: *Cậu tặng tớ cái còi*.
+NH trung | BI.nhin.cg@-.4 NVN.dung.cm@.45 | Rồi Bi đọc thấy tấm bảng: Gửi một sinh nhật, *lãi một món quà*. Mắt Bi sáng lên.
+# rac
+PK trung | MI.dung.ct@0^cam=Bánh_sinh_nhật | Mà sinh nhật Bi thì còn lâu. Chỉ có Mít. *Ngày mai, Mít sáu tuổi*.
+trung | BI.noi.cg@-.4 MI.dung.nt@.45 | Bi dụ: Em gửi đi! Sang năm rút, được *hai hộp quà lận*! Mít chớp mắt: Hai hộp hả?
+NH trung | NVN.dung.cm@-.4^cam=Sổ_tiết_kiệm MI.dung.ct@.45 | Hai anh em ra ngân hàng. *Cộp*! Đóng dấu. Sinh nhật của Mít nằm trong sổ. !!CỘP!
+PK~sang trung | MI.dung.nt@0 | Sáng hôm sau, Mít dậy sớm, mặc áo đẹp, *ngồi chờ*.
+trung | ME.di.bt@-.4^di.2 MI.dung.buon@.45 | Mẹ đi ngang: Con ăn sáng chưa? Bố đi ngang: *Bố đi làm nha*. Không ai nhớ gì hết.
+trung | MI.noi.kh@-.35 BI.dung.ng@.4 | Mít lí nhí: Anh Hai ơi... em không cần hai hộp nữa. *Em cần ai chúc em một câu*.
+# khung
+NH trung! | BI.chay.so@-.35^di.5 MI.chay.kh@.3^di.5 | Bi thấy trong bụng *nhồn nhột*. Bi dắt Mít chạy ra ngân hàng rút lại!
+NH trung | OC.dung.buon@.4^cam=Sổ_tiết_kiệm BI.dung.nt@-.4 | Đứng trước quầy là một ông cụ. Sổ của ông... *dày như cuốn từ điển*.
+trung | NVN.noi.nn@0^cam=Sổ_tiết_kiệm | Cô nhân viên lật: Ông ơi, ông gửi *ba mươi mốt cái sinh nhật*?
+trung | OC.noi.cm@0 | Ông gật: Năm nào con tôi cũng bận. Nó nói sang năm nó về. *Nên tôi để dành*.
+trung | NVN.noi.so@-.4 OC.dung.nn@.45 | Cô nhân viên tái mặt: Mà ông ơi, sổ này *hết hạn nửa đêm nay*. Không rút là mất hết!
+trung | OC.dung.buon@0^cam=Sổ_tiết_kiệm | Ông nhìn cuốn sổ, cười hiền: Thôi con. Một mình tôi, *thổi nến chi cho mệt*. !!CÒN 5 TIẾNG!
+trung | NVN.noi.buon@0 | Cô nói thêm: Với lại, luật là mỗi cái sinh nhật, phải có *ít nhất một người khách*.
+# lang
+trung | MI.dung.kh@-.35 OC.di.buon@.4^di.2 | Ông cụ chống gậy đi về. Mít nhìn theo: Ông có *ba mươi mốt cái*. Mà ông buồn hơn em nữa.
+can | BI.dung.buon^than | Bi nhớ tới mấy hộp quà của mình. Hộp nào Bi cũng nhớ. *Người tặng thì không*.
+# nghi
+can | BI.dem.nt | Ba mươi mốt cái sinh nhật. Ba mươi mốt người khách. Năm tiếng đồng hồ...
+can! | BI.dung.tinh^sang | Khoan! Phố mình có *bao nhiêu nhà*?
+# giai
+PC~chieu trung! | BI.noi.gao@0^cam=Loa_cầm_tay | Bà con ơi! Tối nay có *ba mươi mốt cái sinh nhật*! Ai rảnh không! !!SINH NHẬT!
+trung | BMI.noi.xiu@-.4 BI.dung.ct@.45 | Ông bán bánh mì hỏi: Bao nhiêu bánh? Bi nói số. *Ông ngồi xuống luôn*.
+BM rong! | BMI.dung.gao@-.7^cam=Ổ_bánh_mì ME.dung.gao@0^cam=Bánh_sinh_nhật CK.dung.gao@.7^cam=Bánh_sinh_nhật | Cả phố nướng bánh! Bánh kem. Bánh bao. Bánh mì. Có người đem *bánh xe*, nói cho đủ số.
+TX~toi trung | OC.dung.nn@.35 =Bánh_sinh_nhật@-.45,.2*1.6 | Tám giờ tối, ông cụ mở cửa. Ngoài cửa là *cả một con phố*.
+rong *phao | N5.votay.ct@-1 BI.votay.ct@-.5 OC.dung.kh@0 MI.nhay.ct@.5^nhay HX.votay.ng@1 | Sinh nhật vui vẻ, *lần thứ nhất*! Ông thổi nến. Phù! !!PHÙ!
+trung *phao | OC.dung.ct@-.35 =Bánh_sinh_nhật@.45,.2*1.8 | Lần thứ hai! Lần thứ ba! Lần thứ mười! *Ông thổi muốn hụt hơi*.
+trung | LS.dung.gao@-.4 OC.omb.ct@.45 | Tới cái thứ hai mươi, chú lực sĩ *thổi giùm*. Bay luôn cái bánh.
+trung | HX.noi.ng@-.4^cam=Hộp_quà OC.dung.ct@.45 | Ông hàng xóm đưa hộp quà, nói lí nhí: *Lần này tôi không thu vé*.
+trung | =Đồng_hồ_treo_tường@-.35,.0/.9*1.8 BI.dung.so@.45 | Mười một giờ năm mươi. Ba mươi cái rồi. *Còn một cái cuối*!
+trung | OC.quy.cm@-.35 MI.dung.nn@.4 | Ông cụ nhìn quanh. Rồi ông cúi xuống trước mặt Mít: *Hồi sáng, con khóc phải không*?
+trung | OC.noi.cm@-.35^cam=Bánh_sinh_nhật MI.dung.ct@.4 | Cái cuối này, *ông với con thổi chung* nha?
+trung! *phao | MI.nhay.ct@-.35^nhay OC.dung.ct@.4 | Một, hai, ba... *Phù*! !!PHÙ!
+trung *lapl | BI.om.kh@-.2 MI.om.ct@.25 | Bi ôm Mít: Chúc mừng sinh nhật em. *Câu này không có quà*. Mà Mít cười tươi nhất đêm.
+# ket
+TX~sang trung | N12.dung.kh@-.4^cam=Vali OC.dung.nn@.45 | Sáng ra, có người kéo vali đứng trước cửa: Ba ơi. Con nghe nói tối qua... *con về trễ*.
+trung | OC.noi.cm@0 | Ông cụ cười: Trễ gì. Còn miếng bánh. *Ba để dành cho con nè*.
+NH trung | NVN.dung.ct@-.4^cam=Sổ_tiết_kiệm BI.dung.ct@.45 | Còn Bi thì mở một cuốn sổ mới. Không gửi sinh nhật nữa. Bi gửi... *lời chúc*.
+trung | BI.dung.xiu@0*1.05 | Chỉ có điều, đêm đó Bi ăn đủ *ba mươi mốt miếng bánh*.
+NH trung | BI.noi.xiu@-.4 NVN.dung.nt@.45 | Hôm sau, Bi lại ra ngân hàng, ôm bụng, hỏi nhỏ: Cô ơi...
+can! | BI.noi.xiu | Ở đây có nhận gửi... *cái bụng* không ạ? !!ỢỢỢ! +.5s

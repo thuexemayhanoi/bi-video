@@ -44,8 +44,8 @@ PN~toi trung | BIN.ngu.bn@.3 =Giường@.3,-.3 | Bi cũng nghe, mơ mơ màng m�
 trung | BIN.dung.bn@0 | Mí mắt Bi nặng như chì. Giờ của mèo mà. *Còn mười sáu tiếng nữa*.
 NX~dem rong | =Cửa_gỗ@0,-.2^khoi | Mà dưới khe cửa nhà ông hàng xóm, có cái gì đó... *xám xám bò ra*.
 trung | %Mèo_mướp@0,.1*2.8 | Con mèo trên giường Bi hé một mắt. Thấy khói. Rồi... *nhắm lại*.
-can! *rung | %Tương,_chó_của_Bi@0,.1*3.4^nhay | Tương cào cửa. Tương kéo dây. *Kéo muốn đứt cổ*!
-NX~toi trung | HX.ngu.bn@.3 =Bếp_ga@-.5,-.1^lua | Ông quên tắt bếp. Khói đầy nhà. Mà ông thì... *vẫn ngủ*. !!CHÁY!
+can! *rung | %Tương,_chó_của_Bi@0,.1*1.8^nhay | Tương cào cửa. Tương kéo dây. *Kéo muốn đứt cổ*!
+NX~toi trung | HX.ngu.bn@.75 =Bếp_ga@-.8,-.3^lua | Ông quên tắt bếp. Khói đầy nhà. Mà ông thì... *vẫn ngủ*. !!CHÁY!
 # lang
 PN~toi trung | BIN.dung.bn@0 | Tiếng sủa nhỏ dần. *Khàn đặc*. Rồi im bặt.
 can | BIN.dung.nt | Trong bóng tối, Bi mở mắt. Có gì đó... *sai sai*.
@@ -56,7 +56,7 @@ can! | BIN.dung.nn^sang | Khoan! Ba giờ sáng, Tương *chưa bao giờ thức
 SN~dem trung! | BIN.chay.so@0^di.6 | Bi tự vả một cái cho tỉnh, nhào ra khỏi giường! !!DẬY!
 NX~dem trung | BIN.dung.so@-.4 %Tương,_chó_của_Bi@.45,.1*1.8^nhay | Tương thấy Bi, *quẫy đuôi một cái*, rồi lao thẳng vô cửa!
 trung! | BIN.noi.gao@0^cam=Loa_cầm_tay | Bi hét khắp phố: *Cháy! Cháy nhà! Dậy đi bà con*! !!CHÁY!
-trung! | MEN.chay.so@-.4^di.5^cam=Xô_nước MIN.chay.so@.45^di.5^cam=Cốc_nước | Mẹ xách xô nước. Mít xách... *ly nước*. Có gì xài nấy!
+trung! | MEN.chay.so@-.75^di.2^cam=Xô_nước MIN.chay.so@.6^di.2^cam=Cốc_nước | Mẹ xách xô nước. Mít xách... *ly nước*. Có gì xài nấy!
 PC~dem rong! | N5.chay.so@-.7^di.5^cam=Xô_nước N1.chay.so@0^di.5^cam=Xô_nước BO.chay.so@.7^di.5^cam=Bình_chữa_cháy | Người nuôi gà dậy trước. Người nuôi mèo dậy sau. *Người nuôi rùa... đang tới*.
 NX~toi trung! | BO.dung.gao@-.35^cam=Bình_chữa_cháy =Bếp_ga@.45,-.1^khoi | Bố xịt! Lửa *tắt ngúm*! !!XÈOOO!
 trung | %Tương,_chó_của_Bi@-.4,.1*1.8 HX.dung.xiu@.45^khet | Tương cắn ống quần ông hàng xóm, *lôi ra tận sân*.

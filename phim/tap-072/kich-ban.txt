@@ -1,0 +1,74 @@
+tap: 72
+ten: Ngủ mới lớn
+tieude: Trẻ con chỉ lớn khi ngủ đủ, Bi thức khuya nên nhỏ bằng búp bê 📏😴 Bi Đến Rồi tập 72
+mota: Ở phố này, trẻ con ngủ đủ thì lớn, thức khuya thì nhỏ lại. Bi trùm chăn đọc truyện tranh cả tuần, và sáng hôm chụp ảnh cả lớp, Bi chỉ còn cao bằng con búp bê...\nHồi nhỏ bạn hay thức khuya làm gì?
+tukhoa: thức khuya, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, phim ngắn 3d, shorts hoạt hình, ngủ đủ giấc, truyện tranh
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #ThucKhuya #Shorts
+ghim: Hồi nhỏ thức khuya vì truyện, giờ thức khuya vì điện thoại, hèn gì tôi lùn hoài 📏😭
+bia: THỨC KHUYA/LÀ NHỎ LẠI
+bia_canh: 3
+# mo
+PN~toi trung+ | N4.noi.gi@-.4 H1.dung.nt@.45 | Hồi nhỏ, ai cũng nghe câu này: Ngủ sớm đi, *cho mau lớn*!
+trung | H1.dung.ct@0 | Tưởng người lớn hù thôi hả?
+trung! | H1.nhay.ct@0^nhay^to.5 | Ở phố của Bi, là *thiệt*! Ngủ một đêm, *cao lên liền*! !!VỤT!
+# vd
+PK~sang trung | EB.dung.ct@.35*1.3 N4.dung.xiu@-.45 | Em bé này ngủ hai mươi tiếng một ngày. Sáng nào mẹ cũng phải *mua tã mới*.
+ST trung | TIH.dung.th@.35*1.25 H2.dung.nn@-.45 | Tí ngủ từ tám giờ tối. Hè xong, đi ngang cổng trường phải *cúi đầu*.
+trung | N4.dung.xiu@0^cam=Áo_mưa | Quần áo con nít thì khỏi mua dài. *Mua buổi sáng, chật buổi chiều*.
+SC trung | LS.noi.th@0 | Chú lực sĩ khoe: Hồi nhỏ chú ngủ bỏ cả ăn tối, bỏ cả ăn sáng, *dậy ăn trưa luôn hai phần*.
+LH trung | CG.noi.ng@0*.8 | Cô giáo trẻ thì nhỏ xíu. Cô thở dài: Hồi đó cô mê đọc truyện quá. *Giờ với không tới bảng*.
+trung | CG.viet.ct@0*.8 =Ghế_gỗ@.0,.1*.8 | Cô phải kê ghế. Mà ghế cũng *là ghế mẫu giáo*.
+PC trung | HX.dung.gi@-.4 H3.dung.so@.45 | Người lớn thì hết lớn rồi. Ngủ nhiều chỉ... *to bụng ra thôi*. Ông hàng xóm không thích nói chuyện này.
+# bi
+PN~toi can | BIN.dung.ct | Còn Bi. Đúng tám giờ, Bi đánh răng. *Ngoan lắm*.
+trung | BIN.ngu.cm@0 =Giường@0,-.3 | Tám rưỡi, Bi nằm im. Mẹ tắt đèn, *đóng cửa*.
+PN~dem trung! | BIN.ngoi.ct@-.3^cam=Đèn_pin =Truyện_tranh@.5,.2*2 | Tám giờ ba mươi mốt. Đèn pin bật! *Truyện tranh mở*! !!TÁCH!
+trung | BIN.dung.sm@0^cam=Truyện_tranh | Một chương nữa thôi. Rồi ngủ. *Một chương nữa thôi nha*.
+can | BIN.dung.xiu^cam=Truyện_tranh | Bi nói câu đó *mười bảy lần*. Trời sáng.
+trung | BO.noi.gi@-.4 BIN.dung.ng@.45*.95 | Bố gõ cửa: Sao còn sáng đèn? Bi nói: Dạ, *đom đóm đó bố*.
+# rac
+PN~sang trung | BIN.dung.nt@0*.92 | Sáng thứ hai, Bi thấy cái quần *hơi rộng*.
+trung | BIH.dung.nt@0*.8 | Thứ ba, ngồi vô bàn, *chân không chạm đất*.
+LH trung | TIH.dung.nn@-.4*1.2 BIH.dung.ct@.45*.65 | Thứ tư, Tí cúi xuống hỏi: Ủa, *cậu đang quỳ hả*?
+trung | BIH.dung.ct@.4*.55 TN.nhin.nt@-.4 | Mà Bi thấy cũng vui. Thầy nhìn quanh lớp, *không thấy Bi đâu mà kêu lên bảng*.
+trung | BIH.dung.th@0*.5 | Đá bóng thì khỏi nói. Bi chui lọt *giữa hai chân thủ môn*.
+BE trung | BI.an.sm@-.35*.55 =Bánh_bao@.4,.1*3 | Một cái bánh bao, *ăn từ sáng tới tối chưa hết*.
+trung | MI.dung.th@-.35 BI.dung.gi@.45*.55 | Chỉ có Mít là vui quá mức. Mít cúi xuống, xoa đầu Bi: Từ nay, gọi là *chị Hai* nha!
+# khung
+LH trung | CG.noi.ct@0*.8^cam=Máy_ảnh | Chiều thứ năm, cô giáo dặn: Sáng mai chụp ảnh cả lớp. *Cả năm chỉ có một tấm*!
+PN~dem trung | BIN.dung.nt@0*.5 | Bi định ngủ sớm. Thiệt! Mà cuốn truyện mới còn đúng... *chương cuối*.
+PN~sang trung! | BIN.dung.xiu@-.35*.25 =Đồng_hồ_báo_thức_biết_nói@.4,.1*2 | Sáng thứ sáu. Bi mở mắt. Cái đồng hồ... *cao hơn Bi*! !!Á Á Á!
+trung | BIN.noi.gao@0*.25 | Mẹ ơi! Mẹ không nghe. Tiếng Bi bây giờ, *nhỏ như tiếng muỗi*.
+trung | =Chăn_bông@0,-.2 BIN.treo.xiu@0,.4*.25 | Bi leo xuống giường. Leo *mất nửa tiếng*.
+trung | BIN.day.xiu@-.3*.25 =Bàn_chải_đánh_răng@.3,.1*2.4 | Đánh răng thì cái bàn chải *to như cây chổi*. Bi quét được đúng một cái răng.
+trung | ME.nhin.nt@-.4 BO.dung.nt@.45 | Mẹ lật chăn: Ủa, Bi đi học sớm dữ ta? Rồi mẹ *đi mất tiêu*.
+trung! | %Mèo_mướp@0,.1*3.2 | Chỉ có một người thấy Bi. Người đó có ria mép. Và đang *liếm mép*. !!MEO!
+trung! | BIN.chay.gao@-.5*.25^di.6 %Mèo_mướp@.45,.1*2.4 | Chạy! Con mèo tưởng Bi là *đồ chơi mới*!
+trung | BIN.dung.so@0*.25 =Đôi_dép_tổ_ong@.0,.45*2 | Bi chui tọt vô chiếc dép của bố. *Mùi kinh khủng*. Mà mèo cũng chê.
+ST trung | CG.noi.nt@0*.8^cam=Máy_ảnh | Ở trường, cô giáo đếm: Thiếu một bạn. *Bi đâu rồi các em*?
+# lang
+PN trung | BIN.ngoi.buon@0*.25 | Bi ngồi trong chiếc dép, nhắm tịt mắt. Ngủ đi! Ngủ đi thì mới lớn! Mà càng ép, *mắt càng mở to*.
+can | BIN.dung.buon^than | Cả tuần tìm cách để thức. Bây giờ... *năn nỉ cũng không ngủ được*.
+# nghi
+trung | MI.dung.nt@0 | Rồi có tiếng bước chân. Mít *quên hộp bút*, chạy về lấy.
+trung | MI.nhin.nn@-.35 BIN.vay.gao@.45*.25 | Mít nhìn xuống chiếc dép: Ơ... *anh Hai*?
+trung | MI.noi.cm@0 | Mít nói: Tối nào em khó ngủ, *anh đọc truyện cho em nghe*. Em nghe hai trang là ngủ à.
+can! | BIN.dung.nn^sang | Khoan! Truyện đọc một mình thì tỉnh. Mà *nghe người khác đọc*...
+# giai
+PN trung | MI.ngoi.ct@.35^cam=Truyện_tranh BIN.ngu.ct@-.4*.25 | Mít đặt Bi lên gối, mở cuốn truyện ra. Mít mới *biết đánh vần*.
+trung | MI.noi.nt@0^cam=Truyện_tranh | Siêu... nhân... bờ... ay... bay. *Bay*. Lờ... ên... lên. *Lên*.
+trung | BIN.ngap.ngap@0*.3 | Mí mắt Bi sụp xuống một chút.
+trung | MI.noi.nt@0^cam=Truyện_tranh | Bầu... trời... huyền... *ơ, chữ này chưa học*. Để em đánh vần lại từ đầu.
+trung! | BIN.ngu.ct@0*.35 | *Khò*. Chưa hết một trang. !!KHÒ KHÒ KHÒ!
+rong *sang | BIN.ngu.ct@.0*.7 =Giường@0,-.3 MI.dung.nn@-.8 | Bi ngủ một mạch *ba ngày ba đêm*. Mít ngồi canh, không cho con mèo vô.
+trung | ME.dung.nt@-.4 MI.noi.ct@.45 | Mẹ hỏi: Bi đâu? Mít suỵt một cái: *Anh Hai đang lớn. Mẹ nói nhỏ thôi*.
+PN~sang trung! | BIN.nhay.ct@0*1.1^nhay | Sáng thứ hai, Bi bật dậy. Chân chạm đất! Đầu *đụng cái đèn*! !!CỐP!
+# ket
+ST~sang trung | BIH.chay.buon@0^di.5 | Bi chạy tới trường. Chắc ảnh chụp xong rồi. *Cả năm chỉ có một tấm*.
+trung | CG.dung.ct@-.4*.8^cam=Máy_ảnh BIH.dung.nn@.45 | Cô giáo đứng đó, máy ảnh còn nguyên: Cả lớp nói, thiếu Bi thì *không chụp*.
+trung | TIH.noi.ct@-.4*1.2 BIH.dung.ct@.45 | Tí cười: Để trống một chỗ mấy bữa nay đó. *Đứa nào đứng vô là tớ đẩy ra*.
+rong *lapl | H1.dung.ct@-1 TIH.dung.ct@-.5*1.15 BIH.dung.ct@0 H2.dung.ct@.5 TEH.dung.ct@1 | Một, hai, ba! *Cười lên*! !!TÁCH!
+PN~toi trung | MI.ngoi.ct@.35^cam=Truyện_tranh BIN.ngu.ct@-.4 | Từ đó, tối nào Mít cũng đọc cho Bi nghe. *Đọc giỏi lên từng ngày*. Bi thì chưa bao giờ nghe hết trang hai.
+PK trung | MI.dung.th@-.4*1.15 BI.dung.nt@.45 | Chỉ có một chuyện hơi rắc rối. Mít canh Bi ngủ, Mít *cũng ngủ theo*. Ba ngày.
+trung | MI.noi.th@-.4*1.25 BI.dung.xiu@.45 | Giờ Mít cao hơn Bi *nửa cái đầu*.
+can! | MI.noi.cg | Mít khoanh tay: Út ơi! *Rót cho chị Hai ly nước*! !!ÚT ƠI! +.5s

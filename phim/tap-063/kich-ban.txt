@@ -26,7 +26,7 @@ trung | TN.noi.gi@-.4 BIH.dung.ng@.45 | Thầy hỏi: Hôm qua học gì? Bi đ�
 ST trung | TI.dung.gi@-.4^cam=Đôi_dép_tổ_ong BIH.dung.sm@.45 | Bi ngửi dép của Tí, *quên luôn trận bóng thua mười không*.
 can | BIH.dung.cg^sang | Rồi Bi phát hiện: Quên... *cũng xài được* chứ bộ!
 trung | BIH.dung.so@0^cam=Bài_kiểm_tra^chu=1 | Bài kiểm tra được một điểm. Bi đưa lên mũi hít một cái. *Hết buồn*!
-PC trung | BI.dung.ct@-.4^cam=Bài_kiểm_tra TE.dung.ct@.45 | Mẹ la, hít. Té xe, hít. *Tèo chọc, hít luôn thằng Tèo*.
+PC trung | BI.dung.ct@-.4^cam=Bài_kiểm_tra^chu=1 TE.dung.ct@.45 | Mẹ la, hít. Té xe, hít. *Tèo chọc, hít luôn thằng Tèo*.
 trung | BI.dung.th@0 | Chuyện buồn nào Bi cũng hít cho bằng hết. *Người nhẹ tênh*.
 # rac
 DL trung | BI.di.ct@0^di.4^cam=Ba_lô | Nghỉ lễ, Bi về quê thăm bà ngoại. Đi giữa đường, *lòng vui phơi phới*.
@@ -47,7 +47,7 @@ trung | BI.dung.nt@-.45 BA.dung.nt@.45 | Bi nhìn cái bà trước mặt. Thấ
 trung | BA.noi.bt@-.4 BI.noi.bt@.45 | Hai người lạ, đứng giữa nhà. *Cháu ngồi chơi. Dạ, cháu cảm ơn bà*.
 NB~chieu trung | BI.ngoi.buon@0 | Trời sụp tối. Bi ngồi ngoài hiên. Tự nhiên thấy *nhớ một người*, mà không biết là ai.
 # lang
-trung | =Bài_kiểm_tra@0,.0*2.6 | Bi moi trong túi ra bài kiểm tra. *Một điểm*? Của ai vậy ta?
+trung | =Bài_kiểm_tra@0,.0*2.6^chu=1 | Bi moi trong túi ra bài kiểm tra. *Một điểm*? Của ai vậy ta?
 can | BI.dung.buon^than | Bi chợt hiểu. Hít cho hết chuyện buồn... Hóa ra *chuyện vui cũng đi theo*.
 # nghi
 trung | BI.dung.nt@-.4 =Nồi_canh@.45,.1*2^khoi | Bụng Bi kêu. Bi nhìn nồi canh. Mũi thì lấy đi. Vậy... *cái miệng thì sao*?
@@ -55,7 +55,7 @@ can | BI.dung.nn^sang | Khoan! Từ nãy tới giờ, *đã ai ăn miếng nào 
 # giai
 NB trung | BI.an.nt@0^bitmui^cam=Bát_đũa | Bi bịt mũi, múc một muỗng. Húp một cái.
 trung! *lapl | BI.dung.ct@0^sang | Nóng! Ngọt! Bùi! Rồi... *Bà! Bà ngoại*! !!NHỚ RỒI!
-NB~nho rong | BI.chay.ct@-.5^di.5^tre.8 BA.di.cm@.4 | Bắt cá. Trèo ổi. Bà quạt cho ngủ trưa. *Về hết*! Ùa về một lượt!
+NB~nho rong | BI.nhay.ct@-.5^nhay^tre.8 BA.dung.cm@.45 | Bắt cá. Trèo ổi. Bà quạt cho ngủ trưa. *Về hết*! Ùa về một lượt!
 NB trung | BI.noi.gao@-.4^cam=Bát_đũa BA.dung.nt@.45 | Bi chạy tới: Bà ơi, bà ăn một miếng! *Bịt mũi lại rồi ăn*!
 trung | BA.noi.nt@0 | Bà ngần ngại: Ai lại ăn trước khách. Bi năn nỉ: *Một miếng thôi bà*!
 trung | BA.an.bt@0^cam=Bát_đũa | Bà húp một muỗng. Bà nhai chậm chậm.
@@ -67,7 +67,7 @@ PC trung | N5.noi.ct@0 | Chuyện đồn về phố. Người ta rủ nhau *nế
 trung | N5.dung.xiu@.4^cam=Tô_phở CBU.dung.ng@-.4 | Bác kia nếm phở, nhớ ra hết: Khoan! Tháng này tôi ăn *tám mươi tô*?
 CV trung | N3.dung.ct@-.4 N4.dung.ct@.45 | Anh kia nếm bánh người yêu làm. Nhớ hết *bốn mươi lần tỏ tình*. Anh quỳ xuống lần thứ bốn mươi mốt.
 NX trung | HX.dung.so@0 | Ông hàng xóm lỡ ăn cái kẹo, *nhớ ra hết nợ*. Ông trả, mặt méo xẹo.
-NB trung | BI.dung.nt@0^cam=Bài_kiểm_tra | Bi cũng nếm lại. Nhớ cả bài một điểm. *Buồn thiệt*. Mà thôi, của mình mà.
+NB trung | BI.dung.nt@0^cam=Bài_kiểm_tra^chu=1 | Bi cũng nếm lại. Nhớ cả bài một điểm. *Buồn thiệt*. Mà thôi, của mình mà.
 PK trung | BI.noi.ct@-.4^cam=Nồi_canh ME.dung.ct@.45 | Bi xách nồi canh về cho mẹ: Mẹ nếm đi, *bà nấu đó*!
 trung | ME.an.sm@0^cam=Bát_đũa | Mẹ húp một muỗng, rưng rưng: Đúng là canh của ngoại. Mẹ *nhớ hồi mẹ còn nhỏ*...
 can | ME.dung.nt | Mẹ húp thêm một muỗng. Rồi mẹ... *nhíu mày*.

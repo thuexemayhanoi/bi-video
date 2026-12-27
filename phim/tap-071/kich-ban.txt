@@ -1,0 +1,71 @@
+tap: 71
+ten: Thối tiền bằng phút
+tieude: Mua hàng được thối lại bằng phút, Bi gom hết để đi câu với ông nội 🎣⏱️ Bi Đến Rồi tập 71
+mota: Ở chợ này, tiền thừa được thối lại bằng phút. Bi thì mua gì cũng quên lấy tiền thối. Tới buổi chiều cuối cùng đi câu với ông nội, trời sắp tối, Bi mới nhớ ra mình để quên thời gian ở khắp chợ...\nNếu được thối lại 30 phút, bạn dành cho ai?
+tukhoa: thối tiền bằng phút, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, phim ngắn 3d, shorts hoạt hình, đi câu cá, ông nội và cháu
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #DiCauCa #Shorts
+ghim: Tôi mua ly trà đá, được thối 3 phút, đứng nghĩ xem xài gì, hết luôn 3 phút 🎣😂
+bia: THỐI TIỀN/BẰNG PHÚT
+bia_canh: 4
+# mo
+CH trung+ | N4.dung.nt@-.4^cam=Ví BR.dung.ct@.45 | Đi chợ, người ta thối tiền cho bạn bằng gì?
+trung | BR.noi.ct@-.4 =Túi_phút@.45,.1*2.2 | Ở chợ của Bi, tiền lẻ hết lâu rồi. Người ta thối bằng... *phút*.
+trung! *sang | N4.nhay.ct@0^nhay^cam=Túi_phút | Mua bó rau, thối lại *ba phút*! Muốn xài lúc nào thì xài! !!TING!
+# vd
+CH trung | BC.noi.ct@-.4 N6.dung.sm@.45^cam=Túi_phút | Cô sinh viên mua một con cá, thối mười phút. Cô đem về... *ngủ nướng*.
+trung | XO.dung.nn@0^cam=Túi_phút | Bác xe ôm mua trái ớt, thối hai giây. Bác *hắt xì một cái*, hết.
+trung | N3.dung.ct@0^cam=Chùm_ớt | Anh nhân viên trễ giờ, chạy vô chợ mua đại một trái ớt. Thối năm phút. *Vừa kịp*!
+trung | GD.dung.th@-.4^cam=Vali BR.dung.xiu@.45 | Ông giám đốc đưa tờ năm trăm nghìn, mua *một cọng hành*. Thối lại hai ngày.
+trung | GD.dung.cg@0^cam=Túi_phút | Bữa nào ông cũng mua một cọng hành. *Nhà ông thơm lắm*.
+trung | HX.dung.gi@-.4 BR.noi.gi@.45 | Ông hàng xóm thì đếm từng giây: Chị thối thiếu *hai giây* nha! Bà bán rau nói: Nãy giờ cãi mất ba phút rồi đó!
+TH trung | H1.dung.ct@-.5 H2.dung.ct@.1 CK.dung.xiu@.7 | Con nít khôn nhất. Trước giờ vô lớp, cả đám ra mua kẹo. *Giờ ra chơi dài bằng buổi chiều*.
+# bi
+CH can | BI.dung.ct | Còn Bi, Bi mua gì cũng... *quên lấy tiền thối*.
+trung! | BI.chay.ct@.3^di.6^cam=Túi_rau BR.noi.gao@-.5 | Mẹ sai mua rau. Bi chụp bó rau, *chạy vù*. Bà bán rau réo: Còn bốn phút nè con!
+TH trung! | BI.chay.ct@.3^di.6^cam=Gói_kẹo CK.noi.gao@-.5 | Mua kẹo cũng chạy. Cô chủ gọi với theo: *Bi ơi! Bảy phút*!
+trung | BI.noi.ct@0 | Bi vẫy tay, không thèm quay lại: *Khỏi thối cô ơi*!
+SN trung | ME.noi.gi@-.4 BI.dung.ng@.45 | Mẹ la: Con làm rơi thời gian khắp chợ, *biết không hả*? Dạ biết. Mà chưa bao giờ Bi thấy thiếu.
+# rac
+SN trung | ON.dung.cm@-.4^cam=Cần_câu BI.dung.ct@.45 | Hè đó, ông nội ở quê lên chơi. Ông có *cái cần câu*, cũ hơn cả bố.
+trung | ON.noi.ct@-.4 BI.dung.ct@.45 | Ông hẹn: Bữa nào rảnh, *ông cháu mình đi câu*. Dạ! Mà bữa nào Bi cũng chưa rảnh.
+trung | BI.dabong.ct@-.3 ON.ngoi.cm@.5^cam=Cần_câu | Bữa thì đá bóng. Bữa thì thả diều. *Ông ngồi hiên, chờ*.
+PK~toi trung | BO.noi.bt@-.4 BI.dung.nn@.45 | Rồi bố nói: *Sáng mai, ông về quê*.
+SN~chieu trung! | BI.chay.gao@0^di.6 | Bi giật mình, chạy ra sân. *Bốn giờ chiều rồi*! Ông ơi! Đi câu! Đi liền!
+# khung
+SB~chieu trung | ON.ngoi.cm@-.4^cam=Cần_câu BI.ngoi.ct@.45^cam=Cần_câu | Hai ông cháu ngồi trên cầu gỗ, thả câu. *Cá đâu, tới đi*!
+trung | BI.dung.nt@0 | Năm giờ. Chưa có con nào. Năm rưỡi. *Con cá lội ngang, nhìn mồi, chê*.
+trung | ON.noi.cm@-.4 BI.dung.ct@.45 | Mà vui. Ông kể chuyện hồi bố còn nhỏ, *rớt xuống sông ba lần một buổi*.
+SB~chieu rong | ON.ngoi.cm@-.4 BI.ngoi.nn@.4 | Kể mới tới lần thứ hai, thì mặt trời... *chạm mặt nước*. !!SẮP TỐI!
+trung | ON.dung.cm@-.4 BI.dung.so@.45 | Ông thở nhẹ, cuốn dây câu lại: Thôi. *Hết giờ rồi con*.
+trung | BI.noi.so@0 | Bi lục túi. Túi rỗng không. Người ta ai cũng có phút để dành. *Bi thì không có giây nào*.
+# lang
+can | BI.dung.buon^than | Cả mùa hè. Ngày nào ông cũng rảnh. *Chỉ có Bi là bận*.
+trung | ON.di.cm@-.3^di.1^cam=Cần_câu | Bi nhìn theo lưng ông. Lưng ông năm nay, *còng hơn năm ngoái*.
+# nghi
+can | BI.dung.nt | Phút của mình... mình bỏ đâu hết rồi ta?
+can! | BI.dung.nn^sang | Khoan! Bi đâu có xài. Bi... *để quên ngoài chợ* mà!
+# giai
+trung | BI.noi.gao@0 | Ông ơi, ông ngồi đây nha! *Ông đừng về nha*! !!CHỜ CON!
+CH~chieu trung! | BI.chay.so@0^di.6 | Bi chạy như bay ra chợ. Chợ đang dọn. *Người ta kéo bạt xuống rồi*!
+trung | BI.noi.so@-.4 BR.dung.nt@.45 | Cô ơi! Con quên tiền thối! Bà bán rau chống nạnh: Bữa nào?
+can | BI.noi.xiu | Dạ... *bữa nào cũng quên*.
+trung | BR.noi.cm@0^cam=Túi_phút | Bà cúi xuống gầm sạp, lôi ra một cái túi: Tôi bỏ riêng cho cậu đó. *Bốn mươi hai phút*.
+TH~chieu trung | CK.noi.ct@-.4^cam=Túi_phút BI.dung.nn@.45 | Cô tiệm kẹo cũng để dành: Bảy phút, chín phút, mười phút. *Đủ hết nè, cô đâu dám ăn gian*.
+CH~chieu trung | BC.dung.ct@-.5^cam=Túi_phút CBU.dung.ct@.45^cam=Túi_phút | Bà bán cá. Cô bán phở. Chú sửa giày. Ai cũng chìa ra *một túi nhỏ, có ghi tên Bi*.
+trung | HX.dung.ng@-.4^cam=Túi_phút BI.dung.nn@.45 | Cả ông hàng xóm: Bữa trước cậu làm rơi năm phút trước cổng. *Tôi nhặt. Tôi có đếm*.
+trung! | BI.nhay.ct@0^nhay^cam=Túi_vải_to^sang | Bi ôm một bao tải phút, *chạy ngược ra sông*! !!TING TING TING!
+SB~chieu trung | BI.noi.ct@-.4^cam=Túi_vải_to ON.dung.nn@.45 | Ông ơi! Con có *ba tiếng*! Bi mở bao, đổ hết ra cầu.
+rong *sang | ON.ngoi.ct@-.4^cam=Cần_câu BI.ngoi.ct@.4^cam=Cần_câu | Mặt trời đang lặn, *đứng lại*. Treo trên mặt nước, đỏ như lòng đỏ trứng.
+trung | ON.noi.ct@-.4 BI.omb.ct@.45 | Ông kể nốt lần thứ ba. Bi cười muốn *rớt xuống sông theo bố*.
+trung! | BI.day.gao@-.3 ON.day.gao@.4 | Rồi phao chìm! Cá cắn! Hai ông cháu kéo! *Kéo đỏ cả mặt*! !!CẮN RỒI!
+trung | BI.dung.nn@-.4 %Cá@.4,.6*1 | Lên khỏi nước, là một con cá... *bằng ngón tay*.
+rong | ON.omb.ct@-.4 BI.omb.ct@.4 | Hai ông cháu nhìn con cá. Con cá nhìn hai ông cháu. *Cười lăn ra cầu*.
+trung | BI.noi.buon@-.4 ON.dung.cm@.45 | Bi tiếc: Ba tiếng mà được có một con. Ông xoa đầu Bi.
+can | ON.noi.cm | Ông có câu cá đâu. *Ông câu giờ*. Ngồi với con đó chứ.
+# ket
+NB~sang trung | ON.vay.cm@0^cam=Cần_câu | Sáng ra ông về. Trong túi ông có *một cái túi nhỏ*, Bi lén bỏ vô.
+trung | ON.dung.nn@0^cam=Túi_phút | Trên túi, Bi ghi: Ba mươi phút. *Để dành cho con, hè sau*.
+CH trung | BI.dung.ct@-.4^cam=Túi_phút BR.dung.cm@.45 | Từ đó, Bi mua gì cũng đứng lại: *Dạ, cho con xin tiền thối*.
+trung | HX.noi.th@-.4 CK.dung.nt@.45 | Còn ông hàng xóm thấy lời quá. Ông cầm tờ năm trăm nghìn, ra mua *một viên kẹo*.
+trung | HX.noi.cg@0 | Ông chìa tay: Thối tôi *hai ngày*!
+can! | CK.noi.ct | Cô chủ lục ngăn kéo: Dạ, hết phút rồi. *Con thối đỡ bằng kẹo nha*! !!HAI NGHÌN VIÊN! +.5s

@@ -28,7 +28,7 @@ trung | BI.noi.ng@0 | Bi thề: Con đâu có muốn cười. *Tại cái miện
 SN trung | TI.omb.ct@-.45 BI.omb.ct@.45 | Mà cười đã nhất, là cười với Tí. Hai đứa cười *không cần lý do*.
 trung | TI.noi.ct@-.4 BI.omb.ct@.45 | Tí chỉ cần nói: Dưa hấu. Vậy thôi. *Lăn ra cười*.
 # rac
-PC~sang rong | =Xe_tải_chuyển_nhà@.2,-.2 BI.dung.nn@-.7,.3 | Rồi một buổi sáng, trước nhà Tí có *một cái xe tải*.
+PC~sang rong | =Xe_tải_chuyển_nhà@.2,-.9,90 BI.dung.nn@-.5,.4 | Rồi một buổi sáng, trước nhà Tí có *một cái xe tải*.
 trung | TI.dung.buon@-.4 BI.dung.nt@.45 | Tí ôm con gấu, nói nhỏ xíu: *Nhà tớ dọn đi*.
 trung | BI.noi.so@0 | Đi đâu? Bao giờ? Tí cúi mặt: *Mặt trời lặn là xe chạy*.
 rong | N5.day.bt@-.7 N1.day.bt@0 =Tủ_lạnh@.7,.1 | Người ta khiêng cái tủ. Khiêng cái giường. Khiêng luôn... *mấy năm chơi chung*.
@@ -69,7 +69,7 @@ trung | BI.noi.cm@0 | Bi lắc đầu: Ngày hôm nay *đủ dài rồi*. Tớ n
 trung | BI.om.ct@-.2 TI.om.kh@.25 | Hai đứa ôm nhau. Mặt trời lặn. *Đẹp quá trời*.
 # ket
 PC~dem rong | =Xe_tải_chuyển_nhà@.1,-.2^di.4 BI.vay.kh@-.7,.3 | Xe tải nổ máy. Bi chạy theo, vẫy muốn rớt tay: *Nhớ viết thư nha*!
-trung | =Xe_tải_chuyển_nhà@.35,-.3 BI.dung.nn@-.5,.2 | Xe quẹo trái. Quẹo trái nữa. Rồi... *dừng lại*. !!KÍTTT!
+trung | =Xe_tải_chuyển_nhà@.3,-.9,90 BI.dung.nn@-.5,.4 | Xe quẹo trái. Quẹo trái nữa. Rồi... *dừng lại*. !!KÍTTT!
 trung | TI.noi.ng@-.4 BI.dung.nn@.45 | Tí thò đầu ra: Ủa? Nhà mới của tớ... *sau lưng nhà cậu*!
 can | BI.dung.xiu | Bi lau nước mắt, hỏi: Vậy sao cậu nói... *dọn đi*?
 trung | TI.noi.ng@0 | Tí gãi đầu: Thì cũng... *dọn đi* mà.

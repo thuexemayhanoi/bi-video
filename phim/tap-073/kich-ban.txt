@@ -1,0 +1,70 @@
+tap: 73
+ten: Kỷ niệm có hạn dùng
+tieude: Kỷ niệm không kể lại là mờ dần, trong ảnh nhà Bi có người sắp mất 🖼️🕯️ Bi Đến Rồi tập 73
+mota: Ở phố này, chuyện cũ mà không kể lại thì người trong ảnh mờ dần rồi biến mất. Trong tấm ảnh nhà Bi có một chỗ sắp trắng, mà hễ hỏi tới là bố im lặng...\nKể một kỷ niệm về người bạn thương đi, để nó không mờ.
+tukhoa: kỷ niệm gia đình, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, phim ngắn 3d, shorts hoạt hình, bà nội, ảnh cũ
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #KyNiem #Shorts
+ghim: Kể một kỷ niệm nhỏ về ông bà của bạn ở đây đi, kể ra là nó sáng lại liền 🖼️🕯️
+bia: KHÔNG KỂ LÀ/MỜ DẦN
+bia_canh: 3
+# mo
+PK trung+ | =Khung_ảnh@0,.0*3.6 | Nhà bạn có tấm ảnh cũ nào không?
+trung | N4.dung.nt@-.4 =Khung_ảnh@.45,.1*2.2 | Ở phố của Bi, ảnh cũ thì phải *kể*. Kể hoài hoài.
+trung! *lapl | N4.dung.so@0^cam=Khung_ảnh | Vì chuyện nào không ai kể nữa, người trong ảnh sẽ... *mờ đi*! !!PHỤT!
+# vd
+PC trung | N3.dung.so@-.4 N7.noi.gi@.45^cam=Khung_ảnh | Có anh, trong ảnh cưới, chỉ còn *mỗi bộ vest*. Tại cô dâu toàn kể về món gỏi.
+trung | N3.noi.kh@-.4 N7.dung.nt@.45 | Anh năn nỉ: Em kể về anh chút đi. Cô nghĩ hoài: Ờ... *anh ăn gỏi*.
+trung | LS.dung.th@0^cam=Khung_ảnh | Chú lực sĩ thì ngày nào cũng kể chuyện đoạt cúp. Kể nhiều tới mức, người trong ảnh *đổ mồ hôi*.
+VP trung | GD.dung.nn@0^cam=Khung_ảnh | Ảnh công ty của ông giám đốc rõ mỗi mình ông. *Vì ông chỉ kể về ông*.
+NX trung | HX.dung.cg@-.4 =Khung_ảnh@.45,.1*2 | Ông hàng xóm thì cất ảnh trong két, dặn: *Quý lắm, không kể cho ai hết*.
+trung | HX.dung.xiu@0^cam=Khung_ảnh | Hôm qua ông mở ra. *Còn mỗi cái khung*.
+trung | BA.noi.ct@0^cam=Khung_ảnh | Còn bà ngoại kể chuyện hay nhất. Ảnh của bà, *tới con gà cũng biết gáy*. !!Ò Ó O!
+# bi
+PN can | BI.dung.ct | Còn Bi, Bi thì *kể nhiều quá*.
+trung | BI.noi.th@-.4 TI.dung.nt@.45 | Bi câu được con cá bằng ngón tay. Kể lần hai, *bằng bắp chân*. Kể lần ba, bằng cái thuyền.
+trung | =Khung_ảnh@0,.0*3.6 %Cá@0,.4/.8*1.6 | Mà kể sao thì ảnh hiện vậy. Giờ trong ảnh, Bi đang *cưỡi cá voi*.
+trung | TI.noi.gi@-.4 BI.dung.ng@.45 | Tí nói: Hôm đó tớ cũng có đi mà! Trong ảnh, Tí đang ở... *trong bụng cá*.
+trung | ME.noi.gi@-.4 BI.dung.ng@.45 | Mẹ dặn: Kể thì kể, *đừng có thêm mắm thêm muối*! Bi dạ. Rồi thêm một con cá mập.
+# rac
+PK trung | BI.dung.ct@-.4 =Khung_ảnh@.45,.0*2.4 | Rồi một bữa, Bi lau tấm ảnh gia đình. Có ông nội. Có bố hồi nhỏ. Và cạnh bố...
+can | BI.dung.nt | Có một chỗ *trắng trắng*. Hình như... là một người.
+trung | BI.noi.nt@-.4 BO.dung.bt@.45 | Bố ơi, ai đây? Bố nhìn tấm ảnh. *Rồi bố quay đi*.
+trung | BO.di.buon@0^di.2 | Bố nói: Bố đi sửa xe. Mà hôm đó là *chủ nhật*.
+trung | BI.noi.nt@-.4 ME.dung.buon@.45 | Mẹ nói nhỏ: *Bà nội con đó*. Bố chưa kể lần nào. Mười hai năm rồi.
+trung | BI.dung.so@0^cam=Khung_ảnh | Sáng hôm sau Bi nhìn lại. Chỗ đó... *nhạt thêm một chút*.
+# khung
+PK trung! | BI.noi.gao@0^cam=Khung_ảnh | Không được! Bi phải kể! *Kể ngay*! Mà Bi... *chưa gặp bà lần nào*.
+trung | BI.noi.th@0 | Bi nghĩ đại: Bà nội... rất mạnh! Bà *đấm nhau với sư tử*!
+trung | =Khung_ảnh@-.2,.0*3.2 BI.dung.xiu@.75 | Trong ảnh hiện ra một bà *đeo găng tay đấm bốc*. Bi vội la: Thôi thôi, xóa! !!SAI RỒI!
+trung | BI.dung.buon@0^cam=Khung_ảnh | Nói xạo thì không giữ được ai hết. *Lại càng mờ hơn*.
+trung | BI.noi.so@-.4 ON.dung.buon@.45 | Bi gọi điện cho ông nội. Ông nói: Ông kể rồi con. *Nhưng đó là chuyện của ông*. Còn chỗ cạnh bố, phải chờ bố con.
+DA trung | BI.noi.nt@-.4 BL.dung.cm@.45^cam=Gậy_tre | Bi ra gốc đa hỏi bà cụ. Bà cười: Bà nội cháu hả? *Hát hay lắm. Mà chửi cũng hay*.
+trung | =Khung_ảnh@0,.0*3.6^sang | Trong ảnh hiện ra được... *một cái tay áo*. Chỉ vậy thôi.
+PK~toi trung | BI.dung.so@0^cam=Khung_ảnh | Tối đó, cái tay áo cũng bắt đầu nhạt. Mẹ nói: Mờ hết rồi thì bố... *cũng quên luôn mặt bà*. !!ĐÊM NAY!
+PK:toi trung! | BI.dung.xiu@0 | Đúng lúc đó, *cúp điện*. Cả nhà tối om. !!PHỤT!
+# lang
+PK:toi trung | BO.ngoi.buon@.35 =Đèn_dầu@-.4,.1*2 | Mẹ thắp cái đèn dầu. Bố ngồi bên cạnh, *không nói gì*.
+trung | BI.noi.nt@-.4 BO.dung.buon@.45 | Bi hỏi thiệt khẽ: Bố không nhớ bà nội hả bố?
+can | BO.noi.kh | Bố lắc đầu: Bố nhớ. Tại... *kể ra thì bố khóc*. Người lớn khóc, kỳ lắm.
+# nghi
+can | BI.dung.nt | Bi nhìn cái đèn. Tối vầy, *ai thấy mặt ai đâu*.
+can! | BI.dung.tinh^sang | Khoan! Vậy thì bố kể đi! *Kể chuyện mắc cười nhất ấy*! Lỡ có khóc, thì tại cười quá thôi mà!
+# giai
+trung | BO.dung.nt@0 | Bố nghĩ lâu lắm. Rồi khóe miệng bố... *nhếch lên một chút*.
+trung | BO.noi.cm@-.4 BI.dung.nt@.45 | Hồi bố sáu tuổi, bố giận bà. Bố lấy đôi dép, *bỏ vô nồi cơm*.
+NB~nho trung | N12.dung.cg@-.4^tre.8^cam=Đôi_dép_tổ_ong =Nồi_cơm@.45,.1*1.8 | Bà mở nắp ra. Khói bay nghi ngút. *Cơm chín. Dép cũng chín*.
+NB~nho rong! | N12.chay.so@-.4^di.6^tre.8 BL.chay.gao@.5^di.6^tre^cam=Chổi | Bà cầm cây chổi, *rượt bố ba vòng quanh làng*! !!ĐỨNG LẠI!
+trung | BL.omb.ct@-.35^tre N12.omb.ct@.4^tre.8 | Chạy tới vòng thứ tư, bà mệt quá, *ngồi xuống cười*. Bố cũng cười. Hai mẹ con ăn cơm mùi dép.
+trung | BO.noi.ct@0 | Bố nói: Tối đó bà vá lại đôi dép cho bố. Bà vừa vá *vừa hát*. Cái bài ru Bi hay nghe đó.
+PK:toi trung | BO.omb.ct@-.4 BI.omb.ct@.45 | Bố kể tới đó thì cười. *Cười chảy nước mắt*. Cười hoài, nước mắt cũng chảy hoài.
+trung | BI.om.ct@-.2 BO.om.kh@.25 | Bi ôm bố. Không ai nói gì về chuyện *ai khóc*.
+trung! *sang | =Khung_ảnh@0,.0*3.8^sang | Trên tường, tấm ảnh *sáng lên*. Một mái tóc. Một nụ cười. *Bà nội*! !!SÁNG RỒI!
+can | BO.noi.kh | Bố nhìn lên: Ừ. Đúng rồi. *Bà cười y vậy đó*.
+# ket
+PK:toi trung | BO.noi.ct@-.6 BI.ngoi.ct@.1 MI.ngoi.ct@.6 | Có điện lại rồi, mà bố *tắt đèn đi*. Bố nói: Khoan, còn chuyện bà cho bố ăn ớt nữa.
+trung | BO.dung.ct@0 =Đèn_dầu@.5,.1*1.8 | Từ đó, mỗi tuần nhà Bi *cúp điện một lần*. Tự cúp.
+PC~toi rong | N3.noi.ct@-.7 N7.omb.ct@0 HX.noi.ng@.7 | Riết cả phố bắt chước. Tối thứ bảy, *nhà nào cũng tối om, mà cười rần rần*.
+NX trung | HX.noi.ng@0^cam=Khung_ảnh | Ông hàng xóm cũng kể. Trong khung hiện ra *một con chó nhỏ*. Tên nó là Lu.
+PK~sang trung | BO.dung.ct@-.4 =Khung_ảnh@.45,.0*2.4 | Sáng ra, bố uống trà, ngắm tấm ảnh bà. Bố bỗng thấy có gì đó *khang khác*.
+trung | BO.dung.nt@0 | Hôm qua, bà cười hiền lắm mà. Sao hôm nay tay bà...
+can! | BO.dung.so | *Cầm cây chổi*! !!CHẠY! +.5s
