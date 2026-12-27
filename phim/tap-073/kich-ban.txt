@@ -53,8 +53,8 @@ can! | BI.dung.tinh^sang | Khoan! Vậy thì bố kể đi! *Kể chuyện mắc
 trung | BO.dung.nt@0 | Bố nghĩ lâu lắm. Rồi khóe miệng bố... *nhếch lên một chút*.
 trung | BO.noi.cm@-.4 BI.dung.nt@.45 | Hồi bố sáu tuổi, bố giận bà. Bố lấy đôi dép, *bỏ vô nồi cơm*.
 NB~nho trung | N12.dung.cg@-.4^tre.8^cam=Đôi_dép_tổ_ong =Nồi_cơm@.45,.1*1.8 | Bà mở nắp ra. Khói bay nghi ngút. *Cơm chín. Dép cũng chín*.
-NB~nho rong! | N12.chay.so@-.4^di.6^tre.8 BL.chay.gao@.5^di.6^tre^cam=Chổi | Bà cầm cây chổi, *rượt bố ba vòng quanh làng*! !!ĐỨNG LẠI!
-trung | BL.omb.ct@-.35^tre N12.omb.ct@.4^tre.8 | Chạy tới vòng thứ tư, bà mệt quá, *ngồi xuống cười*. Bố cũng cười. Hai mẹ con ăn cơm mùi dép.
+NB~nho rong! | N12.chay.so@-.4^di.6^tre.8 N2.chay.gao@.5^di.6^cam=Chổi | Bà cầm cây chổi, *rượt bố ba vòng quanh làng*! !!ĐỨNG LẠI!
+trung | N2.omb.ct@-.35 N12.omb.ct@.4^tre.8 | Chạy tới vòng thứ tư, bà mệt quá, *ngồi xuống cười*. Bố cũng cười. Hai mẹ con ăn cơm mùi dép.
 trung | BO.noi.ct@0 | Bố nói: Tối đó bà vá lại đôi dép cho bố. Bà vừa vá *vừa hát*. Cái bài ru Bi hay nghe đó.
 PK:toi trung | BO.omb.ct@-.4 BI.omb.ct@.45 | Bố kể tới đó thì cười. *Cười chảy nước mắt*. Cười hoài, nước mắt cũng chảy hoài.
 trung | BI.om.ct@-.2 BO.om.kh@.25 | Bi ôm bố. Không ai nói gì về chuyện *ai khóc*.

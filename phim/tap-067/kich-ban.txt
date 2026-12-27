@@ -42,7 +42,7 @@ HL trung | BI.noi.so@-.4 HP.dung.nt@.45 | Bi chạy vô trường. Thầy hiệu
 NX trung | BI.noi.so@-.4 HX.noi.gi@.45 | Nhà ông hàng xóm: Có phải ông không? Ông quát: *Tôi không tặng nhà cho ai hết*!
 PC~chieu trung | BI.dung.xiu@0^cam=Lá_thư | Bốn giờ rưỡi. Mười một nhà. *Không ai cần gõ cửa hết*.
 trung | TI.noi.nt@-.4 BI.dung.so@.45 | Tí hỏi: Còn nhà nào số chín không? Bi đếm lại. *Còn một nhà*.
-PC:co~chieu trung | =Cửa_gỗ_mục@0,-.2 BI.dung.nt@-.6,.3 | Nhà chín mươi chín, cuối hẻm. Cửa đóng. Cỏ mọc. Ai cũng nói: *Nhà đó bỏ hoang mà*.
+PC:co~chieu trung | =Cửa_gỗ_mục@0,-.2^chu=99 BI.dung.nt@-.6,.3 | Nhà chín mươi chín, cuối hẻm. Cửa đóng. Cỏ mọc. Ai cũng nói: *Nhà đó bỏ hoang mà*.
 trung! | BI.gocua.gao@0 | Bi gõ. Im re. Bi gõ nữa. *Vẫn im re*. !!CỐC CỐC!
 # lang
 trung | BI.ngoi.buon@0 | Bốn giờ năm mươi. Bi ngồi xuống bậc cửa. Hay là thư... *lại gửi nhầm nữa*?
@@ -51,7 +51,7 @@ can | BI.dung.buon^than | Gió thổi. Cái bình tưới cây lăn lóc trướ
 trung | BI.dung.nt@-.4 =Bình_tưới_cây@.45,.1*2.4 | Bi nhìn cái bình. Nhìn giọt nước. *Tóc*. *Tóc*.
 can! | BI.dung.nn^sang | Khoan! Nhà bỏ hoang thì... *ai tưới cây*?
 # giai
-trung! | BI.day.gao@-.35 =Cửa_gỗ_mục@.45,-.1 | Bi lấy đà, lao vô cửa! Một lần. Hai lần. *Rầm*! !!RẦM!
+trung! | BI.day.gao@-.35 =Cửa_gỗ_mục@.45,-.1^chu=99 | Bi lấy đà, lao vô cửa! Một lần. Hai lần. *Rầm*! !!RẦM!
 NB~chieu trung | OC.ngoi.xiu@.3 BI.chay.so@-.5^di.4 | Trong bếp, ông cụ nằm dưới sàn, chân bị *cái tủ đè lên*.
 trung | OC.noi.buon@-.4 BI.dung.kh@.45 | Ông thều thào: Tôi kêu từ sáng. *Mà chắc không ai nghe đâu*.
 trung | BI.noi.gao@0^cam=Loa_giấy | Bi thử đẩy cái tủ. Đẩy không nổi. Bi chạy ra đường, *hét khản cả cổ*: Bà con ơi!

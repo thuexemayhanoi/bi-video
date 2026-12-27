@@ -21,8 +21,8 @@ trung | %Tương,_chó_của_Bi@-.35,.1*1.8 BO.dung.nt@.45 | Con chó nhà Bi, c
 XM trung | BO.dung.nt@-.4 =Người_tuyết@.45,.0*1.4 | Trong kho của bố có một con... *người tuyết bằng sắt*. Bố không dám hỏi mình đã nghĩ gì.
 QT trung | =Nhà_mọc_tầng@.2,-.3 N5.dung.xiu@-.6,.2 | Còn giữa làng có cái tháp xây dở. *Không ai nhớ xây để làm chi*.
 # bi
-PN trung | BI.dung.ct@0^cam=Nhật_ký | Vậy nên thầy dạy: Ai cũng phải *viết nhật ký*.
-trung | =Nhật_ký@0,.1*4 | Nhật ký của Bi, trang một: Hôm nay ăn phở. Trang hai: *Hôm nay ăn phở*.
+PN trung | BI.dung.ct@0^cam=Nhật_ký^chu=NHẬT_KÝ~của_Bi | Vậy nên thầy dạy: Ai cũng phải *viết nhật ký*.
+trung | =Nhật_ký@0,.1*4^chu=NHẬT_KÝ~của_Bi | Nhật ký của Bi, trang một: Hôm nay ăn phở. Trang hai: *Hôm nay ăn phở*.
 can | BI.dung.ng | Trang ba bỏ trống. Vì hôm đó *ăn bún*, Bi không biết viết chữ bún.
 LH trung | TN.noi.gi@-.4 BIH.dung.ng@.45 | Thầy than: Sau này đọc lại, em chỉ biết mình *đói*.
 trung | BIH.noi.ct@0 | Bi cãi: Nhớ trong đầu là được rồi thầy. *Đầu em còn trống nhiều lắm*!
@@ -40,11 +40,11 @@ trung | TR.noi.so@0^cam=Loa_cầm_tay | Rồi bác trưởng thôn giật mình 
 rong! | N1.chay.so@-.7^di.5 N5.chay.so@0^di.5 N4.chay.so@.7^di.5 | Cả làng nháo nhào! Năm nay, năm này nè, *sắp bay mất*! !!CÒN 1 ĐÊM!
 trung | N3.dung.so@-.4^cam=Khung_ảnh N7.dung.so@.45^cam=Khung_ảnh | Vợ chồng anh kia dán hình lên trán nhau: *Vợ anh. Chồng em*.
 SN trung | BI.dung.so@-.4 ON.dung.cm@.45 | Bi nhìn ông. Năm nay ông dạy Bi thả diều, ông kể chuyện ma. *Mai là quên hết*?
-trung | BI.viet.xiu@0^cam=Nhật_ký | Bi chụp cuốn nhật ký, viết điên cuồng. Viết tới *gãy hai cây bút*.
-DA~chieu trung | BI.nga.da@-.3 =Cây_đa@.4,-.5 | Bi chạy ra gốc đa tìm ông. Vấp rễ cây, té cái oạch. *Tay chạm vô cái hốc*. !!OẠCH!
-trung | BI.dung.nn@0^cam=Nhật_ký | Trong hốc có một cuốn sổ mốc meo. Của *năm mất tích*!
+trung | BI.viet.xiu@0^cam=Nhật_ký^chu=NHẬT_KÝ~của_Bi | Bi chụp cuốn nhật ký, viết điên cuồng. Viết tới *gãy hai cây bút*.
+DA~chieu trung | BI.nga.da@-.2,.8 =Cây_đa@.3,-.8 | Bi chạy ra gốc đa tìm ông. Vấp rễ cây, té cái oạch. *Tay chạm vô cái hốc*. !!OẠCH!
+trung | BI.dung.nn@0^cam=Nhật_ký^chu=NHẬT_KÝ~của_làng | Trong hốc có một cuốn sổ mốc meo. Của *năm mất tích*!
 # lang
-trung | BI.dung.buon@-.4 =Nhật_ký@.45,.1*2.4 | Bi mở ra. Mưa nắng chín năm. Chữ... *trôi hết rồi*.
+trung | BI.dung.buon@-.4 =Nhật_ký@.45,.1*2.4^chu=NHẬT_KÝ~của_làng | Bi mở ra. Mưa nắng chín năm. Chữ... *trôi hết rồi*.
 can | BI.dung.buon^than | Hóa ra viết xuống giấy, *cũng mất*.
 # nghi
 trung | ON.di.buon@0^di.2^cam=Gậy_tre | Xa xa, ông nội đang đi tới. Đúng năm giờ. Chân ông đi, *mà đầu ông đâu có nhớ*.

@@ -1,0 +1,67 @@
+tap: 78
+ten: Mua bằng lời cảm ơn
+tieude: Cả phố mua hàng bằng lời cảm ơn thật lòng, có người suốt đời chưa nói 🙏🍜 Bi Đến Rồi tập 78
+mota: Ở phố này không xài tiền, muốn mua gì phải trả bằng một lời cảm ơn thật lòng. Ông hàng xóm chưa cảm ơn ai bao giờ, và mấy hôm nay không ai thấy ông mở cửa...\nHôm nay bạn muốn cảm ơn ai nhất?
+tukhoa: lời cảm ơn, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, phim ngắn 3d, shorts hoạt hình, tô phở, ông hàng xóm
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #CamOn #Shorts
+ghim: Viết một lời cảm ơn thật lòng ở đây, tôi mời một tô phở tưởng tượng 🙏🍜
+bia: TRẢ BẰNG/LỜI CẢM ƠN
+bia_canh: 3
+# mo
+PC trung+ | N1.dung.nt@0^cam=Điện_thoại | Lần cuối bạn nói cảm ơn, mà *thiệt lòng*, là hôm nào?
+PC trung | CBU.dung.cm@-.4^cam=Tô_phở N1.dung.nn@.45 | Ở phố của Bi, người ta không xài tiền. Mua gì cũng trả bằng... *lời cảm ơn*.
+trung! *lapl | N1.noi.ct@-.4 CBU.dung.sm@.45 | Mà phải *thật lòng* nha. Thật thì cái chuông kêu! !!KENG!
+# vd
+PC trung | N5.noi.kh@-.4 CBU.dung.kh@.45 | Bác này ăn xong, rưng rưng: Cảm ơn cô, giống *y tô phở mẹ tôi nấu*. Chuông kêu inh ỏi. Được thêm trứng.
+trung | GD.noi.bt@-.4 CBU.dung.nt@.45 | Ông giám đốc nói: Trân trọng cảm ơn quý cô. Chuông im. Cô đưa ông... *một cọng hành*.
+CH trung | N3.noi.ng@-.4^cam=Bình_hoa N4.dung.sm@.45 | Có anh mua hoa tặng bạn gái, cảm ơn cô bán hoa *lâu quá*. Bạn gái ghen.
+TH trung | H1.noi.cg@-.4 CK.dung.nt@.45 | Con nít thì cảm ơn liền liền để lấy kẹo. Chuông kêu... *rè rè*. Được nửa viên.
+SC trung | LS.noi.kh@0 | Chú lực sĩ cảm ơn cái tạ đã *ở bên chú mười năm*. Cả phòng tập khóc theo.
+PC trung | SH.dung.sm@-.4 BL.noi.cm@.45 | Bà cụ cảm ơn anh giao hàng *mười lăm phút*, kể từ hồi anh còn nhỏ. Anh trễ bốn đơn. Mà vui.
+# bi
+QB can | BI.dung.ct | Còn Bi, Bi nói cảm ơn... *như cái máy*.
+trung | TN.noi.nt@-.4 BIH.noi.bn@.45 | Thầy cho Bi hai điểm, Bi cũng *cảmơnthầy*. Thầy tưởng Bi châm chọc.
+trung | BI.noi.bn@-.4 CBU.dung.nt@.45 | Bi nói một hơi: *Cảmơncảmơncảmơn*. Chuông không nhúc nhích.
+trung | BI.dung.xiu@0^cam=Tô_phở | Cô đưa cho Bi một tô. Trong tô có... *nước lèo*. Nước lèo thôi.
+BE trung | ME.noi.gi@-.4 BI.dung.ng@.45 | Mẹ la: Cảm ơn mà mắt nhìn đi đâu vậy? Bi nói: *Dạ, nhìn cái bánh*.
+trung | BI.noi.ct@0 | Mỗi lần thật lòng là lúc... Bi cảm ơn *ngày nghỉ lễ*.
+# rac
+NX trung | HX.dung.gi@0 | Mà ở phố này có một người, *cả đời chưa cảm ơn ai*.
+trung | HX.noi.gi@-.4 SH.dung.xiu@.45 | Ông hàng xóm. Người ta giao hàng tới, ông nói: *Trễ hai phút*.
+trung | HX.dung.gi@-.4 BR.dung.gi@.45^cam=Túi_rau | Bà bán rau chờ. Ông mím môi. Ông nói: Rau... *cũng được*. Chuông im. Ông ra về tay không.
+PC trung | BI.noi.nt@-.4 TI.dung.nt@.45 | Bi hỏi Tí: Vậy ông ấy *ăn bằng gì*? Tí nhún vai: Ai biết. Chắc ông có để dành.
+NX~u trung | =Cửa_gỗ@0,-.2 | Rồi ba ngày liền, cửa nhà ông *không mở*. !!3 NGÀY!
+# khung
+NX~u trung | BI.nhin.nt@-.4 =Cửa_sổ@.4,-.3 | Bi nhìn qua cửa sổ. Trên bàn có một cái bát. *Trong bát có một hột cơm*.
+trung | HX.ngoi.xiu@0 | Ông ngồi đó, mặt xanh lè. Bụng ông kêu *to hơn cả tiếng ông la*. !!ỌTTTT!
+trung | BI.noi.so@-.4 HX.dung.gi@.45 | Bi chạy vô: Ông ơi, ra ăn phở đi! Ông quay mặt đi: *Tôi không đói*.
+QB trung | BI.noi.so@-.4 CBU.dung.buon@.45 | Bi xin cô bán phở: Cô cho ông một tô đi cô! Cô buồn thiu: *Không có lời cảm ơn thì nồi nước lèo không sôi*. Luật mà con.
+trung | BI.noi.gao@-.4 CBU.dung.buon@.45 | Bi cảm ơn giùm! Chuông im. *Không ai cảm ơn giùm ai được*.
+NX trung | BI.noi.ct@-.4 HX.dung.nt@.45 | Bi về dạy ông: Ông nói theo con nha. Cảm... ơn. Ông mím môi: Cảm... *cảm cúm*.
+trung | HX.noi.buon@0 | Ông thở hắt ra: Tôi không biết nói. *Hồi nhỏ không ai dạy*. Lớn rồi, mắc cỡ.
+trung! | HX.nga.xiu@0 | Ông đứng dậy, lảo đảo. *Ông xỉu*. !!RẦM!
+# lang
+trung | BI.dung.kh@-.4 HX.ngoi.xiu@.4 | Bi đỡ ông. Người gì mà *nhẹ hều*. Vậy mà cả phố, không ai biết.
+can | BI.dung.buon^than | Ông không có đồng cảm ơn nào. Vì ông không nói. *Mà cũng... không ai nói với ông*.
+# nghi
+can | BI.dung.nt | Ở đây, lời cảm ơn là tiền. Ông không có tiền để trả. Vậy...
+can! | BI.dung.tinh^sang | Khoan! Vậy thì *ai đang nợ ông*?
+# giai
+PC trung! | BI.noi.gao@0^cam=Loa_giấy | Bi chạy ra phố, hét: Bà con ơi! Có ai *thiếu ông hàng xóm một lời* không?
+rong | N1.dung.nt@-.7 BR.dung.nt@0 N5.dung.nt@.7 | Im re. Ai cũng nghĩ. Rồi có người... *gãi đầu*.
+trung | N4.noi.ng@-.4 EB.dung.ct@.45 | Mẹ em bé nói: Ông hay la xe chạy nhanh. Mà nhờ vậy, *con tôi chưa té lần nào*.
+trung | TI.noi.ng@-.4^cam=Quả_bóng_đá BI.dung.nn@.45 | Tí nói: Bóng rớt vô nhà ông, ông chửi. Mà lần nào ném ra, *bóng cũng được bơm căng*.
+trung | OC.noi.cm@0 | Ông cụ nói: Đêm nào có ai đó quét lá trước cửa nhà tôi. *Tôi có thấy đôi dép của ổng*.
+NX rong | N4.noi.ct@-.8 TI.noi.ct@-.3 BI.dung.ct@.2 OC.noi.ct@.7 | Cả phố kéo tới, đứng chật cổng. Đồng thanh: *Cảm ơn ông*!
+rong! *sao | HX.dung.nn@0 =Chuông_đồng@-.8,.0 | Keng! Keng! Keng! *Chuông cả phố kêu cùng một lúc*! !!KENG KENG KENG!
+trung | CBU.chay.ct@-.35^di.4^cam=Tô_phở HX.dung.nn@.4 | Nồi nước lèo sôi sùng sục! Cô bưng tới *tô phở to nhất đời*. Hai trứng.
+trung | HX.an.sm@0^cam=Tô_phở | Ông húp một muỗng. Vai ông rung rung. Ông ngẩng lên, *nhìn hết mọi người*.
+can | HX.noi.kh | Môi ông mấp máy: Cảm... cảm...
+trung! *lapl | HX.noi.ct@-.4 BI.dung.ct@.45 | *Cảm ơn*! Nhỏ xíu thôi. Mà cái chuông đầu phố... *rớt xuống luôn*! !!KENGGG!
+# ket
+PC~sang trung | HX.noi.ct@-.4 SH.dung.sm@.45 | Từ đó, ông nói miết. Cảm ơn anh giao hàng. *Trễ hai phút cũng cảm ơn*.
+trung | HX.noi.sm@0 =Ghế_đá@0,-.4 | Cảm ơn cái cây. Cảm ơn trời mát. Ông còn cảm ơn *cái ghế đá*. Ba mươi năm dồn lại mà.
+QB trung | BI.noi.ct@-.4 CBU.dung.ct@.45 | Bi cũng tập. Bi nhìn vô mắt cô bán phở: Con cảm ơn cô. *Keng*! Có thịt rồi!
+trung | BI.an.ct@-.35^cam=Tô_phở ME.dung.sm@.45 | Bi về nói với mẹ. Mẹ đứng hình ba giây. *Tủ lạnh tự đầy*.
+NX trung | HX.dung.th@0^cam=Sổ_đen | Chỉ có điều, ông hàng xóm vẫn là ông hàng xóm. Ông mở một cuốn sổ mới.
+can! | HX.noi.gi | Ông ghi: Nhà số ba, *thiếu tôi một lời cảm ơn*. Hạn chót mùng năm! !!TRẢ ĐÂY! +.5s

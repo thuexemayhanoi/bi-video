@@ -1,0 +1,68 @@
+tap: 79
+ten: Cặp sách tự đi học
+tieude: Chủ lười thì cặp sách tự đi học, cặp của Bi được 10 điểm còn Bi thì 😱🎒 Bi Đến Rồi tập 79
+mota: Ở phố này, chủ mà lười thì cặp sách tự đứng dậy đi học. Cặp của Bi học giỏi, ngoan, được cả lớp quý, tới mức thầy hỏi Bi là ai. Rồi một chiều mưa lớn, cái cặp chưa về...\nCặp sách ngày xưa của bạn màu gì?
+tukhoa: cặp sách, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, phim ngắn 3d, shorts hoạt hình, đi học, lười học
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #DiHoc #Shorts
+ghim: Cặp đi học của bạn hồi nhỏ màu gì, đựng gì nhiều nhất? Của tôi đựng dép với me 🎒😂
+bia: CẶP SÁCH/TỰ ĐI HỌC
+bia_canh: 3
+# mo
+PN~sang trung+ | H1.ngu.bn@0 =Giường@0,-.3 | Sáng thứ hai, bạn chỉ ước... *khỏi đi học*, đúng không?
+trung | =Cặp_sách_biết_đi@0,.1*3 | Ở phố của Bi, khỏi ước. Bạn cứ nằm đó. Cái cặp sẽ...
+trung! | =Cặp_sách_biết_đi@0,.1*2.4^di.4^nhay | *Tự đi học*! !!LẠCH BẠCH!
+# vd
+DL~sang rong | =Cặp_sách_biết_đi@-.7,.0*1.4^di.3 =Cặp_sách_biết_đi@0,.2*1.4^di.3 =Cặp_sách_biết_đi@.7,.0*1.4^di.3 | Bảy giờ sáng, trên đường toàn là cặp. Cặp xanh, cặp đỏ. *Có cái còn thắt khăn quàng*.
+LH trung | TN.noi.ct@-.4 =Cặp_sách_biết_đi@.45,.1*1.8 | Vô lớp, tụi nó ngồi ngay ngắn. Không nói chuyện. Không ăn vụng. *Thầy mê lắm*.
+trung | TE.dung.th@0 | Cặp của Tèo đi học từ đầu năm. Nhờ vậy mà Tèo... *lần đầu tiên không ở lại lớp*.
+VP trung | GD.noi.ct@-.4 =Vali@.45,.1*1.6 | Người lớn cũng bắt chước. Có anh nằm nhà, cho cái va li đi làm. *Tháng sau nó lên trưởng phòng*.
+SC trung | LS.ngu.ct@.3 =Ba_lô@-.4,.1*1.6 | Chú lực sĩ cho cái ba lô đi tập giùm. Giờ *ba lô có sáu múi*.
+CH trung | ME.dung.xiu@.4 =Giỏ_đi_chợ@-.4,.1*1.6 | Còn cái giỏ đi chợ của mẹ, đi một mình, *trả giá giỏi hơn mẹ*.
+trung | BC.dung.xiu@-.4 BR.dung.xiu@.45 | Bà bán cá nói: Tôi sợ cái giỏ đó lắm. *Nó im im mà ép giá dữ*.
+# bi
+PN can | BI.dung.ng | Còn Bi, cặp của Bi không cần chờ Bi lười. Vì Bi *lười sẵn*.
+PN~sang trung | BIN.ngu.ct@.3 =Giường@.3,-.3 =Cặp_sách_biết_đi@-.6,.2*1.4 | Mới đầu cái cặp còn kéo chăn: Dậy, dậy! Bi nói: *Mày đi trước đi*.
+trung | =Cặp_sách_biết_đi@0,.1*2.4^di.2 | Nó đi trước thiệt. Hôm sau, *nó khỏi kêu luôn*.
+PN trung | BIN.ngoi.ct@0^cam=Truyện_tranh | Bi ở nhà đọc truyện, ăn bim bim. *Đời đẹp như mơ*.
+trung | MI.noi.nt@-.4 BI.dung.ct@.45 | Mít đeo cặp đi ngang: Anh Hai không buồn hả? Bi nói: Buồn gì! *Có đứa buồn giùm rồi*.
+BE~chieu trung | ME.dung.sm@-.4 =Cặp_sách_biết_đi@.45,.1*1.8 | Chiều cặp về, mẹ mở ra: *Mười điểm toán*! Mười điểm văn! Mẹ rưng rưng, ôm... cái cặp.
+# rac
+trung | ME.dung.ct@-.4^cam=Tô_phở =Cặp_sách_biết_đi@.45,.1*1.6 | Mẹ nấu phở cho cặp. Bố mua *áo mưa cho cặp*.
+trung | BI.noi.nt@-.4 BO.dung.bt@.45 | Bi hỏi: Phần con đâu? Bố nói: Con có đi học đâu mà đói. *Hợp lý quá, cãi không được*.
+SN trung | TI.dung.ct@-.4 =Cặp_sách_biết_đi@.45,.1*1.8 | Rồi Bi thấy Tí đứng ngoài cổng. Bi chạy ra. Tí nói: Tớ rủ... *cặp của cậu* đi đá bóng.
+trung | BI.dung.xiu@0 | Nó làm thủ môn. *Bắt dính hết*. Nó mở miệng ra là xong.
+trung | BC.noi.sm@-.4 =Cặp_sách_biết_đi@.45,.1*1.8 | Đi ngang chợ, ai cũng khen: Cặp nhà ai *mà ngoan dữ vậy ta*?
+LH trung | BIH.chay.gi@0^di.4 | Bi tức quá, sáng hôm sau tự đi học! Lần đầu tiên trong tháng.
+trung | TN.noi.nt@-.4 BIH.dung.xiu@.45 | Thầy Nghiêm đẩy kính nhìn Bi: *Em là ai vậy*? !!AI VẬY?
+trung | =Cặp_sách_biết_đi@-.35,.1*1.8 BIH.dung.buon@.45 | Chỗ của Bi, có cái cặp ngồi rồi. *Trên bàn còn dán tên nó*.
+# khung
+LH trung | TN.noi.ct@0^cam=Giấy_mời_họp | Thầy công bố: Mai cả lớp đi dã ngoại. Mỗi bàn một bạn. Bàn cuối là... *bạn Cặp*.
+DL~u rong | =Cặp_sách_biết_đi@-.6,.0*1.4^di.3 TIH.di.ct@0^di.3 =Cặp_sách_biết_đi@.7,.0*1.4^di.3 | Bi đứng ven đường, nhìn cả lớp đi qua. *Không ai ngoái lại*.
+trung | BI.an.buon@0^cam=Gói_kẹo | Bi về nhà mở bim bim ra ăn. Truyện nào cũng đọc rồi. Tự nhiên, *nhà im quá trời im*.
+DL~bao rong *mua | BIH.dung.so@0 | Chiều. Mây đen kéo tới. Mưa *như trút nước*. !!ẦM ẦM!
+BE~bao trung | ME.noi.so@-.4 BI.dung.nt@.45 | Sáu giờ. Bảy giờ. Lớp về hết rồi. *Cặp của Bi chưa về*.
+trung | TI.noi.so@0^doi=Áo_mưa | Tí chạy tới, ướt nhẹp: Qua cầu ao, nó *trượt chân*! Tụi tớ kéo không nổi! Nó nặng quá!
+HO~bao rong! *mua | BI.chay.gao@0^di.6 | Bi lao ra mưa. Không áo mưa, không dép. *Chạy muốn đứt hơi*!
+HO~bao trung *mua | =Cặp_sách_biết_đi@.1,.0*1.6^song BI.dung.so@-.6 | Giữa ao, cái cặp đang chìm. Hai cái quai *chới với*. !!CỨU!
+trung! *mua | TI.day.gao@-.4 H2.day.gao@.4 | Tí với mấy đứa nắm dây quai kéo. *Hai chục ký sách ngậm nước*. Tuột!
+# lang
+trung *mua | BI.dung.buon@0 | Đáng lẽ... người đi qua cây cầu đó, *phải là Bi*.
+# nghi
+trung | TI.noi.kh@-.4 BI.dung.nt@.45 | Bi hét: Bỏ sách ra! Nhẹ là nổi! Tí khóc: Tụi tớ kêu rồi! *Nó không chịu bỏ*!
+can! | BI.dung.nn^sang | Khoan! Nó đi học thay Bi, đâu phải vì nó thích học. *Nó sợ Bi bị phạt*!
+# giai
+HO~bao trung! *mua | BI.noi.gao@0 | Bi hét qua tiếng mưa: Bỏ đi! *Tao không cần mười điểm*! Tao cần mày về!
+trung! | =Cặp_sách_biết_đi@0,.0*2^sang | Cái cặp khựng lại. Rồi từ từ... *nó mở miệng ra*. !!PHÙUU!
+rong *giay | =Cặp_sách_biết_đi@.2,.2*1.6^nhay =Vở_bài_tập_biết_chạy@-.6,.0*1.4 | Vở trôi ra. Sách trôi ra. Nửa ổ bánh mì của Bi, từ *năm ngoái*, cũng trôi ra.
+trung! | BI.day.gao@-.35 =Cặp_sách_biết_đi@.4,.1*1.8 | Nhẹ rồi! Nổi rồi! Bi chụp được cái quai! Tí ôm chân Bi! *Kéo*!
+trung | BI.om.kh@0^cam=Cặp_sách | Bi ôm cái cặp ướt nhẹp vào lòng. Nó run cầm cập. *Bi cũng run*.
+trung | BI.noi.kh@0^cam=Cặp_sách | Trong ngăn nhỏ nhất, còn một tờ giấy khô ráo. *Bài mười điểm*. Phía trên ghi tên: Bi.
+DL~chieu trung | BI.di.cm@0^di.2^cam=Cặp_sách | Trời tạnh. Bi đeo cặp lên vai: Bữa nay mày cõng sách cho tao. *Giờ tao cõng mày*.
+# ket
+LH~sang trung | BIH.noi.ct@-.4 TN.dung.nt@.45 | Sáng ra, Bi đứng trước lớp: Thưa thầy, em là Bi. *Em là chủ của bạn Cặp*.
+trung | TN.dung.cg@0^cam=Bài_kiểm_tra | Thầy gật gù: Vậy hả? Vậy em làm lại *hai mươi bảy bài kiểm tra* nha.
+trung | BIH.viet.xiu@-.35 =Cặp_sách@.45,.1*1.8 | Bi làm. Được năm điểm. Sáu điểm. *Bảy điểm*! Cái cặp nằm dưới chân, ngủ khò. Nó xứng đáng.
+SN trung | TI.dabong.ct@-.5 BI.dabong.ct@.4 | Chiều đi đá bóng, Bi vẫn cho nó *làm thủ môn*.
+PC trung | TE.dung.nt@0 | Còn Tèo? Tèo vẫn nằm nhà. Hôm qua, cái cặp của Tèo *gửi thư về*.
+trung | TE.dung.nn@0^cam=Lá_thư | Tèo mở ra đọc: Chủ ơi, tuần sau chủ rảnh không? Tới dự...
+can! | TE.dung.xiu^cam=Lá_thư | *Lễ tốt nghiệp đại học của tôi*! !!CÁI GÌ! +.5s

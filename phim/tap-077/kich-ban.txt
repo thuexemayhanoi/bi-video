@@ -1,0 +1,70 @@
+tap: 77
+ten: Đồ vật hờn dỗi
+tieude: Đồ vật bị bỏ quên là dỗi rồi trốn mất, cả cái tủ lạnh cũng bỏ nhà đi 🔑😤 Bi Đến Rồi tập 77
+mota: Ở nhà này, đồ vật bị bỏ quên hay bị mắng oan là dỗi, rồi trốn mất. Tới một sáng, chìa khóa, dép, cả tủ lạnh đều biến mất, và bố con Bi phải nghĩ xem đồ vật giận thì muốn gì...\nMón nào nhà bạn hay trốn nhất?
+tukhoa: tìm đồ, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, phim ngắn 3d, shorts hoạt hình, chìa khóa, trốn tìm
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #TimDo #Shorts
+ghim: Món nào nhà bạn hay trốn nhất? Nhà tôi là cái điều khiển tivi, nó có hộ khẩu dưới ghế sofa 🔑😂
+bia: ĐỒ VẬT/BIẾT DỖI
+bia_canh: 3
+# mo
+PK trung+ | BO.nhin.gi@0 | Có khi nào bạn vừa để cái chìa khóa ở đây, quay lại là *mất tiêu* không?
+trung | =Chùm_chìa_khóa@0,.1*3.2 | Không phải bạn đãng trí đâu. Ở nhà của Bi, đồ vật biết... *dỗi*.
+trung! | =Chùm_chìa_khóa@0,.1*2.6^di.4^nhay | Bỏ quên nó một cái, là nó *trốn đi luôn*! !!HỨ!
+# vd
+PK trung | =Tivi@.4,-.2 BO.dung.nt@-.4 | Cái điều khiển tivi bị bố ngồi lên. Nó dỗi, chui xuống ghế sofa, *ở dưới đó hai tháng*.
+PN trung | =Tất_lẻ@0,.1*3 | Đôi tất thì hay cãi nhau. Nên lúc nào cũng chỉ bỏ đi... *một chiếc*.
+NX trung | HX.noi.gi@0^doi=Kính_lão | Ông hàng xóm mắng cái kính: Đồ vô dụng, mày đâu rồi? Nó ngồi *ngay trên đầu ông*. Nín thinh.
+PC~mua trung *mua | N3.dung.xiu@0 | Cái ô của anh nhân viên thì dỗi có tính toán. *Trời nắng nó ở nhà. Trời mưa nó đi*.
+VP trung | N6.dung.xiu@-.4 =Bàn_làm_việc@.4,-.2 | Mấy cây bút trong văn phòng, dỗi tập thể. Mua một hộp mười cây, *tới trưa còn cái nắp*.
+XM trung | BO.dung.nt@-.4 =Hộp_đồ_nghề@.45,.1*2 | Riêng cái mỏ lết số mười thì khỏi nói. Nó ghét ai không biết. *Chỉ trốn đúng lúc cần*.
+trung | ON.dung.ng@0 | Còn hàm răng giả của ông nội thì hiền. Nó chỉ dỗi *lúc có khách*.
+# bi
+PN can | BI.dung.ct | Còn Bi, Bi là đứa bị đồ vật *ghét nhất nhà*.
+trung | BI.nem.ct@-.35^cam=Cặp_sách =Giường@.6,-.5 | Cặp thì quăng. Dép thì đá. *Bút thì gặm*.
+trung | BI.noi.gi@0 | Mất đồ là Bi la: Cái dép *chết tiệt* đâu rồi! Đồ đáng ghét!
+trung | =Đôi_dép_tổ_ong@0,.1*3.2 | Đôi dép tổ ong nghe hết đó. Nó mười năm tuổi rồi. *Nó cũng biết tủi*.
+ST trung | BIH.dung.ng@-.4 TIH.dung.ct@.45 | Có bữa Bi đi học với một chiếc dép, *một chiếc ủng*. Tí hỏi: Mốt mới hả?
+# rac
+BE~toi trung | ME.dung.bn@0 | Tối chủ nhật, mẹ dọn nhà một mình. Lau. Quét. Rửa. *Mười một giờ chưa xong*.
+trung | ME.noi.bt@-.4 BI.dung.bt@.45 | Mẹ nói: Không ai phụ mẹ hết hả? Bi nói: *Chút nữa mẹ*. Bố nói: *Chút nữa em*.
+trung | =Tủ_lạnh@0,-.1*1 | Cái tủ lạnh đứng nghe. Nó cũng bị đá cửa cả ngày. *Nó thở dài*.
+PK~dem trung | =Đồng_hồ_treo_tường@0,.0/.9*2 | Nửa đêm. Trong nhà có tiếng... *thì thầm*.
+PK~dem rong | =Tủ_lạnh@-.6,-.1^di.2 =Quạt_điện@.1,.1^di.2 =Ghế_gỗ@.7,.1^di.2 | Rồi, *lạch cạch, lạch cạch*. Từng món, từng món, nhón chân ra cửa. !!LẠCH CẠCH!
+# khung
+BE~sang trung | BO.dung.nn@-.4 BI.dung.nn@.45 | Sáng ra, hai bố con đứng giữa bếp. Bếp *trống trơn*.
+trung | BI.noi.so@0 | Không tủ lạnh. Không nồi. Không dép. *Không cả cái ghế để ngồi mà lo*. !!MẤT HẾT!
+trung | BO.noi.so@-.4 BI.dung.xiu@.45 | Bố tái mặt: Chết rồi! Chìa khóa tiệm! Chín giờ *khách tới lấy xe*!
+trung | BO.noi.gi@0 | Bố la lên: Cái chìa khóa chết tiệt đâu rồi! Ngoài sân, có cái gì đó... *chạy xa thêm mười mét*.
+SN trung! | BI.chay.gao@-.4^di.5 BO.chay.gao@.4^di.5 | Hai bố con lật tung cả sân. *Càng la, đồ càng trốn kỹ*!
+trung | BO.dung.nn@-.4 =Quạt_điện@.45,.1*1.4 | Bố thấy cái quạt đứng giữa vườn, *giả làm bông hướng dương*. Bố la. Nó chạy.
+trung | HX.noi.ct@-.4 BO.dung.xiu@.45 | Ông hàng xóm nói vọng qua: Tôi thấy cái tủ lạnh nhà anh. *Nó đi xe buýt*.
+trung | BO.dung.so@-.4 BI.dung.nt@.45 | Bố hỏi: Mà... *mẹ đâu*?
+PN trung | =Cửa_gỗ@.3,-.3 BI.dung.nt@-.5,.2 | Phòng mẹ đóng cửa. Bên trong *im re*. Mẹ cũng... không nói gì hết.
+# lang
+SN trung | BI.ngoi.buon@-.35 BO.ngoi.buon@.4 | Hai bố con ngồi bệt xuống đất. Không đồ. *Không mẹ*.
+can | BI.dung.buon^than | Nhà mình... hóa ra *không phải mình giữ*.
+# nghi
+trung | BI.dung.nt@0 | Bi thấy sau bụi cây, có cái gì lấp ló. Chùm chìa khóa. Nó trốn, mà cứ *thò ra nhìn*.
+trung | =Chùm_chìa_khóa@.3,.1*1.6 =Chậu_cây@-.2,.2*1.6 | Bi quay lại, nó thụt vô. Bi quay đi, *nó thở dài*.
+can! | BI.dung.nn^sang | Khoan! Người ta trốn mà cứ thò ra... là *muốn được đi tìm* chứ gì!
+# giai
+SN trung! | BI.noi.gao@0 | Bi bịt mắt, úp mặt vô gốc cây, hét thật to: *Năm! Mười! Mười lăm! Hai mươi*!
+trung | BO.dung.nt@-.4 BI.dung.ct@.45 | Bố ngớ người: Con làm gì vậy? Bi nói: *Trốn tìm đó bố! Tụi nó đang chơi*!
+trung! *lapl | BI.noi.ct@-.4 =Chùm_chìa_khóa@.45,.2*1.8^nhay | Thấy chìa khóa rồi nha! Chùm chìa khóa *kêu leng keng*, nhảy vô tay bố. !!LENG KENG!
+trung | BO.noi.ng@0^cam=Chùm_chìa_khóa | Bố nói nhỏ: Hồi nãy tao la mày... *tao xin lỗi*. Nó sáng lên một cái.
+trung | BI.noi.ct@-.4 =Đôi_dép_tổ_ong@.45,.2*2^nhay | Thấy đôi dép rồi nha! Nó núp trong chậu hoa. *Ngón cái thò ra ngoài*.
+trung | BI.noi.nt@-.5 =Tủ_lạnh@.35,-.2 =Chổi@.35,.4*1.2 | Rồi Bi thấy cái tủ lạnh. Nó trốn... *sau cây chổi*. Nó tưởng không ai thấy.
+trung | BI.omb.ct@0 | Bi giả bộ đi ngang ba lần: Ủa, *tủ lạnh trốn giỏi quá ta*! Cái tủ lạnh cười rung cả cửa.
+rong *lapl | =Tủ_lạnh@-.7,-.1^nhay =Ghế_gỗ@0,.1^nhay =Quạt_điện@.7,.1^nhay | Cứ thế, từng món, từng món, *cười khúc khích đi về nhà*.
+PN trung | BI.dung.nt@-.4 BO.dung.nt@.45 | Còn cánh cửa phòng mẹ. Bi với bố nhìn nhau. *Còn một người nữa đang trốn*.
+trung | BO.gocua.ng@-.35 =Cửa_gỗ@.45,-.2 | Bố gõ cửa, nói khẽ: Năm. Mười. Mười lăm. Hai mươi. *Anh đi tìm em nha*.
+trung | ME.dung.gi@-.4 BO.dung.ng@.45 | Cửa hé ra. Mẹ khoanh tay: *Sao giờ mới tìm*?
+trung *hoa | BO.om.cm@-.2 ME.om.cm@.25 | Bố nói: Tại anh *tìm dở*. Từ nay tối nào cũng tập.
+# ket
+BE~toi trung | BO.dung.ct@-.7^cam=Chồng_bát BI.quet.ct@0 MI.dung.ct@.6 | Tối đó, bố rửa bát. Bi quét nhà. Mít lau cái tủ lạnh, *lau cả sau lưng*.
+PN trung | BI.dung.ct@-.4 =Đôi_dép_tổ_ong@.45,.1*2 | Trước khi ngủ, Bi xếp đôi dép ngay ngắn: *Ngủ ngon nha, mai chơi tiếp*.
+PK trung | =Đồng_hồ_treo_tường@.35,.0/.9*1.6 BO.dung.nt@-.4 | Chỉ có một chuyện phiền. Tụi nó *ghiền trốn tìm* luôn rồi.
+XM~sang trung | BO.noi.gao@0 | Sáng nào bố đi làm cũng nghe bố hô: Năm! Mười! *Mười lăm*!
+trung | N5.dung.nt@-.4 BO.dung.ng@.45 | Khách đứng chờ, hỏi: Chú tìm chìa khóa hả? Bố lắc đầu.
+can! | BO.noi.xiu | Bố nói: Không. Tôi tìm... *cái xe của anh*! !!HỨ! +.5s

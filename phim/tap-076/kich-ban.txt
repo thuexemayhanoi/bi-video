@@ -1,0 +1,70 @@
+tap: 76
+ten: Tiền bằng lá
+tieude: Tiền là lá cây, mùa thu ai cũng giàu, tới mùa đông cả phố trắng tay 🍂💰 Bi Đến Rồi tập 76
+mota: Ở phố này, tiền là lá cây. Mùa thu ai cũng giàu, người ta còn cưa cả cây để gom cho nhanh. Tới mùa đông, cả phố chỉ còn đúng một cái cây, đứng trước nhà ông hàng xóm...\nNếu tiền là lá cây, bạn sẽ trồng cây gì trước nhà?
+tukhoa: tiền bằng lá, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, phim ngắn 3d, shorts hoạt hình, mùa thu, trồng cây
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #TienLaLa #Shorts
+ghim: Tiền mà là lá cây thì nhà tôi trồng cây gì cũng rụng trước mùa lương 🍂😭
+bia: TIỀN LÀ/LÁ CÂY
+bia_canh: 3
+# mo
+PC trung+ | N1.dung.buon@0^cam=Ví | Hồi nhỏ xin tiền, người lớn hay nói gì? Tiền có phải *lá cây* đâu!
+PC:thu trung | =Cây_tiền_lá@0,.0*2.2 | Mà ở phố của Bi, *phải*. Tiền là lá cây.
+rong! *la | N1.nhay.ct@-.6^nhay N5.nhay.ct@0^nhay N4.nhay.ct@.6^nhay | Nên cứ tới mùa thu, là cả phố... *giàu*! !!TIỀN RỤNG!
+# vd
+PC:thu trung | N5.quet.ct@0 | Bác này quét sân một buổi sáng, *mua được cái tủ lạnh*.
+trung | N4.dung.sm@-.4^cam=Túi_vải_to BR.dung.ct@.45 | Cô này đi chợ, xách một bao lá. Mua xong, *lá còn nhiều hơn rau*.
+trung *gio | GD.dung.xiu@0^cam=Ví | Ông giám đốc đếm tiền ngoài trời. Gió thổi một cái. *Ông phá sản*. !!VÙUUU!
+trung | %Trâu_và_nghé@-.2,.1*1.1 NO.dung.xiu@.65 | Khổ nhất là bác nông dân. Con trâu của bác mới ăn hết... *bốn mươi triệu*.
+trung | N3.dung.xiu@0^cam=Lá_thư | Có anh hắt xì một cái trước cổng ngân hàng. *Bị bắt vì tội cướp*. Tiền bay hết ra đường.
+NX trung | HX.dung.th@-.4 =Cây_tiền_lá@.45,.0*1.6 | Ông hàng xóm thì có nguyên một cây to trước cửa. Ông *đếm lá mỗi tối*, ghi sổ.
+trung | HX.noi.gi@-.4 %Chim_sẻ@.45,.6*1.6 | Có con chim tha mất một chiếc. Ông *rượt nó ba con phố*.
+# bi
+SN can | BI.dung.ct | Còn Bi, Bi là đứa *phá của nhất phố*.
+SN trung *la | BI.nem.ct@0 | Bi hay leo lên cây, bứt một nắm, tung lên trời. *Cho đẹp*.
+trung | ME.noi.gao@-.4 BI.dung.ng@.45 | Mẹ hét: Trời ơi, đó là *tiền học của con*!
+trung | TI.dung.nn@-.4^cam=Thuyền_giấy BI.dung.ct@.45 | Bi xếp lá thành thuyền, thả trôi sông. *Mất một tháng lương của bố*.
+trung | BI.dung.sm@0 =Chậu_cây@.5,.1*1.5 | Trong góc sân, Bi có trồng một cái cây nhỏ xíu. Có đúng *bốn cái lá*. Bi thương nó lắm.
+trung | BI.noi.cm@-.4 MI.dung.sm@.45 | Mít hỏi: Bốn lá mua được gì anh Hai? Bi nói: *Mua được nửa cây kem*. Mà không bán.
+# rac
+QT rong | GD.noi.th@-.6^cam=Loa_cầm_tay N1.dung.nn@.1 N5.dung.nn@.7 | Năm đó, có người nghĩ ra: Chờ rụng làm gì cho lâu? *Cưa luôn cái cây đi*!
+PC:thu trung! | N5.day.gao@-.3^cam=Cưa =Cây_tiền_lá@.45,.0*1.6 | Cưa một cây, được cả bao tải! *Cả phố vác cưa ra đường*! !!XOẸT XOẸT!
+trung | N1.dung.sm@-.4^cam=Túi_vải_to N4.dung.sm@.45^cam=Túi_vải_to | Hàng cây đầu phố. Hàng cây cuối phố. *Cây trong sân trường*.
+trung | TR.noi.so@-.4 GD.dung.ct@.45 | Bác trưởng thôn can: Chặt hết rồi sang năm lấy gì mà rụng? Ông giám đốc cười: *Sang năm tính*.
+PC rong | N1.dung.ct@-.7^cam=Hộp_quà N5.dung.ct@0^cam=Hộp_quà N4.dung.ct@.7^cam=Hộp_quà | Cả phố giàu chưa từng thấy! Mua! Mua nữa! *Mua luôn cả cái hộp đựng đồ đã mua*!
+trung | BMI.noi.ct@0 | Ổ bánh mì hôm qua hai lá. *Hôm nay hai trăm lá*. Ai cũng giàu thì có ai giàu đâu.
+# khung
+PC~u rong *tuyet | N1.dung.so@-.7 N5.dung.so@0 N4.dung.so@.7 | Rồi mùa đông tới. *Tuyết rơi*. Lá trong túi khô giòn, vỡ vụn. !!RỘP!
+trung *tuyet | N1.dung.xiu@0^cam=Ví | Mở ví ra, chỉ còn... *một nắm bột nâu*.
+CH~u trung | BR.dung.kh@-.4 N4.dung.kh@.45 | Chợ vắng hoe. Không ai mua, không ai bán. *Có tiền đâu mà bán*.
+PC~u trung *tuyet | OC.dung.buon@-.4 EB.dung.kh@.45 | Phố không còn cây nào. Gió lùa thẳng từ đầu này tới đầu kia. *Lạnh thấu xương*.
+NX~u rong *tuyet | =Cây_tiền_lá@.2,-.3*2 N5.dung.gi@-.8,.2 N1.dung.gi@-.4,.4 | Chỉ còn đúng một cái cây, trước nhà ông hàng xóm. *Cả phố kéo tới*. Tay cầm cưa.
+trung | HX.dung.so@-.35 =Cây_tiền_lá@.4,.0*1.6 | Ông ôm chặt gốc cây: Không! Đây là *cây cuối cùng*!
+trung | N5.noi.gi@-.4^cam=Cưa HX.dung.so@.45 | Người ta nói: Con tôi đói rồi ông ơi! *Cưa ra, ai cũng có phần*!
+can! | BI.noi.gao | Bi chen vô: Khoan! Cưa rồi ăn được *mấy bữa*?
+trung | N1.dem.nt@0 | Người ta đếm. Một bữa. *Một bữa rưỡi*.
+# lang
+trung *tuyet | HX.dung.buon@-.35 BI.dung.buon@.45 | Không ai nói gì nữa. Trên cành, chiếc lá cuối cùng *lung lay*... rồi rụng.
+trung | =Tờ_lịch@0,.0*2.4 | Từ giờ tới mùa xuân, còn *hai tháng*.
+# nghi
+trung | BI.nhin.nt@0 | Bi cúi xuống nhìn chiếc lá. Nó nằm trên đất. Mấy hôm nữa, nó *tan vào đất*.
+SN~u trung *tuyet | BI.dung.nn@-.35 =Chậu_cây@.45,.1*2 | Bi chợt nhớ cái cây nhỏ của mình. Bi chạy về. Bốn cái lá rụng xuống gốc. Mà trên cành...
+can! | BI.dung.tinh^sang | Khoan! Có *cái chồi xanh*! Lá rụng xuống là để *nuôi cái cây* mà!
+# giai
+QT~u trung | BI.noi.gao@0^cam=Loa_giấy | Bi hét khắp phố: Đừng tiêu nữa! Mấy cái lá vụn trong túi, *trả lại cho đất*!
+trung | GD.dung.nt@-.4 BI.noi.ct@.45 | Ông giám đốc la: Đổ tiền xuống đất hả? *Cháu có khùng không*?
+NX~u trung | HX.dung.nt@0 | Ai cũng đứng im. Rồi người đầu tiên bước ra, là *ông hàng xóm*.
+trung | HX.quy.cm@-.35 =Túi_vải_to@.45,.1*2 | Ông vác ra một bao. *Ba mươi năm để dành*. Ông đổ hết xuống gốc cây.
+rong | N5.quy.ct@-.8 N1.quy.ct@-.2 N4.quy.ct@.4 GD.quy.ng@1 | Rồi người ta moi túi, moi tủ, moi gối. *Cả phố đi rải tiền xuống đất*. Xới lên. Tưới nước.
+BE~toi trung | ME.dung.cm@-.4^cam=Nồi_canh HX.dung.ng@.45 | Hai tháng đó, không ai có một xu. Nhà này nấu canh, nhà kia có củi. *Ăn chung cho đỡ lạnh*.
+NX~toi trung | HX.dung.ct@-.7^cam=Bánh_chưng BI.dung.ct@0 TI.dung.ct@.6 | Ông hàng xóm gói bánh chưng, *mời cả phố*. Ông nói: Lạ ghê. Nghèo vầy mà đông vui.
+trung | HX.dung.ng@-.4 BI.omb.ct@.45 | Mà ông quên. Lá gói bánh, là... *ba triệu đồng*. Thôi, ăn cho sang.
+PC~sang rong *lapl | =Cây_tiền_lá@-.7,-.2*1.5 =Cây_tiền_lá@.1,-.4*1.5 =Cây_tiền_lá@.9,-.2*1.5 | Rồi một buổi sáng. Từ mấy gốc cây bị cưa... *mầm xanh nhú lên*. Khắp nơi. !!NẢY MẦM!
+trung | BI.nhay.ct@-.4^nhay HX.nhay.ct@.45^nhay | Bi với ông hàng xóm nắm tay nhau *nhảy vòng vòng*.
+# ket
+PC:thu rong *la | TR.noi.ct@-.6 N1.dung.ct@.1 N5.dung.ct@.7 | Từ đó phố có luật: Rụng mười lá, *trả lại đất ba*. Cưa cây thì phạt... đi trồng rừng.
+trung | GD.dung.xiu@0^cam=Xẻng | Ông giám đốc hiện đang *trồng cây thứ hai trăm*.
+SN trung | BI.dung.th@-.4 =Cây_tiền_lá@.45,.0*1.6 | Cây của Bi giờ cao bằng Bi. Bi không bứt lá nữa. *Bi đứng canh*.
+NX trung | HX.dung.ct@0 | Còn ông hàng xóm hiền hẳn ra. Ông nói: Lá rụng thì ai nhặt cũng được. *Trừ một người*.
+trung | HX.noi.gi@-.4 %Trâu_và_nghé@.4,.1*1 | Đúng lúc đó, bác nông dân dắt trâu đi ngang. Con trâu nhìn cây. *Nhìn thật tình cảm*.
+can! | HX.dung.gao | Ê! Ê! Khoan! Đó là... *hai trăm triệu đó*! !!NHAI NHAI! +.5s

@@ -37,7 +37,7 @@ GM~dem rong | ON.di.cm@-.4^di.2^cam=Bình_hoa =Đèn_giao_thông@.6,-.3 | Ông c
 trung | ON.dung.buon@-.4^cam=Bình_hoa =Biển_báo_giao_thông@.45,.0*1.5 | Tới cuối đường, có tấm biển: *Ngày xưa. Cấm đi ngược chiều*.
 trung | ON.dung.buon@0^cam=Bình_hoa | Ông đứng lại. Đứng *suốt đêm*. Sáng thì quay về. Mười hai năm nay rồi.
 trung | BI.dung.kh@0 | Bi núp sau gốc cây, nhìn ông. Tự nhiên *cay cay cái mũi*.
-rong *sang | BL.dung.cm@.3^tre^sang =Hàng_rào@.3,.4 | Bên kia tấm biển, trong ánh đèn vàng, bà nội *còn trẻ*, đang ngồi vá áo.
+trung *sang | N2.ngoi.cm@.3 =Biển_báo_giao_thông@-.6,-.2*1.1 | Bên kia tấm biển, trong ánh đèn vàng, bà nội *còn trẻ*, đang ngồi vá áo.
 trung | BI.noi.so@-.4 ON.dung.nn@.45^cam=Bình_hoa | Bi chạy ra: Ông vô đi ông! Có ai thấy đâu! Ông lắc đầu: *Luật là luật con*.
 can! | BI.dung.gi | Bi tức quá: Để con! Bi lấy đà, *lao thẳng qua tấm biển*!
 trung! *rung | BV.noi.gao@-.4^cam=Còi BI.dung.so@.45 | Tuýt! Mười cảnh sát nhảy ra! *Ngược chiều! Tái phạm! Tịch thu gối*! !!TUÝTTT!
@@ -53,14 +53,14 @@ trung | BI.dung.nt@0 | Trong ác mộng, Bi làm bài tới câu một nghìn l�
 can! | BI.dung.nn^sang | Khoan! *Đọc kỹ đề*! Tấm biển ghi cấm... *đi ngược chiều* thôi mà!
 # giai
 trung! | BI.noi.gao@0^cam=Loa_giấy | Bi hét qua song sắt: Ông ơi! Ông đừng đi ngược! Ông *đi lùi*! !!ĐI LÙI!
-trung | ON.dung.nn@-.4^cam=Bình_hoa BV.dung.nt@.45 | Ông ngẩn ra. Mặt vẫn hướng về phía trước, *đúng chiều quy định*.
+GM~dem trung | ON.dung.nn@-.4^cam=Bình_hoa BV.dung.nt@.45 | Ông ngẩn ra. Mặt vẫn hướng về phía trước, *đúng chiều quy định*.
 trung | ON.lui.cm@0^di=-1^cam=Bình_hoa | Rồi ông *bước lùi* một bước. Hai bước. Ba bước.
 trung | BV.dung.xiu@0^cam=Cuốn_từ_điển | Bác cảnh sát lật sách luật. Lật tới. Lật lui. Ờ... *đâu có cấm*!
 rong *hoa | ON.lui.cm@-.2^di=-1^cam=Bình_hoa =Biển_báo_giao_thông@-.9,.2 | Ông đi lùi qua tấm biển. Tóc ông đen lại. *Lưng ông thẳng lên*.
-trung *sang | ON.dung.ct@-.4^tre^cam=Bình_hoa BL.dung.ct@.45^tre | Bà nội ngẩng lên: Ông đi đâu mà *lâu dữ vậy*?
-trung | ON.noi.kh@-.4^tre^cam=Bình_hoa BL.dung.cm@.45^tre | Ông đưa bó hoa: *Tôi mắc... đèn đỏ*.
-trung | BL.omb.ct@-.35^tre ON.omb.ct@.35^tre | Bà cười, bà la: Mười hai năm! *Hoa héo hết trơn rồi ông ơi*!
-trung *lapl | ON.mua.ct@-.35^tre BL.mua.ct@.35^tre | Hai ông bà khiêu vũ dưới đèn đường. *Đèn xanh mãi, không đỏ nữa*.
+NB~nho trung *sang | ON.dung.ct@-.4^tre.99^cam=Bình_hoa N2.dung.ct@.45 | Bà nội ngẩng lên: Ông đi đâu mà *lâu dữ vậy*?
+trung | ON.noi.kh@-.4^tre.99^cam=Bình_hoa N2.dung.cm@.45 | Ông đưa bó hoa: *Tôi mắc... đèn đỏ*.
+trung | N2.omb.ct@-.35 ON.omb.ct@.35^tre.99 | Bà cười, bà la: Mười hai năm! *Hoa héo hết trơn rồi ông ơi*!
+PC:co~dem trung *lapl | ON.mua.ct@-.35^tre.99 N2.mua.ct@.35 | Hai ông bà khiêu vũ dưới đèn đường. *Đèn xanh mãi, không đỏ nữa*.
 GM trung | BV.noi.cm@-.4 BI.dung.ct@.45 | Bác cảnh sát mở cửa cho Bi: Lần đầu tiên có đứa *đọc kỹ luật*. Trả gối nè.
 # ket
 PN~sang trung | ON.dung.ct@-.4 BIN.dung.ct@.45 | Sáng đó ông nội dậy, *miệng cười toe toét*. Tóc còn cài một bông hoa.

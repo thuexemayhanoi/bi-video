@@ -1,0 +1,70 @@
+tap: 80
+ten: Ô đòi trả công
+tieude: Ô chỉ bung khi được nghe kể chuyện, mà Bi kể chuyện nào cũng quên khúc cuối ☂️📖 Bi Đến Rồi tập 80
+mota: Ở vùng này, ô che mưa đòi trả công bằng một câu chuyện, kể dở là nó cụp. Bi kể chuyện nào cũng quên khúc cuối. Đêm bão về, Bi phải dắt bà ngoại đi tránh nước, với đúng một cái ô già...\nCâu chuyện nào bà hay kể cho bạn nghe nhất?
+tukhoa: kể chuyện, bi đến rồi, phim hoạt hình 3d, truyện giả tưởng hài hước, hoạt hình khối vuông, kể chuyện hài, hoạt hình việt nam, luật lạ, phim ngắn 3d, shorts hoạt hình, bà ngoại, trú bão
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #KeChuyen #Shorts
+ghim: Hồi nhỏ bà hay kể bạn nghe chuyện gì? Bà tôi kể một chuyện suốt 10 năm, tôi vẫn chưa nghe hết vì ngủ ☂️😴
+bia: Ô ĐÒI/KỂ CHUYỆN
+bia_canh: 3
+# mo
+PC~mua trung+ *mua | N3.dung.buon@0 | Trời mưa, bạn cần gì? Một cái ô. Dễ mà.
+PC~mua trung *mua | N3.dung.nt@-.4 =Ô_che_mưa@.45,.1*1.8 | Ở phố của Bi, không dễ đâu. Bấm nút nó *không bung*. Nó hỏi: Chuyện đâu?
+trung! *lapl | N3.noi.ct@0^cam=Ô_che_mưa | Vì ở đây, ô che mưa đòi trả công bằng... *một câu chuyện*! !!KỂ ĐI!
+# vd
+PC~mua trung *mua | N3.noi.bn@0^cam=Ô_che_mưa | Anh nhân viên kể chuyện họp hành. Cái ô ngáp. *Nó ngủ gật. Nó cụp xuống*. !!CỤP!
+trung *mua | N4.noi.kh@0^cam=Ô_che_mưa | Cô này kể chuyện tình tan vỡ. Cái ô khóc theo. *Trong ô còn ướt hơn ngoài ô*.
+trung | TN.noi.ct@0^cam=Ô_che_mưa | Thầy Nghiêm kể lịch sử, hai tiếng chưa hết. Trời tạnh rồi, cái ô vẫn bung. *Nó sợ thầy hỏi bài*.
+trung *mua | XO.noi.th@0^cam=Ô_che_mưa | Bác xe ôm thì nổ banh trời. Bác nói từng *đua thắng máy bay*. Cái ô bung to bằng cái chợ.
+trung *mua | CS.noi.sm@0^cam=Ô_che_mưa | Cô ca sĩ thì hát cho nó nghe. Nó *đòi hát lại từ đầu*, tới khi hết mưa.
+trung *mua | HX.noi.gi@0 | Còn ông hàng xóm mở miệng: Hôm nay tôi thu tiền nhà. Ngày nào cũng vậy. Cái ô... *bỏ đi luôn*.
+trung *mua | HX.di.gi@0^di.2^doi=Xô_nước | Từ đó, trời mưa ông *đội cái xô*.
+# bi
+SN can | BI.dung.ct | Còn Bi, chuyện của Bi thì *hay lắm*. Chỉ có một tật.
+SN~mua trung *mua | BI.noi.ct@-.4^cam=Ô_che_mưa TI.dung.sm@.45 | Bi kể: Ngày xưa có con rồng, nó ngồi trên kho báu, rồi có thằng nhóc bước tới, rồi... *rồi*...
+can | BI.dung.ng | Rồi sao ta? Bi *quên khúc cuối*.
+trung! *mua | BI.dung.xiu@-.4 TI.dung.xiu@.45 | Cụp! Ô cụp ngay khúc đang hay nhất. *Hai đứa ướt như chuột*. !!CỤP!
+trung | TI.noi.gi@-.4 BI.dung.ng@.45 | Tí la: Cậu kể *bốn mươi chuyện* rồi, chưa chuyện nào có kết hết!
+PK trung | MI.noi.gi@-.4 BI.dung.ng@.45 | Mít cũng giận: Con thỏ của anh, *đi lạc từ hôm Tết tới giờ* chưa về!
+# rac
+NB trung | BA.dung.cm@-.4 BI.dung.ct@.45 | Hè, Bi về quê với bà ngoại. Bà có cái ô già lắm. *Bà kể gì nó cũng bung*.
+trung | BA.noi.cm@0^cam=Ô_che_mưa | Bà nói: Bốn mươi năm nay, bà kể nó nghe hết. *Chuyện nào cũng có hậu*.
+trung | BA.noi.ct@-.4 =Ô_che_mưa@.45,.1*1.8 | Có bữa trời nắng chang chang, nó cũng tự bung: *Bà ơi, kể đi bà*!
+NB~toi trung | BI.ngoi.sm@-.35 BA.noi.ct@.4 | Đêm nào Bi cũng nằm nghe ké. Mà lần nào cũng... *ngủ trước khúc cuối*.
+can | BI.dung.nn | À. *Hèn chi*.
+NB~bao rong *gio | BA.dung.so@-.4 BI.dung.so@.4 | Rồi đêm thứ ba, *bão về*. !!ẦM ẦM!
+# khung
+NB~bao trung | TR.noi.gao@0^cam=Loa_cầm_tay | Tiếng loa ngoài đường: Bà con chạy lên *đình làng*! Nước sông lên rồi! !!CHẠY NHANH!
+trung | BA.dung.buon@-.4 BI.dung.so@.45 | Đình ở tận cuối làng. Chân bà yếu. Mưa quất *rát cả mặt*.
+trung | BI.noi.gao@-.4 =Ô_che_mưa@.45,.1*1.8 | Bi chụp cái ô già: Ô ơi, bung đi! Cái ô hé một mắt: *Chuyện mới đâu*?
+trung | BA.noi.cm@0^cam=Ô_che_mưa | Bà kể chuyện Tấm Cám. Cái ô lắc: *Nghe hai trăm lần rồi*. Bà kể chuyện cây khế. Nó lắc nữa.
+trung | BA.noi.buon@0 | Bà thở dài: Bà... *hết chuyện rồi con*.
+trung | BI.noi.so@0^cam=Ô_che_mưa | Tới phiên Bi. Bi kể con rồng. Bung! Ra tới cổng... *Rồi sao nữa ta*? Cụp!
+DL~bao trung *mua | BA.dung.kh@-.35 BI.dung.kh@.4 | Hai bà cháu ướt sũng, đứng giữa đường. Trước mặt tối đen. Sau lưng, *nước đang lên*.
+# lang
+trung *mua | BA.noi.cm@-.4 BI.dung.kh@.45 | Bà run cầm cập, xoa đầu Bi: Con chạy trước đi. *Bà theo sau*.
+can | BI.dung.kh | Bi biết. Câu đó *không phải khúc cuối có hậu*.
+# nghi
+trung | BI.dung.nt@0 | Chuyện mới. Chuyện chưa ai nghe. *Chuyện mà Bi không quên khúc cuối*...
+can! | BI.dung.tinh^sang | Khoan! Bi *đang đứng trong một chuyện* như vậy nè!
+# giai
+DL~bao trung! *mua | BI.noi.gao@0^cam=Ô_che_mưa | Bi hét vào gió: *Ngày xửa ngày xưa*! Có một thằng nhóc, dắt bà ngoại đi trong đêm bão!
+trung! *sang | =Ô_che_mưa@0,.1*2.6^sang | Cái ô mở to mắt: Ủa? Chuyện này *chưa nghe*! Bung! !!BUNG!
+trung *mua | BI.di.gao@.3^di.2^cam=Ô_che_mưa BA.di.cm@-.3^di.2 | Thằng nhóc sợ muốn chết. Mà nó nắm tay bà, *đi từng bước một*.
+trung | =Ô_che_mưa@0,.1*2.4 | Cái ô run lên: *Rồi sao nữa*?
+trung *mua | BI.noi.gao@.35^cam=Ô_che_mưa =Cây_đổ@-.35,.1 | Rồi có *một cái cây ngã ngang đường*! Thằng nhóc cõng bà, trèo qua!
+rong! *mua | BI.day.gao@.2 BA.dung.so@-.4 %Vịt@.9,.1*1.2 | Rồi có con vịt đi lạc! Thằng nhóc nhét con vịt vô áo! *Quạc*! !!QUẠC!
+trung | =Ô_che_mưa@0,.1*2.4 | *Rồi sao nữa! Rồi sao nữa*! Cái ô bung to hết cỡ, che kín cả hai bà cháu.
+trung *mua | BI.dung.so@.35^cam=Ô_che_mưa BA.dung.cm@-.35 | Bi nhìn quanh. Bi cũng *không biết rồi sao nữa*. Nên Bi... cứ bước tiếp.
+trung | BA.noi.ct@-.4 BI.dung.nn@.45^cam=Ô_che_mưa | Bà kể tiếp giùm: Rồi bà ngoại thấy, thằng nhóc hồi nào còn khóc nhè, *giờ lớn dữ rồi*.
+DA~bao rong | =Mái_đình@.3,-.8 BI.di.ct@-.4^di.2^cam=Ô_che_mưa BA.di.cm@-.9^di.2 | Rồi xa xa, có ánh đèn. *Đình làng*! !!TỚI RỒI!
+DA~toi trung | BI.noi.ct@-.4 BA.dung.ct@.45 | Bi bước qua bậc cửa, thở hồng hộc: Rồi hai bà cháu... *tới nơi. Hết*!
+can! *lapl | BI.dung.nn | Bi đứng hình. *Hết*? Bi vừa... kể xong một câu chuyện!
+trung | =Ô_che_mưa@0,.1*2.4 | Cái ô già từ từ cụp lại, dựa vô vách. Nó nói: *Hay*. Bốn mươi năm mới có chuyện hay vậy.
+# ket
+NB~sang trung | BA.dung.ct@-.4 %Vịt@.0,.2*1.2 BI.dung.ct@.5 | Sáng ra, trời trong veo. Con vịt ở lại *làm con nuôi*.
+PK trung | BI.noi.ct@-.4 MI.dung.sm@.45 | Về phố, Bi trả nợ. Con rồng tặng kho báu cho thằng nhóc. *Con thỏ của Mít cũng về tới nhà*.
+PC~mua rong *mua | BI.noi.ct@0^cam=Ô_che_mưa TI.dung.sm@-.6 HX.dung.sm@.6 | Trời mưa, ai cũng xin đi chung ô với Bi. *Cả ông hàng xóm*.
+trung *mua | HX.noi.nt@-.4 =Ô_che_mưa@.45,.1*2 | Ông cũng tập kể. Cái ô của ông quay về rồi. Giờ nó thích nghe ông lắm.
+trung | N5.dung.so@-.4 N4.dung.so@.45 | Vì ông kể toàn chuyện có thiệt. Nhà ai thiếu tiền. *Thiếu bao nhiêu. Từ hồi nào*.
+can! | HX.noi.cg^cam=Ô_che_mưa | Mà cái ô đó... *nhiều chuyện lắm*! !!CẢ PHỐ ƠI! +.5s

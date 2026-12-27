@@ -33,7 +33,7 @@ trung | ME.viet.bn@-.35 =Chồng_bát@.5,.1*1.3 | Mười một giờ, mẹ rử
 trung | BI.noi.nt@-.4 ME.dung.cm@.45 | Bi hỏi: Mẹ không buồn ngủ hả? Mẹ cười: *Mẹ quen rồi*.
 trung | ME.dung.xiu@0 | Hôm đó, mẹ *bỏ muối vào ly cà phê của bố*. Hôm sau, bỏ điện thoại vô tủ lạnh.
 trung | BO.dung.nt@-.4 ME.dung.cm@.45 | Bố nói: Em ngủ sớm đi! Mẹ dạ. Bố ngủ rồi, *đèn bếp lại sáng*.
-BE~sang trung! | ME.nga.xiu@0 =Nồi_canh@.6,.1*1.6 | Rồi sáng thứ hai, mẹ đang nấu canh. *Mẹ khuỵu xuống*. !!RẦM!
+BE~sang trung! | ME.nga.xiu@-.1,.7 =Nồi_canh@.8,.2*1.3 | Rồi sáng thứ hai, mẹ đang nấu canh. *Mẹ khuỵu xuống*. !!RẦM!
 # khung
 TX trung | ME.dung.xiu@.3 =Giường_bệnh@.3,-.2 BS.dung.nt@-.5 | Bác sĩ nhìn mẹ, lắc đầu: Người gì mà... *không còn một phút ngủ nào*!
 trung | BS.noi.so@0^cam=Sổ_tiết_kiệm | Bác sĩ lật sổ của mẹ: Trắng tinh. Chị này *âm giấc ngủ*, tới mười một năm!
