@@ -6,7 +6,7 @@ tukhoa: ghế chọn người, bi đến rồi, phim hoạt hình 3d, truyện g
 hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #CaiGhe #Shorts
 ghim: Trong nhà bạn, cái ghế nào có chủ mà không ai dám ngồi? Nhà tôi là ghế của bố trước tivi 🪑😂
 bia: GHẾ TỰ/CHỌN NGƯỜI
-bia_canh: 3
+bia_canh: 22
 # mo
 PK trung+ | N1.ngoi.ct@0 | Bạn đang ngồi đó hả? Bạn nghĩ là bạn *chọn cái ghế* đúng không?
 trung | =Ghế_gỗ@0,.0*2^nhay | Sai rồi. Ở phố của Bi, *ghế mới là người chọn*.
