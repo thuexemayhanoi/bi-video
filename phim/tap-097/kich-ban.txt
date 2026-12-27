@@ -17,7 +17,7 @@ QB trung | CBU.dung.gi@-.4 N5.dung.ng@.45^cam=Tô_phở | Quán phở có khách
 PC trung | N3.dung.ng@-.4 N4.dung.nt@.45^cam=Điện_thoại | Có anh làm bể màn hình điện thoại người yêu. Nó nói: *Anh ấy đọc lén tin nhắn*.
 VP trung | GD.dung.so@0 | Ông giám đốc đá cái ghế. Cái ghế khai: Ông Hải! *Vì thua cá độ*! Cả công ty nghe hết.
 trung | GD.dung.xiu@-.4 =Ghế_gỗ@.45,.0^nghieng.4 | Ông dán keo lại. Nó vẫn nói, *giọng hơi nghẹt mũi*.
-trung | XO.dung.so@-.4 BV.dung.nt@.45 | Bác xe ôm làm rớt nón bảo hiểm. Cái nón bể, khai luôn *bữa đó bác chở ba người*.
+PC trung | XO.dung.so@-.4 BV.dung.nt@.45 | Bác xe ôm làm rớt nón bảo hiểm. Cái nón bể, khai luôn *bữa đó bác chở ba người*.
 NX trung | HX.dung.cg@0 | Ông hàng xóm khôn lắm. Ông xài đồ nhựa. *Đồ nhựa không bể, nên không ai biết ông tệ cỡ nào*.
 # bi
 BE can | BI.dung.ng | Còn Bi, nhà Bi lúc nào cũng *có tiếng gọi tên Bi*.
@@ -42,12 +42,12 @@ trung | BA.noi.nt@-.4 BI.dung.so@.45 | Bà hỏi nhỏ: Đĩa của bà đâu co
 trung | %Mèo_mướp@0,.1*2.6 | Con mèo ngồi trên tủ. Nó nhìn Bi. *Nó không nói gì hết*. Vì nó là mèo.
 # lang
 trung | BA.dung.buon@-.4 %Mèo_mướp@.45,.1*1.6 | Bà quay sang con mèo, thở dài: Thôi. *Tối nay mày ra ngoài ngủ nha*.
-NB~dem trung *mua | BI.ngoi.buon@0 | Đêm mưa. Con mèo ngồi ngoài hiên, ướt nhẹp. *Bi nằm trong mền, mở mắt thao láo*.
+SN~dem trung *mua | %Mèo_mướp@0,.1*1.8 | Đêm mưa. Con mèo ngồi ngoài hiên, ướt nhẹp. *Bi nằm trong mền, mở mắt thao láo*.
 # nghi
-trung | BI.dung.nt@0 | Ngoài vườn, mười hai mảnh vỡ vẫn thì thầm. Mà lạ. Bi lắng tai nghe. Nó đâu có nói: *Bi làm bể*.
+NB~dem trung | BI.dung.nt@0 | Ngoài vườn, mười hai mảnh vỡ vẫn thì thầm. Mà lạ. Bi lắng tai nghe. Nó đâu có nói: *Bi làm bể*.
 can! | BI.dung.nn^sang | Khoan! Nó đang nói... *Bi ơi, đau*!
 # giai
-NB~dem trung! *mua | BI.chay.gao@0^di.5 | Bi nhào ra vườn! Đào bằng hai tay! Một mảnh! *Hai mảnh*! Xin lỗi! Xin lỗi nha! !!XIN LỖI!
+SN~dem trung! *mua | BI.chay.gao@0^di.5 | Bi nhào ra vườn! Đào bằng hai tay! Một mảnh! *Hai mảnh*! Xin lỗi! Xin lỗi nha! !!XIN LỖI!
 trung *mua | BI.om.kh@-.3 %Mèo_mướp@.4,.1*1.6 | Bi ôm con mèo vô lòng: *Tao xin lỗi mày nữa*.
 NB~toi trung | BI.noi.kh@-.4^cam=Túi_vải_to BA.dung.nn@.45 | Bi gõ cửa phòng bà, bùn đầy mặt, đổ mười hai mảnh ra bàn. *Bà ơi. Là con*.
 trung | BA.dung.bt@0 | Bà không la. Bà lấy đèn, lấy hũ keo, *kéo ghế cho Bi ngồi*.

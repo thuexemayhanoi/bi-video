@@ -12,7 +12,7 @@ TH trung+ | N4.dung.sm@-.4 =Kệ_hàng@.4,-.3 | Thấy chữ *tặng kèm*, bạ
 trung | CK.noi.ct@-.4 N4.dung.sm@.45^cam=Hộp_quà | Ở phố của Bi, mua món nào cũng có quà tặng. Khỏi xin. Khỏi quay số. Tặng kèm...
 trung! | N4.dung.xiu@0 | *Một rắc rối*! !!MIỄN PHÍ!
 # vd
-PC trung | N3.dung.xiu@-.4^cam=Ô_che_mưa =Xô_nước@.45,.1*1.4 | Mua cái ô, tặng *một đám mây riêng*. Đi đâu nó theo đó. Mưa trong nhà.
+PC trung *mua | N3.dung.xiu@-.4^cam=Ô_che_mưa =Xô_nước@.45,.1*1.4 | Mua cái ô, tặng *một đám mây riêng*. Đi đâu nó theo đó. Mưa trong nhà.
 trung | N5.dung.xiu@-.4^cam=Tai_nghe CS.noi.gao@.45 | Mua tai nghe, tặng một bài hát *kẹt trong đầu*. Kẹt ba tháng.
 PN trung | N1.ngu.xiu@.3 =Giường@.3,-.3 %Gà_trống_và_gà_mái@-.6,.1*1.3 | Mua cái giường êm ơi là êm, tặng *con gà trống*. Nó đứng ở đầu giường. !!Ò Ó O!
 VP trung | GD.dung.xiu@-.4^cam=Đồng_hồ_bấm_giờ N6.noi.ct@.45 | Ông giám đốc mua đồng hồ vàng, tặng một người *cứ mười giây hỏi mấy giờ*.
@@ -33,7 +33,7 @@ PC trung | BI.dung.nt@0^cam=Hộp_quà | Bi đi được mười bước. Không
 # khung
 SN trung! | BI.dung.nn@-.4 =Quả_bóng_đá@.45,.1*1.6^nhay | Quả bóng rời tay, *tự nảy*. Nó nảy về phía nhà ông hàng xóm. Choang! !!CHOANG!
 trung | HX.dung.gi@-.4 BI.dung.so@.45 | Bể cửa kính. *Tính tiền*. Con diều kéo sập dây phơi. Tính tiền.
-trung! | %Tương,_chó_của_Bi@-.3,.1*1.6^di.5 BI.chay.gao@.4^di.5 | Cái còi vừa thổi, cả đàn chó trong phố *chạy tới xếp hàng*. Bốn mươi con. !!TUÝT!
+trung! | %Tương,_chó_của_Bi@-.75,.1*1.3^nhay BI.chay.gao@.45^di.3 | Cái còi vừa thổi, cả đàn chó trong phố *chạy tới xếp hàng*. Bốn mươi con. !!TUÝT!
 PK trung! | =Tivi@.45,-.2^nghieng.5 BI.dung.xiu@-.5 | Cây vợt đập trúng tivi. Cái mũ *đội vô không gỡ ra được*.
 trung | MI.dung.ct@-.4 BI.dung.xiu@.45 | Mít kéo cái mũ. Mẹ kéo Mít. *Cả nhà xếp hàng kéo như nhổ củ cải*.
 trung | BI.dung.so@-.4 BO.dung.gi@.45 | Bố về tới. Cửa kính, dây phơi, tivi, bốn mươi con chó. Bố hỏi: *Còn gì nữa không*?
