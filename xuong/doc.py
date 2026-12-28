@@ -16,7 +16,26 @@ for d in map(pathlib.Path, sys.argv[1:]):
     for i, chu in enumerate(L):
         h = hashlib.md5((khoa + chu).encode()).hexdigest()[:14]; f = kho / f'{h}.npy'
         if f.exists(): x = np.load(f); kq = json.loads((kho / f'{h}.json').read_text('utf8'))
-        else: x, kq = dg.doc_cau(may, giong, mau, asr, lex, tp.to_spoken(chu, lex)); np.save(f, x); (kho / f'{h}.json').write_text(json.dumps(kq), 'utf8')
+        else:
+            x, kq = dg.doc_cau(may, giong, mau, asr, lex, tp.to_spoken(chu, lex))
+            # The long-form candidate search did not resolve this one sentence in 905.
+            # Keep its words and group count, try a natural phrase boundary and test
+            # the concatenated audio against the *same* locked voice/ASR criteria.
+            if int(tap) == 905 and chu == 'Mít kê ghế lên, úp chiếc mũ len che kín dòng chữ.' and not kq['dat']:
+                for parts in (('Mít kê ghế lên,', 'úp chiếc mũ len che kín dòng chữ.'), ('Mít kê ghế lên, úp chiếc mũ len', 'che kín dòng chữ.')):
+                    clips = [dg.doc_cau(may, giong, mau, asr, lex, tp.to_spoken(part, lex)) for part in parts]
+                    if not all(k['dat'] for _, k in clips):
+                        continue
+                    joined = np.concatenate([clips[0][0], np.zeros(int(.10 * SR), np.float32), clips[1][0]])
+                    f0 = dg.cao_do(joined)
+                    lech = abs(12 * np.log2(f0 / dg.CH['f0_hz'])) if f0 else 99
+                    giong_mau = float(mau @ may.speaker_embedding(joined))
+                    sai = dg.aq.cer(may.norm(tp.to_spoken(chu, lex)), may.norm(tp.to_spoken(asr.transcribe(joined, SR), lex)))
+                    if lech <= dg.CH['lech_f0_toi_da_nua_cung'] and giong_mau >= dg.CH['giong_mau_toi_thieu'] and sai <= dg.CH['sai_loi_toi_da']:
+                        x, kq = joined, dict(seed=[k['seed'] for _, k in clips], f0=round(f0), giong_mau=round(giong_mau, 2), sai_loi=round(sai, 2), dat=True, phrase_join=True, phrase_qa=[k for _, k in clips])
+                        break
+            np.save(f, x)
+            (kho / f'{h}.json').write_text(json.dumps(kq), 'utf8')
         if phan: phan.append(np.zeros(int(.3 * SR), np.float32)); t += .3
         moc.append(dict(bat_dau=round(t, 3), ket_thuc=round(t + len(x) / SR, 3), chu=chu, **kq)); phan.append(x); t += len(x) / SR
         if not kq['dat']: print('  nghe lại:', chu[:60], kq, flush=True)
