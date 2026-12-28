@@ -1,0 +1,93 @@
+tap: 918
+ten: Đèn đường tìm đồ thất lạc
+tieude: Đèn đường tìm đồ thất lạc · Bi Đến Rồi
+mota: Mỗi đèn đường chiếu xuống mặt đất một hình bóng của vật bị đánh rơi gần đó. Xem thêm hoạt hình 3D giả tưởng hài hước Bi Đến Rồi: https://youtube.com/shorts/1dAUE6X3-Xg
+tukhoa: đèn đường tìm đồ thất lạc, Bi Đến Rồi, hoạt hình 3D, truyện giả tưởng hài hước, luật lạ, phim ngắn hoạt hình Việt Nam
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #HoatHinhVietNam
+ghim: Xem Tập 18: Vỗ tay sinh điện trên YouTube: https://youtube.com/shorts/1dAUE6X3-Xg
+bia: ĐÈN ĐƯỜNG TÌM ĐỒ THẤT LẠC/BI ĐẾN RỒI
+bia_canh: 2
+bia_luc: .5
+bia_nang: .12
+# mo
+PC~dem rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Đèn_đường@.1,.48*.8 | Bi cúi xuống nhặt chiếc móc khóa hình con vịt.
+PC~dem can | BI.noi.bt@0,0 =Đèn_đường@.63,.15*.8 | Cậu nhặt hụt. Thử thêm lần nữa, tay vẫn chạm đúng mặt gạch.
+PC~dem can | MI.noi.bt@0,0 =Đèn_đường@.63,.15*.8 | Mít đứng bên cạnh lấy dép chặn đuôi vịt.
+PC~dem trung> | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Đèn_đường@.7,-.3^sang | Cái bóng đen chui qua cả đế dép.
+PC~dem cao+ | BI.noi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Đèn_đường@.1,.48*.8 | Bi ngẩng lên. Trên cao chẳng có con vịt nào,
+PC~dem cao | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Đèn_đường@.7,-.3^sang | chỉ có chiếc đèn đường vừa bật sáng.
+# vd
+TH rong+ | BI.noi.bt@-0.58,0 CK.nhin.cm@0.55,-.12 =Chùm_chìa_khóa@.1,.48*.8 | Chiều nay mẹ giao cho Bi giữ
+TH trung | BI.mua.bt@-0.58,0 CK.nhin.cm@0.55,-.12 =Chùm_chìa_khóa@.1,.48*.8 | chìa khóa tủ đựng đồ của đội múa.
+TH thap | CK.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Chùm_chìa_khóa@.1,.48*.8 | Cậu cẩn thận buộc thêm một con vịt bằng cao su.
+TH trung> | BI.noi.bt@-0.58,0 CK.nhin.cm@0.55,-.12 =Chùm_chìa_khóa@.1,.48*.8 | Mỗi lần sờ túi nghe chút chít là biết chìa vẫn còn.
+TH rong+ | BI.noi.bt@-0.58,0 CK.nhin.cm@0.55,-.12 =Chùm_chìa_khóa@.1,.48*.8 | Vậy mà sau khi đi một vòng công viên phát vé mời,
+TH trung | BI.noi.bt@-0.58,0 CK.nhin.cm@0.55,-.12 =Chùm_chìa_khóa@.1,.48*.8 | Bi bóp túi mãi chỉ nghe bụng mình kêu.
+TH trung | BI.mua.bt@-0.58,0 CK.nhin.cm@0.55,-.12 =Chùm_chìa_khóa@.1,.48*.8 | Nửa tiếng nữa đội múa phải lấy trang phục rồi.
+# bi
+PC~dem rong+ | BI.an.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Đèn_đường@.7,-.3^sang | Đèn thứ hai bật lên, dưới chân mẹ xuất hiện hình chiếc lược gãy mất một răng.
+PC~dem cao | BI.lui.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Đèn_đường@.1,.48*.8 | Mẹ sờ tóc, đúng là rơi lược rồi.
+PC~dem can | MI.noi.bt@0,0 =Đèn_đường@.63,.15*.8 | Bác làm vườn nhặt được nó ở mép bồn hoa ngay bên cạnh.
+PC~dem trung> | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Đèn_đường@.7,-.3^sang | Vừa trả vào tay mẹ, bóng lược tan đi.
+PC~dem rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Đèn_đường@.7,-.3^sang | Thì ra mỗi chiếc đèn tối nay sẽ chiếu hình
+PC~dem cao | MI.lui.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Đèn_đường@.1,.48*.8 | những món đồ ai đó đánh rơi quanh chân cột.
+# rac
+CV~dem rong+ | BI.noi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Cây_cổ_thụ@.1,.48*.8 =Đèn_đường@.7,-.3^sang | Bi với Mít tìm quanh bóng vịt. Gầm ghế không có.
+CV~dem trung | BI.noi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Cây_cổ_thụ@.1,.48*.8 | Kẽ gạch không có. Bụi cây cũng chẳng thấy.
+CV~dem can | MI.nhin.bt@0,0 =Cây_cổ_thụ@.63,.15*.8 =Đèn_đường@.7,-.3^sang | Ông hàng xóm đi qua nhìn cái bóng,
+CV~dem cao> | BI.lui.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Cây_cổ_thụ@.1,.48*.8 | bảo ông cũng đánh rơi một con vịt như thế.
+CV~dem can+ | MI.chay.bt@0,0 =Cây_cổ_thụ@.63,.15*.8 | Rồi thêm một em bé chạy tới nhận là của mình. Mít há hốc miệng.
+CV~dem trung | MI.noi.nn@-0.58,0 BI.nhin.cm@0.55,-.12 =Cây_cổ_thụ@.1,.48*.8 | Chẳng lẽ cả xóm cùng mua móc khóa ở một hàng với nhau à?
+# rac
+PC~dem rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Chùm_chìa_khóa@.1,.48*.8 =Đèn_đường@.7,-.3^sang | Bi thử đứng chắn dưới đèn. Bóng người cậu phủ lên con vịt,
+PC~dem trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Chùm_chìa_khóa@.1,.48*.8 | nhưng cái mỏ vịt vẫn thò ra ngoài.
+PC~dem can | MI.chi.bt@0,0 =Chùm_chìa_khóa@.63,.15*.8 | Mít giơ tay làm hình con sói.
+PC~dem can> | BI.votay.th@0,0 =Chùm_chìa_khóa@.63,.15*.8 | Sói vừa há miệng, em bé đã vỗ tay reo lên,
+PC~dem rong+ | BI.day.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Chùm_chìa_khóa@.1,.48*.8 | sói ăn vịt rồi! Bi vội kéo tay Mít xuống.
+PC~dem trung | MI.an.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Chùm_chìa_khóa@.1,.48*.8 | Đúng lúc ấy ông hàng xóm lấy khăn lau kính,
+PC~dem can | BI.nhin.bt@0,0 =Chùm_chìa_khóa@.63,.15*.8 | nhìn kỹ mép cái mỏ trên nền gạch.
+PC~dem can> | BI.noi.bt@0,0 =Chùm_chìa_khóa@.63,.15*.8 | Khoan, con vịt của ông bị mẻ một tí ở đây cơ mà.
+PC~dem can+ | MI.nhin.bt@0,0 =Chùm_chìa_khóa@.63,.15*.8 | Sao ông vẫn nhìn thấy cả hai cái mỏ?
+# khung
+QT~dem rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Đèn_đường@.1,.48*.8 | Đúng là cả xóm đều đổi quà ở cùng một quầy trò chơi.
+QT~dem trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Đèn_đường@.7,-.3^sang | Đèn chiếu ba cái bóng giống nhau,
+QT~dem can | MI.noi.bt@0,0 =Đèn_đường@.63,.15*.8 | chúng nằm chồng khít đến mức tưởng là một.
+QT~dem trung> | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Đèn_đường@.1,.48*.8 | Bác làm vườn nhặt trong giỏ lá được con vịt màu xanh.
+QT~dem rong+ | BI.di.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Đèn_đường@.7,-.3^sang | Em bé reo lên, của con! Bóng trên gạch nhạt đi một chút.
+QT~dem trung | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Đèn_đường@.1,.48*.8 | Ông tìm thấy con màu vàng mắc ở quai làn.
+QT~dem trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Đèn_đường@.7,-.3^sang | Còn một chiếc bóng mờ như nét bút chì.
+# lang
+SK rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Trống_trường@.1,.48*.8 | Từ sân khấu, cô giáo gọi vọng ra.
+SK trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Trống_trường@.1,.48*.8 | Bi ơi, mở tủ giúp cô nhé! Bi nghe nóng cả hai tai.
+SK thap | MI.noi.nn@-0.58,0 BI.nhin.cm@0.55,-.12 =Trống_trường@.1,.48*.8 | Cậu sợ nhất là phải thú nhận mình làm mất thứ được giao giữ.
+SK trung> | MI.chay.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Trống_trường@.1,.48*.8 | Mít định chạy vào xin cô chờ.
+SK rong+ | BI.chay.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Trống_trường@.1,.48*.8 | Bi kéo tay bạn. Để tớ nói. Cậu chạy tới,
+SK trung | MI.cam.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Trống_trường@.1,.48*.8 =Đèn_đường@.7,-.3^sang | kể hết từ lúc cầm chìa đến lúc phát hiện chiếc bóng.
+SK trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Trống_trường@.1,.48*.8 | Cô hỏi, con đã tìm dưới gầm xe chở đồ chưa?
+# nghi
+PC~dem rong+ | BI.day.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bánh_xe_chân@.1,.48*.8 | Cái xe vừa được đẩy sang bên kia công viên.
+PC~dem can | BI.nhin.nn@0,0 =Bánh_xe_chân@.63,.15*.8 =Đèn_đường@.7,-.3^sang | Bi nhìn xuống nền gạch. Bóng vịt biến mất.
+PC~dem can | MI.noi.bt@0,0 =Bánh_xe_chân@.63,.15*.8 =Đèn_đường@.7,-.3^sang | Ngay lúc ấy dưới cột đèn tiếp theo,
+PC~dem trung> | BI.noi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Bánh_xe_chân@.1,.48*.8 | một con vịt đen hiện ra, rồi biến mất,
+PC~dem rong+ | BI.noi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Bánh_xe_chân@.1,.48*.8 | rồi lại hiện dưới cột thứ ba.
+PC~dem trung | MI.chay.nn@-0.58,0 BI.nhin.cm@0.55,-.12 =Bánh_xe_chân@.1,.48*.8 | Mít chạy song song chiếc xe, vẫy tay gọi bác kéo xe dừng lại.
+PC~dem trung | BI.noi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Bánh_xe_chân@.1,.48*.8 =Đèn_đường@.7,-.3^sang | Bóng vịt cũng dừng. Nhưng dưới gầm chẳng có chiếc chìa nào.
+# giai
+SK rong+ | BI.viet.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Khăn_tay@.1,.48*.8 | Trên xe chỉ có một cuộn phông vẽ cảnh ao sen.
+SK trung | BI.day.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Khăn_tay@.1,.48*.8 | Bác kéo xe và cô giáo cùng trải cuộn vải xuống cỏ.
+SK can | MI.noi.bt@0,0 =Khăn_tay@.63,.15*.8 | Đến vòng thứ ba, chút chít!
+SK thap> | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Khăn_tay@.1,.48*.8 | Con vịt cao su nằm gọn giữa hai chiếc lá sen,
+SK rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Khăn_tay@.1,.48*.8 | cái chìa còn nguyên. Lúc Bi cúi xuống nhặt vé,
+SK cao | MI.lui.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Khăn_tay@.1,.48*.8 | nó đã rơi vào bức phông đang cuộn.
+SK trung | MI.omb.ct@-0.58,0 BI.nhin.cm@0.55,-.12 =Khăn_tay@.1,.48*.8 | Mít cười, nó chọn đúng ao nhà nó còn gì!
+# ket
+SK rong+ | BI.mua.bt@-0.58,0 MI.nhin.cm@0.55,-.12 CS.nhin.cm@1.25,-.45 =Khăn_tay@.1,.48*.8 =Đèn_đường@.7,-.3^sang | Đội múa kịp ra sân. Bi thấy dưới đèn còn hình một chiếc khăn,
+SK trung | BI.ngoi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Khăn_tay@.1,.48*.8 | bèn nhờ bác làm vườn tìm lại cho bà cụ ngồi hàng đầu.
+SK can | MI.noi.bt@0,0 =Khăn_tay@.63,.15*.8 | Bà cảm ơn rồi hỏi,
+SK cao> | BI.lui.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Khăn_tay@.1,.48*.8 =Đèn_đường@.7,-.3^sang | thế cái bóng dài dài sau lưng cháu là đồ ai đánh rơi đấy?
+SK thap+ | BI.chi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Khăn_tay@.1,.48*.8 | Bi quay phắt lại. Một người tóc dựng, tay giơ cao.
+SK trung | MI.chi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Khăn_tay@.1,.48*.8 | Cậu giơ tay, nó cũng giơ tay.
+SK trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Khăn_tay@.1,.48*.8 | Bà ơi, cái này cháu mang theo từ nhỏ rồi ạ!
+# ket
+SK trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Đèn đường còn có thể sáng nhờ tiếng vỗ tay đấy.
+SK trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Mở YouTube tìm Bi Đến Rồi, tập mười tám, Vỗ tay sinh điện nhé!

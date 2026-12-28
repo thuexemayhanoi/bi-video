@@ -1,0 +1,96 @@
+tap: 915
+ten: Thang máy tìm sự cân bằng
+tieude: Thang máy tìm sự cân bằng · Bi Đến Rồi
+mota: Thang máy trong khu phố chỉ nhận nút bấm sau khi hành khách phân bố đều trên sàn. Xem thêm hoạt hình 3D giả tưởng hài hước Bi Đến Rồi: https://youtube.com/shorts/GQTQDnpMW2c
+tukhoa: thang máy tìm sự cân bằng, Bi Đến Rồi, hoạt hình 3D, truyện giả tưởng hài hước, luật lạ, phim ngắn hoạt hình Việt Nam
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #HoatHinhVietNam
+ghim: Xem Tập 15: Âm lượng là chiều cao trên YouTube: https://youtube.com/shorts/GQTQDnpMW2c
+bia: THANG MÁY TÌM SỰ CÂN BẰNG/BI ĐẾN RỒI
+bia_canh: 2
+bia_luc: .5
+bia_nang: .12
+# mo
+PC:tap rong+ | BI.di.bt@-0.58,0 MI.nhin.cm@0.55,-.12 N1.nhin.cm@1.25,-.45 =Thang_máy@.1,.48*.8 "CÂN_BẰNG"@0,-.45/2.1*.65 | Bố Bi bước sang trái một bước. Cái thang máy reo tinh,
+PC:tap trung | BI.di.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Thang_máy@.1,.48*.8 | cảm ơn quý khách. Bố mừng quá, bước sang cạnh mẹ.
+PC:tap can | MI.noi.nn@0,0 =Thang_máy@.63,.15*.8 "CÂN_BẰNG"@0,-.45/2.1*.65 | Thang máy lại bảo, xin quý khách suy nghĩ lại.
+PC:tap can> | BI.nhin.bt@0,0 =Thang_máy@.63,.15*.8 | Bố đứng đực ra, nhìn lên cái loa.
+PC:tap rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 N1.nhin.cm@1.25,-.45 =Thang_máy@.1,.48*.8 | Tôi chỉ muốn lên tầng sáu thăm bà thôi,
+PC:tap trung | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Thang_máy@.1,.48*.8 | có gì mà phải suy nghĩ từ nãy đến giờ thế hả?
+# vd
+HL rong+ | BI.om.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bánh_sinh_nhật@.1,.48*.8 | Hôm nay bà dọn về căn hộ mới.
+HL trung | BI.om.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bánh_sinh_nhật@.1,.48*.8 | Mẹ mang nồi xôi, bố ôm chậu quất,
+HL can | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bánh_sinh_nhật@.1,.48*.8 | Bi với Mít khiêng một hộp bánh kem dài.
+HL trung> | BI.di.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bánh_sinh_nhật@.1,.48*.8 | Bà dặn lên nhanh nhé, cả nhà còn chụp ảnh trước khi ông đi họp.
+HL rong+ | BI.di.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bánh_sinh_nhật@.1,.48*.8 "CÂN_BẰNG"@0,-.45/2.1*.65 | Bốn người bước vào thang máy. Thấy tấm gương lớn bên trái,
+HL trung | MI.noi.nn@-0.58,0 BI.nhin.cm@0.55,-.12 =Bánh_sinh_nhật@.1,.48*.8 | ai cũng ghé vào xem tóc mình có đẹp không.
+HL trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bánh_sinh_nhật@.1,.48*.8 | Kể cả bố, mặc dù đầu bố đang khuất sau chậu quất.
+# bi
+PC:tap rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Thang_máy@.1,.48*.8 | Bi bấm số sáu. Đèn sáng rồi tắt.
+PC:tap cao | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Thang_máy@.1,.48*.8 | Mít bấm thử, vẫn thế. Trên sàn hiện ra bốn ô vuông.
+PC:tap can | MI.noi.bt@0,0 =Thang_máy@.63,.15*.8 | Ba ô màu xanh nhạt, một ô vàng rực.
+PC:tap can> | BI.nhin.bt@0,0 =Thang_máy@.63,.15*.8 | Mọi người cùng cúi xuống nhìn, ô vàng càng sáng thêm.
+PC:tap rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Thang_máy@.1,.48*.8 | Tiếng loa dịu dàng vang lên. Mời quý khách đứng đều.
+PC:tap trung | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Thang_máy@.1,.48*.8 | Bố lập tức ưỡn ngực, đứng thẳng như chụp ảnh thẻ.
+PC:tap trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Thang_máy@.1,.48*.8 | Ô màu vàng chuyển sang màu cam.
+# rac
+HL rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 N1.nhin.cm@1.25,-.45 =Gương@.1,.48*.8 "CÂN_BẰNG"@0,-.45/2.1*.65 | Đây là chiếc thang máy thích cân bằng duy nhất trong xóm.
+HL trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Gương@.1,.48*.8 | Chừng nào khách còn đứng dồn về một góc,
+HL can | MI.dung.bt@0,0 =Gương@.63,.15*.8 | nó vẫn mở cửa chờ.
+HL trung> | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Gương@.1,.48*.8 | Bi bảo mỗi người đứng một ô.
+HL rong+ | MI.lui.nn@-0.58,0 BI.nhin.cm@0.55,-.12 N1.nhin.cm@1.25,-.45 =Gương@.1,.48*.8 | Bố sang phải, mẹ lùi lại, Mít tiến lên.
+HL trung | BI.di.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Gương@.1,.48*.8 | Còn Bi phải đi theo Mít vì cả hai đang giữ chung hộp bánh.
+HL trung | BI.noi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Gương@.1,.48*.8 | Hai đứa xoay một vòng, cuối cùng lại về đúng chỗ cũ.
+# rac
+PC:tap rong+ | BI.nhin.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Gương@.1,.48*.8 | Mẹ bảo cả nhà nhìn vào gương đi,
+PC:tap trung | BI.noi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Gương@.1,.48*.8 | có thấy giống trò xếp hình bà hay chơi không?
+PC:tap can | BI.dem.bt@0,0 =Gương@.63,.15*.8 | Bi đếm trong gương, bốn người, một chậu cây, một nồi xôi, một cái bánh.
+PC:tap trung> | MI.dem.nn@-0.58,0 BI.nhin.cm@0.55,-.12 =Gương@.1,.48*.8 | Mít lại đếm được năm người. Cả nhà quay ra cửa.
+PC:tap rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Gương@.1,.48*.8 | Là bà hàng xóm tầng một đang đứng ngắm từ nãy.
+PC:tap trung | MI.chi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Gương@.1,.48*.8 | Bà giơ tay, tôi chỉ định hỏi chậu quất mua
+PC:tap trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Gương@.1,.48*.8 | ở đâu mà thấy nhà mình đang bận quá.
+PC:tap can> | BI.noi.bt@0,0 =Gương@.63,.15*.8 | Bố thò tay qua tán lá, chìa luôn tấm danh thiếp của cửa hàng.
+# khung
+HL rong+ | SH.om.bt@-0.58,0 BI.nhin.cm@0.55,-.12 MI.nhin.cm@1.25,-.45 =Hộp_quà@.1,.48*.8 | Một bác giao hàng tới, tay ôm sáu cái gối.
+HL can | BI.nhin.ct@0,0 =Hộp_quà@.63,.15*.8 "CÂN_BẰNG"@0,-.45/2.1*.65 | Bác nhìn những ô sáng, cười bảo, tôi quen cái thang này lắm.
+HL can | SH.noi.bt@0,0 =Hộp_quà@.63,.15*.8 | Bác đứng vào góc trống. Tinh!
+HL trung> | BI.di.nn@-0.58,0 SH.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 | Bố sung sướng bước sang cảm ơn. Xin quý khách suy nghĩ lại.
+HL can+ | BI.nhin.bt@0,0 =Hộp_quà@.63,.15*.8 | Bác nhìn bố qua khe giữa hai cái gối.
+HL trung | SH.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 | Anh cứ thương tôi từ xa là được rồi.
+HL can | BI.nhin.ct@0,0 =Hộp_quà@.63,.15*.8 | Cả nhà bật cười, riêng Bi thì đang nhìn chằm chằm vào chiếc bánh.
+# lang
+PC:tap rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bánh_sinh_nhật@.1,.48*.8 | Qua ô nhựa trong suốt, Bi thấy bông hoa kem trên mặt bánh đã trượt gần tới mép.
+PC:tap trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bánh_sinh_nhật@.1,.48*.8 | Mít thấp hơn Bi một chút. Càng xoay, chiếc hộp càng nghiêng.
+PC:tap cao | BI.noi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Bánh_sinh_nhật@.1,.48*.8 | Bi muốn đặt xuống nhưng sàn chẳng còn chỗ.
+PC:tap trung> | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bánh_sinh_nhật@.1,.48*.8 | Đúng lúc ấy bà gọi điện.
+PC:tap rong+ | BI.cam.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bánh_sinh_nhật@.1,.48*.8 | Bi ơi, cái bánh bà bảo con cầm hai bên,
+PC:tap trung | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Bánh_sinh_nhật@.1,.48*.8 | con có mở hai cái quai ra chưa?
+PC:tap trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bánh_sinh_nhật@.1,.48*.8 | Hai đứa ngó nhau. Quai nào cơ ạ?
+# nghi
+HL rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Dây_buộc@.1,.48*.8 | Dọc thành hộp có hai dải vải gấp gọn.
+HL trung | BI.day.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Dây_buộc@.1,.48*.8 | Bi kéo ra, một dài một ngắn.
+HL can | MI.di.bt@0,0 =Dây_buộc@.63,.15*.8 | Bà đã đo sẵn cho hai đứa từ lần đi mua bánh trước.
+HL trung> | BI.cam.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Dây_buộc@.1,.48*.8 | Bi cầm quai dài, Mít cầm quai ngắn. Cái hộp nằm ngang phẳng phiu.
+HL rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Dây_buộc@.1,.48*.8 | Giờ thì hai đứa đứng được ở hai ô đối diện,
+HL trung | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Dây_buộc@.1,.48*.8 | hộp bánh lơ lửng chính giữa.
+HL trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Dây_buộc@.1,.48*.8 | Mẹ dịch nồi xôi sang tay bên kia. Bốn ô cùng chuyển xanh.
+# giai
+PC:tap rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 SH.nhin.cm@1.25,-.45 =Thang_máy@.1,.48*.8 | Số sáu sáng lên. Bố giữ nguyên tư thế,
+PC:tap trung | BI.noi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Thang_máy@.1,.48*.8 | đến một chiếc lá quất cũng chẳng dám làm rung. Cửa khép.
+PC:tap can | SH.noi.bt@0,0 =Thang_máy@.63,.15*.8 | Bác giao hàng bảo bây giờ anh có thể thở được rồi.
+PC:tap trung> | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Thang_máy@.1,.48*.8 | Bố thở phào một hơi dài đến tận tầng năm.
+PC:tap rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 SH.nhin.cm@1.25,-.45 =Thang_máy@.1,.48*.8 | Tầng sáu mở ra, bà đã đợi sẵn với chiếc máy ảnh.
+PC:tap trung | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Thang_máy@.1,.48*.8 | Bà bấm ngay một kiểu lúc cả
+PC:tap trung | BI.mua.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Thang_máy@.1,.48*.8 | nhà còn đứng ngay ngắn như đội múa.
+# ket
+PK rong+ | BI.nhin.bt@-0.58,0 MI.nhin.cm@0.55,-.12 ME.nhin.cm@1.25,-.45 =Ảnh_gia_đình@.1,.48*.8 | Bức ảnh đẹp lắm. Nhìn rõ từng người,
+PK trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Ảnh_gia_đình@.1,.48*.8 | cả sáu chiếc gối và một quả quất tròn ngay chỗ mũi bố.
+PK can | MI.om.bt@0,0 =Ảnh_gia_đình@.63,.15*.8 | Ông xem xong vội ôm cặp đi họp.
+PK trung> | BI.noi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Ảnh_gia_đình@.1,.48*.8 | Một phút sau chuông cửa reo. Ông quay lại, hơi ngượng.
+PK rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 ME.nhin.cm@1.25,-.45 =Ảnh_gia_đình@.1,.48*.8 | Cả nhà ai rảnh xuống cùng ông một chuyến?
+PK trung | BI.chay.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Ảnh_gia_đình@.1,.48*.8 "CÂN_BẰNG"@0,-.45/2.1*.65 | Bi chạy ra xem. Trong thang máy chỉ có mỗi ông.
+PK cao | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Ảnh_gia_đình@.1,.48*.8 | Trên sàn sáng đúng một ô, ngay chính giữa.
+PK can> | BI.noi.bt@0,0 =Ảnh_gia_đình@.63,.15*.8 | Ông ơi, ông cũng thích đứng soi gương bên trái à!
+# ket
+PK trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Còn một tòa nhà trong xóm cứ nghe tiếng người là cao thêm tầng.
+PK trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Ghé YouTube xem Bi Đến Rồi,
+PK trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | tập mười lăm, Âm lượng là chiều cao!

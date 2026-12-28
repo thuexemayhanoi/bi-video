@@ -1,0 +1,94 @@
+tap: 905
+ten: Chiếc nút sửa lời
+tieude: Chiếc nút sửa lời · Bi Đến Rồi
+mota: Mỗi nhà có một nút sửa được câu vừa nói, nhưng chỉ hoạt động khi người nghe đồng ý. Xem thêm hoạt hình 3D giả tưởng hài hước Bi Đến Rồi: https://youtube.com/shorts/XoDWPdT0vnA
+tukhoa: chiếc nút sửa lời, Bi Đến Rồi, hoạt hình 3D, truyện giả tưởng hài hước, luật lạ, phim ngắn hoạt hình Việt Nam
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #HoatHinhVietNam
+ghim: Xem Tập 5: Nói dối ra bong bóng trên YouTube: https://youtube.com/shorts/XoDWPdT0vnA
+bia: CHIẾC NÚT SỬA LỜI/BI ĐẾN RỒI
+bia_canh: 2
+bia_luc: .5
+bia_nang: .12
+# mo
+PK rong+ | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 ME.nhin.cm@1.25,-.45 =Nút_tạm_dừng@.1,.48*.8 | Bi vừa nói một câu làm Mít xách cả con tàu bỏ về.
+PK trung | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Nút_tạm_dừng@.4,.25^sang | Cậu nhào tới bấm nút sửa lời trên tường.
+PK can | BO.noi.bt@0,0 =Nút_tạm_dừng@.63,.15*.8 | Một lần. Hai lần. Đến lần thứ mười,
+PK can> | BI.noi.bt@0,0 =Nút_tạm_dừng@.4,.25^sang | ngón tay Bi đỏ y như cái nút.
+PK rong+ | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 ME.nhin.cm@1.25,-.45 =Nút_tạm_dừng@.1,.48*.8 | Đèn vẫn tối thui. Trong khi mới sáng nay,
+PK trung | BO.noi.bt@-0.58,0 ME.nhin.cm@0.55,-.12 =Nút_tạm_dừng@.1,.48*.8 | bố dùng nó ngon lành để sửa đúng một chữ trong câu hỏi mẹ.
+# vd
+BE rong+ | BO.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Bàn_ăn@.1,.48*.8 | Bố hỏi, tối nay nhà mình ăn cơm với cá cháy à?
+BE trung | BO.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Nút_tạm_dừng@.4,.25^sang | Mẹ ngẩng lên. Bố vội chỉ cái nút.
+BE can | BO.gat.nn@0,0 =Bàn_ăn@.63,.15*.8 | Cho anh nói lại nhé? Mẹ gật đầu. Tinh!
+BE cao> | BO.lui.nn@-0.58,0 BI.nhin.cm@0.55,-.12 =Bàn_ăn@.1,.48*.8 | Chữ cháy bay mất, chữ chiên rơi xuống. Bố thở phào.
+BE thap+ | BO.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Bàn_ăn@.1,.48*.8 | Mẹ gắp cho bố miếng cá sẫm màu nhất đĩa.
+BE trung | BO.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Bàn_ăn@.1,.48*.8 | Câu nói sửa được, còn miếng này anh chịu khó ăn hộ em.
+# bi
+PK rong+ | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Tàu_hỏa@.1,.48*.8 | Chiều đến, Mít mang sang một con tàu bằng bìa.
+PK trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Tàu_hỏa@.1,.48*.8 | Có cửa sổ tròn, có cả cái neo bé bằng đầu đũa.
+PK can | MI.noi.bt@0,0 =Tàu_hỏa@.63,.15*.8 | Trên boong dựng hai người bằng que kem. Một người đeo kính giống Mít.
+PK trung> | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Tàu_hỏa@.1,.48*.8 | Người kia tóc dựng đứng, trên áo có chữ Bi.
+PK can+ | BI.nhin.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Tàu_hỏa@.1,.48*.8 | Mít vừa định khoe cái hay nhất thì Bi nhìn
+PK trung | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Tàu_hỏa@.1,.48*.8 | thấy một bên thân tàu lồi ra, méo như quả bí.
+# rac
+PK rong+ | BI.omb.nn@-0.58,0 ME.nhin.cm@0.55,-.12 =Cửa_gỗ@.1,.48*.8 | Bi phì cười. Tàu thế này cho tớ còn chẳng lấy!
+PK trung | BI.noi.bt@-0.58,0 ME.nhin.cm@0.55,-.12 =Cửa_gỗ@.1,.48*.8 | Mít cúi xuống nhặt một lá cờ nhỏ chưa kịp cắm.
+PK can | ME.di.bt@0,0 =Cửa_gỗ@.63,.15*.8 | Ừ, may mà tớ chưa cho. Cậu đóng nắp hộp, đi thẳng ra cổng.
+PK trung> | BI.noi.bt@-0.58,0 ME.nhin.cm@0.55,-.12 =Cửa_gỗ@.1,.48*.8 | Lúc ấy Bi mới thấy dòng chữ bên dưới cái nắp.
+PK rong+ | BI.chay.bt@-0.58,0 ME.nhin.cm@0.55,-.12 =Nút_tạm_dừng@.4,.25^sang | Mừng sinh nhật thuyền trưởng Bi. Cậu chạy đến bấm nút.
+PK trung | ME.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Nút_tạm_dừng@.4,.25^sang | Cái nút lì ra như một hạt gấc.
+# khung
+NX rong+ | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Nút_tạm_dừng@.4,.25^sang | Bi gọi bố thay pin. Bố bảo nút này làm gì có pin.
+NX trung | BI.gat.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Cửa_sổ@.1,.48*.8 | Cậu nhờ mẹ gật đầu giống hồi sáng.
+NX can | HX.gat.bt@0,0 =Nút_tạm_dừng@.4,.25^sang | Mẹ gật đến chóng mặt, nút vẫn đen.
+NX can> | BI.chay.bt@0,0 =Cửa_sổ@.63,.15*.8 | Bi chạy ra cửa sổ nhìn sang nhà Mít.
+NX rong+ | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Nút_tạm_dừng@.4,.25^sang | Bên ấy cũng có một cái nút.
+NX trung | HX.noi.nn@-0.58,0 BI.nhin.cm@0.55,-.12 =Cửa_sổ@.1,.48*.8 | Trên tường hiện dòng chữ bé tí. Có người muốn nói lại.
+NX trung | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Cửa_sổ@.1,.48*.8 | Mít kê ghế lên, úp chiếc mũ len che kín dòng chữ.
+# khung
+PK rong+ | BI.viet.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bút_chì@.1,.48*.8 | Trước khi sang, Bi lấy giấy viết thử ba câu.
+PK trung | BI.noi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Bút_chì@.1,.48*.8 | Câu đầu, tại cậu mang tàu tới bất ngờ quá.
+PK can | MI.noi.bt@0,0 =Bút_chì@.63,.15*.8 | Cậu đọc lên nghe cứ như Mít có lỗi, gạch đi.
+PK trung> | BI.om.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bút_chì@.1,.48*.8 | Câu thứ hai, tại hôm nay tớ mệt.
+PK rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bút_chì@.1,.48*.8 | Bi vừa đá bóng cả tiếng ngoài sân, mệt gì đâu.
+PK trung | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Bút_chì@.1,.48*.8 | Cậu cũng gạch. Đến câu thứ ba chỉ còn hai chữ Mít ơi.
+PK trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bút_chì@.1,.48*.8 | Bi gấp tờ giấy bỏ túi.
+PK can> | BI.noi.nn@0,0 =Nút_tạm_dừng@.4,.25^sang | Hai chữ này thì cậu nói được ngay, chẳng cần nút nào cả.
+PK trung+ | MI.viet.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Bút_chì@.1,.48*.8 | Cậu còn vẽ thêm một cái tai thật to bên cạnh,
+PK thap | BI.noi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Bút_chì@.1,.48*.8 | phòng khi sang đến nơi lại quên mất việc quan trọng nhất là lắng nghe.
+# lang
+PK rong+ | BI.ngoi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 | Bi mang theo cuộn băng dính, ngồi ngoài thềm.
+PK trung | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 | Tớ sang sửa tàu giúp cậu. Mít hé cửa. Tàu có hỏng đâu.
+PK can | MI.an.bt@0,0 =Hộp_quà@.63,.15*.8 | Bên lồi ấy là phòng ngủ. Thuyền trưởng hay đạp chăn,
+PK trung> | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 | tớ phải làm rộng ra để chân cậu khỏi thò xuống biển.
+PK can+ | BI.nhin.bt@0,0 =Hộp_quà@.63,.15*.8 | Bi cúi nhìn đôi dép mình.
+PK trung | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 | Mít còn nhớ lần hai đứa ngủ trưa,
+PK thap | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 | Bi đạp bay cả cái gối xuống gầm giường.
+# nghi
+PK rong+ | BI.omb.ct@-0.58,0 MI.nhin.cm@0.55,-.12 =Áo_len_mẹ_may@.1,.48*.8 | Bi nói, tớ cười cái phòng cậu làm riêng cho tớ.
+PK trung | MI.ngoi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Áo_len_mẹ_may@.1,.48*.8 | Chắc cậu tức lắm. Mít ngồi xuống bên cạnh.
+PK thap | MI.noi.nn@-0.58,0 BI.nhin.cm@0.55,-.12 =Áo_len_mẹ_may@.1,.48*.8 | Tớ tức nhất là cậu chẳng cho tớ kể hết.
+PK trung> | BI.ngoi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Áo_len_mẹ_may@.1,.48*.8 | Hai đứa ngồi yên một lúc.
+PK rong+ | BI.an.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Áo_len_mẹ_may@.1,.48*.8 | Bi cất cuộn băng dính. Cậu kể nốt được không?
+PK trung | MI.day.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Áo_len_mẹ_may@.1,.48*.8 | Mít mở hộp, chỉ cái neo. Kéo nhẹ chỗ này xem.
+PK trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Áo_len_mẹ_may@.1,.48*.8 | Một chiếc thang giấy thò ra, vừa khít hai đôi chân que kem.
+# giai
+PK rong+ | BI.noi.nn@-0.58,0 HX.nhin.cm@0.55,-.12 =Nút_tạm_dừng@.1,.48*.8 | Mít tháo mũ khỏi tường. Giờ thì tớ muốn nghe cậu nói lại rồi đấy.
+PK trung | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Nút_tạm_dừng@.4,.25^sang | Cả hai cái nút cùng sáng.
+PK can | BI.noi.bt@0,0 =Nút_tạm_dừng@.4,.25^sang | Bi đặt tay lên nút, nghĩ một lát. Tớ xin lỗi.
+PK trung> | BI.dung.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Nút_tạm_dừng@.1,.48*.8 | Tớ thích cái phòng rộng ấy lắm. Mít chờ.
+PK rong+ | BI.noi.nn@-0.58,0 HX.nhin.cm@0.55,-.12 =Nút_tạm_dừng@.1,.48*.8 | Bi vẫn chưa bấm. Cậu hỏi, nếu sửa mất câu cũ,
+PK trung | HX.noi.nn@-0.58,0 BI.nhin.cm@0.55,-.12 =Nút_tạm_dừng@.1,.48*.8 | liệu cậu có quên vì sao tớ xin lỗi không?
+PK trung | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Nút_tạm_dừng@.1,.48*.8 | Mít nhún vai. Hay cứ để nguyên cả hai câu.
+# ket
+PK rong+ | BI.an.bt@-0.58,0 MI.nhin.cm@0.55,-.12 BO.nhin.cm@1.25,-.45 =Tàu_hỏa@.1,.48*.8 | Hai đứa thả tàu xuống biển chăn.
+PK trung | BO.di.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Tàu_hỏa@.1,.48*.8 | Đang đi thì gặp một cơn bão do bố giũ gối.
+PK can | MI.an.bt@0,0 =Tàu_hỏa@.63,.15*.8 | Thuyền trưởng ngã lăn ra ngủ, hai chân vừa khít phòng.
+PK trung> | BO.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Tàu_hỏa@.1,.48*.8 | Bố cúi xuống khen, ôi, con tàu đẹp quá,
+PK rong+ | BO.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 MI.nhin.cm@1.25,-.45 =Tàu_hỏa@.1,.48*.8 | bố mà được tặng thì bố lấy ngay!
+PK trung | BI.gat.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Tàu_hỏa@.1,.48*.8 | Mít giơ tay xin phép sửa một lời. Bi gật đầu.
+PK trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Tàu_hỏa@.1,.48*.8 | Tinh! Dòng chữ trên nắp hộp đổi thành mừng sinh nhật
+PK can> | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Tàu_hỏa@.1,.48*.8 | thuyền trưởng Bi và thủy thủ rửa bát là bố!
+# ket
+PK trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Muốn xem Bi xoay xở thế nào khi nói dối là thổi ra bong bóng,
+PK trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | ghé YouTube xem Bi Đến Rồi, tập năm nhé!

@@ -1,0 +1,94 @@
+tap: 912
+ten: Chiếc chổi không chịu đổ vạ
+tieude: Chiếc chổi không chịu đổ vạ · Bi Đến Rồi
+mota: Chổi tự đảo đầu khi chủ quét rác sang phần sân của hàng xóm. Xem thêm hoạt hình 3D giả tưởng hài hước Bi Đến Rồi: https://youtube.com/shorts/8Qxvl1CvcAU
+tukhoa: chiếc chổi không chịu đổ vạ, Bi Đến Rồi, hoạt hình 3D, truyện giả tưởng hài hước, luật lạ, phim ngắn hoạt hình Việt Nam
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #HoatHinhVietNam
+ghim: Xem Tập 12: Tiếng gà đánh thức đồ vật trên YouTube: https://youtube.com/shorts/8Qxvl1CvcAU
+bia: CHIẾC CHỔI KHÔNG CHỊU ĐỔ VẠ/BI ĐẾN RỒI
+bia_canh: 2
+bia_luc: .5
+bia_nang: .12
+# mo
+SN rong+ | HX.quet.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Chổi@.6,.2^xoay3 | Mít quét đúng một nhát. Đống lá bay sang sân ông hàng xóm.
+SN trung | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Chổi@.6,.2^xoay3 | Cây chổi trong tay cậu lập tức quay đầu,
+SN can | HX.day.bt@0,0 =Chổi@.63,.15*.8 | kéo cả đống về, còn tiện thể nhặt thêm một chiếc tất.
+SN trung> | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Chổi@.1,.48*.8 | Bi nhặt chiếc tất lên, reo mừng.
+SN can+ | BI.nhin.bt@0,0 =Chổi@.6,.2^xoay3 | Tớ tìm nó từ thứ hai tuần trước! Mít nhìn cái chổi.
+SN trung | HX.quet.nn@-0.58,0 BI.nhin.cm@0.55,-.12 =Chổi@.6,.2^xoay3 | Nếu tớ quét thêm một nhát, liệu nó tìm được chiếc còn lại không?
+# vd
+SN rong+ | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Hàng_rào@.1,.48*.8 | Sáng nay bố giao cho Bi dọn sân trước khi khách tới.
+SN trung | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Hàng_rào@.1,.48*.8 | Mít sang giúp vì Bi hứa xong việc
+SN can | HX.noi.bt@0,0 =Hàng_rào@.63,.15*.8 | sẽ cho cậu thử chiếc xe đồ chơi mới.
+SN trung> | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Hàng_rào@.1,.48*.8 | Hai sân nhà Bi và ông hàng xóm chỉ cách nhau một hàng gạch đỏ.
+SN rong+ | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Hàng_rào@.1,.48*.8 | Bên nhà ông sạch đến nỗi một con
+SN can | HX.nhin.bt@0,0 =Hàng_rào@.63,.15*.8 | kiến đi qua cũng nhìn thấy mặt mình.
+SN trung | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Hàng_rào@.1,.48*.8 | Bên nhà Bi thì cây khế vừa thay lá.
+# bi
+SN rong+ | BI.day.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Chổi@.1,.48*.8 | Mít thử lần nữa. Cậu rón rén đẩy đúng một chiếc lá qua hàng gạch.
+SN thap | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Chổi@.6,.2^xoay3 | Chiếc chổi xoay tít, hất lá về phía cậu.
+SN can | BI.noi.bt@0,0 =Chổi@.63,.15*.8 | Bi thử cầm ngược cán từ đầu cho nó khỏi xoay.
+SN trung> | BI.noi.nn@-0.58,0 HX.nhin.cm@0.55,-.12 =Chổi@.6,.2^xoay3 | Chổi thong thả xoay thêm nửa vòng, đặt cán trở lại tay Bi.
+SN cao+ | BI.quet.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Chổi@.6,.2^xoay3 | Rồi nó quét một đường vòng quanh đôi dép cậu,
+SN trung | HX.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Chổi@.1,.48*.8 | gom cả bụi dưới đế vào đúng giữa sân.
+# rac
+SN rong+ | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Chổi@.1,.48*.8 | Hai đứa lấy phấn kẻ thêm một vạch ở giữa sân nhà mình.
+SN trung | BI.quet.nn@-0.58,0 HX.nhin.cm@0.55,-.12 =Chổi@.6,.2^xoay3 | Quét qua, chẳng có gì xảy ra.
+SN can | BI.day.bt@0,0 =Chổi@.6,.2^xoay3 | Bi đẩy lá vào hót rác, chổi cũng ngoan ngoãn nghe lời.
+SN trung> | BI.day.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Chổi@.1,.48*.8 | Chỉ khi định đẩy rác của nhà mình sang phần đất người khác,
+SN can+ | BI.noi.bt@0,0 =Chổi@.63,.15*.8 | nó mới trở mặt. Mít bảo, vậy tớ có cách rồi.
+SN trung | HX.day.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Chổi@.1,.48*.8 | Tớ đứng bên nhà ông kéo lá sang,
+SN trung | BI.day.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Chổi@.1,.48*.8 | có đẩy đâu mà sợ!
+# rac
+SN rong+ | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Xô_nước@.1,.48*.8 | Bi xếp thử năm chiếc lá lên hàng gạch,
+SN trung | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Xô_nước@.1,.48*.8 | chọn một chiếc thật bé, còn bé hơn cả móng tay út.
+SN can | HX.quet.nn@0,0 =Xô_nước@.63,.15*.8 =Chổi@.6,.2^xoay3 | Cậu nhờ Mít đánh lạc hướng cây chổi bằng cách quét thật to ở góc sân.
+SN trung> | BI.cam.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Xô_nước@.1,.48*.8 =Chổi@.6,.2^xoay3 | Còn mình cầm chổi con,
+SN rong+ | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Xô_nước@.1,.48*.8 | khe khẽ lùa chiếc lá bé tí sang bên kia.
+SN trung | HX.noi.nn@-0.58,0 BI.nhin.cm@0.55,-.12 =Xô_nước@.1,.48*.8 =Chổi@.6,.2^xoay3 | Từ góc sân, cái chổi lớn quay phắt lại.
+SN trung | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Xô_nước@.1,.48*.8 | Chiếc lá trở về, đậu ngay trên mũi Bi. Mít thở dài,
+SN can> | BI.quet.bt@0,0 =Xô_nước@.63,.15*.8 =Chổi@.6,.2^xoay3 | từ nãy đến giờ quét tử tế chắc xong được ba cái sân rồi.
+# khung
+SN rong+ | BI.day.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Chổi@.1,.48*.8 | Vừa kéo được một nhúm,
+SN trung | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Chổi@.6,.2^xoay3 | cây chổi bên nhà ông cũng quay đầu.
+SN can | HX.noi.bt@0,0 =Chổi@.63,.15*.8 | Hai cây móc vào nhau, xoắn thành một bó giữa lối đi.
+SN trung> | BI.mua.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Chổi@.1,.48*.8 | Ông mở cửa. Hai cháu đang tập múa lân đấy à?
+SN thap+ | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Chổi@.1,.48*.8 | Mít buông cán. Gió thổi ào qua. Lá bay tứ tung.
+SN trung | HX.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Chổi@.1,.48*.8 | Đến khi gió ngừng, sân nhà ông đầy lá khế,
+SN trung | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Chổi@.1,.48*.8 | còn bên sân Bi lấp lánh hàng trăm mảnh giấy màu.
+# lang
+NX rong+ | BI.nhin.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Tờ_báo@.1,.48*.8 | Ông nhìn đống giấy, bỗng quỳ xuống nhặt từng mảnh.
+NX trung | BI.an.nn@-0.58,0 HX.nhin.cm@0.55,-.12 =Tờ_báo@.1,.48*.8 | Bi định mang hót rác tới, ông vội ngăn lại.
+NX can | HX.noi.bt@0,0 =Tờ_báo@.63,.15*.8 | Đây là cánh hoa ông cắt để dán phông đám cưới cho con gái,
+NX trung> | BI.di.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Tờ_báo@.1,.48*.8 | chiều nay phải mang đi rồi.
+NX rong+ | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Tờ_báo@.1,.48*.8 | Lá khế vàng, giấy cũng vàng. Mít thử nhặt bằng tay,
+NX trung | HX.noi.nn@-0.58,0 BI.nhin.cm@0.55,-.12 =Tờ_báo@.1,.48*.8 | cứ được một cánh hoa lại vớ phải ba cái lá.
+NX trung | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Tờ_báo@.1,.48*.8 | Hai sân bây giờ lẫn hết vào nhau.
+# nghi
+SN rong+ | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Chổi@.1,.48*.8 | Bi lật chiếc tất cũ trong tay.
+SN trung | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Chổi@.6,.2^xoay3 | Cái chổi này lúc nãy còn phân biệt được tất của cậu giữa bao nhiêu thứ.
+SN can | HX.quet.bt@0,0 =Chổi@.6,.2^xoay3 | Cậu đặt thử một cánh giấy cạnh chiếc lá, quét cả hai về sân ông.
+SN trung> | BI.day.nn@-0.58,0 HX.nhin.cm@0.55,-.12 =Chổi@.6,.2^xoay3 | Đến hàng gạch, chổi chỉ kéo lá khế trở lại.
+SN rong+ | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Chổi@.1,.48*.8 | Cánh hoa nằm yên bên kia!
+SN trung | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Chổi@.1,.48*.8 | Bi gọi Mít, mang cái hót ra đây,
+SN trung | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Chổi@.1,.48*.8 | lần này mình có hai việc phải làm cùng lúc.
+# giai
+SN rong+ | BI.quet.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Chổi@.6,.2^xoay3 | Bi quét chậm dọc hàng gạch. Cánh hoa về chỗ ông.
+SN trung | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Chổi@.1,.48*.8 | Lá quay về, Mít hứng gọn vào hót rồi đổ vào giỏ ủ lá của bố.
+SN can | HX.noi.bt@0,0 =Chổi@.63,.15*.8 | Ông đứng bên kia cũng làm y như thế.
+SN trung> | BI.noi.nn@-0.58,0 HX.nhin.cm@0.55,-.12 =Chổi@.1,.48*.8 | Chẳng mấy chốc, cả hai sân đều sạch.
+SN rong+ | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Chổi@.1,.48*.8 | Ông dán bông hoa cuối cùng lên phông,
+SN trung | HX.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Chổi@.1,.48*.8 | chính giữa còn thiếu một cái nhụy tròn.
+SN thap | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Chổi@.1,.48*.8 | Bi chọn chiếc lá khế bé nhất, xin ông cho dán vào.
+# ket
+SN rong+ | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Tất_lẻ@.1,.48*.8 | Chiều ấy cô dâu thích nhất bông hoa có nhụy bằng lá thật.
+SN trung | BI.ngoi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Tất_lẻ@.1,.48*.8 | Bi với Mít ngồi ngoài sân chơi xe.
+SN can | HX.noi.bt@0,0 =Tất_lẻ@.63,.15*.8 | Chợt bên kia hàng gạch vang lên tiếng xoẹt.
+SN trung> | HX.cam.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Tất_lẻ@.1,.48*.8 | Ông hàng xóm thò đầu sang, tay cầm chiếc tất thứ hai.
+SN rong+ | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Tất_lẻ@.1,.48*.8 | Bi mừng rỡ. Ông tìm thấy nó ở đâu thế ạ?
+SN trung | HX.chi.nn@-0.58,0 BI.nhin.cm@0.55,-.12 =Tất_lẻ@.1,.48*.8 | Ông giơ chân lên. Ông mang nhầm từ thứ hai tuần trước.
+SN trung | BI.quet.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Tất_lẻ@.1,.48*.8 =Chổi@.6,.2^xoay3 | Thảo nào cái chổi cứ quét theo chân ông mãi!
+# ket
+SN trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Muốn xem cả xóm đồ đạc cùng thức dậy đi làm,
+SN trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | ghé YouTube tìm Bi Đến Rồi, tập mười hai,
+SN trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Tiếng gà đánh thức đồ vật nhé!

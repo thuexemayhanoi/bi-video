@@ -1,0 +1,95 @@
+tap: 904
+ten: Vũng nước xem trước trời mai
+tieude: Vũng nước xem trước trời mai · Bi Đến Rồi
+mota: Vũng nước chỉ phản chiếu bầu trời của ngày mai, không phản chiếu hôm nay. Xem thêm hoạt hình 3D giả tưởng hài hước Bi Đến Rồi: https://youtube.com/shorts/NmtI_H4RHaw
+tukhoa: vũng nước xem trước trời mai, Bi Đến Rồi, hoạt hình 3D, truyện giả tưởng hài hước, luật lạ, phim ngắn hoạt hình Việt Nam
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #HoatHinhVietNam
+ghim: Xem Tập 4: Câu chào đổi thời tiết trên YouTube: https://youtube.com/shorts/NmtI_H4RHaw
+bia: VŨNG NƯỚC XEM TRƯỚC TRỜI MAI/BI ĐẾN RỒI
+bia_canh: 2
+bia_luc: .5
+bia_nang: .12
+# mo
+DL~mua rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Ô_che_mưa@.1,.48*.8 | Bi đứng dưới nắng chang chang mà cứ đòi mẹ mang áo mưa ra phơi.
+DL~mua trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Ô_che_mưa@.1,.48*.8 =Chum_nước@.4,.2^sang | Mẹ hỏi, trời đẹp thế này con sợ ướt cái gì?
+DL~mua can | BI.noi.bt@0,0 =Ô_che_mưa@.63,.15*.8 =Chum_nước@.4,.2^sang | Bi cúi xuống chỉ một vũng nước bé xíu.
+DL~mua trung> | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Ô_che_mưa@.1,.48*.8 =Chum_nước@.4,.2^sang | Trong ấy mây đen cuồn cuộn,
+DL~mua rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Ô_che_mưa@.1,.48*.8 | một tia chớp lóe ngang. Mẹ ngước lên.
+DL~mua trung | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Ô_che_mưa@.1,.48*.8 | Trên đầu hai mẹ con chỉ có một con chim đang gãi bụng.
+# vd
+DL rong+ | BI.chay.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Ô_che_mưa@.1,.48*.8 =Chum_nước@.4,.2^sang | Bi thử che ô lên vũng nước. Mây vẫn chạy.
+DL can | MI.an.bt@0,0 =Ô_che_mưa@.63,.15*.8 | Mít ghé mặt vào soi cái răng vừa rụng.
+DL thap | MI.an.nn@-0.58,0 BI.nhin.cm@0.55,-.12 =Ô_che_mưa@.1,.48*.8 | Chẳng thấy răng đâu, chỉ thấy ba con chim trắng bay thành hàng.
+DL trung> | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Ô_che_mưa@.1,.48*.8 | Mít bĩu môi, cái gương này hỏng rồi.
+DL rong+ | BI.viet.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Ô_che_mưa@.1,.48*.8 =Chum_nước@.4,.2^sang | Bi lấy phấn khoanh vũng nước, vẽ luôn hình đám mây
+DL trung | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Ô_che_mưa@.1,.48*.8 | giống hệt củ khoai có hai cái tai dài ngoằng bên cạnh.
+# bi
+CV rong+ | BI.di.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Ô_che_mưa@.1,.48*.8 | Suốt buổi chiều Bi mang ô đi đá bóng.
+CV trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Ô_che_mưa@.1,.48*.8 | Mấy đứa bạn hỏi cậu định bắt bóng bằng ô à?
+CV can | BI.noi.bt@0,0 =Ô_che_mưa@.63,.15*.8 | Bi đáp, lát nữa các cậu sẽ phải xếp hàng xin đứng nhờ.
+CV cao> | BI.lui.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Ô_che_mưa@.1,.48*.8 | Đến lúc ra về, thứ duy nhất rơi trúng
+CV rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Ô_che_mưa@.1,.48*.8 | ô là quả cầu lông của ông hàng xóm.
+CV trung | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Ô_che_mưa@.1,.48*.8 | Ông bảo, dự báo thời tiết của cháu khá đấy,
+CV trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Ô_che_mưa@.1,.48*.8 | mưa đúng một quả, cục bộ ngay trên đầu.
+# rac
+ST rong+ | BIH.gocua.bt@-0.58,0 MI.nhin.cm@0.55,-.12 CG.nhin.cm@1.25,-.45 =Phấn@.1,.48*.8 | Hôm sau vừa ra ngõ, Bi thấy ba con chim trắng bay qua.
+ST trung | BIH.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Phấn@.1,.48*.8 | Đằng sau là củ khoai hai tai khổng lồ.
+ST can | MI.chay.bt@0,0 =Phấn@.63,.15*.8 | Cậu chạy ra chỗ vẽ phấn. Hệt nhau!
+ST cao> | BIH.lui.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Phấn@.1,.48*.8 | Một giọt mưa rơi xuống chiếc tai bên trái, rồi mưa ào ào.
+ST can+ | BIH.nhin.nn@0,0 =Ô_che_mưa@.63,.15*.8 =Chum_nước@.4,.2^sang | Bi cúi nhìn vũng nước. Trong ấy lại đang nắng.
+ST trung | MI.noi.bt@-0.58,0 BIH.nhin.cm@0.55,-.12 =Ô_che_mưa@.1,.48*.8 =Chum_nước@.4,.2^sang | Hóa ra vũng nước này chỉ chịu cho xem bầu trời ngày mai.
+# rac
+TH rong+ | BI.day.bt@-0.58,0 CK.nhin.cm@0.55,-.12 =Quạt_nan@.1,.48*.8 | Bà bán rau nghe tin liền kéo Bi ra sau sạp.
+TH trung | BI.noi.bt@-0.58,0 CK.nhin.cm@0.55,-.12 =Ô_che_mưa@.1,.48*.8 =Chum_nước@.4,.2^sang | Ở đấy cũng có một vũng nước.
+TH can | CK.di.nn@0,0 =Quạt_nan@.63,.15*.8 | Bà nhờ cậu đoán mai có gió không để còn đem mấy cái mẹt đi phơi.
+TH trung> | BI.noi.bt@-0.58,0 CK.nhin.cm@0.55,-.12 =Quạt_nan@.1,.48*.8 | Bi ngó xuống thấy hai cái tai dài,
+TH rong+ | BI.om.nn@-0.58,0 CK.nhin.cm@0.55,-.12 =Quạt_nan@.1,.48*.8 | bèn reo lên, lại củ khoai hôm qua!
+TH trung | CK.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Quạt_nan@.1,.48*.8 | Hai cái tai khẽ động.
+TH trung | BI.noi.bt@-0.58,0 CK.nhin.cm@0.55,-.12 =Quạt_nan@.1,.48*.8 | Một chú thỏ từ sau sạp nhảy ra, uống nốt chỗ nước.
+TH can> | BI.gocua.ct@0,0 =Ô_che_mưa@.63,.15*.8 =Chum_nước@.4,.2^sang | Mít cười, chắc chỉ cái vũng trước ngõ nhà cậu mới có phép thôi.
+TH can+ | CK.gat.bt@0,0 =Quạt_nan@.63,.15*.8 | Bà nhìn chú thỏ, gật đầu.
+TH rong | BI.om.nn@-0.58,0 CK.nhin.cm@0.55,-.12 =Quạt_nan@.1,.48*.8 | Thế hôm nay bà đã biết ai ăn mất ba củ cà rốt rồi.
+# khung
+ST rong+ | BIH.noi.bt@-0.58,0 CG.nhin.cm@0.55,-.12 MI.nhin.cm@1.25,-.45 =Hộp_màu_vẽ@.1,.48*.8 | Tin lan khắp xóm.
+ST trung | BIH.noi.bt@-0.58,0 CG.nhin.cm@0.55,-.12 =Hộp_màu_vẽ@.1,.48*.8 | Cô giáo định tổ chức triển lãm tranh ngoài sân, nhờ Bi xem giúp.
+ST can | BIH.gat.bt@0,0 =Ô_che_mưa@.63,.15*.8 =Chum_nước@.4,.2^sang | Bi ngó xuống thấy trời xanh, gật đầu chắc nịch.
+ST trung> | BIH.noi.bt@-0.58,0 CG.nhin.cm@0.55,-.12 =Hộp_màu_vẽ@.1,.48*.8 | Cả lớp hí hửng kẹp tranh lên dây.
+ST rong+ | MI.noi.bt@-0.58,0 BIH.nhin.cm@0.55,-.12 CG.nhin.cm@1.25,-.45 =Hộp_màu_vẽ@.1,.48*.8 | Riêng Mít có bức tranh dài bằng ba cái bàn,
+ST trung | CG.viet.bt@-0.58,0 BIH.nhin.cm@0.55,-.12 =Hộp_màu_vẽ@.1,.48*.8 | vẽ con phố hồi bà còn nhỏ. Cậu phải nối từng tờ một.
+ST trung | BIH.noi.bt@-0.58,0 CG.nhin.cm@0.55,-.12 =Hộp_màu_vẽ@.1,.48*.8 | Chỉ dính mấy giọt nước là màu sẽ nhòe hết.
+# lang
+ST rong+ | BIH.noi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Ô_che_mưa@.1,.48*.8 =Chum_nước@.4,.2^sang | Tối ấy Bi quay lại, bầu trời trong nước vẫn xanh.
+ST trung | BIH.quet.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Ô_che_mưa@.1,.48*.8 =Chum_nước@.4,.2^sang | Nhưng ở mép vũng có một vệt trắng cứ quét qua rồi biến mất.
+ST can | MI.noi.bt@0,0 =Chum_nước@.63,.15*.8 | Cậu lấy tay che bớt ánh đèn.
+ST trung> | BIH.noi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Chum_nước@.1,.48*.8 | Lại một vệt nữa.
+ST rong+ | BIH.noi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Chum_nước@.1,.48*.8 | Cứ một lúc, nó lại xuất hiện đúng chỗ cũ.
+ST trung | BIH.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Chum_nước@.1,.48*.8 | Bi nhớ tới lần mình bị ướt sũng giữa trưa nắng.
+ST trung | BIH.om.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Chum_nước@.1,.48*.8 | Hôm đó bố bảo tại bố quên vặn một cái núm.
+# nghi
+SN rong+ | BIH.chay.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bình_tưới_cây@.1,.48*.8 | Sáng mai, Bi chạy tới sân sớm nhất.
+SN trung | BIH.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bình_tưới_cây@.1,.48*.8 | Đúng giờ khai mạc, từ bãi cỏ vang lên tiếng tạch tạch quen thuộc.
+SN can | MI.noi.bt@0,0 =Bình_tưới_cây@.63,.15*.8 | Mấy vòi tưới tự động đồng loạt ngẩng đầu.
+SN trung> | BIH.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bình_tưới_cây@.1,.48*.8 | Bi vẫy tay gọi bác làm vườn.
+SN rong+ | BIH.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bình_tưới_cây@.1,.48*.8 | Bác ơi, khoan tưới luống hoa! Bác đã tắt vòi bên trái.
+SN trung | MI.noi.bt@-0.58,0 BIH.nhin.cm@0.55,-.12 =Bình_tưới_cây@.1,.48*.8 | Bên phải vẫn còn một vòi đang từ từ
+SN trung | MI.noi.bt@-0.58,0 BIH.nhin.cm@0.55,-.12 =Bình_tưới_cây@.1,.48*.8 | xoay về phía con phố bằng giấy của Mít.
+# giai
+ST rong+ | BIH.nhin.bt@-0.58,0 CG.nhin.cm@0.55,-.12 MI.nhin.cm@1.25,-.45 =Tranh_treo_lớp@.1,.48*.8 | Bi nhìn mấy chiếc kẹp. Hồi ở công viên cậu đã kéo
+ST trung | BIH.noi.bt@-0.58,0 CG.nhin.cm@0.55,-.12 =Tranh_treo_lớp@.1,.48*.8 | cả đám bạn vào dưới ô bằng cách túm áo từng đứa.
+ST can | BIH.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Tranh_treo_lớp@.1,.48*.8 | Lần này Bi nắm mép bức tranh, Mít đỡ phía dưới.
+ST trung> | BIH.day.bt@-0.58,0 CG.nhin.cm@0.55,-.12 =Tranh_treo_lớp@.1,.48*.8 | Hai bạn kéo những chiếc kẹp trượt dọc dây như kéo rèm cửa.
+ST rong+ | BIH.noi.bt@-0.58,0 CG.nhin.cm@0.55,-.12 MI.nhin.cm@1.25,-.45 =Tranh_treo_lớp@.1,.48*.8 | Cả con phố xếp gọn vào mái hiên.
+ST trung | CG.quet.bt@-0.58,0 BIH.nhin.cm@0.55,-.12 =Tranh_treo_lớp@.1,.48*.8 | Vòi nước quét qua khoảng sân trống,
+ST trung | BIH.noi.bt@-0.58,0 CG.nhin.cm@0.55,-.12 =Tranh_treo_lớp@.1,.48*.8 | dựng lên một chiếc cầu vồng bé xíu.
+# ket
+ST rong+ | MI.viet.bt@-0.58,0 BIH.nhin.cm@0.55,-.12 =Hộp_màu_vẽ@.1,.48*.8 | Mít mượn bảy chiếc bút, vẽ thêm cầu vồng lên phố của bà.
+ST trung | BIH.omb.ct@-0.58,0 MI.nhin.cm@0.55,-.12 =Hộp_màu_vẽ@.1,.48*.8 | Bà tới xem, cười bảo hồi bà bé
+ST can | MI.noi.bt@0,0 =Hộp_màu_vẽ@.63,.15*.8 | chỗ này cũng có cái vòi chuyên tưới người.
+ST trung> | BIH.ngoi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Ô_che_mưa@.1,.48*.8 =Chum_nước@.4,.2^sang | Chiều ấy ông hàng xóm mang ghế ra ngồi cạnh vũng nước,
+ST rong+ | BIH.an.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Hộp_màu_vẽ@.1,.48*.8 | nhờ Bi xem mai có nên giặt chăn không.
+ST can | BIH.nhin.bt@0,0 =Ô_che_mưa@.63,.15*.8 =Chum_nước@.4,.2^sang | Bi nhìn rất lâu. Trời thì nắng đấy ông ạ.
+ST trung | BIH.noi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Hộp_màu_vẽ@.1,.48*.8 | Nhưng ông nhớ hỏi bà xem mai bà có tưới cây trên ban công không!
+# ket
+ST trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Ở xóm Bi, có hôm chỉ cần chào nhau là trời đổi nắng mưa.
+ST trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Tìm Bi Đến Rồi trên YouTube,
+ST trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | tập bốn, Câu chào đổi thời tiết nhé!

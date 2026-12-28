@@ -1,0 +1,95 @@
+tap: 919
+ten: Chiếc loa nghe lệch
+tieude: Chiếc loa nghe lệch · Bi Đến Rồi
+mota: Loa ở quảng trường chỉ nghe rõ khi người nghe đứng hơi lệch sang một bên, đứng đối diện thì nghe như tiếng lạo xạo. Xem thêm hoạt hình 3D giả tưởng hài hước Bi Đến Rồi: https://youtube.com/shorts/yFkNPcV_sns
+tukhoa: chiếc loa nghe lệch, Bi Đến Rồi, hoạt hình 3D, truyện giả tưởng hài hước, luật lạ, phim ngắn hoạt hình Việt Nam
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #HoatHinhVietNam
+ghim: Xem Tập 19: Nhại giọng bị dính trên YouTube: https://youtube.com/shorts/yFkNPcV_sns
+bia: CHIẾC LOA NGHE LỆCH/BI ĐẾN RỒI
+bia_canh: 2
+bia_luc: .5
+bia_nang: .12
+# mo
+QT rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 TR.nhin.cm@1.25,-.45 =Loa_cầm_tay@.1,.48*.8 | Thông báo, thông báo! Ai là chủ nhân của một chiếc…
+QT trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Loa_cầm_tay@.1,.48*.8 | rè rè rè… xin đến nhận ngay trước khi… rẹt!
+QT can | BI.noi.bt@0,0 =Loa_cầm_tay@.5,.1^run | Bi đứng ngay dưới loa, nghe được đúng chừng ấy.
+QT thap> | MI.ngoi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Loa_cầm_tay@.1,.48*.8 | Mít đang ngồi ăn ngô bên mép sân bỗng bật dậy.
+QT rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 TR.nhin.cm@1.25,-.45 =Loa_cầm_tay@.1,.48*.8 | Bi ơi, người ta tả giống cậu y hệt!
+QT trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Loa_cầm_tay@.1,.48*.8 | Bi hoảng hồn sờ hai má. Có ai vừa nhặt được tớ à?
+# vd
+QT rong+ | BI.noi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Loa_cầm_tay@.5,.1^run | Bi chen lên sát phía trước để nghe lại.
+QT trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Loa_cầm_tay@.5,.1^run | Càng đứng thẳng trước loa, tiếng càng giống chảo ngô đang nổ.
+QT can | MI.di.bt@0,0 =Loa_cầm_tay@.63,.15*.8 | Cậu nghiêng người tránh một chiếc nón đi ngang.
+QT trung> | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Loa_cầm_tay@.5,.1^run | Bỗng nghe rất rõ hai chữ màu đỏ.
+QT rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Loa_cầm_tay@.1,.48*.8 | Cậu đứng thẳng. Rè rè. Nghiêng sang bên kia.
+QT trung | BI.gat.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Loa_cầm_tay@.1,.48*.8 | Có thêu tên. Bi lắc đầu qua lại.
+QT trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Loa_cầm_tay@.1,.48*.8 | Từ đằng xa, bố tưởng con trai đang tập thể dục giữa hội chợ.
+# bi
+QT rong+ | BI.om.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Mâm_cơm@.1,.48*.8 =Loa_cầm_tay@.5,.1^run | Hôm nay loa quảng trường mắc một tật lạ.
+QT trung | BI.noi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Mâm_cơm@.1,.48*.8 =Loa_cầm_tay@.5,.1^run | Đứng chính diện chỉ nghe tiếng lạo xạo.
+QT can | MI.noi.nn@0,0 =Mâm_cơm@.63,.15*.8 =Loa_cầm_tay@.5,.1^run | Đứng lệch sang bên một chút lại nghe rõ từng chữ.
+QT trung> | MI.noi.nn@-0.58,0 BI.nhin.cm@0.55,-.12 =Mâm_cơm@.1,.48*.8 =Loa_cầm_tay@.5,.1^run | Mít bảo, tớ nghe được người đánh mất có tóc dựng,
+QT rong+ | BI.di.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Mâm_cơm@.1,.48*.8 | áo vàng, đi cùng một bạn đeo kính rất đẹp trai.
+QT trung | BI.noi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Mâm_cơm@.1,.48*.8 | Bi nheo mắt. Đoạn đẹp trai có thật không?
+QT trung | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Mâm_cơm@.1,.48*.8 | Mít xoay bắp ngô. Đoạn ấy tớ bổ sung cho dễ nhận ra.
+# rac
+CH rong+ | BI.nhin.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Túi_vải_to@.1,.48*.8 | Bi nhìn xuống. Chiếc túi đỏ đựng vé trò chơi của hai đứa biến mất thật.
+CH trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Túi_vải_to@.1,.48*.8 | Trong ấy còn có một lá thư mẹ nhờ
+CH can | MI.noi.bt@0,0 =Túi_vải_to@.63,.15*.8 | chuyển cho cô phụ trách gian hàng cuối sân.
+CH thap> | BI.chay.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Túi_vải_to@.1,.48*.8 | Hai bạn chạy tới bàn đồ thất lạc.
+CH rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Túi_vải_to@.1,.48*.8 | Bàn nào cũng treo biển nhận đồ.
+CH trung | MI.an.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Túi_vải_to@.1,.48*.8 | Nhận đồ ăn, nhận đồ thủ công, nhận đồ ký gửi.
+CH trung | BI.noi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Túi_vải_to@.1,.48*.8 | Riêng cái bàn cần tìm thì chẳng thấy đâu.
+# rac
+QT rong+ | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Bản_đồ@.1,.48*.8 =Loa_cầm_tay@.5,.1^run | Mít nhớ hồi mua ngô có nghe cô bán hàng dặn một câu về mấy cái quầy.
+QT trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bản_đồ@.1,.48*.8 | Hình như mỗi quầy đều được đánh số theo thứ tự dựng lều từ sáng.
+QT can | BI.noi.bt@0,0 =Bản_đồ@.63,.15*.8 | Bi lật mặt sau tờ bản đồ hội chợ.
+QT trung> | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bản_đồ@.1,.48*.8 | Quả nhiên có cả dãy số.
+QT rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bản_đồ@.1,.48*.8 | Khổ một nỗi, chỗ cô bán ngô khoanh tròn giới
+QT trung | MI.noi.nn@-0.58,0 BI.nhin.cm@0.55,-.12 =Bản_đồ@.1,.48*.8 | thiệu món ngon lại dính đúng một hạt ngô nếp.
+QT trung | BI.di.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bản_đồ@.1,.48*.8 | Bóc hạt ra, nguyên một mẩu giấy đi theo.
+QT can> | BI.dung.bt@0,0 =Bản_đồ@.63,.15*.8 =Loa_cầm_tay@.5,.1^run | Hai đứa chỉ còn biết trông chờ vào cái loa.
+# khung
+QT rong+ | BI.noi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 TR.nhin.cm@1.25,-.45 =Loa_cầm_tay@.5,.1^run | Loa lại bật. Mời đến quầy số… Rè!
+QT thap | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Loa_cầm_tay@.5,.1^run | Một nhóm người vừa đứng kín khoảng sân nghe rõ nhất.
+QT can | MI.di.bt@0,0 =Loa_cầm_tay@.5,.1^run | Ai cũng muốn biết quầy số mấy, ai cũng bước thẳng tới trước loa.
+QT trung> | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Loa_cầm_tay@.5,.1^run | Bà bán nước nghe thành số ba.
+QT rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 TR.nhin.cm@1.25,-.45 =Loa_cầm_tay@.5,.1^run | Ông hàng xóm nghe thành số tám.
+QT trung | MI.chay.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Loa_cầm_tay@.5,.1^run | Bác bảo vệ nghe thành số năm, chạy đi rồi quay về bảo,
+QT trung! | BI.noi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Loa_cầm_tay@.1,.48*.8 | số năm là quầy bán tất, tôi vừa mua nhầm hai đôi!
+# lang
+QT rong+ | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Phấn@.1,.48*.8 | Mít bẻ đôi viên phấn, đứng lệch sang trái.
+QT trung | BI.viet.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Phấn@.1,.48*.8 =Loa_cầm_tay@.5,.1^run | Chỗ nào nghe rõ cậu vẽ một dấu tròn.
+QT can | BI.noi.bt@0,0 =Phấn@.63,.15*.8 | Bi làm tương tự phía bên phải.
+QT trung> | BI.di.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Phấn@.1,.48*.8 | Hai hàng dấu đi chéo ra xa như hai cái ria mèo.
+QT rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Phấn@.1,.48*.8 =Loa_cầm_tay@.5,.1^run | Bi thử đứng ở tận cuối hàng, vẫn nghe được tiếng cô phát thanh viên lật giấy.
+QT trung | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Phấn@.1,.48*.8 | Cậu vẫy mọi người đứng vào dấu tròn.
+QT trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Phấn@.1,.48*.8 =Loa_cầm_tay@.5,.1^run | Ông hàng xóm loay hoay, cháu ơi, ông phải nghiêng đầu bao nhiêu?
+# nghi
+QT rong+ | BI.noi.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Loa_cầm_tay@.1,.48*.8 | Bi bảo ông cứ đứng thẳng, chỉ cần đứng lệch chỗ thôi.
+QT trung | ON.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Loa_cầm_tay@.1,.48*.8 | Ông thở phào, ông nghiêng từ lúc mua nước đến giờ,
+QT can | ON.noi.bt@0,0 =Loa_cầm_tay@.63,.15*.8 | nước đổ hết vào túi áo rồi. Lần này thông báo vang lên thật rõ.
+QT trung> | BI.noi.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Loa_cầm_tay@.1,.48*.8 | Quầy số ba mươi lăm, cạnh cổng có hình bắp ngô.
+QT can+ | BI.nhin.bt@0,0 =Loa_cầm_tay@.63,.15*.8 | Mít quay sang nhìn bắp ngô mình đang cầm.
+QT trung | ON.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Loa_cầm_tay@.1,.48*.8 | Tớ vừa đứng ở đấy suốt một buổi chiều!
+# giai
+CH rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Túi_vải_to@.1,.48*.8 | Cô phụ trách hỏi trong túi có gì.
+CH trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Túi_vải_to@.1,.48*.8 | Bi kể vanh vách từng tấm vé,
+CH can | MI.noi.bt@0,0 =Túi_vải_to@.63,.15*.8 | cả cái phong bì màu xanh mẹ gửi. Cô trao túi.
+CH thap> | BI.omb.ct@-0.58,0 MI.nhin.cm@0.55,-.12 =Túi_vải_to@.1,.48*.8 | Bi lấy thư đưa luôn cho cô. Cô đọc xong bật cười,
+CH rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Túi_vải_to@.1,.48*.8 =Loa_cầm_tay@.5,.1^run | lôi từ gầm bàn ra hai cái loa giấy tự cuốn.
+CH trung | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Túi_vải_to@.1,.48*.8 | Thư mẹ nhờ cô cho hai đứa thử làm người
+CH can | BI.nhin.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Túi_vải_to@.1,.48*.8 | thông báo của hội chợ thiếu nhi. Bi nhìn Mít.
+CH can> | BI.om.bt@0,0 =Túi_vải_to@.63,.15*.8 | Hôm nay mà cũng tuyển được bọn cháu ạ?
+# ket
+QT rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 TR.nhin.cm@1.25,-.45 =Loa_giấy@.1,.48*.8 | Hai bạn đứng hai bên, lần lượt đọc thông báo.
+QT trung | BI.noi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Loa_giấy@.1,.48*.8 =Loa_cầm_tay@.5,.1^run | Người nào nghe sót, người kia nhắc lại.
+QT can | BI.cam.bt@0,0 =Loa_giấy@.63,.15*.8 | Đến cuối buổi, Bi cầm mảnh giấy cuối cùng.
+QT cao> | BI.lui.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Loa_giấy@.1,.48*.8 | Ai đánh rơi một đôi tất mới mua xin đến nhận!
+QT rong+ | BI.chi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 TR.nhin.cm@1.25,-.45 =Loa_giấy@.1,.48*.8 | Bác bảo vệ giơ tay. Tôi mua hai đôi cơ!
+QT trung | MI.di.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Loa_giấy@.1,.48*.8 | Mít chỉ vào chân bác. Một đôi bác đang đi đấy ạ.
+QT trung | BI.omb.ct@-0.58,0 MI.nhin.cm@0.55,-.12 =Loa_giấy@.1,.48*.8 =Loa_cầm_tay@.5,.1^run | Cả quảng trường cười vang. Lần này đứng chỗ nào cũng nghe rõ!
+# ket
+QT trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Giọng ai mà nghe lạ thế?
+QT trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Có khi Bi vừa nhại giọng người khác đấy.
+QT trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Tìm Bi Đến Rồi trên YouTube, tập mười chín, Nhại giọng bị dính nhé!

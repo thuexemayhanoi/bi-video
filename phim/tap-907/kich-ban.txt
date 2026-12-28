@@ -1,0 +1,93 @@
+tap: 907
+ten: Bữa ăn tráo mùi
+tieude: Bữa ăn tráo mùi · Bi Đến Rồi
+mota: Gọi nhầm tên hai món trên thực đơn thì chúng đổi mùi cho nhau trong một phút. Xem thêm hoạt hình 3D giả tưởng hài hước Bi Đến Rồi: https://youtube.com/shorts/b5M1VNxV5Hg
+tukhoa: bữa ăn tráo mùi, Bi Đến Rồi, hoạt hình 3D, truyện giả tưởng hài hước, luật lạ, phim ngắn hoạt hình Việt Nam
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #HoatHinhVietNam
+ghim: Xem Tập 7: Tên gọi theo tuần trên YouTube: https://youtube.com/shorts/b5M1VNxV5Hg
+bia: BỮA ĂN TRÁO MÙI/BI ĐẾN RỒI
+bia_canh: 2
+bia_luc: .5
+bia_nang: .12
+# mo
+BM rong+ | BI.noi.bt@-0.58,0 BMI.nhin.cm@0.55,-.12 =Ổ_bánh_mì@.4,.2^hoi | Bi vừa cắn một miếng bánh mì thì vội lấy đũa hứng ở dưới.
+BM trung | BI.noi.bt@-0.58,0 BMI.nhin.cm@0.55,-.12 =Ổ_bánh_mì@.1,.48*.8 | Mẹ hỏi, con làm gì thế?
+BM can | BI.noi.bt@0,0 =Ổ_bánh_mì@.63,.15*.8 | Bi bảo, con sợ nước phở nhỏ vào áo.
+BM trung> | BI.cam.bt@-0.58,0 BMI.nhin.cm@0.55,-.12 =Ổ_bánh_mì@.1,.48*.8 | Bố đưa bát phở lên ngửi, bỗng quay sang cô bán hàng.
+BM rong+ | BI.noi.bt@-0.58,0 BMI.nhin.cm@0.55,-.12 =Ổ_bánh_mì@.1,.48*.8 | Chị ơi, bát của tôi nướng hơi già một tí,
+BM trung | BMI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Ổ_bánh_mì@.1,.48*.8 | lần sau chị cho ít bơ thôi nhé!
+# vd
+BM rong+ | BI.noi.bt@-0.58,0 BMI.nhin.cm@0.55,-.12 =Bảng_giá@.1,.48*.8 | Sáng chủ nhật, cô chủ quán nhờ Bi đọc món cho khách.
+BM can | BI.nhin.nn@0,0 =Bảng_giá@.63,.15*.8 | Cậu nhìn bảng bên trái, tay lại chỉ bên phải.
+BM can | BMI.noi.bt@0,0 =Bảng_giá@.63,.15*.8 =Ổ_bánh_mì@.4,.2^hoi | Một bánh mì cho bố, một phở cho con.
+BM trung> | BI.noi.bt@-0.58,0 BMI.nhin.cm@0.55,-.12 =Bảng_giá@.1,.48*.8 =Ổ_bánh_mì@.4,.2^hoi | Nói xong mới nhớ bố thích phở, mình thích bánh mì.
+BM rong+ | BI.noi.bt@-0.58,0 BMI.nhin.cm@0.55,-.12 =Bảng_giá@.1,.48*.8 | Bi vội đổi tên hai món cho nhau. Đúng lúc đó,
+BM trung | BMI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Bảng_giá@.1,.48*.8 =Ổ_bánh_mì@.4,.2^hoi | hai làn hơi thơm trên quầy vắt chéo như hai sợi dây giày.
+# bi
+BM rong+ | BI.noi.nn@-0.58,0 BMI.nhin.cm@0.55,-.12 =Đồng_hồ_bấm_giờ@.1,.48*.8 | Ở quán này, gọi nhầm tên hai món
+BM trung | BI.noi.bt@-0.58,0 BMI.nhin.cm@0.55,-.12 =Đồng_hồ_bấm_giờ@.1,.48*.8 =Ổ_bánh_mì@.4,.2^hoi | trên bảng thì chúng đổi mùi đúng một phút.
+BM can | BMI.noi.nn@0,0 =Đồng_hồ_bấm_giờ@.63,.15*.8 =Ổ_bánh_mì@.4,.2^hoi | Cắn bánh vẫn giòn rụm, nhưng mũi lại ngửi thấy hành với quế.
+BM trung> | BI.noi.bt@-0.58,0 BMI.nhin.cm@0.55,-.12 =Đồng_hồ_bấm_giờ@.1,.48*.8 =Ổ_bánh_mì@.4,.2^hoi | Húp nước dùng vẫn nóng, nhưng cứ thấy như đang đứng trước lò bánh.
+BM rong+ | BI.an.bt@-0.58,0 BMI.nhin.cm@0.55,-.12 =Đồng_hồ_bấm_giờ@.1,.48*.8 | Bố thử nhắm mắt ăn. Đến giây thứ sáu mươi,
+BM trung | BMI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Đồng_hồ_bấm_giờ@.1,.48*.8 | bố mở mắt, sung sướng reo lên, phở về rồi!
+# bi
+BM rong+ | BI.viet.bt@-0.58,0 BMI.nhin.cm@0.55,-.12 =Bút_chì@.1,.48*.8 | Cô chủ lấy bút chì vẽ một cái mũi cạnh tên từng món.
+BM trung | BI.noi.nn@-0.58,0 BMI.nhin.cm@0.55,-.12 =Bút_chì@.1,.48*.8 | Bi hỏi, cô ghi làm gì cho mất công?
+BM can | BMI.ngoi.bt@0,0 =Bút_chì@.63,.15*.8 | Cô chỉ vào hai vị khách ngồi cạnh cửa.
+BM trung> | BI.noi.bt@-0.58,0 BMI.nhin.cm@0.55,-.12 =Bút_chì@.1,.48*.8 =Ổ_bánh_mì@.4,.2^hoi | Bác kia gọi cà phê, ngửi thấy mùi cháo nên lấy thìa múc từng tí.
+BM rong+ | BI.ngoi.bt@-0.58,0 BMI.nhin.cm@0.55,-.12 =Bút_chì@.1,.48*.8 | Còn bác gọi cháo cứ ngồi chờ mãi.
+BM cao | BMI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Bút_chì@.1,.48*.8 | Cô hỏi sao chưa ăn, bác bảo đang đợi cô mang đường với đá ra.
+BM trung | BI.omb.ct@-0.58,0 BMI.nhin.cm@0.55,-.12 =Bút_chì@.1,.48*.8 | Bi cười đến mức phải vịn cái ghế mới đứng vững.
+BM can> | BI.an.bt@0,0 =Bút_chì@.63,.15*.8 | Cô chủ dúi vào tay Bi một chiếc khăn,
+BM trung+ | BMI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Bút_chì@.1,.48*.8 | nhờ cậu lau hộ mấy giọt nước trên bàn.
+# rac
+BM rong+ | BI.noi.bt@-0.58,0 BMI.nhin.cm@0.55,-.12 N1.nhin.cm@1.25,-.45 =Ổ_bánh_mì@.1,.48*.8 | Bi thấy trò này hay quá.
+BM trung | BI.noi.bt@-0.58,0 BMI.nhin.cm@0.55,-.12 =Ổ_bánh_mì@.1,.48*.8 | Cậu với Mít bày ra cuộc thi đoán món bằng mũi.
+BM thap | BMI.chi.nn@-0.58,0 BI.nhin.cm@0.55,-.12 =Ổ_bánh_mì@.1,.48*.8 | Mít ngửi thấy xôi lạc, tự tin giơ cao tờ giấy ghi chữ xôi.
+BM trung> | BI.an.bt@-0.58,0 BMI.nhin.cm@0.55,-.12 =Ổ_bánh_mì@.1,.48*.8 | Mở khăn ra, bên dưới là ly sữa đậu nành.
+BM rong+ | BI.noi.nn@-0.58,0 BMI.nhin.cm@0.55,-.12 N1.nhin.cm@1.25,-.45 =Ổ_bánh_mì@.1,.48*.8 | Mít đòi thi lại.
+BM trung | BMI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Ổ_bánh_mì@.1,.48*.8 | Hai đứa mải đổi tên hết cặp này sang cặp khác,
+BM trung | BI.cam.nn@-0.58,0 BMI.nhin.cm@0.55,-.12 =Ổ_bánh_mì@.1,.48*.8 | chẳng để ý một bà cụ đang cầm chiếc hộp nhôm đứng đợi ở cửa.
+# khung
+BM rong+ | BI.noi.bt@-0.58,0 BMI.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 =Ổ_bánh_mì@.4,.2^hoi | Bà bảo, ngày xưa ông nhà bà bán bánh ở góc phố này.
+BM trung | BI.noi.bt@-0.58,0 BMI.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 =Ổ_bánh_mì@.4,.2^hoi | Sáng nào ông cũng để dành cho bà một ổ nhỏ, thơm mùi rất riêng.
+BM can | BMI.om.bt@0,0 =Hộp_quà@.63,.15*.8 | Hôm nay bà chuyển nhà, muốn mua một ổ mang đi.
+BM trung> | BI.noi.bt@-0.58,0 BMI.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 | Cô chủ nghe xong chỉ ngay chiếc lò.
+BM rong+ | BI.noi.bt@-0.58,0 BMI.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 | Bà thử xem, cháu học nghề từ ông đấy.
+BM trung | BMI.cam.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 =Ổ_bánh_mì@.4,.2^hoi | Bà đưa bánh lên ngửi.
+BM trung | BI.noi.nn@-0.58,0 BMI.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 =Ổ_bánh_mì@.4,.2^hoi | Sao ông cháu bây giờ lại cho mùi cá kho vào bánh thế này?
+# lang
+BE rong+ | BI.noi.bt@-0.58,0 BMI.nhin.cm@0.55,-.12 =Vé_tàu@.1,.48*.8 | Bi đỏ bừng mặt. Còn bốn phút nữa xe đón bà tới.
+BE trung | BI.chay.bt@-0.58,0 BMI.nhin.cm@0.55,-.12 =Vé_tàu@.1,.48*.8 =Ổ_bánh_mì@.4,.2^hoi | Cậu chạy khắp quán tìm món đang giữ mùi bánh.
+BE can | BMI.noi.nn@0,0 =Vé_tàu@.63,.15*.8 =Ổ_bánh_mì@.4,.2^hoi | Bát cá kho thơm mùi ngô. Đĩa ngô lại có mùi gừng.
+BE trung> | BI.noi.bt@-0.58,0 BMI.nhin.cm@0.55,-.12 =Vé_tàu@.1,.48*.8 =Ổ_bánh_mì@.4,.2^hoi | Ly trà gừng thì thơm như hành phi.
+BE rong+ | BI.cam.bt@-0.58,0 BMI.nhin.cm@0.55,-.12 =Vé_tàu@.1,.48*.8 | Mít cầm bảng đuổi theo, càng ghi càng rối.
+BE trung | BI.noi.bt@-0.58,0 BMI.nhin.cm@0.55,-.12 =Vé_tàu@.1,.48*.8 | Bi định gọi ngược hết một lượt thì cô chủ nhẹ nhàng úp bảng xuống.
+# nghi
+BM rong+ | BI.noi.bt@-0.58,0 BMI.nhin.cm@0.55,-.12 =Đồng_hồ_bấm_giờ@.1,.48*.8 | Bi chợt nhớ lúc bố reo phở về.
+BM trung | BI.noi.nn@-0.58,0 BMI.nhin.cm@0.55,-.12 =Đồng_hồ_bấm_giờ@.1,.48*.8 | Mỗi lần gọi nhầm, đồng hồ lại tính từ đầu.
+BM can | BMI.noi.bt@0,0 =Đồng_hồ_bấm_giờ@.63,.15*.8 | Cậu xin mọi người đúng một phút.
+BM trung> | BI.noi.bt@-0.58,0 BMI.nhin.cm@0.55,-.12 =Đồng_hồ_bấm_giờ@.1,.48*.8 | Ai muốn gọi thêm món xin chỉ tay giúp cháu.
+BM rong+ | BI.cam.bt@-0.58,0 BMI.nhin.cm@0.55,-.12 =Đồng_hồ_bấm_giờ@.1,.48*.8 | Bác bàn ngoài chỉ vào hình cái thìa. Bi đưa thìa.
+BM trung | BMI.gat.nn@-0.58,0 BI.nhin.cm@0.55,-.12 =Đồng_hồ_bấm_giờ@.1,.48*.8 | Bác lắc đầu, chỉ lại. À, bác muốn món chè vẽ ở trong lòng thìa!
+BM can | BI.nhin.ct@0,0 =Đồng_hồ_bấm_giờ@.63,.15*.8 | Mít bịt miệng cười, cả quán nín thở nhìn chiếc đồng hồ.
+# giai
+BM rong+ | BI.noi.nn@-0.58,0 BMI.nhin.cm@0.55,-.12 =Lò_nướng_bánh@.1,.48*.8 =Ổ_bánh_mì@.4,.2^hoi | Một phút trôi qua. Bà ngửi lại chiếc bánh.
+BM trung | BI.noi.bt@-0.58,0 BMI.nhin.cm@0.55,-.12 =Lò_nướng_bánh@.1,.48*.8 =Ổ_bánh_mì@.4,.2^hoi | Thơm rồi, nhưng vẫn thiếu một chút. Bi tiu nghỉu.
+BM can | BMI.noi.bt@0,0 =Lò_nướng_bánh@.63,.15*.8 =Ổ_bánh_mì@.4,.2^hoi | Cô chủ bất chợt hỏi, ngày trước ông hay gói bánh bằng gì ạ?
+BM trung> | BI.noi.bt@-0.58,0 BMI.nhin.cm@0.55,-.12 =Lò_nướng_bánh@.1,.48*.8 | Bà mở hộp, lấy ra mảnh lá chuối sạch.
+BM rong+ | BI.noi.nn@-0.58,0 BMI.nhin.cm@0.55,-.12 =Lò_nướng_bánh@.1,.48*.8 =Ổ_bánh_mì@.4,.2^hoi | Cô đặt bánh nóng lên lá, gói lại.
+BM trung | BMI.day.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Lò_nướng_bánh@.1,.48*.8 =Ổ_bánh_mì@.4,.2^hoi | Hơi ấm kéo mùi lá quyện vào mùi vỏ bánh.
+BM trung | BI.omb.ct@-0.58,0 BMI.nhin.cm@0.55,-.12 =Lò_nướng_bánh@.1,.48*.8 | Bà cười, đúng cái góc phố nhà mình đây rồi.
+# ket
+XB rong+ | BI.noi.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Ổ_bánh_mì@.1,.48*.8 | Trước khi lên xe, bà bẻ nửa ổ chia cho hai đứa.
+XB trung | BI.noi.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Ổ_bánh_mì@.4,.2^hoi | Mít nhắm mắt, bảo lần này tớ đoán trúng chắc. Bánh mì!
+XB can | BI.gat.bt@0,0 =Ổ_bánh_mì@.4,.2^hoi | Bi gật. Mít nhai thêm một miếng, sao vẫn có mùi phở nhỉ?
+XB can> | BI.nhin.bt@0,0 =Ổ_bánh_mì@.63,.15*.8 | Bi nhìn đồng hồ, nhìn bảng thực đơn đang úp xuống.
+XB rong+ | BI.noi.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Ổ_bánh_mì@.1,.48*.8 | Bố từ phía sau ghé đầu vào giữa hai đứa.
+XB trung | ON.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Ổ_bánh_mì@.1,.48*.8 | Cho bố xin miếng với.
+XB trung | BI.noi.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Ổ_bánh_mì@.4,.2^hoi | À, lần này mùi phở là từ bộ ria của bố!
+# ket
+XB trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Nếu gọi nhầm tên người thì sao nhỉ?
+XB trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Trên YouTube có một chuyện khác về tên gọi.
+XB trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Tìm Bi Đến Rồi, tập bảy, Tên gọi theo tuần nhé!

@@ -1,0 +1,95 @@
+tap: 920
+ten: Con đường phấn biết nhường
+tieude: Con đường phấn biết nhường · Bi Đến Rồi
+mota: Vạch phấn nối hai nơi chỉ hiện rõ khi người đi đầu tự nguyện nhường đường cho người khác. Xem thêm hoạt hình 3D giả tưởng hài hước Bi Đến Rồi: https://youtube.com/shorts/-JtC47OJheQ
+tukhoa: con đường phấn biết nhường, Bi Đến Rồi, hoạt hình 3D, truyện giả tưởng hài hước, luật lạ, phim ngắn hoạt hình Việt Nam
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #HoatHinhVietNam
+ghim: Xem Tập 20: Lời nặng hóa hoa trên YouTube: https://youtube.com/shorts/-JtC47OJheQ
+bia: CON ĐƯỜNG PHẤN BIẾT NHƯỜNG/BI ĐẾN RỒI
+bia_canh: 2
+bia_luc: .5
+bia_nang: .12
+# mo
+SN rong+ | BI.chay.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Phấn@.1,.48*.8 | Bi vừa vẽ xong con đường dài nhất sân trường thì nó bỏ chạy.
+SN trung | MI.noi.nn@-0.58,0 BI.nhin.cm@0.55,-.12 =Phấn@.55,.2^sang | Nét phấn rút lại từ tận cổng, lướt qua mũi giày Mít,
+SN cao | BI.lui.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Phấn@.55,.2^sang | chui tọt vào đầu viên phấn. Bi giật mình đánh rơi nó.
+SN cao> | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Phấn@.1,.48*.8 | Một đường trắng ngắn xíu bò ra,
+SN can+ | BI.nhin.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Phấn@.1,.48*.8 | nhìn thấy Bi bước lên trước Mít, lại chui ngay vào.
+SN trung | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Phấn@.55,.2^sang | Cậu nhặt phấn lên lắc thử. Cậu cũng biết giận à?
+# vd
+QT rong+ | BI.om.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bản_đồ@.1,.48*.8 | Hôm nay lớp Bi mở hội tìm kho báu cho mấy em lớp dưới.
+QT trung | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Bản_đồ@.1,.48*.8 | Mít phụ trách giấu chiếc rương.
+QT cao | BI.viet.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bản_đồ@.1,.48*.8 | Bi được vẽ một con đường ngoằn ngoèo dẫn từ cổng tới sân chơi.
+QT trung> | BI.cam.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bản_đồ@.1,.48*.8 =Phấn@.55,.2^sang | Cô giáo đưa cho cậu hộp phấn cũ,
+QT cao+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bản_đồ@.1,.48*.8 | dặn, loại này rất thích người biết nhường đường.
+QT trung | BI.gat.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bản_đồ@.1,.48*.8 | Bi gật đầu, cứ tưởng cô nhắc mình đừng vẽ chắn lối đi.
+# bi
+QT rong+ | BI.noi.bt@-0.58,0 TI.nhin.cm@0.55,-.12 =Phấn@.1,.48*.8 | Em bé đeo ba lô thỏ tới trước. Bi sốt ruột muốn dẫn đoàn,
+QT cao | BI.noi.nn@-0.58,0 TI.nhin.cm@0.55,-.12 =Phấn@.1,.48*.8 | lách qua em. Con đường biến mất lần thứ hai.
+QT can | TI.noi.bt@0,0 =Phấn@.63,.15*.8 | Mít cúi xuống, đưa tay mời em đi trước.
+QT trung> | BI.noi.bt@-0.58,0 TI.nhin.cm@0.55,-.12 =Phấn@.55,.2^sang | Một đoạn phấn xanh lập tức hiện ra dưới chân.
+QT rong+ | BI.om.nn@-0.58,0 TI.nhin.cm@0.55,-.12 =Phấn@.1,.48*.8 | Em bé nhường lại cho bạn ôm quả bóng.
+QT cao | TI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Phấn@.1,.48*.8 | Đường sáng thêm một đoạn màu vàng.
+QT cao | BI.noi.bt@-0.58,0 TI.nhin.cm@0.55,-.12 =Phấn@.1,.48*.8 | Bi reo lên, mỗi lần nhường là mình có thêm đường!
+# bi
+QT rong+ | BI.om.bt@-0.58,0 MI.nhin.cm@0.55,-.12 TI.nhin.cm@1.25,-.45 =Quả_bóng_đá@.1,.48*.8 | Bạn ôm bóng đặt quả bóng xuống,
+QT trung | BI.cam.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Quả_bóng_đá@.1,.48*.8 | đưa hai tay đỡ chiếc ba lô thỏ giúp em đi qua một vũng nước.
+QT can | MI.day.bt@0,0 =Quả_bóng_đá@.63,.15*.8 =Phấn@.55,.2^sang | Lần này nét phấn vàng kéo dài thêm đúng một bước chân.
+QT trung> | BI.di.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Quả_bóng_đá@.1,.48*.8 | Bi cúi xuống đo. Một bước của em bé ngắn ngủn,
+QT rong+ | BI.di.bt@-0.58,0 MI.nhin.cm@0.55,-.12 TI.nhin.cm@1.25,-.45 =Quả_bóng_đá@.1,.48*.8 | còn một bước của Bi thì dài gần gấp đôi.
+QT can | MI.nhin.bt@0,0 =Quả_bóng_đá@.63,.15*.8 | Mít nhìn vẻ mặt bạn là biết ngay cậu sắp nghĩ ra trò gì.
+QT trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Quả_bóng_đá@.1,.48*.8 | Cậu nhắc khẽ, Bi này,
+QT can> | BI.noi.bt@0,0 =Quả_bóng_đá@.63,.15*.8 =Phấn@.55,.2^sang | đừng có tính toán với một viên phấn đấy nhé.
+QT trung+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Quả_bóng_đá@.1,.48*.8 | Bi đã bắt đầu xắn quần.
+# rac
+QT rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 TI.nhin.cm@1.25,-.45 =Phấn@.1,.48*.8 | Bi nảy ra cách thắng nhanh.
+QT trung | MI.chay.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Phấn@.1,.48*.8 | Cậu kéo Mít lên rồi chạy vòng ra trước,
+QT can | MI.noi.nn@0,0 =Phấn@.63,.15*.8 | nhường Mít thêm lần nữa. Mít nhường lại.
+QT trung> | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Phấn@.1,.48*.8 | Hai đứa đổi chỗ nhanh đến nỗi em ba lô thỏ
+QT can+ | BI.ngoi.bt@0,0 =Phấn@.63,.15*.8 | phải ngồi xuống cho đỡ chóng mặt. Đường vẫn ngắn ngủn.
+QT trung | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Phấn@.55,.2^sang | Hóa ra viên phấn còn phân biệt được lúc nào người ta muốn cho bạn qua thật,
+QT cao | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Phấn@.55,.2^sang | lúc nào chỉ muốn kiếm thêm một vạch.
+# khung
+QT rong+ | BI.noi.bt@-0.58,0 TI.nhin.cm@0.55,-.12 TR.nhin.cm@1.25,-.45 =Trống_trường@.1,.48*.8 | Một hồi trống báo sắp hết giờ.
+QT trung | BI.noi.bt@-0.58,0 TI.nhin.cm@0.55,-.12 =Trống_trường@.1,.48*.8 | Đoàn tìm kho báu mới tới giữa sân.
+QT can | TI.noi.bt@0,0 =Trống_trường@.63,.15*.8 | Trước mặt là một khúc cua hẹp giữa hai dãy chậu hoa.
+QT trung> | BI.di.bt@-0.58,0 TI.nhin.cm@0.55,-.12 =Trống_trường@.1,.48*.8 | Từ phía đối diện, lớp bên đang khiêng một con rồng giấy dài ngoằng đi ra.
+QT rong+ | BI.di.bt@-0.58,0 TI.nhin.cm@0.55,-.12 TR.nhin.cm@1.25,-.45 =Trống_trường@.1,.48*.8 | Đầu rồng muốn rẽ phải. Đuôi rồng chưa biết, vẫn đi thẳng.
+QT trung | TI.noi.nn@-0.58,0 BI.nhin.cm@0.55,-.12 =Trống_trường@.1,.48*.8 | Hai đoàn gặp nhau, chẳng bên nào còn chỗ nhích.
+# lang
+QT rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Tờ_báo@.1,.48*.8 | Bi biết một lối tắt ra sau bồn cây.
+QT trung | BI.chay.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Tờ_báo@.1,.48*.8 | Nếu chạy ngay, cậu sẽ kịp mở rương đầu tiên.
+QT can | MI.cam.bt@0,0 =Tờ_báo@.63,.15*.8 | Mít đã đưa cả chìa khóa cho cậu rồi.
+QT trung> | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Tờ_báo@.1,.48*.8 | Đúng lúc ấy bên trong đầu rồng vang lên một giọng nhỏ xíu.
+QT can+ | BI.nhin.nn@0,0 =Tờ_báo@.63,.15*.8 | Anh ơi, em chẳng nhìn thấy đuôi đâu,
+QT trung | MI.noi.nn@-0.58,0 BI.nhin.cm@0.55,-.12 =Tờ_báo@.1,.48*.8 | các bạn phía sau còn theo em không?
+QT trung | BI.om.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Tờ_báo@.1,.48*.8 | Bi nhận ra giọng cậu bé hôm qua tập múa một mình đến tối.
+# nghi
+QT rong+ | BI.noi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 TI.nhin.cm@1.25,-.45 =Phấn@.1,.48*.8 | Bi đút chìa khóa vào túi. Cậu quay lại,
+QT trung | BI.lui.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Phấn@.1,.48*.8 | xin đoàn mình lùi sang phần sân rộng để nhường lối cho rồng.
+QT can | MI.di.bt@0,0 =Phấn@.63,.15*.8 | Rồi cậu đi dọc thân rồng, vừa đi vừa báo,
+QT trung> | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Phấn@.1,.48*.8 | còn đủ cả nhé, đuôi vẫn theo đầu đây!
+QT rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 TI.nhin.cm@1.25,-.45 =Phấn@.55,.2^sang | Một vệt phấn đỏ chợt sáng lên phía sau Bi.
+QT trung | MI.viet.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Phấn@.1,.48*.8 | Nó vẽ một vòng cung thật rộng,
+QT trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Phấn@.1,.48*.8 | đúng bằng khoảng trống con rồng cần để quay đầu.
+# giai
+QT rong+ | BI.di.bt@-0.58,0 MI.nhin.cm@0.55,-.12 TI.nhin.cm@1.25,-.45 =Cờ_phướn@.1,.48*.8 | Đầu rồng đi theo vệt đỏ. Đuôi rồng vừa qua,
+QT trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Cờ_phướn@.1,.48*.8 | bạn cuối cùng nhấc đuôi lên mời các em nhỏ đi cùng.
+QT cao | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Cờ_phướn@.1,.48*.8 | Xanh, vàng, tím, cả con đường bừng sáng đến tận sân chơi.
+QT trung> | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Cờ_phướn@.1,.48*.8 | Hai đoàn về đích cùng lúc.
+QT rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 TI.nhin.cm@1.25,-.45 =Cờ_phướn@.1,.48*.8 | Bi lấy chìa khóa ra, đặt vào tay em đeo ba lô thỏ.
+QT cao | MI.di.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Cờ_phướn@.1,.48*.8 | Từ sáng em tới đầu tiên mà chưa được dẫn đường bước nào.
+QT trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Cờ_phướn@.1,.48*.8 | Em mở giúp anh nhé?
+# ket
+QT rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 TR.nhin.cm@1.25,-.45 =Hộp_quà@.1,.48*.8 =Phấn@.55,.2^sang | Nắp rương bật mở. Bên trong là một hộp phấn đủ màu và tấm giấy ghi,
+QT cao | BI.viet.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 | người chiến thắng được vẽ đường về. Ai cũng quay sang Bi.
+QT can | BI.omb.ct@0,0 =Hộp_quà@.63,.15*.8 | Bi cười, phát cho mỗi bạn một viên.
+QT cao> | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 | Chưa đầy năm phút, cả sân đầy đường dẫn về từng lớp.
+QT cao+ | BI.an.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 | Chỉ có một đường vòng qua căng tin tới ba lần.
+QT cao | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 | Mít hỏi đường này ai vẽ?
+QT trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 =Phấn@.55,.2^sang | Bi giấu viên phấn sau lưng. Tớ nhường các cậu về trước.
+QT can> | BI.di.bt@0,0 =Hộp_quà@.63,.15*.8 | Tớ còn phải đi kiểm tra xem bánh bao chín chưa!
+# ket
+QT trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Còn ở một góc phố khác,
+QT trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | mỗi lời nặng nề lại làm rơi một bông hoa héo.
+QT trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Xem Bi Đến Rồi trên YouTube, tập hai mươi, Lời nặng hóa hoa nhé!

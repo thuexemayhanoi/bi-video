@@ -1,0 +1,94 @@
+tap: 917
+ten: Biển chỉ đường xoay chữ
+tieude: Biển chỉ đường xoay chữ · Bi Đến Rồi
+mota: Một bảng chỉ dẫn có hai mặt chữ: nhìn gần thấy hướng đi, lùi ra xa thấy lời nhắc cần chuẩn bị. Xem thêm hoạt hình 3D giả tưởng hài hước Bi Đến Rồi: https://youtube.com/shorts/W-JY18SjEWI
+tukhoa: biển chỉ đường xoay chữ, Bi Đến Rồi, hoạt hình 3D, truyện giả tưởng hài hước, luật lạ, phim ngắn hoạt hình Việt Nam
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #HoatHinhVietNam
+ghim: Xem Tập 17: Nói ngược ngày Chủ nhật trên YouTube: https://youtube.com/shorts/W-JY18SjEWI
+bia: BIỂN CHỈ ĐƯỜNG XOAY CHỮ/BI ĐẾN RỒI
+bia_canh: 2
+bia_luc: .5
+bia_nang: .12
+# mo
+PC rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Biển_chỉ_đường@.5,-.2^xoay1 | Bi đứng sát tấm biển, đọc rõ mồn một, công viên rẽ trái.
+PC trung | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Biển_chỉ_đường@.1,.48*.8 | Mít đứng sau lưng cậu đọc to, nhớ mang nước uống.
+PC cao | BI.noi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Biển_chỉ_đường@.1,.48*.8 | Bi quay lại, tớ hỏi đường chứ tớ có khát đâu!
+PC trung> | MI.di.nn@-0.58,0 BI.nhin.cm@0.55,-.12 =Biển_chỉ_đường@.5,-.2^xoay1 | Mít bước lên chỉ tận tay. Lạ chưa, dòng chữ vừa rồi biến đâu mất.
+PC rong+ | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Biển_chỉ_đường@.1,.48*.8 | Mít tháo kính, lau vội một bên.
+PC trung | BI.noi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Biển_chỉ_đường@.1,.48*.8 | Bi lau giúp Mít chiếc mắt kính còn lại.
+# vd
+NT rong+ | BI.lui.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Biển_chỉ_đường@.5,-.2^xoay1 | Bi lùi ra ba bước. Trên tấm biển,
+NT trung | BI.noi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Biển_chỉ_đường@.5,-.2^xoay1 | hàng chữ công viên rẽ trái từ từ xoay nghiêng, ghép lại thành nhớ mang nước uống.
+NT can | MI.di.nn@0,0 =Biển_chỉ_đường@.63,.15*.8 | Tiến lên hai bước, mũi tên lại hiện ra.
+NT cao> | BI.om.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Biển_chỉ_đường@.1,.48*.8 | Từ hôm nay bảng chỉ đường trong xóm có hai cách đọc.
+NT rong+ | BI.di.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Biển_chỉ_đường@.1,.48*.8 | Đứng gần thì biết phải đi đâu.
+NT trung | MI.di.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Biển_chỉ_đường@.1,.48*.8 | Đứng xa thì biết trước khi đi nên chuẩn bị cái gì.
+# bi
+PC rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Biển_chỉ_đường@.5,-.2^xoay1 | Bi với Mít thử luôn biển chỉ chợ.
+PC trung | BI.di.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Biển_chỉ_đường@.1,.48*.8 | Đọc gần, đi thẳng. Đọc xa, mang làn.
+PC can | MI.an.bt@0,0 =Biển_chỉ_đường@.5,-.2^xoay1 | Biển chỉ bể bơi nhắc đem khăn.
+PC trung> | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Biển_chỉ_đường@.5,-.2^xoay1 | Biển chỉ tiệm cắt tóc nhắc mang theo hình kiểu tóc mình muốn.
+PC rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Biển_chỉ_đường@.5,-.2^xoay1 | Bố đứng trước tấm biển ấy rất lâu.
+PC trung | MI.lui.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Biển_chỉ_đường@.5,-.2^xoay1 | Bố lùi thêm vài bước nữa. Dòng chữ vẫn thế. Bố thở dài.
+PC trung | BI.lui.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Biển_chỉ_đường@.1,.48*.8 | Bố tưởng lùi đủ xa nó sẽ mách cách làm tóc mọc lại.
+# rac
+CV rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bình_nước@.1,.48*.8 | Bi quay về lấy nước. Nhờ thế hai đứa gặp một bác
+CV trung | BI.om.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bình_nước@.1,.48*.8 | ôm chiếc hộp dài đang xoay tấm bản đồ đủ bốn hướng.
+CV can | MI.noi.bt@0,0 =Bình_nước@.63,.15*.8 | Bác được mời đến biểu diễn ở hội làng,
+CV can> | BI.noi.bt@0,0 =Bình_nước@.63,.15*.8 | phải có mặt trước khi tiếng trống thứ ba vang lên.
+CV cao+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bình_nước@.1,.48*.8 | Bác hỏi đường ra sân khấu. Bi xung phong dẫn đường.
+CV trung | MI.cam.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Bình_nước@.1,.48*.8 | Mít cầm hộ một đầu hộp.
+CV trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bình_nước@.1,.48*.8 | Bên trong có tiếng leng keng nho nhỏ.
+# rac
+CV rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 | Bác bảo cho hai đứa đoán thử bên trong có gì.
+CV trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 | Bi nhấc nhẹ một đầu, nghe lanh canh, đoán là cả một tiệm bán thìa.
+CV can | MI.noi.bt@0,0 =Hộp_quà@.63,.15*.8 | Mít áp tai nghe, bảo hình như có mấy con dê bé tí đeo chuông.
+CV trung> | BI.omb.ct@-0.58,0 MI.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 | Bác cười, đúng được một nửa.
+CV rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 | Hồi nhỏ bác hay theo đàn dê của ông nội lên đồi,
+CV trung | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 | cứ nghe tiếng xa xa là biết con nào về trước.
+CV trung | BI.di.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 | Sau này đi biểu diễn,
+CV can> | BI.noi.bt@0,0 =Hộp_quà@.63,.15*.8 | bác mang theo cả những âm thanh của từng buổi chiều ấy.
+# khung
+PC rong+ | BI.noi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Biển_chỉ_đường@.5,-.2^xoay1 | Biển đầu tiên chỉ thẳng tới quảng trường. Đọc xa lại ghi, nhớ ghé bưu điện.
+PC trung | BI.gat.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Biển_chỉ_đường@.1,.48*.8 | Bác lắc đầu, bác chẳng có thư cần gửi.
+PC cao | BI.di.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Biển_chỉ_đường@.1,.48*.8 | Bi bảo cháu thuộc đường, đi tắt qua đây nhanh hơn.
+PC trung> | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Biển_chỉ_đường@.5,-.2^xoay1 | Đến ngã rẽ thứ hai, biển chỉ sang phải.
+PC rong+ | MI.lui.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Biển_chỉ_đường@.1,.48*.8 | Mít lùi ra xem. Vẫn là nhớ ghé bưu điện.
+PC trung | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Biển_chỉ_đường@.1,.48*.8 | Từ phía sân đình, tiếng trống đầu tiên đã vang lên.
+# lang
+HT rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 | Cả ba tới sân khấu rất sớm.
+HT trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 | Bác mở hộp lấy ra một dãy chuông nhỏ,
+HT can | MI.viet.bt@0,0 =Hộp_quà@.63,.15*.8 | mỗi chiếc có một cái tên viết bằng mực xanh.
+HT trung> | BI.noi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 | Bác xếp tới chiếc cuối cùng thì khựng lại. Còn một móc trống.
+HT thap+ | BI.di.th@-0.58,0 MI.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 | Bác vỗ trán. Chiếc chuông bé nhất gửi đi sửa ở huyện,
+HT trung | MI.om.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 | người ta hẹn chuyển về làng hôm nay.
+HT trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 | Thế mà bác cứ nghĩ họ mang thẳng ra đây!
+# nghi
+HT rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bản_đồ@.1,.48*.8 | Trống thứ hai nổi lên.
+HT trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bản_đồ@.1,.48*.8 | Từ sân khấu quay về đầu phố xa lắm.
+HT can | BI.noi.bt@0,0 =Bản_đồ@.63,.15*.8 | Bi mở bản đồ, chợt nhận ra nãy giờ bác
+HT trung> | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bản_đồ@.1,.48*.8 | cứ xoay nó vì tờ giấy in ngược chiều người đứng.
+HT can+ | BI.lui.bt@0,0 =Bản_đồ@.63,.15*.8 =Biển_chỉ_đường@.5,-.2^xoay1 | Cậu bắt chước trò xem biển, lùi thật xa để nhìn cả tờ.
+HT trung | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Bản_đồ@.1,.48*.8 | Bưu điện có hai cửa! Cửa chính ở đầu phố.
+HT trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bản_đồ@.1,.48*.8 | Cửa nhận bưu phẩm nằm ngay sau bức tường cạnh sân đình.
+# giai
+PC rong+ | BI.omb.ct@-0.58,0 MI.nhin.cm@0.55,-.12 =Chuông_cửa@.1,.48*.8 | Bác đưa giấy hẹn nhận chiếc hộp nhỏ xíu. Cô nhân viên cười,
+PC trung | BI.viet.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Chuông_cửa@.1,.48*.8 | sáng nay tôi còn nhờ người viết lời nhắc lên bảng cho bác.
+PC can | MI.noi.bt@0,0 =Chuông_cửa@.63,.15*.8 | Bác hỏi sao cô biết tôi hay quên?
+PC trung> | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Chuông_cửa@.1,.48*.8 | Cô chỉ vào tấm bưu thiếp kẹp trong sổ.
+PC rong+ | BI.viet.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Chuông_cửa@.1,.48*.8 | Chính tay bác đã viết từ tháng trước.
+PC trung | MI.noi.nn@-0.58,0 BI.nhin.cm@0.55,-.12 =Chuông_cửa@.1,.48*.8 | Nếu tôi lại quên, làm ơn nhắc tôi ở
+PC trung | BI.di.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Chuông_cửa@.1,.48*.8 | tất cả những chỗ tôi có thể đi qua.
+# ket
+QT rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 TR.nhin.cm@1.25,-.45 =Bản_đồ@.1,.48*.8 | Kịp tiếng trống thứ ba, chiếc chuông bé nhất ngân lên trong veo.
+QT trung | BI.ngoi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bản_đồ@.1,.48*.8 | Bi cùng Mít ngồi hàng đầu, vừa uống nước vừa xem.
+QT can | BI.noi.bt@0,0 =Bản_đồ@.63,.15*.8 =Biển_chỉ_đường@.5,-.2^xoay1 | Khi tan hội, hai đứa làm thêm một tấm biển đặt trước nhà Bi.
+QT trung> | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bản_đồ@.1,.48*.8 | Đứng gần đọc được, nhà Bi ở đây.
+QT rong+ | BI.lui.bt@-0.58,0 MI.nhin.cm@0.55,-.12 TR.nhin.cm@1.25,-.45 =Bản_đồ@.1,.48*.8 | Bố đi làm về, tò mò lùi ra xa.
+QT trung | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Bản_đồ@.1,.48*.8 =Biển_chỉ_đường@.5,-.2^xoay1 | Trên biển hiện dòng chữ rất nắn nót.
+QT trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bản_đồ@.1,.48*.8 | Bố ơi, nhớ mua trứng. Bố thở dài quay xe.
+QT can> | BI.noi.bt@0,0 =Bản_đồ@.63,.15*.8 =Biển_chỉ_đường@.5,-.2^xoay1 | Mẹ đã học được cách dùng biển rồi!
+# ket
+QT trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Đọc biển hai kiểu đã khó, có ngày cả phố còn phải nói ngược.
+QT trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Ghé YouTube tìm Bi Đến Rồi,
+QT trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | tập mười bảy, Nói ngược ngày Chủ nhật nhé!

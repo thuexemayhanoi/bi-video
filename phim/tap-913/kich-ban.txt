@@ -1,0 +1,93 @@
+tap: 913
+ten: Chiếc mũ biết nở vành
+tieude: Chiếc mũ biết nở vành · Bi Đến Rồi
+mota: Mũ phơi dưới nắng mà không có người đội sẽ nở vành rộng dần cho tới khi được cất vào bóng mát. Xem thêm hoạt hình 3D giả tưởng hài hước Bi Đến Rồi: https://youtube.com/shorts/BshvYgJUQFk
+tukhoa: chiếc mũ biết nở vành, Bi Đến Rồi, hoạt hình 3D, truyện giả tưởng hài hước, luật lạ, phim ngắn hoạt hình Việt Nam
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #HoatHinhVietNam
+ghim: Xem Tập 13: Gọi to thì lớn trên YouTube: https://youtube.com/shorts/BshvYgJUQFk
+bia: CHIẾC MŨ BIẾT NỞ VÀNH/BI ĐẾN RỒI
+bia_canh: 2
+bia_luc: .5
+bia_nang: .12
+# mo
+CV rong+ | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 ON.nhin.cm@1.25,-.45 =Mũ_rơm@.6,.1 | Có một cái mũ vừa che được mười hai người,
+CV trung | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Mũ_rơm@.1,.48*.8 | một gánh ổi và nửa con chó.
+CV can | BO.noi.nn@0,0 =Mũ_rơm@.63,.15*.8 | Nửa còn lại nắng quá nên con chó tự nhích vào.
+CV can> | BI.chay.bt@0,0 =Mũ_rơm@.63,.15*.8 | Bi chạy từ sân bóng sang, ngước nhìn cái mái tròn màu vàng.
+CV cao+ | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Mũ_rơm@.6,.1 | Cậu nhận ra ngay đường chỉ xanh trên vành.
+CV trung | BO.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Mũ_rơm@.6,-.2/1.1^to1.6 | Mẹ ơi, cái mũ mẹ vừa vá cho con sáng nay hình như hơi rộng rồi!
+# vd
+PK rong+ | BO.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Mũ_rơm@.6,.1 | Chiếc mũ ấy của bố hồi nhỏ.
+PK trung | BI.an.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Mũ_rơm@.1,.48*.8 | Nó có một vết rách hình trăng non.
+PK can | BI.di.nn@0,0 =Mũ_rơm@.63,.15*.8 | Mẹ lấy chỉ xanh khâu lại, dặn Bi đi đâu nhớ đội,
+PK trung> | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Mũ_rơm@.1,.48*.8 | cởi ra thì cất trong bóng mát. Bi nghe được nửa đầu.
+PK rong+ | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Mũ_rơm@.1,.48*.8 | Nửa sau, quả bóng của Mít đã nảy đến tận cửa.
+PK trung | BO.chay.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Mũ_rơm@.6,.1 | Cậu ôm bóng chạy đi, chiếc mũ vàng trên đầu nhấp nhô như một bông cúc.
+# bi
+CV rong+ | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 ON.nhin.cm@1.25,-.45 =Ghế_đá@.1,.48*.8 =Mũ_rơm@.6,.1 | Chơi được một lúc, Bi cởi mũ đặt dưới gốc cây.
+CV trung | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Ghế_đá@.1,.48*.8 | Khi đó ghế vẫn còn râm.
+CV can | BO.noi.bt@0,0 =Ghế_đá@.63,.15*.8 =Mũ_rơm@.6,.1 | Mặt trời dịch dần, một vệt nắng chạm mép mũ.
+CV can> | BI.noi.bt@0,0 =Ghế_đá@.63,.15*.8 =Mũ_rơm@.6,.1 | Vành mũ nhích ra một đốt ngón tay.
+CV rong+ | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 ON.nhin.cm@1.25,-.45 =Ghế_đá@.1,.48*.8 =Mũ_rơm@.6,-.2/1.1^to1.6 | Thêm một vệt nữa, vành rộng bằng cái nia.
+CV trung | BO.di.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Ghế_đá@.1,.48*.8 | Bà bán ổi đi qua, thấy cái mái xinh xắn bèn kê gánh xuống nghỉ.
+CV trung | BI.dung.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Ghế_đá@.1,.48*.8 | Bà cứ tưởng công viên mới dựng trạm chờ.
+# rac
+CV rong+ | BI.noi.nn@-0.58,0 BO.nhin.cm@0.55,-.12 =Mũ_rơm@.6,-.2/1.1^to1.6 | Ở xóm này, mũ để ngoài nắng mà chẳng có ai đội thì vành cứ nở mãi.
+CV trung | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Mũ_rơm@.1,.48*.8 | Bà bán ổi gọi thêm cô bán nước.
+CV can | BI.chay.bt@0,0 =Mũ_rơm@.63,.15*.8 | Cô gọi bác đưa thư. Lúc Bi chạy về,
+CV trung> | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Mũ_rơm@.1,.48*.8 | bên dưới đã có cả một ván cờ đang đánh dở.
+CV rong+ | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Mũ_rơm@.6,.1 | Ông hàng xóm chỉ lên đỉnh mũ.
+CV trung | BO.di.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Mũ_rơm@.1,.48*.8 | Cháu chờ ông đi nốt nước này, xong ông trả nhà cho cháu.
+# rac
+CV rong+ | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Mũ_rơm@.1,.48*.8 | Một chú chim sẻ còn tha cọng rơm tới,
+CV trung | BI.di.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Mũ_rơm@.1,.48*.8 | đi vòng vòng trên nóc tìm chỗ đặt tổ. Bi vẫy tay,
+CV can | BO.an.bt@0,0 =Mũ_rơm@.63,.15*.8 | anh bạn ơi, nhà này chiều nay phải theo tớ về ăn cơm đấy!
+CV trung> | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Mũ_rơm@.1,.48*.8 | Chim nghiêng đầu, thả cọng rơm xuống. Ông hàng xóm tiện tay nhặt lấy,
+CV cao+ | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Mũ_rơm@.1,.48*.8 | dùng nó chỉ đường cho quân xe trên bàn cờ.
+CV trung | BO.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Mũ_rơm@.1,.48*.8 | Bác đối diện bảo, ông nghĩ nhanh hộ tôi với,
+CV trung | BI.noi.nn@-0.58,0 BO.nhin.cm@0.55,-.12 =Mũ_rơm@.1,.48*.8 | cái mái này sắp che mất đồng hồ trên tháp,
+CV can> | BI.noi.nn@0,0 =Mũ_rơm@.63,.15*.8 | tôi chẳng biết mấy giờ về đón cháu.
+# khung
+CV rong+ | BI.dung.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Mũ_rơm@.1,.48*.8 | Bi định chờ thật. Cho đến khi nghe tiếng bục rất nhỏ.
+CV trung | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Mũ_rơm@.6,.1 | Một mũi chỉ xanh tuột ra.
+CV can | BO.an.bt@0,0 =Mũ_rơm@.63,.15*.8 | Vết rách trăng non đang dài dần thành trăng lưỡi liềm.
+CV trung> | BI.chay.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Mũ_rơm@.6,.1 | Bi chạy vòng quanh tìm cách đưa mũ vào bóng cây.
+CV rong+ | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Mũ_rơm@.6,.1 | Khổ nỗi tán cây bây giờ bé hơn cái mũ.
+CV trung | BO.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Mũ_rơm@.6,.1 | Mít đề nghị úp thêm một cái mũ lên trên.
+CV trung | BI.gat.nn@-0.58,0 BO.nhin.cm@0.55,-.12 =Mũ_rơm@.1,.48*.8 | Bi lắc đầu. Rồi mình lại phải cứu cả hai cái à?
+# lang
+CV rong+ | BI.noi.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Ghế_đá@.1,.48*.8 | Bà bán ổi giương chiếc ô của mình ra.
+CV trung | BI.noi.nn@-0.58,0 ON.nhin.cm@0.55,-.12 =Ghế_đá@.1,.48*.8 =Mũ_rơm@.6,.1 | Chỗ vành được che nắng lập tức co lại một chút.
+CV can | ON.noi.bt@0,0 =Ghế_đá@.63,.15*.8 | Mít lấy chiếc ô thứ hai che phía đối diện.
+CV trung> | BI.noi.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Ghế_đá@.1,.48*.8 | Hai bên co vào, chính giữa vẫn phình lên như cái bánh.
+CV can+ | BI.ngoi.bt@0,0 =Ghế_đá@.63,.15*.8 | Bi ngồi dưới nhìn những vệt nắng xuyên qua lỗ kim.
+CV trung | ON.day.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Ghế_đá@.1,.48*.8 | Cậu nhớ hồi mẹ khâu, mẹ đâu có kéo cả cuộn chỉ qua một lúc.
+CV trung | BI.day.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Ghế_đá@.1,.48*.8 | Mẹ kéo từng đoạn một.
+# nghi
+CV rong+ | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 ON.nhin.cm@1.25,-.45 =Ô_che_mưa@.1,.48*.8 | Bi mượn mấy chiếc ô,
+CV trung | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Ô_che_mưa@.1,.48*.8 | nhờ mọi người đứng thành hàng từ ghế đá tới gốc cây.
+CV can | BO.di.bt@0,0 =Ô_che_mưa@.63,.15*.8 =Mũ_rơm@.6,.1 | Bà che trước, Mít che tiếp. Mũ nhỏ đi đến đâu,
+CV trung> | BI.noi.nn@-0.58,0 BO.nhin.cm@0.55,-.12 =Ô_che_mưa@.1,.48*.8 | người đứng cuối lại vòng lên đầu đến đấy.
+CV rong+ | ON.om.bt@-0.58,0 BI.nhin.cm@0.55,-.12 BO.nhin.cm@1.25,-.45 =Ô_che_mưa@.1,.48*.8 | Ông hàng xóm ôm bàn cờ đi theo,
+CV can | ON.noi.bt@0,0 =Ô_che_mưa@.63,.15*.8 | miệng liên tục nhắc chậm thôi, ông sắp chiếu được rồi.
+CV cao | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Ô_che_mưa@.1,.48*.8 | Từ xa trông như một đàn nấm đang rủ nhau sang đường.
+# giai
+CV rong+ | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Mũ_rơm@.6,.1 | Cuối cùng cả chiếc mũ lọt vào bóng cây.
+CV trung | BI.noi.nn@-0.58,0 BO.nhin.cm@0.55,-.12 =Mũ_rơm@.6,.1 | Vành thu lại vừa bằng đầu Bi.
+CV can | BO.ngoi.bt@0,0 =Mũ_rơm@.6,.1 | Mẹ tới nơi, thấy cậu ngồi nâng niu mấy mũi chỉ bung.
+CV trung> | BI.noi.nn@-0.58,0 BO.nhin.cm@0.55,-.12 =Mũ_rơm@.1,.48*.8 | Mẹ lấy kim khâu lại, lần này thêm một vòng chỉ xanh làm thành hình chiếc lá.
+CV rong+ | BO.omb.ct@-0.58,0 BI.nhin.cm@0.55,-.12 =Mũ_rơm@.1,.48*.8 | Bố đội thử, cười tít mắt.
+CV trung | BO.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Mũ_rơm@.1,.48*.8 | Hồi xưa bố cũng có lần làm nó nở to gần bằng cái sân trường.
+# ket
+CV rong+ | BI.noi.nn@-0.58,0 BO.nhin.cm@0.55,-.12 =Mũ_rơm@.1,.48*.8 | Bi tròn mắt. Thế sao bố thu nó lại được?
+CV trung | BO.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Mũ_rơm@.1,.48*.8 | Bố chỉ lên bức ảnh cũ mẹ vừa tìm trong điện thoại.
+CV can | BO.noi.bt@0,0 =Mũ_rơm@.6,.1 | Cả lớp bố đang đứng che ô quanh một cái mũ.
+CV can> | BI.om.bt@0,0 =Mũ_rơm@.63,.15*.8 | Ở góc ảnh có cậu bé ôm bàn cờ, miệng há to.
+CV can+ | BI.nhin.bt@0,0 =Mũ_rơm@.63,.15*.8 | Bi nhìn ảnh, nhìn ông hàng xóm.
+CV trung | BO.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Mũ_rơm@.1,.48*.8 | Ông thở dài. Đúng rồi, cũng là ông đấy.
+CV trung | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Mũ_rơm@.1,.48*.8 | Từ hồi đó đến giờ,
+CV can> | BO.noi.nn@0,0 =Mũ_rơm@.63,.15*.8 | cứ sắp thắng là bố con nhà này lại đòi chuyển mái!
+# ket
+CV trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Ở xóm này còn có người cứ được gọi tên to là cao thêm.
+CV trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Tìm Bi Đến Rồi trên YouTube,
+CV trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | tập mười ba, Gọi to thì lớn nhé!

@@ -1,0 +1,96 @@
+tap: 916
+ten: Bậc đá chờ lượt
+tieude: Bậc đá chờ lượt · Bi Đến Rồi
+mota: Những bậc đá nhỏ trên lối leo đồi chỉ hiện ra khi hai người bước luân phiên đúng nhịp. Xem thêm hoạt hình 3D giả tưởng hài hước Bi Đến Rồi: https://youtube.com/shorts/3caCm3MgSTg
+tukhoa: bậc đá chờ lượt, Bi Đến Rồi, hoạt hình 3D, truyện giả tưởng hài hước, luật lạ, phim ngắn hoạt hình Việt Nam
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #HoatHinhVietNam
+ghim: Xem Tập 16: Tiếng bước chân kể chuyện trên YouTube: https://youtube.com/shorts/3caCm3MgSTg
+bia: BẬC ĐÁ CHỜ LƯỢT/BI ĐẾN RỒI
+bia_canh: 2
+bia_luc: .5
+bia_nang: .12
+# mo
+NU rong+ | BI.chi.bt@-0.58,0 BA.nhin.cm@0.55,-.12 =Bậc_thang_đá@.1,.48*.8 | Bi đứng dưới chân đồi, giơ một chân lên suốt nửa phút.
+NU trung | BI.noi.bt@-0.58,0 BA.nhin.cm@0.55,-.12 =Bậc_thang_đá@.1,.48*.8 | Mít hỏi cậu làm cò từ bao giờ thế?
+NU can | BI.dung.bt@0,0 =Bậc_thang_đá@.6,.3^sang | Bi bảo, tớ đang chờ cái bậc thang. Nó vừa ở đây xong.
+NU trung> | BI.noi.bt@-0.58,0 BA.nhin.cm@0.55,-.12 =Bậc_thang_đá@.1,.48*.8 | Mít đặt chân xuống phiến đá cạnh Bi. Tinh!
+NU rong+ | BI.noi.bt@-0.58,0 BA.nhin.cm@0.55,-.12 =Bậc_thang_đá@.6,.3^sang | Một bậc đá sáng lên ngay dưới chiếc dép đang lơ lửng.
+NU trung | BI.noi.bt@-0.58,0 BA.nhin.cm@0.55,-.12 =Bậc_thang_đá@.1,.48*.8 | Bi mừng quá hạ chân xuống.
+NU trung | BI.noi.nn@-0.58,0 BA.nhin.cm@0.55,-.12 =Bậc_thang_đá@.6,.3^sang | Phía trước lại hiện thêm một bậc nữa.
+# vd
+NU rong+ | BI.noi.bt@-0.58,0 BA.nhin.cm@0.55,-.12 =Lối_mòn@.1,.48*.8 | Đồi sau làng thấp lắm, có một lối cỏ thoai
+NU cao | BI.chay.bt@-0.58,0 BA.nhin.cm@0.55,-.12 =Lối_mòn@.1,.48*.8 | thoải và một con đường lát đá chạy song song.
+NU can | BA.di.bt@0,0 =Lối_mòn@.63,.15*.8 | Bà kể ngày xưa hai chị em nhà nọ đi nhặt củi,
+NU trung> | BI.chay.bt@-0.58,0 BA.nhin.cm@0.55,-.12 =Lối_mòn@.1,.48*.8 =Bậc_thang_đá@.6,.3^sang | người chị hay bước nhanh, người em cứ phải chạy theo.
+NU rong+ | BI.ngoi.bt@-0.58,0 BA.nhin.cm@0.55,-.12 =Lối_mòn@.1,.48*.8 | Một hôm em ngồi xuống bảo,
+NU cao | BA.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Lối_mòn@.1,.48*.8 | giá mà đường cũng biết đợi em.
+NU trung | BI.om.bt@-0.58,0 BA.nhin.cm@0.55,-.12 =Lối_mòn@.1,.48*.8 =Bậc_thang_đá@.6,.3^sang | Sáng hôm sau, những bậc đá bắt đầu chơi trò chờ lượt.
+# bi
+NU rong+ | BI.di.bt@-0.58,0 BA.nhin.cm@0.55,-.12 =Bậc_thang_đá@.6,.3^sang | Mít bước trước, bậc tiếp theo sáng màu xanh.
+NU trung | BI.di.bt@-0.58,0 BA.nhin.cm@0.55,-.12 =Bậc_thang_đá@.6,.3^sang | Bi bước sau, một bậc vàng hiện lên.
+NU can | BI.di.bt@0,0 =Bậc_thang_đá@.6,.3^sang | Bi bước liền hai bước, ánh sáng tắt ngấm,
+NU trung> | BI.noi.bt@-0.58,0 BA.nhin.cm@0.55,-.12 =Bậc_thang_đá@.1,.48*.8 | dưới chân vẫn là thảm cỏ mềm.
+NU rong+ | BI.noi.nn@-0.58,0 BA.nhin.cm@0.55,-.12 =Bậc_thang_đá@.1,.48*.8 | Hai bạn cùng đặt chân một lúc, hai màu lóe lên rồi biến mất.
+NU can | BA.nhin.bt@0,0 =Bậc_thang_đá@.63,.15*.8 | Muốn nhìn thấy trọn con đường đá,
+NU trung | BI.di.bt@-0.58,0 BA.nhin.cm@0.55,-.12 =Bậc_thang_đá@.6,.3^sang | phải để người này đi xong một bước, người kia mới được bước tiếp.
+# bi
+NU rong+ | BI.cam.bt@-0.58,0 BA.nhin.cm@0.55,-.12 =Bậc_thang_đá@.1,.48*.8 | Mít thử một mẹo. Cậu tháo chiếc dép bên trái, cầm trên tay,
+NU trung | BI.gocua.bt@-0.58,0 BA.nhin.cm@0.55,-.12 =Bậc_thang_đá@.6,.3^sang | gõ nhẹ xuống bậc cỏ giả làm chân của một bạn khác.
+NU cao | BA.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Bậc_thang_đá@.1,.48*.8 | Con đường im lìm.
+NU trung> | BI.omb.nn@-0.58,0 BA.nhin.cm@0.55,-.12 =Bậc_thang_đá@.1,.48*.8 | Bi cười, cậu thiếu mất người ở trong dép rồi!
+NU rong+ | BI.day.nn@-0.58,0 BA.nhin.cm@0.55,-.12 =Bậc_thang_đá@.1,.48*.8 | Mít xỏ dép lại, cẩn thận kéo cái quai hơi lỏng.
+NU trung | BI.om.bt@-0.58,0 BA.nhin.cm@0.55,-.12 =Bậc_thang_đá@.6,.3^sang | Cậu nhờ Bi hôm nay bước ngắn thôi.
+NU trung | BI.noi.bt@-0.58,0 BA.nhin.cm@0.55,-.12 =Bậc_thang_đá@.1,.48*.8 | Bi đứng nghiêm, chụm hai gót chân,
+NU can> | BI.di.bt@0,0 =Bậc_thang_đá@.6,.3^sang | làm mẫu một bước bé bằng đúng chiều dài ngón chân út.
+NU trung+ | BA.omb.ct@-0.58,0 BI.nhin.cm@0.55,-.12 =Bậc_thang_đá@.1,.48*.8 | Hai đứa cười đến mức suýt quên cả giờ hẹn với bà.
+# rac
+NU rong+ | BI.noi.bt@-0.58,0 BA.nhin.cm@0.55,-.12 =Khung_ảnh@.1,.48*.8 | Chiều nay hai đứa mang lên đỉnh đồi một cái khung ảnh rỗng.
+NU trung | BA.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Khung_ảnh@.1,.48*.8 | Bà bảo cứ đứng ở viên đá cuối cùng,
+NU can | BA.chi.bt@0,0 =Khung_ảnh@.63,.15*.8 | giơ khung ngang tầm mắt đúng lúc mặt trời gần lặn,
+NU thap> | BI.noi.nn@-0.58,0 BA.nhin.cm@0.55,-.12 =Khung_ảnh@.1,.48*.8 | sẽ thấy bức tranh bà thích nhất. Bi hỏi có con rồng không.
+NU rong+ | BA.omb.ct@-0.58,0 BI.nhin.cm@0.55,-.12 =Khung_ảnh@.1,.48*.8 | Bà cười. Còn dài hơn rồng. Mít đoán là đoàn tàu.
+NU cao | BA.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Khung_ảnh@.1,.48*.8 | Nhưng quanh làng làm gì có đường ray?
+# khung
+NU rong+ | BI.noi.bt@-0.58,0 BA.nhin.cm@0.55,-.12 =Bậc_thang_đá@.1,.48*.8 | Bi nóng lòng muốn biết đáp án.
+NU trung | BI.noi.bt@-0.58,0 BA.nhin.cm@0.55,-.12 =Bậc_thang_đá@.1,.48*.8 | Cậu hô một hai, một hai, càng lúc càng nhanh.
+NU can | BI.di.bt@0,0 =Bậc_thang_đá@.6,.3^sang | Mít vừa cúi xuống sửa quai túi, Bi đã bước thêm.
+NU cao> | BI.noi.nn@-0.58,0 BA.nhin.cm@0.55,-.12 =Bậc_thang_đá@.1,.48*.8 | Con đường tắt phụt. Lần sau Mít hô, Bi lại mải ngoái cổ ngắm mây.
+NU rong+ | BI.noi.bt@-0.58,0 BA.nhin.cm@0.55,-.12 =Bậc_thang_đá@.1,.48*.8 | Đến lần thứ năm, hai đứa vẫn ở cạnh bụi mua tím dưới chân đồi.
+NU can | BA.noi.bt@0,0 =Bậc_thang_đá@.63,.15*.8 | Một con ốc sên bò qua chiếc lá trước mặt,
+NU trung | BI.noi.bt@-0.58,0 BA.nhin.cm@0.55,-.12 =Bậc_thang_đá@.1,.48*.8 | có vẻ sắp tới đích trước.
+# lang
+NU rong+ | BI.noi.bt@-0.58,0 BA.nhin.cm@0.55,-.12 =Ghế_đá@.1,.48*.8 | Mít đặt khung xuống. Cậu cứ lên lối cỏ trước đi,
+NU can | BI.nhin.bt@0,0 =Ghế_đá@.63,.15*.8 | tớ đi chậm lắm. Bi nhìn lên.
+NU cao | BA.chay.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Ghế_đá@.1,.48*.8 | Đường cỏ thẳng tắp, chạy một mạch là tới.
+NU trung> | BI.chay.bt@-0.58,0 BA.nhin.cm@0.55,-.12 =Ghế_đá@.1,.48*.8 =Bậc_thang_đá@.6,.3^sang | Cậu cầm khung chạy được mấy bước thì dừng. Qua ô giấy trống,
+NU rong+ | BI.ngoi.nn@-0.58,0 BA.nhin.cm@0.55,-.12 =Ghế_đá@.1,.48*.8 | cậu thấy Mít đang ngồi tự dán lại cái quai dép bị tuột.
+NU trung | BA.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Ghế_đá@.1,.48*.8 | Từ nãy đến giờ, mỗi lần Mít cúi xuống,
+NU trung | BI.noi.bt@-0.58,0 BA.nhin.cm@0.55,-.12 =Ghế_đá@.1,.48*.8 | Bi cứ tưởng bạn bận sửa túi.
+# nghi
+NU rong+ | BI.noi.nn@-0.58,0 BA.nhin.cm@0.55,-.12 =Bậc_thang_đá@.1,.48*.8 | Bi quay lại giữ quai cho Mít dán.
+NU trung | BI.gocua.bt@-0.58,0 BA.nhin.cm@0.55,-.12 =Bậc_thang_đá@.1,.48*.8 | Mít gõ hai cái vào khung báo xong rồi. Bi chợt nghĩ,
+NU can | BA.gocua.bt@0,0 =Bậc_thang_đá@.63,.15*.8 | từ giờ ai đi xong thì gõ một cái báo cho người kia.
+NU trung> | BI.dem.nn@-0.58,0 BA.nhin.cm@0.55,-.12 =Bậc_thang_đá@.1,.48*.8 | Chẳng cần đếm, cũng chẳng cần đoán.
+NU rong+ | BI.cam.bt@-0.58,0 BA.nhin.cm@0.55,-.12 =Bậc_thang_đá@.6,.3^sang | Hai đứa cùng cầm khung. Mít bước, cốc. Bi bước, cốc.
+NU trung | BA.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Bậc_thang_đá@.1,.48*.8 | Thỉnh thoảng giữa hai tiếng cốc có cả một
+NU trung | BI.noi.bt@-0.58,0 BA.nhin.cm@0.55,-.12 =Bậc_thang_đá@.1,.48*.8 | khoảng dài đủ để ngắm một con bướm đậu xuống.
+# giai
+NU rong+ | BI.noi.bt@-0.58,0 BA.nhin.cm@0.55,-.12 =Khung_ảnh@.1,.48*.8 | Khi nắng chạm ngọn tre, hai bạn tới viên đá cuối cùng.
+NU can | BI.chi.bt@0,0 =Khung_ảnh@.63,.15*.8 | Bi giơ khung về phía mặt trời.
+NU can | BA.noi.bt@0,0 =Khung_ảnh@.63,.15*.8 | Đẹp, nhưng chỉ thấy một quả cam tròn.
+NU trung> | BI.noi.bt@-0.58,0 BA.nhin.cm@0.55,-.12 =Khung_ảnh@.1,.48*.8 | Mít xoay khung về phía làng. Từ chân đồi,
+NU rong+ | BI.noi.bt@-0.58,0 BA.nhin.cm@0.55,-.12 =Khung_ảnh@.1,.48*.8 | một vệt sáng xanh vàng uốn lượn qua từng bụi hoa tím.
+NU cao | BA.di.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Khung_ảnh@.1,.48*.8 | Hai bạn đi tới đâu, đường còn nhớ tới đó.
+NU thap | BI.di.bt@-0.58,0 BA.nhin.cm@0.55,-.12 =Khung_ảnh@.1,.48*.8 =Bậc_thang_đá@.6,.3^sang | Phía dưới có hai bóng người đang bước lên theo, một cao, một thấp.
+# ket
+NU rong+ | BA.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Khung_ảnh@.1,.48*.8 | Bà với em gái bà lên tới nơi,
+NU trung | BI.cam.bt@-0.58,0 BA.nhin.cm@0.55,-.12 =Khung_ảnh@.1,.48*.8 | cũng đang cầm một cái khung bằng tre đã cũ.
+NU can | BI.noi.bt@0,0 =Khung_ảnh@.63,.15*.8 | Bi hỏi, hai chị em nhặt củi ngày xưa ấy, có phải…
+NU can> | BA.noi.bt@0,0 =Khung_ảnh@.63,.15*.8 | Bà đặt ngón tay lên môi. Để bà nghe đã.
+NU rong+ | BI.noi.bt@-0.58,0 BA.nhin.cm@0.55,-.12 =Khung_ảnh@.1,.48*.8 | Từ dưới chân đồi vang lên một tiếng cốc rất khẽ.
+NU can | BI.nhin.bt@0,0 =Khung_ảnh@.63,.15*.8 =Bậc_thang_đá@.6,.3^sang | Bi cúi nhìn. Con ốc sên ban nãy vừa chạm bậc đầu tiên.
+NU trung | BA.omb.ct@-0.58,0 BI.nhin.cm@0.55,-.12 =Khung_ảnh@.1,.48*.8 | Bà cười. Thôi, đến lượt ai xuống đi cùng nó đây?
+# ket
+NU trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Nếu từng bước chân đều kể ra điều
+NU trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | mình đang nghĩ thì Bi còn giấu được gì?
+NU trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Tìm Bi Đến Rồi trên YouTube, tập mười sáu nhé!

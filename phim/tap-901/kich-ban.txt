@@ -1,0 +1,94 @@
+tap: 901
+ten: Câu nói phải chờ lượt
+tieude: Câu nói phải chờ lượt · Bi Đến Rồi
+mota: Khi hai người nói cùng lúc, câu của người xen ngang bị giữ lại cho tới khi cả hai im lặng. Xem thêm hoạt hình 3D giả tưởng hài hước Bi Đến Rồi: https://youtube.com/shorts/2Bj1MHX-CEI
+tukhoa: câu nói phải chờ lượt, Bi Đến Rồi, hoạt hình 3D, truyện giả tưởng hài hước, luật lạ, phim ngắn hoạt hình Việt Nam
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #HoatHinhVietNam
+ghim: Xem Tập 1: Lời khen nặng ký trên YouTube: https://youtube.com/shorts/2Bj1MHX-CEI
+bia: CÂU NÓI PHẢI CHỜ LƯỢT/BI ĐẾN RỒI
+bia_canh: 2
+bia_luc: .5
+bia_nang: .12
+# mo
+BE rong+ | ME.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 BI.nhin.cm@1.25,-.45 =Loa_giấy@.1,.48*.8 | Mẹ vừa hỏi, ai muốn rửa hết đống bát này?
+BE trung | BO.noi.bt@-0.58,0 ME.nhin.cm@0.55,-.12 =Bát_đũa@.1,.48*.8 | Bố lập tức đáp, bố xin cả hai tay!
+BE cao | BO.lui.bt@-0.58,0 ME.nhin.cm@0.55,-.12 =Bát_đũa@.1,.48*.8 | Cái đũa trên tay bố rơi đánh cạch.
+BE can> | ME.nhin.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Bát_đũa@.1,.48*.8 | Bố nhìn mẹ. Mẹ nhìn bố.
+BE can+ | BI.nhin.nn@0,0 =Chồng_bát@.63,.15*.8 | Bi nhìn cái chậu bát to bằng nửa chiếc thuyền thúng. Lạ thật.
+BE trung | ME.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Bát_đũa@.1,.48*.8 | Câu ấy bố nói từ lúc mẹ hỏi ai muốn ăn cái đùi gà cơ mà!
+# vd
+BE rong+ | ME.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 BI.nhin.cm@1.25,-.45 =Bàn_ăn@.1,.48*.8 | Chuyện bắt đầu từ bữa cơm chiều.
+BE trung | BI.noi.bt@-0.58,0 ME.nhin.cm@0.55,-.12 =Bàn_ăn@.1,.48*.8 | Ở xóm Bi, ai chen ngang lúc người khác
+BE can | BO.noi.bt@0,0 =Bàn_ăn@.63,.15*.8 "CHỜ_LƯỢT"@0,-.4/2.1*.65 | đang nói thì câu vừa chen phải đứng chờ.
+BE trung> | ME.di.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Bàn_ăn@.1,.48*.8 "CHỜ_LƯỢT"@0,-.4/2.1*.65 | Chờ cho cả hai cùng im, nó mới được đi ra.
+BE can+ | ME.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Bàn_ăn@.1,.48*.8 | Miệng bố vẫn cứ nhúc nhích nên bố tưởng mẹ nghe rồi.
+BE trung | BI.noi.bt@-0.58,0 ME.nhin.cm@0.55,-.12 =Bàn_ăn@.1,.48*.8 | Còn Bi đang bận kể chuyện con gà đuổi thầy hiệu trưởng.
+BE can | ME.an.bt@0,0 =Loa_giấy@.63,.15*.8 | Mãi đến lúc ăn xong mới chịu ngậm miệng uống nước.
+# bi
+BE rong+ | BO.gat.bt@-0.58,0 ME.nhin.cm@0.55,-.12 BI.nhin.cm@1.25,-.45 =Chồng_bát@.1,.48*.8 | Bố phân trần, ý bố là hai cái đùi! Mẹ gật gù.
+BE trung | BI.omb.ct@-0.58,0 BO.nhin.cm@0.55,-.12 =Bồn_rửa@.1,.48*.8 | À, vậy hai cái chảo nữa nhé. Bi cười sặc.
+BE can | BO.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Chồng_bát@.1,.48*.8 | Đúng lúc bố đang giải thích, Bi xen vào, để con giúp bố cho!
+BE trung> | BO.noi.nn@-0.58,0 BI.nhin.cm@0.55,-.12 =Chồng_bát@.1,.48*.8 | Bố nói liền một mạch. Bi đợi mãi chẳng thấy câu của mình ra.
+SN rong+ | BI.chay.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Chồng_bát@.1,.48*.8 | Thôi, cậu chạy luôn ra sân.
+SN trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Chồng_bát@.1,.48*.8 | Ngoài ấy Mít đang có một việc vô cùng hệ trọng.
+# rac
+SN rong+ | BI.an.bt@-0.58,0 MI.nhin.cm@0.55,-.12 BO.nhin.cm@1.25,-.45 =Tấm_bảng_viết_tay@.1,.48*.8 | Tối nay hai đứa được dẫn chương trình văn nghệ.
+SN trung | BI.viet.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Tấm_bảng_viết_tay@.1,.48*.8 | Mít viết sẵn lời giới thiệu, dặn Bi đúng một điều.
+SN can | MI.noi.bt@0,0 =Tấm_bảng_viết_tay@.63,.15*.8 | Tớ nói xong, cậu mới nói nhé.
+SN trung> | BI.noi.th@-0.58,0 MI.nhin.cm@0.55,-.12 =Tấm_bảng_viết_tay@.1,.48*.8 | Bi vỗ ngực, yên tâm, tớ thuộc cả phần của cậu rồi!
+BE rong+ | BO.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Tấm_bảng_viết_tay@.1,.48*.8 | Vừa lúc ấy bố thò đầu ra cửa bếp. Bố ngừng nói.
+BE trung | BO.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Tấm_bảng_viết_tay@.1,.48*.8 | Bi cũng ngừng. Từ ngoài sân vọng vào, để con giúp bố cho!
+BE trung | BO.cam.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Tấm_bảng_viết_tay@.1,.48*.8 | Bố đưa ngay cho Bi cái tạp dề.
+# rac
+BE rong+ | BO.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Bồn_rửa@.1,.48*.8 | Bố rửa, Bi tráng.
+BE trung | BO.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Bồn_rửa@.1,.48*.8 | Bố thử hỏi, tối nay con đóng vai gì?
+BE can | BO.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Bồn_rửa@.1,.48*.8 | Bi đang nói đến chữ dẫn thì bố đoán luôn,
+BE trung> | BO.noi.nn@-0.58,0 BI.nhin.cm@0.55,-.12 =Bồn_rửa@.1,.48*.8 | dẫn chương trình à? Chẳng thấy gì phát ra.
+BE can+ | BI.chi.bt@0,0 =Bồn_rửa@.63,.15*.8 | Lần này Bi khôn rồi. Cậu giơ một ngón tay,
+BE trung | BO.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Bồn_rửa@.1,.48*.8 "CHỜ_LƯỢT"@0,-.4/2.1*.65 | chờ cho bọt xà phòng trên mũi bố vỡ đánh bụp, mới thôi nói.
+BE thap | BO.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Bồn_rửa@.1,.48*.8 | Câu hỏi của bố bật ra. Bi đáp, vâng.
+BE can> | BO.gat.bt@0,0 =Bồn_rửa@.63,.15*.8 | Bố gật gù, biết canh giờ thế này thì bố yên tâm rồi.
+# khung
+BE rong+ | BI.chay.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Chồng_bát@.1,.48*.8 | Rửa xong cái bát cuối cùng, Bi chạy tới vừa kịp giờ.
+SK trung! | MI.cam.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Micro@.1,.48*.8 | Mít cầm mic, xin giới thiệu người sẽ mở
+SK can | BI.mua.bt@0,0 =Micro@.63,.15*.8 | màn bằng một điệu múa cực kỳ duyên dáng…
+SK can> | BI.noi.nn@0,0 =Tấm_bảng_viết_tay@.63,.15*.8 | Bi liếc tờ giấy cũ, buột miệng đọc tên. Chẳng nghe tiếng gì.
+SK rong+ | MI.mua.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Micro@.1,.48*.8 | Mít ghé tai bảo, đổi thứ tự rồi, cô múa đến muộn.
+SK trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Micro@.1,.48*.8 | Mình mời bác tổ trưởng lên phát biểu trước.
+SK trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Micro@.1,.48*.8 | Bi toát mồ hôi. Tên ai vừa xếp hàng nhỉ?
+# lang
+SK rong+ | TR.di.bt@-0.58,0 MI.nhin.cm@0.55,-.12 BI.nhin.cm@1.25,-.45 =Màn_nhung@.1,.48*.8 | Bác tổ trưởng bước lên, vuốt tóc, sửa cổ áo.
+SK can | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Màn_nhung@.1,.48*.8 | Mít vừa dứt câu. Bi mím môi.
+SK thap | MI.noi.bt@-0.58,0 TR.nhin.cm@0.55,-.12 =Micro@.1,.48*.8 "NÀNG_TIÊN_BƯỚM"@0,-.4/2.1*.58 | Và cái loa to nhất quảng trường long trọng tuyên bố, xin mời nàng tiên bướm!
+SK trung> | TR.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Màn_nhung@.1,.48*.8 | Hai cánh màn khép hờ sau lưng bác trông y hệt đôi cánh hồng.
+SK rong+ | TR.an.bt@-0.58,0 MI.nhin.cm@0.55,-.12 BI.nhin.cm@1.25,-.45 =Màn_nhung@.1,.48*.8 | Cả sân im phăng phắc.
+SK can | MI.nhin.bt@0,0 =Loa_giấy@.63,.15*.8 | Bác nhìn xuống bộ áo sơ mi của mình.
+SK trung | TR.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Màn_nhung@.1,.48*.8 | Bác chỉ mang theo bài phát biểu, quên mang phấn hoa rồi.
+# nghi
+SK rong+ | BI.omb.ct@-0.58,0 MI.nhin.cm@0.55,-.12 =Loa_giấy@.1,.48*.8 | Mọi người cười vang. Bi muốn giải thích,
+SK can | MI.noi.bt@0,0 =Loa_giấy@.63,.15*.8 | Mít cũng muốn đỡ cho bạn. Hai đứa cùng há miệng.
+SK can | BI.cam.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Loa_giấy@.1,.48*.8 | Bi bỗng lấy tờ chương trình cuộn thành cái ống, đưa cho Mít.
+SK can> | BI.noi.bt@0,0 =Loa_giấy@.63,.15*.8 | Cậu chỉ vào miệng ống rồi chỉ vào tai mình.
+SK rong+ | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Loa_giấy@.1,.48*.8 | Mít hiểu ra. Ai cầm ống thì nói,
+SK trung | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Loa_giấy@.1,.48*.8 | người kia nghe hết câu. Nói xong, chuyền tay.
+SK trung | BI.noi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Loa_giấy@.1,.48*.8 "CHỜ_LƯỢT"@0,-.4/2.1*.65 | Hai đứa thử ngay sau tấm rèm, không còn câu nào mắc lại.
+# giai
+SK rong+ | BI.di.nn@-0.58,0 TR.nhin.cm@0.55,-.12 MI.nhin.cm@1.25,-.45 =Bục_phát_biểu@.1,.48*.8 | Bi bước ra nhận lỗi. Cháu đọc nhầm tên tiết mục,
+SK trung | BI.noi.nn@-0.58,0 TR.nhin.cm@0.55,-.12 =Bục_phát_biểu@.1,.48*.8 | bác có muốn nói lại từ đầu không ạ?
+SK can | TR.noi.bt@0,0 =Loa_giấy@.63,.15*.8 | Bác cầm ống, nói rất khẽ.
+SK trung> | BI.mua.bt@-0.58,0 TR.nhin.cm@0.55,-.12 =Bục_phát_biểu@.1,.48*.8 | Thực ra hồi bé bác từng múa vai bông hoa.
+SK rong+ | CS.chay.bt@-0.58,0 BI.nhin.cm@0.55,-.12 TR.nhin.cm@1.25,-.45 =Bục_phát_biểu@.1,.48*.8 | Thế là lúc cô múa vừa chạy tới,
+SK trung | TR.votay.nn@-0.58,0 BI.nhin.cm@0.55,-.12 =Bục_phát_biểu@.1,.48*.8 | bác được mời ở lại làm bông hoa thật. Cả xóm vỗ tay.
+SK trung | BI.noi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Bục_phát_biểu@.1,.48*.8 | Mít hỏi Bi, cậu có biết vì sao hôm nay tớ cứ muốn nói hết câu không?
+# ket
+SN~chieu rong+ | BI.cam.bt@-0.58,0 MI.nhin.cm@0.55,-.12 BO.nhin.cm@1.25,-.45 =Loa_giấy@.1,.48*.8 | Bi định đoán ngay. Rồi cậu ngậm miệng, đưa ống cho bạn.
+SN~chieu trung | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Đĩa_bánh@.1,.48*.8 | Mít lôi trong túi ra cái bánh còn ấm.
+SN~chieu can | MI.noi.bt@0,0 =Đĩa_bánh@.63,.15*.8 | Vì tớ định bảo mẹ cậu gửi phần đùi gà trong này.
+SN~chieu trung> | BI.ngoi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Đĩa_bánh@.1,.48*.8 | Hai đứa ngồi sau sân khấu chia đôi chiếc bánh.
+SN~chieu rong+ | BO.noi.nn@-0.58,0 BI.nhin.cm@0.55,-.12 MI.nhin.cm@1.25,-.45 =Đĩa_bánh@.1,.48*.8 | Bố tới đón, hỏi còn ai muốn ăn khuya không.
+SN~chieu trung | BI.gat.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Loa_giấy@.1,.48*.8 | Bi đưa bố cái ống. Bố lắc đầu, từ giờ bố chỉ gật thôi.
+SN~chieu trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bồn_rửa@.1,.48*.8 | Ở nhà vẫn còn hai cái chảo!
+# ket
+SN~chieu trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Nếu một lời khen còn làm người ta nặng thêm một ký thì sao?
+SN~chieu trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Ghé YouTube xem Bi Đến Rồi,
+SN~chieu trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | tập một, Lời khen nặng ký nhé!

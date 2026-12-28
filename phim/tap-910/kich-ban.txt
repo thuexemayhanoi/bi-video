@@ -1,0 +1,93 @@
+tap: 910
+ten: Túi áo giữ câu hỏi
+tieude: Túi áo giữ câu hỏi · Bi Đến Rồi
+mota: Mỗi câu hỏi bị bỏ dở tạo ra một mẩu giấy trắng trong túi áo; hỏi trọn câu thì giấy tan biến. Xem thêm hoạt hình 3D giả tưởng hài hước Bi Đến Rồi: https://youtube.com/shorts/dZ70RQxNfEk
+tukhoa: túi áo giữ câu hỏi, Bi Đến Rồi, hoạt hình 3D, truyện giả tưởng hài hước, luật lạ, phim ngắn hoạt hình Việt Nam
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #HoatHinhVietNam
+ghim: Xem Tập 10: Thì thầm thành chữ trên YouTube: https://youtube.com/shorts/dZ70RQxNfEk
+bia: TÚI ÁO GIỮ CÂU HỎI/BI ĐẾN RỒI
+bia_canh: 2
+bia_luc: .5
+bia_nang: .12
+# mo
+LH rong+ | BIH.noi.bt@-0.58,0 CG.nhin.cm@0.55,-.12 TIH.nhin.cm@1.25,-.45 =Cặp_sách@.1,.48*.8 =Tờ_báo@.5,.1^lo.5 | Đang kiểm tra toán, từ túi áo Bi thò ra một góc giấy.
+LH trung | BIH.cam.bt@-0.58,0 CG.nhin.cm@0.55,-.12 =Cặp_sách@.1,.48*.8 | Cô giáo đi ngang, Bi vội rút ra đưa cô.
+LH can | CG.noi.bt@0,0 =Cặp_sách@.63,.15*.8 =Tờ_báo@.5,.1^lo.5 | Cô mở giấy, trắng tinh. Tờ thứ hai cũng trắng.
+LH trung> | CG.ngoi.bt@-0.58,0 BIH.nhin.cm@0.55,-.12 =Cặp_sách@.1,.48*.8 | Đến tờ thứ mười, cô kéo ghế ngồi xuống.
+LH rong+ | BIH.an.bt@-0.58,0 CG.nhin.cm@0.55,-.12 TIH.nhin.cm@1.25,-.45 =Cặp_sách@.1,.48*.8 | Bi này, em định mở hiệu văn phòng
+LH trung | CG.noi.bt@-0.58,0 BIH.nhin.cm@0.55,-.12 =Cặp_sách@.1,.48*.8 | phẩm ngay trong giờ của cô đấy à?
+# vd
+LH rong+ | CG.viet.bt@-0.58,0 BIH.nhin.cm@0.55,-.12 =Bàn_học@.1,.48*.8 | Sáng nay cô vẽ một cái bánh lên bảng,
+LH trung | BIH.chi.bt@-0.58,0 CG.nhin.cm@0.55,-.12 =Bàn_học@.1,.48*.8 | chia thành mấy phần bằng nhau. Bi giơ tay.
+LH cao | CG.lui.bt@-0.58,0 BIH.nhin.cm@0.55,-.12 =Bàn_học@.1,.48*.8 | Thưa cô, nếu như… Phía sau có bạn đánh rơi thước.
+LH can> | BIH.nhin.nn@0,0 =Bàn_học@.63,.15*.8 | Cả lớp quay lại. Bi tưởng mọi người nhìn mình,
+LH rong+ | BIH.noi.bt@-0.58,0 CG.nhin.cm@0.55,-.12 =Bàn_học@.1,.48*.8 | liền rụt tay xuống. Thôi ạ. Sột soạt.
+LH trung | CG.noi.bt@-0.58,0 BIH.nhin.cm@0.55,-.12 =Bàn_học@.1,.48*.8 =Tờ_báo@.5,.1^lo.5 | Trong túi áo vừa được mẹ giặt sạch xuất hiện một tờ giấy gấp tư,
+LH trung | BIH.noi.bt@-0.58,0 CG.nhin.cm@0.55,-.12 =Bàn_học@.1,.48*.8 =Tờ_báo@.5,.1^lo.5 | còn ấm như vừa ra khỏi máy in.
+# bi
+HL rong+ | BIH.noi.nn@-0.58,0 TIH.nhin.cm@0.55,-.12 =Tờ_báo@.5,.1^lo.5 | Cứ mở miệng hỏi rồi bỏ dở, Bi lại nhận một mẩu giấy.
+HL trung | BIH.noi.nn@-0.58,0 TIH.nhin.cm@0.55,-.12 =Tờ_báo@.5,.1^lo.5 | Giờ ra chơi, cậu định hỏi Mít vì sao trừ hai phân số lại phải đổi mẫu.
+HL can | BIH.noi.bt@0,0 =Tờ_báo@.63,.15*.8 | Mít đang khoe điểm mười. Bi nuốt nốt nửa câu.
+HL thap> | BIH.noi.nn@-0.58,0 TIH.nhin.cm@0.55,-.12 =Tờ_báo@.5,.1^lo.5 | Lại có giấy! Mít xin một tờ gấp máy bay.
+HL rong+ | BIH.noi.bt@-0.58,0 TIH.nhin.cm@0.55,-.12 =Tờ_báo@.1,.48*.8 | Bi cho hẳn sáu tờ.
+HL thap | TIH.noi.bt@-0.58,0 BIH.nhin.cm@0.55,-.12 =Tờ_báo@.1,.48*.8 | Cả phi đội vừa bay ra sân, túi áo nhẹ hẳn.
+# bi
+ST rong+ | BIH.noi.bt@-0.58,0 TIH.nhin.cm@0.55,-.12 =Thuyền_giấy@.1,.48*.8 | Mít còn xin thêm một tờ để gấp thuyền.
+ST trung | BIH.noi.nn@-0.58,0 TIH.nhin.cm@0.55,-.12 =Thuyền_giấy@.1,.48*.8 | Thuyền vừa thả xuống chiếc chậu nhỏ ở góc sân thì Bi hốt hoảng vớt lên.
+ST cao | TIH.lui.bt@-0.58,0 BIH.nhin.cm@0.55,-.12 =Thuyền_giấy@.1,.48*.8 | Nhỡ tờ này rơi vào vở lúc còn ướt thì sao?
+ST trung> | BIH.noi.bt@-0.58,0 TIH.nhin.cm@0.55,-.12 =Thuyền_giấy@.1,.48*.8 =Tờ_báo@.5,.1^lo.5 | Mít bảo, thế cậu cứ hỏi hết câu lúc nãy đi.
+ST rong+ | BIH.gat.bt@-0.58,0 TIH.nhin.cm@0.55,-.12 =Thuyền_giấy@.1,.48*.8 | Bi lắc đầu, cậu vừa được điểm mười,
+ST trung | TIH.omb.nn@-0.58,0 BIH.nhin.cm@0.55,-.12 =Thuyền_giấy@.1,.48*.8 =Tờ_báo@.5,.1^lo.5 | tớ mà hỏi câu dễ thế cậu lại cười.
+ST trung | BIH.noi.bt@-0.58,0 TIH.nhin.cm@0.55,-.12 =Thuyền_giấy@.1,.48*.8 | Mít định nói gì đó, rồi thôi.
+ST can> | BIH.noi.th@0,0 =Thuyền_giấy@.63,.15*.8 | Cậu khẽ vỗ vào túi quần đang kêu sột soạt của chính mình.
+# rac
+LH rong+ | BIH.noi.bt@-0.58,0 CG.nhin.cm@0.55,-.12 =Tờ_báo@.1,.48*.8 | Vừa nghe tiếng trống, sáu chiếc máy bay quay đầu,
+LH thap | BIH.noi.bt@-0.58,0 CG.nhin.cm@0.55,-.12 =Tờ_báo@.1,.48*.8 | bay qua cửa sổ, hạ cánh gọn ghẽ trong túi Bi.
+LH can | CG.di.bt@0,0 =Tờ_báo@.5,.1^lo.5 | Hóa ra giấy đi chơi đâu thì đi,
+LH trung> | CG.noi.bt@-0.58,0 BIH.nhin.cm@0.55,-.12 =Tờ_báo@.1,.48*.8 | đến giờ học nó vẫn về đúng chủ. Cô giáo phát đề.
+LH rong+ | BIH.noi.bt@-0.58,0 CG.nhin.cm@0.55,-.12 =Tờ_báo@.1,.48*.8 | Câu đầu tiên là cái bánh ban sáng.
+LH trung | BIH.noi.bt@-0.58,0 CG.nhin.cm@0.55,-.12 =Tờ_báo@.5,.1^lo.5 | Bi vẽ một vòng tròn. Cậu định hỏi cô,
+LH trung | BIH.chay.nn@-0.58,0 CG.nhin.cm@0.55,-.12 =Tờ_báo@.1,.48*.8 | nhưng bàn bên đã có tiếng bút chạy sột soạt. Túi lại phồng lên.
+# khung
+LH rong+ | BIH.ngoi.bt@-0.58,0 TIH.nhin.cm@0.55,-.12 =Cặp_sách@.1,.48*.8 | Bây giờ cô đang ngồi ngay trước mặt.
+LH trung | BIH.cam.bt@-0.58,0 TIH.nhin.cm@0.55,-.12 =Cặp_sách@.1,.48*.8 =Tờ_báo@.5,.1^lo.5 | Cô đưa cho Bi một cái hộp để đựng giấy.
+LH can | BIH.noi.bt@0,0 =Cặp_sách@.63,.15*.8 =Tờ_báo@.5,.1^lo.5 | Bi lí nhí, cô ơi, sao giấy của em cứ quay về ạ?
+LH trung> | BIH.noi.bt@-0.58,0 TIH.nhin.cm@0.55,-.12 =Cặp_sách@.1,.48*.8 | Phụt! Một tờ tan thành mấy đốm sáng. Cả lớp tròn mắt.
+LH rong! | BIH.noi.nn@-0.58,0 TIH.nhin.cm@0.55,-.12 =Cặp_sách@.1,.48*.8 =Tờ_báo@.5,.1^lo.5 | Bi hỏi tiếp, em mượn hộp đến hết giờ được không ạ?
+LH trung | TIH.noi.nn@-0.58,0 BIH.nhin.cm@0.55,-.12 =Cặp_sách@.1,.48*.8 | Chẳng tờ nào biến mất.
+LH trung | BIH.noi.bt@-0.58,0 TIH.nhin.cm@0.55,-.12 =Cặp_sách@.1,.48*.8 =Tờ_báo@.5,.1^lo.5 | À, phải hỏi đúng câu đã bỏ dở kia!
+# lang
+LH rong+ | BIH.nhin.bt@-0.58,0 CG.nhin.cm@0.55,-.12 =Bảng_đen@.1,.48*.8 | Bi cúi nhìn hình tròn méo xệch.
+LH trung | CG.noi.bt@-0.58,0 BIH.nhin.cm@0.55,-.12 =Bảng_đen@.1,.48*.8 | Cô ơi, một nửa cái bánh nhỏ với một phần tư cái bánh to,
+LH can | CG.noi.nn@0,0 =Bảng_đen@.63,.15*.8 | cái nào nhiều hơn ạ? Cậu nói một hơi, sợ mình lại đổi ý.
+LH trung> | CG.noi.nn@-0.58,0 BIH.nhin.cm@0.55,-.12 =Bảng_đen@.1,.48*.8 =Tờ_báo@.5,.1^lo.5 | Ba tờ giấy biến mất. Cô chưa trả lời ngay.
+LH rong+ | CG.noi.nn@-0.58,0 BIH.nhin.cm@0.55,-.12 =Bảng_đen@.1,.48*.8 =Tờ_báo@.5,.1^lo.5 | Cô lấy hai tờ giấy còn lại,
+LH can | CG.noi.bt@0,0 =Bảng_đen@.63,.15*.8 | cắt một vòng tròn nhỏ bằng miệng cốc và một vòng to bằng miệng đĩa.
+# nghi
+LH rong+ | CG.noi.bt@-0.58,0 BIH.nhin.cm@0.55,-.12 =Đĩa_bánh@.1,.48*.8 | Cô chia bánh, đặt hai phần lên nhau. Miếng một phần tư to hơn hẳn.
+LH trung | BIH.ngoi.bt@-0.58,0 CG.nhin.cm@0.55,-.12 =Đĩa_bánh@.1,.48*.8 | Cả lớp ồ lên. Mít ngồi bên bỗng thò tay vào túi quần.
+LH cao | CG.lui.bt@-0.58,0 BIH.nhin.cm@0.55,-.12 =Đĩa_bánh@.1,.48*.8 =Tờ_báo@.5,.1^lo.5 | Một tờ giấy trắng rơi ra. Mít đứng lên.
+LH trung> | BIH.noi.bt@-0.58,0 CG.nhin.cm@0.55,-.12 =Đĩa_bánh@.1,.48*.8 | Thế nếu hai cái bánh to bằng nhau thì sao ạ?
+LH rong+ | BIH.noi.bt@-0.58,0 CG.nhin.cm@0.55,-.12 =Đĩa_bánh@.1,.48*.8 =Tờ_báo@.5,.1^bien | Tờ giấy tan biến. Bàn cuối có tiếng sột soạt.
+LH trung | CG.noi.bt@-0.58,0 BIH.nhin.cm@0.55,-.12 =Đĩa_bánh@.1,.48*.8 | Rồi bàn đầu. Rồi cả dãy cạnh cửa sổ.
+# giai
+LH rong+ | BIH.noi.bt@-0.58,0 CG.nhin.cm@0.55,-.12 TIH.nhin.cm@1.25,-.45 =Tờ_báo@.1,.48*.8 | Bạn nào cũng có một câu tưởng chỉ mình chưa hiểu.
+LH trung | CG.noi.bt@-0.58,0 BIH.nhin.cm@0.55,-.12 =Tờ_báo@.5,.1^lo.5 | Cô cho cả lớp dùng giấy gấp bánh thử.
+LH can | CG.noi.nn@0,0 =Tờ_báo@.5,.1^lo.5 | Hỏi xong câu nào, chiếc bánh ấy biến mất.
+LH trung> | BIH.noi.bt@-0.58,0 CG.nhin.cm@0.55,-.12 =Tờ_báo@.1,.48*.8 | Đến cuối giờ, trong hộp chỉ còn đúng một tờ.
+LH thap+ | BIH.noi.bt@-0.58,0 CG.nhin.cm@0.55,-.12 =Tờ_báo@.5,.1^lo.5 | Bi đã hỏi hết cả chuyện phân số, cái thước và sáu chiếc máy bay.
+LH trung | CG.noi.bt@-0.58,0 BIH.nhin.cm@0.55,-.12 =Tờ_báo@.1,.48*.8 | Cậu lộn hai túi ra cho cô xem.
+LH trung | BIH.noi.nn@-0.58,0 CG.nhin.cm@0.55,-.12 =Tờ_báo@.1,.48*.8 | Hình như tờ cuối này không phải của em.
+# ket
+LH rong+ | CG.cam.bt@-0.58,0 BIH.nhin.cm@0.55,-.12 =Mâm_cơm@.1,.48*.8 =Tờ_báo@.5,.1^lo.5 | Cô cầm tờ giấy lên, bỗng đỏ mặt. Cô nhớ rồi.
+LH trung | CG.noi.bt@-0.58,0 BIH.nhin.cm@0.55,-.12 =Mâm_cơm@.1,.48*.8 =Tờ_báo@.5,.1^lo.5 | Sáng nay vừa bước vào lớp cô định hỏi một câu,
+LH can | CG.noi.nn@0,0 =Mâm_cơm@.63,.15*.8 | thấy thầy hiệu trưởng đứng ngoài cửa nên lại thôi.
+LH trung> | CG.noi.bt@-0.58,0 BIH.nhin.cm@0.55,-.12 =Mâm_cơm@.1,.48*.8 | Cả lớp im thin thít. Cô lấy hết can đảm.
+LH rong+ | BIH.noi.bt@-0.58,0 CG.nhin.cm@0.55,-.12 =Mâm_cơm@.1,.48*.8 | Bạn nào sáng nay mang bánh rán vào lớp mà thơm thế,
+LH trung | CG.noi.bt@-0.58,0 BIH.nhin.cm@0.55,-.12 =Mâm_cơm@.1,.48*.8 | mua ở đâu cho cô xin địa chỉ với? Phụt!
+LH thap | BIH.chi.nn@-0.58,0 CG.nhin.cm@0.55,-.12 =Mâm_cơm@.1,.48*.8 =Tờ_báo@.5,.1^lo.5 | Tờ giấy cuối biến mất. Bi giơ tay cao nhất lớp.
+LH can> | CG.noi.bt@0,0 =Mâm_cơm@.63,.15*.8 =Tờ_báo@.5,.1^lo.5 | Cô muốn hỏi giá nửa cái hay một phần tư ạ?
+# ket
+LH trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Nếu điều mình thì thầm lại hiện ngay trên đầu thì còn giấu được gì?
+LH trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Trên YouTube, tìm Bi Đến Rồi,
+LH trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | tập mười, Thì thầm thành chữ nhé!

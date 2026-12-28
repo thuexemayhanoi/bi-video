@@ -1,0 +1,95 @@
+tap: 911
+ten: Đồng hồ của người hay giục
+tieude: Đồng hồ của người hay giục · Bi Đến Rồi
+mota: Mỗi lần giục người khác vô cớ, đồng hồ của chính người giục chạy nhanh thêm một phút. Xem thêm hoạt hình 3D giả tưởng hài hước Bi Đến Rồi: https://youtube.com/shorts/Ws7Kmt8EHds
+tukhoa: đồng hồ của người hay giục, Bi Đến Rồi, hoạt hình 3D, truyện giả tưởng hài hước, luật lạ, phim ngắn hoạt hình Việt Nam
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #HoatHinhVietNam
+ghim: Xem Tập 11: Lời xin lỗi có hạn trên YouTube: https://youtube.com/shorts/Ws7Kmt8EHds
+bia: ĐỒNG HỒ CỦA NGƯỜI HAY GIỤC/BI ĐẾN RỒI
+bia_canh: 2
+bia_luc: .5
+bia_nang: .12
+# mo
+SN rong+ | BI.chay.nn@-0.58,0 BO.nhin.cm@0.55,-.12 =Đồng_hồ_báo_thức_biết_nói@.1,.48*.8 =Đồng_hồ_bấm_giờ@.5,.2^run^sang | Ông hàng xóm mới bóc được nửa quả chuối mà đồng hồ đã chạy mất hai mươi phút.
+SN can | BI.nhin.bt@0,0 =Đồng_hồ_báo_thức_biết_nói@.63,.15*.8 =Đồng_hồ_bấm_giờ@.5,.2^run^sang | Ông nhìn quả chuối, nhìn đồng hồ, rồi gọi Bi.
+SN can | BO.noi.bt@0,0 =Đồng_hồ_báo_thức_biết_nói@.63,.15*.8 | Nhanh lên cháu, ông muộn lắm rồi! Tách!
+SN trung> | BI.noi.nn@-0.58,0 BO.nhin.cm@0.55,-.12 =Đồng_hồ_báo_thức_biết_nói@.1,.48*.8 | Lại mất thêm một phút. Bi đang buộc dây giày,
+SN rong+ | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Đồng_hồ_báo_thức_biết_nói@.1,.48*.8 | ngẩng đầu hỏi, ông vừa bảo gì cơ ạ?
+SN trung | BO.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Đồng_hồ_báo_thức_biết_nói@.1,.48*.8 | Ông hít một hơi. Nhanh… Tách!
+# vd
+SN rong+ | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Vé_tàu@.1,.48*.8 | Chiều nay ông có hẹn ở bến xe lúc bốn giờ.
+SN trung | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Vé_tàu@.1,.48*.8 | Lần đầu tiên sau một năm, cháu gái ông về chơi.
+SN can | BO.noi.bt@0,0 =Vé_tàu@.63,.15*.8 | Ông chuẩn bị nào hoa, nào bánh,
+SN trung> | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Vé_tàu@.1,.48*.8 | còn nhờ Bi với Mít dọn sân để trải một tấm thảm đón khách.
+SN rong+ | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Vé_tàu@.1,.48*.8 =Đồng_hồ_bấm_giờ@.5,.2^run^sang | Lúc hai bạn tới, đồng hồ bếp chỉ ba giờ.
+SN trung | BO.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Vé_tàu@.1,.48*.8 =Đồng_hồ_bấm_giờ@.5,.2^run^sang | Đồng hồ ông cũng chỉ ba giờ.
+SN trung | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Vé_tàu@.1,.48*.8 | Ông bảo, thong thả thôi, còn hẳn một tiếng.
+# bi
+SN rong+ | BI.quet.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Đồng_hồ_bấm_giờ@.1,.48*.8 | Được đúng nửa phút, ông bắt đầu sốt ruột. Bi ơi, quét nhanh lên!
+SN trung | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Đồng_hồ_bấm_giờ@.1,.48*.8 | Mít ơi, gom lá nhanh lên! Hai đứa vừa gom xong,
+SN can | BO.di.nn@0,0 =Đồng_hồ_bấm_giờ@.63,.15*.8 | ông đã giục cái cây sao không rụng nốt đi cho nhanh.
+SN trung> | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Đồng_hồ_bấm_giờ@.1,.48*.8 | Kim phút nhích liền hai nấc.
+SN rong+ | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Đồng_hồ_bấm_giờ@.1,.48*.8 | Riêng lần giục cái cây, nó đứng im.
+SN trung | BO.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Đồng_hồ_bấm_giờ@.1,.48*.8 | Hóa ra chỉ khi giục một người đang làm tốt việc của họ,
+SN trung | BI.chay.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Đồng_hồ_bấm_giờ@.5,.2^run^sang | đồng hồ người giục mới chạy nhanh thêm một phút.
+# bi
+PK rong+ | ON.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Ảnh_gia_đình@.1,.48*.8 | Trong túi ông còn có tấm ảnh cháu gái chụp hồi năm ngoái.
+PK trung | BI.noi.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Ảnh_gia_đình@.1,.48*.8 | Ông mang ra cho Bi xem đến lần thứ tư.
+PK can | ON.cam.bt@0,0 =Ảnh_gia_đình@.63,.15*.8 | Con bé cầm tấm biển viết ông ơi, cháu đây này.
+PK trung> | BI.noi.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Ảnh_gia_đình@.1,.48*.8 | Bi bảo, lần này ông cũng làm một tấm đi,
+PK rong+ | ON.noi.nn@-0.58,0 BI.nhin.cm@0.55,-.12 =Ảnh_gia_đình@.1,.48*.8 | nhỡ em không nhận ra ông thì sao?
+PK trung | ON.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Ảnh_gia_đình@.1,.48*.8 | Ông sờ bộ ria mới cạo, thấy cũng có lý.
+PK trung | ON.viet.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Ảnh_gia_đình@.1,.48*.8 | Ông viết lên bìa hộp bánh bốn chữ thật to. Cháu ơi, ông đây!
+PK can> | BI.chi.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Ảnh_gia_đình@.1,.48*.8 | Viết xong ông còn giơ thử cho Bi đứng tận cổng đọc.
+# rac
+SN rong+ | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Đồng_hồ_bấm_giờ@.1,.48*.8 | Ông chưa biết luật mới. Thấy sắp đến giờ, ông càng giục dữ.
+SN cao | BI.quet.nn@-0.58,0 BO.nhin.cm@0.55,-.12 =Đồng_hồ_bấm_giờ@.1,.48*.8 | Bi quét được một đường chổi, ông mất ba phút.
+SN can | BO.noi.nn@0,0 =Đồng_hồ_bấm_giờ@.63,.15*.8 | Mít buộc xong miệng túi, ông mất năm phút.
+SN trung> | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Đồng_hồ_bấm_giờ@.1,.48*.8 | Đến lúc ông bóc nốt nửa quả chuối,
+SN rong+ | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Đồng_hồ_bấm_giờ@.5,.2^run^sang | đồng hồ đã chỉ bốn giờ kém năm.
+SN trung | BO.noi.nn@-0.58,0 BI.nhin.cm@0.55,-.12 =Đồng_hồ_bấm_giờ@.1,.48*.8 | Ông vội nhét hoa vào túi bánh, đội nhầm cái rổ lên đầu,
+SN trung | BI.chay.nn@-0.58,0 BO.nhin.cm@0.55,-.12 =Đồng_hồ_bấm_giờ@.1,.48*.8 | chạy ra đến cổng thì Bi gọi lại.
+# khung
+SN rong+ | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Điện_thoại@.1,.48*.8 | Ông ơi, bây giờ mới ba giờ mười lăm!
+SN trung | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Điện_thoại@.1,.48*.8 =Đồng_hồ_bấm_giờ@.5,.2^run^sang | Ông bảo, đồng hồ nhà cháu hết pin rồi.
+SN can | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Điện_thoại@.1,.48*.8 | Bi gọi điện cho bố. Bố bảo ba giờ mười lăm.
+SN trung> | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Điện_thoại@.1,.48*.8 | Mít hỏi cô bán rau. Cô cũng bảo thế. Ông hoảng thật sự.
+SN rong+ | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Điện_thoại@.1,.48*.8 | Nếu cả phố cùng chậm thì sao? Ông bấm gọi ra bến.
+SN trung | BO.dung.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Điện_thoại@.1,.48*.8 | Trong lúc chờ, ông lẩm bẩm, nghe máy nhanh lên nào.
+SN trung | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Điện_thoại@.1,.48*.8 | Kim phút nhảy ngay trước mắt Bi.
+# lang
+SN rong+ | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Đồng_hồ_bấm_giờ@.5,.2^run^sang | Bi mượn đồng hồ, nhờ ông giục mình gấp tấm thảm.
+SN trung | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Đồng_hồ_bấm_giờ@.5,.2^run^sang | Ông vừa giục, kim nhảy. Bi đặt đồng hồ xuống ghế.
+SN can | BI.noi.bt@0,0 =Đồng_hồ_bấm_giờ@.63,.15*.8 | Ông giục lần nữa, nó vẫn nhảy. Mít đeo thử, giục Bi một câu.
+SN trung> | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Đồng_hồ_bấm_giờ@.5,.2^run^sang | Lần này đồng hồ ông đứng yên.
+SN rong+ | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Đồng_hồ_bấm_giờ@.1,.48*.8 | Từ trong túi Mít phát ra tiếng tách.
+SN trung | BO.chay.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Đồng_hồ_bấm_giờ@.5,.2^run^sang | Cái đồng hồ đồ chơi đã hết pin ba tháng bỗng chạy được đúng một phút!
+# nghi
+NB rong+ | ON.ngoi.nn@-0.58,0 BI.nhin.cm@0.55,-.12 BO.nhin.cm@1.25,-.45 =Đồng_hồ_bấm_giờ@.1,.48*.8 | Ông ngồi phịch xuống. Ông sợ cháu gái xuống xe chẳng thấy ai đón.
+NB trung | ON.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Đồng_hồ_bấm_giờ@.1,.48*.8 | Hồi nhỏ có lần ông mải đánh cờ,
+NB can | BO.ngoi.bt@0,0 =Đồng_hồ_bấm_giờ@.63,.15*.8 | để con bé ngồi chờ rất lâu.
+NB can> | BI.nhin.bt@0,0 =Đồng_hồ_bấm_giờ@.63,.15*.8 | Bi nhìn bó hoa bị ép bẹp trong túi.
+NB rong+ | ON.an.bt@-0.58,0 BI.nhin.cm@0.55,-.12 BO.nhin.cm@1.25,-.45 =Đồng_hồ_bấm_giờ@.1,.48*.8 | Cậu nhờ ông giữ một đầu dải ruy băng.
+NB trung | ON.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Đồng_hồ_bấm_giờ@.1,.48*.8 | Mít giữ đầu kia. Mỗi lần ông định giục,
+NB trung | BI.noi.nn@-0.58,0 ON.nhin.cm@0.55,-.12 =Đồng_hồ_bấm_giờ@.1,.48*.8 | Bi lại hỏi, ông thắt giúp cháu cái nơ này được không?
+# giai
+SN rong+ | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Thảm_đỏ@.1,.48*.8 | Ba người làm cùng nhau. Ông tết được một hàng nơ nhỏ xíu.
+SN trung | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Thảm_đỏ@.1,.48*.8 | Bi trải thảm. Mít dùng lá vàng xếp thành chữ mừng em về.
+SN can | BO.noi.bt@0,0 =Thảm_đỏ@.63,.15*.8 =Đồng_hồ_bấm_giờ@.5,.2^run^sang | Đồng hồ thật mới ba giờ rưỡi.
+SN trung> | BI.noi.nn@-0.58,0 BO.nhin.cm@0.55,-.12 =Thảm_đỏ@.1,.48*.8 | Ông chỉnh lại kim, rồi thong thả cùng hai đứa ra bến.
+SN rong+ | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Thảm_đỏ@.1,.48*.8 | Khi chiếc xe vừa dừng,
+SN can | BO.chi.bt@0,0 =Thảm_đỏ@.63,.15*.8 =Đồng_hồ_bấm_giờ@.5,.2^run^sang | cháu gái nhìn thấy ông liền giơ lên một cái đồng hồ màu hồng.
+SN trung | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Thảm_đỏ@.1,.48*.8 =Đồng_hồ_bấm_giờ@.5,.2^run^sang | Ông ơi, đồng hồ của cháu hỏng rồi!
+# ket
+XB rong+ | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 ON.nhin.cm@1.25,-.45 =Đồng_hồ_bấm_giờ@.1,.48*.8 | Nó chỉ tận năm giờ hai mươi.
+XB trung | ON.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Đồng_hồ_bấm_giờ@.1,.48*.8 | Ông hỏi, từ lúc lên xe cháu đã giục ai?
+XB can | BO.dem.bt@0,0 =Đồng_hồ_bấm_giờ@.63,.15*.8 | Con bé đếm trên đầu ngón tay.
+XB trung> | ON.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Đồng_hồ_bấm_giờ@.1,.48*.8 | Cháu chỉ nhắn cho mẹ thôi. Mẹ ơi, đến nhà ông nhanh lên.
+XB rong+ | ON.om.bt@-0.58,0 BI.nhin.cm@0.55,-.12 BO.nhin.cm@1.25,-.45 =Đồng_hồ_bấm_giờ@.1,.48*.8 | Mẹ ơi, đến nhà ông nhanh lên. Ông ôm chầm lấy cháu.
+XB can | BI.nhin.bt@0,0 =Đồng_hồ_bấm_giờ@.63,.15*.8 | Bi nhìn điện thoại của mẹ cô bé.
+XB trung | BI.noi.bt@-0.58,0 BO.nhin.cm@0.55,-.12 =Đồng_hồ_bấm_giờ@.1,.48*.8 | Tám mươi tin nhắn y hệt nhau.
+XB thap> | ON.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Đồng_hồ_bấm_giờ@.1,.48*.8 | Thì ra trong nhà này, người sốt ruột nhất vẫn chưa phải là ông!
+# ket
+XB trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Có thứ còn dễ hết hơn thời gian của ông nữa đấy.
+XB trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Tìm Bi Đến Rồi trên YouTube,
+XB trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | tập mười một, Lời xin lỗi có hạn nhé!

@@ -1,0 +1,94 @@
+tap: 908
+ten: Vòng vàng dưới chân
+tieude: Vòng vàng dưới chân · Bi Đến Rồi
+mota: Một vạch ảo xuất hiện quanh người gây tiếng ồn, chỉ biến mất khi họ hạ giọng. Xem thêm hoạt hình 3D giả tưởng hài hước Bi Đến Rồi: https://youtube.com/shorts/mAogZegYPqc
+tukhoa: vòng vàng dưới chân, Bi Đến Rồi, hoạt hình 3D, truyện giả tưởng hài hước, luật lạ, phim ngắn hoạt hình Việt Nam
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #HoatHinhVietNam
+ghim: Xem Tập 8: Hát lạc là lạc đường trên YouTube: https://youtube.com/shorts/mAogZegYPqc
+bia: VÒNG VÀNG DƯỚI CHÂN/BI ĐẾN RỒI
+bia_canh: 2
+bia_luc: .5
+bia_nang: .12
+# mo
+SC rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 TI.nhin.cm@1.25,-.45 =Ô_tô_đồ_chơi@.1,.48*.8 | Một buổi chiều, ông hàng xóm vừa trải chiếu ra đánh
+SC trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Ô_tô_đồ_chơi@.1,.48*.8 "HẠ_GIỌNG"@0,-.6/2*.65 | cờ thì bị một vòng tròn vàng khổng lồ bao vây.
+SC can | MI.chay.bt@0,0 =Ô_tô_đồ_chơi@.63,.15*.8 | Ông xách bàn cờ chạy sang gốc cây.
+SC can> | BI.nhin.nn@0,0 =Ô_tô_đồ_chơi@.63,.15*.8 "HẠ_GIỌNG"@0,-.6/2*.65 | Vòng tròn lại bò tới. Ông ngẩng đầu nhìn.
+SC rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 TI.nhin.cm@1.25,-.45 =Ô_tô_đồ_chơi@.1,.48*.8 | Cách ông nửa sân, hai đứa trẻ đang cãi nhau xem
+SC trung | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Ô_tô_đồ_chơi@.1,.48*.8 | ai được lái một chiếc xe chỉ dài bằng gang tay.
+# vd
+SC rong+ | BI.noi.bt@-0.58,0 TI.nhin.cm@0.55,-.12 =Ô_tô_đồ_chơi@.1,.48*.8 | Chiếc xe là của Bi. Pin là của Mít.
+SC trung | BI.noi.bt@-0.58,0 TI.nhin.cm@0.55,-.12 =Ô_tô_đồ_chơi@.1,.48*.8 | Bi bảo xe của tớ, tớ lái trước.
+SC can | TI.noi.bt@0,0 =Ô_tô_đồ_chơi@.63,.15*.8 | Mít bảo thế cậu cứ lái, tớ mang pin về.
+SC thap> | BI.noi.bt@-0.58,0 TI.nhin.cm@0.55,-.12 =Ô_tô_đồ_chơi@.1,.48*.8 | Bi cao giọng, cậu trả tay điều khiển đây!
+SC cao+ | BI.chay.bt@-0.58,0 TI.nhin.cm@0.55,-.12 =Ô_tô_đồ_chơi@.1,.48*.8 "HẠ_GIỌNG"@0,-.6/2*.65 | Xoẹt! Một đường phấn vàng chạy vòng quanh chân Bi.
+SC trung | TI.noi.nn@-0.58,0 BI.nhin.cm@0.55,-.12 =Ô_tô_đồ_chơi@.1,.48*.8 "HẠ_GIỌNG"@0,-.6/2*.65 | Mít hét lại, còn lâu! Thêm một vòng nữa hiện ra.
+SC trung | BI.noi.bt@-0.58,0 TI.nhin.cm@0.55,-.12 =Ô_tô_đồ_chơi@.1,.48*.8 "HẠ_GIỌNG"@0,-.6/2*.65 | Hai vòng chồng lên nhau trông y như cặp kính của thầy hiệu trưởng.
+# bi
+SC rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 TI.nhin.cm@1.25,-.45 =Ô_tô_đồ_chơi@.1,.48*.8 | Hôm ấy, ai nói to quá mức cần thiết sẽ có một vạch vàng quanh chân.
+SC trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Ô_tô_đồ_chơi@.1,.48*.8 "HẠ_GIỌNG"@0,-.6/2*.65 | Giọng càng to, vòng càng rộng.
+SC can | MI.om.bt@0,0 =Ô_tô_đồ_chơi@.63,.15*.8 "HẠ_GIỌNG"@0,-.6/2*.65 | Bà bán nước gọi khách, vòng vừa ôm cái thùng đá.
+SC trung> | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Ô_tô_đồ_chơi@.1,.48*.8 "HẠ_GIỌNG"@0,-.6/2*.65 | Ông hàng xóm hô chiếu tướng, vòng to bằng cái chiếu.
+SC rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 TI.nhin.cm@1.25,-.45 =Ô_tô_đồ_chơi@.1,.48*.8 "HẠ_GIỌNG"@0,-.6/2*.65 | Riêng Bi chỉ cần gọi một tiếng Mít thôi là
+SC trung | MI.chay.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Ô_tô_đồ_chơi@.1,.48*.8 | cả đội đá cầu phải chạy sang sân bên cạnh.
+# rac
+SC rong+ | BI.noi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Cờ_đích@.1,.48*.8 | Lũ trẻ phát hiện bánh xe đồ chơi không tài nào vượt qua vạch vàng.
+SC trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Cờ_đích@.1,.48*.8 | Cứ chạm vào là nó quay ngoắt đầu.
+SC cao | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Cờ_đích@.1,.48*.8 "HẠ_GIỌNG"@0,-.6/2*.65 | Bi nảy ra sáng kiến dùng vòng làm đường đua.
+SC trung> | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Cờ_đích@.1,.48*.8 "HẠ_GIỌNG"@0,-.6/2*.65 | Cậu la một tiếng thật dài.
+SC rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Cờ_đích@.1,.48*.8 "HẠ_GIỌNG"@0,-.6/2*.65 | Xe phóng quanh vòng tròn, cua qua đôi dép, lượn sát gốc cây.
+SC cao | MI.omb.ct@-0.58,0 BI.nhin.cm@0.55,-.12 =Cờ_đích@.1,.48*.8 "HẠ_GIỌNG"@0,-.6/2*.65 | Mít cười khoái chí, hét thêm một tiếng. Hai đường đua lập tức cắt nhau.
+# rac
+SC rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Ô_tô_đồ_chơi@.1,.48*.8 | Em bé đã làm chiếc nhẫn từ sáng sớm.
+SC trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Ô_tô_đồ_chơi@.1,.48*.8 | Em cắt bằng giấy gói kẹo màu bạc,
+SC can | MI.noi.bt@0,0 =Ô_tô_đồ_chơi@.63,.15*.8 | dán lên trên một ngôi sao hồng rồi
+SC trung> | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Ô_tô_đồ_chơi@.1,.48*.8 | lấy ngón chân cái của mình đo thử.
+SC can+ | BI.noi.bt@0,0 =Ô_tô_đồ_chơi@.63,.15*.8 | Mẹ em có ngón tay vừa bằng ngón chân này đấy.
+SC trung | BI.di.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Ô_tô_đồ_chơi@.1,.48*.8 | Bi nhận chở quà vì đã trót khoe xe của anh đi được khắp thế giới.
+SC trung | MI.viet.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Ô_tô_đồ_chơi@.1,.48*.8 | Mít còn cẩn thận vẽ một tờ vận đơn,
+SC can> | BI.di.bt@0,0 =Ô_tô_đồ_chơi@.63,.15*.8 | ghi nơi nhận là chiếc ghế đá cách đây đúng mười bước chân.
+SC trung+ | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Ô_tô_đồ_chơi@.1,.48*.8 | Cậu còn ký tên bằng một cái bánh xe dính mực.
+SC can | BI.nhin.nn@0,0 =Ô_tô_đồ_chơi@.63,.15*.8 | Giờ nhìn lại, dấu bánh xe đã lem lên cả hai bàn tay.
+# khung
+SC rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Ô_tô_đồ_chơi@.1,.48*.8 | Chiếc xe kẹt trong khoảng bé tí ở giữa.
+SC cao | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Ô_tô_đồ_chơi@.1,.48*.8 | Nó tiến thì đụng vạch của Bi,
+SC cao | MI.lui.nn@-0.58,0 BI.nhin.cm@0.55,-.12 =Ô_tô_đồ_chơi@.1,.48*.8 | lùi lại chạm vạch của Mít. Đèn pin chớp đỏ.
+SC trung> | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Ô_tô_đồ_chơi@.1,.48*.8 | Trên nóc xe còn buộc chiếc nhẫn giấy em bé nhà bên nhờ chở tới cho mẹ.
+SC rong+ | BI.om.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Ô_tô_đồ_chơi@.1,.48*.8 | Hôm nay sinh nhật mẹ em. Bây giờ mẹ sắp đi làm,
+SC trung | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Ô_tô_đồ_chơi@.1,.48*.8 | còn xe giao quà cứ quay tròn như đang tìm chỗ đỗ.
+# lang
+SC rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Loa_cầm_tay@.1,.48*.8 | Bi hét, Mít ơi, nói nhỏ thôi!
+SC trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Loa_cầm_tay@.1,.48*.8 "HẠ_GIỌNG"@0,-.6/2*.65 | Vòng của Bi phình thêm một mét. Mít hét, thì cậu im trước đi!
+SC can | MI.noi.bt@0,0 =Loa_cầm_tay@.63,.15*.8 "HẠ_GIỌNG"@0,-.6/2*.65 | Vòng của Mít nuốt luôn cả gốc cây.
+SC trung> | BI.di.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Loa_cầm_tay@.1,.48*.8 | Ông hàng xóm xếp bàn cờ lại, đi tới.
+SC rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Loa_cầm_tay@.1,.48*.8 "HẠ_GIỌNG"@0,-.6/2*.65 | Ông ghé sát tai Bi nói đúng hai tiếng.
+SC trung | BI.noi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Loa_cầm_tay@.1,.48*.8 | Bi nghe không rõ, phải cúi xuống hỏi rất khẽ, ông nói gì cơ ạ?
+SC trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Loa_cầm_tay@.1,.48*.8 "HẠ_GIỌNG"@0,-.6/2*.65 | Vòng vàng dưới chân cậu co bé hẳn.
+# nghi
+SC rong+ | BI.omb.ct@-0.58,0 MI.nhin.cm@0.55,-.12 =Tấm_bảng_viết_tay@.1,.48*.8 | Ông bảo, thế đấy. Bi bật cười.
+SC trung | BI.noi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Tấm_bảng_viết_tay@.1,.48*.8 | Hóa ra ông chẳng cần nói gì thêm.
+SC can | BI.noi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Tấm_bảng_viết_tay@.1,.48*.8 "HẠ_GIỌNG"@0,-.6/2*.65 | Bi nhờ Mít thử nói khẽ một tiếng. Vòng thứ hai co lại.
+SC can> | BI.noi.bt@0,0 =Tấm_bảng_viết_tay@.63,.15*.8 | Chiếc xe đã có lối ra, nhưng trước mặt nó là một dãy chậu hoa.
+SC rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Tấm_bảng_viết_tay@.1,.48*.8 | Bi muốn nhắc Mít đánh lái. Cậu chợt nhớ cái giọng của mình,
+SC can | MI.viet.nn@0,0 =Tấm_bảng_viết_tay@.63,.15*.8 | bèn dùng ngón tay vẽ một đường cong trong không khí.
+# giai
+SC rong+ | MI.gat.bt@-0.58,0 BI.nhin.cm@0.55,-.12 TI.nhin.cm@1.25,-.45 =Ô_tô_đồ_chơi@.1,.48*.8 | Mít gật đầu, bẻ lái vừa đủ.
+SC trung | BI.chi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Ô_tô_đồ_chơi@.1,.48*.8 | Bi giơ bàn tay làm hiệu dừng.
+SC can | MI.noi.bt@0,0 =Ô_tô_đồ_chơi@.63,.15*.8 | Xe đỗ ngay cạnh mũi giày mẹ em bé, đèn tắt phụt.
+SC trung> | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Ô_tô_đồ_chơi@.1,.48*.8 | Em tháo chiếc nhẫn, đeo cho mẹ, khẽ nói chúc mừng sinh nhật.
+SC rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 TI.nhin.cm@1.25,-.45 =Ô_tô_đồ_chơi@.1,.48*.8 | Cả sân tự nhiên cũng nói theo thật khẽ.
+SC can | MI.nhin.nn@0,0 =Ô_tô_đồ_chơi@.63,.15*.8 "HẠ_GIỌNG"@0,-.6/2*.65 | Những cái vòng biến mất. Em bé nhìn hai bạn,
+SC trung | BI.noi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Ô_tô_đồ_chơi@.1,.48*.8 | sao hôm nay các anh lại thì thầm hết thế?
+# ket
+PK rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Tấm_bảng_viết_tay@.1,.48*.8 | Bi bảo, vì xe hết pin rồi,
+PK trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Tấm_bảng_viết_tay@.1,.48*.8 | bọn anh chuyển sang điều khiển bằng tay.
+PK can | BI.cam.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Tấm_bảng_viết_tay@.1,.48*.8 | Mít đưa tay lái cho Bi.
+PK trung> | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Tấm_bảng_viết_tay@.1,.48*.8 | Cậu lái lượt sau nhé, tớ về lấy pin.
+PK rong+ | BI.ngoi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Tấm_bảng_viết_tay@.1,.48*.8 | Hai đứa đập tay, ông hàng xóm cuối cùng cũng được ngồi xuống.
+PK can | MI.noi.bt@0,0 =Tấm_bảng_viết_tay@.63,.15*.8 | Bác đối diện nhích một quân cờ. Ông cúi sát mặt bàn,
+PK trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Tấm_bảng_viết_tay@.1,.48*.8 | ghé vào tai con tướng bên kia thì thào, chiếu.
+PK can> | BI.noi.bt@0,0 =Tấm_bảng_viết_tay@.63,.15*.8 "HẠ_GIỌNG"@0,-.6/2*.65 | Một vòng vàng bé bằng đồng xu hiện ngay dưới chân con tướng!
+# ket
+PK trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Mở YouTube tìm Bi Đến Rồi,
+PK trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | tập tám, Hát lạc là lạc đường.
+PK trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Lần ấy Bi chỉ hát sai một chút mà đã sang tận phố khác!

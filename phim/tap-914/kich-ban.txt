@@ -1,0 +1,93 @@
+tap: 914
+ten: Hàng rào mở khi cùng đồng ý
+tieude: Hàng rào mở khi cùng đồng ý · Bi Đến Rồi
+mota: Hàng rào giữa hai sân tự mở một lối nhỏ khi hai nhà đồng ý cùng làm một việc. Xem thêm hoạt hình 3D giả tưởng hài hước Bi Đến Rồi: https://youtube.com/shorts/S8-QccvPj1k
+tukhoa: hàng rào mở khi cùng đồng ý, Bi Đến Rồi, hoạt hình 3D, truyện giả tưởng hài hước, luật lạ, phim ngắn hoạt hình Việt Nam
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #HoatHinhVietNam
+ghim: Xem Tập 14: Lời hứa thành dây trên YouTube: https://youtube.com/shorts/S8-QccvPj1k
+bia: HÀNG RÀO MỞ KHI CÙNG ĐỒNG Ý/BI ĐẾN RỒI
+bia_canh: 2
+bia_luc: .5
+bia_nang: .12
+# mo
+SN rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 HX.nhin.cm@1.25,-.45 =Quả_bóng_đá@.1,.48*.8 =Hàng_rào@.6,-.35 | Quả bóng của Bi vừa lọt qua khe rào.
+SN can | BI.nhin.bt@0,0 =Quả_bóng_đá@.63,.15*.8 | Bi ghé mắt nhìn theo, bên kia có hẳn một cái cổng đang mở.
+SN can | MI.chay.nn@0,0 =Quả_bóng_đá@.63,.15*.8 | Cậu mừng rỡ chạy đi lấy dép. Quay lại, cái cổng biến mất.
+SN trung> | HX.ngoi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Quả_bóng_đá@.1,.48*.8 | Chỉ còn ông hàng xóm ngồi trên ghế con,
+SN can+ | BI.nhin.bt@0,0 =Quả_bóng_đá@.63,.15*.8 =Hàng_rào@.6,-.35 | tay cầm quả bóng, cũng đang nhìn chằm chằm vào hàng rào.
+SN trung | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Quả_bóng_đá@.1,.48*.8 | Cháu vừa tháo cổng nhà ông đấy à?
+# vd
+SN rong+ | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Bình_tưới_cây@.1,.48*.8 =Hàng_rào@.6,-.35 | Hai nhà có một hàng rào gỗ dài.
+SN trung | BI.gocua.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Bình_tưới_cây@.1,.48*.8 | Muốn sang chơi phải vòng hết con ngõ.
+SN can | BI.noi.bt@0,0 =Bình_tưới_cây@.63,.15*.8 =Hàng_rào@.6,-.35 | Hồi sáng, lúc mẹ Bi với ông cùng đồng ý tưới luống hoa sát rào,
+SN trung> | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Bình_tưới_cây@.1,.48*.8 | giữa hai người bỗng mở một lối nhỏ.
+SN rong+ | BI.cam.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Bình_tưới_cây@.1,.48*.8 | Mẹ đưa bình qua. Ông tưới xong, trả bình.
+SN trung | HX.noi.nn@-0.58,0 BI.nhin.cm@0.55,-.12 =Bình_tưới_cây@.1,.48*.8 | Hai người vừa bảo thế là xong, lối nhỏ tự khép lại.
+SN trung | BI.noi.nn@-0.58,0 HX.nhin.cm@0.55,-.12 =Bình_tưới_cây@.1,.48*.8 | Bi lúc ấy đang mải bơm bóng nên chẳng để ý.
+# bi
+SN rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 HX.nhin.cm@1.25,-.45 =Hàng_rào@.1,.48*.8 | Bi gọi, ông cho cháu sang lấy bóng nhé?
+SN trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Hàng_rào@.6,-.35 | Ông bảo được. Rào vẫn kín. Ông đề nghị ném trả.
+SN can | BI.noi.nn@0,0 =Hàng_rào@.6,-.35 | Bi cũng đồng ý. Rào chẳng nhúc nhích.
+SN trung> | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Hàng_rào@.1,.48*.8 | Mít nghe chuyện liền chống cằm suy nghĩ.
+SN rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 HX.nhin.cm@1.25,-.45 =Hàng_rào@.1,.48*.8 | Có khi cái cổng chỉ mở cho người biết tưới cây.
+SN trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Hàng_rào@.1,.48*.8 | Bi xách bình lên tưới một gáo. Ông bên kia cũng tưới.
+SN trung | BI.dung.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Hàng_rào@.1,.48*.8 | Hai đứa chờ. Một con giun chui lên tránh nước.
+# rac
+SN rong+ | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Luống_hoa@.1,.48*.8 | Ông cúi nhặt mấy viên gạch bị bật khỏi thành bồn.
+SN trung | BI.noi.nn@-0.58,0 HX.nhin.cm@0.55,-.12 =Luống_hoa@.1,.48*.8 | Bi thấy thế hỏi, ông với cháu cùng xếp lại bồn nhé?
+SN can | HX.gat.bt@0,0 =Luống_hoa@.63,.15*.8 =Hàng_rào@.6,-.35 | Ông gật. Cạch! Ba thanh rào trượt sang bên,
+SN cao> | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Luống_hoa@.1,.48*.8 | lộ ra con đường vừa đủ cho Bi lọt qua.
+SN rong+ | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Luống_hoa@.1,.48*.8 | Bi reo, cháu biết rồi, phải cùng nhận làm một việc!
+SN trung | HX.chay.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Luống_hoa@.1,.48*.8 | Cậu chạy sang ôm quả bóng. Cạch!
+SN trung | BI.omb.ct@-0.58,0 HX.nhin.cm@0.55,-.12 =Luống_hoa@.1,.48*.8 | Cổng đóng ngay sau lưng. Mít đứng bên này cười lăn.
+# khung
+SN rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 HX.nhin.cm@1.25,-.45 =Hàng_rào@.1,.48*.8 | Ông bảo, cháu định xếp bồn hay định lấy bóng?
+SN trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Hàng_rào@.1,.48*.8 | Bi thú thật, cháu định lấy bóng trước.
+SN can | BI.day.bt@0,0 =Hàng_rào@.63,.15*.8 | Ông đẩy cái ghế con sang cho Bi.
+SN trung> | BI.ngoi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Hàng_rào@.1,.48*.8 | Thế cháu cứ ngồi đấy, khi nào muốn làm thật thì bảo ông.
+SN rong+ | BI.noi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 HX.nhin.cm@1.25,-.45 =Hàng_rào@.1,.48*.8 | Ông không hề mắng. Ông chỉ lặng lẽ bê từng viên gạch.
+SN can | BI.viet.bt@0,0 =Hàng_rào@.63,.15*.8 | Bi thấy vết phấn vẽ một bông hoa bé xíu trên mặt sau mỗi viên.
+# khung
+SN rong+ | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Phấn@.1,.48*.8 | Bi nhặt một viên lên, thổi nhẹ lớp bụi.
+SN trung | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Phấn@.1,.48*.8 | Có bông hoa đủ năm cánh, có bông chỉ có ba cánh,
+SN can | HX.noi.bt@0,0 =Phấn@.63,.15*.8 | riêng một bông trông giống hệt cái trứng rán.
+SN trung> | BI.viet.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Phấn@.1,.48*.8 | Ông bảo bông này vẽ hôm trời mưa, phấn vừa chạm gạch đã trôi.
+SN rong+ | BI.viet.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Phấn@.1,.48*.8 | Người vẽ tiếc quá, lấy cả hai bàn tay che mưa cho nó.
+SN trung | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Phấn@.1,.48*.8 | Bi cũng khum tay che thử. Vừa vặn.
+SN trung | BI.noi.nn@-0.58,0 HX.nhin.cm@0.55,-.12 =Phấn@.1,.48*.8 | Cậu lật viên gạch lại tìm chữ ký,
+SN can> | BI.noi.bt@0,0 =Phấn@.63,.15*.8 | chỉ thấy một dấu ngón tay cái bé xíu màu vàng.
+# lang
+SN rong+ | BI.viet.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Phấn@.1,.48*.8 | Ai vẽ hoa đẹp thế ông? Ông bảo, mẹ cháu.
+SN trung | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Phấn@.1,.48*.8 =Hàng_rào@.6,-.35 | Hồi bằng cháu, mẹ cháu hay chui qua hàng rào sang đây nghịch đất.
+SN can | HX.viet.bt@0,0 =Phấn@.63,.15*.8 | Hai ông cháu xây bồn, mỗi lần trồng được một cây thì vẽ thêm một bông.
+SN trung> | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Phấn@.1,.48*.8 =Hàng_rào@.6,-.35 | Sau này thay rào mới,
+SN rong+ | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Phấn@.1,.48*.8 | ông cứ định làm cái cổng con để mẹ cháu tiện sang.
+SN trung | HX.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Phấn@.1,.48*.8 | Rồi việc nọ nối việc kia, mãi chưa làm được.
+# nghi
+SN rong+ | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Hàng_rào@.1,.48*.8 | Bi đặt bóng xuống, chọn viên có bông hoa to nhất.
+SN can | BI.noi.bt@0,0 =Hàng_rào@.63,.15*.8 | Ông giữ đầu kia nhé, cháu muốn quay mặt có hình ra ngoài,
+SN can | HX.nhin.bt@0,0 =Hàng_rào@.63,.15*.8 | để bên nhà cháu cũng nhìn thấy. Ông đồng ý.
+SN trung> | BI.chay.nn@-0.58,0 HX.nhin.cm@0.55,-.12 =Hàng_rào@.1,.48*.8 | Cánh cổng lại mở. Lần này Bi chẳng chạy về.
+SN rong+ | BI.noi.bt@-0.58,0 HX.nhin.cm@0.55,-.12 =Hàng_rào@.1,.48*.8 | Cậu gọi Mít mang hộ mấy viên gạch bên nhà mình sang.
+SN trung | HX.viet.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Hàng_rào@.1,.48*.8 | Mỗi đứa vẽ một bông, ông lo xếp cho thẳng.
+# giai
+SN rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 HX.nhin.cm@1.25,-.45 =Ghế_gỗ@.1,.48*.8 | Bồn hoa xong, cổng khép dần.
+SN trung | BI.di.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Ghế_gỗ@.1,.48*.8 | Mẹ vừa đi chợ về,
+SN can | MI.noi.bt@0,0 =Ghế_gỗ@.63,.15*.8 =Hàng_rào@.6,-.35 | qua khe rào trông thấy mấy bông hoa bằng phấn.
+SN trung> | BI.ngoi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Ghế_gỗ@.1,.48*.8 | Mẹ ngồi thụp xuống, đưa tay chạm nét vẽ cũ.
+SN rong+ | BI.noi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 HX.nhin.cm@1.25,-.45 =Ghế_gỗ@.1,.48*.8 | Ông ơi, mai mình cùng trồng lại hoa mười giờ nhé? Cạch!
+SN trung | MI.di.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Ghế_gỗ@.1,.48*.8 | Cổng mở to đến mức hai cái làn của mẹ đi qua cùng lúc.
+SN trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Ghế_gỗ@.1,.48*.8 | Bi đứng khoanh tay, ra điều mình đã tính hết từ đầu.
+# ket
+SN rong+ | BI.day.bt@-0.58,0 MI.nhin.cm@0.55,-.12 HX.nhin.cm@1.25,-.45 =Luống_hoa@.1,.48*.8 | Từ hôm ấy, hai nhà có một việc chung kéo dài mãi.
+SN trung | BI.ngoi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Luống_hoa@.1,.48*.8 | Mỗi sáng cùng ngồi xem hoa nở.
+SN can | MI.om.nn@0,0 =Luống_hoa@.63,.15*.8 | Có hôm trời âm u, hoa chẳng buồn nở,
+SN trung> | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Luống_hoa@.1,.48*.8 | hai nhà vẫn pha trà đợi.
+SN can+ | BI.nhin.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Luống_hoa@.1,.48*.8 | Mít hỏi, thế còn quả bóng đâu? Bi nhìn sang bên kia.
+SN trung | HX.viet.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Luống_hoa@.1,.48*.8 | Ông hàng xóm đã vẽ thêm lên bóng một bông hoa to tướng.
+SN trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Luống_hoa@.1,.48*.8 | Giờ thì mỗi lần ông với Bi rủ nhau đá bóng,
+SN can> | BI.noi.bt@0,0 =Luống_hoa@.63,.15*.8 =Hàng_rào@.6,-.35^di1.5 | hàng rào tự mở hẳn thành khung thành!
+# ket
+SN trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Khi lời hứa buộc hai người với nhau bằng một sợi dây thật thì sao?
+SN trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Mở YouTube tìm Bi Đến Rồi,
+SN trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | tập mười bốn, Lời hứa thành dây nhé!

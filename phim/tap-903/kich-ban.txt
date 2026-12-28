@@ -1,0 +1,95 @@
+tap: 903
+ten: Càng lùi, diều càng cao
+tieude: Càng lùi, diều càng cao · Bi Đến Rồi
+mota: Diều chỉ bay cao khi người cầm dây lùi lại; chạy về trước thì nó hạ thấp. Xem thêm hoạt hình 3D giả tưởng hài hước Bi Đến Rồi: https://youtube.com/shorts/fgLk1wnOrI4
+tukhoa: càng lùi, diều càng cao, Bi Đến Rồi, hoạt hình 3D, truyện giả tưởng hài hước, luật lạ, phim ngắn hoạt hình Việt Nam
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #HoatHinhVietNam
+ghim: Xem Tập 3: Tiếng ngáy làm gió trên YouTube: https://youtube.com/shorts/fgLk1wnOrI4
+bia: CÀNG LÙI, DIỀU CÀNG CAO/BI ĐẾN RỒI
+bia_canh: 2
+bia_luc: .5
+bia_nang: .12
+# mo
+CV rong+ | BI.chay.bt@-0.58,0 MI.nhin.cm@0.55,-.12 TI.nhin.cm@1.25,-.45 =Con_diều@.6,.1 | Trong hội thi thả diều năm nay, Bi đoạt giải chạy nhanh nhất.
+CV trung | BI.noi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Con_diều@.1,.48*.8 | Tiếc mỗi chuyện, ban tổ chức chẳng có giải ấy.
+CV can | MI.chay.bt@0,0 =Con_diều@.63,.15*.8 | Cậu chạy hết một vòng bãi cỏ,
+CV trung> | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Con_diều@.6,.1 | chiếc diều cá chép vẫn nằm im dưới đất.
+CV rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 TI.nhin.cm@1.25,-.45 =Con_diều@.1,.48*.8 | Trên thân cá bây giờ có cả một vệt cỏ xanh.
+CV trung | MI.di.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Con_diều@.1,.48*.8 | Trông cứ như nó vừa ăn no, đang nằm chờ mẹ gọi dậy đi học.
+# vd
+QT rong+ | BI.noi.bt@-0.58,0 TR.nhin.cm@0.55,-.12 =Tấm_bảng_viết_tay@.1,.48*.8 | Luật thi rất dễ.
+QT trung | BI.cam.bt@-0.58,0 TR.nhin.cm@0.55,-.12 =Tấm_bảng_viết_tay@.1,.48*.8 =Con_diều@.6,.1 | Đưa đuôi diều chạm vào dải ruy băng vàng treo giữa hai cột cờ.
+QT can | TR.noi.bt@0,0 =Tấm_bảng_viết_tay@.63,.15*.8 =Con_diều@.6,.1 | Người thắng được chọn hình cho chiếc diều khổng lồ của xóm năm sau.
+QT trung> | BI.viet.bt@-0.58,0 TR.nhin.cm@0.55,-.12 =Tấm_bảng_viết_tay@.1,.48*.8 | Bi đã vẽ sẵn hình một cái bánh bao.
+QT rong+ | BI.noi.nn@-0.58,0 TR.nhin.cm@0.55,-.12 =Tấm_bảng_viết_tay@.1,.48*.8 | Mít hỏi tại sao bánh bao lại có ria mép.
+QT trung | BI.noi.bt@-0.58,0 TR.nhin.cm@0.55,-.12 =Tấm_bảng_viết_tay@.1,.48*.8 | Bi bảo, đấy là chân dung ông tớ lúc hai má đang đầy bánh.
+# bi
+CV rong+ | BI.cam.nn@-0.58,0 TI.nhin.cm@0.55,-.12 =Con_diều@.1,.48*.8 | Mít cầm hộ cuộn dây. Bi cúi xuống vuốt lại vây cá.
+CV trung | BI.noi.bt@-0.58,0 TI.nhin.cm@0.55,-.12 =Con_diều@.1,.48*.8 | Một con châu chấu nhảy lên mũi giày Mít.
+CV can | TI.lui.bt@0,0 =Con_diều@.6,-.35/1.3^bay1.2 | Cậu lùi liền hai bước. Phựt!
+CV trung> | BI.noi.bt@-0.58,0 TI.nhin.cm@0.55,-.12 =Con_diều@.1,.48*.8 | Con cá chép dựng đứng, hôn một cái đánh chụt vào trán Bi.
+CV rong+ | BI.di.nn@-0.58,0 TI.nhin.cm@0.55,-.12 =Con_diều@.1,.48*.8 | Mít vội bước tới xem bạn có sao không.
+CV can | TI.noi.nn@0,0 =Con_diều@.63,.15*.8 | Cá chép lại úp mặt xuống cỏ.
+CV trung | BI.noi.nn@-0.58,0 TI.nhin.cm@0.55,-.12 =Con_diều@.1,.48*.8 | Bi sờ trán, bảo Mít mời con châu chấu lúc nãy quay lại.
+# rac
+CV rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Con_diều@.1,.48*.8 | Hai đứa thử từng cách.
+CV trung | BI.chay.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Con_diều@.1,.48*.8 | Mít đứng im, Bi chạy. Chẳng ăn thua.
+CV can | MI.lui.bt@0,0 =Con_diều@.6,-.35/1.3^bay1.2 | Mít lùi một bước, cá nhấc đầu.
+CV can> | BI.lui.bt@0,0 =Con_diều@.6,-.35/1.3^bay1.2 | Lùi thêm một bước, cả cái bụng tròn căng rời khỏi mặt đất.
+CV thap+ | BI.lui.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Con_diều@.6,-.35/1.3^bay1.2 | À, hôm nay diều chỉ chịu bay khi người giữ dây đi lùi.
+CV trung | MI.lui.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Con_diều@.6,-.35/1.3^bay1.2 | Bên cạnh, ông hàng xóm đang lùi để chụp ảnh.
+CV thap | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Con_diều@.6,-.35/1.3^bay1.2 | Con diều tí hon của ông đã bay cao nhất bãi từ bao giờ.
+# rac
+CV rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Máy_ảnh@.1,.48*.8 | Ông chìa máy ảnh cho Bi xem. Tấm đầu chụp một đám mây.
+CV trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Máy_ảnh@.1,.48*.8 | Tấm thứ hai có thêm cái đuôi cá chép. Đến tấm thứ ba,
+CV can | BI.noi.bt@0,0 =Máy_ảnh@.63,.15*.8 | chỉ còn mỗi cái trán của Bi và hai mắt cá tròn xoe.
+CV cao> | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Máy_ảnh@.1,.48*.8 | Mít chỉ vào mép ảnh, ngay chỗ chiếc đuôi có một đường trắng nhỏ.
+CV rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Máy_ảnh@.1,.48*.8 | Bi tưởng máy bị xước, lấy tay lau mãi.
+CV trung | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Máy_ảnh@.1,.48*.8 | Ông bảo, cháu cứ giữ ảnh này đi,
+CV trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Máy_ảnh@.1,.48*.8 | lúc về ông in cho một tấm làm kỷ niệm.
+CV can> | BI.noi.bt@0,0 =Máy_ảnh@.63,.15*.8 | Bi dặn ông nhớ in cả con châu chấu.
+CV trung+ | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Máy_ảnh@.1,.48*.8 | Nó cũng là thành viên của đội cháu đấy!
+# khung
+CV rong+ | BI.an.bt@-0.58,0 TI.nhin.cm@0.55,-.12 TR.nhin.cm@1.25,-.45 =Cờ_phướn@.1,.48*.8 | Trọng tài dọn một lối cỏ trống, căng vạch trắng ở cuối,
+CV cao | BI.noi.bt@-0.58,0 TI.nhin.cm@0.55,-.12 =Cờ_phướn@.1,.48*.8 | mỗi đội có một bạn đứng cạnh chỉ đường.
+CV can! | BI.lui.bt@0,0 =Cờ_phướn@.63,.15*.8 =Con_diều@.6,-.35/1.3^bay1.2 | Bi nhận cầm dây. Cậu lùi từng bước theo tiếng Mít đếm.
+CV cao> | BI.di.bt@-0.58,0 TI.nhin.cm@0.55,-.12 =Cờ_phướn@.1,.48*.8 | Còn ba bước nữa là hết đường.
+CV rong+ | BI.noi.bt@-0.58,0 TI.nhin.cm@0.55,-.12 TR.nhin.cm@1.25,-.45 =Cờ_phướn@.1,.48*.8 =Con_diều@.6,.1 | Đuôi diều cách dải vàng đúng một gang.
+CV trung | BI.noi.nn@-0.58,0 TI.nhin.cm@0.55,-.12 =Cờ_phướn@.1,.48*.8 | Bi dừng lại. Bên kia sân,
+CV trung | BI.noi.bt@-0.58,0 TI.nhin.cm@0.55,-.12 =Cờ_phướn@.1,.48*.8 | một bạn nhỏ đã bắt đầu reo vì con bướm giấy sắp chạm đích.
+# lang
+CV rong+ | BI.noi.bt@-0.58,0 TI.nhin.cm@0.55,-.12 =Con_diều@.1,.48*.8 | Mít chép miệng, giá mà chúng mình có cái đuôi dài thêm chút nữa.
+CV can | BI.nhin.bt@0,0 =Con_diều@.6,.1 | Bi nhìn xuống. Đuôi diều vốn dài lắm mà!
+CV can | TI.chay.bt@0,0 =Con_diều@.63,.15*.8 | Một đoạn đã rách từ lúc cậu kéo cá chạy khắp bãi.
+CV trung> | BI.noi.nn@-0.58,0 TI.nhin.cm@0.55,-.12 =Con_diều@.1,.48*.8 | Hai đứa quay lại tìm.
+CV rong+ | BI.noi.bt@-0.58,0 TI.nhin.cm@0.55,-.12 =Con_diều@.6,.1 | Đoạn đuôi đỏ nằm cạnh chân bạn nhỏ thả diều bướm.
+CV trung | TI.ngoi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Con_diều@.1,.48*.8 | Bạn ấy ngồi thụp xuống.
+CV trung | BI.noi.nn@-0.58,0 TI.nhin.cm@0.55,-.12 =Con_diều@.1,.48*.8 | Cánh bướm vừa bung mất một bên, giấy rách đúng chỗ buộc dây.
+# nghi
+CV rong+ | BI.cam.bt@-0.58,0 TI.nhin.cm@0.55,-.12 =Con_diều@.1,.48*.8 | Bạn nhỏ đưa Bi mảnh đuôi.
+CV trung | BI.noi.bt@-0.58,0 TI.nhin.cm@0.55,-.12 =Con_diều@.1,.48*.8 | Anh lấy đi, em hết lượt rồi.
+CV can | BI.cam.bt@0,0 =Con_diều@.63,.15*.8 | Bi cầm lên ướm thử. Một nửa vừa đủ vá cánh bướm.
+CV trung> | BI.noi.nn@-0.58,0 TI.nhin.cm@0.55,-.12 =Con_diều@.1,.48*.8 | Nửa còn lại buộc vào đuôi cá thì vẫn thiếu một chút.
+CV rong+ | BI.viet.bt@-0.58,0 TI.nhin.cm@0.55,-.12 =Con_diều@.1,.48*.8 | Mít ngắm bức chân dung bánh bao Bi vẽ suốt buổi sáng.
+CV trung | BI.noi.bt@-0.58,0 TI.nhin.cm@0.55,-.12 =Con_diều@.1,.48*.8 | Bi cũng ngắm. Hai đứa cùng thở dài.
+CV trung | BI.noi.bt@-0.58,0 TI.nhin.cm@0.55,-.12 =Con_diều@.1,.48*.8 | Ông ơi, cháu xin mượn tạm một bên ria mép của ông nhé!
+# giai
+CV rong+ | BI.noi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 TI.nhin.cm@1.25,-.45 =Con_diều@.1,.48*.8 | Còi vang. Hai đội trở lại đầu sân.
+CV trung | MI.dem.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Con_diều@.1,.48*.8 | Mít đi bên cạnh đếm nhịp cho cả hai.
+CV can | BI.chay.nn@0,0 =Con_diều@.63,.15*.8 | Lần này Bi chẳng cần chạy.
+CV can> | BI.lui.bt@0,0 =Con_diều@.6,-.35/1.3^bay1.2 | Cậu lùi chậm đến nỗi còn kịp nhìn thấy con châu chấu ngồi trên tay áo.
+CV rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 TI.nhin.cm@1.25,-.45 =Con_diều@.1,.48*.8 | Dải vàng khẽ rung. Con bướm chạm trước hay con cá chạm trước?
+CV trung | MI.noi.nn@-0.58,0 BI.nhin.cm@0.55,-.12 =Con_diều@.1,.48*.8 | Trọng tài mở lại đoạn phim.
+CV cao | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Con_diều@.1,.48*.8 | Đúng một khung hình, hai chiếc đuôi cùng quệt qua vạch vàng.
+# ket
+CV rong+ | BI.noi.bt@-0.58,0 TI.nhin.cm@0.55,-.12 =Máy_ảnh@.1,.48*.8 =Con_diều@.6,.1 | Thế là năm sau xóm có một chiếc diều hình bánh bao mọc cánh bướm.
+CV can | BI.nhin.bt@0,0 =Máy_ảnh@.63,.15*.8 | Ông hàng xóm nhìn bản vẽ hồi lâu,
+CV can | TI.noi.bt@0,0 =Máy_ảnh@.63,.15*.8 | hỏi sao ông chỉ còn một bên ria.
+CV trung> | BI.noi.bt@-0.58,0 TI.nhin.cm@0.55,-.12 =Máy_ảnh@.1,.48*.8 | Bi chưa biết đáp thế nào thì Mít kéo tay cậu.
+CV rong+ | BI.lui.bt@-0.58,0 TI.nhin.cm@0.55,-.12 =Máy_ảnh@.1,.48*.8 =Con_diều@.6,-.35/1.3^bay1.2 | Trên bãi, trọng tài vừa đi lùi vừa thu dây cờ.
+CV thap | TI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Máy_ảnh@.1,.48*.8 | Cả hàng cờ tí hon bay lên.
+CV thap | BI.chay.bt@-0.58,0 TI.nhin.cm@0.55,-.12 =Máy_ảnh@.1,.48*.8 | Lần này người chạy nhanh nhất bãi là bác trọng tài!
+# ket
+CV trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Còn muốn biết cả làng lấy gió ở đâu để thả diều,
+CV trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | mời bạn ghé YouTube xem Bi Đến Rồi,
+CV trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | tập ba, Tiếng ngáy làm gió!

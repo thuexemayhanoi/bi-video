@@ -1,0 +1,94 @@
+tap: 909
+ten: Bức tường cần nhịp chung
+tieude: Bức tường cần nhịp chung · Bi Đến Rồi
+mota: Cánh cửa bí mật trong bức tường chỉ mở khi hai người gõ cùng một nhịp. Xem thêm hoạt hình 3D giả tưởng hài hước Bi Đến Rồi: https://youtube.com/shorts/6dDoEK7Mn2Y
+tukhoa: bức tường cần nhịp chung, Bi Đến Rồi, hoạt hình 3D, truyện giả tưởng hài hước, luật lạ, phim ngắn hoạt hình Việt Nam
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #HoatHinhVietNam
+ghim: Xem Tập 9: Tiếng vọng mượn trên YouTube: https://youtube.com/shorts/6dDoEK7Mn2Y
+bia: BỨC TƯỜNG CẦN NHỊP CHUNG/BI ĐẾN RỒI
+bia_canh: 2
+bia_luc: .5
+bia_nang: .12
+# mo
+N13 rong+ | BI.noi.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Cửa_gỗ_mục@.1,.48*.8 | Bi áp tai vào bức tường nhà kho.
+N13 trung | BI.gocua.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Cửa_gỗ_mục@.1,.48*.8 "CỐC_CỐC"@0,-.6/2.0*.65 | Từ bên kia có tiếng gõ, cộc, cộc, cộc.
+N13 can | BI.gocua.nn@0,0 =Cửa_gỗ_mục@.63,.15*.8 "CỐC_CỐC"@0,-.6/2.0*.65 | Bi gõ lại ba tiếng. Bên kia im bặt.
+N13 trung> | BI.noi.nn@-0.58,0 ON.nhin.cm@0.55,-.12 =Cửa_gỗ_mục@.1,.48*.8 | Mít hỏi, có ai trong đấy không?
+N13 cao+ | BI.noi.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Cửa_gỗ_mục@.1,.48*.8 | Một giọng già nua đáp, có, đang tìm đường ra đây!
+N13 trung | ON.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Cửa_gỗ_mục@.1,.48*.8 | Hai đứa giật bắn mình. Ông hàng xóm ló đầu ra sau giá sách.
+N13 trung | ON.noi.nn@-0.58,0 BI.nhin.cm@0.55,-.12 =Cửa_gỗ_mục@.1,.48*.8 | Ông bị lạc giữa mấy thùng đồ của chính ông.
+# vd
+N13 rong+ | ON.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Tờ_lịch@.1,.48*.8 | Ông nhờ hai đứa tìm một hộp đồ chơi bằng gỗ,
+N13 trung | ON.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Tờ_lịch@.1,.48*.8 | ngày xưa ông hay mang ra sân đình biểu diễn.
+N13 can | ON.noi.bt@0,0 =Tờ_lịch@.63,.15*.8 | Tối nay cả xóm có hội.
+N13 trung> | ON.chay.nn@-0.58,0 BI.nhin.cm@0.55,-.12 =Tờ_lịch@.1,.48*.8 | Ông hứa cho các cháu xem món đồ biết chạy mà chẳng cần pin.
+N13 rong+ | BI.noi.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Tờ_lịch@.1,.48*.8 | Bi nhấc cuốn lịch cũ,
+N13 trung | ON.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Tờ_lịch@.1,.48*.8 | thấy bên dưới có hai dấu bàn tay in trên tường.
+N13 trung | BI.noi.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Tờ_lịch@.1,.48*.8 | Một lớn, một nhỏ. Chính giữa là cái khe mảnh như sợi chỉ.
+# bi
+N13 rong+ | BI.gocua.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Cửa_gỗ_mục@.1,.48*.8 "CỐC_CỐC"@0,-.6/2.0*.65 | Bi gõ vào dấu lớn. Bồm! Mít gõ vào dấu nhỏ.
+N13 trung | BI.gocua.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Cửa_gỗ_mục@.1,.48*.8 "CỐC_CỐC"@0,-.6/2.0*.65 | Tinh! Hai đứa thích quá, gõ loạn cả lên.
+N13 can | ON.chay.bt@0,0 =Cửa_gỗ_mục@.63,.15*.8 | Khe tường khẽ hé rồi đóng sập. Ông nghe tiếng chạy tới.
+N13 trung> | ON.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Cửa_gỗ_mục@.1,.48*.8 | À, cái tủ hai anh em ông làm hồi nhỏ!
+N13 rong+ | BI.gocua.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Cửa_gỗ_mục@.1,.48*.8 "CỐC_CỐC"@0,-.6/2.0*.65 | Chìa khóa của nó là một nhịp gõ.
+N13 trung | BI.noi.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Cửa_gỗ_mục@.1,.48*.8 "CỐC_CỐC"@0,-.6/2.0*.65 | Bi hỏi nhịp gì ạ? Ông nhíu mày.
+N13 trung | ON.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Cửa_gỗ_mục@.1,.48*.8 | Ông nhớ phần ông. Còn phần kia, phải hỏi em ông.
+# bi
+N13 rong+ | BI.gocua.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Phấn@.1,.48*.8 "CỐC_CỐC"@0,-.6/2.0*.65 | Mít nghĩ dấu tay to chắc phải gõ thật mạnh.
+N13 trung | BI.noi.th@-0.58,0 ON.nhin.cm@0.55,-.12 =Phấn@.1,.48*.8 | Cậu thử vỗ một cái rõ kêu.
+N13 cao | ON.lui.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Phấn@.1,.48*.8 | Bụi bám trên tấm lịch rơi xuống tóc hai đứa.
+N13 can> | BI.noi.bt@0,0 =Phấn@.63,.15*.8 | Bi cúi đầu phủi tóc, lỡ chạm nhẹ một ngón tay vào dấu nhỏ.
+N13 rong+ | BI.noi.nn@-0.58,0 ON.nhin.cm@0.55,-.12 =Phấn@.1,.48*.8 | Từ trong tường, một chiếc chốt tí hon nhích lên.
+N13 trung | ON.noi.nn@-0.58,0 BI.nhin.cm@0.55,-.12 =Phấn@.1,.48*.8 | Hai đứa thử lại. Chạm nhẹ vẫn được!
+N13 trung | ON.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Phấn@.1,.48*.8 | Ông bảo, ngày xưa em ông bé bằng nửa ông,
+N13 can> | BI.noi.nn@0,0 =Phấn@.63,.15*.8 | nếu phải thi xem ai khỏe thì em đã chẳng chịu chơi cùng rồi.
+# rac
+PK rong+ | ON.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Điện_thoại@.1,.48*.8 | Ông gọi điện.
+PK trung | BI.omb.ct@-0.58,0 ON.nhin.cm@0.55,-.12 =Điện_thoại@.1,.48*.8 | Bà cô ở xa nghe tới cái tủ liền cười nắc nẻ.
+PK can | ON.noi.nn@0,0 =Điện_thoại@.63,.15*.8 | Anh lại giấu đồ vào đó rồi quên hả?
+PK can> | BI.gocua.bt@0,0 =Điện_thoại@.63,.15*.8 "CỐC_CỐC"@0,-.6/2.0*.65 | Bà gõ thử lên mặt bàn. Cộc cộc, nghỉ, cộc.
+PK rong+ | BI.noi.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Điện_thoại@.1,.48*.8 | Ông làm theo. Bi đứng giữa, nghe bên nhanh bên chậm.
+PK trung | ON.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Điện_thoại@.1,.48*.8 | Qua điện thoại, tiếng bà lúc tới sớm, lúc tới muộn.
+PK trung | BI.noi.nn@-0.58,0 ON.nhin.cm@0.55,-.12 =Điện_thoại@.1,.48*.8 | Cánh cửa cứ hé đúng bằng bề dày cái bánh đa rồi khép lại.
+# khung
+DA rong+ | BI.noi.bt@-0.58,0 ON.nhin.cm@0.55,-.12 TR.nhin.cm@1.25,-.45 =Đèn_lồng@.1,.48*.8 | Ngoài sân, mấy dãy đèn đã sáng.
+DA trung | ON.gocua.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Đèn_lồng@.1,.48*.8 "CỐC_CỐC"@0,-.6/2.0*.65 | Mít đề nghị hai đứa thay ông bà gõ cùng một nhịp.
+DA can | BI.dem.bt@0,0 =Đèn_lồng@.63,.15*.8 | Bi nhận đếm. Một, hai, ba!
+DA trung> | BI.dem.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Đèn_lồng@.1,.48*.8 | Nhưng cứ hồi hộp là Bi đếm nhanh dần.
+DA rong+ | BI.chi.bt@-0.58,0 ON.nhin.cm@0.55,-.12 TR.nhin.cm@1.25,-.45 =Đèn_lồng@.1,.48*.8 | Đến lần thứ tư, Mít giơ hai tay đầu hàng.
+DA trung | ON.dem.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Đèn_lồng@.1,.48*.8 | Tớ mới tới ba, cậu đã đếm sang sáng mai rồi.
+DA trung | ON.ngoi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Đèn_lồng@.1,.48*.8 | Ông ngồi xuống chiếc ghế con, bảo thôi, để ông ra xin lỗi các bạn.
+# lang
+DA rong+ | ON.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Ghế_gỗ@.1,.48*.8 "CỐC_CỐC"@0,-.6/2.0*.65 | Chiếc ghế cập kênh. Cứ mỗi lần ông nhịp chân,
+DA trung | BI.noi.nn@-0.58,0 ON.nhin.cm@0.55,-.12 =Ghế_gỗ@.1,.48*.8 | nó lại kêu cộc cộc, nghỉ, cộc.
+DA can | BI.nhin.nn@-0.58,0 ON.nhin.cm@0.55,-.12 =Ghế_gỗ@.1,.48*.8 "CỐC_CỐC"@0,-.6/2.0*.65 | Bi nhìn dép ông. Lạ nhỉ, chân ông nhớ nhịp đấy!
+DA trung> | ON.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Ghế_gỗ@.1,.48*.8 | Ông bảo hồi bé bà cô thấp quá,
+DA can+ | ON.nhin.nn@0,0 =Ghế_gỗ@.63,.15*.8 | chẳng nhìn thấy tay ông vì cái tủ rộng.
+DA trung | ON.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Ghế_gỗ@.1,.48*.8 | Mỗi lần hai anh em chơi, bà chỉ ngó xuống chân.
+DA trung | ON.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Ghế_gỗ@.1,.48*.8 | Nói đến đây ông bỗng im. Ở đầu dây bên kia, bà cũng im.
+# nghi
+DA rong+ | BI.ngoi.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Cửa_gỗ@.1,.48*.8 "CỐC_CỐC"@0,-.6/2.0*.65 | Bi xin ông cứ nhịp chân như cũ. Cậu ngồi một bên, Mít ngồi bên kia.
+DA can | BI.dem.nn@0,0 =Cửa_gỗ@.63,.15*.8 | Cả hai cùng nhìn chiếc dép nâu, chẳng ai đếm nữa.
+DA can | ON.gocua.bt@0,0 =Cửa_gỗ@.63,.15*.8 "CỐC_CỐC"@0,-.6/2.0*.65 | Gót chạm đất hai lần. Hai đôi tay gõ hai tiếng.
+DA trung> | BI.noi.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Cửa_gỗ@.1,.48*.8 | Gót dừng. Cả kho lặng ngắt. Mũi dép hạ xuống. Cộc!
+DA rong+ | BI.noi.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Cửa_gỗ@.1,.48*.8 | Hai âm trầm bổng nhập thành một tiếng chuông trong veo.
+DA trung | ON.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Cửa_gỗ@.1,.48*.8 | Cánh cửa mở ra từ chính giữa.
+# giai
+N13 rong+ | BI.di.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 | Bên trong có hai con rối tí hon đi guốc.
+N13 trung | ON.di.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 | Ông vặn dây cót, chúng bước cạnh nhau.
+N13 can | ON.chay.bt@0,0 =Hộp_quà@.63,.15*.8 | Con lớn đi một bước dài, con nhỏ chạy hai bước ngắn,
+N13 trung> | BI.noi.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 | rồi cùng dậm chân. Bà cô trên điện thoại bảo,
+N13 rong+ | BI.di.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 "CỐC_CỐC"@0,-.6/2.0*.65 | hồi ấy anh đi đâu cũng đợi em đúng một nhịp như thế.
+N13 trung | ON.chay.ct@-0.58,0 BI.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 | Ông cười, bây giờ em kể chuyện nhanh quá, toàn anh phải chạy theo.
+# ket
+DA rong+ | BI.gocua.bt@-0.58,0 ON.nhin.cm@0.55,-.12 TR.nhin.cm@1.25,-.45 =Tủ_kệ@.1,.48*.8 "CỐC_CỐC"@0,-.6/2.0*.65 | Tối ấy, hai con rối vừa cúi chào thì cả sân đình gõ tay theo nhịp.
+DA trung | BI.noi.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Tủ_kệ@.1,.48*.8 | Mít quay sang hỏi, Bi ơi, cậu có đóng tủ chưa?
+DA can | BI.gat.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Tủ_kệ@.1,.48*.8 | Bi gật. Tớ còn cất giúp ông một thứ quan trọng lắm.
+DA trung> | ON.noi.nn@-0.58,0 BI.nhin.cm@0.55,-.12 =Tủ_kệ@.1,.48*.8 | Thứ gì? Đôi dép nâu, để ông khỏi mất.
+DA rong+ | BI.noi.nn@-0.58,0 ON.nhin.cm@0.55,-.12 TR.nhin.cm@1.25,-.45 =Tủ_kệ@.1,.48*.8 | Hai đứa quay lại.
+DA can | ON.nhin.bt@0,0 =Tủ_kệ@.63,.15*.8 | Ông đang đứng chân trần, nhìn hai bàn tay mình.
+DA trung | ON.votay.th@-0.58,0 BI.nhin.cm@0.55,-.12 =Tủ_kệ@.1,.48*.8 | Thôi được, đêm nay cả xóm về nhà ông vỗ tay thêm một lượt!
+# ket
+DA trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Có lần Bi gọi mãi mà tiếng vọng chỉ trả lời người khác.
+DA trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Bạn ghé YouTube xem Bi Đến Rồi,
+DA trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | tập chín, Tiếng vọng mượn nhé!

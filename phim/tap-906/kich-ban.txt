@@ -1,0 +1,93 @@
+tap: 906
+ten: Tiệm cho thuê bóng mát
+tieude: Tiệm cho thuê bóng mát · Bi Đến Rồi
+mota: Quầy hàng cho thuê một mảnh bóng mát nhỏ có thể mang đi, hết hạn sẽ tự trở về quầy. Xem thêm hoạt hình 3D giả tưởng hài hước Bi Đến Rồi: https://youtube.com/shorts/evelHdl1udM
+tukhoa: tiệm cho thuê bóng mát, Bi Đến Rồi, hoạt hình 3D, truyện giả tưởng hài hước, luật lạ, phim ngắn hoạt hình Việt Nam
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #HoatHinhVietNam
+ghim: Xem Tập 6: Tiếng cười mua kẹo trên YouTube: https://youtube.com/shorts/evelHdl1udM
+bia: TIỆM CHO THUÊ BÓNG MÁT/BI ĐẾN RỒI
+bia_canh: 2
+bia_luc: .5
+bia_nang: .12
+# mo
+CV rong+ | ON.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Ghế_đá@.1,.48*.8 "BÓNG_MÁT"@0,-.5/2*.65 | Đúng mười hai giờ trưa, một cái bóng đen chui ra từ dưới mông ông hàng xóm,
+CV trung | ON.chay.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Ghế_đá@.1,.48*.8 | gập làm tư rồi bỏ chạy. Ông xách dép đuổi theo.
+CV can | BI.noi.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Ghế_đá@.1,.48*.8 "BÓNG_MÁT"@0,-.5/2*.65 | Bi ơi, giữ hộ ông cái bóng!
+CV trung> | BI.noi.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Ghế_đá@.1,.48*.8 | Bi chặn được nó ngay quầy nước.
+CV rong+ | BI.gat.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Ghế_đá@.1,.48*.8 | Cô bán hàng xem chiếc tem dưới góc rồi lắc đầu.
+CV trung | ON.di.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Ghế_đá@.1,.48*.8 | Hết giờ rồi cháu. Cái này còn phải đi che đám cưới.
+# vd
+CH rong+ | BI.noi.bt@-0.58,0 BR.nhin.cm@0.55,-.12 =Quầy_cho_thuê@.1,.48*.8 "BÓNG_MÁT"@0,-.5/2*.65 | Mùa hè năm ấy, xóm Bi mở tiệm cho thuê bóng mát.
+CH trung | BI.noi.bt@-0.58,0 BR.nhin.cm@0.55,-.12 =Quầy_cho_thuê@.1,.48*.8 "BÓNG_MÁT"@0,-.5/2*.65 | Bóng cây bàng có chấm nắng li ti.
+CH can | BR.ngoi.bt@0,0 =Quầy_cho_thuê@.63,.15*.8 "BÓNG_MÁT"@0,-.5/2*.65 | Bóng mái hiên vuông vức, ngồi ăn bún rất tiện.
+CH thap> | BI.noi.bt@-0.58,0 BR.nhin.cm@0.55,-.12 =Quầy_cho_thuê@.1,.48*.8 "BÓNG_MÁT"@0,-.5/2*.65 | Đắt nhất là bóng cây dừa. Có cả tiếng lá xào xạc bên tai.
+CH rong+ | BI.noi.bt@-0.58,0 BR.nhin.cm@0.55,-.12 =Quầy_cho_thuê@.1,.48*.8 | Bố thuê một lần, ngủ ngon đến nỗi lúc tỉnh dậy
+CH trung | BR.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Quầy_cho_thuê@.1,.48*.8 | cứ hỏi mẹ sao đi biển mà quên mang quần bơi.
+# bi
+CH rong+ | BI.noi.bt@-0.58,0 BR.nhin.cm@0.55,-.12 =Hũ_tiền_xu@.1,.48*.8 "BÓNG_MÁT"@0,-.5/2*.65 | Bi có vừa đủ tiền thuê một ô bóng nhỏ trong mười phút.
+CH trung | BI.an.bt@-0.58,0 BR.nhin.cm@0.55,-.12 =Hũ_tiền_xu@.1,.48*.8 | Cậu đặt lên ghế đá đợi Mít tập văn nghệ về.
+CH can | BR.noi.bt@0,0 =Hũ_tiền_xu@.63,.15*.8 | Lúc đi, Mít đã dặn, nhớ giữ cho tớ một chỗ nhé,
+CH trung> | BI.noi.bt@-0.58,0 BR.nhin.cm@0.55,-.12 =Hũ_tiền_xu@.1,.48*.8 | tớ mang kem cho hai đứa.
+CH rong+ | BI.noi.bt@-0.58,0 BR.nhin.cm@0.55,-.12 =Hũ_tiền_xu@.1,.48*.8 | Bi vuốt bốn góc thật phẳng.
+CH trung | BR.ngoi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Hũ_tiền_xu@.1,.48*.8 "BÓNG_MÁT"@0,-.5/2*.65 | Cái bóng vừa bằng hai bạn ngồi sát vai,
+CH trung | BI.noi.bt@-0.58,0 BR.nhin.cm@0.55,-.12 =Hũ_tiền_xu@.1,.48*.8 | còn thừa một khoảng bé xíu đủ để đặt hộp kem.
+# bi
+CH rong+ | BI.cam.bt@-0.58,0 BR.nhin.cm@0.55,-.12 =Đồng_hồ_bấm_giờ@.1,.48*.8 | Trước khi đi, cô chủ còn đưa Bi một tờ vé có hình mặt trời.
+CH trung | BI.noi.nn@-0.58,0 BR.nhin.cm@0.55,-.12 =Đồng_hồ_bấm_giờ@.1,.48*.8 | Cứ qua một phút, một tia nắng trên vé lại biến mất.
+CH can | BR.noi.bt@0,0 =Đồng_hồ_bấm_giờ@.63,.15*.8 | Cô bảo còn đúng một tia thì nhớ đứng dậy,
+CH trung> | BI.noi.bt@-0.58,0 BR.nhin.cm@0.55,-.12 =Đồng_hồ_bấm_giờ@.1,.48*.8 "BÓNG_MÁT"@0,-.5/2*.65 | bóng nhà cô đúng giờ lắm.
+CH rong+ | BI.ngoi.bt@-0.58,0 BR.nhin.cm@0.55,-.12 =Đồng_hồ_bấm_giờ@.1,.48*.8 | Bi hỏi, thế nếu cháu chỉ ngồi một nửa,
+CH trung | BR.noi.nn@-0.58,0 BI.nhin.cm@0.55,-.12 =Đồng_hồ_bấm_giờ@.1,.48*.8 | nửa kia để trống thì có được gấp đôi thời gian không?
+CH trung | BI.omb.ct@-0.58,0 BR.nhin.cm@0.55,-.12 =Đồng_hồ_bấm_giờ@.1,.48*.8 | Cô cười, nếu cháu ăn nửa que kem,
+CH can> | BI.noi.nn@0,0 =Đồng_hồ_bấm_giờ@.63,.15*.8 | nửa còn lại có chịu đợi cháu mà không tan không nào?
+# rac
+CV rong+ | BI.di.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Ghế_đá@.1,.48*.8 | Một bà cụ xách làn đi qua.
+CV trung | BI.noi.nn@-0.58,0 ON.nhin.cm@0.55,-.12 =Ghế_đá@.1,.48*.8 | Cháu cho bà nghỉ nhờ một phút được không?
+CV can | BI.cam.bt@0,0 =Ghế_đá@.63,.15*.8 | Bi nhích sang. Bác đưa thư xin nhờ góc đặt túi.
+CV trung> | ON.noi.nn@-0.58,0 BI.nhin.cm@0.55,-.12 =Ghế_đá@.1,.48*.8 "BÓNG_MÁT"@0,-.5/2*.65 | Ông hàng xóm vừa mất bóng cũng rón rén đặt một bàn chân vào.
+CV rong+ | BI.ngoi.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Ghế_đá@.1,.48*.8 | Đến phút thứ năm, Bi ngồi ngoài nắng,
+CV trung | ON.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Ghế_đá@.1,.48*.8 "BÓNG_MÁT"@0,-.5/2*.65 | trong bóng chỉ còn đúng một ngón chân cái của cậu.
+CV trung | BI.noi.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Ghế_đá@.1,.48*.8 | Cậu ngoắc ngón chân đánh dấu chỗ cho Mít.
+# khung
+QT rong+ | BI.chi.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Tấm_bảng_viết_tay@.1,.48*.8 | Mít xuất hiện ở cuối phố, hai tay giơ hai que kem.
+QT trung | BI.noi.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Tấm_bảng_viết_tay@.1,.48*.8 "BÓNG_MÁT"@0,-.5/2*.65 | Cùng lúc, góc bóng bắt đầu cong lên.
+QT can | BI.noi.bt@0,0 =Tấm_bảng_viết_tay@.63,.15*.8 "BÓNG_MÁT"@0,-.5/2*.65 | Bi cuống quýt lấy dép chặn. Cái bóng luồn qua quai dép,
+QT trung> | BI.an.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Tấm_bảng_viết_tay@.1,.48*.8 | cuộn tròn như chiếc bánh quế, lăn về quầy.
+QT rong+ | BI.ngoi.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Tấm_bảng_viết_tay@.1,.48*.8 | Mọi người ngơ ngác ngồi giữa nắng. Kem chảy xuống tay Mít từng giọt.
+QT can | BI.ngoi.bt@0,0 =Tấm_bảng_viết_tay@.63,.15*.8 | Cậu nhìn chỗ ngồi Bi đã hứa giữ.
+QT trung | BI.noi.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Tấm_bảng_viết_tay@.1,.48*.8 | Ờ, rộng thật đấy, rộng cả cái sân.
+# lang
+CH rong+ | BI.chay.bt@-0.58,0 BR.nhin.cm@0.55,-.12 =Quầy_cho_thuê@.1,.48*.8 | Hai bạn chạy đi thuê tiếp. Hết sạch. Cô bán hàng lật sổ.
+CH trung | BI.noi.bt@-0.58,0 BR.nhin.cm@0.55,-.12 =Quầy_cho_thuê@.1,.48*.8 "BÓNG_MÁT"@0,-.5/2*.65 | Bóng cây bàng đang che sân bóng, bóng mái hiên bận che hàng chè.
+CH can | BR.noi.bt@0,0 =Quầy_cho_thuê@.63,.15*.8 "BÓNG_MÁT"@0,-.5/2*.65 | Chỉ còn một rổ bóng vụn.
+CH trung> | BI.noi.bt@-0.58,0 BR.nhin.cm@0.55,-.12 =Quầy_cho_thuê@.1,.48*.8 "BÓNG_MÁT"@0,-.5/2*.65 | Toàn những mẩu người ta cắt bỏ khi may bóng theo kích thước.
+CH rong+ | BI.noi.bt@-0.58,0 BR.nhin.cm@0.55,-.12 =Quầy_cho_thuê@.1,.48*.8 | Mỗi mẩu bé bằng bàn tay, có cái còn thủng lỗ.
+CH trung | BI.cam.bt@-0.58,0 BR.nhin.cm@0.55,-.12 =Quầy_cho_thuê@.1,.48*.8 | Bi cầm một miếng tròn úp lên que kem.
+CH trung | BI.cam.nn@-0.58,0 BR.nhin.cm@0.55,-.12 =Quầy_cho_thuê@.1,.48*.8 | Mít cầm miếng còn lại che tay bạn.
+# nghi
+CV rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 ON.nhin.cm@1.25,-.45 =Ghế_đá@.1,.48*.8 | Bà cụ nhận ra trò này.
+CV trung | BI.an.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Ghế_đá@.1,.48*.8 | Ngày trước bà vẫn may chăn từ vải thừa.
+CV can | MI.cam.bt@0,0 =Ghế_đá@.63,.15*.8 | Bà nhờ bác đưa thư xếp những miếng vuông thành hàng.
+CV trung> | ON.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Ghế_đá@.1,.48*.8 | Ông hàng xóm chuyên tìm chỗ nào hở thì đặt chân đánh dấu.
+CV rong+ | BI.ngoi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 ON.nhin.cm@1.25,-.45 =Ghế_đá@.1,.48*.8 | Bi có tài ngồi nhích từng tí,
+CV trung | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Ghế_đá@.1,.48*.8 | cậu lách giữa mọi người, ghép từng mảnh nhỏ cho kín.
+CV trung | BI.noi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Ghế_đá@.1,.48*.8 | Mỗi lần hai mép chạm nhau, chúng dính lại kêu đánh tách.
+# giai
+CV rong+ | BI.nhin.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Ghế_đá@.1,.48*.8 "BÓNG_MÁT"@0,-.5/2*.65 | Từ trên nhìn xuống, chiếc bóng chắp vá giống hệt con cá khổng lồ.
+CV can | BI.noi.bt@0,0 =Ghế_đá@.63,.15*.8 | Hai cái lỗ tròn thành đôi mắt.
+CV can | ON.noi.bt@0,0 =Ghế_đá@.63,.15*.8 | Mít chia kem vào mấy cái cốc nhỏ.
+CV trung> | ON.ngoi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Ghế_đá@.1,.48*.8 | Ông hàng xóm ngồi ở đuôi cá,
+CV rong+ | BI.chay.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Ghế_đá@.1,.48*.8 | băn khoăn hỏi cô chủ, mấy giờ thì con này chạy về?
+CV trung | ON.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Ghế_đá@.1,.48*.8 | Cô ngẫm nghĩ. Mỗi mảnh còn một hạn khác nhau.
+CV trung | ON.ngoi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Ghế_đá@.1,.48*.8 | Chắc ông ngồi nhích dần về phía đầu là vừa.
+# ket
+CV rong+ | ON.noi.nn@-0.58,0 BI.nhin.cm@0.55,-.12 =Ghế_đá@.1,.48*.8 | Quả nhiên, đuôi cá biến mất trước. Ông nhích lên.
+CV trung | BI.cam.nn@-0.58,0 ON.nhin.cm@0.55,-.12 =Ghế_đá@.1,.48*.8 | Vây cá biến mất, bác đưa thư nhích theo.
+CV can | ON.ngoi.bt@0,0 =Ghế_đá@.63,.15*.8 | Cuối cùng cả nhóm ngồi sát vai quanh hai que kem đã trơ cán.
+CV trung> | BI.gat.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Ghế_đá@.1,.48*.8 | Bi hỏi Mít, lần sau mình góp tiền thuê chung nhé? Mít gật.
+CV thap+ | ON.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Ghế_đá@.1,.48*.8 "BÓNG_MÁT"@0,-.5/2*.65 | Riêng ông nhất định đòi đặt trước một cái bóng thật dài.
+CV trung | ON.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Ghế_đá@.1,.48*.8 | Để làm gì ạ?
+CV cao | ON.an.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Ghế_đá@.1,.48*.8 | Để lần sau ông ngủ trưa còn có đường lăn theo!
+# ket
+CV trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Xóm Bi còn có tiệm kẹo chỉ nhận tiếng cười.
+CV trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Ghé YouTube tìm Bi Đến Rồi, tập sáu, Tiếng cười mua kẹo nhé!

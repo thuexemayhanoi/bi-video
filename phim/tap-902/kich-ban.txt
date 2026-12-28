@@ -1,0 +1,95 @@
+tap: 902
+ten: Búng tay làm vật mềm
+tieude: Búng tay làm vật mềm · Bi Đến Rồi
+mota: Mỗi lần búng tay, một vật cứng trong tầm nhìn mềm như gối trong mười giây. Xem thêm hoạt hình 3D giả tưởng hài hước Bi Đến Rồi: https://youtube.com/shorts/76YzvMh3EqI
+tukhoa: búng tay làm vật mềm, Bi Đến Rồi, hoạt hình 3D, truyện giả tưởng hài hước, luật lạ, phim ngắn hoạt hình Việt Nam
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #HoatHinhVietNam
+ghim: Xem Tập 2: Hắt hơi ra màu trên YouTube: https://youtube.com/shorts/76YzvMh3EqI
+bia: BÚNG TAY LÀM VẬT MỀM/BI ĐẾN RỒI
+bia_canh: 2
+bia_luc: .5
+bia_nang: .12
+# mo
+SN rong+ | BI.noi.nn@-0.58,0 MI.nhin.cm@0.55,-.12 BO.nhin.cm@1.25,-.45 =Bàn_ăn@.1,.48*.8 | Có ai thấy cái bánh sinh nhật của ông đâu không?
+SN can | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bàn_ăn@.1,.48*.8 | Bi chỉ vào cái bàn trống trơn. Mít lấy ngón tay ấn thử.
+SN can | MI.noi.bt@0,0 =Bàn_ăn@.5,.1^nho.82^run | Cả mặt bàn lún xuống, rồi phập phồng như có ai đang thở.
+SN trung> | BI.an.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bàn_ăn@.1,.48*.8 | Từ giữa tấm khăn trải bàn trắng tinh,
+SN rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 BO.nhin.cm@1.25,-.45 =Bàn_ăn@.1,.48*.8 | một quả dâu đỏ tươi từ từ nhô lên.
+SN trung | BO.di.nn@-0.58,0 BI.nhin.cm@0.55,-.12 =Bàn_ăn@.1,.48*.8 | Bố hốt hoảng, ai lại đem bánh đi trồng thế này?
+# vd
+BE rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bút_chì@.5,.1^nho.82^run | Sáng nay Bi vừa học được cách búng tay.
+BE can | BI.nhin.bt@0,0 =Bút_chì@.5,.1^nho.82^run | Tách một cái, thứ cứng mà cậu đang nhìn sẽ mềm như gối đúng mười giây.
+BE can | MI.nhin.bt@0,0 =Bút_chì@.5,.1^nho.82^run | Cậu nhìn cái thước, búng thử. Thước cong thành hình con tôm.
+BE trung> | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Bút_chì@.1,.48*.8 | Mít lấy nó đo cái cốc tròn, vừa khít!
+BE rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bút_chì@.1,.48*.8 | Mười giây sau, thước thẳng đơ,
+BE thap | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Bút_chì@.1,.48*.8 | hất tung tờ giấy ghi chữ bí mật lên trán ông hàng xóm.
+# bi
+SN rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 ME.nhin.cm@1.25,-.45 =Thiệp_cảm_ơn@.1,.48*.8 | Ông gỡ tờ giấy xuống.
+SN trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Thiệp_cảm_ơn@.1,.48*.8 | Bí mật gì đấy? Bi nhanh trí đáp,
+SN can | MI.om.nn@0,0 =Thiệp_cảm_ơn@.63,.15*.8 | bí mật là hôm nay chúng cháu chẳng tổ chức gì cho ông cả.
+SN thap> | BI.gat.nn@-0.58,0 MI.nhin.cm@0.55,-.12 =Thiệp_cảm_ơn@.1,.48*.8 | Ông gật gù, vậy ông cũng chẳng mặc chiếc áo đẹp nhất để sang đâu.
+SN rong+ | MI.di.bt@-0.58,0 BI.nhin.cm@0.55,-.12 ME.nhin.cm@1.25,-.45 =Thiệp_cảm_ơn@.1,.48*.8 | Ông đi rồi, Mít mới thở phào.
+SN trung | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Thiệp_cảm_ơn@.1,.48*.8 | Cả xóm đang chuẩn bị mừng sinh nhật ông.
+SN trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Thiệp_cảm_ơn@.1,.48*.8 | Riêng Bi được giao một việc cực kỳ đơn giản. Đứng trông bánh.
+# rac
+SN rong+ | BI.di.bt@-0.58,0 ON.nhin.cm@0.55,-.12 ME.nhin.cm@1.25,-.45 =Bánh_sinh_nhật@.1,.48*.8 | Bi tập điệu múa chúc mừng. Một bước sang trái,
+SN trung | BI.di.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Bánh_sinh_nhật@.5,.1^nho.82^run | một bước sang phải, xoay người rồi búng tay.
+SN can | ON.nhin.bt@0,0 =Bánh_sinh_nhật@.63,.15*.8 | Lúc xoay xong cậu nhìn đúng cái bàn.
+SN trung> | BI.an.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Bánh_sinh_nhật@.1,.48*.8 | Thế là nguyên cái bánh chìm nghỉm trong tấm khăn.
+SN rong+ | ME.an.bt@-0.58,0 BI.nhin.cm@0.55,-.12 ON.nhin.cm@1.25,-.45 =Bánh_sinh_nhật@.1,.48*.8 | Mẹ kịp nhấc hai mép khăn lên, bố đỡ lấy khay.
+SN trung | ON.noi.nn@-0.58,0 BI.nhin.cm@0.55,-.12 =Bánh_sinh_nhật@.1,.48*.8 | Vừa đủ mười giây, bàn cứng lại. Bánh vẫn còn nguyên,
+SN can | ON.nhin.bt@0,0 =Bánh_sinh_nhật@.63,.15*.8 | chỉ có ông bằng kem trên mặt bánh nằm ngửa nhìn trời.
+# khung
+SN rong+ | MI.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 ON.nhin.cm@1.25,-.45 =Gối@.5,.1^nho.82^run | Mít bảo để tớ làm nhạc đệm cho, cậu đừng búng nữa.
+SN trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Gối@.1,.48*.8 | Tách! Cái ghế mây bên cạnh lập tức
+SN can | MI.noi.bt@0,0 =Gối@.63,.15*.8 | rũ xuống như miếng bánh đa nhúng nước.
+SN thap> | ON.di.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Gối@.1,.48*.8 | Đúng khi ấy ông mặc chiếc áo đẹp nhất đi sang.
+SN rong+ | BI.ngoi.bt@-0.58,0 ON.nhin.cm@0.55,-.12 MI.nhin.cm@1.25,-.45 =Gối@.5,.1^nho.82^run | Bi kéo ghế mềm sang một bên, mời ông ngồi ghế đá.
+SN trung | ON.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Gối@.1,.48*.8 | Ông liếc chiếc ghế mây.
+SN trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Gối@.1,.48*.8 | Năm nay các cháu còn làm được cả món ghế hấp à?
+# khung
+SN rong+ | ON.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 | Ông chìa ra một gói giấy, bảo quà cho hai đứa.
+SN trung | BI.om.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 | Bi ngạc nhiên, hôm nay sinh nhật ông cơ mà.
+SN can | ON.noi.bt@0,0 =Hộp_quà@.63,.15*.8 | Ông nháy mắt. Thì ông cũng muốn xem hai đứa mở quà chứ.
+SN trung> | BI.noi.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 | Bên trong là hai con quay gỗ,
+SN rong+ | BI.noi.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 | mỗi con khắc một chữ cái. Mít thử xoay.
+SN trung | ON.di.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 | Con quay đi một vòng rồi chạm đúng mũi giày ông.
+SN trung | ON.omb.ct@-0.58,0 BI.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 | Ông cười, hồi nhỏ ông cũng hay làm
+SN can> | BI.noi.bt@0,0 =Hộp_quà@.63,.15*.8 | đồ chơi bằng tay như các cháu bây giờ.
+# lang
+PK rong+ | BI.noi.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 | Đến giờ tặng quà, Mít bê ra chiếc hộp gỗ nhỏ.
+PK trung | BI.noi.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 | Nắp hộp bị kẹt.
+PK can | ON.day.nn@0,0 =Hộp_quà@.63,.15*.8 | Mẹ thử kéo, bố thử xoay, chẳng ai mở được.
+PK trung> | BI.noi.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 | Bên trong là món quà cả xóm góp suốt một tháng.
+PK rong+ | ON.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 | Ông bảo, thôi để mai ông mang về sửa.
+PK trung | BI.noi.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 | Nhưng Bi biết nếu để tới mai thì có một người
+PK trung | ON.noi.nn@-0.58,0 BI.nhin.cm@0.55,-.12 =Hộp_quà@.1,.48*.8 | sẽ chẳng kịp xem ông mở quà. Trên màn hình điện thoại,
+PK can> | BI.noi.bt@0,0 =Hộp_quà@.63,.15*.8 | bà đang vẫy tay từ chuyến tàu sắp chui vào hầm.
+# nghi
+PK rong+ | BI.gat.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bút_chì@.1,.48*.8 | Bi nhìn cái hộp rồi nhìn tay mình. Mít lắc đầu quầy quậy.
+PK trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bút_chì@.5,.1^nho.82^run | Cậu mà làm mềm cả món quà thì sao?
+PK can | BI.nhin.bt@0,0 =Bút_chì@.63,.15*.8 | Bi nhặt chiếc bút có nắp nhựa. Cậu chỉ nhìn phần nắp.
+PK trung> | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bút_chì@.5,.1^nho.82^run | Tách! Nắp mềm oặt, thân bút vẫn cứng.
+PK rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bút_chì@.1,.48*.8 | Bi quay sang nhờ bố giữ hộp,
+PK trung | MI.dem.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Bút_chì@.1,.48*.8 | mẹ cầm điện thoại, Mít đếm thật chậm.
+PK trung | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 =Bút_chì@.1,.48*.8 | Còn ông ạ, xin ông đừng hỏi gì trong mười giây tới!
+# giai
+PK rong+ | BI.noi.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Ảnh_gia_đình@.1,.48*.8 | Tách! Mép nắp gỗ uốn lên như vành mũ.
+PK trung | ON.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Ảnh_gia_đình@.1,.48*.8 | Bố nhẹ nhàng lấy ra một cuốn sổ bé xíu. Ông lật trang đầu,
+PK can | ON.ngoi.bt@0,0 =Ảnh_gia_đình@.63,.15*.8 | thấy bức ảnh mình hồi còn trẻ, ngồi sửa xe trước cửa nhà.
+PK trung> | ON.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Ảnh_gia_đình@.1,.48*.8 | Lật thật nhanh, ông trong ảnh nhấc tay vẫy chào.
+PK rong+ | BI.noi.nn@-0.58,0 ON.nhin.cm@0.55,-.12 =Ảnh_gia_đình@.1,.48*.8 | Sang trang cuối, bà trong ảnh cũng vẫy lại.
+PK trung | ON.omb.ct@-0.58,0 BI.nhin.cm@0.55,-.12 =Ảnh_gia_đình@.1,.48*.8 | Trên điện thoại bà cười, thấy chưa,
+PK trung | ON.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Ảnh_gia_đình@.1,.48*.8 | lần này ông chịu chụp ảnh chung với tôi rồi nhé!
+# ket
+SN rong+ | BI.noi.bt@-0.58,0 MI.nhin.cm@0.55,-.12 ON.nhin.cm@1.25,-.45 =Bánh_sinh_nhật@.1,.48*.8 | Tàu vào hầm, màn hình tối đi.
+SN trung | ON.ngoi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 =Bánh_sinh_nhật@.1,.48*.8 | Ông vẫn ngồi lật cuốn sổ thêm mấy lượt.
+SN can | ON.noi.bt@0,0 =Bánh_sinh_nhật@.63,.15*.8 | Đến khi cả xóm hát xong, ông ước một điều rồi thổi nến.
+SN trung> | BI.noi.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Bánh_sinh_nhật@.1,.48*.8 | Bi tò mò hỏi, ông ước gặp bà sớm ạ?
+SN rong+ | ON.noi.bt@-0.58,0 BI.nhin.cm@0.55,-.12 MI.nhin.cm@1.25,-.45 =Bánh_sinh_nhật@.1,.48*.8 | Ông bảo, bà mai về rồi. Ông ước con tập được tiết mục khác.
+SN trung | BI.noi.bt@-0.58,0 ON.nhin.cm@0.55,-.12 =Bánh_sinh_nhật@.5,.1^nho.82^run | Bi ngơ ngác. Ông chỉ xuống dưới. Cái ghế đá vừa mềm.
+SN can | ON.ngoi.bt@0,0 =Bánh_sinh_nhật@.63,.15*.8 | Ông đang ngồi thấp hơn mặt bàn đúng một cái đầu!
+# ket
+SN trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Còn một lần Bi chỉ hắt hơi mà cả lớp đổi màu.
+SN trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Tìm Bi Đến Rồi trên YouTube,
+SN trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | xem tập hai, Hắt hơi ra màu nhé!
