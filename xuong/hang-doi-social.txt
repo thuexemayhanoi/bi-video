@@ -1,5 +1,2 @@
-# Retry only held episodes after first 20 renders and QA.
+# Retry only episode 905 after validated phrase-boundary fallback.
 905
-906
-912
-918
