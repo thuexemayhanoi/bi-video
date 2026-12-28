@@ -224,6 +224,9 @@ def main(thu, tam=None):
                 q['may']['kieu'] = 'trung'
     (tam / 'loi.txt').write_text('\n\n'.join(' '.join(sach(C[k]['loi']) for k in a) for a in R) + '\n', 'utf8'); co = (tam / 'giong.json').exists()
     dat, het = canh_giong(C, R, tam) if co else uoc(C, R); duoi = float(D.get('duoi', 1.4)); dai = math.ceil((het + duoi) * 15) / 15
+    # Preserve narration and minimum 150 s on rerenders of held episodes 906 and 918.
+    if tap in (906, 918) and co and dai < 150:
+        dai = 150.0
     for i, q in enumerate(C): q['t'] = 0. if i == 0 else round(max(0, q['tu'][0][1] - .07) * 15) / 15 if q['tu'] else None
     for i, q in enumerate(C):
         b = C[i + 1]['t'] if i + 1 < len(C) else dai; q['khung'] = max(2, int(round((b - q['t']) * 30))); q['giay'] = round(q['khung'] / 30, 4); q['i'] = i
