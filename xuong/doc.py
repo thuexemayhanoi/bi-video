@@ -9,6 +9,9 @@ for d in map(pathlib.Path, sys.argv[1:]):
     # Keep approved voice/QA thresholds; try extra seeds only for new social episodes.
     tap = json.loads((d / 'phim.json').read_text('utf8')).get('tap', 0) if (d / 'phim.json').exists() else 0
     dg.N['seed'] = seed_goc + [11, 23, 47, 61, 73, 89, 101, 113] if 901 <= int(tap) <= 920 else seed_goc
+    # A retry of the held episodes gets more candidates, not weaker QA.
+    if int(tap) in (905, 906, 912):
+        dg.N['seed'] += [127, 139, 151, 163, 179, 191, 211, 223, 239, 251, 263, 277, 293, 307, 317, 331, 347, 359, 373, 389, 401, 419, 431, 443]
     t0 = time.time(); kho = d / 'cum'; kho.mkdir(exist_ok=True); phan, moc, t = [], [], 0.; L = [q.strip() for q in (d / 'loi.txt').read_text('utf8').split('\n\n') if q.strip()]
     for i, chu in enumerate(L):
         h = hashlib.md5((khoa + chu).encode()).hexdigest()[:14]; f = kho / f'{h}.npy'
