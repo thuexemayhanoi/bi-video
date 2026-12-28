@@ -34,6 +34,28 @@ for d in map(pathlib.Path, sys.argv[1:]):
                     if lech <= dg.CH['lech_f0_toi_da_nua_cung'] and giong_mau >= dg.CH['giong_mau_toi_thieu'] and sai <= dg.CH['sai_loi_toi_da']:
                         x, kq = joined, dict(seed=[k['seed'] for _, k in clips], f0=round(f0), giong_mau=round(giong_mau, 2), sai_loi=round(sai, 2), dat=True, phrase_join=True, phrase_qa=[k for _, k in clips])
                         break
+            # Final narrowly scoped retry: punctuation/prosody only; words remain unchanged.
+            # Keep the original text and require the same exact reference ASR/speaker/pitch gates.
+            if int(tap) == 905 and chu == 'Mít kê ghế lên, úp chiếc mũ len che kín dòng chữ.' and not kq['dat']:
+                temperature0 = dg.N['temperature']; seeds0 = dg.N['seed']
+                try:
+                    dg.N['seed'] = seed_goc + [449, 457, 463, 479, 487, 499, 503, 509, 521, 523, 541, 547, 557, 563, 569, 571]
+                    variants = (chu, 'Mít kê ghế lên. Úp chiếc mũ len che kín dòng chữ.', 'Mít kê ghế lên; úp chiếc mũ len che kín dòng chữ.')
+                    for temperature in (max(.1, temperature0 * .8), min(1.0, temperature0 * 1.15), temperature0):
+                        dg.N['temperature'] = temperature
+                        for variant in variants:
+                            candidate, result = dg.doc_cau(may, giong, mau, asr, lex, tp.to_spoken(variant, lex))
+                            f0 = dg.cao_do(candidate)
+                            lech = abs(12 * np.log2(f0 / dg.CH['f0_hz'])) if f0 else 99
+                            giong_mau = float(mau @ may.speaker_embedding(candidate))
+                            sai = dg.aq.cer(may.norm(tp.to_spoken(chu, lex)), may.norm(tp.to_spoken(asr.transcribe(candidate, SR), lex)))
+                            if lech <= dg.CH['lech_f0_toi_da_nua_cung'] and giong_mau >= dg.CH['giong_mau_toi_thieu'] and sai <= dg.CH['sai_loi_toi_da']:
+                                x, kq = candidate, dict(seed=result['seed'], f0=round(f0), giong_mau=round(giong_mau, 2), sai_loi=round(sai, 2), dat=True, prosody_retry=True, temperature=temperature)
+                                break
+                        if kq['dat']: break
+                finally:
+                    dg.N['temperature'] = temperature0
+                    dg.N['seed'] = seeds0
             np.save(f, x)
             (kho / f'{h}.json').write_text(json.dumps(kq), 'utf8')
         if phan: phan.append(np.zeros(int(.3 * SR), np.float32)); t += .3
