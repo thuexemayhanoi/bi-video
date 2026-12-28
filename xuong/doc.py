@@ -4,7 +4,11 @@ Mỗi thư mục có loi.txt (mỗi đoạn cách nhau dòng trống là một c
 import sys, json, hashlib, pathlib, importlib.util, tempfile, time
 G = pathlib.Path(__file__).resolve().parent.parent; s = importlib.util.spec_from_file_location('dg', G / 'cong-cu/doc-giong-mc.py'); dg = importlib.util.module_from_spec(s); s.loader.exec_module(dg); np, sf, vt, tp, SR = dg.np, dg.sf, dg.vt, dg.tp, dg.SR
 may = vt.Engine(dg.N['precision']); lex = tp.Lexicon.load(None); giong = dg.pha_giong(may.tts); mau = may.speaker_embedding(sf.read(dg.BI / 'mau-goc-mc.flac', dtype='float32')[0]); asr = vt.make_asr(type('A', (), dict(asr=True, asr_model=None, threads=0))); khoa = hashlib.md5(json.dumps(dg.C, sort_keys=True).encode()).hexdigest()[:8]
+seed_goc = list(dg.N['seed'])
 for d in map(pathlib.Path, sys.argv[1:]):
+    # Keep approved voice/QA thresholds; try extra seeds only for new social episodes.
+    tap = json.loads((d / 'phim.json').read_text('utf8')).get('tap', 0) if (d / 'phim.json').exists() else 0
+    dg.N['seed'] = seed_goc + [11, 23, 47, 61, 73, 89, 101, 113] if 901 <= int(tap) <= 920 else seed_goc
     t0 = time.time(); kho = d / 'cum'; kho.mkdir(exist_ok=True); phan, moc, t = [], [], 0.; L = [q.strip() for q in (d / 'loi.txt').read_text('utf8').split('\n\n') if q.strip()]
     for i, chu in enumerate(L):
         h = hashlib.md5((khoa + chu).encode()).hexdigest()[:14]; f = kho / f'{h}.npy'

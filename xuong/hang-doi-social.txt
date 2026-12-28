@@ -1,2 +1,2 @@
-# Pilot BDR-SOC-001; render other 19 only after QA of the real pilot.
+# Retry pilot 901 after QA: indoor camera occlusion and one flagged voice chunk.
 901

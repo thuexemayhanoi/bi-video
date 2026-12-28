@@ -217,6 +217,11 @@ def tieng(C, tap):
 def giay_srt(t): m = int(round(t * 1000)); return f'{m // 3600000:02d}:{m // 60000 % 60:02d}:{m // 1000 % 60:02d},{m % 1000:03d}'
 def main(thu, tam=None):
     thu = pathlib.Path(thu); tam = pathlib.Path(tam or thu); tam.mkdir(parents=True, exist_ok=True); D, C = doc(thu / 'kich-ban.txt'); R = cum(C); tap = int(D['tap'])
+    # Social-only QA: avoid high-angle camera clipping through indoor ceilings.
+    if 901 <= tap <= 920:
+        for q in C:
+            if q['may']['kieu'] == 'cao' and re.match(r'^(Lớp học|Hành lang|Hội trường|Thư viện|Phòng|Bếp|Quán|Tiệm|Văn phòng|Ngân hàng|Trạm xá|Trong xe buýt|Toa tàu|Nhà phú hộ|Phủ quan|Cung vua|Căn nhà|Lò bánh)', q['canh']):
+                q['may']['kieu'] = 'trung'
     (tam / 'loi.txt').write_text('\n\n'.join(' '.join(sach(C[k]['loi']) for k in a) for a in R) + '\n', 'utf8'); co = (tam / 'giong.json').exists()
     dat, het = canh_giong(C, R, tam) if co else uoc(C, R); duoi = float(D.get('duoi', 1.4)); dai = math.ceil((het + duoi) * 15) / 15
     for i, q in enumerate(C): q['t'] = 0. if i == 0 else round(max(0, q['tu'][0][1] - .07) * 15) / 15 if q['tu'] else None
