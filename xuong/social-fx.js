@@ -189,6 +189,11 @@ export function insert(c,M,q){
  }
  if(n===930&&(i<=4||range(12,16)||range(24,34)||range(42,51)||range(59,64))){
   hide();for(const m of M)if(m.o.loai==='con')m.g.visible=false;
+  box(0,.085,1.18,3.05,.08,1.12,0x2baeb8);
+  for(let j=0;j<3;j++){
+   const ripple=ring(-.4,.14+j*.012,1,.23,0x8cddec);ripple.rotation.x=PI/2;
+   anim.push((u,t)=>ripple.scale.setScalar(.20+.66*((t*.8+j/3)%1)));
+  }
   const fish=asset('Cá',-.42,.25,1,.52,true),trash=range(42,51);
   const b=trash?add(new T.Group(),0,0,0):asset(i>=59?'Bát đũa':range(12,16)?'Ổ bánh mì':'Đôi dép tổ ong',0,0,.66,.43);
   if(trash){mesh(2,0,0,0,.14,.31,.14,0x59daee,b);mesh(2,0,.17,0,.09,.05,.09,blue,b);ring(-.36,.31,1,.59,0x45bf8b).rotation.x=1.1;box(-.61,.28,1,.63,.05,.05,0x835231).rotation.z=.3}
