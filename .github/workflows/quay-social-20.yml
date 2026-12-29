@@ -3,7 +3,7 @@
 name: Bi Đến Rồi - SOCIAL 20
 on:
   push:
-    branches: [social-bdr-20]
+    branches: [social-bdr-20, matrix-social-921-930]
     paths: [xuong/hang-doi-social.txt]
 permissions:
   contents: read
