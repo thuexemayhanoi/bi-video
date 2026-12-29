@@ -21,9 +21,9 @@ export function prepare(q){
  if(n===921&&i===61) q.mon.push({...q.mon[0],x:0,z:-.35,ma:'BO',ten:'Bố'});
  if(n===926&&((i>=23&&i<=53)||i>=60&&i<=64)){
    q.mon=q.mon.filter(o=>o.loai==='nv');
-   if(i<39&&i>=28&&i!==33)q.mon.sort((a,b)=>Number(b.ma==='BI')-Number(a.ma==='BI'));
-   q.mon.push({loai:'con',ten:'Vịt',x:0,z:.45,r:20,k:.83,f:[]});
-   if(i>=28&&i<=53){q.mon.push({...q.mon[1],ma:'BR',ten:'Bà bán rau',x:.95,z:-.35,d:'đi'});q.mon[0].x=-.31;q.mon[1].x=.39}
+   if(i>=28&&i<=53)q.mon.sort((a,b)=>Number(b.ma==='BI')-Number(a.ma==='BI'));
+   q.mon.push({loai:'con',ten:'Vịt',x:0,z:.45,r:20,k:1.12,f:[]});
+   if([28,29,31,42,45,46,49,51,53].includes(i)){q.mon.push({...q.mon[1],ma:'BR',ten:'Bà bán rau',x:.95,z:-.35,d:'đi'});q.mon[0].x=-.31;q.mon[1].x=.39}
  }
  if(n===929&&i>=54&&i<=57)q.mon[1]={...q.mon[1],ma:'BO',ten:'Bố'};
 }
@@ -137,9 +137,9 @@ export function insert(c,M,q){
    const f=(t-.32*j)*4.7,g=m.g,hop=range(45,53),right=i>=39;
    const z=g.position.z;
    g.position.x=(right?1:-1)*((order.length-1)*.30-.60*j+u*.24-.12);
-   g.position.z=z+(order.length-1-j)*.08;
+   g.position.z=z+(order.length-1-j)*.08+(m===duck?.33:0);
    g.rotation.y=right?.92:-.92;g.rotation.z=.13*sin(f);
-   g.position.y+=(hop?.26:.065)*max(0,sin(f));
+   g.position.y+=(hop?.26:.065)*max(0,sin(f))+(m===duck?.035:0);
    if(i>=60)g.rotation.y=.1;
   }));
  }

@@ -1,4 +1,2 @@
-# Repair held 927, 928 and 930 with timed sound effects and moving props
-927
-928
-930
+# Repair held 926 after 34 of 38 voice groups passed; keep duck and followers in view
+926
