@@ -12,10 +12,14 @@ for d in map(pathlib.Path, sys.argv[1:]):
     # A retry of the held episodes gets more candidates, not weaker QA.
     if int(tap) in (905, 906, 912):
         dg.N['seed'] += [127, 139, 151, 163, 179, 191, 211, 223, 239, 251, 263, 277, 293, 307, 317, 331, 347, 359, 373, 389, 401, 419, 431, 443]
+    social = 921 <= int(tap) <= 930
+    if social:
+        # First accepted take wins. Only try additional candidates after all original seeds fail.
+        dg.N['seed'] = seed_goc + [11,23,47,61,73,89,101,113,127,139,151,163,179,191,211,223,239,251,263,277,293,307,317,331,347,359,373,389,401,419,431,443]
     t0 = time.time(); kho = d / 'cum'; kho.mkdir(exist_ok=True); phan, moc, t = [], [], 0.; L = [q.strip() for q in (d / 'loi.txt').read_text('utf8').split('\n\n') if q.strip()]
     for i, chu in enumerate(L):
         h = hashlib.md5((khoa + chu).encode()).hexdigest()[:14]; f = kho / f'{h}.npy'
-        if f.exists(): x = np.load(f); kq = json.loads((kho / f'{h}.json').read_text('utf8'))
+        if f.exists() and (not social or (f.with_suffix('.json').exists() and json.loads(f.with_suffix('.json').read_text())['dat'])): x = np.load(f); kq = json.loads((kho / f'{h}.json').read_text('utf8'))
         else:
             x, kq = dg.doc_cau(may, giong, mau, asr, lex, tp.to_spoken(chu, lex))
             # The long-form candidate search did not resolve this one sentence in 905.
@@ -56,6 +60,18 @@ for d in map(pathlib.Path, sys.argv[1:]):
                 finally:
                     dg.N['temperature'] = temperature0
                     dg.N['seed'] = seeds0
+            if social and not kq['dat']:
+                # Same script, blend, temperature, speed and thresholds. Never accept an unchecked fallback.
+                old_seeds = dg.N['seed']
+                try:
+                    for start in (451, 499, 547):
+                        dg.N['seed'] = list(range(start,start+48,2))
+                        take, info = dg.doc_cau(may, giong, mau, asr, lex, tp.to_spoken(chu, lex))
+                        if info['dat']:
+                            x, kq = take, dict(info, social_retry=True)
+                            break
+                finally:
+                    dg.N['seed'] = old_seeds
             np.save(f, x)
             (kho / f'{h}.json').write_text(json.dumps(kq), 'utf8')
         if phan: phan.append(np.zeros(int(.3 * SR), np.float32)); t += .3

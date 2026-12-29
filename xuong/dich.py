@@ -217,6 +217,18 @@ def tieng(C, tap):
 def giay_srt(t): m = int(round(t * 1000)); return f'{m // 3600000:02d}:{m // 60000 % 60:02d}:{m // 1000 % 60:02d},{m % 1000:03d}'
 def main(thu, tam=None):
     thu = pathlib.Path(thu); tam = pathlib.Path(tam or thu); tam.mkdir(parents=True, exist_ok=True); D, C = doc(thu / 'kich-ban.txt'); R = cum(C); tap = int(D['tap'])
+    if 921 <= tap <= 930 and tap!=923:
+        # Short isolated utterances lose speaker identity. Keep every scene and all CTA text.
+        k = 0
+        size = lambda row: sum(len(C[j]['loi'])+1 for j in row)
+        while k < len(R)-1:
+            if size(R[k]) < 43:
+                if k > 0 and size(R[k-1])+size(R[k]) < 170:
+                    R[k-1].extend(R.pop(k))
+                    continue
+                if size(R[k])+size(R[k+1]) < 170 and 'Đăng ký kênh' not in C[R[k+1][0]]['loi']:
+                    R[k].extend(R.pop(k+1))
+            k += 1
     # Social-only QA: avoid high-angle camera clipping through indoor ceilings.
     if 901 <= tap <= 920:
         for q in C:
@@ -224,6 +236,15 @@ def main(thu, tam=None):
                 q['may']['kieu'] = 'trung'
     (tam / 'loi.txt').write_text('\n\n'.join(' '.join(sach(C[k]['loi']) for k in a) for a in R) + '\n', 'utf8'); co = (tam / 'giong.json').exists()
     dat, het = canh_giong(C, R, tam) if co else uoc(C, R); duoi = float(D.get('duoi', 1.4)); dai = math.ceil((het + duoi) * 15) / 15
+    # Keep the complete recording. Distribute any timing correction across the existing story beats.
+    if 921 <= tap <= 930 and co and not (150 <= dai <= 175):
+        pauses = [C[a[-1]] for a in R if C[a[-1]]['giu'] > 0]
+        if pauses:
+            delta = (min(173.,max(152.,dai))-dai)/len(pauses)
+            for slot in pauses:
+                slot['giu'] = min(.90, max(.04,slot['giu']+delta))
+            dat,het = canh_giong(C,R,tam)
+            dai = math.ceil((het+duoi)*15)/15
     # Preserve narration and minimum 150 s on rerenders of held episodes 906 and 918.
     if tap in (906, 918) and co and dai < 150:
         dai = 150.0

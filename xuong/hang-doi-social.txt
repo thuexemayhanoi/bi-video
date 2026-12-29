@@ -1,11 +1,6 @@
-# Production batch corrected audio lookup; priority episodes 921–924.
+# Repair held cuts only after the first outputs were reviewed.
 921
 922
 923
 924
 925
-926
-927
-928
-929
-930
