@@ -1,0 +1,98 @@
+tap: 921
+ten: Bố bị kẹt trong ảnh thẻ
+tieude: Bố bị kẹt trong ảnh thẻ · Bi Đến Rồi
+mota: Ai chớp mắt lúc chụp sẽ bị giữ trong ảnh. Chụp lại tấm ảnh khi người bên trong mở mắt mới thả được họ ra. Đăng ký kênh, like, chia sẻ và lưu video nhé! Bi cảm ơn mọi người đã ủng hộ. Ai muốn làm clip giống vậy, để lại bình luận “LOVE”, Bi sẽ rep rồi hướng dẫn nhé! Đặc biệt, muốn Bi ghim bình luận thì comment “I love Bi”. Bi sẽ chọn một bình luận để ghim nhé! https://www.youtube.com/@bidenroi
+tukhoa: bố bị kẹt trong ảnh thẻ, Bi Đến Rồi, hoạt hình 3D, truyện giả tưởng hài hước, luật lạ, hoạt hình Việt Nam
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #HoatHinhVietNam
+ghim: Xem thêm Bi Đến Rồi trên YouTube https://www.youtube.com/@bidenroi
+bia: BỐ BỊ KẸT TRONG ẢNH THẺ/BI ĐẾN RỒI
+bia_canh: 2
+bia_luc: .5
+bia_nang: .12
+// BDR-SOC-021 · Facebook và TikTok · Cần kiểm hình trước khi phát hành
+// Khung ảnh có bố cử động, chớp đèn, tờ kiểm tra hai mặt
+# mo
+PK rong+ | BI.noi.nt@-.62,0 BO.nhin.nn@.62,-.12 =Khung_ảnh@0,.5*.65 | Bố ơi, bố chớp mắt trong ảnh lần nữa xem nào!
+PK trung | BI.dung.bt@-.62,0 BO.noi.bt@.62,-.12 =Khung_ảnh@0,.5*.65 | Bố chớp hai cái liền. +0.55s
+PK can1 | BI.nhin.bt@-.62,0 BO.dung.bt@.62,-.12 | Bi úp tấm ảnh xuống bàn.
+PK trung> | BI.noi.bt@-.62,0 BO.dung.bt@.62,-.12 =Khung_ảnh@0,.5*.65 | Có tiếng gõ cộc cộc từ bên dưới. +0.55s
+PK trung | BI.noi.nn@-.62,0 BO.nhin.nn@.62,-.12 =Khung_ảnh@0,.5*.65 | Con lật bố lên đi, bố đang úp mặt vào đĩa lạc!
+# mo
+PK rong+ | MI.ngoi.bt@-.62,0 BI.dung.bt@.62,-.12 =Máy_ảnh@0,.5*.65 | Mới lúc nãy bố còn ngồi trên ghế,
+PK trung | MI.noi.bt@-.62,0 BI.dung.bt@.62,-.12 =Máy_ảnh@0,.5*.65 | thắt cái cà vạt mượn của bác hàng xóm. +0.55s
+PK can1 | MI.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 | Bố cần một tấm ảnh nhỏ để làm thẻ thư viện.
+PK trung> | MI.dung.bt@-.62,0 BI.noi.bt@.62,-.12 =Máy_ảnh@0,.5*.65 | Bi nhận chụp miễn phí, chỉ lấy công bằng một buổi đọc truyện tranh. +0.55s
+PK trung | MI.dung.bt@-.62,0 BI.nhin.bt@.62,-.12 =Máy_ảnh@0,.5*.65 | Bi đếm một, hai, ba.
+PK can1 | MI.noi.bt@-.62,0 BI.dung.bt@.62,-.12 | Đèn lóe lên, trên ghế chỉ còn đôi dép. +0.55s
+# vd
+PK rong+ | MI.cam.bt@-.62,0 BO.dung.bt@.62,-.12 =Khung_ảnh@0,.5*.65^lac | Mít cầm tấm ảnh mới in, nghiêng sang trái. Bố trượt sang trái. +0.55s
+PK trung | MI.noi.bt@-.62,0 BO.dung.bt@.62,-.12 =Khung_ảnh@0,.5*.65^lac | Nghiêng sang phải, bố bám ngay lấy mép giấy.
+PK can1 | MI.noi.nt@-.62,0 BO.nhin.nn@.62,-.12 | Mít ơi, con tìm cho bố chỗ nào bằng phẳng được không? +0.55s
+PK trung> | MI.noi.bt@-.62,0 BO.dung.bt@.62,-.12 =Khung_ảnh@0,.5*.65 | Mít dựng ảnh cạnh cốc nước.
+PK trung | MI.dung.bt@-.62,0 BO.nhin.bt@.62,-.12 =Khung_ảnh@0,.5*.65 | Bố thò tay ra mãi mà không với tới quai cốc. +0.55s
+# bi
+PK rong+ | BI.nhin.bt@-.62,0 MI.dung.bt@.62,-.12 =Máy_ảnh@0,.5*.65 | Bi lật đáy máy lên đọc hàng chữ nhỏ.
+PK trung | BI.noi.bt@-.62,0 MI.dung.bt@.62,-.12 =Máy_ảnh@0,.5*.65 | Ai chớp mắt đúng lúc chụp sẽ ở lại trong ảnh. +0.55s
+PK can1 | BI.nhin.bt@-.62,0 MI.dung.bt@.62,-.12 | Muốn đón người thân về, xin chụp lại tấm ảnh lúc người ấy mở mắt. +0.55s
+PK trung> | BI.noi.nn@-.62,0 MI.nhin.nn@.62,-.12 =Máy_ảnh@0,.5*.65 | Dễ quá! Bi kê ba quyển truyện lên nhau cho máy ngang tầm mắt bố. +0.55s
+PK trung | BI.nhin.bt@-.62,0 MI.dung.bt@.62,-.12 =Máy_ảnh@0,.5*.65 | Bố cứ nhìn thẳng vào con nhé.
+# rac
+PK rong+ | BO.noi.nn@-.62,0 BI.nhin.nn@.62,-.12 =Khung_ảnh@0,.5*.65 | Một, hai, ba! Tấm thứ hai từ từ chui ra.
+PK trung | BO.noi.bt@-.62,0 BI.dung.bt@.62,-.12 =Khung_ảnh@0,.5*.65 | Vẫn là bố nhắm tịt hai mắt. +0.55s
+PK can1 | BO.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 | Tấm đầu tiên giờ trống trơn.
+PK trung> | BO.noi.nt@-.62,0 BI.dung.bt@.62,-.12 =Khung_ảnh@0,.5*.65 | Bố vén góc tấm thứ hai lên hỏi. +0.55s
+PK trung | BO.noi.nt@-.62,0 BI.nhin.nn@.62,-.12 =Khung_ảnh@0,.5*.65 | Sao chuyển nhà mà chẳng báo bố một câu?
+PK can1 | BO.noi.nn@-.62,0 BI.nhin.nn@.62,-.12 | Bên này chật hơn bên kia đấy! +0.55s
+# rac
+PK rong+ | MI.noi.nt@-.62,0 BO.dung.bt@.62,-.12 =Khung_ảnh@0,.5*.65 | Mít lấy bút chì đánh dấu lên mép ảnh cho khỏi lẫn. +0.55s
+PK trung | MI.dung.bt@-.62,0 BO.noi.bt@.62,-.12 =Khung_ảnh@0,.5*.65 | Bố thấy đầu bút sượt ngang qua tóc mình thì vội cúi xuống. +0.55s
+PK can1 | MI.noi.nn@-.62,0 BO.nhin.nn@.62,-.12 | Con viết tên bố bé thôi, chừa cho bố chỗ đứng với! +0.55s
+# khung
+PK rong+ | BI.nhin.bt@-.62,0 BO.dung.bt@.62,-.12 =Máy_ảnh@0,.5*.65 | Bi thử đếm ngược. Vừa nghe tiếng ba, bố nhắm ngay từ đầu. +0.55s
+PK trung | BI.noi.bt@-.62,0 BO.dung.bt@.62,-.12 =Máy_ảnh@0,.5*.65 | Bi chuyển sang đếm bằng tay.
+PK can1 | BI.nhin.bt@-.62,0 BO.dung.bt@.62,-.12 | Đến ngón thứ ba, bố tự lấy hai tay che mặt. +0.55s
+PK trung> | BI.day.bt@-.62,0 BO.dung.bt@.62,-.12 =Máy_ảnh@0,.5*.65 | Mít kéo Bi ra một góc.
+PK trung | BI.noi.nt@-.62,0 BO.nhin.nn@.62,-.12 =Máy_ảnh@0,.5*.65 | Hay anh đừng đếm nữa?
+PK can1 | BI.noi.bt@-.62,0 BO.dung.bt@.62,-.12 | Bi rón rén đặt tay lên nút. +0.55s
+PK trung> | BI.noi.nn@-.62,0 BO.nhin.nn@.62,-.12 =Máy_ảnh@0,.5*.65^sang | Trong ảnh, bố tự lẩm bẩm, một, hai, ba!
+# khung
+PK rong+ | MI.noi.nt@-.62,0 BI.dung.bt@.62,-.12 =Bài_kiểm_tra@0,.5*.65 | Mít hỏi có thứ gì bố nhìn mãi chẳng chịu chớp mắt không. +0.55s
+PK trung | MI.dung.bt@-.62,0 BI.noi.bt@.62,-.12 =Bài_kiểm_tra@0,.5*.65 | Bi nghĩ đến trận bóng tối qua.
+PK can1 | MI.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 | Bố xem đến phút cuối cùng, mắt vẫn mở trừng trừng. +0.55s
+PK trung> | MI.noi.nt@-.62,0 BI.nhin.nn@.62,-.12 =Bài_kiểm_tra@0,.5*.65 | Nhưng giờ lấy đâu ra hai đội bóng?
+PK trung | MI.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Bài_kiểm_tra@0,.5*.65 | Mít chợt nhìn thấy cái cặp Bi vừa giấu sau ghế. +0.55s
+PK can1 | MI.noi.nt@-.62,0 BI.nhin.nn@.62,-.12 | Thế hôm nay cô trả bài chưa anh?
+# lang
+PK rong+ | BI.chay.nn@-.62,0 MI.dung.bt@.62,-.12 =Cặp_sách@0,.5*.65 | Bi ôm cặp chạy quanh bàn.
+PK trung | BI.noi.nn@-.62,0 MI.nhin.nn@.62,-.12 =Cặp_sách@0,.5*.65 | Đợi đã, cái này phải có thời gian giải thích! +0.55s
+PK can2 | BI.dung.bt@-.62,0 MI.nhin.bt@.62,-.12 | Mít túm được một góc giấy nhô ra ngoài.
+PK trung> | BI.noi.bt@-.62,0 MI.dung.bt@.62,-.12 =Cặp_sách@0,.5*.65 | Một con số không đỏ chót to bằng miệng chén. +0.55s
+PK trung | BI.nhin.bt@-.62,0 MI.dung.bt@.62,-.12 =Cặp_sách@0,.5*.65 | Bên cạnh còn có hàng chữ, đề nghị phụ huynh xem kỹ cả hai mặt. +0.55s
+PK can2 | BI.dung.bt@-.62,0 MI.cam.bt@.62,-.12 | Mít giơ tờ giấy ngay sau ống kính.
+# nghi
+PK rong+ | BO.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Máy_ảnh@0,.5*.65 | Trong ảnh, bố đang tháo cà vạt cho dễ thở.
+PK trung | BO.noi.bt@-.62,0 BI.dung.bt@.62,-.12 =Máy_ảnh@0,.5*.65 | Vừa thấy tờ giấy, hai mắt bố mở
+PK can1 | BO.noi.nn@-.62,0 BI.nhin.nn@.62,-.12 | to đến mức gọng kính bật lên trán. Tách! Chiếc ghế lún xuống. +0.55s
+PK trung> | BO.cam.bt@-.62,0 BI.dung.bt@.62,-.12 =Máy_ảnh@0,.5*.65 | Bố đã ngồi ngay ngắn giữa phòng, một tay cầm kính,
+PK trung | BO.chi.cm@-.62,0 BI.dung.bt@.62,-.12 =Máy_ảnh@0,.5*.65 | tay kia vẫn còn chỉ vào tờ giấy. +0.55s
+PK can2 | BO.dung.bt@-.62,0 BI.noi.bt@.62,-.12 | Bi cúi xuống tìm đôi dép cho bố.
+# giai
+PK rong+ | BO.noi.nt@-.62,0 MI.nhin.cm@.62,-.12 =Bài_kiểm_tra@0,.5*.65 | Bố bảo khỏi cần dép, bố đi chân đất sang gặp cô cũng được. +0.55s
+PK trung | BO.nhin.cm@-.62,0 MI.di.bt@.62,-.12 =Bài_kiểm_tra@0,.5*.65 | Mít lùi một bước. Bi vội lật tờ giấy lại.
+PK can1 | BO.noi.nn@-.62,0 MI.nhin.nn@.62,-.12 | Điểm mười ở bên này mà bố! +0.55s
+PK trung> | BO.noi.bt@-.62,0 MI.nhin.cm@.62,-.12 =Bài_kiểm_tra@0,.5*.65 | Cô dặn vẽ một hình tròn bằng tay, không được dùng com pa. +0.55s
+PK trung | BO.noi.nn@-.62,0 MI.nhin.nn@.62,-.12 =Bài_kiểm_tra@0,.5*.65 | Cái số không bố vừa nhìn thấy là bài làm của con! +0.55s
+# ket
+PK rong+ | MI.nhin.bt@-.62,0 BI.nhin.cm@.62,-.12 =Khung_ảnh@0,.5*.65 | Bố thở phào, xin xem lại ảnh để chọn một tấm.
+PK trung | MI.noi.bt@-.62,0 BI.nhin.cm@.62,-.12 =Khung_ảnh@0,.5*.65 | Tấm cuối cùng có đủ cả ba bố con. +0.55s
+PK can1 | MI.omb.ct@-.62,0 BI.nhin.cm@.62,-.12 | Bố trợn mắt, Bi mếu máo, còn Mít cười khoe đúng một chiếc răng sún. +0.55s
+PK trung> | MI.noi.nt@-.62,0 BI.nhin.cm@.62,-.12 =Khung_ảnh@0,.5*.65 | Bố ngắm mãi rồi bảo, thôi phóng to tấm này treo phòng khách. +0.55s
+PK trung | MI.noi.nt@-.62,0 BI.nhin.nn@.62,-.12 =Khung_ảnh@0,.5*.65 | Thế còn thẻ thư viện?
+PK can1 | MI.noi.nn@-.62,0 BI.nhin.nn@.62,-.12 | Mai bố nhờ người ta vẽ!
+# ket
+PK trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Đăng ký kênh, like, chia sẻ và lưu video nhé!
+PK trung+ | BI.noi.cm@0 | Bi cảm ơn mọi người đã ủng hộ.
+PK trung+ | BI.noi.cm@0 | Ai muốn làm clip giống vậy, để lại bình luận “LOVE”,
+PK trung+ | BI.noi.cm@0 | Bi sẽ rep rồi hướng dẫn nhé!
+PK trung+ | BI.noi.cm@0 | Đặc biệt, muốn Bi ghim bình luận thì comment “I love Bi”.
+PK trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Bi sẽ chọn một bình luận để ghim nhé!

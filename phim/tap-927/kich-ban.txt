@@ -1,0 +1,99 @@
+tap: 927
+ten: Mẹ gói cơm, gói luôn tiếng ồn
+tieude: Mẹ gói cơm, gói luôn tiếng ồn · Bi Đến Rồi
+mota: Hộp đựng âm thanh đang vang lên lúc đóng nắp rồi phát lại đúng một lần khi mở. Đăng ký kênh, like, chia sẻ và lưu video nhé! Bi cảm ơn mọi người đã ủng hộ. Ai muốn làm clip giống vậy, để lại bình luận “LOVE”, Bi sẽ rep rồi hướng dẫn nhé! Đặc biệt, muốn Bi ghim bình luận thì comment “I love Bi”. Bi sẽ chọn một bình luận để ghim nhé! https://www.youtube.com/@bidenroi
+tukhoa: mẹ gói cơm, gói luôn tiếng ồn, Bi Đến Rồi, hoạt hình 3D, truyện giả tưởng hài hước, luật lạ, hoạt hình Việt Nam
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #HoatHinhVietNam
+ghim: Xem thêm Bi Đến Rồi trên YouTube https://www.youtube.com/@bidenroi
+bia: MẸ GÓI CƠM, GÓI LUÔN TIẾNG ỒN/BI ĐẾN RỒI
+bia_canh: 2
+bia_luc: .5
+bia_nang: .12
+// BDR-SOC-027 · Facebook và TikTok · Cần kiểm hình trước khi phát hành
+// Nắp hộp rung, tín hiệu âm thanh, ba cú ngắt đột ngột
+# mo
+TV rong+ | BI.nhin.bt@-.62,0 MI.dung.bt@.62,-.12 =Bàn_đọc@0,.5*.65 | Bi mở hộp cơm giữa thư viện.
+TV trung | BI.noi.nn@-.62,0 MI.nhin.nn@.62,-.12 =Bàn_đọc@0,.5*.65 | Tiếng máy khoan của bố nổ giòn tan! +0.55s
+TV can2 | BI.dung.bt@-.62,0 MI.lui.nn@.62,-.12 | Mít giật mình đánh rơi cái thẻ đánh dấu trang.
+TV trung> | BI.noi.bt@-.62,0 MI.dung.bt@.62,-.12 =Bàn_đọc@0,.5*.65 | Bác đang đọc báo ở bàn bên cúi xuống nhìn gầm bàn,
+TV trung | BI.nhin.bt@-.62,0 MI.dung.bt@.62,-.12 =Bàn_đọc@0,.5*.65 | xem có ai vừa khoan thủng giày mình không. +0.55s
+# mo
+TV rong+ | MI.dung.bt@-.62,0 BI.nhin.bt@.62,-.12 =Cặp_sách@0,.5*.65 | Bi đậy nắp lại. Im bặt.
+TV trung | MI.noi.bt@-.62,0 BI.dung.bt@.62,-.12 =Cặp_sách@0,.5*.65 | Cậu ghé tai sát hộp, hé ra một khe bằng sợi tóc. +0.55s
+TV can1 | MI.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 | Lần này chỉ có mùi trứng rán.
+TV trung> | MI.viet.bt@-.62,0 BI.dung.bt@.62,-.12 =Cặp_sách@0,.5*.65 | Mít lấy bút chì viết lên mép giấy,
+TV trung | MI.noi.nt@-.62,0 BI.nhin.nn@.62,-.12 =Cặp_sách@0,.5*.65 | anh mang máy khoan đi học làm gì? +0.55s
+TV can2 | MI.dung.bt@-.62,0 BI.noi.bt@.62,-.12 | Bi vẽ lại một quả trứng, bên dưới ghi, anh cũng đang muốn biết đây. +0.55s
+# vd
+BE rong+ | ME.nhin.bt@-.62,0 BO.dung.bt@.62,-.12 =Hộp_đồ_nghề@0,.5*.65 | Sáng nay mẹ chuẩn bị ba hộp nhỏ cho hai anh em mang theo. +0.55s
+BE trung | ME.noi.nn@-.62,0 BO.dung.bt@.62,-.12 =Hộp_đồ_nghề@0,.5*.65 | Đúng lúc mẹ đóng hộp trứng, bố đang khoan lỗ treo cái giá trong bếp. +0.55s
+BE can1 | ME.nhin.bt@-.62,0 BO.dung.bt@.62,-.12 | Lúc mẹ đậy hộp cơm, ngoài ngõ có bác đi bán bánh giò. +0.55s
+BE trung> | ME.noi.bt@-.62,0 BO.dung.bt@.62,-.12 =Hộp_đồ_nghề@0,.5*.65 | Còn lúc mẹ cất dưa chuột vào hộp cuối cùng
+BE trung | ME.nhin.bt@-.62,0 BO.dung.bt@.62,-.12 =Hộp_đồ_nghề@0,.5*.65 | thì cả nhà đang nghe ngóng xem trời có mưa không. +0.55s
+# bi
+TV rong+ | BI.nhin.bt@-.62,0 MI.dung.bt@.62,-.12 =Chồng_sách@0,.5*.65 | Bi lôi hộp thứ hai ra.
+TV trung | BI.dung.bt@-.62,0 MI.chi.cm@.62,-.12 =Chồng_sách@0,.5*.65 | Mít chặn tay anh, chỉ vào cái biển giữ trật tự. +0.55s
+TV can1 | BI.gat.cm@-.62,0 MI.dung.bt@.62,-.12 | Bi gật đầu, lấy áo khoác trùm kín cái hộp rồi mới mở. +0.55s
+TV trung> | BI.noi.bt@-.62,0 MI.dung.bt@.62,-.12 =Chồng_sách@0,.5*.65 | Từ trong áo vang lên một tiếng rao dài tha thiết. +0.55s
+TV trung | BI.noi.nn@-.62,0 MI.nhin.nn@.62,-.12 =Chồng_sách@0,.5*.65 | Ai bánh giò nóng đây!
+TV can1 | BI.lui.nn@-.62,0 MI.nhin.nn@.62,-.12 | Bác đọc báo giật mình đáp luôn, cho bác hai cái! +0.55s
+# rac
+TV rong+ | MI.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Kệ_sách@0,.5*.65 | Cả dãy bàn ngẩng lên nhìn bác.
+TV trung | MI.day.bt@-.62,0 BI.dung.bt@.62,-.12 =Kệ_sách@0,.5*.65 | Bác từ từ kéo tờ báo lên che mặt. +0.55s
+TV can2 | MI.dung.bt@-.62,0 BI.nhin.bt@.62,-.12 | Bi đỏ bừng hai tai, vội dúi cái hộp vào cặp.
+TV trung> | MI.day.bt@-.62,0 BI.dung.bt@.62,-.12 =Kệ_sách@0,.5*.65 | Mít kéo anh ra sân. +0.55s
+TV trung | MI.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Kệ_sách@0,.5*.65 | Còn hộp dưa chuột mà kêu như sấm thì ngày mai
+TV can1 | MI.ngoi.bt@-.62,0 BI.dung.bt@.62,-.12 | hai đứa mình chỉ có nước ngồi ngoài cổng đọc sách. +0.55s
+# rac
+ST rong+ | MI.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Cặp_sách@0,.5*.65 | Mít đặt ba hộp cạnh nhau trên ghế đá.
+ST trung | MI.noi.bt@-.62,0 BI.dung.bt@.62,-.12 =Cặp_sách@0,.5*.65 | Em mở hộp trứng, im. +0.55s
+ST can1 | MI.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 | Mở hộp cơm, cũng im.
+ST trung> | MI.noi.bt@-.62,0 BI.dung.bt@.62,-.12 =Cặp_sách@0,.5*.65 | Đến hộp dưa, hai đứa cùng bịt tai. +0.55s
+ST trung | MI.noi.nt@-.62,0 BI.nhin.nn@.62,-.12 =Cặp_sách@0,.5*.65 | Một giọng bé tí cất lên, mẹ ơi, có cần mang áo mưa không? +0.55s
+ST can2 | MI.dung.bt@-.62,0 BI.noi.bt@.62,-.12 | Bi nhận ra giọng mình.
+ST trung> | MI.noi.nt@-.62,0 BI.dung.bt@.62,-.12 =Cặp_sách@0,.5*.65 | Hóa ra sáng nay cậu hỏi đúng lúc mẹ ấn nắp xuống. +0.55s
+# khung
+ST rong+ | BI.dung.bt@-.62,0 MI.noi.nt@.62,-.12 =Cặp_sách@0,.5*.65 | Mít đề nghị chơi đố tiếng động.
+ST trung | BI.noi.bt@-.62,0 MI.dung.bt@.62,-.12 =Cặp_sách@0,.5*.65 | Bi quay lưng đi, nhắm mắt lại. +0.55s
+ST can2 | BI.dung.bt@-.62,0 MI.nhin.bt@.62,-.12 | Mít mở hộp thứ nhất. Cạch một cái.
+ST trung> | BI.noi.bt@-.62,0 MI.dung.bt@.62,-.12 =Cặp_sách@0,.5*.65 | Bi đoán ngay tiếng hai chiếc đũa chạm nhau. +0.55s
+ST trung | BI.nhin.bt@-.62,0 MI.dung.bt@.62,-.12 =Cặp_sách@0,.5*.65 | Hộp thứ hai kêu rột rột.
+ST can1 | BI.noi.bt@-.62,0 MI.dung.bt@.62,-.12 | Bi đoán tiếng vò giấy.
+ST trung> | BI.dung.bt@-.62,0 MI.gat.cm@.62,-.12 =Cặp_sách@0,.5*.65 | Mít lắc đầu, hộp này em chưa mở. +0.55s
+ST trung | BI.noi.nn@-.62,0 MI.nhin.nn@.62,-.12 =Cặp_sách@0,.5*.65 | Tiếng bụng anh đấy, mình ăn cơm đi!
+# lang
+ST rong+ | BI.nhin.bt@-.62,0 MI.dung.bt@.62,-.12 =Ghế_đá@0,.5*.65 | Bi thử nói thật dài chữ a trong lúc đậy hộp.
+ST trung | BI.dung.bt@-.62,0 MI.noi.bt@.62,-.12 =Ghế_đá@0,.5*.65 | Mít mở ra, tiếng a vang lên ngắn ngủn. +0.55s
+ST can1 | BI.nhin.bt@-.62,0 MI.dung.bt@.62,-.12 | Mở thêm lần nữa, chẳng còn gì.
+ST trung> | BI.dung.bt@-.62,0 MI.noi.nt@.62,-.12 =Ghế_đá@0,.5*.65 | Mít bảo cái hộp chỉ giữ được âm thanh lúc đóng nắp,
+ST trung | BI.nhin.bt@-.62,0 MI.dung.bt@.62,-.12 =Ghế_đá@0,.5*.65 | mở ra là nó trả hết. +0.55s
+ST can1 | BI.ngoi.bt@-.62,0 MI.dung.bt@.62,-.12 | Thế thì dễ, cứ ngồi im đóng lại là xong.
+# nghi
+ST rong+ | MI.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Cốc_nước@0,.5*.65 | Hai anh em ăn hết phần cơm trên ghế đá,
+ST trung | MI.noi.bt@-.62,0 BI.dung.bt@.62,-.12 =Cốc_nước@0,.5*.65 | để dành cho bác đọc báo hai miếng trứng. +0.55s
+ST can2 | MI.dung.bt@-.62,0 BI.ngoi.bt@.62,-.12 | Bi ngồi đợi cả tiếng chim cũng ngớt
+ST trung> | MI.noi.bt@-.62,0 BI.dung.bt@.62,-.12 =Cốc_nước@0,.5*.65 | rồi mới rón rén ấn từng góc nắp. +0.55s
+ST trung | MI.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Cốc_nước@0,.5*.65 | Mít xách túi lên lắc thử. Chẳng có tiếng gì.
+ST can1 | MI.noi.bt@-.62,0 BI.dung.bt@.62,-.12 | Hai đứa quay vào, nhẹ nhàng như hai chú mèo đi tất. +0.55s
+# giai
+TV rong+ | BI.nhin.bt@-.62,0 MI.nhin.cm@.62,-.12 =Bàn_đọc@0,.5*.65 | Bác đọc báo đã về mất rồi.
+TV trung | BI.viet.bt@-.62,0 MI.nhin.cm@.62,-.12 =Bàn_đọc@0,.5*.65 | Bi viết một mẩu giấy xin lỗi định
+TV can1 | BI.nhin.bt@-.62,0 MI.nhin.cm@.62,-.12 | kẹp vào hộp trứng mang về cho mẹ đọc. Cậu mở nắp. +0.55s
+TV trung> | BI.noi.nn@-.62,0 MI.nhin.nn@.62,-.12 =Bàn_đọc@0,.5*.65 | Hoàn toàn yên tĩnh!
+TV trung | BI.noi.nn@-.62,0 MI.nhin.cm@.62,-.12 =Bàn_đọc@0,.5*.65 | Bi mừng quá, đứng bật dậy reo thật to,
+TV can1 | BI.noi.nn@-.62,0 MI.nhin.nn@.62,-.12 | em thấy chưa, anh làm được rồi! +0.55s
+TV trung> | BI.lui.nn@-.62,0 MI.nhin.cm@.62,-.12 =Bàn_đọc@0,.5*.65 | Cả thư viện cùng quay lại đúng lúc Bi giật mình đóng hộp. +0.55s
+# ket
+BE rong+ | ME.nhin.bt@-.62,0 BO.nhin.cm@.62,-.12 =Mâm_cơm@0,.5*.65 | Tối ấy bố lại kê ghế lên khoan nốt cái lỗ cuối cùng. +0.55s
+BE trung | ME.noi.bt@-.62,0 BO.nhin.cm@.62,-.12 =Mâm_cơm@0,.5*.65 | Mẹ thấy hai miếng trứng còn nguyên,
+BE can1 | ME.nhin.bt@-.62,0 BO.nhin.cm@.62,-.12 | tưởng con chê mặn, bèn mở ra nếm thử. +0.55s
+BE trung> | ME.noi.nn@-.62,0 BO.nhin.nn@.62,-.12 =Mâm_cơm@0,.5*.65 | Từ trong hộp, mấy chục người cùng đồng thanh, suỵt! +0.55s
+BE trung | ME.nhin.cm@-.62,0 BO.noi.nt@.62,-.12 =Mâm_cơm@0,.5*.65 | Bố tắt máy ngay lập tức, khẽ hỏi mẹ,
+BE can1 | ME.noi.nt@-.62,0 BO.nhin.nn@.62,-.12 | trong đó có ai đang học bài à? +0.55s
+# ket
+BE trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Đăng ký kênh, like, chia sẻ và lưu video nhé!
+BE trung+ | BI.noi.cm@0 | Bi cảm ơn mọi người đã ủng hộ.
+BE trung+ | BI.noi.cm@0 | Ai muốn làm clip giống vậy, để lại bình luận “LOVE”,
+BE trung+ | BI.noi.cm@0 | Bi sẽ rep rồi hướng dẫn nhé!
+BE trung+ | BI.noi.cm@0 | Đặc biệt, muốn Bi ghim bình luận thì comment “I love Bi”.
+BE trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Bi sẽ chọn một bình luận để ghim nhé!

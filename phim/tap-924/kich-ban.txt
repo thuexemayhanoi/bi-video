@@ -1,0 +1,99 @@
+tap: 924
+ten: Ổ bánh mì toàn vỏ
+tieude: Ổ bánh mì toàn vỏ · Bi Đến Rồi
+mota: Mỗi nhát cắt biến hai mặt vừa cắt thành vỏ bánh giòn. Đăng ký kênh, like, chia sẻ và lưu video nhé! Bi cảm ơn mọi người đã ủng hộ. Ai muốn làm clip giống vậy, để lại bình luận “LOVE”, Bi sẽ rep rồi hướng dẫn nhé! Đặc biệt, muốn Bi ghim bình luận thì comment “I love Bi”. Bi sẽ chọn một bình luận để ghim nhé! https://www.youtube.com/@bidenroi
+tukhoa: ổ bánh mì toàn vỏ, Bi Đến Rồi, hoạt hình 3D, truyện giả tưởng hài hước, luật lạ, hoạt hình Việt Nam
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #HoatHinhVietNam
+ghim: Xem thêm Bi Đến Rồi trên YouTube https://www.youtube.com/@bidenroi
+bia: Ổ BÁNH MÌ TOÀN VỎ/BI ĐẾN RỒI
+bia_canh: 2
+bia_luc: .5
+bia_nang: .12
+// BDR-SOC-024 · Facebook và TikTok · Cần kiểm hình trước khi phát hành
+// Mặt cắt chuyển vàng, ruột trắng co lại, vụn bánh
+# mo
+BM rong+ | BI.dung.bt@-.62,0 ME.nhin.bt@.62,-.12 =Ổ_bánh_mì@0,.5*.65 | Mẹ cắt đôi cái bánh.
+BM trung | BI.noi.nt@-.62,0 ME.nhin.nn@.62,-.12 =Ổ_bánh_mì@0,.5*.65 | Ủa, sao hai nửa đều có mép giòn? +0.55s
+BM can1 | BI.nhin.bt@-.62,0 ME.dung.bt@.62,-.12 | Bi áp tai vào mặt bánh vừa cắt.
+BM trung> | BI.noi.bt@-.62,0 ME.dung.bt@.62,-.12 =Ổ_bánh_mì@0,.5*.65 | Có tiếng nổ lách tách như bắp rang. +0.55s
+BM trung | BI.noi.nn@-.62,0 ME.nhin.nn@.62,-.12 =Ổ_bánh_mì@0,.5*.65 | Cậu gõ nhẹ một cái. Cốc cốc!
+BM can1 | BI.chay.nn@-.62,0 ME.dung.bt@.62,-.12 | Mít ở bên kia tưởng có người gõ cửa, chạy ra mở. +0.55s
+# mo
+BM rong+ | MI.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Giá_bánh@0,.5*.65 | Hai anh em có một cách chia bánh mì từ hồi Mít còn bé xíu. +0.55s
+BM trung | MI.dung.bt@-.62,0 BI.noi.bt@.62,-.12 =Giá_bánh@0,.5*.65 | Bi được ăn hai đầu nhọn với lớp vỏ bên ngoài.
+BM can1 | MI.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 | Mít lấy hết phần ruột trắng, vo tròn lại rồi chấm sữa. +0.55s
+BM trung> | MI.noi.bt@-.62,0 BI.dung.bt@.62,-.12 =Giá_bánh@0,.5*.65 | Hôm nào mẹ mua bánh dài,
+BM trung | MI.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Giá_bánh@0,.5*.65 | hai đứa còn thi xem ai bóc được lớp vỏ liền một dải. +0.55s
+# vd
+BM rong+ | BMI.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Bàn_nhào_bột@0,.5*.65 | Hôm nay ông bán bánh mở lò mới.
+BM trung | BMI.noi.nt@-.62,0 BI.dung.bt@.62,-.12 =Bàn_nhào_bột@0,.5*.65 | Ông bảo khách nào cũng xin thêm đầu giòn,
+BM can1 | BMI.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 | mà một ổ dù dài bằng cái sào cũng chỉ có hai đầu. +0.55s
+BM trung> | BMI.noi.bt@-.62,0 BI.dung.bt@.62,-.12 =Bàn_nhào_bột@0,.5*.65 | Thế là ông thử làm một mẻ bột đặc biệt.
+BM trung | BMI.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Bàn_nhào_bột@0,.5*.65 | Cứ cắt vào đâu, cả hai mặt vừa cắt
+BM can1 | BMI.noi.bt@-.62,0 BI.dung.bt@.62,-.12 | sẽ lập tức vàng lên như mới ra lò. +0.55s
+# bi
+BM rong+ | BI.nhin.bt@-.62,0 MI.dung.bt@.62,-.12 =Ổ_bánh_mì@0,.5*.65 | Bi nhẩm tính, một lần cắt thêm hai đầu.
+BM trung | BI.noi.bt@-.62,0 MI.dung.bt@.62,-.12 =Ổ_bánh_mì@0,.5*.65 | Hai lần cắt thêm bốn đầu. +0.55s
+BM can1 | BI.noi.nt@-.62,0 MI.nhin.nn@.62,-.12 | Nếu chia thành mười khoanh thì anh có bao nhiêu miếng giòn nhỉ? +0.55s
+BM trung> | BI.dung.bt@-.62,0 MI.cam.bt@.62,-.12 =Ổ_bánh_mì@0,.5*.65 | Mít cầm cốc sữa ngáp một cái.
+BM trung | BI.nhin.bt@-.62,0 MI.dung.bt@.62,-.12 =Ổ_bánh_mì@0,.5*.65 | Anh tính đến đâu cũng được, nhớ để em chỗ mềm ở giữa nhé. +0.55s
+# rac
+BM rong+ | BI.nhin.bt@-.62,0 BMI.dung.bt@.62,-.12 =Đĩa_bánh@0,.5*.65 | Ông đặt bánh vào máy chia lát, cho Bi chọn độ dày. +0.55s
+BM trung | BI.noi.bt@-.62,0 BMI.dung.bt@.62,-.12 =Đĩa_bánh@0,.5*.65 | Bi vặn núm bằng bề ngang hai ngón tay.
+BM can1 | BI.noi.nt@-.62,0 BMI.dung.bt@.62,-.12 | Từng khoanh bánh rơi xuống đĩa nghe rào rào. +0.55s
+BM trung> | BI.cam.bt@-.62,0 BMI.dung.bt@.62,-.12 =Đĩa_bánh@0,.5*.65 | Bi nhặt một khoanh lên cắn thử.
+BM trung | BI.nhin.bt@-.62,0 BMI.dung.bt@.62,-.12 =Đĩa_bánh@0,.5*.65 | Giòn bên trái, giòn bên phải,
+BM can1 | BI.noi.bt@-.62,0 BMI.dung.bt@.62,-.12 | còn ở giữa có một đường ruột trắng mỏng bằng sợi chỉ. +0.55s
+# rac
+BM rong+ | MI.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Ổ_bánh_mì@0,.5*.65 | Mít nhờ anh tìm hộ miếng nào dày nhất.
+BM trung | MI.dung.bt@-.62,0 BI.cam.bt@.62,-.12 =Ổ_bánh_mì@0,.5*.65 | Bi giơ từng khoanh lên soi trước ánh nắng. +0.55s
+BM can1 | MI.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 | Một khoanh có đốm trắng rất to ở giữa.
+BM trung> | MI.noi.bt@-.62,0 BI.dung.bt@.62,-.12 =Ổ_bánh_mì@0,.5*.65 | Mít mừng rỡ đưa tay đón. +0.55s
+BM trung | MI.noi.nt@-.62,0 BI.dung.bt@.62,-.12 =Ổ_bánh_mì@0,.5*.65 | Đốm trắng cũng rơi theo xuống bàn.
+BM can1 | MI.noi.bt@-.62,0 BI.dung.bt@.62,-.12 | Hóa ra đó là hạt vừng. +0.55s
+# khung
+BM rong+ | MI.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Cốc_nước@0,.5*.65 | Mít nhón lấy sợi ấy, cuốn quanh đầu ngón tay.
+BM trung | MI.noi.bt@-.62,0 BI.dung.bt@.62,-.12 =Cốc_nước@0,.5*.65 | Vừa nhúng xuống cốc sữa, nó đã tan mất tiêu. +0.55s
+BM can1 | MI.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 | Mít nhìn cái đĩa đầy ụ rồi nhìn anh.
+BM trung> | MI.noi.bt@-.62,0 BI.dung.bt@.62,-.12 =Cốc_nước@0,.5*.65 | Anh ăn được từng ấy, còn suất của
+BM trung | MI.noi.nt@-.62,0 BI.nhin.nn@.62,-.12 =Cốc_nước@0,.5*.65 | em vừa đủ cho con kiến uống trà à? +0.55s
+BM can2 | MI.dung.bt@-.62,0 BI.noi.bt@.62,-.12 | Bi vội bẻ đôi một khoanh để tìm thêm ruột.
+# khung
+BM rong+ | BI.noi.nn@-.62,0 MI.nhin.nn@.62,-.12 =Đĩa_bánh@0,.5*.65 | Rắc! Chỗ vừa tách cũng giòn nốt.
+BM trung | BI.noi.bt@-.62,0 MI.dung.bt@.62,-.12 =Đĩa_bánh@0,.5*.65 | Bi xếp cả đống vỏ thành một cái bát, đổ sữa vào cho mềm. +0.55s
+BM can2 | BI.dung.bt@-.62,0 MI.cam.bt@.62,-.12 | Mít đợi một lát rồi nhấc lên.
+BM trung> | BI.noi.nt@-.62,0 MI.dung.bt@.62,-.12 =Đĩa_bánh@0,.5*.65 | Sữa chảy qua từng kẽ bánh, rơi hết xuống đĩa. +0.55s
+BM trung | BI.nhin.bt@-.62,0 MI.dung.bt@.62,-.12 =Đĩa_bánh@0,.5*.65 | Cái bát vẫn cứng đến mức ông bán bánh
+BM can1 | BI.cam.bt@-.62,0 MI.dung.bt@.62,-.12 | cầm lên gõ được hẳn một đoạn trống trường. +0.55s
+# lang
+BM rong+ | BMI.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Lò_nướng_bánh@0,.5*.65 | Ông lấy ra ổ cuối cùng của mẻ sáng.
+BM trung | BMI.dung.bt@-.62,0 BI.noi.nt@.62,-.12 =Lò_nướng_bánh@0,.5*.65 | Bi hỏi ông cho cháu đổi cả đĩa
+BM can1 | BMI.noi.nt@-.62,0 BI.nhin.nn@.62,-.12 | này lấy một ổ nguyên được không ạ? +0.55s
+BM trung> | BMI.gat.cm@-.62,0 BI.dung.bt@.62,-.12 =Lò_nướng_bánh@0,.5*.65 | Ông gật đầu, dặn lần này phải nghĩ cho kỹ.
+BM trung | BMI.dung.bt@-.62,0 BI.cam.bt@.62,-.12 =Lò_nướng_bánh@0,.5*.65 | Bi cầm ổ bánh xoay mấy lượt. +0.55s
+BM can1 | BMI.noi.bt@-.62,0 BI.dung.bt@.62,-.12 | Ngay dưới bụng bánh có một lỗ tròn bé xíu do bọt khí để lại. +0.55s
+# nghi
+BM rong+ | BI.nhin.bt@-.62,0 MI.dung.bt@.62,-.12 =Ổ_bánh_mì@0,.5*.65 | Bi xin mượn chiếc thìa nhỏ ông vẫn dùng khuấy cà phê. +0.55s
+BM trung | BI.noi.bt@-.62,0 MI.dung.bt@.62,-.12 =Ổ_bánh_mì@0,.5*.65 | Cậu luồn cán thìa qua lỗ,
+BM can1 | BI.day.bt@-.62,0 MI.dung.bt@.62,-.12 | đẩy nhè nhẹ cho ruột bánh tụ lại một bên. +0.55s
+BM trung> | BI.noi.bt@-.62,0 MI.dung.bt@.62,-.12 =Ổ_bánh_mì@0,.5*.65 | Chẳng có vết cắt nào cả.
+BM trung | BI.nhin.bt@-.62,0 MI.dung.bt@.62,-.12 =Ổ_bánh_mì@0,.5*.65 | Rồi Bi xoay đầu thìa vào,
+BM can1 | BI.noi.nt@-.62,0 MI.dung.bt@.62,-.12 | múc ra một đám mây trắng xốp còn bốc hơi. +0.55s
+BM trung> | BI.dung.bt@-.62,0 MI.nhin.bt@.62,-.12 =Ổ_bánh_mì@0,.5*.65 | Mít há miệng chờ sẵn.
+# giai
+BM rong+ | MI.nhin.bt@-.62,0 BI.nhin.cm@.62,-.12 =Cốc_nước@0,.5*.65 | Một thìa cho Mít, một thìa nữa cho Mít.
+BM trung | MI.noi.bt@-.62,0 BI.nhin.cm@.62,-.12 =Cốc_nước@0,.5*.65 | Đến thìa cuối cùng, Mít bẻ đôi đám ruột mềm,
+BM can1 | MI.nhin.bt@-.62,0 BI.nhin.cm@.62,-.12 | dúi cho anh miếng to hơn. +0.55s
+BM trung> | MI.nhin.nn@-.62,0 BI.noi.nt@.62,-.12 =Cốc_nước@0,.5*.65 | Bi hỏi sao em biết anh cũng thích ăn ruột?
+BM trung | MI.omb.ct@-.62,0 BI.nhin.nn@.62,-.12 =Cốc_nước@0,.5*.65 | Mít cười, từ nãy anh múc thìa nào miệng anh cũng há trước em! +0.55s
+# ket
+BM rong+ | BMI.noi.nt@-.62,0 BI.nhin.cm@.62,-.12 =Bảng_giá@0,.5*.65 | Ngoài cửa đã có ba người xếp hàng hỏi mua bánh giống hai anh em. +0.55s
+BM trung | BMI.day.bt@-.62,0 BI.nhin.cm@.62,-.12 =Bảng_giá@0,.5*.65 | Ông bán bánh lục ngăn kéo đếm thìa rồi hí hoáy sửa bảng giá. +0.55s
+BM can2 | BMI.nhin.nn@-.62,0 BI.noi.nn@.62,-.12 | Bi đọc to cho Mít nghe. Vỏ giòn miễn phí. Mượn thìa một nghìn! +0.55s
+# ket
+BM trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Đăng ký kênh, like, chia sẻ và lưu video nhé!
+BM trung+ | BI.noi.cm@0 | Bi cảm ơn mọi người đã ủng hộ.
+BM trung+ | BI.noi.cm@0 | Ai muốn làm clip giống vậy, để lại bình luận “LOVE”,
+BM trung+ | BI.noi.cm@0 | Bi sẽ rep rồi hướng dẫn nhé!
+BM trung+ | BI.noi.cm@0 | Đặc biệt, muốn Bi ghim bình luận thì comment “I love Bi”.
+BM trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Bi sẽ chọn một bình luận để ghim nhé!

@@ -1,0 +1,96 @@
+tap: 929
+ten: Bố rửa xe mất luôn màu sơn
+tieude: Bố rửa xe mất luôn màu sơn · Bi Đến Rồi
+mota: Khăn ướt hút màu ở chỗ nó lau, rồi in màu đó lên chỗ tiếp theo. Đăng ký kênh, like, chia sẻ và lưu video nhé! Bi cảm ơn mọi người đã ủng hộ. Ai muốn làm clip giống vậy, để lại bình luận “LOVE”, Bi sẽ rep rồi hướng dẫn nhé! Đặc biệt, muốn Bi ghim bình luận thì comment “I love Bi”. Bi sẽ chọn một bình luận để ghim nhé! https://www.youtube.com/@bidenroi
+tukhoa: bố rửa xe mất luôn màu sơn, Bi Đến Rồi, hoạt hình 3D, truyện giả tưởng hài hước, luật lạ, hoạt hình Việt Nam
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #HoatHinhVietNam
+ghim: Xem thêm Bi Đến Rồi trên YouTube https://www.youtube.com/@bidenroi
+bia: BỐ RỬA XE MẤT LUÔN MÀU SƠN/BI ĐẾN RỒI
+bia_canh: 2
+bia_luc: .5
+bia_nang: .12
+// BDR-SOC-029 · Facebook và TikTok · Cần kiểm hình trước khi phát hành
+// Màu chuyển vật sang khăn rồi sang vật khác
+# mo
+XM rong+ | BI.nhin.bt@-.62,0 BO.dung.bt@.62,-.12 =Xe_máy@0,.5*.65 | Chiếc xe đỏ rửa xong trắng bóc.
+XM trung | BI.noi.nn@-.62,0 BO.nhin.nn@.62,-.12 =Xe_máy@0,.5*.65 | Còn cái khăn lau thì đỏ chót! +0.55s
+XM can2 | BI.dung.bt@-.62,0 BO.lui.nn@.62,-.12 | Bố đứng sững trước cửa tiệm, ngó biển số rồi mở cốp xem thử. +0.55s
+XM trung> | BI.noi.bt@-.62,0 BO.dung.bt@.62,-.12 =Xe_máy@0,.5*.65 | Cái áo mưa vẫn ở đấy.
+XM trung | BI.nhin.bt@-.62,0 BO.dung.bt@.62,-.12 =Xe_máy@0,.5*.65 | Gói lạc ăn dở vẫn ở đấy.
+XM can1 | BI.noi.nt@-.62,0 BO.nhin.nn@.62,-.12 | Đúng xe của bố rồi, thế màu đỏ đi đâu? +0.55s
+# mo
+XM rong+ | BI.nhin.bt@-.62,0 BO.dung.bt@.62,-.12 =Khăn_tay@0,.5*.65 | Bi xòe chiếc khăn ra.
+XM trung | BI.noi.bt@-.62,0 BO.dung.bt@.62,-.12 =Khăn_tay@0,.5*.65 | Trên khăn có cả vệt xước nhỏ hình con cá ngay cạnh đèn xe. +0.55s
+XM can1 | BI.noi.nt@-.62,0 BO.dung.bt@.62,-.12 | Sáng nay bố bảo nếu Bi lau sạch được vết bùn
+XM trung> | BI.noi.bt@-.62,0 BO.dung.bt@.62,-.12 =Khăn_tay@0,.5*.65 | khô trên yếm xe thì chiều bố cho tập bơm lốp. +0.55s
+XM trung | BI.nhin.bt@-.62,0 BO.dung.bt@.62,-.12 =Khăn_tay@0,.5*.65 | Bi nhúng khăn vào xô, vắt thật kỹ
+XM can1 | BI.noi.bt@-.62,0 BO.dung.bt@.62,-.12 | rồi lau một đường dài từ đầu tới đuôi. +0.55s
+# vd
+XM rong+ | BO.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Áo_trắng@0,.5*.65 | Bố cúi xuống xem mặt dưới chiếc khăn.
+XM trung | BO.dung.bt@-.62,0 BI.noi.bt@.62,-.12 =Áo_trắng@0,.5*.65 | Bi quay lại vừa đúng lúc, quệt luôn một đường ngang bụng bố. +0.55s
+XM can1 | BO.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 | Chiếc khăn trắng tinh như vừa giặt.
+XM trung> | BO.noi.bt@-.62,0 BI.dung.bt@.62,-.12 =Áo_trắng@0,.5*.65 | Còn áo bố đỏ rực từ bên sườn này sang tận bên kia. +0.55s
+XM trung | BO.dung.bt@-.62,0 BI.chi.cm@.62,-.12 =Áo_trắng@0,.5*.65 | Bi chỉ vào chỗ gần cúc áo.
+XM can1 | BO.noi.nt@-.62,0 BI.nhin.nn@.62,-.12 | Bố ơi, con cá cũng sang đây rồi! +0.55s
+# bi
+XM rong+ | BI.dung.bt@-.62,0 BO.nhin.bt@.62,-.12 =Xô_nước@0,.5*.65 | Bố lấy một cái khăn khô lau thử vai áo.
+XM trung | BI.noi.bt@-.62,0 BO.dung.bt@.62,-.12 =Xô_nước@0,.5*.65 | Không có chuyện gì xảy ra. +0.55s
+XM can2 | BI.dung.bt@-.62,0 BO.nhin.bt@.62,-.12 | Bố nhúng một góc khăn vào nước rồi chấm lên vệt đỏ. +0.55s
+XM trung> | BI.noi.bt@-.62,0 BO.dung.bt@.62,-.12 =Xô_nước@0,.5*.65 | Trên áo xuất hiện một chấm trắng.
+XM trung | BI.dung.bt@-.62,0 BO.nhin.bt@.62,-.12 =Xô_nước@0,.5*.65 | Bố chấm tiếp lên cái xô. +0.55s
+XM can1 | BI.noi.bt@-.62,0 BO.dung.bt@.62,-.12 | Một nốt ruồi đỏ bằng đầu ngón tay hiện ra trên thành xô màu bạc. +0.55s
+# rac
+XM rong+ | BI.noi.nn@-.62,0 BO.dung.bt@.62,-.12 =Khăn_tay@0,.5*.65 | Bi reo lên, khăn ướt lau lần đầu thì lấy màu,
+XM trung | BI.gat.cm@-.62,0 BO.nhin.nn@.62,-.12 =Khăn_tay@0,.5*.65 | lau lần sau thì trả màu! Bố gật đầu. +0.55s
+XM can1 | BI.nhin.bt@-.62,0 BO.dung.bt@.62,-.12 | Vậy con lấy hộ bố cái màu trên bụng này đem trả xe đi. +0.55s
+XM trung> | BI.noi.nt@-.62,0 BO.dung.bt@.62,-.12 =Khăn_tay@0,.5*.65 | Nhớ lấy cả con cá, kẻo tối nay mẹ lại hỏi
+XM trung | BI.nhin.bt@-.62,0 BO.dung.bt@.62,-.12 =Khăn_tay@0,.5*.65 | sao bố đi làm mà mặc áo có hình cá vàng. +0.55s
+# rac
+XM rong+ | BO.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Xe_máy@0,.5*.65 | Hai bố con căng áo ra, lấy khăn sạch thấm hết dải màu đỏ. +0.55s
+XM trung | BO.dung.bt@-.62,0 BI.noi.bt@.62,-.12 =Xe_máy@0,.5*.65 | Bi áp khăn lên yếm xe.
+XM can1 | BO.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 | Bố vuốt từ giữa ra hai bên cho phẳng. +0.55s
+XM trung> | BO.noi.bt@-.62,0 BI.dung.bt@.62,-.12 =Xe_máy@0,.5*.65 | Chiếc xe đỏ trở lại, nhưng ngay chính giữa có một lỗ trắng bé xíu. +0.55s
+XM trung | BO.dung.bt@-.62,0 BI.chay.nn@.62,-.12 =Xe_máy@0,.5*.65 | Bi chạy đi tìm cái xô.
+XM can1 | BO.noi.nn@-.62,0 BI.nhin.nn@.62,-.12 | Còn thiếu nốt ruồi của bố! +0.55s
+# khung
+XM rong+ | MI.omb.ct@-.62,0 BI.dung.bt@.62,-.12 =Xe_máy@0,.5*.65 | Mít cúi xuống nhìn thật kỹ vết xước trên yếm xe rồi cười khúc khích. +0.55s
+XM trung | MI.nhin.nn@-.62,0 BI.omb.ct@.62,-.12 =Xe_máy@0,.5*.65 | Bi hỏi sao em cười?
+XM can1 | MI.chi.cm@-.62,0 BI.dung.bt@.62,-.12 | Mít chỉ vào hình con cá.
+XM trung> | MI.noi.nt@-.62,0 BI.dung.bt@.62,-.12 =Xe_máy@0,.5*.65 | Lúc sáng nó bơi về phía đèn,
+XM trung | MI.noi.nt@-.62,0 BI.nhin.nn@.62,-.12 =Xe_máy@0,.5*.65 | bây giờ nó quay đầu bơi về phía yên rồi anh ạ! +0.55s
+# lang
+XM rong+ | MI.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Xe_đạp_trẻ_em@0,.5*.65 | Mít dắt xe đạp tới đúng lúc Bi vừa chấm xong.
+XM trung | MI.noi.bt@-.62,0 BI.dung.bt@.62,-.12 =Xe_đạp_trẻ_em@0,.5*.65 | Xe em có hai sọc, bên xanh bên vàng. +0.55s
+XM can1 | MI.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 | Mít muốn đổi sọc xanh sang bên phải để mỗi
+XM trung> | MI.noi.bt@-.62,0 BI.dung.bt@.62,-.12 =Xe_đạp_trẻ_em@0,.5*.65 | lần chống chân xuống còn biết bên nào là bên phải. Bi nhận lời ngay. +0.55s
+XM trung | MI.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Xe_đạp_trẻ_em@0,.5*.65 | Bố nhìn cái áo của mình rồi lẳng lặng cài hết cúc cổ. +0.55s
+# nghi
+XM rong+ | BO.nhin.bt@-.62,0 MI.dung.bt@.62,-.12 =Khăn_tay@0,.5*.65 | Bố gấp khăn làm đôi, đánh dấu một nửa bằng cái kẹp. +0.55s
+XM trung | BO.noi.bt@-.62,0 MI.dung.bt@.62,-.12 =Khăn_tay@0,.5*.65 | Nửa có kẹp lấy màu xanh.
+XM can1 | BO.nhin.bt@-.62,0 MI.dung.bt@.62,-.12 | Nửa còn lại lấy màu vàng. +0.55s
+XM trung> | BO.noi.bt@-.62,0 MI.dung.bt@.62,-.12 =Khăn_tay@0,.5*.65 | Chỉ cần xoay khăn rồi đặt xuống là hai sọc đổi chỗ. +0.55s
+XM trung | BO.dung.bt@-.62,0 MI.nhin.bt@.62,-.12 =Khăn_tay@0,.5*.65 | Mít đứng phía đối diện, vừa nhìn vừa nhắc,
+XM can1 | BO.noi.nn@-.62,0 MI.nhin.nn@.62,-.12 | bên phải của em cơ, bên phải của anh là bên trái của em! +0.55s
+# giai
+XM rong+ | BI.nhin.bt@-.62,0 MI.nhin.cm@.62,-.12 =Xe_đạp_trẻ_em@0,.5*.65 | Bi xoay khăn qua trái rồi lại xoay qua phải.
+XM trung | BI.noi.bt@-.62,0 MI.nhin.cm@.62,-.12 =Xe_đạp_trẻ_em@0,.5*.65 | Nước từ góc khăn nhỏ xuống mũi bố. +0.55s
+XM can1 | BI.noi.nt@-.62,0 MI.nhin.cm@.62,-.12 | Bố hắt hơi một cái rõ to.
+XM trung> | BI.noi.bt@-.62,0 MI.nhin.cm@.62,-.12 =Xe_đạp_trẻ_em@0,.5*.65 | Bi cuống lên đưa khăn lau mũi cho bố,
+XM trung | BI.nhin.bt@-.62,0 MI.nhin.cm@.62,-.12 =Xe_đạp_trẻ_em@0,.5*.65 | một đường bên trái, một đường bên phải. +0.55s
+XM can1 | BI.noi.bt@-.62,0 MI.nhin.cm@.62,-.12 | Hai sọc trên xe mất hẳn.
+XM trung> | BI.nhin.bt@-.62,0 MI.nhin.cm@.62,-.12 =Xe_đạp_trẻ_em@0,.5*.65 | Chiếc khăn cũng sạch bong. +0.55s
+# ket
+XM rong+ | MI.nhin.bt@-.62,0 BO.nhin.cm@.62,-.12 =Gương@0,.5*.65 | Mít nhìn bố một lúc rồi lùi ra xa ngắm cho rõ.
+XM trung | MI.noi.nt@-.62,0 BO.nhin.cm@.62,-.12 =Gương@0,.5*.65 | Em bảo, thôi anh khỏi đổi nữa,
+XM can1 | MI.nhin.bt@-.62,0 BO.nhin.cm@.62,-.12 | bây giờ em phân biệt được hai bên rồi. +0.55s
+XM trung> | MI.nhin.nn@-.62,0 BO.noi.nt@.62,-.12 =Gương@0,.5*.65 | Bố hỏi em học nhanh thế nào mà giỏi vậy?
+XM trung | MI.cam.bt@-.62,0 BO.nhin.cm@.62,-.12 =Gương@0,.5*.65 | Mít giơ chiếc gương lên. +0.55s
+XM can1 | MI.noi.bt@-.62,0 BO.nhin.cm@.62,-.12 | Bên ria mép màu xanh là bên trái.
+XM trung> | MI.noi.nt@-.62,0 BO.nhin.nn@.62,-.12 =Gương@0,.5*.65 | Còn bên vàng đang rung rung là bên bố sắp hắt hơi! +0.55s
+# ket
+XM trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Đăng ký kênh, like, chia sẻ và lưu video nhé!
+XM trung+ | BI.noi.cm@0 | Bi cảm ơn mọi người đã ủng hộ.
+XM trung+ | BI.noi.cm@0 | Ai muốn làm clip giống vậy, để lại bình luận “LOVE”,
+XM trung+ | BI.noi.cm@0 | Bi sẽ rep rồi hướng dẫn nhé!
+XM trung+ | BI.noi.cm@0 | Đặc biệt, muốn Bi ghim bình luận thì comment “I love Bi”.
+XM trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Bi sẽ chọn một bình luận để ghim nhé!

@@ -1,0 +1,94 @@
+tap: 922
+ten: Dấu chấm hút sạch bóng
+tieude: Dấu chấm hút sạch bóng · Bi Đến Rồi
+mota: Dấu chấm trên bảng hút mọi vật hình tròn. Xóa dấu nào thì lực hút ở đó biến mất. Đăng ký kênh, like, chia sẻ và lưu video nhé! Bi cảm ơn mọi người đã ủng hộ. Ai muốn làm clip giống vậy, để lại bình luận “LOVE”, Bi sẽ rep rồi hướng dẫn nhé! Đặc biệt, muốn Bi ghim bình luận thì comment “I love Bi”. Bi sẽ chọn một bình luận để ghim nhé! https://www.youtube.com/@bidenroi
+tukhoa: dấu chấm hút sạch bóng, Bi Đến Rồi, hoạt hình 3D, truyện giả tưởng hài hước, luật lạ, hoạt hình Việt Nam
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #HoatHinhVietNam
+ghim: Xem thêm Bi Đến Rồi trên YouTube https://www.youtube.com/@bidenroi
+bia: DẤU CHẤM HÚT SẠCH BÓNG/BI ĐẾN RỒI
+bia_canh: 2
+bia_luc: .5
+bia_nang: .12
+// BDR-SOC-022 · Facebook và TikTok · Cần kiểm hình trước khi phát hành
+// Đồ tròn trượt về dấu chấm, bóng nảy giữa ba điểm
+# mo
+LH rong+ | BIH.noi.nn@-.62,0 CG.nhin.nn@.62,-.12 =Quả_bóng_đá@0,.5*.65^nhay^xoay | Cô vừa chấm một cái, quả bóng bay dính lên bảng! +0.55s
+LH trung | BIH.noi.nt@-.62,0 CG.dung.bt@.62,-.12 =Quả_bóng_đá@0,.5*.65^nhay^xoay | Cô quay xuống hỏi bạn nào vừa sút bóng trong giờ chính tả. +0.55s
+LH can1 | BIH.cam.bt@-.62,0 CG.dung.bt@.62,-.12 | Tèo giơ cả hai chân lên cho cô xem.
+LH trung> | BIH.noi.nn@-.62,0 CG.nhin.nn@.62,-.12 =Quả_bóng_đá@0,.5*.65 | Thưa cô, từ nãy hai chân em còn đang mắc trong quai cặp ạ! +0.55s
+# mo
+LH rong+ | CG.nhin.bt@-.62,0 TEH.dung.bt@.62,-.12 =Phấn@0,.5*.65 | Cô đặt viên phấn xuống, định gỡ bóng ra.
+LH trung | CG.day.bt@-.62,0 TEH.dung.bt@.62,-.12 =Phấn@0,.5*.65 | Cô kéo một tay, quả bóng đứng yên. +0.55s
+LH can1 | CG.day.bt@-.62,0 TEH.dung.bt@.62,-.12 | Cô kéo hai tay, cái bảng kêu cót két.
+LH trung> | CG.noi.bt@-.62,0 TEH.dung.bt@.62,-.12 =Phấn@0,.5*.65 | Bi lên giúp cô giữ bảng. +0.55s
+LH trung | CG.nhin.bt@-.62,0 TEH.dung.bt@.62,-.12 =Phấn@0,.5*.65 | Ngay lúc ấy, viên bi ve trong túi áo Bi nhảy vọt ra,
+LH can1 | CG.noi.bt@-.62,0 TEH.dung.bt@.62,-.12 | chui tọt vào khe giữa quả bóng với bảng đen. +0.55s
+# vd
+LH rong+ | BIH.nhin.bt@-.62,0 TEH.dung.bt@.62,-.12 =Đồng_hồ_treo_tường@0,.5*.65 | Trên tường có tiếng tích tắc mỗi lúc một gần. Tèo ngước lên. +0.55s
+LH trung | BIH.noi.bt@-.62,0 TEH.dung.bt@.62,-.12 =Đồng_hồ_treo_tường@0,.5*.65 | Đồng hồ đang bò ngang qua tấm bản đồ.
+LH can1 | BIH.nhin.bt@-.62,0 TEH.dung.bt@.62,-.12 | Kim dài chỉ đúng mười hai giờ thì cả
+LH trung> | BIH.noi.bt@-.62,0 TEH.dung.bt@.62,-.12 =Đồng_hồ_treo_tường@0,.5*.65 | cái đồng hồ bay xuống, úp vào quả bóng. +0.55s
+LH trung | BIH.nhin.bt@-.62,0 TEH.dung.bt@.62,-.12 =Đồng_hồ_treo_tường@0,.5*.65 | Cô nhìn cổ tay mình rồi nhanh nhẹn cất luôn chiếc vòng vào ngăn bàn. +0.55s
+# bi
+LH rong+ | CG.dung.bt@-.62,0 BIH.nhin.bt@.62,-.12 =Bảng_đen@0,.5*.65 | Bi lấy khăn lau chữ cuối cùng.
+LH trung | CG.noi.nt@-.62,0 BIH.dung.bt@.62,-.12 =Bảng_đen@0,.5*.65 | Chẳng có gì rơi xuống. +0.55s
+LH can1 | CG.noi.nn@-.62,0 BIH.nhin.nn@.62,-.12 | Cậu lau tiếp cái dấu chấm ngay sau chữ ấy. Bịch! +0.55s
+LH trung> | CG.noi.nt@-.62,0 BIH.dung.bt@.62,-.12 =Bảng_đen@0,.5*.65 | Quả bóng rơi thẳng vào rổ giấy.
+LH trung | CG.nhin.bt@-.62,0 BIH.dung.bt@.62,-.12 =Bảng_đen@0,.5*.65 | Đồng hồ nằm gọn trên chồng vở. +0.55s
+LH can1 | CG.noi.bt@-.62,0 BIH.dung.bt@.62,-.12 | Viên bi ve lăn đến chân Tèo.
+LH trung> | CG.cam.bt@-.62,0 BIH.dung.bt@.62,-.12 =Bảng_đen@0,.5*.65 | Tèo nhặt lên, định trả Bi thì cô viết sang câu thứ hai. +0.55s
+# rac
+LH rong+ | TEH.noi.nt@-.62,0 CG.nhin.nn@.62,-.12 =Phấn@0,.5*.65 | Tèo vội hét, cô ơi đừng kết thúc câu! Muộn mất rồi. +0.55s
+LH trung | TEH.noi.bt@-.62,0 CG.dung.bt@.62,-.12 =Phấn@0,.5*.65 | Viên bi lại bay lên.
+LH can1 | TEH.nhin.bt@-.62,0 CG.dung.bt@.62,-.12 | Lần này cô thử vẽ bên cạnh một hình vuông nhỏ. +0.55s
+LH trung> | TEH.noi.bt@-.62,0 CG.dung.bt@.62,-.12 =Phấn@0,.5*.65 | Cục tẩy vuông vẫn nằm nguyên.
+LH trung | TEH.nhin.bt@-.62,0 CG.dung.bt@.62,-.12 =Phấn@0,.5*.65 | Cô đổi sang dấu phẩy, chẳng có gì nhúc nhích. +0.55s
+LH can1 | TEH.noi.bt@-.62,0 CG.dung.bt@.62,-.12 | Riêng dấu chấm cứ hút chặt những thứ tròn xoe.
+# rac
+LH rong+ | CG.viet.bt@-.62,0 BIH.dung.bt@.62,-.12 =Phấn@0,.5*.65 | Cô đưa Bi viên phấn, nhờ cậu nghĩ cách viết một
+LH trung | CG.noi.bt@-.62,0 BIH.dung.bt@.62,-.12 =Phấn@0,.5*.65 | câu cho trọn ý mà chẳng làm bóng bay lên nữa. +0.55s
+LH can2 | CG.nhin.nn@-.62,0 BIH.noi.nt@.62,-.12 | Bi viết, ai muốn ra chơi?
+LH trung> | CG.noi.nt@-.62,0 BIH.dung.bt@.62,-.12 =Phấn@0,.5*.65 | Cậu vừa đặt dấu hỏi xuống thì quả bóng lại nảy tưng. Tèo đập trán. +0.55s
+LH trung | CG.noi.nt@-.62,0 BIH.nhin.nn@.62,-.12 =Phấn@0,.5*.65 | Dưới cái móc cong của dấu hỏi cũng có một chấm bé tí còn gì! +0.55s
+# khung
+LH rong+ | BIH.nhin.bt@-.62,0 CG.dung.bt@.62,-.12 =Quả_bóng_đá@0,.5*.65 | Cái dấu chấm mới ở tận góc trên.
+LH trung | BIH.noi.bt@-.62,0 CG.dung.bt@.62,-.12 =Quả_bóng_đá@0,.5*.65 | Với cao thế này thì lần nào lấy bóng cũng phải nhờ cô. +0.55s
+LH can1 | BIH.nhin.bt@-.62,0 CG.dung.bt@.62,-.12 | Bi xin cô một mẩu phấn, chấm thêm một chấm dưới thấp. +0.55s
+LH trung> | BIH.noi.bt@-.62,0 CG.dung.bt@.62,-.12 =Quả_bóng_đá@0,.5*.65 | Quả bóng từ từ trượt xuống.
+LH trung | BIH.nhin.bt@-.62,0 CG.dung.bt@.62,-.12 =Quả_bóng_đá@0,.5*.65 | Tèo quỳ sẵn bên dưới, mở rộng hai tay như thủ môn bắt phạt đền. +0.55s
+# lang
+LH rong+ | TEH.nhin.bt@-.62,0 BIH.dung.bt@.62,-.12 =Ô_tô_đồ_chơi@0,.5*.65 | Có hai thứ đen sì lao qua vai Tèo.
+LH trung | TEH.noi.bt@-.62,0 BIH.dung.bt@.62,-.12 =Ô_tô_đồ_chơi@0,.5*.65 | Cả hai cùng đập vào bảng đánh cạch một tiếng. +0.55s
+LH can1 | TEH.nhin.bt@-.62,0 BIH.dung.bt@.62,-.12 | Tèo nhìn xuống gầm bàn.
+LH trung> | TEH.noi.nt@-.62,0 BIH.dung.bt@.62,-.12 =Ô_tô_đồ_chơi@0,.5*.65 | Chiếc ô tô đồ chơi của cậu đang nghiêng hẳn sang trái. +0.55s
+LH trung | TEH.chi.cm@-.62,0 BIH.nhin.nn@.62,-.12 =Ô_tô_đồ_chơi@0,.5*.65 | Hai cái bánh bên phải đâu rồi? Bi chỉ xuống thấp. +0.55s
+LH can1 | TEH.noi.nn@-.62,0 BIH.nhin.nn@.62,-.12 | Cậu vừa đỗ xe trên bảng đấy!
+# nghi
+LH rong+ | CG.nhin.bt@-.62,0 TEH.dung.bt@.62,-.12 =Bảng_đen@0,.5*.65 | Cô phát cho mỗi bạn một nhiệm vụ.
+LH trung | CG.dung.bt@-.62,0 TEH.cam.bt@.62,-.12 =Bảng_đen@0,.5*.65 | Tèo cầm ô tô chờ lắp bánh. +0.55s
+LH can1 | CG.nhin.bt@-.62,0 TEH.dung.bt@.62,-.12 | Bi ôm rổ đón bóng.
+LH trung> | CG.noi.bt@-.62,0 TEH.dung.bt@.62,-.12 =Bảng_đen@0,.5*.65 | Cô xóa chấm trên rồi chấm dưới. +0.55s
+LH trung | CG.noi.nt@-.62,0 TEH.dung.bt@.62,-.12 =Bảng_đen@0,.5*.65 | Hai bánh xe rơi xuống trước. Bóng rơi xuống sau. Còn thiếu một thứ. +0.55s
+LH can1 | CG.noi.bt@-.62,0 TEH.dung.bt@.62,-.12 | Cả lớp im phăng phắc, cùng nghe tiếng tích tắc phát ra từ trong rổ. +0.55s
+# giai
+LH rong+ | CG.nhin.cm@-.62,0 BIH.noi.nn@.62,-.12 =Đồng_hồ_treo_tường@0,.5*.65 | Bi treo đồng hồ lên móc.
+LH trung | CG.day.bt@-.62,0 BIH.nhin.cm@.62,-.12 =Đồng_hồ_treo_tường@0,.5*.65 | Tèo cất xe vào cặp, kéo khóa kín mít. +0.55s
+LH can1 | CG.noi.nt@-.62,0 BIH.nhin.cm@.62,-.12 | Cô bảo hôm nay cả lớp nhớ dấu
+LH trung> | CG.noi.nt@-.62,0 BIH.nhin.cm@.62,-.12 =Đồng_hồ_treo_tường@0,.5*.65 | chấm kỹ thế thì khỏi cần chép lại bài. +0.55s
+LH trung | CG.viet.bt@-.62,0 BIH.nhin.cm@.62,-.12 =Đồng_hồ_treo_tường@0,.5*.65 | Đúng lúc trống trường vang lên, cô viết hai chữ hết giờ lên bảng. +0.55s
+LH can1 | CG.noi.bt@-.62,0 BIH.nhin.cm@.62,-.12 | Theo thói quen, cô chấm liền ba cái.
+# ket
+LH rong+ | BIH.nhin.bt@-.62,0 TEH.nhin.cm@.62,-.12 =Quả_bóng_đá@0,.5*.65^nhay^xoay | Bóng vọt từ rổ lên chấm thứ nhất.
+LH trung | BIH.noi.bt@-.62,0 TEH.nhin.cm@.62,-.12 =Quả_bóng_đá@0,.5*.65 | Chấm thứ hai giật ngang. +0.55s
+LH can1 | BIH.nhin.bt@-.62,0 TEH.nhin.cm@.62,-.12 | Chấm thứ ba đón hụt, bóng bật về chấm đầu.
+LH trung> | BIH.nhin.cm@-.62,0 TEH.noi.bt@.62,-.12 =Quả_bóng_đá@0,.5*.65 | Tèo vừa ăn bánh vừa bình luận. +0.55s
+LH trung | BIH.noi.nn@-.62,0 TEH.nhin.nn@.62,-.12 =Quả_bóng_đá@0,.5*.65 | Đường chuyền rất đẹp, tiếc là cả ba cầu thủ đều đứng im! +0.55s
+LH can1 | BIH.cam.bt@-.62,0 TEH.nhin.cm@.62,-.12 | Cô cầm khăn định lau.
+LH trung> | BIH.noi.nt@-.62,0 TEH.nhin.nn@.62,-.12 =Quả_bóng_đá@0,.5*.65 | Cả lớp đồng thanh, cô ơi cho đá bù giờ! +0.55s
+# ket
+LH trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Đăng ký kênh, like, chia sẻ và lưu video nhé!
+LH trung+ | BI.noi.cm@0 | Bi cảm ơn mọi người đã ủng hộ.
+LH trung+ | BI.noi.cm@0 | Ai muốn làm clip giống vậy, để lại bình luận “LOVE”,
+LH trung+ | BI.noi.cm@0 | Bi sẽ rep rồi hướng dẫn nhé!
+LH trung+ | BI.noi.cm@0 | Đặc biệt, muốn Bi ghim bình luận thì comment “I love Bi”.
+LH trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Bi sẽ chọn một bình luận để ghim nhé!

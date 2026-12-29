@@ -14,7 +14,12 @@
     "distinction": "Bẫy ảnh chụp, không dự báo tương lai như kính của Bi.",
     "youtube_related_title": "45 · Cận là thấy tương lai",
     "youtube_url": "https://youtube.com/shorts/WDJIZgHbjzA",
-    "status": "IDEA_ONLY"
+    "status": "SCRIPT_READY",
+    "script": "phim/tap-921/kich-ban.txt",
+    "estimated_seconds": 165.2,
+    "scenes": 72,
+    "voice_qa": "PENDING",
+    "render_qa": "PENDING"
   },
   {
     "id": "BDR-SOC-022",
@@ -31,7 +36,12 @@
     "distinction": "Dấu câu tạo lực hút, không liên quan giới hạn chữ của bút.",
     "youtube_related_title": "89 · Bút chì cạn chữ",
     "youtube_url": "https://youtube.com/shorts/f-_zT5vvmS8",
-    "status": "IDEA_ONLY"
+    "status": "SCRIPT_READY",
+    "script": "phim/tap-922/kich-ban.txt",
+    "estimated_seconds": 158.5,
+    "scenes": 69,
+    "voice_qa": "PENDING",
+    "render_qa": "PENDING"
   },
   {
     "id": "BDR-SOC-023",
@@ -48,7 +58,12 @@
     "distinction": "Không đổi chân người chơi. Chỉ quả bóng đi xuyên biên.",
     "youtube_related_title": "42 · Chân thành bánh xe",
     "youtube_url": "https://youtube.com/shorts/tYQlnKjK-EU",
-    "status": "IDEA_ONLY"
+    "status": "SCRIPT_READY",
+    "script": "phim/tap-923/kich-ban.txt",
+    "estimated_seconds": 163.1,
+    "scenes": 74,
+    "voice_qa": "PENDING",
+    "render_qa": "PENDING"
   },
   {
     "id": "BDR-SOC-024",
@@ -65,7 +80,12 @@
     "distinction": "Biến đổi mặt cắt, không biến mặt người ăn.",
     "youtube_related_title": "41 · Mặt đổi theo món ăn",
     "youtube_url": "https://youtube.com/shorts/tVaF0b3LYBY",
-    "status": "IDEA_ONLY"
+    "status": "SCRIPT_READY",
+    "script": "phim/tap-924/kich-ban.txt",
+    "estimated_seconds": 161.7,
+    "scenes": 73,
+    "voice_qa": "PENDING",
+    "render_qa": "PENDING"
   },
   {
     "id": "BDR-SOC-025",
@@ -82,7 +102,12 @@
     "distinction": "Tác động qua mẫu đan, đồ vật không tự giận dỗi.",
     "youtube_related_title": "77 · Đồ vật hờn dỗi",
     "youtube_url": "https://youtube.com/shorts/xugLbtrT12o",
-    "status": "IDEA_ONLY"
+    "status": "SCRIPT_READY",
+    "script": "phim/tap-925/kich-ban.txt",
+    "estimated_seconds": 165.5,
+    "scenes": 72,
+    "voice_qa": "PENDING",
+    "render_qa": "PENDING"
   },
   {
     "id": "BDR-SOC-026",
@@ -99,7 +124,12 @@
     "distinction": "Sao chép động tác theo vị trí, không dính giọng nhại.",
     "youtube_related_title": "19 · Nhại giọng bị dính",
     "youtube_url": "https://youtube.com/shorts/yFkNPcV_sns",
-    "status": "IDEA_ONLY"
+    "status": "SCRIPT_READY",
+    "script": "phim/tap-926/kich-ban.txt",
+    "estimated_seconds": 163.7,
+    "scenes": 71,
+    "voice_qa": "PENDING",
+    "render_qa": "PENDING"
   },
   {
     "id": "BDR-SOC-027",
@@ -116,7 +146,12 @@
     "distinction": "Hộp ghi âm tại thời điểm đóng, không phải tiếng vọng đáp lời.",
     "youtube_related_title": "9 · Tiếng vọng mượn",
     "youtube_url": "https://youtube.com/shorts/6dDoEK7Mn2Y",
-    "status": "IDEA_ONLY"
+    "status": "SCRIPT_READY",
+    "script": "phim/tap-927/kich-ban.txt",
+    "estimated_seconds": 161.7,
+    "scenes": 74,
+    "voice_qa": "PENDING",
+    "render_qa": "PENDING"
   },
   {
     "id": "BDR-SOC-028",
@@ -133,7 +168,12 @@
     "distinction": "Lượng phở hữu hạn chuyển giữa các bát, không đổi món lấy bước chân.",
     "youtube_related_title": "98 · Bước chân đổi bữa ăn",
     "youtube_url": "https://youtube.com/shorts/CFPulPYPe-s",
-    "status": "IDEA_ONLY"
+    "status": "SCRIPT_READY",
+    "script": "phim/tap-928/kich-ban.txt",
+    "estimated_seconds": 161.0,
+    "scenes": 72,
+    "voice_qa": "PENDING",
+    "render_qa": "PENDING"
   },
   {
     "id": "BDR-SOC-029",
@@ -150,7 +190,12 @@
     "distinction": "Màu được lấy và chuyển có chủ đích, không đổi ngẫu nhiên khi hắt hơi.",
     "youtube_related_title": "2 · Hắt hơi ra màu",
     "youtube_url": "https://youtube.com/shorts/76YzvMh3EqI",
-    "status": "IDEA_ONLY"
+    "status": "SCRIPT_READY",
+    "script": "phim/tap-929/kich-ban.txt",
+    "estimated_seconds": 159.3,
+    "scenes": 71,
+    "voice_qa": "PENDING",
+    "render_qa": "PENDING"
   },
   {
     "id": "BDR-SOC-030",
@@ -167,6 +212,11 @@
     "distinction": "Đổi vai người câu và cá, không có vật tự lăn về chủ.",
     "youtube_related_title": "85 · Tiền xu nhớ đường",
     "youtube_url": "https://youtube.com/shorts/sjkjqKmyiuY",
-    "status": "IDEA_ONLY"
+    "status": "SCRIPT_READY",
+    "script": "phim/tap-930/kich-ban.txt",
+    "estimated_seconds": 163.0,
+    "scenes": 71,
+    "voice_qa": "PENDING",
+    "render_qa": "PENDING"
   }
 ]

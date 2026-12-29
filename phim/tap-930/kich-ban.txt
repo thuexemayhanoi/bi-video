@@ -1,0 +1,96 @@
+tap: 930
+ten: Con cá câu ngược ông nội
+tieude: Con cá câu ngược ông nội · Bi Đến Rồi
+mota: Mỗi vật người câu thả xuống làm mồi cho phép cá kéo lên một vật cùng loại trên bờ. Đăng ký kênh, like, chia sẻ và lưu video nhé! Bi cảm ơn mọi người đã ủng hộ. Ai muốn làm clip giống vậy, để lại bình luận “LOVE”, Bi sẽ rep rồi hướng dẫn nhé! Đặc biệt, muốn Bi ghim bình luận thì comment “I love Bi”. Bi sẽ chọn một bình luận để ghim nhé! https://www.youtube.com/@bidenroi
+tukhoa: con cá câu ngược ông nội, Bi Đến Rồi, hoạt hình 3D, truyện giả tưởng hài hước, luật lạ, hoạt hình Việt Nam
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #HoatHinhVietNam
+ghim: Xem thêm Bi Đến Rồi trên YouTube https://www.youtube.com/@bidenroi
+bia: CON CÁ CÂU NGƯỢC ÔNG NỘI/BI ĐẾN RỒI
+bia_canh: 2
+bia_luc: .5
+bia_nang: .12
+// BDR-SOC-030 · Facebook và TikTok · Cần kiểm hình trước khi phát hành
+// Cắt cảnh trên bờ và dưới nước, cần câu đảo chiều, vợt hứng chai
+# mo
+HO rong+ | BI.dung.bt@-.62,0 ON.nhin.bt@.62,-.12 =Cần_câu@0,.5*.65^run | Ông nội giật cần bên này.
+HO trung | BI.noi.nn@-.62,0 ON.nhin.nn@.62,-.12 =Cần_câu@0,.5*.65 | Bên kia, con cá vừa câu được chiếc dép của ông! +0.55s
+HO can1 | BI.day.bt@-.62,0 ON.dung.bt@.62,-.12 | Bi vội kéo gấu quần ông lên kiểm tra.
+HO trung> | BI.noi.bt@-.62,0 ON.dung.bt@.62,-.12 =Cần_câu@0,.5*.65 | Một chân còn dép, một chân trần. +0.55s
+HO trung | BI.day.bt@-.62,0 ON.dung.bt@.62,-.12 =Cần_câu@0,.5*.65 | Dưới nước, con cá đang đẩy chiếc dép
+HO can1 | BI.noi.bt@-.62,0 ON.dung.bt@.62,-.12 | đi một vòng quanh ao như chèo thuyền. +0.55s
+# mo
+HO rong+ | ON.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Ổ_bánh_mì@0,.5*.65 | Sáng nay ông rủ Bi ra ao từ lúc sương còn đọng trên lá sen. +0.55s
+HO trung | ON.noi.bt@-.62,0 BI.dung.bt@.62,-.12 =Ổ_bánh_mì@0,.5*.65 | Hai ông cháu mang theo một ổ bánh mì dài,
+HO can1 | ON.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 | hai quả chuối và cái cần tre ông tự làm. +0.55s
+HO trung> | ON.noi.nt@-.62,0 BI.dung.bt@.62,-.12 =Ổ_bánh_mì@0,.5*.65 | Ông bảo hôm nay để Bi chọn mồi.
+HO trung | ON.dung.bt@-.62,0 BI.nhin.bt@.62,-.12 =Ổ_bánh_mì@0,.5*.65 | Bi bẻ một mẩu bánh nhỏ,
+HO can1 | ON.noi.bt@-.62,0 BI.dung.bt@.62,-.12 | buộc vào đầu dây rồi thả ngay sát đám bèo. +0.55s
+# vd
+HO rong+ | BI.nhin.bt@-.62,0 ON.dung.bt@.62,-.12 %Cá@.05,.62*.7 | Phao nhúc nhích. Bi nín thở, chờ ông ra hiệu.
+HO trung | BI.lui.nn@-.62,0 ON.dung.bt@.62,-.12 %Cá@.05,.62*.7 | Bỗng sau lưng có tiếng sột soạt. +0.55s
+HO can1 | BI.ngoi.bt@-.62,0 ON.dung.bt@.62,-.12 %Cá@.05,.62*.7 | Ổ bánh mì nằm trên tờ báo tự dưng trượt qua chỗ Bi ngồi,
+HO trung> | BI.cam.bt@-.62,0 ON.dung.bt@.62,-.12 %Cá@.05,.62*.7 | lăn xuống bậc gạch rồi rơi tõm xuống ao. Bi nhấc cần lên. +0.55s
+HO trung | BI.nhin.bt@-.62,0 ON.dung.bt@.62,-.12 %Cá@.05,.62*.7 | Mẩu bánh nhỏ của cậu vẫn còn nguyên.
+# bi
+HO rong+ | ON.noi.nt@-.62,0 BI.dung.bt@.62,-.12 =Cần_câu@0,.5*.65 | Ông bảo chắc bờ ao dốc.
+HO trung | ON.dung.bt@-.62,0 BI.noi.bt@.62,-.12 =Cần_câu@0,.5*.65 | Bi đặt quả chuối nằm ngang,
+HO can1 | ON.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 | lấy hai hòn sỏi chèn hai bên rồi bóc quả còn lại,
+HO trung> | ON.noi.bt@-.62,0 BI.dung.bt@.62,-.12 =Cần_câu@0,.5*.65 | bẻ một miếng thả xuống. +0.55s
+HO trung | ON.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Cần_câu@0,.5*.65 | Quả chuối trên bờ nhảy qua cả hai hòn sỏi.
+HO can1 | ON.noi.bt@-.62,0 BI.dung.bt@.62,-.12 | Lần này ông nhanh tay tóm được cái cuống. +0.55s
+HO trung> | ON.day.bt@-.62,0 BI.dung.bt@.62,-.12 =Cần_câu@0,.5*.65 | Đầu kia có ai đó đang kéo rất khỏe.
+# rac
+HO rong+ | BI.noi.nt@-.62,0 ON.nhin.nn@.62,-.12 =Đôi_dép_tổ_ong@0,.5*.65 | Bi hỏi nếu cháu thả thứ gì mình không ăn được thì sao? +0.55s
+HO trung | BI.noi.bt@-.62,0 ON.dung.bt@.62,-.12 =Đôi_dép_tổ_ong@0,.5*.65 | Ông tìm thấy một chiếc dép cũ mắc trong bụi cỏ.
+HO can1 | BI.nhin.bt@-.62,0 ON.dung.bt@.62,-.12 | Ông buộc quai dép vào dây, thả xuống. +0.55s
+HO trung> | BI.noi.nt@-.62,0 ON.dung.bt@.62,-.12 =Đôi_dép_tổ_ong@0,.5*.65 | Vừa chạm mặt nước, chiếc dép lành ông đang đi tuột khỏi chân. +0.55s
+HO trung | BI.ngoi.bt@-.62,0 ON.dung.bt@.62,-.12 =Đôi_dép_tổ_ong@0,.5*.65 | Đấy là lúc Bi phát hiện con cá cũng đang ngồi câu hai ông cháu. +0.55s
+# rac
+HO rong+ | ON.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 %Cá@.05,.62*.7 | Ông cúi xuống nói với cá, thế là chú mày lấy bánh trả bánh,
+HO trung | ON.noi.bt@-.62,0 BI.dung.bt@.62,-.12 %Cá@.05,.62*.7 | lấy dép trả dép, mà toàn lựa cái ngon hơn. +0.55s
+HO can1 | ON.day.bt@-.62,0 BI.dung.bt@.62,-.12 %Cá@.05,.62*.7 | Cá đẩy chiếc dép trở lại sát bờ.
+HO trung> | ON.noi.bt@-.62,0 BI.dung.bt@.62,-.12 %Cá@.05,.62*.7 | Trong dép có mẩu bánh ban nãy, ướt nhẹp. +0.55s
+HO trung | ON.dung.bt@-.62,0 BI.nhin.bt@.62,-.12 %Cá@.05,.62*.7 | Bi nhìn bữa sáng của mình rồi nhìn một
+HO can1 | ON.noi.bt@-.62,0 BI.dung.bt@.62,-.12 %Cá@.05,.62*.7 | dãy chai nhựa ai bỏ lại dưới bụi tre. +0.55s
+# khung
+HO rong+ | BI.cam.bt@-.62,0 ON.dung.bt@.62,-.12 %Cá@.05,.62*.7 | Bi nhặt một chiếc lá khô lên,
+HO trung | BI.day.bt@-.62,0 ON.dung.bt@.62,-.12 %Cá@.05,.62*.7 | định thử xem cá có kéo được cả đống lá trên bờ không. +0.55s
+HO can1 | BI.nhin.bt@-.62,0 ON.dung.bt@.62,-.12 %Cá@.05,.62*.7 | Ông giữ tay Bi lại.
+HO trung> | BI.noi.bt@-.62,0 ON.dung.bt@.62,-.12 %Cá@.05,.62*.7 | Dưới đống lá có một tổ kiến đang chuyển trứng. +0.55s
+HO trung | BI.ngoi.bt@-.62,0 ON.dung.bt@.62,-.12 %Cá@.05,.62*.7 | Hai ông cháu ngồi xem đoàn kiến khiêng
+HO can1 | BI.noi.bt@-.62,0 ON.dung.bt@.62,-.12 %Cá@.05,.62*.7 | từng hạt trắng bé xíu qua hòn đá. +0.55s
+HO trung> | BI.nhin.bt@-.62,0 ON.dung.bt@.62,-.12 %Cá@.05,.62*.7 | Bi đặt chiếc lá xuống làm cầu cho đàn kiến rồi mới đi lấy vợt. +0.55s
+# lang
+HO rong+ | BI.nhin.bt@-.62,0 ON.dung.bt@.62,-.12 =Lưới_cá@0,.5*.65 | Bi đếm được mười một chai, có cái nằm kẹt tận trong kẽ đá. +0.55s
+HO trung | BI.cam.bt@-.62,0 ON.dung.bt@.62,-.12 =Lưới_cá@0,.5*.65 | Cậu nhặt chiếc gần nhất, vặn chặt nắp rồi buộc vào dây. +0.55s
+HO can1 | BI.nhin.bt@-.62,0 ON.dung.bt@.62,-.12 | Ông giúp cháu căng cái vợt này sát bậc gạch nhé. +0.55s
+HO trung> | BI.gat.cm@-.62,0 ON.nhin.nn@.62,-.12 =Lưới_cá@0,.5*.65 | Ông hỏi định bắt con cá à? Bi lắc đầu.
+HO trung | BI.noi.nn@-.62,0 ON.nhin.nn@.62,-.12 =Lưới_cá@0,.5*.65 | Cháu thuê nó dọn bờ ao! +0.55s
+# nghi
+HO rong+ | BI.nhin.bt@-.62,0 ON.dung.bt@.62,-.12 =Cần_câu@0,.5*.65 | Chai mồi chạm nước. Một chai trên bờ lăn xuống, lọt gọn vào vợt. +0.55s
+HO trung | BI.cam.bt@-.62,0 ON.dung.bt@.62,-.12 =Cần_câu@0,.5*.65 | Bi nhấc chai mồi lên rồi thả lại.
+HO can1 | BI.noi.nt@-.62,0 ON.dung.bt@.62,-.12 | Chai thứ hai bật khỏi bụi cỏ. +0.55s
+HO trung> | BI.noi.bt@-.62,0 ON.dung.bt@.62,-.12 =Cần_câu@0,.5*.65 | Đến chai thứ sáu thì cá nghỉ.
+HO trung | BI.ngoi.bt@-.62,0 ON.dung.bt@.62,-.12 =Cần_câu@0,.5*.65 | Bi cũng ngồi xuống nghỉ. +0.55s
+HO can1 | BI.noi.bt@-.62,0 ON.dung.bt@.62,-.12 | Hai ông cháu chia nhau quả chuối vừa cứu được,
+HO trung> | BI.nhin.bt@-.62,0 ON.dung.bt@.62,-.12 =Cần_câu@0,.5*.65 | bẻ một miếng nhỏ thưởng cho cá. +0.55s
+# giai
+HO rong+ | ON.nhin.bt@-.62,0 BI.nhin.cm@.62,-.12 =Túi_vải_to@0,.5*.65 | Đến trưa, mười chai nằm trong túi, chai cuối cùng vẫn buộc ở đầu dây. +0.55s
+HO trung | ON.noi.bt@-.62,0 BI.nhin.cm@.62,-.12 =Túi_vải_to@0,.5*.65 | Ông tháo nốt chai ấy bỏ vào cùng rồi buộc miệng túi. +0.55s
+HO can1 | ON.nhin.bt@-.62,0 BI.nhin.cm@.62,-.12 | Bờ ao sạch bóng. Bi vẫy tay chào người bạn dưới nước. +0.55s
+HO trung> | ON.noi.bt@-.62,0 BI.nhin.cm@.62,-.12 =Túi_vải_to@0,.5*.65 | Con cá chẳng vẫy lại, nó đang lúi húi
+HO trung | ON.day.bt@-.62,0 BI.nhin.cm@.62,-.12 =Túi_vải_to@0,.5*.65 | kéo một thứ tròn tròn từ dưới lá sen ra. +0.55s
+# ket
+HO rong+ | ON.nhin.bt@-.62,0 BI.nhin.cm@.62,-.12 =Bát_đũa@0,.5*.65 | Ông vừa mở mâm cơm bà mang ra,
+HO trung | ON.day.bt@-.62,0 BI.nhin.cm@.62,-.12 =Bát_đũa@0,.5*.65 | con cá cũng vừa đẩy một cái bát con xuống nước. +0.55s
+HO can1 | ON.nhin.bt@-.62,0 BI.nhin.cm@.62,-.12 | Bát cơm đầy nhất trên bàn lập tức trượt ra mép.
+HO trung> | ON.noi.bt@-.62,0 BI.nhin.cm@.62,-.12 =Bát_đũa@0,.5*.65 | Ông chụp lấy bằng cả hai tay. +0.55s
+HO trung | ON.noi.nt@-.62,0 BI.nhin.cm@.62,-.12 =Bát_đũa@0,.5*.65 | Bi ơi, cháu hỏi hộ ông xem tiền công
+HO can1 | ON.noi.nt@-.62,0 BI.nhin.nn@.62,-.12 | nó tính theo buổi hay theo từng chai thế? +0.55s
+# ket
+HO trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Đăng ký kênh, like, chia sẻ và lưu video nhé!
+HO trung+ | BI.noi.cm@0 | Bi cảm ơn mọi người đã ủng hộ.
+HO trung+ | BI.noi.cm@0 | Ai muốn làm clip giống vậy, để lại bình luận “LOVE”,
+HO trung+ | BI.noi.cm@0 | Bi sẽ rep rồi hướng dẫn nhé!
+HO trung+ | BI.noi.cm@0 | Đặc biệt, muốn Bi ghim bình luận thì comment “I love Bi”.
+HO trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Bi sẽ chọn một bình luận để ghim nhé!

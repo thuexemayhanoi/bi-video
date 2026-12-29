@@ -1,0 +1,100 @@
+tap: 923
+ten: Sút bóng ra biên, thủng lưới nhà
+tieude: Sút bóng ra biên, thủng lưới nhà · Bi Đến Rồi
+mota: Bóng bay qua đường biên dọc nào sẽ chui ra từ vạch đối diện với cùng tốc độ và độ cao. Đăng ký kênh, like, chia sẻ và lưu video nhé! Bi cảm ơn mọi người đã ủng hộ. Ai muốn làm clip giống vậy, để lại bình luận “LOVE”, Bi sẽ rep rồi hướng dẫn nhé! Đặc biệt, muốn Bi ghim bình luận thì comment “I love Bi”. Bi sẽ chọn một bình luận để ghim nhé! https://www.youtube.com/@bidenroi
+tukhoa: sút bóng ra biên, thủng lưới nhà, Bi Đến Rồi, hoạt hình 3D, truyện giả tưởng hài hước, luật lạ, hoạt hình Việt Nam
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #HoatHinhVietNam
+ghim: Xem thêm Bi Đến Rồi trên YouTube https://www.youtube.com/@bidenroi
+bia: SÚT BÓNG RA BIÊN, THỦNG LƯỚI NHÀ/BI ĐẾN RỒI
+bia_canh: 2
+bia_luc: .5
+bia_nang: .12
+// BDR-SOC-023 · Facebook và TikTok · Cần kiểm hình trước khi phát hành
+// Hai mép sân lóe cùng màu, đường bóng có vệt
+# mo
+SC rong+ | BI.nhin.bt@-.62,0 TE.dung.bt@.62,-.12 =Quả_bóng_đá@0,.5*.65^nhay^xoay | Bi sút bóng ra ngoài sân.
+SC trung | BI.noi.nn@-.62,0 TE.nhin.nn@.62,-.12 =Quả_bóng_đá@0,.5*.65^nhay^xoay | Một giây sau, nó bay vào lưng Bi! +0.55s
+SC can1 | BI.nhin.bt@-.62,0 TE.dung.bt@.62,-.12 | Bi ôm lưng quay phắt lại.
+SC trung> | BI.dung.bt@-.62,0 TE.cam.bt@.62,-.12 =Quả_bóng_đá@0,.5*.65 | Tèo đứng cách đấy nửa sân, hai tay giơ cao. +0.55s
+SC trung | BI.noi.nn@-.62,0 TE.nhin.nn@.62,-.12 =Quả_bóng_đá@0,.5*.65 | Tớ xin thề, từ đầu trận đến giờ tớ còn chưa được chạm bóng! +0.55s
+# mo
+SC rong+ | MI.ngoi.bt@-.62,0 BI.dung.bt@.62,-.12 =Cờ_góc@0,.5*.65 | Mít ngồi cạnh cờ góc đang buộc lại dây giày.
+SC trung | MI.ngoi.bt@-.62,0 BI.dung.bt@.62,-.12 =Cờ_góc@0,.5*.65 | Em thấy bóng biến mất bên hàng cây rồi chui ra ngay chỗ em ngồi. +0.55s
+SC can2 | MI.dung.bt@-.62,0 BI.nhin.bt@.62,-.12 | Bi nhìn sang phía bên kia.
+SC trung> | MI.noi.bt@-.62,0 BI.dung.bt@.62,-.12 =Cờ_góc@0,.5*.65 | Hai đường biên cách nhau cả một cái sân. +0.55s
+SC trung | MI.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Cờ_góc@0,.5*.65 | Thế bóng đi tắt qua đường nào mà
+SC can1 | MI.noi.nt@-.62,0 BI.nhin.nn@.62,-.12 | nhanh hơn cả tiếng còi của trọng tài? +0.55s
+# vd
+SC rong+ | TE.noi.nt@-.62,0 BI.dung.bt@.62,-.12 =Quả_bóng_đá@0,.5*.65 | Tèo bảo để tớ thử.
+SC trung | TE.day.bt@-.62,0 BI.dung.bt@.62,-.12 =Quả_bóng_đá@0,.5*.65 | Cậu đặt bóng sát vạch trắng rồi lấy mũi giày đẩy nhẹ. +0.55s
+SC can1 | TE.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 | Bên này quả bóng mất hút.
+SC trung> | TE.noi.bt@-.62,0 BI.dung.bt@.62,-.12 =Quả_bóng_đá@0,.5*.65 | Bên kia một quả bóng lăn ra,
+SC trung | TE.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Quả_bóng_đá@0,.5*.65 | chậm đến mức con kiến trên vạch còn kịp bò qua. +0.55s
+SC can1 | TE.noi.bt@-.62,0 BI.dung.bt@.62,-.12 | Dưới đáy bóng có đúng vết mực tím
+SC trung> | TE.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Quả_bóng_đá@0,.5*.65 | Tèo vừa dây vào lúc ghi tên đội. +0.55s
+# bi
+SC rong+ | MI.cam.bt@-.62,0 TE.dung.bt@.62,-.12 =Quả_bóng_đá@0,.5*.65 | Mít giơ hai bàn tay ngang đầu gối,
+SC trung | MI.noi.nt@-.62,0 TE.dung.bt@.62,-.12 =Quả_bóng_đá@0,.5*.65 | bảo Tèo thử đá cao bằng ngần này. +0.55s
+SC can1 | MI.nhin.bt@-.62,0 TE.dung.bt@.62,-.12 | Bóng bay qua biên trái ngang đầu gối.
+SC trung> | MI.cam.bt@-.62,0 TE.dung.bt@.62,-.12 =Quả_bóng_đá@0,.5*.65 | Bi đứng biên phải giơ tay đón, bóng lọt ngay dưới tay, trúng đầu gối. +0.55s
+SC trung | MI.noi.nn@-.62,0 TE.nhin.nn@.62,-.12 =Quả_bóng_đá@0,.5*.65 | Bi nhăn nhó. Lần sau thử thấp bằng cái đế giày thôi nhé! +0.55s
+# rac
+SC rong+ | TE.noi.nn@-.62,0 BI.nhin.nn@.62,-.12 =Còi@0,.5*.65 | Tèo lùi năm bước lấy đà rồi sút một cú thật căng ngang sân. Vèo! +0.55s
+SC trung | TE.noi.bt@-.62,0 BI.dung.bt@.62,-.12 =Còi@0,.5*.65 | Bóng ra bên phải, vào bên trái,
+SC can1 | TE.chay.nn@-.62,0 BI.dung.bt@.62,-.12 | chạy qua mặt Tèo rồi lại ra bên phải. +0.55s
+SC trung> | TE.noi.bt@-.62,0 BI.dung.bt@.62,-.12 =Còi@0,.5*.65 | Tèo vừa quay đầu sang trái, nó đã lướt qua lần nữa. +0.55s
+SC trung | TE.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Còi@0,.5*.65 | Trọng tài ngậm còi, quay đầu theo bóng
+SC can1 | TE.ngoi.bt@-.62,0 BI.dung.bt@.62,-.12 | đến lần thứ sáu thì xin ngồi nghỉ. +0.55s
+# rac
+SC rong+ | BI.nhin.bt@-.62,0 MI.dung.bt@.62,-.12 =Quả_bóng_đá@0,.5*.65 | Bi lấy chân chặn bóng lại.
+SC trung | BI.noi.bt@-.62,0 MI.dung.bt@.62,-.12 =Quả_bóng_đá@0,.5*.65 | Đội bạn đã kịp xếp hàng kín trước khung thành. +0.55s
+SC can1 | BI.ngoi.bt@-.62,0 MI.dung.bt@.62,-.12 | Có bạn còn tranh thủ ngồi xuống buộc
+SC trung> | BI.noi.bt@-.62,0 MI.dung.bt@.62,-.12 =Quả_bóng_đá@0,.5*.65^nhay^xoay | dây giày vì biết Bi chẳng còn đường sút. +0.55s
+SC trung | BI.dung.bt@-.62,0 MI.cam.bt@.62,-.12 =Quả_bóng_đá@0,.5*.65 | Mít nhặt hai cành cây đặt song song trên
+SC can1 | BI.day.bt@-.62,0 MI.dung.bt@.62,-.12 | đất rồi lấy hòn sỏi đẩy chéo qua một cành. +0.55s
+# khung
+SC rong+ | MI.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Cờ_góc@0,.5*.65 | Anh nhìn này, nếu bóng đi chếch về phía gôn một chút,
+SC trung | MI.noi.bt@-.62,0 BI.dung.bt@.62,-.12 =Cờ_góc@0,.5*.65 | mỗi lần nó quay lại sẽ gần gôn hơn một đoạn. +0.55s
+SC can2 | MI.dung.bt@-.62,0 BI.nhin.bt@.62,-.12 | Bi lấy ngón tay vạch đường trên cát.
+SC trung> | MI.noi.bt@-.62,0 BI.dung.bt@.62,-.12 =Cờ_góc@0,.5*.65 | Lần thứ nhất vòng qua tiền đạo. +0.55s
+SC trung | MI.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Cờ_góc@0,.5*.65 | Lần thứ hai lọt xuống sau lưng hậu vệ.
+SC can1 | MI.noi.nn@-.62,0 BI.nhin.nn@.62,-.12 | Lúc ấy trước mặt chỉ còn mỗi thủ môn! +0.55s
+# khung
+SC rong+ | TE.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Cờ_góc@0,.5*.65 | Tèo cẩn thận buộc chiếc khăn đỏ vào cọc cờ làm hiệu. +0.55s
+SC trung | TE.noi.bt@-.62,0 BI.dung.bt@.62,-.12 =Cờ_góc@0,.5*.65 | Cậu dặn Bi cứ nhằm phía có khăn mà đá.
+SC can1 | TE.noi.nt@-.62,0 BI.dung.bt@.62,-.12 | Gió nổi lên, khăn tuột khỏi cọc, bay thẳng sang đầu sân bên kia. +0.55s
+# lang
+SC rong+ | TE.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Bảng_tỉ_số@0,.5*.65 | Tỉ số đang hòa.
+SC trung | TE.chay.nn@-.62,0 BI.dung.bt@.62,-.12 =Bảng_tỉ_số@0,.5*.65 | Tèo chạy xuống sát cột gôn bên kia, kéo cả hàng phòng ngự chạy theo. +0.55s
+SC can2 | TE.dung.bt@-.62,0 BI.nhin.bt@.62,-.12 | Bi đứng một mình giữa sân.
+SC trung> | TE.noi.bt@-.62,0 BI.dung.bt@.62,-.12 =Bảng_tỉ_số@0,.5*.65 | Cậu xoay người nhìn Mít. +0.55s
+SC trung | TE.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Bảng_tỉ_số@0,.5*.65 | Mít cúi xuống xoay hai cành cây cho cùng chiều với Bi. +0.55s
+SC can1 | TE.noi.nt@-.62,0 BI.nhin.nn@.62,-.12 | Khoan, anh đang quay mặt về bên nào đấy?
+# nghi
+SC rong+ | BI.nhin.bt@-.62,0 TE.dung.bt@.62,-.12 =Quả_bóng_đá@0,.5*.65^nhay^xoay | Bi đã sút rồi. Bóng mất hút sau vạch trắng.
+SC trung | BI.noi.bt@-.62,0 TE.dung.bt@.62,-.12 =Quả_bóng_đá@0,.5*.65^nhay^xoay | Một vòng, bóng lướt qua lưng Tèo. +0.55s
+SC can1 | BI.nhin.bt@-.62,0 TE.dung.bt@.62,-.12 | Hai vòng, bóng chui qua đúng khoảng trống giữa hai cầu thủ. +0.55s
+SC trung> | BI.noi.bt@-.62,0 TE.dung.bt@.62,-.12 =Quả_bóng_đá@0,.5*.65 | Bi nghe tiếng lưới rung đánh xoạt.
+SC trung | BI.chay.nn@-.62,0 TE.nhin.nn@.62,-.12 =Quả_bóng_đá@0,.5*.65 | Cậu kéo áo lên trùm kín đầu, vừa chạy vừa hét, vào rồi, vào rồi! +0.55s
+# giai
+SC rong+ | BI.nhin.bt@-.62,0 DT.nhin.cm@.62,-.12 =Khung_thành@0,.5*.65 | Một bạn lao đến ôm chầm lấy Bi.
+SC trung | BI.chay.nn@-.62,0 DT.nhin.cm@.62,-.12 =Khung_thành@0,.5*.65 | Bạn thứ hai chạy đến vỗ vai cảm ơn rối rít. +0.55s
+SC can1 | BI.noi.nt@-.62,0 DT.nhin.cm@.62,-.12 | Bi chui đầu ra khỏi áo.
+SC trung> | BI.noi.nt@-.62,0 DT.nhin.nn@.62,-.12 =Khung_thành@0,.5*.65 | Sao toàn áo đội bạn thế này? +0.55s
+SC trung | BI.nhin.bt@-.62,0 DT.nhin.cm@.62,-.12 =Khung_thành@0,.5*.65 | Cậu nhìn về phía Tèo.
+SC can1 | BI.noi.bt@-.62,0 DT.nhin.cm@.62,-.12 | Tèo vẫn đứng chờ bóng, còn thủ môn bên
+SC trung> | BI.chay.nn@-.62,0 DT.nhin.cm@.62,-.12 =Khung_thành@0,.5*.65 | ấy đã chạy hết cả sân sang ôm Bi. +0.55s
+# ket
+SC rong+ | MI.cam.bt@-.62,0 BI.nhin.cm@.62,-.12 =Bảng_tỉ_số@0,.5*.65 | Mít giơ hai cành cây lên.
+SC trung | MI.noi.nn@-.62,0 BI.nhin.nn@.62,-.12 =Bảng_tỉ_số@0,.5*.65 | Anh tính đúng hai vòng, chỉ nhầm mỗi cái gôn! +0.55s
+SC can2 | MI.nhin.cm@-.62,0 BI.cam.bt@.62,-.12 | Bi quay lại nhìn thủ môn đội mình đang lúi húi nhặt bóng. +0.55s
+SC trung> | MI.noi.bt@-.62,0 BI.nhin.cm@.62,-.12 =Bảng_tỉ_số@0,.5*.65 | Tèo đi ngang qua, chìa bút cho Bi.
+SC trung | MI.nhin.bt@-.62,0 BI.nhin.cm@.62,-.12 =Bảng_tỉ_số@0,.5*.65 | Ký vào bóng đi, lần đầu tiên tớ thấy người
+SC can1 | MI.noi.nn@-.62,0 BI.nhin.nn@.62,-.12 | ghi bàn được cả đội bên kia xin chữ ký đấy! +0.55s
+# ket
+SC trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Đăng ký kênh, like, chia sẻ và lưu video nhé!
+SC trung+ | BI.noi.cm@0 | Bi cảm ơn mọi người đã ủng hộ.
+SC trung+ | BI.noi.cm@0 | Ai muốn làm clip giống vậy, để lại bình luận “LOVE”,
+SC trung+ | BI.noi.cm@0 | Bi sẽ rep rồi hướng dẫn nhé!
+SC trung+ | BI.noi.cm@0 | Đặc biệt, muốn Bi ghim bình luận thì comment “I love Bi”.
+SC trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Bi sẽ chọn một bình luận để ghim nhé!

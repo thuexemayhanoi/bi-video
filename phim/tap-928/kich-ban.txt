@@ -1,0 +1,97 @@
+tap: 928
+ten: Bi bán một mét phở
+tieude: Bi bán một mét phở · Bi Đến Rồi
+mota: Mọi sợi phở trong nồi nối thành một sợi duy nhất. Kéo ở một bát sẽ rút phở từ bát bên cạnh. Đăng ký kênh, like, chia sẻ và lưu video nhé! Bi cảm ơn mọi người đã ủng hộ. Ai muốn làm clip giống vậy, để lại bình luận “LOVE”, Bi sẽ rep rồi hướng dẫn nhé! Đặc biệt, muốn Bi ghim bình luận thì comment “I love Bi”. Bi sẽ chọn một bình luận để ghim nhé! https://www.youtube.com/@bidenroi
+tukhoa: bi bán một mét phở, Bi Đến Rồi, hoạt hình 3D, truyện giả tưởng hài hước, luật lạ, hoạt hình Việt Nam
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #HoatHinhVietNam
+ghim: Xem thêm Bi Đến Rồi trên YouTube https://www.youtube.com/@bidenroi
+bia: BI BÁN MỘT MÉT PHỞ/BI ĐẾN RỒI
+bia_canh: 2
+bia_luc: .5
+bia_nang: .12
+// BDR-SOC-028 · Facebook và TikTok · Cần kiểm hình trước khi phát hành
+// Sợi phở nối bát, vạch thước, bát đầy vơi đối nghịch
+# mo
+QB rong+ | BI.nhin.bt@-.62,0 XO.dung.bt@.62,-.12 =Tô_phở@0,.5*.65 | Khách gọi hai mét phở.
+QB trung | BI.chay.nn@-.62,0 XO.nhin.nn@.62,-.12 =Tô_phở@0,.5*.65 | Bi chạy thẳng sang tiệm sửa xe mượn thước! +0.55s
+QB can1 | BI.nhin.bt@-.62,0 XO.dung.bt@.62,-.12 | Bố còn dặn với theo, nhớ đo từ số không,
+QB trung> | BI.noi.bt@-.62,0 XO.dung.bt@.62,-.12 =Tô_phở@0,.5*.65 | hôm qua bố đo nhầm một cái yên xe rồi đấy. +0.55s
+QB trung | BI.chay.nn@-.62,0 XO.dung.bt@.62,-.12 =Tô_phở@0,.5*.65 | Bi chạy về thì bác khách đã ăn gần hết cả phần của bàn bên. +0.55s
+# mo
+QB rong+ | ME.viet.bt@-.62,0 BI.dung.bt@.62,-.12 =Nồi_nước_dùng@0,.5*.65 | Chuyện bắt đầu từ sáng sớm, khi mẹ nhờ Bi viết bảng món ăn mới. +0.55s
+QB trung | ME.noi.nt@-.62,0 BI.dung.bt@.62,-.12 =Nồi_nước_dùng@0,.5*.65 | Bình thường quán bán bún, hôm nay mẹ làm thử phở tươi. +0.55s
+QB can1 | ME.noi.nt@-.62,0 BI.dung.bt@.62,-.12 | Mẹ bảo sợi phở dài lắm, con vớt thử một sợi lên xem. +0.55s
+QB trung> | ME.dung.bt@-.62,0 BI.noi.bt@.62,-.12 =Nồi_nước_dùng@0,.5*.65 | Bi vớt từ lúc mẹ thái hành cho đến khi
+QB trung | ME.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Nồi_nước_dùng@0,.5*.65 | mẹ bày xong sáu cái bát vẫn chưa thấy đầu kia. +0.55s
+# vd
+QB rong+ | BI.nhin.bt@-.62,0 TE.dung.bt@.62,-.12 =Tô_phở@0,.5*.65 | Bi đành chia tạm sợi phở thành từng cuộn, mỗi bát một cuộn. +0.55s
+QB trung | BI.noi.bt@-.62,0 TE.dung.bt@.62,-.12 =Tô_phở@0,.5*.65 | Đoạn nối giữa các bát mảnh đến nỗi nhìn từ
+QB can1 | BI.nhin.bt@-.62,0 TE.dung.bt@.62,-.12 | xa cứ tưởng sợi chỉ trắng trên khăn trải bàn. +0.55s
+QB trung> | BI.dung.bt@-.62,0 TE.noi.bt@.62,-.12 =Tô_phở@0,.5*.65 | Tèo là khách đầu tiên.
+QB trung | BI.nhin.bt@-.62,0 TE.dung.bt@.62,-.12 =Tô_phở@0,.5*.65 | Cậu vừa vắt xong miếng chanh,
+QB can1 | BI.lui.nn@-.62,0 TE.dung.bt@.62,-.12 | cả cuộn phở trong bát bỗng xoay chầm chậm như cái quạt trần. +0.55s
+# bi
+QB rong+ | TE.noi.nt@-.62,0 XO.dung.bt@.62,-.12 =Chanh@0,.5*.65 | Bên bàn cạnh cửa, bác xe ôm húp một hơi dài.
+QB trung | TE.noi.nt@-.62,0 XO.dung.bt@.62,-.12 =Chanh@0,.5*.65 | Bát Tèo vơi đi một nửa. +0.55s
+QB can1 | TE.nhin.bt@-.62,0 XO.dung.bt@.62,-.12 | Bác dừng lại lau kính, sợi phở cũng dừng.
+QB trung> | TE.noi.nt@-.62,0 XO.dung.bt@.62,-.12 =Chanh@0,.5*.65 | Bác húp thêm một hơi. +0.55s
+QB trung | TE.cam.bt@-.62,0 XO.dung.bt@.62,-.12 =Chanh@0,.5*.65 | Tèo cầm đũa đuổi theo miếng phở cuối cùng,
+QB can1 | TE.noi.bt@-.62,0 XO.dung.bt@.62,-.12 | gắp trượt, chỉ còn kẹp được hai cọng hành. +0.55s
+QB trung> | TE.noi.nt@-.62,0 XO.nhin.nn@.62,-.12 =Chanh@0,.5*.65 | Bác ơi, bác ăn có thấy chua không ạ?
+# rac
+QB rong+ | XO.gat.cm@-.62,0 TE.dung.bt@.62,-.12 =Tô_phở@0,.5*.65 | Bác gật gù, lạ thật, bác chưa vắt chanh mà vừa đủ chua. +0.55s
+QB trung | XO.dung.bt@-.62,0 TE.noi.bt@.62,-.12 =Tô_phở@0,.5*.65 | Tèo chìa cái bát ra.
+QB can1 | XO.noi.nn@-.62,0 TE.nhin.nn@.62,-.12 | Thế thì đúng chanh của cháu rồi! +0.55s
+QB trung> | XO.noi.bt@-.62,0 TE.dung.bt@.62,-.12 =Tô_phở@0,.5*.65 | Bi cúi xuống lần theo sợi phở.
+QB trung | XO.nhin.bt@-.62,0 TE.dung.bt@.62,-.12 =Tô_phở@0,.5*.65 | Nó đi qua quai ấm trà,
+QB can1 | XO.noi.bt@-.62,0 TE.dung.bt@.62,-.12 | vòng một vòng quanh lọ tiêu rồi chui
+QB trung> | XO.nhin.bt@-.62,0 TE.dung.bt@.62,-.12 =Tô_phở@0,.5*.65 | dưới tờ báo của bác bàn thứ ba. +0.55s
+# rac
+QB rong+ | BI.cam.bt@-.62,0 ME.dung.bt@.62,-.12 =Ấm_trà@0,.5*.65 | Bi nhấc tờ báo lên.
+QB trung | BI.noi.bt@-.62,0 ME.dung.bt@.62,-.12 =Ấm_trà@0,.5*.65 | Phía bên kia, đầu sợi phở vẫn còn nối thẳng vào nồi. +0.55s
+QB can2 | BI.dung.bt@-.62,0 ME.nhin.bt@.62,-.12 | Mẹ thử gắp lên một đoạn.
+QB trung> | BI.noi.bt@-.62,0 ME.dung.bt@.62,-.12 =Ấm_trà@0,.5*.65 | Cả ba đôi đũa trên ba bàn cùng nhích về phía bếp. +0.55s
+QB trung | BI.dung.bt@-.62,0 ME.noi.nt@.62,-.12 =Ấm_trà@0,.5*.65 | Mẹ đặt đũa xuống, bảo Bi hôm nay chắc phải bán theo chiều dài,
+QB can1 | BI.noi.bt@-.62,0 ME.dung.bt@.62,-.12 | chứ bán theo bát thì mẹ chẳng biết tính tiền ai. +0.55s
+# khung
+QB rong+ | XO.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Bảng_giá@0,.5*.65 | Bác xe ôm nghe vậy liền gọi hai mét.
+QB trung | XO.chay.nn@-.62,0 BI.dung.bt@.62,-.12 =Bảng_giá@0,.5*.65 | Thế là Bi chạy đi mượn thước. +0.55s
+QB can1 | XO.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 | Khi quay lại, cậu thấy Tèo đang giữ đầu phở bằng cả hai chiếc
+QB trung> | XO.ngoi.bt@-.62,0 BI.dung.bt@.62,-.12 =Bảng_giá@0,.5*.65 | đũa, còn bác khách thì ngồi nghiêm chỉnh, hai tay đặt lên đầu gối. +0.55s
+QB trung | XO.noi.nt@-.62,0 BI.dung.bt@.62,-.12 =Bảng_giá@0,.5*.65 | Bác bảo cứ đo đi, lần này bác hứa chỉ ngửi thôi. +0.55s
+# lang
+QB rong+ | TE.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Tô_phở@0,.5*.65 | Tèo xung phong giữ đầu thước.
+QB trung | TE.noi.bt@-.62,0 BI.dung.bt@.62,-.12 =Tô_phở@0,.5*.65 | Nhưng cậu cứ dịch tay sang một bên mỗi lần Bi cúi xuống lấy bút. +0.55s
+QB can2 | TE.dung.bt@-.62,0 BI.nhin.bt@.62,-.12 | Bi đo đi đo lại, nửa mét sau
+QB trung> | TE.noi.bt@-.62,0 BI.dung.bt@.62,-.12 =Tô_phở@0,.5*.65 | cứ dài hơn nửa mét trước một gang. +0.55s
+QB trung | TE.omb.ct@-.62,0 BI.dung.bt@.62,-.12 =Tô_phở@0,.5*.65 | Mẹ nhìn hai đứa rồi bật cười.
+QB can1 | TE.noi.bt@-.62,0 BI.dung.bt@.62,-.12 | Thế này đến chiều khách mới được ăn sáng. +0.55s
+QB trung> | TE.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Tô_phở@0,.5*.65 | Tèo đành thú thật, cháu chỉ muốn xin bù
+QB trung | TE.chay.nn@-.62,0 BI.nhin.nn@.62,-.12 =Tô_phở@0,.5*.65 | đoạn phở chạy sang bàn bác lúc nãy thôi ạ! +0.55s
+# nghi
+QB rong+ | ME.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Bàn_ăn@0,.5*.65 | Mẹ lấy một cuộn giấy sạch dài trải trên bàn.
+QB trung | ME.dung.bt@-.62,0 BI.noi.bt@.62,-.12 =Bàn_ăn@0,.5*.65 | Bi đặt thước bên ngoài mép giấy, đánh dấu từng đoạn nửa mét. +0.55s
+QB can1 | ME.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 | Mẹ dùng đũa sạch xếp sợi phở thành bốn đường song song,
+QB trung> | ME.day.bt@-.62,0 BI.dung.bt@.62,-.12 =Bàn_ăn@0,.5*.65 | đến cuối đường thứ tư thì lấy kéo bếp cắt rời. +0.55s
+QB trung | ME.cam.bt@-.62,0 BI.dung.bt@.62,-.12 =Bàn_ăn@0,.5*.65 | Tèo nhấc bát lên thử.
+QB can1 | ME.noi.nn@-.62,0 BI.nhin.nn@.62,-.12 | Bát bác xe ôm đứng im!
+# giai
+QB rong+ | TE.nhin.bt@-.62,0 BI.nhin.cm@.62,-.12 =Tô_phở@0,.5*.65 | Tèo đề nghị thi xem ai ăn hết hai mét trước.
+QB trung | TE.noi.nt@-.62,0 BI.nhin.cm@.62,-.12 =Tô_phở@0,.5*.65 | Bác xe ôm bảo bác xin thua,
+QB can1 | TE.nhin.bt@-.62,0 BI.nhin.cm@.62,-.12 | bụng bác hiện có cả đoạn đường từ
+QB trung> | TE.ngoi.bt@-.62,0 BI.nhin.cm@.62,-.12 =Tô_phở@0,.5*.65 | chỗ bác ngồi đến bàn của cháu rồi. +0.55s
+QB trung | TE.nhin.cm@-.62,0 BI.viet.bt@.62,-.12 =Tô_phở@0,.5*.65 | Bi viết thêm lên bảng, khách gọi phở vui
+QB can1 | TE.noi.bt@-.62,0 BI.nhin.cm@.62,-.12 | lòng cho biết số mét trước khi vắt chanh. +0.55s
+# ket
+QB rong+ | BI.nhin.bt@-.62,0 XO.nhin.cm@.62,-.12 =Đĩa_rau@0,.5*.65 | Đến trưa, Bi vừa cuộn thước lại thì bác khách cuối cùng vẫy tay. +0.55s
+QB trung | BI.noi.nt@-.62,0 XO.nhin.nn@.62,-.12 =Đĩa_rau@0,.5*.65 | Cháu ơi, cho bác thêm nửa mét nữa!
+QB can1 | BI.cam.bt@-.62,0 XO.nhin.cm@.62,-.12 | Bi mở thước, mẹ cầm kéo, Tèo tự giác ôm chặt bát của mình. +0.55s
+QB trung> | BI.noi.bt@-.62,0 XO.nhin.cm@.62,-.12 =Đĩa_rau@0,.5*.65 | Bác khách xua tay lia lịa. Phở thì đủ rồi.
+QB trung | BI.noi.nn@-.62,0 XO.nhin.nn@.62,-.12 =Đĩa_rau@0,.5*.65 | Nửa mét hành thôi cháu! +0.55s
+# ket
+QB trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Đăng ký kênh, like, chia sẻ và lưu video nhé!
+QB trung+ | BI.noi.cm@0 | Bi cảm ơn mọi người đã ủng hộ.
+QB trung+ | BI.noi.cm@0 | Ai muốn làm clip giống vậy, để lại bình luận “LOVE”,
+QB trung+ | BI.noi.cm@0 | Bi sẽ rep rồi hướng dẫn nhé!
+QB trung+ | BI.noi.cm@0 | Đặc biệt, muốn Bi ghim bình luận thì comment “I love Bi”.
+QB trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Bi sẽ chọn một bình luận để ghim nhé!

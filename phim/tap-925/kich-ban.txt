@@ -1,0 +1,98 @@
+tap: 925
+ten: Bi tháo len, bàn ghế mất chân
+tieude: Bi tháo len, bàn ghế mất chân · Bi Đến Rồi
+mota: Bất cứ thứ gì được đan thành hình trên khăn đều nối với đồ thật. Tháo một hàng len sẽ tháo phần tương ứng ngoài đời. Đăng ký kênh, like, chia sẻ và lưu video nhé! Bi cảm ơn mọi người đã ủng hộ. Ai muốn làm clip giống vậy, để lại bình luận “LOVE”, Bi sẽ rep rồi hướng dẫn nhé! Đặc biệt, muốn Bi ghim bình luận thì comment “I love Bi”. Bi sẽ chọn một bình luận để ghim nhé! https://www.youtube.com/@bidenroi
+tukhoa: bi tháo len, bàn ghế mất chân, Bi Đến Rồi, hoạt hình 3D, truyện giả tưởng hài hước, luật lạ, hoạt hình Việt Nam
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #HoatHinhVietNam
+ghim: Xem thêm Bi Đến Rồi trên YouTube https://www.youtube.com/@bidenroi
+bia: BI THÁO LEN, BÀN GHẾ MẤT CHÂN/BI ĐẾN RỒI
+bia_canh: 2
+bia_luc: .5
+bia_nang: .12
+// BDR-SOC-025 · Facebook và TikTok · Cần kiểm hình trước khi phát hành
+// Sợi len nối vật thật, các khối biến mất từng hàng
+# mo
+NB rong+ | BI.noi.nn@-.62,0 BA.nhin.nn@.62,-.12 =Ghế_gỗ@0,.5*.65^lac | Bà tháo một mũi len, cái ghế mất luôn một chân!
+NB trung | BI.lui.nn@-.62,0 BA.dung.bt@.62,-.12 =Ghế_gỗ@0,.5*.65 | Bi đang ngồi bóc lạc bỗng thấp xuống một khúc. +0.55s
+NB can1 | BI.nhin.bt@-.62,0 BA.dung.bt@.62,-.12 | Cậu vội bám lấy mặt bàn.
+NB trung> | BI.noi.nt@-.62,0 BA.dung.bt@.62,-.12 =Ghế_gỗ@0,.5*.65 | Bà ơi, hình như cháu lớn nhanh quá hay
+NB trung | BI.noi.nn@-.62,0 BA.nhin.nn@.62,-.12 =Ghế_gỗ@0,.5*.65 | sao mà đầu gối cháu cao hơn tai rồi! +0.55s
+# mo
+NB rong+ | BA.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Khăn_tay@0,.5*.65 | Bà đỡ Bi dậy, trải chiếc khăn đang đan dở ra phản. +0.55s
+NB trung | BA.noi.bt@-.62,0 BI.dung.bt@.62,-.12 =Khăn_tay@0,.5*.65 | Trên khăn có cả gian bếp nhà bà.
+NB can1 | BA.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 | Đây là cái chạn có cánh cửa hay kêu. +0.55s
+NB trung> | BA.noi.bt@-.62,0 BI.dung.bt@.62,-.12 =Khăn_tay@0,.5*.65 | Kia là chiếc bàn bị sứt một góc.
+NB trung | BA.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Khăn_tay@0,.5*.65 | Cạnh bàn có cái ghế nhỏ,
+NB can1 | BA.ngoi.bt@-.62,0 BI.dung.bt@.62,-.12 | đúng chỗ Bi vẫn ngồi mỗi lần về quê ăn cơm. +0.55s
+# vd
+NB rong+ | BI.nhin.bt@-.62,0 BA.dung.bt@.62,-.12 =Ghế_gỗ@0,.5*.65 | Bi cúi sát nhìn hình cái ghế.
+NB trung | BI.noi.bt@-.62,0 BA.dung.bt@.62,-.12 =Ghế_gỗ@0,.5*.65^lac | Một chân chỉ còn đúng một đoạn ngắn. +0.55s
+NB can1 | BI.nhin.bt@-.62,0 BA.dung.bt@.62,-.12 | Bà luồn que đan qua vòng len, móc thêm mấy mũi.
+NB trung> | BI.noi.bt@-.62,0 BA.dung.bt@.62,-.12 =Ghế_gỗ@0,.5*.65 | Dưới gầm ghế có tiếng lộp cộp. +0.55s
+NB trung | BI.nhin.bt@-.62,0 BA.dung.bt@.62,-.12 =Ghế_gỗ@0,.5*.65^lac | Cái chân vừa biến mất đang mọc dài xuống,
+NB can1 | BI.noi.bt@-.62,0 BA.dung.bt@.62,-.12 | chạm nền gạch đánh cạch một cái. +0.55s
+NB trung> | BI.noi.nn@-.62,0 BA.nhin.nn@.62,-.12 =Ghế_gỗ@0,.5*.65 | Bi thử ấn tay lên ghế. Chắc chắn rồi!
+# bi
+NB rong+ | BA.noi.nt@-.62,0 BI.dung.bt@.62,-.12 =Bàn_ăn@0,.5*.65 | Bà bảo cháu trông hộ bà cuộn len, bà ra vườn hái ít rau. +0.55s
+NB trung | BA.dung.bt@-.62,0 BI.ngoi.bt@.62,-.12 =Bàn_ăn@0,.5*.65 | Bi ngồi khoanh tay trông rất nghiêm túc.
+NB can1 | BA.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 | Trông được một lúc thì cậu phát hiện có
+NB trung> | BA.noi.bt@-.62,0 BI.dung.bt@.62,-.12 =Bàn_ăn@0,.5*.65 | sợi len nâu thừa ra ngay sát mép khăn. +0.55s
+NB trung | BA.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Bàn_ăn@0,.5*.65 | Bà đeo kính mà vẫn bỏ sót thế này, để cháu giúp bà cho gọn. +0.55s
+# rac
+NB rong+ | BI.day.bt@-.62,0 ME.dung.bt@.62,-.12 =Ghế_gỗ@0,.5*.65 | Bi kéo một tí. Chiếc ghế khập khiễng trở lại.
+NB trung | BI.chay.nn@-.62,0 ME.dung.bt@.62,-.12 =Ghế_gỗ@0,.5*.65 | Cậu giật mình buông tay, cuộn len lăn khỏi phản, chạy tuốt ra cửa. +0.55s
+NB can1 | BI.nhin.bt@-.62,0 ME.dung.bt@.62,-.12 | Từng hàng len trên khăn xổ theo.
+NB trung> | BI.dung.bt@-.62,0 ME.noi.bt@.62,-.12 =Ghế_gỗ@0,.5*.65 | Mẹ vừa bê đĩa rau vào thì mặt bàn bắt đầu biến mất,
+NB trung | BI.day.bt@-.62,0 ME.dung.bt@.62,-.12 =Ghế_gỗ@0,.5*.65 | từ bên phải sang bên trái, y như có người kéo cửa cuốn. +0.55s
+# rac
+NB rong+ | ME.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Đĩa_rau@0,.5*.65 | Mẹ đặt đĩa xuống bên trái.
+NB trung | ME.noi.bt@-.62,0 BI.dung.bt@.62,-.12 =Đĩa_rau@0,.5*.65 | Mặt bàn bên trái cũng mất nốt. +0.55s
+NB can1 | ME.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 | Mẹ nhanh tay đỡ được đĩa bằng đầu gối.
+NB trung> | ME.dung.bt@-.62,0 BI.noi.bt@.62,-.12 =Đĩa_rau@0,.5*.65 | Bi chặn cuộn len dưới chân. +0.55s
+NB trung | ME.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Đĩa_rau@0,.5*.65 | Giữa nhà lúc này còn bốn cái chân bàn đứng thẳng tắp. +0.55s
+NB can1 | ME.noi.nt@-.62,0 BI.dung.bt@.62,-.12 | Mẹ nhìn quanh hỏi, chiều nay nhà mình
+NB trung> | ME.noi.nt@-.62,0 BI.nhin.nn@.62,-.12 =Đĩa_rau@0,.5*.65 | định mỗi người ôm một cột ăn cơm à? +0.55s
+# khung
+NB rong+ | BA.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Khăn_tay@0,.5*.65 | Bà trở vào, gỡ sợi len mắc ở ngón chân Bi.
+NB trung | BA.ngoi.bt@-.62,0 BI.dung.bt@.62,-.12 =Khăn_tay@0,.5*.65 | Bà chẳng mắng, chỉ ngồi xuống nhích sang bên nhường cháu một chỗ. +0.55s
+NB can1 | BA.gat.cm@-.62,0 BI.nhin.nn@.62,-.12 | Cháu muốn biết bà làm cái bàn này mất bao lâu không? Bi gật đầu. +0.55s
+NB trung> | BA.noi.bt@-.62,0 BI.dung.bt@.62,-.12 =Khăn_tay@0,.5*.65 | Bà đưa hai que đan cho cháu.
+NB trung | BA.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Khăn_tay@0,.5*.65 | Thế mình bắt đầu tính từ bây giờ nhé. +0.55s
+# khung
+NB rong+ | BI.nhin.bt@-.62,0 BA.dung.bt@.62,-.12 =Bàn_ăn@0,.5*.65 | Mũi đầu tiên chặt quá, mép bàn cong lên như cái máng. +0.55s
+NB trung | BI.noi.nt@-.62,0 BA.dung.bt@.62,-.12 =Bàn_ăn@0,.5*.65 | Mũi thứ hai lỏng quá, hạt lạc lọt qua rơi xuống đất. +0.55s
+NB can1 | BI.nhin.bt@-.62,0 BA.dung.bt@.62,-.12 | Bà đặt tay lên tay Bi, chỉ cách giữ sợi len vừa căng. +0.55s
+NB trung> | BI.noi.bt@-.62,0 BA.dung.bt@.62,-.12 =Bàn_ăn@0,.5*.65 | Bi đan được một hàng thẳng.
+NB trung | BI.nhin.bt@-.62,0 BA.dung.bt@.62,-.12 =Bàn_ăn@0,.5*.65 | Mẹ đặt thử hạt lạc lên. +0.55s
+NB can1 | BI.noi.bt@-.62,0 BA.dung.bt@.62,-.12 | Lần này hạt lạc nằm im.
+# lang
+NB rong+ | ME.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Bàn_ăn@0,.5*.65 | Mẹ thử đặt lên bàn cả rổ lạc.
+NB trung | ME.dung.bt@-.62,0 BI.noi.bt@.62,-.12 =Bàn_ăn@0,.5*.65 | Bi hồi hộp nhìn xuống nền gạch. +0.55s
+NB can1 | ME.noi.nt@-.62,0 BI.dung.bt@.62,-.12 | Không rơi một hạt nào.
+NB trung> | ME.noi.bt@-.62,0 BI.dung.bt@.62,-.12 =Bàn_ăn@0,.5*.65 | Bà nháy mắt, thế là cháu vừa đan
+NB trung | ME.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Bàn_ăn@0,.5*.65 | xong cái bàn đầu tiên trong đời rồi đấy. +0.55s
+# nghi
+NB rong+ | BI.noi.nt@-.62,0 ME.dung.bt@.62,-.12 =Ghế_gỗ@0,.5*.65^lac | Đến lúc đan chân ghế, mẹ gọi vọng vào hỏi nhà mình dọn mấy bát. +0.55s
+NB trung | BI.noi.nt@-.62,0 ME.nhin.nn@.62,-.12 =Ghế_gỗ@0,.5*.65 | Bi vừa đếm đến ba thì đáp, năm ạ, cả nhà năm người! +0.55s
+NB can1 | BI.nhin.bt@-.62,0 ME.dung.bt@.62,-.12 | Cậu nhìn xuống hai hình màu nâu nằm sát nhau,
+NB trung> | BI.noi.bt@-.62,0 ME.dung.bt@.62,-.12 =Ghế_gỗ@0,.5*.65 | quên mất mình đang đan bên nào. +0.55s
+NB trung | BI.nhin.bt@-.62,0 ME.dung.bt@.62,-.12 =Ghế_gỗ@0,.5*.65^lac | Thôi cứ nối nốt cái chân này vào chỗ còn rộng vậy. +0.55s
+# giai
+NB rong+ | ME.nhin.bt@-.62,0 BA.nhin.cm@.62,-.12 =Mâm_cơm@0,.5*.65 | Cơm dọn ra, mẹ đếm được năm chân bàn.
+NB trung | ME.noi.bt@-.62,0 BA.nhin.cm@.62,-.12 =Mâm_cơm@0,.5*.65 | Bi cúi xuống đếm chân ghế. Một, hai, ba. +0.55s
+NB can1 | ME.nhin.bt@-.62,0 BA.nhin.cm@.62,-.12 | Cậu nhìn bát cơm bốc khói, rồi nhìn cuộn len chỉ còn bằng quả táo. +0.55s
+NB trung> | ME.omb.ct@-.62,0 BA.nhin.cm@.62,-.12 =Mâm_cơm@0,.5*.65 | Bà cười bảo vẫn đủ đấy,
+NB trung | ME.nhin.bt@-.62,0 BA.nhin.cm@.62,-.12 =Mâm_cơm@0,.5*.65 | cháu đan cho bà một chữ y thật to xem nào. +0.55s
+# ket
+NB rong+ | BI.ngoi.bt@-.62,0 BA.nhin.cm@.62,-.12 =Nạng@0,.5*.65 | Tối ấy cả nhà ngồi quanh chiếc bàn năm chân.
+NB trung | BI.noi.bt@-.62,0 BA.nhin.cm@.62,-.12 =Nạng@0,.5*.65 | Riêng ghế của Bi được chống thêm một chiếc nạng bằng len. +0.55s
+NB can1 | BI.cam.bt@-.62,0 BA.nhin.cm@.62,-.12 | Ăn xong Bi nhấc ghế đi cất, nó gõ xuống nền từng tiếng cộc cộc. +0.55s
+NB trung> | BI.noi.nt@-.62,0 BA.nhin.cm@.62,-.12 =Nạng@0,.5*.65 | Bà ơi, mai cháu đan thêm đôi dép cho nó nhé,
+NB trung | BI.noi.nn@-.62,0 BA.nhin.nn@.62,-.12 =Nạng@0,.5*.65 | kẻo nó đi lại đêm hôm làm bà mất ngủ! +0.55s
+# ket
+NB trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Đăng ký kênh, like, chia sẻ và lưu video nhé!
+NB trung+ | BI.noi.cm@0 | Bi cảm ơn mọi người đã ủng hộ.
+NB trung+ | BI.noi.cm@0 | Ai muốn làm clip giống vậy, để lại bình luận “LOVE”,
+NB trung+ | BI.noi.cm@0 | Bi sẽ rep rồi hướng dẫn nhé!
+NB trung+ | BI.noi.cm@0 | Đặc biệt, muốn Bi ghim bình luận thì comment “I love Bi”.
+NB trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Bi sẽ chọn một bình luận để ghim nhé!

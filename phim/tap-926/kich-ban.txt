@@ -1,0 +1,97 @@
+tap: 926
+ten: Đoàn tàu sau lưng con vịt
+tieude: Đoàn tàu sau lưng con vịt · Bi Đến Rồi
+mota: Trong hàng một, ai đứng sau cũng lặp lại động tác người trước sau đúng một nhịp. Đăng ký kênh, like, chia sẻ và lưu video nhé! Bi cảm ơn mọi người đã ủng hộ. Ai muốn làm clip giống vậy, để lại bình luận “LOVE”, Bi sẽ rep rồi hướng dẫn nhé! Đặc biệt, muốn Bi ghim bình luận thì comment “I love Bi”. Bi sẽ chọn một bình luận để ghim nhé! https://www.youtube.com/@bidenroi
+tukhoa: đoàn tàu sau lưng con vịt, Bi Đến Rồi, hoạt hình 3D, truyện giả tưởng hài hước, luật lạ, hoạt hình Việt Nam
+hashtag: #BiDenRoi #HoatHinh3D #TruyenHaiHuoc #HoatHinhVietNam
+ghim: Xem thêm Bi Đến Rồi trên YouTube https://www.youtube.com/@bidenroi
+bia: ĐOÀN TÀU SAU LƯNG CON VỊT/BI ĐẾN RỒI
+bia_canh: 2
+bia_luc: .5
+bia_nang: .12
+// BDR-SOC-026 · Facebook và TikTok · Cần kiểm hình trước khi phát hành
+// Động tác nối đuôi theo nhịp, vịt dẫn hàng
+# mo
+CH rong+ | BI.nhin.bt@-.62,0 TE.dung.bt@.62,-.12 =Gói_kẹo@0,.5*.65 | Bi chỉ định xếp hàng mua kẹo.
+CH trung | BI.noi.nt@-.62,0 TE.nhin.nn@.62,-.12 =Gói_kẹo@0,.5*.65 | Sao giờ lại lạch bạch ra bờ ao thế này? +0.55s
+CH can2 | BI.dung.bt@-.62,0 TE.nhin.bt@.62,-.12 | Tèo đi ngay sau Bi, hai khuỷu tay ép chặt vào sườn. +0.55s
+CH trung> | BI.noi.nt@-.62,0 TE.dung.bt@.62,-.12 =Gói_kẹo@0,.5*.65 | Cậu vừa đi vừa hỏi, Bi này,
+CH trung | BI.noi.nt@-.62,0 TE.nhin.nn@.62,-.12 =Gói_kẹo@0,.5*.65 | cậu mua kẹo vị gì mà phải ra tận ao bắt thế? +0.55s
+# mo
+CH rong+ | CK.day.bt@-.62,0 BI.dung.bt@.62,-.12 =Hũ_kẹo@0,.5*.65 | Mười phút trước, cô chủ tiệm mang một hũ kẹo kéo to ra giữa chợ. +0.55s
+CH trung | CK.noi.bt@-.62,0 BI.dung.bt@.62,-.12 =Hũ_kẹo@0,.5*.65 | Ai xếp hàng ngay ngắn sẽ được cô
+CH can1 | CK.day.bt@-.62,0 BI.dung.bt@.62,-.12 | kéo tặng một chiếc kẹo dài bằng gang tay. +0.55s
+CH trung> | CK.dung.bt@-.62,0 BI.noi.bt@.62,-.12 =Hũ_kẹo@0,.5*.65 | Bi xòe hết cỡ năm ngón.
+CH trung | CK.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Hũ_kẹo@0,.5*.65 | Tèo còn định mượn bàn tay cô bán
+CH can1 | CK.noi.bt@-.62,0 BI.dung.bt@.62,-.12 | rau đứng phía trước để đo hộ phần mình. +0.55s
+# vd
+CH rong+ | TE.noi.nt@-.62,0 BI.dung.bt@.62,-.12 =Quầy_hàng@0,.5*.65 | Đúng lúc ấy cô bán rau hắt hơi.
+CH trung | TE.noi.nt@-.62,0 BI.dung.bt@.62,-.12 =Quầy_hàng@0,.5*.65 | Một nhịp sau, Bi hắt hơi. +0.55s
+CH can1 | TE.noi.nt@-.62,0 BI.dung.bt@.62,-.12 | Thêm một nhịp, Tèo cũng hắt hơi.
+CH trung> | TE.noi.nt@-.62,0 BI.dung.bt@.62,-.12 =Quầy_hàng@0,.5*.65 | Tiếng hắt hơi truyền dọc cả hàng,
+CH trung | TE.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 =Quầy_hàng@0,.5*.65 | đến tận bác cuối cùng đang bưng hai cốc nước. +0.55s
+CH can1 | TE.noi.bt@-.62,0 BI.dung.bt@.62,-.12 | Bác vội đặt cốc xuống, móc khăn tay ra, chờ đúng lượt mình mới hắt. +0.55s
+# bi
+CH rong+ | BI.cam.bt@-.62,0 TE.dung.bt@.62,-.12 =Hũ_kẹo@0,.5*.65 | Bi thử giơ một ngón tay. Tèo giơ một ngón.
+CH trung | BI.noi.bt@-.62,0 TE.dung.bt@.62,-.12 =Hũ_kẹo@0,.5*.65 | Bi vỗ tay hai cái. +0.55s
+CH can1 | BI.chay.nn@-.62,0 TE.dung.bt@.62,-.12 | Hai tiếng vỗ chạy tít về cuối chợ rồi dừng hẳn.
+CH trung> | BI.noi.bt@-.62,0 TE.dung.bt@.62,-.12 =Hũ_kẹo@0,.5*.65 | Bi chợt hiểu, hễ đứng thành hàng một thì người phía
+CH trung | BI.nhin.bt@-.62,0 TE.dung.bt@.62,-.12 =Hũ_kẹo@0,.5*.65 | sau sẽ làm y hệt người trước, chỉ chậm đúng một nhịp. +0.55s
+CH can1 | BI.noi.bt@-.62,0 TE.dung.bt@.62,-.12 | Cậu quay lên định nhờ cô bán rau đứng yên.
+# rac
+CH rong+ | BR.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 %Vịt@.05,.62*.7 | Một con vịt trắng từ dưới sạp chui ra,
+CH trung | BR.noi.bt@-.62,0 BI.dung.bt@.62,-.12 %Vịt@.05,.62*.7 | đứng ngay trước mũi dép cô bán rau. +0.55s
+CH can1 | BR.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 %Vịt@.05,.62*.7 | Nó vươn cổ ngó hũ kẹo, lắc đuôi rồi quay ra cổng chợ. +0.55s
+CH trung> | BR.noi.bt@-.62,0 BI.dung.bt@.62,-.12 %Vịt@.05,.62*.7 | Cô bán rau vươn cổ. Bi lắc mông.
+CH trung | BR.omb.ct@-.62,0 BI.dung.bt@.62,-.12 %Vịt@.05,.62*.7 | Tèo đang tính cười Bi thì đến lượt mình cũng phải lắc. +0.55s
+# rac
+DL rong+ | BI.cam.bt@-.62,0 TE.dung.bt@.62,-.12 %Vịt@.05,.62*.7 | Con vịt bước qua vũng bùn, nhấc từng chân lên thật cao. +0.55s
+DL trung | BI.di.bt@-.62,0 TE.dung.bt@.62,-.12 %Vịt@.05,.62*.7 | Cả đoàn bước qua vũng bùn y hệt.
+DL can1 | BI.nhin.bt@-.62,0 TE.dung.bt@.62,-.12 %Vịt@.05,.62*.7 | Đến chỗ có con giun, nó cúi đầu mổ liền ba cái. +0.55s
+DL trung> | BI.noi.bt@-.62,0 TE.dung.bt@.62,-.12 %Vịt@.05,.62*.7 | Bi cúi theo, suýt chạm mũi vào cái làn của cô bán rau. +0.55s
+DL trung | BI.noi.nn@-.62,0 TE.nhin.nn@.62,-.12 %Vịt@.05,.62*.7 | Đằng sau vang lên tiếng Tèo, xin đừng có con giun thứ hai! +0.55s
+# khung
+HO rong+ | TE.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 %Vịt@.05,.62*.7 | Ra đến bờ ao, vịt đứng lại rỉa cánh.
+HO trung | TE.noi.bt@-.62,0 BI.dung.bt@.62,-.12 %Vịt@.05,.62*.7 | Cả đoàn tranh thủ thở. +0.55s
+HO can1 | TE.noi.nt@-.62,0 BI.nhin.nn@.62,-.12 %Vịt@.05,.62*.7 | Tèo hỏi nhỏ, lát nữa nó bơi thì sao?
+HO trung> | TE.dung.bt@-.62,0 BI.noi.bt@.62,-.12 %Vịt@.05,.62*.7 | Bi nhìn đôi dép mới mẹ vừa mua sáng nay. +0.55s
+HO trung | TE.di.bt@-.62,0 BI.dung.bt@.62,-.12 %Vịt@.05,.62*.7 | Cậu thử bước ngang sang bên một bước. Chẳng ai bước theo. +0.55s
+HO can1 | TE.noi.bt@-.62,0 BI.dung.bt@.62,-.12 %Vịt@.05,.62*.7 | Tèo vẫn đang ngoẹo cổ rỉa cái tay áo.
+# khung
+HO rong+ | BI.noi.nt@-.62,0 TE.nhin.nn@.62,-.12 %Vịt@.05,.62*.7 | Ra khỏi hàng là hết phải bắt chước!
+HO trung | BI.chay.nn@-.62,0 TE.dung.bt@.62,-.12 %Vịt@.05,.62*.7 | Bi chạy vòng lên trước con vịt,
+HO can1 | BI.nhin.bt@-.62,0 TE.dung.bt@.62,-.12 %Vịt@.05,.62*.7 | rút mẩu bánh trong túi, chìa ra cho nó thấy. Vịt nối đuôi Bi. +0.55s
+HO trung> | BI.di.bt@-.62,0 TE.dung.bt@.62,-.12 %Vịt@.05,.62*.7 | Bi bước sang trái một bước, vịt bước sang trái.
+HO trung | BI.di.bt@-.62,0 TE.dung.bt@.62,-.12 %Vịt@.05,.62*.7 | Cậu quay hẳn về phía chợ rồi bước
+HO can1 | BI.noi.bt@-.62,0 TE.dung.bt@.62,-.12 %Vịt@.05,.62*.7 | thật chậm để cả đoàn kịp quay đầu. +0.55s
+# lang
+DL rong+ | TE.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 %Vịt@.05,.62*.7 | Tèo gọi với lên xin đổi chân, chân trái tớ mỏi quá rồi. +0.55s
+DL trung | TE.dung.bt@-.62,0 BI.noi.bt@.62,-.12 %Vịt@.05,.62*.7 | Bi đổi chân phải. Một nhịp, hai nhịp, ba nhịp.
+DL can1 | TE.nhin.bt@-.62,0 BI.dung.bt@.62,-.12 %Vịt@.05,.62*.7 | Tèo thở phào đúng lúc bác cuối hàng vừa co chân trái. +0.55s
+DL trung> | TE.noi.nt@-.62,0 BI.nhin.nn@.62,-.12 %Vịt@.05,.62*.7 | Bác hỏi vọng lên, bao giờ đến đoạn ngồi xuống thế các cháu? +0.55s
+# nghi
+DL rong+ | BI.noi.nt@-.62,0 TE.dung.bt@.62,-.12 %Vịt@.05,.62*.7 | Đến vũng bùn, Bi nghĩ ra cách qua đường khỏi bẩn dép. +0.55s
+DL trung | BI.noi.bt@-.62,0 TE.dung.bt@.62,-.12 %Vịt@.05,.62*.7 | Cậu co một chân nhảy lò cò.
+DL can1 | BI.nhin.bt@-.62,0 TE.dung.bt@.62,-.12 %Vịt@.05,.62*.7 | Đằng sau có tiếng quạc đầy bất mãn. Bi ngoái lại. +0.55s
+DL trung> | BI.noi.bt@-.62,0 TE.dung.bt@.62,-.12 %Vịt@.05,.62*.7 | Lần đầu tiên trong đời cậu nhìn thấy một con
+DL trung | BI.nhin.bt@-.62,0 TE.dung.bt@.62,-.12 %Vịt@.05,.62*.7 | vịt đứng một chân chờ đến lượt nhảy qua vũng nước. +0.55s
+# giai
+CH rong+ | CK.cam.bt@-.62,0 BI.nhin.cm@.62,-.12 =Gói_kẹo@0,.5*.65 | Cô chủ tiệm vẫn cầm nguyên chiếc kẹo đầu tiên.
+CH trung | CK.noi.bt@-.62,0 BI.nhin.cm@.62,-.12 =Gói_kẹo@0,.5*.65 | Thấy đoàn người về đủ, cô đếm lại
+CH can1 | CK.chi.cm@-.62,0 BI.nhin.nn@.62,-.12 | một lượt rồi hỏi, sao thừa một khách? Bi chỉ xuống chân. +0.55s
+CH trung> | CK.noi.bt@-.62,0 BI.nhin.cm@.62,-.12 =Gói_kẹo@0,.5*.65 | Cô cho bạn ấy phần ngắn thôi ạ, gang tay bạn ấy bé lắm. +0.55s
+CH trung | CK.nhin.bt@-.62,0 BI.nhin.cm@.62,-.12 =Gói_kẹo@0,.5*.65 | Vịt xòe cả hai cánh ra.
+CH can1 | CK.noi.bt@-.62,0 BI.nhin.cm@.62,-.12 | Cô vội ôm lấy hũ kẹo.
+# ket
+CH rong+ | BI.nhin.bt@-.62,0 TE.nhin.cm@.62,-.12 %Vịt@.05,.62*.7 | Bi đưa tay ra nhận kẹo thì thấy ngứa ngứa đằng sau. +0.55s
+CH trung | BI.noi.bt@-.62,0 TE.nhin.cm@.62,-.12 %Vịt@.05,.62*.7 | Cậu tiện tay gãi mông một cái.
+CH can1 | BI.nhin.bt@-.62,0 TE.nhin.cm@.62,-.12 %Vịt@.05,.62*.7 | Chợt nhớ mình vẫn đứng đầu hàng, Bi từ từ quay lại. +0.55s
+CH trung> | BI.cam.bt@-.62,0 TE.nhin.cm@.62,-.12 %Vịt@.05,.62*.7 | Con vịt đã nhấc một chân lên.
+CH trung | BI.noi.nn@-.62,0 TE.nhin.nn@.62,-.12 %Vịt@.05,.62*.7 | Còn cả hàng dài đang nhìn Bi, nghiêm túc chờ đến lượt gãi! +0.55s
+# ket
+CH trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Đăng ký kênh, like, chia sẻ và lưu video nhé!
+CH trung+ | BI.noi.cm@0 | Bi cảm ơn mọi người đã ủng hộ.
+CH trung+ | BI.noi.cm@0 | Ai muốn làm clip giống vậy, để lại bình luận “LOVE”,
+CH trung+ | BI.noi.cm@0 | Bi sẽ rep rồi hướng dẫn nhé!
+CH trung+ | BI.noi.cm@0 | Đặc biệt, muốn Bi ghim bình luận thì comment “I love Bi”.
+CH trung | BI.vay.cm@-.6 MI.vay.ct@.6 "@bidenroi"@0,-.4/2.1*.65 | Bi sẽ chọn một bình luận để ghim nhé!
