@@ -237,6 +237,17 @@ def main(thu, tam=None):
             if C[R[k][0]]['loi'].startswith(start):
                 R[k].extend(R.pop(k+1))
                 break
+    if tap == 930:
+        # Context reflow for the two exact failed takes only (same scenes and original words).
+        # First join the complete preceding setup; second join the next reaction.
+        for prefix, direction in [('Phao nhúc nhích.', -1), ('Bi nhấc chai mồi lên rồi thả lại.', 1)]:
+            for k, group in enumerate(R):
+                if C[group[0]]['loi'].startswith(prefix):
+                    if direction < 0 and k > 0:
+                        R[k-1].extend(R.pop(k))
+                    elif direction > 0 and k+1 < len(R):
+                        R[k].extend(R.pop(k+1))
+                    break
     # Social-only QA: avoid high-angle camera clipping through indoor ceilings.
     if 901 <= tap <= 920:
         for q in C:

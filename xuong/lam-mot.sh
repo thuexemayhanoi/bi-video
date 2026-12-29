@@ -5,6 +5,14 @@ set -euo pipefail; i=$1; cd "$(dirname "$0")/.."; T=$(realpath -m "$2"); R=$(rea
 export VIENEU_DIR=$PWD/cong-cu/vieneu/scripts
 moc dịch kịch bản; python3 xuong/dich.py "$P" "$T"
 moc đọc giọng; "${VIENEU_TTS_HOME:-$HOME/.vieneu-tts}/venv/bin/python" xuong/doc.py "$T"
+# For the last held film stop before expensive picture render if locked voice QA fails.
+if [ "$i" = 930 ]; then
+  if ! python3 -c 'import json,sys; a=json.load(open(sys.argv[1])); print("Voice gate:",sum(x["dat"] for x in a),"/",len(a)); sys.exit(0 if a and all(x["dat"] for x in a) else 42)' "$T/giong.json"; then
+    cp "$T/giong.json" "$T/loi.txt" "$T/phim.json" "$R/"
+    printf 'HOLD: voice gate failed; no film rendered\n' > "$R/HOLD.txt"
+    exit 42
+  fi
+fi
 moc canh cảnh theo giọng; python3 xuong/dich.py "$P" "$T"
 moc quay; node xuong/quay.mjs "$T/phim.json" "$T/khung" --luong "${LUONG:-2}"
 moc âm thanh; python3 xuong/am.py "$T"

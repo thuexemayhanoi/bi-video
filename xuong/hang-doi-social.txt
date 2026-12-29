@@ -1,3 +1,2 @@
-# Final targeted voice QA repair: 926, 930 only; preserve script and thresholds
-926
+# Reflow and strict pre-render voice gate for final held film only
 930

@@ -73,11 +73,11 @@ for d in map(pathlib.Path, sys.argv[1:]):
                 finally:
                     dg.N['seed'] = old_seeds
             # Narrow 926/930 repair: exact words, locked speaker, unchanged acceptance tests.
-            if int(tap) in (926, 930) and not kq['dat'] and chu.startswith(('Đến vũng bùn, Bi nghĩ ra cách', 'Phao nhúc nhích. Bi nín thở')):
+            if int(tap) in (926, 930) and not kq['dat'] and any(kw in chu for kw in ('Đến vũng bùn, Bi nghĩ ra cách', 'Phao nhúc nhích. Bi nín thở', 'Bi nhấc chai mồi lên rồi thả lại.')):
                 temp0, seeds0 = dg.N['temperature'], dg.N['seed']
                 try:
                     dg.N['seed'] = list(range(601, 641, 2))
-                    variants = (chu, chu.replace('Phao nhúc nhích. Bi nín thở, chờ ông ra hiệu. Bỗng', 'Phao nhúc nhích; Bi nín thở chờ ông ra hiệu. Bỗng'), chu.replace('Đến vũng bùn,', 'Đến vũng bùn.'))
+                    variants = (chu, chu.replace('Phao nhúc nhích. Bi nín thở, chờ ông ra hiệu. Bỗng', 'Phao nhúc nhích; Bi nín thở chờ ông ra hiệu. Bỗng'), chu.replace('Đến vũng bùn,', 'Đến vũng bùn.'), chu.replace('Bi nhấc chai mồi lên rồi thả lại. Chai thứ hai', 'Bi nhấc chai mồi lên, rồi thả lại. Chai thứ hai'))
                     for temperature in (max(.1, temp0 * .85), min(1.0, temp0 * 1.12)):
                         dg.N['temperature'] = temperature
                         for variant in dict.fromkeys(variants):
