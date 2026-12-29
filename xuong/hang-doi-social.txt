@@ -1,2 +1,11 @@
-# Only episode 905, retry exact words with verified prosody fallback.
-905
+# Approved production batch 921–930; 10 originals, maximum 5 parallel runners.
+921
+922
+923
+924
+925
+926
+927
+928
+929
+930
