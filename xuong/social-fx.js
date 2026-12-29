@@ -68,6 +68,10 @@ export function insert(c,M,q){
  if(n===922&&(on(0,1,4,5,7,8,9,10,11,12,13,16,17,18,22,26,30,31,35,36,38,41,42,46)||range(54,62))){
   hide();box(0,1.6,-.45,1.93,1.18,.08,0x824421);box(0,1.6,-.395,1.83,1.08,.04,0x084841);
   const count=i>=55?3:1;
+  if(count===3) {
+   group.position.z=.99;group.position.y=-.56;
+   group.scale.set(.76,.83,1);
+  }
   for(let j=0;j<count;j++)oval((j-(count-1)/2)*.51,1.8,-.33,.11,.11,.06,cream);
   if(i!==54&&i!==55){
    const ball=asset('Quả bóng đá',0,.25,.25,.38);
@@ -100,10 +104,10 @@ export function insert(c,M,q){
   hide();const scoop=i>=51;
   for(const s of [-1,1]){
    const g=add(new T.Group(),0,.84,.77);g.rotation.z=.11*s;
-   oval(.18*s,0,0,.73,.40,.40,0xd17a22,g);
+   oval(.205*s,0,0,.41,.40,.40,0xd17a22,g);
    const cut=mesh(2,0,0,.02,.41,.07,.4,0xd6862a,g);cut.rotation.z=PI/2;
    const core=oval(-s*.04,0,.02,.05,.34,.34,cream,g);
-   anim.push((u,t)=>{g.position.x=s*(.08+.24*(scoop?1:u));g.rotation.y=s*(scoop?1:u)*.94;core.scale.y=core.scale.z=.32*(scoop?1-u*.68:1-u*.97)});
+   anim.push((u,t)=>{g.position.x=s*(.08+.24*(scoop?1:u));g.rotation.y=s*(scoop?1:u)*1.20;core.scale.y=core.scale.z=.32*(scoop?1-u*.68:1-u*.97)});
   }
   if(scoop){
    const spoon=add(new T.Group(),0,.89,.93);oval(0,0,0,.26,.07,.18,0xbccde1,spoon);box(.22,.035,0,.39,.03,.05,0xbccde1,spoon);oval(0,.08,0,.23,.16,.17,cream,spoon);

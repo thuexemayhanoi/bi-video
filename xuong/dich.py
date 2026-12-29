@@ -229,6 +229,13 @@ def main(thu, tam=None):
                 if size(R[k])+size(R[k+1]) < 170 and 'Đăng ký kênh' not in C[R[k+1][0]]['loi']:
                     R[k].extend(R.pop(k+1))
             k += 1
+    # Reflow failed lines with the adjacent sentence, without changing on-screen words.
+    fix = {921: ['Bố trợn mắt, Bi mếu máo'], 924: ['Bi xin mượn chiếc thìa nhỏ']}
+    for start in fix.get(tap, []):
+        for k in range(len(R)-1):
+            if C[R[k][0]]['loi'].startswith(start):
+                R[k].extend(R.pop(k+1))
+                break
     # Social-only QA: avoid high-angle camera clipping through indoor ceilings.
     if 901 <= tap <= 920:
         for q in C:
