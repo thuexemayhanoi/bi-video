@@ -230,7 +230,8 @@ def main(thu, tam=None):
                     R[k].extend(R.pop(k+1))
             k += 1
     # Reflow failed lines with the adjacent sentence, without changing on-screen words.
-    fix = {921: ['Bố trợn mắt, Bi mếu máo'], 924: ['Bi xin mượn chiếc thìa nhỏ']}
+    fix = {921: ['Bố trợn mắt, Bi mếu máo'], 924: ['Bi xin mượn chiếc thìa nhỏ'],
+           926: ['Đến vũng bùn, Bi nghĩ ra cách']}
     for start in fix.get(tap, []):
         for k in range(len(R)-1):
             if C[R[k][0]]['loi'].startswith(start):

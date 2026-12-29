@@ -72,6 +72,43 @@ for d in map(pathlib.Path, sys.argv[1:]):
                             break
                 finally:
                     dg.N['seed'] = old_seeds
+            # Narrow 926/930 repair: exact words, locked speaker, unchanged acceptance tests.
+            if int(tap) in (926, 930) and not kq['dat'] and chu.startswith(('Đến vũng bùn, Bi nghĩ ra cách', 'Phao nhúc nhích. Bi nín thở')):
+                temp0, seeds0 = dg.N['temperature'], dg.N['seed']
+                try:
+                    dg.N['seed'] = list(range(601, 641, 2))
+                    variants = (chu, chu.replace('Phao nhúc nhích. Bi nín thở, chờ ông ra hiệu. Bỗng', 'Phao nhúc nhích; Bi nín thở chờ ông ra hiệu. Bỗng'), chu.replace('Đến vũng bùn,', 'Đến vũng bùn.'))
+                    for temperature in (max(.1, temp0 * .85), min(1.0, temp0 * 1.12)):
+                        dg.N['temperature'] = temperature
+                        for variant in dict.fromkeys(variants):
+                            candidate, info = dg.doc_cau(may, giong, mau, asr, lex, tp.to_spoken(variant, lex))
+                            f0 = dg.cao_do(candidate)
+                            lech = abs(12 * np.log2(f0 / dg.CH['f0_hz'])) if f0 else 99
+                            similarity = float(mau @ may.speaker_embedding(candidate))
+                            error = dg.aq.cer(may.norm(tp.to_spoken(chu, lex)), may.norm(tp.to_spoken(asr.transcribe(candidate, SR), lex)))
+                            if lech <= dg.CH['lech_f0_toi_da_nua_cung'] and similarity >= dg.CH['giong_mau_toi_thieu'] and error <= dg.CH['sai_loi_toi_da']:
+                                x, kq = candidate, dict(seed=info['seed'], f0=round(f0), giong_mau=round(similarity, 2), sai_loi=round(error, 2), dat=True, prosody_retry=True, temperature=temperature)
+                                break
+                        if kq['dat']: break
+                    if not kq['dat']:
+                        # Rejoin natural sentence boundaries and test both constituent clips and the full take.
+                        import re
+                        parts = [p.strip() for p in re.split(r'(?<=[.!?])\s+', chu) if p.strip()]
+                        if len(parts) >= 2:
+                            for split in range(1, len(parts)):
+                                chunks = (' '.join(parts[:split]), ' '.join(parts[split:]))
+                                clips = [dg.doc_cau(may, giong, mau, asr, lex, tp.to_spoken(part, lex)) for part in chunks]
+                                if not all(info['dat'] for _, info in clips): continue
+                                candidate = np.concatenate([clips[0][0], np.zeros(int(.10 * SR), np.float32), clips[1][0]])
+                                f0 = dg.cao_do(candidate)
+                                lech = abs(12 * np.log2(f0 / dg.CH['f0_hz'])) if f0 else 99
+                                similarity = float(mau @ may.speaker_embedding(candidate))
+                                error = dg.aq.cer(may.norm(tp.to_spoken(chu, lex)), may.norm(tp.to_spoken(asr.transcribe(candidate, SR), lex)))
+                                if lech <= dg.CH['lech_f0_toi_da_nua_cung'] and similarity >= dg.CH['giong_mau_toi_thieu'] and error <= dg.CH['sai_loi_toi_da']:
+                                    x, kq = candidate, dict(seed=[info['seed'] for _, info in clips], f0=round(f0), giong_mau=round(similarity, 2), sai_loi=round(error, 2), dat=True, phrase_join=True, phrase_qa=[info for _, info in clips])
+                                    break
+                finally:
+                    dg.N['temperature'], dg.N['seed'] = temp0, seeds0
             np.save(f, x)
             (kho / f'{h}.json').write_text(json.dumps(kq), 'utf8')
         if phan: phan.append(np.zeros(int(.3 * SR), np.float32)); t += .3

@@ -1,2 +1,3 @@
-# Repair held 926 after 34 of 38 voice groups passed; keep duck and followers in view
+# Final targeted voice QA repair: 926, 930 only; preserve script and thresholds
 926
+930
