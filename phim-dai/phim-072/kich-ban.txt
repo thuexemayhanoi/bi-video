@@ -1,0 +1,155 @@
+phim: 72
+ten: Nếu Bi Lạc Vào 1.000 Vũ Trụ Thì Bi Nào Cũng Ghen Với Bi Lười
+tieude: Nếu Bi Lạc Vào 1.000 Vũ Trụ Thì Bi Nào Cũng Ghen Với Bi Lười 🌌 Phim Hài 3D Bi Đến Rồi
+mota: Mẹ bảo Bi dọn tủ quần áo. Bi nhét mạnh quá, thủng luôn sang vũ trụ bên cạnh. Bên kia có Bi Tỷ Phú, Bi Cướp Biển, Bi Làm Vua, Bi Vô Địch Thế Giới, và một Bi Phản Diện muốn chiếm hết mọi vũ trụ. Nhưng Bi nào gặp Bi Lười cũng hỏi đúng một câu.
+tukhoa: đa vũ trụ, 1000 vũ trụ, nếu bi thì, bi đến rồi, phim hoạt hình 3d, hoạt hình hài hước, viễn tưởng, vũ trụ song song, phim gia đình, hoạt hình việt nam, phim dài hoạt hình, bi phản diện, bi tỷ phú, giả tưởng hài
+hashtag: #BiDenRoi #NeuBiThi #DaVuTru #HoatHinh3D
+ghim: Nếu được gặp một BẠN KHÁC ở vũ trụ khác, bạn muốn gặp bản nào? Tỷ phú, cướp biển hay nhà vua? 🌌
+bia: 1.000 BI/KHÁC NHAU
+bia_khung: BC103 trung | NV096.dung.th@0,-.2 BIN.dung.bn@.62,.3 NV097.dung.cg@1.25,-.2
+bia_lech: .26
+bia_gan: .82
+# mo NH005
+BC104 rong+ nen=AT193 | NV101@0 DC258@0,.3 | [[nhan:Nhân vật tưởng tượng, giọng AI]] Trong hội trường này đang có một nghìn người. Và cả một nghìn người đều là *Bi*. ~AT193@.2:-2
+trung | NV096.dung.th@-1.1 NV097.dung.cg@0 NV099.dung.th@1.1 | Bi mặc áo vest thêu chỉ vàng. Bi đội mũ cướp biển. Bi đeo huy chương nặng tới nỗi đứng phải *nghiêng về đằng trước*.
+trung | NV100.dung.ng@0 | Còn Bi này thì đeo phao vịt. Không ai biết vì sao. Mọi người đều lịch sự *không hỏi*.
+can | BIH.noi.gi^song | {BITT} Trật tự! Các Bi trật tự! Hôm nay ta bầu xem Bi nào sướng nhất vũ trụ!
+rong! | NV101@0 | Cả nghìn cánh tay giơ lên. Chỉ về cùng một phía. Không chỉ Bi Tỷ Phú. Không chỉ Bi Làm Vua. ~AT120@.5:-3
+trung | BIN.ngu.nguu@0^zz =Ghế_hội_trường@0,-.4 | Họ chỉ vào hàng cuối, ghế trong góc. Ở đấy có một Bi mặc đồ ngủ, tóc dựng, *đang ngáy*. ~AT142@4:-4 +.6s
+can | BIN.dung.bn^hoi | Bi mở mắt. Một nghìn khuôn mặt của chính mình đang nhìn mình. Bi hỏi: "Ơ... *tới giờ ăn cơm* chưa?"
+==! NẾU BI LẠC VÀO 1.000 VŨ TRỤ/THÌ… BI NÀO CŨNG GHEN VỚI BI LƯỜI
+== CÁI TẤT RƠI SANG VŨ TRỤ BÊN CẠNH
+# vd NH013
+PN~sang trung | ME.chi.gi@-.7 BIN.dung.ng@.6 | Chuyện bắt đầu vào sáng chủ nhật. Mẹ đứng ở cửa phòng. Mẹ nói bốn chữ mà ở vũ trụ nào nghe cũng sợ: "*Con dọn tủ đi*."
+can | ME.noi.gi | {ME} Mẹ mở tủ con ra, có cái quần nó tự ngã vào người mẹ.
+PN~sang trung | BIN.day.gi@-.7 DC257@.6 | Bi có một cách dọn tủ rất nhanh. Bi ôm hết quần áo trên sàn, nhét vào, rồi dùng lưng *đóng cửa lại*. Sạch bong. Ba giây. ~AT163@5:-5
+trung | BIN.day.gao@-.6 DC257@.6 | Nhưng hôm nay thì không nhét được. Tủ đầy. Bi lùi lại, lấy đà. Bi đẩy một cái. Đẩy hai cái. Đẩy cái thứ ba thì... nghe *phụt* một tiếng. ~AT192@9:0
+can | BIN.dung.nn | Cái tủ rỗng không. Quần áo đi đâu hết rồi? Bi thò đầu vào. Phía trong không phải là vách gỗ. Phía trong là... *một cái phòng khác*.
+trung! | HU067@.4 BIN.dung.nn@-.8 | Rồi từ trong tủ, một bàn tay thò ra. Trên tay là một chiếc tất. Có tiếng nói, nghe quen lắm: "Bạn ơi, *tất của bạn rơi sang nhà tôi*." ~AT192@.3:-2
+can | BIN.dung.ng | Bi cầm lấy cái tất. Bi nói cảm ơn. Bi định đóng tủ. Nhưng bàn tay kia lại thò ra: "Còn *bốn mươi ba chiếc nữa*. Mời bạn sang mà nhặt."
+BC103 rong+ | BIN.di.nn@-.8 HU067@1 *sao | Bi bước qua. Trước mặt Bi là một hành lang dài không thấy cuối. Hai bên toàn cửa là cửa. Cửa gỗ, cửa sắt, cửa vàng, cửa... có *ổ mèo chui*. ~AT192@.5:-3
+BC103 trung | BIH.noi.th@-.6 BIN.dung.nt@.6 | Đứng đón Bi là một Bi mặc đồng phục, tóc rẽ ngôi, áo sơ vin. Cậu ấy tự giới thiệu: "Tôi là *Bi Tổ Trưởng*. Tôi trực hành lang này."
+can | BIH.noi.th | {BITT} Đây là một nghìn vũ trụ. Mỗi cánh cửa có một Bi. Không Bi nào giống Bi nào.
+BC103 trung | HU068@0 | Bi Tổ Trưởng bảo, mỗi lần ta chọn một việc nhỏ xíu thì vũ trụ lại tách làm đôi. Sáng nay cậu ngủ thêm năm phút à? Ở vũ trụ bên cạnh có một Bi *dậy đúng giờ*.
+can | BIN.dung.so | Bi rùng mình. Một Bi dậy đúng giờ. Nghe cứ như *chuyện ma*.
+trung | BIH.dung.th@-.6 BIN.dung.so@.6 | "Còn có một Bi *làm bài tập ngay khi về nhà*," Bi Tổ Trưởng nói thêm. Bi xin cậu ấy đừng kể nữa. Tối nay Bi còn phải ngủ.
+can | BIH.dung.gi | {BITT} Nhưng nhớ một luật! Ở lâu bên này thì sẽ quên dần đường về nhà!
+BC103 trung | BIN.dung.cm@-.5 BIH.dung.nt@.6 | Bi bảo yên tâm. Bi chỉ đi nhặt tất thôi, mười phút là xong. Vả lại quên thì Bi có kinh nghiệm rồi. Hôm nào đi học Bi chả *quên cái gì đó*.
+== BI TỶ PHÚ VÀ CÁI BÀN HAI MƯƠI MÉT
+# rac NH013
+BC106 rong+ | BIN.dung.nn@-.6 NV096.dung.th@.8 | Cửa số một mở ra một căn biệt thự to như cái ga tàu. Bi Tỷ Phú đứng trên cầu thang, tay vịn vàng, dép lê cũng vàng. Đi nó cứ *kêu leng keng*. ~AT192@.1:-3
+can | NV096.noi.th | {BI2} Chào mừng tới nhà tôi! Bốn mươi phòng ngủ. Thích ngủ phòng nào thì ngủ.
+BC106 trung | BIN.dung.ct@-.5 NV096.dung.buon@.7 | Bốn mươi phòng ngủ! Bi suýt khóc vì xúc động. Bi hỏi: "Thế cậu ngủ phòng nào sướng nhất?" Bi Tỷ Phú gãi đầu: "Tôi chịu. *Phòng nào tôi cũng lạ giường*."
+BC106 trung | NV096.dung.buon@-1.5 =Bàn_ăn@0,.1*.95 BIN.dung.nn@1.5 | Tới bữa tối. Cái bàn ăn dài hai mươi mét. Bi Tỷ Phú ngồi đầu này, Bi ngồi đầu kia. Muốn xin lọ nước mắm thì phải *gọi điện thoại*. ~AT120@8:-6
+can | NV096.noi.nt | {BI2} A lô? Cho tôi xin miếng ớt.
+BC106 trung | NV096.dung.buon@0 =Bàn_ăn@0,.75*.8 | Trên bàn có tôm hùm, có bít tết, có món gì đó bốc khói xanh. Bi Tỷ Phú ăn hai miếng rồi buông đũa. Tiếng đũa chạm bát *vang khắp nhà*. ~AT048@8:-8
+can | BIN.noi.nt | Bi hỏi vọng sang: "Bố mẹ cậu đâu?" Đầu bàn bên kia im một lúc. Rồi có tiếng đáp lại, nhỏ xíu: "*Đang họp*. Họp từ thứ ba tuần trước."
+can | NV096.noi.nt | {BI2} Này, thế... bàn ăn nhà cậu dài bao nhiêu?
+can | BIN.dung.ng | Bi giơ tay ra đo thử. "Dài chừng này. Một sải tay. Bốn người ngồi là *khuỷu tay chạm khuỷu tay*. Con Mít gắp trộm của tớ suốt."
+can | NV096.dung.buon | Bi Tỷ Phú không nói gì. Bi Tỷ Phú nhìn hai cái ghế trống bên cạnh, rồi nhìn khuỷu tay mình. Khuỷu tay ấy *chưa chạm vào ai bao giờ*. +.6s
+can | NV096.noi.cm | Lúc tiễn Bi ra cửa, Bi Tỷ Phú rút ra một tờ séc. "Tớ mua lại bữa tối của nhà cậu. Cậu cứ *ghi bao nhiêu cũng được*." Bi tưởng cậu ấy đùa, Bi ghi: hai mươi nghìn, *bao cả tráng miệng*.
+BC103 trung | BIN.di.cm@-.4 =Giỏ_đi_chợ@.7*.8 | Bi nhặt được bảy cái tất, trong đó có một cái dát vàng, chắc của người ta. Bi ra tới hành lang thì khựng lại. *Nhà mình số mấy ấy nhỉ?*
+can | BIN.dung.nt^hoi | Số mười hai? Hay hai mươi mốt? Thôi kệ, chắc lát nữa nhớ ra. Đấy, *thứ đầu tiên Bi quên*.
+== CON TÀU CƯỚP BIỂN VÀ NHÀ VUA ĂN CƠM NGUỘI
+# rac NH005
+BC105 rong! nen=AT081 | NV097.dung.cg@-.6 BIN.lui.so@.9 *gio | Cửa số hai vừa mở, nước biển ập vào mặt. Bi đứng trên một con tàu cướp biển. Cờ bay phần phật. Trên cờ vẽ cái đầu lâu *đội mũ đi học*. ~AT192@.1:-3 ~AT082@1:-6
+can | NV097.noi.cg^song | {BIDAM} Đứng lại! Đưa hết đây! Ủa. Cậu có mỗi tất à?
+BC105 trung | NV097.dung.th@-.5 BIN.dung.ct@.7 %Vẹt@1.4/1.2 | Bi Cướp Biển oai lắm. Có gươm, có vẹt, có rương vàng. Không phải đi học, không phải đánh răng. Bi hít một hơi rồi *lùi lại hai bước*. Đúng là không đánh răng thật.
+BC105 trung | NV097.ngoi.th@0 =Thỏi_vàng@1.0,.2 | Cậu ấy khoe đã cướp được mười bảy hòn đảo. Bi hỏi có vui không. Cậu ấy bảo vui. Vui lắm. *Vui ba năm nay rồi*. Vừa nói vừa nhìn ra biển.
+can | NV097.dung.buon | Rồi cậu ấy lôi trong áo ra một cái chai. Trong chai có lá thư của mẹ, thả xuống biển, *ba năm mới trôi tới nơi*. ~AT045@4:-9
+can | ME.noi.cm | {ME} Con nhớ mặc áo ấm. Mẹ phần cơm cho con trong nồi đấy.
+can | NV097.dung.buon | Bi Cướp Biển gấp thư lại: "Thư viết hồi mùa đông. Lúc tớ đọc được thì đang giữa mùa hè. Chắc nồi cơm ấy... *cũng nguội rồi*."
+can | NV097.noi.nt | {BIDAM} Này. Nhà cậu... mẹ gọi ăn cơm thì mất bao lâu mới nghe thấy?
+can | BIN.dung.ct | Bi bảo nghe thấy ngay. Mẹ gọi từ bếp mà *đầu ngõ còn nghe thấy*. Có hôm chó hàng xóm còn chạy về nhà trước Bi.
+CUV rong+ nen=AT173 | BIX.ngoi.th@0^doi=Vương_miện =Ngai_vàng@0,-.35*1.1 =Cột_sơn_son@-1.8,-.4 | Cửa số ba là một cung điện. Bi Làm Vua ngồi trên ngai, vương miện sụp xuống tận mũi. Cậu ấy không dám cười to, vì *cười là rơi*. ~AT192@.1:-3
+CUV trung nen=AT173 | BIX.ngoi.th@-.7^doi=Vương_miện =Bàn_ăn@0,.3 QU.dung.nt@1 | Bữa trưa của vua có chín mươi chín món. Nhưng món nào cũng phải có người nếm trước xem có độc không. Nếm xong người thứ mười hai mới *tới lượt vua*.
+can | BIX.dung.buon^doi=Vương_miện | Tới lượt vua thì canh nguội, cơm khô, cá thì chỉ còn... *cái đầu*. Có hôm mười hai người kia khen ngon quá, nên chẳng còn gì cả.
+can | BIX.noi.nt^doi=Vương_miện | {BI2} Ở nhà cậu, ai nếm canh trước?
+trung | BIN.dung.ct@-.5 BIX.dung.nn@.6^doi=Vương_miện | Bi bảo: "Mẹ nếm. Rồi mẹ gọi bố nếm. Rồi mẹ đưa cái thìa cho tớ, mẹ hỏi *đã vừa chưa con*." Bi Làm Vua nghe tới đấy thì nuốt nước bọt.
+can | BIX.dung.buon^doi=Vương_miện | Chín mươi chín món. Chín trăm người hầu. Mà chưa có ai *đưa cái thìa cho vua*. +.5s
+trung | BIX.vay.buon@0^doi=Vương_miện | Bi Làm Vua tiễn Bi ra tận cổng cung. Chào nhau xong, cậu ấy còn gọi với theo: "Này! Canh nhà cậu tối nay *canh gì*?" Bi bảo canh chua. Tiếng vương miện rơi loảng xoảng. ~AT048@8.5:-5
+BC103 trung | BIN.nhin.nt@0 | Bi nhặt thêm mười một cái tất. Ra hành lang, Bi định khoe với con chó nhà mình. Con chó... tên là gì ấy nhỉ? *Nước mắm? Xì dầu?* Bi đứng nghĩ mãi.
+can | BIN.dung.so | Thứ hai Bi quên là *tên con Tương*. Lần này thì Bi bắt đầu thấy hơi lạnh gáy.
+== NHÀ VÔ ĐỊCH VÀ CHIẾC PHAO VỊT
+# rac NH013
+BC089~trua rong! | NV099.vay.th@0 NV085.noi.ct@1.3 *hoa *sao | Cửa số bốn. Pháo giấy bắn tung tóe. Bi Vô Địch Thế Giới vừa giành huy chương thứ ba trăm mười. Môn gì ấy à? *Môn nào cũng vô địch*. ~AT135@.4:-3
+can | NV085.noi.ct | {NU} Xin nhà vô địch cho biết, tối nay anh sẽ ăn mừng món gì ạ?
+can | NV099.noi.nt | {BI2} Dạ. Ức gà luộc. Một trăm hai mươi gam. Không muối.
+BC089~trua trung | BIN.dung.so@-.5 NV099.dung.buon@.6 | Khán đài ồ lên khen ngợi. Chỉ có Bi là giật mình. *Không muối?* Bi thấy thương cậu ấy còn hơn lúc xem phim buồn.
+can | NV099.dung.buon | Bi Vô Địch kể: "Bố mẹ tớ ở xa lắm. Bố mẹ xem tớ qua ti vi. Tớ cũng xem bố mẹ, lúc máy quay *lia qua khán đài*. Mỗi lần được hai giây."
+can | NV099.noi.nt | {BI2} Còn cậu, cậu có nhiều huy chương không?
+trung | BIN.dung.th@-.5 NV099.dung.nn@.6 | Bi lục túi. Bi có đúng một cái phiếu bé ngoan từ hồi mẫu giáo. Mẹ ép nhựa, dán lên tủ lạnh, khách nào tới *mẹ cũng bắt xem*.
+can | NV099.dung.buon | Bi Vô Địch cầm cái huy chương vàng lên. Ở nhà cậu ấy có ba trăm mười cái. Để trong kho. *Kho có khóa*.
+BC103 trung! | NV100.dung.ng@0 | Cửa số năm thì mở ra một phát là nước tràn tới mắt cá chân. Đứng trong đó là Bi Phao Vịt. ~AT192@.1:-3 ~AT044@.8:-8
+can | NV100.noi.ng | {BIMO} Chào cậu. Ở vũ trụ tớ, hồi bé tớ quên khóa vòi nước.
+can | BIN.dung.nn | Quên khóa vòi nước. Bao lâu? "*Chín năm*." Bây giờ cả thế giới của cậu ấy đi đâu cũng phải đeo phao. Bi về nhà, từ nay thề là khóa vòi.
+can | NV100.dung.cm | Bi Phao Vịt cũng hỏi, giọng rất nhỏ: "Ở nhà cậu, cơm có bị... *ướt* không?" Bi bảo không. Bi Phao Vịt thở dài: "Sướng nhỉ." ~AT045@6:-9
+BC103 rong+ | HU068@0 BIN.di.nn@-1.2 | Cứ thế, Bi đi hết cửa này sang cửa khác. Bi Phi Hành Gia, ăn cơm bằng *ống hút*. Bi Ca Sĩ, ba năm chưa được ăn kem. Bi Thiên Tài, vừa ăn vừa giải phương trình, giải xong thì hết giờ ăn. ~AT192@1:-5
+trung | HU068@0 | Có một Bi giống Bi y hệt. Y hệt từ cái tóc dựng tới cái quần thủng. Hai đứa nhìn nhau. Không ai nói gì. Rồi cả hai *cùng ngáp*. ~AT141@8:-3
+can | BIN.dung.nt | Hóa ra khác nhau đúng một điểm: cậu kia hôm qua đã *rửa bát*. Nên hôm nay được đi chơi. Còn Bi thì bị bắt dọn tủ.
+== HỘI ĐỒNG MỘT NGHÌN BI
+# rac NH013
+BC104 rong+ nen=AT193 | NV101@0 DC258@0,.3 | Mỗi năm một lần, một nghìn Bi họp hội đồng. Họp để xem vũ trụ nào sướng nhất, để mà... *ghen tị cho đúng người*.
+trung nen=AT193 | NV096.dung.th@-1.1 NV099.dung.th@0 NV097.dung.th@1.1 | Bi Tỷ Phú đọc báo cáo tài sản, đọc hết bốn tiếng. Bi Cướp Biển nộp báo cáo bằng bản đồ kho báu. Bi Phao Vịt thì báo cáo xong, *cả tờ giấy nhũn ra*.
+can | BIH.noi.nt | {BITT} Tới lượt cậu. Tài sản của cậu có gì?
+trung nen=AT193 | BIN.dung.ng@0 =Giỏ_đi_chợ@.8*.8 | Bi đứng dậy, gãi đầu. "Dạ... tớ có bốn mươi hai cái tất, *không đôi nào giống đôi nào*. Có một cái giường kêu cót két. Có con em hay mách lẻo."
+can | BIN.noi.cm | "Tối nào cũng phải ăn cơm đúng sáu giờ, không được xem điện thoại. Bố thì kể đi kể lại *một câu chuyện cười*. Mẹ thì cứ gắp rau vào bát tớ, gắp mãi." Bi thở dài. "Khổ lắm."
+rong nen=AT193 | NV101@0 | Cả hội trường im phăng phắc. Một nghìn Bi, không ai cười. Rồi có tiếng ai đó *sụt sịt* ở hàng ghế thứ ba mươi. ~AT146@6:-9
+can | NV096.noi.nt | {BI2} Ngày nào... ngày nào cũng đủ mặt cả nhà à?
+trung! nen=AT193 | NV096.chi.nn@-1.1 NV099.chi.nn@0 NV097.chi.nn@1.1 | Bi gật đầu. Thế là một nghìn cánh tay giơ lên cùng một lúc. Bầu cho Bi Lười. *Một nghìn phiếu trên một nghìn phiếu*. ~AT120@7:-2
+can | BIN.dung.nn^hoi | Bi thì chẳng hiểu gì cả. Mấy cậu này có biệt thự, có tàu cướp biển, có ngai vàng, mà đi ghen với *một bữa cơm rau muống*?
+# khung NH003
+BC104 rong! *tat *set | NV098.dung.cg@0*1.15 | Bỗng đèn tắt phụt. Cửa hội trường bật tung. Có tiếng cười vang lên, vang dài, rồi... *bị sặc*, ho hai cái, rồi cười tiếp. ~AT074@.4:0 ~AT152@2:-3 !!BI PHẢN DIỆN!
+can | NV098.noi.cg | {BIDAM} Ta là Bi Phản Diện! Từ hôm nay, mọi vũ trụ là của ta!
+trung | NV098.chi.cg@-.6 DC259@.9,-.1*1.2 | Bi Phản Diện kéo ra một cỗ máy. Máy chiếm vũ trụ. Bấm một cái là một nghìn vũ trụ gộp làm một. Một thế giới. Một ngôi nhà. Và *chỉ còn một Bi*. ~AT152@3:-5
+can | NV098.noi.cg | {BIDAM} Ta đã đi hết một nghìn cánh cửa. Ta chỉ chọn một nhà để ở. Nhà số chín trăm chín mươi chín!
+can | BIN.dung.nn | Bi giơ tay hỏi: "Ơ, nhà số chín trăm chín mươi chín là nhà ai?" Một nghìn Bi quay lại nhìn. Bi Tổ Trưởng nói rất khẽ: "*Nhà cậu đấy*." +.5s
+trung! | HU067@.6 NV098.chay.cg@-.6 *chop | Chưa ai kịp làm gì, Bi Phản Diện đã rạch không khí, nhảy qua. Cái khe khép lại sau lưng hắn. Trên tường đồng hồ chỉ *năm giờ bốn mươi*. ~AT192@1:0
+can | BIN.dung.so^run | Hai mươi phút nữa là tới giờ cơm. Hắn sẽ ngồi vào *ghế của Bi*. Ăn cơm bằng bát của Bi. Và mẹ thì sẽ không biết.
+== ĐƯỜNG VỀ NHÀ
+# khung NH005
+BC103 rong! | BIN.chay.so@0 *gio | Bi lao ra hành lang. Một nghìn cánh cửa giống nhau. Bi mở cửa này: sa mạc. Mở cửa kia: một đàn ngỗng. Mở cửa nữa: *thầy Nghiêm đang tập nhảy*. Đóng lại ngay! ~AT192@4:-2 ~AT192@6:-2 ~AT192@8:-2
+can | BIN.dung.khoc | Bi cố nhớ. Nhà mình cửa màu gì? Trước cửa có cây gì? Mẹ mặc áo màu gì? Bi nhắm mắt lại, và Bi sợ quá. *Bi không nhớ nữa*. ~AT146@8:-8
+BC103 trung | NV096.dung.buon@-.9 BIN.dung.khoc@.1 NV097.dung.buon@1.1 | Các Bi khác chạy ra. Bi Tỷ Phú bảo: "Để tớ mua cho cậu cái nhà mới." Bi lắc đầu. Bi Cướp Biển bảo: "Để tớ cướp cho." Bi *lắc đầu mạnh hơn*.
+can | BIN.noi.khoc | Bi nấc lên: "Tớ không cần nhà to. Tớ chỉ cần cái nhà mà con em *nó ăn trộm chả của tớ* ấy."
+can | NV099.noi.nt | {BI2} Khoan. Đừng nhớ bằng mắt. Lúc sắp tới giờ cơm, cậu nghe thấy gì?
+BC103 trung | BIN.dung.cm@0 *sao | Bi nín khóc. Bi nghiêng tai. Bi nhớ tiếng dao thớt. Tiếng mỡ hành xèo một cái. Tiếng bố *lê dép*. Rồi đến một tiếng, ngày nào Bi cũng giả vờ không nghe thấy. ~AT001@3:-7 +.4s
+rong | BIN.nhin.nn@0 | Từ đâu đó, rất xa, qua mấy trăm cánh cửa, có người đang gọi.
+can | ME.noi.ct^song | {ME} Bi ơi! Về ăn cơm!
+trung! | NV096.dung.nn@-1.1 NV097.dung.nn@0 NV099.dung.nn@1.1 | Và một chuyện lạ xảy ra. Cả một nghìn Bi, Bi vua, Bi cướp, Bi phao vịt, *đồng loạt đứng bật dậy*. Một nghìn cái miệng cùng dạ. !!DẠ!
+can | NV097.dung.khoc | Bi Cướp Biển lấy tay áo quệt mắt. Cậu ấy bảo tại gió. Mà hành lang này thì *làm gì có gió*.
+can | BIN.chi.gao | "Bên kia! Cửa gỗ xanh! Cái cửa có *vết bút chì đo chiều cao*!" Bi chạy. Chưa bao giờ Bi chạy nhanh như thế. Kể cả hôm bị ngỗng đuổi.
+BC103 rong! | BIN.chay.gao@-.4 NV096.chay.gao@.9,-.3 NV097.chay.gao@1.7,-.5 *gio | Đằng sau Bi, cả một nghìn Bi cũng chạy. Bi hỏi các cậu đi đâu. Họ bảo: đi cứu cậu. Rồi có người lí nhí: "Với lại... *xem mâm cơm một tí*." ~AT179@.4:-4
+== BỮA CƠM CÓ MỘT NGHÌN LẺ BA NGƯỜI
+# giai NH013
+BE~toi rong | ME.dung.cm@-1.2 NV098.ngoi.ng@.3 =Bàn_ăn@.2,.3 MI.ngoi.nt@1.2 | Bi đẩy cửa bếp. Muộn mất rồi. Bi Phản Diện đang ngồi ở ghế của Bi. Áo choàng đen *vắt gọn sau lưng ghế*. Trước mặt là bát cơm của Bi. ~AT192@.1:-3
+can | NV098.dung.khoc | Nhưng hắn không cười gian. Hắn đang cầm đôi đũa, tay run run. Trong bát có miếng cá mẹ vừa gắp cho, gỡ sẵn xương. Và hắn... *đang khóc vào bát cơm*. +.6s ~AT146@8:-9
+can | MI.noi.nt | {MI} Mẹ ơi, hôm nay anh Bi ăn rau. Con biết ngay là hàng giả.
+trung | ME.dung.nt@-.6 NV098.dung.ng@.6 | Mẹ thì biết từ lúc hắn bước vào cửa rồi. Mẹ nào mà không biết con mình. Mẹ chỉ nói: "Thằng này *gầy hơn thằng nhà mình*. Ăn đi đã, có gì nói sau."
+can | NV098.noi.khoc | {BIDAM} Cháu đi hết một nghìn vũ trụ... Cháu không cần vũ trụ nào cả... Cháu chỉ muốn thử ngồi vào một cái mâm.
+can | NV098.dung.buon | Hóa ra ở vũ trụ của hắn, ai cũng bận. Bữa cơm cuối cùng đủ mặt cả nhà là hồi hắn *bảy tuổi*. Hắn chế cái máy chiếm vũ trụ, chỉ để tìm lại đúng một bữa như thế.
+trung | BIN.dung.cm@-.5 NV098.dung.khoc@.6 | Bi đứng ở cửa, định giận. Mà nhìn hắn ôm cái bát, Bi giận không nổi. Bi kéo một cái ghế nhựa lại, nói: "*Xích ra tí*. Chật thì chật, ngồi được hết."
+can | BIN.noi.ct | Rồi Bi nhớ ra một chuyện. "Mẹ ơi, con có dẫn *mấy đứa bạn* về ăn cơm."
+can | ME.noi.cm | {ME} Ừ, vào đi. Mấy đứa?
+BE~toi rong! | NV101@0 ME.lui.nn@-1.5 *chop | Từ trong tủ, từ sau tủ lạnh, từ gầm bàn, từng cái đầu thò ra. Đầu nào cũng tóc dựng. Đầu nào cũng *hít hít mùi canh chua*. ~AT193@.5:0 !!1.000 ĐỨA!
+can | ME.dung.nt | Mẹ nhìn. Mẹ đếm. Mẹ không ngất. Mẹ là người đã đi chợ Tết hai mươi năm. Mẹ xắn tay áo lên, nói đúng *một câu*.
+can | ME.noi.gi | {ME} Ăn thì được. Nhưng ai ăn xong, người ấy rửa bát.
+BE~toi trung! | *xu *bui DC257@0 | *Vèo!* Trong một giây, chín trăm chín mươi tám Bi biến sạch. Trên sàn chỉ còn lại đúng một chiếc phao vịt, *đang quay tròn*. ~AT179@.1:0 ~AT192@.8:-2 +.8s
+can | ME.dung.nt | Mẹ gật gù: "Biết ngay. *Đúng là con mình*, đứa nào cũng thế."
+== CHỈ MỘT MÌNH CÓ MÂM CƠM NÀY
+# ket NH008
+BE~toi trung | NV098.dung.cm@-.5 BIN.dung.ng@.6 =Chồng_bát@0,.4 | Chỉ có Bi Phản Diện ở lại rửa. Hắn rửa rất kỹ, rửa cả nồi, rửa luôn *bát của ngày mai*. Bi đứng bên cạnh lau. Lau được hai cái thì Bi mỏi tay.
+can | NV098.noi.nt | {BIDAM} Tớ về đây. Nếu tớ nấu cơm, rồi gọi bố mẹ tớ về... cậu nghĩ bố mẹ tớ có về không?
+can | BIN.noi.cm | Bi nghĩ một lúc. "Cậu nấu thì có khi không ăn được đâu. Nhưng *cậu cứ gọi đi*. Gọi to vào. Như mẹ tớ ấy."
+BC106~chieu trung | NV096.quet.cm@-.5 =Bàn_ăn@.6,.1*.7 | Hôm sau, ở vũ trụ số một, Bi Tỷ Phú mượn được cái cưa. Cậu ấy cưa cái bàn hai mươi mét, *chỉ để lại một sải tay*. ~AT163@5:-5
+BC105~chieu trung nen=AT081 | NV097.dung.ct@0 | Ở vũ trụ số hai, một con tàu cướp biển *quay mũi về bến*. Trên cờ, cái đầu lâu được vẽ thêm một nụ cười.
+CUV trung nen=AT173 | BIX.noi.ct@-.4^doi=Vương_miện =Nồi_cơm@.7,.2*1.1 | Ở vũ trụ số ba, nhà vua tự tay cầm thìa, chạy khắp cung điện, gặp ai cũng hỏi: "*Vừa chưa? Vừa chưa?*"
+BC089~chieu trung | NV099.dung.ct@0 | Còn Bi Vô Địch thì lần đầu tiên bỏ một giải đấu. Lý do ghi trên báo, chữ rất to: "*Bận về ăn cơm*."
+BE~toi rong | BO.ngoi.ct@-1.3 ME.ngoi.cm@-.45 =Bàn_ăn@0,.35 BIN.ngoi.cm@.45 MI.ngoi.ct@1.3 | Tối hôm ấy, nhà số chín trăm chín mươi chín, sáu giờ. Bố kể lại *đúng câu chuyện cười hôm qua*. Mẹ gắp rau vào bát Bi. Khuỷu tay chạm khuỷu tay.
+can | BIN.dung.cm | Bi nhìn miếng rau. Bi nhìn mọi người. Rồi lần đầu tiên trong một nghìn vũ trụ, có một Bi *tự gắp thêm một miếng rau nữa*. +.6s
+can | BIN.noi.cm | Trên đời có một nghìn mình. Đứa thì giàu, đứa thì giỏi, đứa thì có cả con tàu. Nhưng chỉ có *một mình mình* được ngồi ở mâm cơm này.
+can | MI.noi.cg | {MI} Anh Bi ơi, quay ra đằng sau xem ai kìa!
+can! | BIN.lui.nn | Bi quay lại. Chẳng có ai cả. Bi quay vào thì miếng chả trong bát... *biến mất*. !!MÍT ƠI!
+PN~toi trung | DC257@.5 BIN.dung.nt@-.6 | Trước khi ngủ, Bi mở tủ. Quần áo gấp gọn gàng, thẳng tắp, xếp theo màu. Trên cùng có mảnh giấy: "*Cảm ơn cậu bữa cơm*. Ký tên: Phản Diện." ~AT192@.4:-6
+can | BIN.dung.ct | Bi mừng quá. Từ nay tủ đầy cứ đẩy mạnh một cái, thế nào cũng có người bên kia *gấp hộ*. Bi leo lên giường, ngáy luôn. ~AT142@9:-5
+SN~chieu trung | BI.vay.ct@-.5 MI.vay.vui@.5 | [[ket:PHIM DÀI: NẾU BI… THÌ]] Còn bạn, nếu được gặp một bản khác của mình, bạn sẽ hỏi câu gì? Đăng ký kênh, rồi xem tiếp phim bên cạnh nhé. +7s
