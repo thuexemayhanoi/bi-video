@@ -1,0 +1,154 @@
+phim: 21
+ten: Nếu Nhà Vô Địch Hạng Nặng Dạy Bi 10 Năm Boxing Thì Đối Thủ Thua Vì Cái Ngáp
+tieude: Nếu Nhà Vô Địch Hạng Nặng Dạy Bi 10 Năm Boxing Thì Thắng Bằng Cái Ngáp 🥊 Phim Hài 3D Bi Đến Rồi
+mota: Mẹ gửi Bi cho bác Búa, nhà vô địch hạng nặng về hưu, chỉ với một mong ước nhỏ: con tôi biết dậy sớm. Mười năm bốn giờ sáng chạy bộ, hai nghìn cái gập bụng, bao cát xin nghỉ việc. Rồi trận chung kết tới, cả khán đài nín thở, và Bi... ngáp.
+tukhoa: boxing hài, quyền anh, nếu bi thì, bi đến rồi, phim hoạt hình 3d, hoạt hình hài hước, 10 năm luyện võ, nhà vô địch hạng nặng, sư phụ, viễn tưởng hài, hoạt hình việt nam, phim dài hoạt hình, thầy trò
+hashtag: #BiDenRoi #NeuBiThi #Boxing #HoatHinh3D
+ghim: Nếu phải dậy lúc 4 giờ sáng suốt 10 năm, bạn trụ được mấy ngày? 🥊😴
+bia: 10 NĂM/CHỈ ĐỂ NGÁP
+bia_khung: BC111 trung | NV108.dung.ngap@.1,.2 NV106.dung.gi@1.15,-.2
+bia_lech: .24
+bia_gan: .95
+# mo NH005
+BC111 rong+ nen=AT169 | NV106.dung.gi@.9 NV108.dung.nt@-.9 NV107.dung.th@0,-.6 | [[nhan:Nhân vật hư cấu, giọng AI]] Trận chung kết. Mười nghìn khán giả. Góc bên phải: Cối Đá, một trăm mười bảy trận thắng, *chưa thua ai bao giờ*. ~AT169@.1:-3
+can | NV106.dung.gi^than | Cối Đá bẻ cổ. Nghe rắc một cái như *bẻ cành củi*. Hàng ghế đầu lùi lại một mét. ~AT048@3:-4
+trung | NV108.dung.th@0 | Góc bên trái: Bi. Hai mươi tuổi. Học trò duy nhất của bác Búa. Mười năm khổ luyện. Dậy từ bốn giờ sáng, *ba nghìn sáu trăm năm mươi buổi*.
+can! | DC270@0*1.4 | Chuông vang lên. Cả khán đài nín thở. Cối Đá gầm lên, lao tới. ~AT197@.1:0
+trung | NV108.dung.nn@0 | Bi đưa hai tay lên. Bi hít một hơi thật sâu. Và Bi... +.5s
+can | NV108.dung.ngap@0 | *Ngáp*. ~AT141@.1:0 +.9s !!OÁP...
+rong nen=AT169 | NV084@0 | Mười nghìn người im phăng phắc. Rồi ở hàng ghế thứ ba, có một ông cụ... *ngáp theo*. ~AT141@5:-6
+==! NẾU NHÀ VÔ ĐỊCH DẠY BI 10 NĂM BOXING/THÌ… ĐỐI THỦ THUA VÌ CÁI NGÁP
+== MẸ CHỈ MONG CON DẬY SỚM
+# vd NH015
+PN~sang trung | ME.noi.gi@-.7 BIN.ngu.nguu@.6/-.75^nam^zz | Mười năm trước. Bảy giờ kém năm. Mẹ gọi Bi dậy. Mẹ gọi lần thứ nhất. Mẹ gọi lần thứ chín. Mẹ mượn cả *cái chiêng của đình*. ~AT142@1:-6 ~AT154@9:-2
+can | ME.noi.gi | {ME} Bi! Dậy! Muộn học rồi! Con với cái!
+PN~sang trung | BIN.ngu.cm@0/-.75^nam^zz | Bi lật người sang bên kia. Hàng xóm dậy hết. Gà cũng dậy. Con chó ở cuối phố cũng dậy, *mặc dù nó đã nghỉ hưu*. ~AT005@5:-7
+can | ME.dung.buon | Mẹ đã thử đủ cách. Đồng hồ báo thức: Bi nhét vào tủ lạnh. Loa phường: Bi *quen rồi*. Mẹ nướng chả ngay cạnh giường. Bi há mồm ra, nhai, nuốt, mà vẫn không tỉnh.
+PC~sang trung | ME.dung.buon@-.5 BR.noi.nt@.6 | Mẹ ra chợ than thở. Bà bán rau mách: "Ở cuối dốc có bác Búa, ngày xưa vô địch hạng nặng. Nghe nói cả đời bác ấy *chưa dậy muộn hôm nào*."
+can | ME.dung.nn | Mắt mẹ sáng lên. Mẹ không cần con vô địch. Mẹ không cần con có cơ bắp. Mẹ chỉ cần một sáng nào đó, con *tự ngồi dậy*.
+BC112 rong+ | NV105.dung.gi@.6*1.1 ME.dung.ng@-.8 BI.dung.so@-.1 | Lò luyện của bác Búa nằm trong một cái kho cũ. Tường treo đầy găng, bằng khen, ảnh đen trắng. Trong góc có cái bao cát *thở dài thườn thượt*. ~AT196@1:-6 ~AT146@9:-10
+can | NV105.dung.gi | Bác Búa to như cái tủ chè. Bác nhìn ai là người ấy *tự khai hết tội*. Bi vừa thấy bác đã khai luôn chuyện làm vỡ cái bát hôm thứ hai.
+can | NV105.noi.gi | {BUA} Mười hai năm nay tôi không nhận học trò.
+BC112 trung | NV105.dung.gi@.6*1.1 ME.dung.cm@-.6 | Bác bảo đứa nào tới cũng bỏ sau đúng một buổi. Mẹ đặt lên bàn một cặp lồng bún riêu còn nóng. Bác Búa nhìn cặp lồng. Bác nuốt nước bọt. Bác nói: "*Thử một buổi*."
+can | NV105.noi.nt | {BUA} Thằng nhỏ. Cháu muốn học đấm để làm gì?
+can | BI.dung.ng | Bi nghĩ rất kỹ. Rồi Bi thật thà: "Dạ, mẹ cháu bảo học xong thì cháu biết *dậy sớm* ạ. Cháu cũng không hiểu liên quan thế nào."
+can | NV105.dung.nn | Bác Búa đứng hình. Mấy trăm đứa từng tới đây. Đứa đòi đấm vỡ gạch, đứa đòi trả thù. Đây là đứa đầu tiên... *không muốn đấm ai cả*.
+can | NV105.noi.th | {BUA} Được. Bốn giờ sáng mai. Muộn một phút, chạy thêm một cây.
+can | ME.dung.vui | Mẹ thì vui như Tết. Mẹ về, mẹ kể cho cả chợ nghe: "Từ mai, thằng Bi nhà tôi *dậy lúc bốn giờ sáng*." Cả chợ cười mất một buổi.
+can! | BI.dung.xiu | Bi tưởng bác nói nhầm. Bi tưởng bốn giờ chiều. Bi hỏi lại: "Bốn giờ... *mà trời tối* ấy ạ?" !!BỐN GIỜ!
+== NGÀY THỨ NHẤT
+# rac NH004
+BC113 rong+ | NV105.dapxe.gi@-.9*1.1 TP013.chay.bn@.6^zz | Ngày thứ nhất. Bốn giờ sáng. Đường vắng tanh. Bác Búa đạp xe. Bi chạy đằng trước. Hai mắt Bi *nhắm tịt*. ~AT188@.3:-6
+can nen=AT171 | NV105.noi.cm | [[so:Lịch tập của một nhà vô địch/4 GIỜ SÁNG/dậy chạy bộ, rồi khoảng 2.000 cái gập bụng mỗi ngày/Nguồn: bigjoeegan.com, lời kể của bạn tập cũ]] Nghe nói rằng, có nhà vô địch hạng nặng ngày nào cũng dậy từ bốn giờ sáng để chạy. Rồi gập bụng *chừng hai nghìn cái*.
+trung nen=AT171 | %Gà_trống_và_gà_mái@0 | Bốn giờ sáng thì chưa có gà nào gáy. Con gà trống nhà bên nhìn hai người chạy qua, rồi nhìn đồng hồ. Nó tưởng *mình ngủ quên*, vội gáy một tràng. ~AT008@7:-5
+BC113 trung | TP013.chay.bn@0^zz | [[nhac:NGƯỜI TA TẬP CÓ THẦY, CÓ BÁC SĨ. ĐỪNG TỰ TẬP THEO!]] Bi thì chưa vô địch. Bi chạy được một cây trong lúc vẫn còn đang mơ. Bi chào cái cột điện. Bi *xin lỗi cái thùng rác*. ~AT048@6:-3
+BC113 trung | NV105.dapxe.nn@-.6*1.1 TP013.chay.bn@.7^zz | Nhưng lạ lắm. Cứ tới ngã ba là Bi rẽ phải. Rẽ phải. Rẽ phải nữa. Bác Búa đạp theo, tưởng thằng bé có lộ trình riêng. Bác gật gù: "*Có tố chất*."
+SN~sang trung! | BIN.ngu.cm@0/-.75^nam^zz NV105.dung.xiu@1.2*1.1 | Rẽ phải lần thứ tư thì tới nhà. Bi chạy qua sân, chạy vào phòng, chạy lên giường, *đắp chăn*. Cả đoạn đường vẫn chưa mở mắt. ~AT142@8:-4
+can | NV105.noi.gi | {BUA} Dậy! Còn bốn cây nữa!
+can | NV105.dapxe.da | Từ hôm sau, bác Búa buộc một sợi dây, một đầu vào ghi đông xe, một đầu vào lưng quần Bi. Được ba hôm thì Bi vẫn ngủ, còn *bác bị kéo vào giường* theo.
+BC112~sang trung | DC268@0*1.3 | Bữa sáng của nhà vô địch là trứng luộc. Mười hai quả. Không muối, không hành, không nước dùng. Bi nhìn quả trứng. Quả trứng *nhìn lại Bi*. Cả hai đều thấy buồn.
+can | TP013.noi.nt | Bi hỏi: "Bác ơi, thế bao giờ mới được ăn bún khuya ạ?" Bác Búa giơ một ngón tay. Bi mừng quá: "Một tuần ạ?"
+can | NV105.noi.th | {BUA} Mười năm.
+can! | TP013.nga.xiu | Bi ngã ngửa. Mười năm! Mười năm nữa thì *cái quán bún còn không*? Mà cái quán ấy là của mẹ. ~AT044@.5:-2
+== NGÀY THỨ MỘT TRĂM: CÁI THỨ MỘT NGHÌN CHÍN TRĂM...
+# rac NH015
+BC112 rong | DC233@1.2 TP013.dem.da@-.4 | Ngày thứ một trăm. Bi không bỏ. Không phải vì Bi chăm. Mà vì ngày nào Bi cũng định xin nghỉ, nhưng tới lúc định xin thì... *ngủ quên mất*.
+BC112 trung | TP013.quy.da@-.4 NV105.dem.gi@.8*1.1 | Hôm nay là gập bụng hai nghìn cái. Bác Búa ngồi đếm. Một. Hai. Ba. Tới một nghìn thì trời trưa. Tới một nghìn rưỡi thì trời chiều. ~AT045@3:-10
+can | NV105.dung.bn | Tới cái thứ một nghìn chín trăm chín mươi chín, bác Búa dừng lại. Bác nhíu mày: "Khoan. Vừa rồi là một nghìn chín, hay là *một nghìn tám*?" +.4s
+can | TP013.dung.so | Bi chắp tay khấn. Bi nói: "Một nghìn chín ạ! Cháu thề!" Nhưng bác Búa là người *rất công bằng*.
+can | NV105.noi.th | {BUA} Không chắc. Làm lại từ đầu.
+can | TP013.dung.nt | Bi đề nghị một cách khác: "Hay là cháu *gập bụng bằng miệng*? Cháu nói gập, bác cứ tính là gập." Bác Búa suy nghĩ rất nghiêm túc, rồi cộng thêm năm mươi cái.
+trung! | TP013.nga.khoc@0 | Bi đổ ra sàn như cái khăn ướt. Lần thứ hai, đếm tới bảy trăm thì im lặng. Bi ngẩng lên. Bác Búa đang gục đầu. Hóa ra đếm số lâu quá... *giống đếm cừu*. ~AT142@9:-5
+BC112~toi trung | TP013.ngu.cm@-.6/-.75^nam^zz NV105.ngu.nguu@1.1*1.1^zz | Tối hôm ấy mẹ mang cơm tới. Mẹ mở cửa ra, thấy hai thầy trò *ngáy đều như máy cày*. Mẹ không nỡ gọi. Mẹ đắp cho mỗi người một cái áo. ~AT142@1:-4
+can | ME.dung.cm | Rồi mẹ nhìn đồng hồ, mẹ nghĩ: thôi, ngủ sớm thì mai chắc dậy sớm. Sáng mai, bốn giờ năm phút, người dậy muộn là... *cả hai*.
+BC113 trung! | NV105.chay.da@-.6*1.1 TP013.chay.ct@.7 | Bác Búa có luật: muộn một phút, chạy thêm một cây. Luật thì áp dụng cho tất cả. Hôm ấy lần đầu tiên trong mười hai năm, bác Búa *phải chạy bộ*.
+can | TP013.dung.ct | Bi chạy bên cạnh, động viên bác: "Cố lên bác ơi! *Còn có bốn cây nữa thôi*!" Đúng giọng bác vẫn nói với Bi. Đúng cả cái kiểu chống nạnh.
+can | NV105.noi.da | {BUA} Ai... ai đặt ra cái luật này thế?
+== NĂM THỨ BA: ĐẤM GIÓ TẮT NẾN
+# rac NH004
+BC112 rong! | DC233@1.4 TP013.nhay.gao@-.4 | Năm thứ ba. Nhảy dây. Chống đẩy. Leo cầu thang. Bi cao lên, tay cứng ra. Bi tập đủ mọi thứ. Trừ một thứ Bi *vẫn chưa làm được*. Là đấm trúng. ~AT188@.3:-6
+BC112 trung | TP013.BK216.gao@0 DC266@1.3,.1*.8 | Riêng nhảy dây thì Bi có thành tích đặc biệt. Người ta nhảy qua dây. Còn Bi nhảy xong, phải *mất hai mươi phút để gỡ*. ~AT045@4:-8
+trung | TI.dung.ct@-.6 TP013.dung.buon@.5 | Tí tới rủ đi đá bóng. Bi bảo tới giờ tập. Tí rủ đi câu cá. Bi bảo tới giờ tập. Tí rủ đi ngủ. Bi *khóc luôn tại chỗ*. ~AT146@8:-8
+BC112~toi trung | NV105.BK215.th@-.6*1.1 =Đèn_dầu@1.1*1.2 | Bài khó nhất: đấm gió tắt nến. Đứng cách ngọn nến ba bước, đấm vào không khí, gió từ nắm đấm phải *thổi tắt ngọn lửa*. Bác Búa làm mẫu. Vụt. Tắt. ~AT138@8.5:-2
+trung! | TP013.BK215.gao@-.4 =Đèn_dầu@1.1*1.2 | Bi đấm. Ngọn nến đứng im. Bi đấm một trăm cái. Ngọn nến còn *cháy to hơn*, vì có thêm không khí. ~AT138@.8:-4 ~AT138@1.6:-4 ~AT138@2.4:-4
+can | TP013.dung.buon | Bi tập một tháng. Hai tháng. Nửa năm. Tới đêm thứ một trăm tám mươi, Bi mệt quá, đứng trước ngọn nến, thở ra một cái thật dài...
+can | TP013.dung.ngap | ...rồi *ngáp*. Phụt. Nến tắt. ~AT141@.4:-1 ~AT074@2.4:-8 +.6s
+can | NV105.dung.nn | Không chỉ tắt nến. Tắt luôn cái đèn dầu ở cuối phòng. Tắt luôn *cái bếp than của ông hàng xóm* bên kia đường.
+can | TP013.dung.so | Bi hoảng quá, chạy đi tìm bật lửa để *trả lại cho người ta*. Bi tưởng tắt đèn nhà người khác thì phải đền.
+can | HX.noi.gi | {HX} Ai? Ai vừa thổi?
+BC112~toi trung | NV105.dung.nt@.5*1.1 TP013.dung.ng@-.5 | Bác Búa đứng trong bóng tối, im lặng rất lâu. Rồi bác lấy cuốn sổ ra ghi. Bi hỏi bác ghi gì thế. Bác gấp sổ lại: "*Không có gì*. Mai tập tiếp."
+== NĂM THỨ BẢY: BAO CÁT XIN NGHỈ VIỆC
+# rac NH015
+BC112 rong | DC233@1.5 DC265@-.6*1.2 TP013.om.cm@.4^zz | Năm thứ bảy. Bi mười bảy tuổi. Mỗi ngày Bi có hai tiếng đấm bao cát. Hai mươi phút đầu, Bi đấm. Một tiếng bốn mươi phút sau, Bi... *ôm*. ~AT196@6:-4 ~AT142@9:-6
+trung | DC265@0*1.4 | Bao cát ở lò này là bao cát có tâm sự. Nó đã treo ở đây ba mươi năm. Nó từng ăn đấm của những người *khỏe nhất thế giới*. ~AT146@3:-10
+can | DC265@0*1.4 | Rồi một buổi sáng, trên người nó dán một tờ đơn. "Kính gửi bác Búa. Tôi là bao cát, *không phải gối ôm*. Bảy năm nay, tôi bị chảy nước dãi lên người mười bốn nghìn lần."
+can | NV105.noi.buon | {BUA} Nó làm với tôi ba mươi năm rồi. Chưa xin nghỉ bao giờ.
+can | DC265@0*1.4 | "Nếu được," đơn viết tiếp, "xin cho tôi chuyển sang làm *cột cờ*. Tôi muốn được nhìn thấy bầu trời." Dưới ký tên, đóng dấu bằng vết găng. ~AT146@7:-10
+trung | TP013.cui.ng@-.6 DC265@.6*1.2 | Bi xin lỗi bao cát. Bi hứa từ nay đấm đàng hoàng. Bi lùi lại, lấy đà, giơ nắm đấm lên. Rồi Bi nhìn nó. Bi *hạ tay xuống*. ~AT196@8:-9
+can | TP013.dung.buon | Bi nói nhỏ: "Bác ơi, nó đang buồn. Cháu *không đấm được*." Bác Búa quay mặt đi. Bác bảo tại bụi bay vào mắt.
+BC112~chieu trung | NV105.ngoi.buon@.4*1.1 TP013.ngoi.nt@-.6 DC267@0,.6*.7 | Chiều ấy, bác Búa lấy trong tủ ra đôi găng tay đỏ đã sờn. Lần đầu tiên bác kể về trận đấu cuối cùng. Trận ấy *bác thắng*.
+can | NV105.dung.buon | Hôm ấy sân vận động đông lắm. Người ta kiệu bác lên vai. Người ta hát tên bác. Đèn sáng tới mức bác *không nhìn thấy mẹ ngồi ở đâu*.
+can | NV105.noi.buon | {BUA} Bác thắng. Rồi bác về nhà, soi gương. Bác không nhận ra mặt mình.
+can | NV105.dung.buon | "Mẹ bác nhìn thấy, bà không hỏi có thắng không. Bà chỉ khóc." Bác Búa gấp đôi găng lại. "*Từ hôm ấy bác không đánh ai nữa*." +.7s
+can | TP013.dung.nt | Bi hỏi: "Thế sao bác còn dạy cháu đấm?" Bác Búa không trả lời. Bác xoa đầu Bi một cái, rồi bảo: "Đi chạy đi. *Còn sớm*."
+QB~toi trung | ME.dung.buon@-.7 TP013.dung.buon@.5 =Tô_bún@1.3,.2*1.2 | Tối ấy là sinh nhật Bi. Cả nhà ăn bún khuya. Bi ngồi bên cạnh, không được ăn. Bi xin mẹ một việc: "Mẹ *quạt cho con ngửi* một tí thôi."
+can | ME.noi.buon | {ME} Hay là thôi con ạ. Mẹ gọi con dậy cũng được, mẹ quen rồi.
+trung | MI.dung.cm@-.5 TP013.dung.buon@.4 | Con Mít giấu dưới bàn một sợi bún, định đưa cho anh. Bi nhìn sợi bún. Bi nhìn rất lâu. Rồi Bi *đẩy trả lại*: "Ba năm nữa. Em để dành cho anh nhé."
+can | TP013.dung.cm | Bi lắc đầu. Bi bảo bác Búa cả đời có mỗi mình Bi là học trò. Bi mà nghỉ thì sáng mai, bốn giờ, bác ấy *đạp xe với ai*?
+== NĂM THỨ MƯỜI: TRẬN CHUNG KẾT
+# khung NH005
+BC111 rong+ nen=AT169 | NV084@0 | Năm thứ mười. Nhà thi đấu huyện. Loa phường mượn tám cái. Vé bán hết trong một buổi sáng, vì tặng kèm *một cái quạt giấy*. ~AT169@.2:-2
+rong nen=AT169 | NV084@0 | Mẹ ngồi hàng đầu, che mặt bằng cái quạt, *hé ra đúng một mắt*. Bố thì mặc cả áo mưa, vì nghe nói ngồi gần đài hay bị bắn mồ hôi.
+can | NV107.noi.th | {NAM} Bên phải, võ sĩ Cối Đá! Một trăm mười bảy trận toàn thắng!
+trung! nen=AT169 | NV106.BK215.gi@0*1.1 | Cối Đá khởi động. Đấm vào không khí mà không khí cũng *kêu đau*. Có con ruồi bay qua. Con ruồi quay đầu lại, xin lỗi, rồi đi đường khác. ~AT138@1:-2 ~AT138@2:-2 ~AT013@5:-10
+can | NV106.noi.gi | {QUAI} Đứa nào? Đứa nào bảo tao thua? Thằng tóc dựng này à?
+trung nen=AT169 | NV105.dung.so@.7*1.1 NV108.dung.bn@-.5 | Ở góc bên này, bác Búa run hơn cả Bi. Bác dặn đủ thứ. Tay trái che cằm. Chân đừng bắt chéo. Bi gật. Bi gật nữa. *Bi gật hơi nhiều*.
+can | NV105.noi.so | {BUA} Nhớ chưa? Tay trái! Che cằm! Nghe rõ thì gật đi!
+can | NV105.dung.th | Bi gật. Bác Búa mừng lắm. Bác bảo với mọi người xung quanh: "Thằng này *nghe lời lắm*."
+can | NV108.dung.bn^zz | Các bạn phải hiểu cho Bi. Mười năm. Ngày nào cũng bốn giờ sáng. Bi đã thiếu ngủ *ba nghìn sáu trăm năm mươi ngày* rồi.
+trung nen=AT169 | NV108.ngoi.bn@0 | Mà trên võ đài này thì đèn vàng ấm áp. Cái ghế có đệm. Mười nghìn khán giả rì rầm, nghe xa xa cứ như... *tiếng mưa trên mái tôn*. ~AT086@6:-12
+can! | DC270@0*1.4 | Keng! ~AT197@.05:0 +.3s
+can | NV108.dung.ngap@0 | Đấy. Chính là *cái ngáp ấy* đấy. ~AT141@.1:0
+trung! nen=AT169 | NV106.BK215.gao@.7*1.1 NV108.dung.bn@-.7^zz *gio | Cối Đá tung cú đấm đầu tiên. Cú này từng đánh gục ba nhà vô địch. Nó bay thẳng tới mặt Bi. Đúng lúc ấy, đầu Bi *gục xuống*. ~AT138@1.5:0
+trung | HU071@0 | Trượt! Gió từ nắm đấm thổi bay *cái mũ của trọng tài*. ~AT138@.1:0 ~AT179@1.5:-5 !!TRƯỢT!
+trung! nen=AT169 | NV106.BK215.gao@.6*1.1 NL008@-.7 | Cú thứ hai, bên trái. Bi ngả sang phải. Cú thứ ba, bên phải. Bi ngả sang trái. Cú thứ tư từ dưới lên. Bi *ngửa cổ ra, ngáy*. ~AT138@1:-1 ~AT138@3.5:-1 ~AT138@7:-1 ~AT142@8.5:-3
+rong! nen=AT169 | NV084@0 | Khán đài nổ tung. Người ta chưa thấy bộ pháp nào như thế. Mềm như bún, *lắc như võng*! ~AT182@.2:-1
+can | ME.dung.nn | Chỉ có mẹ là bỏ quạt xuống. Mẹ nhìn cái đầu gật gù ấy. Mẹ thấy *quen lắm*. Sáng nào mẹ cũng nhìn thấy cái đầu ấy, vào lúc bảy giờ kém năm.
+can | NV085.noi.nn | {NU} Thưa quý vị! Không thể tin nổi! Mắt anh ấy nhắm! Anh ấy né mà không cần nhìn!
+can | NV105.dung.nn^hoi | Chỉ có một người không reo. Bác Búa bám chặt vào dây đài. Mười năm sống cùng Bi, bác biết rất rõ cái dáng này. Đây không phải bộ pháp. Đây là... *nó ngủ thật*.
+trung! nen=AT169 | NV106.BK215.da@.6*1.1 NV108.ngu.nguu@-.7^zz HU072@.6,.3*.7 | Cú thứ hai mươi. Trượt. Cú thứ ba mươi. Trượt. Mồ hôi Cối Đá chảy thành dòng. Tay nặng như đeo chì. *Đấm trượt thì mệt gấp đôi đấm trúng*. ~AT138@1:-3 ~AT138@3:-3 ~AT138@5:-3
+can nen=AT169 | NV085.noi.nn | Người dẫn chương trình đặt luôn tên cho thế võ này. Nào là *Say Võng Quyền*. Nào là Bún Trôi Bộ. Có người còn đứng dậy tập theo, ngã trúng bà bán lạc.
+can | NV106.dung.da | Cú thứ bốn mươi sáu, Cối Đá nhắm mắt nhắm mũi, dồn hết sức. Đúng lúc ấy Bi nói mơ. Bi giơ tay lên, *gãi mũi*. ~AT138@3:-1
+trung! | NV106.BK215.gao@.4*1.1 *vuc | Cú thứ bốn mươi bảy! Cối Đá xoay cả người, đấm trượt, *xoay thêm một vòng*, thêm vòng nữa, rồi thêm vòng nữa... ~AT138@.8:0 ~AT179@2.5:-3
+can | NV106.dung.ngap | Trước mặt Cối Đá, Bi lại ngáp. Mà ngáp thì *lây*. Cối Đá cũng... há miệng ra... ~AT141@.4:-3 ~AT141@6:0
+trung! | NV106.nga.nguu@0*1.1^zz *rung *bui | Rầm! Cả nhà thi đấu rung lên. Một trăm mười bảy trận bất bại, nằm giữa sàn, *ngủ ngon lành*. ~AT044@.1:0 ~AT142@5:-3 !!GỤC RỒI!
+trung | NV107.dem.bn@0 | Trọng tài chạy ra đếm. Một. Hai. Ba. Bốn. Tới sáu thì trọng tài... cũng ngáp. Tới tám thì trọng tài *phải vịn vào dây*. ~AT141@6:-4
+can | NV107.noi.bn | {NAM} Chín... mười... Hết giờ... Ai cho tôi mượn cái gối...
+== THỨ BÁC MUỐN DẠY
+# giai NH008
+BC111 trung! nen=AT169 | NV084@0 *hoa *sao | Pháo giấy bay khắp nơi. Mười nghìn người hô tên Bi. Tiếng hô to quá, làm Bi *giật mình tỉnh dậy*. ~AT182@.2:0 ~AT135@3:-3
+can | NV108.dung.bn^hoi | Bi dụi mắt. Bi nhìn quanh. Bi hỏi trọng tài: "Dạ, *bao giờ thì bắt đầu* ạ?" +.5s
+trung | NV108.dung.so@-.6 NV106.ngu.cm@.7/-.75^nam^zz | Bi thấy Cối Đá nằm dưới sàn. Bi hoảng quá. Bi chạy tới, nâng đầu anh ấy lên, lay lay: "Anh ơi! Anh có đau ở đâu không? *Em xin lỗi, em có làm gì đâu!*"
+can | NV106.noi.cm | {QUAI} Không đau... Lâu lắm rồi tao mới ngủ được một giấc... Cảm ơn mày nhé.
+can | NV107.noi.vui | {NAM} Người chiến thắng! Bi! Bằng... bằng... ngáp!
+trung | NV105.khoc.khoc@.4*1.1 NV108.dung.ng@-.5 | Bác Búa trèo qua dây đài. Bác ôm chầm lấy Bi. Người đàn ông từng hạ gục cả thế giới, đang *khóc như một đứa trẻ*. ~AT146@6:-7
+can | NV108.dung.ng | Bi lí nhí: "Bác ơi, cháu xin lỗi. Mười năm bác dạy, mà cháu *chưa đấm được cú nào*."
+can | NV105.noi.khoc | {BUA} Đúng rồi. Không đấm cú nào. Cháu học đúng cái bác muốn dạy rồi đấy.
+can | NV105.dung.cm | Bác mở cuốn sổ cũ ra. Trang nào cũng chỉ có một dòng. Năm thứ nhất: *nó không muốn đánh ai*. Năm thứ ba: nó không muốn đánh ai. Năm thứ bảy: tốt lắm, nó vẫn không muốn đánh ai.
+can | NV105.dung.th | "Dạy người ta đấm thì dễ," bác nói. "Bác tìm mười hai năm, chỉ mong một đứa khỏe đủ để đấm, mà *thương đủ để không đấm*." +.7s
+QB~toi trung | DC269@-.6*1.1 NV108.dung.th@.6 | Bi về nhà. Trên bụng đeo cái đai vô địch. Đai của huyện làm vội, nhìn kỹ thì là *cái vung nồi quân dụng* sơn vàng. ~AT053@7:-8
+trung | ME.dung.nt@-.4 NV108.dung.cm@.5 | Mẹ không nhìn cái đai. Mẹ xoay mặt Bi sang trái, xoay sang phải. Mẹ xem trán, xem mũi, xem cằm. *Không có vết bầm nào*. Lúc ấy mẹ mới thở ra.
+can | ME.noi.cm | {ME} Thắng thua gì cũng được. Về nhà mặt mũi còn nguyên là mẹ mừng.
+== MỘT BÁT BÚN SAU MƯỜI NĂM
+# ket NH015
+QB~toi rong | NV105.ngoi.vui@-1.2*1.1 NV108.an.sm@0 NV106.ngoi.ct@1.3*1.1 =Bàn_nhựa@0,.6 | Đêm ấy, lần đầu tiên sau mười năm, Bi được ăn bún khuya. Bác Búa ăn hai bát. Cối Đá *ăn chín bát*, rồi xin học nghề. ~AT137@6:-4
+can | NV108.dung.sm | Bi gắp sợi bún đầu tiên lên. Bi nhìn nó. Mười năm rồi. Bi *không nỡ nhai*. Rồi Bi húp một phát, hết nửa bát. ~AT137@8:-3
+can | NV106.noi.sm | {QUAI} Cô ơi. Ở đây có tuyển người ăn... à không, người bưng bê không ạ?
+can | NV105.dung.vui | Bác Búa húp cạn nước, đặt bát xuống. Bác bảo lạ thật. Ngày xưa bác có đủ đai vàng đai bạc, mà chưa có bữa ăn mừng nào *có mẹ người ta ngồi gắp rau cho*.
+BC112~sang trung | DC265@0*1.3 | Còn bao cát thì quay lại làm việc. Nó có chức danh mới, có hợp đồng đàng hoàng: *gối ôm trưởng*. Lương tháng một lần giặt vỏ. ~AT146@7:-12
+BC112 trung | NV105.dung.vui@-.7*1.1 NV082.vui@.9 | Lò của bác Búa đông học trò trở lại. Ngoài cửa treo tấm biển mới: "Dạy né. Dạy chạy. Dạy đứng dậy. *Không dạy đánh nhau*."
+PN~dem trung | ME.dung.vui@-.6 BIN.ngu.cm@.6/-.75^nam^zz | Rồi tới sáng hôm sau. Bốn giờ. Đồng hồ reo. Mẹ đứng ngoài cửa, hồi hộp chờ giây phút mẹ đã đợi *suốt mười năm*. ~AT120@4:-2
+can! | BIN.dung.bn | Bi mở mắt! Bi ngồi dậy! Bi *tự ngồi dậy*! Mẹ bịt miệng, nước mắt rưng rưng. Bi giơ tay ra... +.4s
+can | BIN.ngu.cm@0/-.75^nam^zz | ...tắt đồng hồ. Rồi nằm xuống. Rồi *ngáy*. ~AT120@.2:-5 ~AT142@3:-3 +.8s
+can | ME.noi.gi | {ME} Mười năm! Mười năm bún riêu của tôi!
+SN~chieu trung | NV108.vay.ct@-.5 NV105.vay.vui@.6*1.1 | [[ket:PHIM DÀI: NẾU BI… THÌ]] Còn bạn, bạn dậy sớm nhất là mấy giờ, và để làm gì? Đăng ký kênh, rồi xem tiếp phim bên cạnh nhé. +7s
