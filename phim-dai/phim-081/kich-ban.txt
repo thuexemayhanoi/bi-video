@@ -1,0 +1,144 @@
+phim: 81
+ten: Nếu Người Ngoài Hành Tinh Bắt Bi Thì Hôm Sau Họ Xin Trả Lại
+tieude: Nếu Người Ngoài Hành Tinh Bắt Bi Thì Hôm Sau Họ Xin Trả Lại 🛸 Phim Hài 3D
+mota: Người ngoài hành tinh muốn hiểu loài người trước khi xâm lược, và họ chọn nhầm mẫu. Bi hỏi một nghìn câu, ăn hết kho lương, dạy cả phi hành đoàn ngủ trưa và sửa tàu theo kiểu của bố. Hôm sau đĩa bay hạ xuống, trả Bi về kèm giỏ quà xin đừng quay lại.
+tukhoa: người ngoài hành tinh, đĩa bay, nếu bi thì, bi đến rồi, phim hoạt hình 3d, hoạt hình hài hước, vũ trụ, xâm lược trái đất, phim hài gia đình, hoạt hình việt nam, viễn tưởng hài, phim dài hoạt hình
+hashtag: #BiDenRoi #NeuBiThi #DiaBay #HoatHinh3D
+ghim: Nếu gặp người ngoài hành tinh, câu đầu tiên bạn hỏi là gì? 👽🛸
+bia: XIN/TRẢ LẠI
+bia_khung: BC149~dem trung | BI.dung.vui@.35,1.6*1.15 SV033@-.1,-2.0/2.1*1.25
+bia_lech: .17
+bia_gan: 1
+# mo NH027
+BC149~dem rong+ | SV033@-.4 NV134.dung.nt@1.6,1.2*.6 *khuya | [[nhan:Nhân vật tưởng tượng, giọng AI]] Hai giờ sáng. Giữa cánh đồng làng Bi, có một cái đĩa bay từ từ hạ xuống. Đèn nhấp nháy. Khói tỏa mù mịt. Cửa tàu *mở ra*. ~AT204@.3:-4 ~AT192@9:-2
+trung nen=AT204 | DC316@.6 BI.dung.vui@-.6 *khuya | Người ta đặt xuống đất một đứa trẻ. Đặt rất nhẹ nhàng. Rồi người ta đặt thêm một cái giỏ. Trong giỏ có trái cây, có bánh kẹo, có một tấm thiệp: "*Xin đừng quay lại*." ~AT053@9:-5
+can | BI.noi.vui | Bi vẫy tay: "Các chú ơi, *mai cháu lại lên chơi nhé*!"
+trung! nen=AT204 | SV033@.3/.8 BI.vay.vui@-1.1,1 *gio *rung | Cả cái đĩa bay giật nảy lên. Nó đóng cửa cái rầm. Nó bay vút đi, nhanh tới mức *bỏ quên cả cái chân chống*. ~AT221@1:-1 ~AT044@4:-2 ~AT179@6:0 !!CHẠY MẤT RỒI!
+==! NẾU NGƯỜI NGOÀI HÀNH TINH BẮT BI/THÌ… HÔM SAU HỌ XIN TRẢ LẠI
+== CHỌN NHẦM MẪU
+# khung NH019
+BC125~dem rong nen=AT204 | HU095@0 | Quay lại hai ngày trước. Có một con tàu đã bay qua một nghìn ngôi sao. Trên tàu là những người *đi xâm lược chuyên nghiệp*. Họ xâm lược theo đúng quy trình, có giấy tờ đàng hoàng.
+BC147~toi trung nen=AT204 | NV133.dung.ng@0,2.2 | Đây là thuyền trưởng. Ông có hai trăm năm kinh nghiệm. Ông chưa thua trận nào. Ông cũng *chưa cười lần nào*. ~AT220@2:-10
+can | NV133.noi.ng@0,2.2 | {VUA} Trái Đất. Trước khi đánh, phải hiểu loài người. Bắt về một mẫu.
+trung | NV134.dung.nn@0,2.2 | Phi hành đoàn thì có sáu người. Người lái tàu. Người dò đường. Người canh cửa. Người thổi kèn. Còn lại hai người *chuyên gật đầu với thuyền trưởng*. Việc ai nấy làm, hai trăm năm không sai một li.
+can | NV135.dung.ng@0,2.2 | Nhà khoa học của tàu lập một danh sách. Mẫu phải thông minh. Phải khỏe mạnh. Phải *tiêu biểu cho cả loài*. Ông tính toán suốt bốn mươi năm, ra được đúng một tọa độ. ~AT120@8:-9
+BC149~trua rong | BI.ngu.bt@0,.5^nam^zz | Ở đúng cái tọa độ ấy có Bi. Bi đang đi mua dấm cho mẹ. Đi được nửa đường thì Bi buồn ngủ. Bi lăn ra ruộng lúa ngủ. Bi ngủ rất xấu tính, Bi *xoay đủ một vòng*. ~AT024@6:-8
+trung | %Trâu_và_nghé@.8 BI.ngu.bt@-.7,.6^nam^zz | Con trâu của bác Tư đứng cạnh đấy, nhai cỏ, nhìn Bi xoay. Nó thấy hết. Sau này có đoàn điều tra tới hỏi, thì nó *không khai*. ~AT020@9:-8
+can | BI.dung.bn | Nhìn từ trên trời xuống, chỗ lúa bẹp ấy là một *hình tròn tuyệt đẹp*. Nhà khoa học khóc vì xúc động. Loài người đã vẽ sẵn dấu để đón họ!
+trung! | HU094@0 BI.dung.nn@0/1 *khuya | Một chùm sáng rọi xuống. Bi từ từ bay lên khỏi mặt đất. Bất cứ ai lúc ấy cũng sẽ hét lên. Bi thì ngó xuống, rồi ngó lên. Bi bảo: "Ơ. *Thang máy*!" ~AT178@.2:-3 ~AT179@3:-5 !!THANG MÁY!
+can | BI.dung.vui^bay | Lên cao thì mát. Bi thấy cái mũ của bác trưởng thôn. Bi thấy tổ chim trên ngọn đa. Bi thấy ông hàng xóm đang phơi quần đùi *in hình trái tim*. Ngày hôm nay thế là đủ lãi rồi. ~AT210@1:-9
+can | BI.noi.ct^bay | Bi còn gọi với xuống: "Mẹ ơi, con lên tầng trên một tí! *Dấm con để gốc cây nhé*!"
+== MỘT NGHÌN CÂU HỎI
+# rac NH019
+BC147~toi rong+ | NV134.dung.nn@.6,2.2 BI.dung.vui@-1.2,2.2 | Cửa tàu mở. Phi hành đoàn xếp thành hai hàng, mặt mũi dữ tợn, mắt trừng trừng. Mỗi người ba con mắt. Bi nhìn một lượt. Bi vỗ tay: "*Đẹp thế*!" ~AT192@.2:-3 ~AT015@11:-6
+can | BI.noi.ct@0,2.2 | Bi đi dọc hàng, bắt tay từng người. Bi hỏi tên. Tên họ dài tới mức nói xong một tên là *hết nửa tiếng*. Bi bảo thôi, để cháu gọi chú là Tí Xanh, chú kia là Tí Tím.
+can | NV134.noi.vui@0,2.2 | {NAM} Tôi tên là Tí Xanh! Tôi có tên ở nhà rồi!
+can | NV134.dung.xiu@0,2.2 | Cả hàng lúng túng. Hai trăm năm đi xâm lược, chưa ai khen họ bao giờ. Có một bạn *đỏ mặt, cả ba mắt đều chớp*.
+BC148~toi trung | NV135.noi.ng@-.5 BI.ngoi.nt@.6 | Bi được đưa vào phòng nghiên cứu. Nhà khoa học mở sổ, hắng giọng. Ông đã chuẩn bị sẵn ba câu hỏi. Ba câu thôi là *hiểu hết loài người*. ~AT120@7:-9
+can | NV135.noi.ng@0 | {NAM} Câu một. Loài người các ngươi sợ cái gì nhất?
+trung | BI.BK231.nt@0 | Bi đáp: "Dạ chú ơi, sao chú có một mắt mà các chú kia ba mắt? Nhắm hai mắt thì các chú ấy còn thức không? Thế *đeo kính thì mua mấy cái*?"
+can | NV135.dung.nn@0 | Nhà khoa học há mồm. Ông định trả lời câu thứ nhất, thì Bi đã sang *câu thứ mười một*.
+trung! | BI.BK231.ng@0 *gio | "Tàu này chạy bằng gì? Có tốn xăng không? Ai rửa tàu? Đi vệ sinh thì nó rơi xuống đâu? *Nó có rơi trúng ai chưa*? Sao chú không có tai mà chú lại nghe được cháu hỏi?" ~AT210@.5:-8
+trung | BI.BK231.nt@-.4 =Đồng_hồ_bấm_giờ@.7 | Một tiếng. Hai tiếng. Bi hỏi không cần thở. Có câu còn chưa hỏi hết thì đã *đẻ ra ba câu con*. Nhà khoa học bấm đồng hồ. Trung bình bốn giây một câu. ~AT058@2:-12
+can | NV135.dung.bn@0 | Ông thử trả lời một câu, câu dễ nhất: vì sao tàu có màu bạc. Ông trả lời xong. Bi bảo: "À." Ông vừa thở phào thì Bi hỏi tiếp: "*Thế vì sao không phải màu bạc*?"
+can | NV135.dung.so@0 | Ông sờ lên hai bên đầu. Đúng thật. Không có tai. Sáu trăm tuổi rồi mà *ông chưa để ý bao giờ*. Tối ấy ông mất ngủ.
+can | NV135.noi.xiu@0 | {NAM} Khoan. Khoan đã. Ta mới là người hỏi chứ?
+can | BI.noi.nt | Bi bảo: "Vâng ạ. Thế *sao chú lại là người hỏi ạ*?"
+trung! | DC319@0 *rung *bui | Máy quét loài người được bật lên, để đọc thẳng suy nghĩ của Bi cho nhanh. Máy chạy được bốn giây. Màn hình hiện ra: *gà, bún, gà, dép, sao mây không rơi, gà*. Rồi máy tắt. ~AT173@1:-6 ~AT221@11:-2
+can | NV135.noi.nn@0 | {NAM} Nó nghĩ về gà ba mươi hai lần trong bốn giây!
+trung | BI.dung.nt@-.5 =Bảng_đen@.6 | Bi thương chú quá, Bi quay ra dạy lại. Bi vẽ lên bảng. Đây là con gà. Đây là con gà nhìn nghiêng. Đây là con gà *lúc chú đi chỗ khác*. Nhà khoa học chép đủ ba tờ. ~AT028@3:-9 ~AT020@9:-9
+can | NV135.dung.xiu@0 | Hết ngày thứ nhất. Trong sổ của nhà khoa học có chín trăm chín mươi bảy câu hỏi. *Toàn là của Bi*. Ông chưa trả lời được câu nào cả. ~AT028@3:-9
+== HẾT KHO LƯƠNG
+# rac NH005
+BC147~toi trung | DC318@.4,2.2 BI.dung.ct@-.7,2.2 | Tới giờ cơm. Lương thực của tàu là một loại bột vũ trụ. Mỗi người mỗi bữa một thìa. Kho đủ cho cả tàu ăn trong *ba năm*. ~AT053@7:-8
+can | BI.an.ct@0,2.2 | Bi nếm một thìa. Bi gật gù. Bi bảo hơi nhạt. Bi móc trong túi quần ra một gói muối ớt. Rồi Bi nói một câu mà cả vũ trụ *phải khiếp sợ*: "Cho cháu thêm bát nữa." ~AT019@2:-6
+can | NV134.noi.nn@0,2.2 | {NAM} Nó xin bát nữa. Trời ơi, nó xin bát nữa!
+trung | NV134.dung.nn@.5,2.2 DC318@-.8,2.2*1.1 | Bát thứ năm. Bát thứ mười. Cả phi hành đoàn đứng quanh xem. Họ tự hỏi trong cái bụng bé thế kia thì có *cái gì*. Nhà khoa học đo thử. Kết quả đo: "Không có đáy." ~AT019@1:-7 ~AT019@3:-7
+can | BI.dung.th@0,2.2 | Bi còn chỉ cho họ cách ăn nữa. Phải chấm. Phải húp. Phải *mút ngón tay*. Mà mút ngón tay của mình thôi nhé, đừng mút của bạn. ~AT137@6:-7
+trung | BI.dung.ct@-.5,2.2 =Nồi_canh@.6,2.2*1.2 | Bi lục bếp, thấy có mấy củ gì tím tím. Bi hỏi cái này để làm gì. Họ bảo đấy là *pin dự phòng của tàu*. Bi đã nấu canh mất rồi. ~AT043@4:-7
+trung! | NV134.votay.vui@0,2.2 | Cả tàu làm theo. Và lần đầu tiên trong hai trăm năm, họ thấy bột vũ trụ... *ngon*. Ngon quá. Họ xin thêm. Họ tranh nhau vét nồi. ~AT182@5:-9 ~AT048@11:-7
+can | NV133.noi.gi@0,2.2 | {VUA} Kho lương đâu? Sao còn có một thìa?
+can | NV134.noi.xiu@0,2.2 | {NAM} Dạ, thìa ấy phần thuyền trưởng ạ.
+== DẠY CẢ TÀU NGỦ TRƯA
+# rac NH022
+trung | BI.dung.bn@-.6,2.2 NV134.dung.nt@.7,2.2 | Ăn no xong thì tới một giờ chiều. Bi ngáp. Bi hỏi buồng ngủ ở đâu. Họ hỏi lại: "*Ngủ trưa là gì*?" Bi đứng hình. ~AT024@3:-6
+can | NV134.noi.nt@0,2.2 | {NAM} Nằm xuống giữa ban ngày? Có bị phạt không?
+can | BI.noi.nn@0,2.2 | Bi tưởng họ đùa. Không phải. Ở hành tinh của họ, trưa là giờ làm việc. Sáng là giờ làm việc. Tối là giờ *làm nốt việc*.
+can | BI.dung.ng@0,2.2 | Bi thương quá. Bi bảo các chú nằm xuống đây. Bi dạy từng bước. Bước một: nằm. Bước hai: *đừng làm gì cả*. Bước hai khó lắm. Có chú tập mãi không được. ~AT053@7:-8
+trung! | BK232@0,2.2 | Nhưng tới khi được rồi thì... Khò. Phi công ngủ. Hoa tiêu ngủ. Lính gác ngủ đứng. Nhà khoa học *ngủ trên quyển sổ*. Cả con tàu ngáy theo cùng một nhịp. ~AT024@4:-3 ~AT024@7:-4 ~AT024@10:-5
+can | NV135.ngu.bt@0,2.2^zz | Bi đi một vòng, đắp chăn cho từng người. Ai có ba mắt thì Bi vuốt cho nhắm đủ cả ba. Xong xuôi, Bi cũng nằm xuống, *ngủ giữa cho ấm*. ~AT053@6:-10
+can | BI.ngoi.nguu@0,2.2^zz | Có mỗi một điều chưa ai nghĩ tới. Cả tàu ngủ hết, thì *ai lái tàu*?
+BC125~dem rong! nen=AT204 | HU095@0 | Con tàu lặng lẽ trôi. Trôi qua một ngôi sao. Trôi ngược lại qua đúng ngôi sao ấy. Nó xoay tròn, rồi trôi sang làn đường *của một ông sao chổi*. ~AT221@5:-4
+trung! nen=AT204 | HU095@0 *rung *sao | Ông sao chổi bấm còi inh ỏi. Ông phanh gấp, vẹo cả cái đuôi. Bốn hành tinh *đâm dồn vào nhau* phía sau. ~AT058@.5:-1 ~AT057@4:-3 ~AT057@6:-4 ~AT057@6.6:-4 !!TÍN TÍN!
+BC147~toi trung | NV133.dung.gi@-.4,2.2 NV134.ngu.bt@.9,2.2^zz | Thuyền trưởng từ trong buồng chạy ra. Ông thấy tàu lộn ngược. Ông thấy cả đoàn nằm ngáy. Mà mặt ai cũng... *hạnh phúc*. Ông đứng đấy, không biết phải mắng câu gì.
+can | NV133.dung.bn@0,2.2 | Ông định thổi kèn báo động. Người thổi kèn thì đang ôm cái kèn, ngủ, *cười trong mơ*. Ông đứng cầm cái kèn một lúc lâu. +.3s
+can | NV133.noi.gao^song@0,2.2 | {VUA} Dậy hết! Ai cho các ngươi nằm mơ hả?
+can | NV134.noi.vui@0,2.2 | {NAM} Thuyền trưởng ơi! Em vừa mơ thấy mẹ em!
+== SỬA KIỂU BỐ
+# rac NH005
+trung | NV133.dung.xiu@.6,2.2 DC317@-.5,2.2 | Cú va chạm làm hỏng bảng điều khiển. Tàu không đi tới được, không đi lui được. Thợ máy giỏi nhất tàu xem xong thì lắc đầu. Phải chờ phụ tùng. Chờ *bảy mươi năm*. ~AT205@8:-9
+can | NV134.noi.so@0,2.2 | {NAM} Bảy mươi năm? Em có hẹn cắt tóc thứ sáu này!
+can | BI.noi.th@0,2.2 | Bi giơ tay: "Để cháu xem cho! *Bố cháu sửa xe máy mà*!"
+can | BI.dung.ng@0,2.2 | Bi đòi đồ nghề. Họ mang ra máy hàn ánh sáng, kìm lượng tử, kính hiển vi. Bi bảo không, cháu cần *cái búa, cuộn băng dính, với một cốc nước chè*. ~AT048@10:-6
+trung! | DC317@.3,2.2 BI.dung.ng@-.8,2.2 *rung | Bi làm đúng như bố. Đầu tiên, đứng nhìn, chống nạnh, chép miệng. Thứ hai, thổi phù phù vào cái ổ cắm. Thứ ba, *đập một phát vào bên hông*. ~AT053@6:-8 ~AT044@11:-1
+can | BI.noi.nguu@0,2.2 | Đèn sáng! Cả tàu vỗ tay. Nhưng còn thừa ra một con ốc. Bi bảo không sao đâu, bố cháu bảo *thừa ốc tức là sửa kỹ*. ~AT048@1:-4 ~AT015@2:-4
+can | NV135.dung.nn@0,2.2 | Nhà khoa học ghi vào sổ: "Loài người sửa máy bằng cách *mắng nó*." Vì đúng là Bi vừa đập vừa mắng thật. Mắng y hệt giọng bố.
+trung | DC317@0,2.2 *khuya | Bi quấn băng dính quanh cái cần lái. Bi nối dây xanh vào dây đỏ, dây đỏ vào dây vàng, dây vàng vào *cái dép*. Bi bảo rồi đấy ạ, chú thử đi.
+trung! | NV134.dung.nn@0,2.2 *rung | Phi công kéo cần lái sang trái. Tàu *phát nhạc đám cưới*. Kéo sang phải thì cửa nhà vệ sinh mở ra. Bấm nút phanh thì tất cả các cái ghế cùng ngả ra sau. ~AT053@5:-4 ~AT192@8:-5 ~AT048@12:-3
+can | NV134.noi.vui@0,2.2 | {NAM} Tàu chạy được rồi! Chạy lùi, nhưng mà chạy!
+can | BI.noi.cm@0,2.2 | Bi vỗ vai ông, bảo: "Bố cháu nói, máy mà chạy ngay thì *còn gì là kỷ niệm* nữa chú."
+can | NV133.dung.buon@0,2.2 | Từ hôm ấy, muốn đi tới, thì cả tàu phải *quay lưng lại*. Hai trăm năm danh tiếng của thuyền trưởng, tan thành mây khói. ~AT221@7:-3
+== THUYỀN TRƯỞNG XIN NGHỈ PHÉP
+# khung NH019
+BC148~toi trung | NV135.dung.ng@-.5 NV133.dung.gi@.6 | Đêm thứ hai. Nhà khoa học nộp báo cáo về Trái Đất. Báo cáo dày một nghìn trang. Trang nào cũng *có tên Bi*.
+can | NV133.noi.ng@0 | {VUA} "Loài người ăn hết ba năm lương thực trong một buổi trưa." Cả loài à?
+can | NV135.noi.so@0 | {NAM} Dạ, tôi mới đo được một đứa.
+can | NV135.dung.xiu@0 | "Loài người ngủ trưa làm vũ khí." "Loài người dùng băng dính thay cho khoa học." Trang cuối cùng chỉ có một dòng, nét chữ run run: "Loài người *biết đắp chăn cho nhau*." +.4s
+can | NV133.dung.ng@0 | Thuyền trưởng gấp báo cáo lại. Ông nhìn ra cửa sổ. Trái Đất ở dưới kia, tròn, xanh, *sáng lấp lánh*. Sáng mai là tới giờ tấn công. Giấy tờ đã ký rồi. +.4s
+BC147~dem trung | BI.lui.so@-.5,2.2 *khuya | Bi đi tìm nhà vệ sinh, đi ngang qua, nghe thấy hết. Chân Bi run. Dưới kia có mẹ. Có Mít. Có cả *chai dấm ở gốc cây*. +.5s
+can | BI.dung.buon@0,2.2 | Cả ngày Bi hỏi nghìn câu. Bây giờ Bi chỉ muốn nói có mỗi một câu. Mà câu ấy *khó nói quá*. +.4s
+can | BI.noi.buon@0,2.2 | Bi gõ cửa. Bi nói lí nhí: "Chú ơi. *Đừng đánh làng cháu*." +.5s
+can | NV133.noi.ng@0,2.2 | {VUA} Vậy ngươi nói xem. Loài người có gì đáng để tha?
+can | BI.dung.nt@0,2.2 | Bi nghĩ. Bi nghĩ mãi. Bi không biết loài người có gì đáng. Bi chỉ biết mỗi mấy người ở nhà. Bi thò tay vào túi, lấy ra nửa cái bánh. Bi để dành từ hôm qua. Bi bảo: "*Chú ăn không*?" +.6s
+can | NV133.dung.nn@0,2.2 | Thuyền trưởng cầm nửa cái bánh. Hai trăm năm nay, thứ gì ông cũng phải đi chiếm. Chưa có ai *đưa* cho ông cái gì cả. +.6s
+can | NV133.an.nt@0,2.2 | Bánh khoai của mẹ. Hơi khô. Hơi bẹp, tại Bi nằm đè lên. Ông cắn một miếng nhỏ. Ông nhai *rất lâu*. +.6s
+trung | NV133.ngoi.buon@.5,2.2 BI.ngoi.nt@-.6,2.2 | Bi ngồi xuống cạnh ông. Bi hỏi: "Chú đi lâu thế, *mẹ chú có gọi không*?" Ông im lặng. Rồi ông chìa cổ tay ra. Trên cái đồng hồ có một dấu chấm đỏ nhấp nháy. ~AT053@10:-9 +.4s
+can | NV133.dung.buon@0,2.2 | Bảy vạn ba nghìn cuộc gọi nhỡ. Ngày nào cũng một cuộc. Hai trăm năm nay. Ông để chế độ im lặng, vì ông *bận đi xâm lược*. +.7s
+can | BI.noi.nt@0,2.2 | Bi bảo: "Chú nghe máy đi. *Nhanh thôi mà*."
+can | NV133.noi.buon@0,2.2 | {VUA} Lâu quá rồi. Ta không biết phải nói gì.
+can | BI.noi.cm@0,2.2 | Bi bảo: "Cháu cũng thế. Cháu toàn *để mẹ nói trước*." +.4s
+trung | NV133.dung.khoc@0,2.2 | Ông bấm nút. Màn hình hiện ra một bà cụ tóc bạc, cũng ba con mắt, cũng đỏ hoe. Bà nói một câu dài bằng tiếng ngoài hành tinh. Bi không hiểu chữ nào, mà *Bi hiểu ngay*. ~AT220@9:-5 +.4s
+can | BI.dung.cm@0,2.2 | Vì ở hành tinh nào thì các mẹ cũng hỏi *đúng một câu ấy thôi*: "Ăn cơm chưa con?" +.9s
+# rac NH022
+trung | NV133.dung.khoc@.5,2.2 BI.dung.cm@-.6,2.2 | Ông chưa kịp trả lời thì bà cụ đã mắng. Sao gầy thế. Sao tóc dài thế. Sao tàu bừa thế. Thuyền trưởng oai phong nhất dải ngân hà đứng khoanh tay, *dạ, dạ, dạ*. ~AT220@2:-6 +.4s
+trung | NV133.di.nt@0,2.2 | Sáng hôm sau, trên cửa buồng lái có dán một tờ giấy. "Thuyền trưởng nghỉ phép. *Về thăm mẹ*." Bên dưới có cả chữ ký, đóng dấu, đúng quy trình. ~AT048@2:-9
+== TÁM TỶ NGƯỜI NHƯ THẾ
+# rac NH005
+trung | NV135.dung.ng@-.6,2.2 NV134.dung.nt@.7,2.2 | Nhưng muốn hủy cuộc xâm lược thì phải có lý do. Lý do phải thật khoa học. Nhà khoa học đẩy kính lên, mở máy tính ra tính. ~AT120@6:-8
+can | NV135.noi.ng@0,2.2 | {NAM} Một đứa, hai ngày: hết lương, hỏng tàu, mất ngủ.
+can | NV134.noi.nt@0,2.2 | {NAM} Thế tất cả có bao nhiêu đứa ạ?
+can | NV135.dung.nn@0,2.2 | [[so:DÂN SỐ TRÁI ĐẤT/hơn 8 tỷ/người, tính từ tháng 11 năm 2022/Nguồn: Liên Hợp Quốc]] Vậy dưới kia có bao nhiêu đứa? Máy tính kêu tạch tạch, rồi hiện ra một con số: *hơn tám tỷ người*. ~AT053@7:-3
+trung! | NV134.lui.so@0,2.2 *rung | Cả tàu chết lặng. Tám tỷ đứa. Tám tỷ đứa *cùng hỏi "sao thế ạ"*. Có người ngất. Có người trốn vào tủ. Có người bắt đầu xếp va li. ~AT221@1:-2 ~AT057@8:-4 !!TÁM TỶ!
+can | NV134.noi.so@0,2.2 | {NAM} Chạy đi! Mình chạy đi! Trước khi nó dậy!
+trung | NV134.lui.nn@0,2.2 *bui | Người lái tàu xin đổi sang làm vườn. Người thổi kèn thổi bài đầu hàng. Hai người chuyên gật đầu thì lần đầu tiên trong đời *cùng nhau lắc đầu*. ~AT058@4:-7
+can | BI.dung.nt@0,2.2 | Bi định bảo: đâu có, làng cháu *có mỗi cháu là thế thôi*. Nhưng rồi Bi nghĩ lại. Bi ngậm miệng vào. Lần đầu tiên trong hai ngày, Bi không nói gì cả. +.5s
+BC148~toi trung | NV135.dung.cm@-.5 DC316@.6 | Họ gói cho Bi một giỏ quà, to nhất từ trước tới nay. Nhà khoa học dúi thêm vào tay Bi quyển sổ. Ông bảo: "Cháu giữ lấy. Có câu nào *tìm được câu trả lời, thì viết cho chú*."
+can | NV134.dung.buon@0 | Tí Xanh dúi cho Bi cái nút áo. Tí Tím cho Bi cái thìa. Bi thì cho lại cái còn dính trong túi quần, một viên bi ve *đã sứt một miếng*. +.5s
+BC149~dem rong nen=AT204 | SV033@0/.6 BI.vay.vui@-1.0,1 *khuya | Rồi đĩa bay hạ xuống cánh đồng. Đoạn sau thì các bạn biết rồi đấy. Nhưng có một điều, lúc nãy Bi chưa kể. ~AT204@.2:-6
+can | BI.dung.buon | Lúc cửa tàu đóng lại, qua lớp kính, Bi thấy cả phi hành đoàn dán mặt vào nhìn. Mỗi người ba con mắt. Mắt nào *cũng ướt*. +.7s
+== TRÁI ĐẤT MỘT SAO
+# ket NH022
+SN~sang trung! | ME.dung.gi@-.5 BI.dung.xiu@.5 | Bi về tới nhà. Mẹ chống nạnh ở cửa. Bi kể: con bị người ngoài hành tinh bắt, tàu bay lùi, sao chổi bấm còi. Mẹ nghe hết. Mẹ hỏi: "*Thế dấm đâu*?" ~AT053@11:-3
+can | TR.noi.gi | {TR} Đĩa bay nào? Ai lăn nát lúa nhà bác Tư thì có!
+can | HX.noi.ct | {HX} Bịa giỏi đấy! Thế nó có bắt bác không, để bác đi du lịch?
+can | BI.dung.xiu | Không ai tin cả. Bi giơ giỏ quà ra. Bố bảo giỏ này *ngoài chợ bán đầy*. Bi chẳng biết nói thế nào. ~AT053@7:-9
+trung | ME.dung.nn@-.5 BI.dung.nt@.5 | Chỉ có mẹ là nhìn kỹ cái áo của Bi. Áo thiếu một cái cúc hôm kia. Hôm nay đã đính cái cúc mới, *phát sáng màu xanh*. Mẹ không hỏi nữa. Mẹ xoa đầu Bi. ~AT053@9:-6 +.4s
+BC125~dem rong nen=AT204 | HU095@0 | Còn ở trên kia, trong quyển cẩm nang dành cho những người đi xâm lược, có thêm một dòng mới: "Trái Đất. Đánh giá: *một sao*. Đừng tới. Có trẻ con." ~AT053@9:-4
+can nen=AT204 | NV134.dung.th@0 | Từ đấy, tàu nào đi ngang qua cũng tắt đèn, *đi rón rén*. Thế là Trái Đất được bình yên. Không nhờ tên lửa. Không nhờ siêu nhân. ~AT212@4:-9
+SN~toi trung | BI.ngoi.cm@0 | Người lớn hay bảo Bi: sao con chẳng giống ai cả. Bi ngồi ngoài sân, ngửa cổ nhìn sao. Bi nghĩ, có khi nhờ *chẳng giống ai* mà cả làng mình còn được ngồi đây ăn cơm. +.5s
+can | MI.noi.nt | {MI} Em thì tin anh. Tàu nhà họ bừa lắm đúng không?
+trung! | NL019@0 *khuya | Mít vừa nói xong thì có một chùm sáng rọi xuống sân. Lần này họ chọn kỹ rồi. Lần này họ *bắt Mít*. ~AT178@.5:-2 !!BẮT MÍT!
+can | BI.dung.nn^hoi | Bi hét lên, chạy theo. Nhưng Bi không lo cho Mít. Bi *lo cho họ*. +.4s
+SN~sang trung | MI.dung.cg@0 DC316@.9*.8 | Sáng hôm sau Mít về. Tóc vẫn gọn. Áo vẫn phẳng. Trên đầu đội *cái mũ thuyền trưởng*. ~AT192@1:-6
+can | MI.noi.ng | {MI} Em lập nội quy cho họ rồi. Từ mai phải tự gấp chăn, tự rửa bát.
+trung | BI.vay.ct@-.5 MI.vay.vui@.5 | [[ket:PHIM DÀI: NẾU BI… THÌ]] Còn bạn, ở nhà bạn có điểm gì chẳng giống ai cả? Kể cho Bi nghe, rồi đăng ký kênh và xem tiếp phim bên cạnh nhé. +7s
