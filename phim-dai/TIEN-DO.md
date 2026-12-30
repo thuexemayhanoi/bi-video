@@ -11,7 +11,7 @@ Bảng này do máy đọc thư mục mà viết ra. "Dài" lấy theo phụ đ�
 | 3 | 061 | Nếu Bi Nhân Bản Thành 100 Bi Thì Vẫn Không Ai Chịu Rửa Bát | có | có | có | có | 10:56 |
 | 4 | 093 | Nếu Tôn Ngộ Không Dạy Bi 72 Phép Thì Chỉ Biến Được Thành Cái Gối | có | có | có | có | 11:28 |
 | 5 | 072 | Nếu Bi Lạc Vào 1.000 Vũ Trụ Thì Bi Nào Cũng Ghen Với Bi Lười | có | có | có | có | 11:32 |
-| 6 | 087 | Nếu Bi Bị Hút Vào Trò Chơi Điện Tử Thì Hết Mạng Vì Vấp Dép | có | chưa | chưa | chưa |  |
+| 6 | 087 | Nếu Bi Bị Hút Vào Trò Chơi Điện Tử Thì Hết Mạng Vì Vấp Dép | có | có | có | có | 11:05 |
 | 7 | 021 | Nếu Nhà Vô Địch Hạng Nặng Dạy Bi 10 Năm Boxing Thì Đối Thủ Thua Vì Cái Ngáp | có | chưa | chưa | chưa |  |
 | 8 | 001 | Nếu Bi Biến Thành Khổng Lồ Thì Một Cái Ngáp Bay Cả Mái Chợ | có | chưa | chưa | chưa |  |
 | 9 | 041 | Nếu Bi Vào Trường Phép Thuật Thì Đũa Phép Là Đũa Quán Bún | có | chưa | chưa | chưa |  |
@@ -27,4 +27,4 @@ Bảng này do máy đọc thư mục mà viết ra. "Dài" lấy theo phụ đ�
 | 19 | 011 | Nếu Bi Thành Siêu Nhân Thì Cả Làng Chỉ Nhờ Đuổi Gà | có | chưa | chưa | chưa |  |
 | 20 | 002 | Nếu Bi Biết Tàng Hình Thì Cả Làng Chỉ Thấy Đôi Dép Tổ Ong | có | có | có | có | 10:03 |
 
-Đã dựng xong 7/20 phim lô 1. Video MP4 gửi riêng, không nằm trong repo.
+Đã dựng xong 8/20 phim lô 1. Video MP4 gửi riêng, không nằm trong repo.
