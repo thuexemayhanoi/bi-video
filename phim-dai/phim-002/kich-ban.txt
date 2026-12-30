@@ -1,0 +1,139 @@
+phim: 2
+ten: Nếu Bi Biết Tàng Hình Thì Cả Làng Chỉ Thấy Đôi Dép Tổ Ong
+tieude: Nếu Bi Biết Tàng Hình Thì Cả Làng Chỉ Thấy Đôi Dép 🩴 Phim Hài 3D Bi Đến Rồi
+mota: Mít giận, lấy cục tẩy tẩy anh Bi khỏi bức tranh. Thế là Bi tàng hình thật, chỉ còn đôi dép tổ ong tẩy mãi không đi. Trốn trực nhật, ăn vụng bún, cả làng mở giải bắt ma dép. Nhưng không ai thấy mình thì mình cũng chẳng thấy ai.
+tukhoa: tàng hình, người vô hình, nếu bi thì, bi đến rồi, phim hoạt hình 3d, hoạt hình hài hước, dép tổ ong, ma dép, phim hài gia đình, hoạt hình việt nam, giả tưởng, phim dài hoạt hình
+hashtag: #BiDenRoi #NeuBiThi #TangHinh #HoatHinh3D
+ghim: Nếu tàng hình được một ngày, việc đầu tiên bạn làm là gì? 🩴👀
+bia: DÉP AI/TỰ ĐI?
+bia_khung: LH~sang trung | BK233@.5,1*2.6 TN.dung.nn@.9,-1.2
+bia_lech: .2
+bia_gan: 1.1
+# mo NH029
+LH~sang rong+ | TN.dung.ng@-.4 TI.ngoi.nt@.9 | [[nhan:Nhân vật tưởng tượng, giọng AI]] Bảy giờ sáng, lớp học của thầy Nghiêm. Cửa lớp kẹt một tiếng. Cả lớp quay ra nhìn. Ngoài cửa *không có ai cả*. ~AT048@6:-8
+can | BK233@0*1.8 | Chỉ có một đôi dép tổ ong. Đôi dép đứng ở bậc cửa, ngập ngừng. Rồi đôi dép... *tự đi vào*. Lẹp. Bẹp. Lẹp. Bẹp. ~AT225@6.5:0
+can | TN.dung.nn | Thầy Nghiêm đã dạy học ba mươi năm. Thầy đẩy gọng kính. Thầy mở sổ điểm danh. Giọng thầy *hơi run*.
+can | TN.noi.nt | {TN} Em Bi... hôm nay có đi học không?
+trung! | BK233@0*2 *bui | Đôi dép nhảy lên hai cái. *Bẹp, bẹp*. ~AT225@1:0 ~AT044@1.2:-6 !!CÓ MẶT!
+==! NẾU BI BIẾT TÀNG HÌNH/THÌ… CẢ LÀNG CHỈ THẤY ĐÔI DÉP TỔ ONG
+== CỤC TẨY Ở CỔNG TRƯỜNG
+# vd NH022
+PK~chieu trung | MI.viet.nt@-.5 =Bàn_trà@.6 | Chuyện bắt đầu từ một bức tranh. Mít vẽ cả nhà. Có mẹ, có bố, có con Tương. Có anh Bi đứng ở giữa, *cười hở răng sún*. Mít vẽ mất ba ngày. ~AT028@3:-7
+can | MI.noi.nt | {MI} Bánh của em đấy. Anh nhìn thôi nhé.
+can | BI.dung.nguu | Trên bàn có đĩa bánh của Mít. Hai cái. Bi nhìn trái, nhìn phải. Bi bảo để anh nếm thử *có độc không*. Bi nếm một cái. Cẩn thận hơn, Bi nếm nốt cái kia. ~AT019@9:-6
+can | MI.dung.gi | Mít quay lại. Mít nhìn cái đĩa trống. Mít nhìn mép anh. Mít không khóc. Mít *mở hộp bút ra*. +.3s
+can | MI.noi.gi | {MI} Từ hôm nay, em không có anh Bi nữa!
+can | BI.noi.bt | Bi còn chùi mép, bảo: "Có mỗi hai cái bánh. *Làm gì mà căng*." Đấy là câu cuối cùng Bi nói mà *còn có cái mồm để người ta nhìn*. +.3s
+trung! | MI.viet.gi@0 *bui | Mít lấy ra một cục tẩy. Cục tẩy mới, mua ở cổng trường, của một bà cụ *chẳng ai nhớ mặt*. Mít tẩy cái tóc. Tẩy cái mặt. Tẩy cái áo. Tẩy cả hai cái chân. ~AT028@8:-6 ~AT028@10:-6
+can | MI.dung.gi | Nhưng tới đôi dép thì tẩy mãi không đi. Vì đôi dép *tô bằng bút sáp*.
+SN~chieu trung! | NV137.dung.nn@0 *sao | Cùng lúc ấy, ở ngoài sân, Bi thấy người mát mát. Bi giơ tay lên gãi đầu. Bi *không thấy tay đâu*. Bi nhìn xuống bụng. Bi thấy cái chum ở phía sau bụng. ~AT178@1:-4 ~AT135@8:-5 !!BIẾN MẤT!
+SN~chieu can | BK233@0*1.8 | Tóc không. Mặt không. Quần áo cũng không. Trên sân chỉ còn đúng một đôi dép tổ ong, *đứng một mình, mũi dép quay ra cổng*.
+can | NV137.noi.nn | Bi chạy vào soi gương. Trong gương có cái tủ, có cái lịch, có con thạch sùng. Bi thè lưỡi. *Con thạch sùng giật mình*, vì nó nghe thấy tiếng thè lưỡi. ~AT053@8:-7
+trung | HX.dung.nt@-.5 BK233@.6*1.6 | Ông hàng xóm đi ngang qua. Ông thấy đôi dép đẹp, còn mới. Ông cúi xuống định nhặt. Đôi dép *lùi lại hai bước*. ~AT225@8:-1
+can | HX.dung.so | Ông đứng thẳng lên. Ông chào đôi dép. Ông về nhà, *khóa cửa, đi ngủ, lúc bốn giờ chiều*.
+== VIỆC HAY CỦA NGƯỜI KHÔNG AI THẤY
+# rac NH029
+can | BK233@0*1.8 | Bi hiểu ra rồi! Tàng hình! Bi được tàng hình! Không ai thấy Bi, tức là không ai *bắt Bi làm gì* được nữa. Bi sướng quá, nhảy tưng tưng. Trên sân có đôi dép nhảy múa. ~AT225@9:-1
+trung! | BK233@.4*1.8 %Tương,_chó_của_Bi@-.7 | Con Tương thì không cần nhìn. Nó ngửi. Nó chạy tới, vẫy đuôi, liếm vào khoảng không. Trên sân có một con chó *đang liếm không khí, rất say sưa*. ~AT053@7:-6
+LH~chieu trung | TI.quet.gi@-.5 TE.quet.gi@.5 | Việc thứ nhất: trốn trực nhật. Hôm nay tới phiên Bi quét lớp. Tí với Tèo đứng đợi mãi. Bi thì *ngồi ngay cạnh đấy, gác chân lên bàn*, xem hai đứa quét hộ. ~AT053@6:-8
+can | TE.noi.gi | {TE} Thằng Bi trốn đâu rồi? Mai tao mách thầy!
+can | NV137.dung.vui | Bi cười hi hí. Tí nghe tiếng cười phát ra từ cái ghế trống. Tí chắp tay lại. Tí hứa từ nay *học thuộc bảng cửu chương*. ~AT053@5:-7
+can | TI.dung.nt | Tí quét tới gầm bàn thì thấy một đôi dép. Tí *quét luôn đôi dép ra ngoài cửa*. ~AT225@4:-2 ~AT044@6:-5
+QB~trua trung | DC325@0 | Việc thứ hai: ăn vụng. Bi lẻn vào quán của mẹ. Bi múc một bát đầy. Bi húp. Và Bi quên mất một chuyện. Bi thì trong suốt. Nhưng *sợi bún thì không*. ~AT137@6:-4
+can | ME.dung.nn | Mẹ quay lại. Mẹ thấy một sợi bún lơ lửng giữa không khí. Nó trôi xuống. Nó dừng ở ngang ngực. Nó lượn một vòng. Rồi nó *nằm yên ở chỗ cái bụng*. ~AT135@4:-7
+can | HX.dung.nn | Có ông khách ngồi cạnh, thấy hết. Ông đặt đũa xuống. Ông gọi mẹ lại, chỉ vào khoảng không, bảo: "Cho tôi *một bát giống bát kia*."
+can | ME.dung.ng | Miếng chả đi theo sau. Rồi tới cọng hành. Rồi tới nửa quả trứng. Mẹ đứng xem hết, như xem *tàu điện vào ga*. ~AT053@7:-6
+can | ME.noi.gi | {ME} Bi! Cái mồm đâu, trả tiền đây!
+trung! | BK233@0*2 *gio | Đôi dép phóng ra khỏi cửa. Phía trên đôi dép là một bữa trưa đầy đủ, *chạy với tốc độ rất cao*. ~AT225@.3:0 ~AT210@2:-4
+SN~chieu trung | BO.dung.nt@-.5 =Võng@.6 | Việc thứ ba: nằm võng của bố. Bố thấy cái võng tự đung đưa, kêu kẽo kẹt. Bố đứng nhìn một lúc. Bố bảo tốt quá, *võng tự động*, đỡ phải đẩy. Rồi bố nằm xuống. ~AT048@5:-8
+can | BO.dung.nn | Nằm lên thì thấy cái võng... êm hơn mọi hôm. Mà cái võng *kêu "ối"*. ~AT057@5:-4
+== BA BƯỚC MỘT CÁI CỘT ĐIỆN
+# rac NH005
+PC~trua trung! | =Cột_điện@.2 BK233@-.3*1.6 *sao | Nhưng có một chuyện mà trong phim người ta không kể. Bi đi được ba bước thì... *cốp*. Cột điện. Bi xin lỗi cái cột điện. Bi đi thêm ba bước nữa. *Cốp*. Vẫn cái cột ấy. ~AT226@5:0 ~AT226@11.5:0
+can | NV137.dung.nn | Bi sờ sờ cái cột. Tròn. Lạnh. Có dán tờ rơi "khoan cắt bê tông". Đúng rồi, *cột nhà mình*. Bi mừng quá, ôm cái cột một cái. ~AT048@7:-7
+can | NV137.dung.xiu | Vì Bi không nhìn thấy gì cả. Từ lúc tàng hình tới giờ, trước mắt Bi *tối đen như mực*. Bi cứ tưởng tại mình nhắm mắt. +.3s
+can | TI.noi.nt | {TI} Cô ơi, thế ma dép nhìn đường bằng gì ạ?
+BC091~sang trung | DC234@.6 CG.noi.nt@-.6 | Cô giáo giảng cho cả lớp nghe. Mắt mình nhìn được là nhờ ánh sáng đi vào, rồi *dừng lại ở đáy mắt*. Người trong suốt thì ánh sáng đi xuyên qua luôn. Chẳng có gì dừng lại cả.
+trung | HU054@.5 NV137.dung.nt@-.7 | Vậy nên người tàng hình thật thì phải *mù thật*. Muốn không ai thấy mình, thì phải chịu không thấy ai. Bi nghe tới đấy thì gật gù. Bi gật vào cái bảng. *Cốp*. ~AT226@13:-1
+can | CG.noi.nt | {CG} Ai vừa gõ bảng đấy?
+DL~chieu trung | BK233@-.4*1.8 %Mèo_mướp@.7 | Bi phải đi bằng tai. Chỗ nào có tiếng chảo là quán mẹ. Chỗ nào có mùi dầu là tiệm bố. Chỗ nào có tiếng kêu "meo" thì tức là *Bi vừa giẫm phải ai đấy*. ~AT225@2:-4 ~AT020@11:-2
+trung | BK233@-.4*1.8 TR.dung.nt@.6 | Bi muốn hỏi đường. Bi dừng lại trước một người, cúi chào, hỏi rất lễ phép. Người ấy không trả lời. Bi hỏi thêm hai lần. Hóa ra Bi đang hỏi *cái máy tuốt lúa*. ~AT048@10:-6
+can | BR.dung.nn | Bà bán rau kể lại: tôi thấy đôi dép đi thẳng vào chum nước, đứng dậy, chào cái chum, rồi *đi thẳng vào chum nước*. ~AT044@4:-4 ~AT044@8.5:-4
+== PHẤN RÔM VÀ BỘT MÌ
+# rac NH029
+can | TE.noi.so | {TE} Nhà mày có ma dép! Tao không vào chơi nữa đâu!
+SN~sang trung | MI.dung.cg@-.5 DC326@.6 | Mít thì không sợ ma. Mít xách ra một gói phấn rôm. Mít đợi tiếng lẹp bẹp đi ngang qua. Mít tung. *Phụt!* ~AT225@7:-4 ~AT057@10:-4
+trung! | NV137.dung.nn@0 *bui | Giữa đám bụi trắng hiện ra một cái đầu. Một cái mũi. Hai cái tai vểnh. Cái đầu trắng toát ấy hắt hơi một cái. Thế là lại *biến mất*. ~AT057@8:-3
+can | MI.noi.nt | {MI} Biết ngay mà. Ma gì mà có răng sún.
+can | MI.dung.gi | Mít chống nạnh, nhìn vào khoảng không. Nhìn hơi lệch sang bên trái. Mít bảo: "Có gì *muốn nói với em không*?" +.4s
+can | BK233@0*1.8 | Bi định xin Mít vẽ lại. Mà Bi nhớ ra chuyện hai cái bánh. Bi *ngượng quá*, đôi dép quay mũi vào nhau. Rồi đôi dép chạy mất. ~AT225@9:-2
+BC153~trua trung | NV137.lui.nn@0 *bui | Bi chạy, và vì không nhìn thấy đường, Bi chạy thẳng vào lò bánh mì. Vào kho. Vào *một trăm bao bột*. Rầm! ~AT225@1:-3 ~AT044@8:0 !!RẦM!
+can | NV137.dung.th | Bột dính khắp người. Bây giờ thì ai cũng thấy Bi rồi. Trắng từ đầu tới chân, hai cái lỗ mắt đen thui. Bác thợ bánh nhìn thấy, *lấy cái xẻng xúc bánh ra thủ thế*. ~AT057@10:-6
+trung | HU098@0 | Bác thợ bánh chỉ thấy trên sàn hiện ra từng dấu chân trắng. Một dấu. Hai dấu. Dấu chân đi tới khay bánh nóng. Dừng lại. *Một ổ bánh biến mất*. ~AT053@6:-7 ~AT019@11:-4
+QT~chieu trung | TR.noi.ng@-.4 =Bảng_thông_báo@.7 | Tới chiều thì cả làng loạn. Người thì mất bánh. Người thì mất ngủ. Bác trưởng thôn họp khẩn, dán lên bảng một tờ giấy: "Ai bắt được *Ma Dép*, thưởng một con lợn." ~AT177@1:-6
+trung | TI.dung.nguu@-.6 TE.dung.so@.5 | Người thì chăng lưới. Người thì rắc đinh ghim, bị vợ mắng, lại ngồi nhặt đinh ghim. Tí với Tèo thì để một chiếc dép cái ở giữa đường, *hy vọng dép đực sẽ tới làm quen*. ~AT053@11:-6
+can | HX.dung.th | Ông hàng xóm nghe tới con lợn thì *hết sợ ma luôn*.
+can | HX.noi.nguu | {HX} Lợn ơi, tao đặt tên mày là Phát Tài rồi đấy.
+trung | DC327@.3 HX.dung.nguu@-1.0 | Ông đào cái bẫy to nhất. Trên phủ rơm, trong đặt mồi. Mồi là một bát bún. Ông nấp sau gốc cây, mắt không chớp. Rồi ông nghĩ: không biết bát bún *có mặn không nhỉ*. ~AT053@9:-7
+trung! | HX.nga.nn@0 *rung *bui | Và người đầu tiên, cũng là duy nhất, rơi vào cái bẫy ấy... *là ông*. ~AT057@1:-3 ~AT044@4:0 !!SẬP BẪY!
+can | HX.noi.gao^song | {HX} Bắt được rồi! Kéo lên! Nhầm! Là tôi!
+== BỮA CƠM CÓ MỘT CHỖ TRỐNG
+# lang NH022
+DL~toi trung | BK233@0*1.8 *khuya | Bẫy ở khắp nơi, Bi không dám ho một tiếng. Người ta đi tìm Bi. Cả làng cầm đèn đi tìm. Mà họ *đâu có tìm Bi*. Họ tìm con ma. +.5s
+BE~toi trung | ME.dung.nt@-.5 =Mâm_cỗ@.5 BO.ngoi.nt@1.3 | Tối ấy Bi mò về nhà. Bi nghe tiếng bát đũa. Bi ngửi thấy mùi cá kho. Bi ngồi vào đúng chỗ của mình, *đợi mẹ xới cơm*. ~AT048@4:-9
+can | ME.dung.buon | Mẹ xới một bát cho bố. Một bát cho Mít. Một bát cho mẹ. Rồi mẹ dừng lại. Mẹ *nhìn vào cái ghế trống*. +.6s
+can | ME.noi.buon | {ME} Thằng Bi đi chơi đâu mà giờ này chưa về nhỉ?
+trung | ME.dung.buon@-.5 =Nồi_cơm@.6 | Mẹ lấy cái đĩa úp lên bát cơm phần Bi. Bi thò tay ra, định cầm. Tay Bi đụng phải tay mẹ. Mẹ rụt lại, xoa xoa tay. Mẹ bảo *gió lùa lạnh thật*. +.7s
+can | NV137.noi.buon | Bi định nói: con đây mà! Con *đang ngồi đây mà*! Nhưng cả ngày hôm nay, ai nghe thấy tiếng Bi cũng bỏ chạy. Bi sợ mẹ cũng chạy. +.6s
+trung | BO.dung.nt@-.5 =Máy_ảnh@.6 | Hôm ấy bố mới sửa được cái máy ảnh. Bố gọi cả nhà ra chụp. Bi cũng ra. Bi đứng cạnh Mít, cười thật tươi. *Tách*. ~AT053@9:-3
+can | NV137.dung.buon | Trong ảnh có bố. Có mẹ. Có Mít. Và ở góc ảnh, có *một đôi dép không người*. +.9s
+can | ME.dung.buon | Mẹ nhìn tấm ảnh mãi. Mẹ bảo: "Sao lại để *dép của thằng Bi* ở đây nhỉ." Mẹ cúi xuống, xếp lại đôi dép cho ngay ngắn. Bi đứng im cho mẹ xếp. +.8s
+PN~dem trung | BK233@0*1.6 *khuya | Đêm xuống. Trong phòng tối. Mà với Bi thì ngày hay đêm cũng tối như nhau. Bi nằm nghe tiếng dế. Bi sờ lên mặt mình *cho chắc là vẫn còn*. ~AT020@6:-12 +.5s
+can | NV137.dung.buon | Lúc đầu, không ai thấy mình, Bi vui lắm. Bây giờ Bi mới biết. Không ai thấy mình, thì mình... *cũng chẳng thấy ai*. +.9s
+== TIỆM SỬA XE LÚC NỬA ĐÊM
+# khung NH008
+BC152~dem rong nen=AT212 | BK233@0*1.6 | Bi buồn, không ngủ được. Bi lần mò sang tiệm của bố, ngồi thu lu trong góc, chỗ có cái lốp cũ. Ở đây có mùi dầu máy. *Mùi của bố*. ~AT225@2:-5 +.4s
+can nen=AT212 | NV137.dung.nt | Bi nhớ hồi bé hay ngồi đây xem bố làm. Bố làm gì cũng nói cho Bi nghe. Đây là cái cờ lê mười hai. Đây là cái bu gi. Bi nhắm mắt cũng biết *cái nào treo ở đâu*. +.3s
+trung nen=AT212 | NV136.di.ng@0 *khuya | Đúng lúc ấy, cánh cửa sau kêu cạch một tiếng. Có hai người trèo vào. Họ mặc áo sọc. Họ đeo mặt nạ. Họ đi rất rón rén, và *giẫm phải đuôi nhau*. ~AT048@4:-4 ~AT057@11:-6
+can nen=AT212 | NV136.noi.nguu@0 | {NAM} Tắt đèn đi! Lấy hết đồ nghề! Lấy cả cái xe!
+can nen=AT212 | NV137.dung.so | Bi nín thở. Trộm! Đồ nghề của bố! Bố dành dụm mười năm mới có. Bi sợ lắm. Chân Bi run tới mức đôi dép *gõ xuống nền lạch cạch*. ~AT225@9:-3
+can nen=AT212 | NV137.dung.nn^hoi | Rồi Bi nghĩ ra. Bọn họ vừa tắt đèn. Bây giờ bọn họ cũng không nhìn thấy gì. Mà trong bóng tối, thì cả huyện này *ai đi giỏi bằng Bi*? +.4s
+# giai NH029
+trung! nen=AT212 | BK233@.4*2 NV136.dung.nn@-1.2 *khuya | *Lẹp*. Một tên đứng im. *Bẹp*. Tên kia quay lại. Trong ánh trăng, có một đôi dép đang đi về phía họ. Trên đôi dép... *chẳng có ai*. ~AT225@.2:0 ~AT225@4:0
+can nen=AT212 | NV136.noi.so@0 | {NAM} Đại ca... dép nhà ai đi đấy?
+can nen=AT212 | NV137.dung.nguu | Bi biết cái xô ở bên trái. Bi đẩy nhẹ. *Xoảng*. Bi biết cái chuông xe đạp ở bên phải. Bi bấm. *Kính coong*. Bi biết cả cái bơm. Bi giẫm lên. Nó thở dài một tiếng rất ma. ~AT057@3:-3 ~AT058@7:-3 ~AT210@12:-4
+can nen=AT212 | NV137.noi.nguu | Bi hắng giọng, nói thật trầm, y như bố lúc cảm cúm: "*Trả... dép... cho... ta*..." ~AT074@6:-6
+trung! | NV136.lui.gao@0 *rung | Hai tên trộm ôm chầm lấy nhau. Một tên trèo lên đầu tên kia. Rồi cả hai cùng quay ra chạy. *Chạy xuyên qua cái cửa, mà cửa thì đang đóng*. ~AT057@10:-1 ~AT044@11:-1 !!MA DÉP!
+can | NV136.noi.gao^song@0 | {NAM} Mẹ ơi! Con không ăn trộm nữa đâu!
+PC~dem trung! | NV136.chay.gao@.4 BK233@-1.2*1.8 *khuya | Bi đuổi theo bằng tai. Tí cốp cái cột điện, nhưng Bi thuộc cái cột ấy rồi, Bi *vòng qua*. Hai tên trộm chạy một mạch bốn cây số, chạy thẳng vào đồn công an xin được *vào ở trong ấy*. ~AT225@.5:-1 ~AT210@4:-4
+can | HX.noi.gao^song | {HX} Trộm! Có trộm! À không, trộm chạy rồi!
+== BỐ ÔM TRÚNG
+# ket NH022
+BC152~dem trung | BO.dung.nn@-.5 BK233@.6*1.6 | Bố chạy sang tiệm, tay còn cầm cái cờ lê. Đồ nghề còn đủ. Cửa thì thủng hai lỗ hình người. Và giữa nhà, dưới ánh đèn, có *một đôi dép đang đứng run*. +.5s
+can | BO.dung.nt | Bố nhìn đôi dép. Quai bên trái có buộc một sợi dây thép. Bố buộc hôm thứ ba. Bố bỏ cái cờ lê xuống. Bố không chạy. Bố *ngồi xuống*. +.6s
+can | BO.noi.cm | {BO} Bi đấy à con?
+can | NV137.noi.xiu | Bi sụt sịt: "Bố... bố không sợ ma dép ạ?"
+can | BO.noi.nt | {BO} Dép này bố mua mà. Bố sợ gì.
+can | NV137.dung.buon | Lâu lắm rồi, mới có người gọi đúng tên Bi. Bi không nói được gì. Đôi dép chỉ nhích lên *một bước nhỏ*. ~AT225@7:-5 +.6s
+trung | BO.omb.cm@0 | Bố dang tay ra, ôm vào khoảng không. Bố chẳng nhìn thấy gì cả. Thế mà *bố ôm trúng*. Trúng ngay từ lần đầu. +1.0s
+can | NV137.dung.khoc | Bi vùi mặt vào cái áo dính dầu. Trước mắt vẫn tối om. Nhưng lần đầu tiên trong mấy ngày, Bi *không thấy tối nữa*. +.8s
+can | BO.noi.nt | {BO} Con nhà mình, nhắm mắt bố cũng biết cao tới đâu.
+SN~bao trung | HU099@0 *mua | Sáng ra trời mưa. Bi đứng ngoài sân. Mưa rơi xuống, chảy quanh một khoảng trống. Khoảng trống ấy có hình *một thằng bé tóc chổng ngược*. Mẹ nhìn thấy, mẹ chạy ra. +.5s
+can | ME.noi.buon | {ME} Trời ơi, con tôi! Vào nhà! Ướt hết rồi!
+can | MI.dung.buon | Mít đứng ở cửa, ôm bức tranh. Chỗ anh Bi giờ là một vết tẩy trắng. Mít nhìn cái vết trắng ấy mấy hôm nay rồi. *Càng nhìn càng thấy nó to*. +.7s
+can | NV137.noi.xiu | Bi nói: "Anh xin lỗi. Anh ăn mất bánh của em. *Cả hai cái*." +.5s
+can | MI.dung.buon | Mít mím môi lại. Mít bảo bánh thì em làm cái khác được. Còn anh thì *em vẽ mãi chẳng giống*. +.7s
+PK~sang trung | MI.viet.nt@0 | Mít không nói gì. Mít ngồi xuống, lấy hộp bút ra. Lần này Mít không dùng bút chì. Mít *dùng bút sáp*. ~AT028@7:-5
+trung! | BI.dung.nn@0*.95 *sao | Đầu tiên là cái tóc. Rồi hai cái tai. Mít vẽ cái mũi to quá, Bi sờ thấy to thật, Bi kêu ầm lên. Mít bảo *đứng im, để người ta sửa*. ~AT028@1:-7 ~AT053@7:-5
+can | MI.noi.cg | {MI} Có vẽ răng sún không?
+can | BI.noi.cm | Bi bảo có. *Vẽ đúng như cũ nhé*.
+can | BI.dung.vui | Cuối cùng là hai con mắt. Mít chấm một chấm. Rồi chấm thêm một chấm. Và ánh sáng ùa vào. Thứ đầu tiên Bi nhìn thấy, là *cái mặt Mít dính đầy bút sáp*. ~AT135@9:-5 +.8s
+can | MI.noi.vui | {MI} Vẽ bằng bút sáp rồi nhé. Từ giờ hết tẩy!
+QB~trua trung | ME.dung.cm@-.5 BI.ngoi.vui@.5 | Trưa hôm ấy mẹ dọn cơm. Mẹ xới bốn bát. Bi nhìn từng người một. Bi nhìn lâu tới mức mẹ hỏi: "Mặt mẹ dính gì à?" Bi bảo không. *Con nhìn cho đỡ thèm*. +.5s
+LH~sang trung | TN.dung.cm@-.5 BI.quet.xiu@.6 | Hôm sau tới lớp, thầy Nghiêm điểm danh. Bi giơ tay. Có mặt! Thầy cười rất tươi. Rồi thầy đưa cho Bi *cái chổi, bù ba phiên trực nhật*. ~AT053@9:-6
+can | BI.noi.cm | Hóa ra được người ta nhìn thấy cũng thích lắm. Kể cả lúc nhìn thấy để *bắt đi quét lớp*.
+# rac NH029
+ST~chieu trung | BI.an.vui@-.5 MI.an.vui@.5 | Cục tẩy thì Mít đem chôn dưới gốc khế. Chiều chủ nhật, hai anh em ngồi ở cổng trường ăn kem. Bi đi chân đất cho mát, *dép để bên cạnh*. ~AT137@6:-8
+can | MI.dung.nn | Mít đang mút kem thì dừng lại. Mít chỉ tay ra đường. Mít hỏi: "Anh Bi. Anh *đang ngồi đây*... đúng không?"
+DL~chieu trung! | BK233@0*2.2 | Giữa con đường làng vắng tanh, có một đôi dép. Lẹp. Bẹp. Đi rất thong thả. Tới ngang chỗ hai anh em, đôi dép dừng lại, *gật mũi chào một cái*. ~AT225@4:0 !!DÉP AI ĐẤY?
+SN~sang trung | BI.vay.ct@-.5 MI.vay.vui@.5 | [[ket:PHIM DÀI: NẾU BI… THÌ]] Còn bạn, hôm nay bạn đã nhìn kỹ mặt ai trong nhà chưa? Nhìn thử một lúc nhé. Đăng ký kênh rồi xem tiếp phim bên cạnh nào. +7s
