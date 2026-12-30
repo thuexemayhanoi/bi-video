@@ -16,7 +16,7 @@ Bảng này do máy đọc thư mục mà viết ra. "Dài" lấy theo phụ đ�
 | 8 | 001 | Nếu Bi Biến Thành Khổng Lồ Thì Một Cái Ngáp Bay Cả Mái Chợ | có | có | có | có | 10:56 |
 | 9 | 041 | Nếu Bi Vào Trường Phép Thuật Thì Đũa Phép Là Đũa Quán Bún | có | có | có | có | 10:54 |
 | 10 | 031 | Nếu Trương Tam Phong Dạy Bi Võ Công Thì Đứa Chậm Nhất Lại Thắng | có | có | có | có | 10:16 |
-| 11 | 091 | Nếu Bi Ăn Cơm Kiểu Thánh Gióng Thì Cả Làng Hết Gạo | có | chưa | chưa | chưa |  |
+| 11 | 091 | Nếu Bi Ăn Cơm Kiểu Thánh Gióng Thì Cả Làng Hết Gạo | có | có | có | có | 10:24 |
 | 12 | 069 | Nếu Bi Lái Robot Khổng Lồ Ghép Từ 5 Xe Máy Thì Không Ai Chịu Làm Chân | có | có | có | có | 10:07 |
 | 13 | 032 | Nếu Bi Biết Khinh Công Thì Mẹ Thuê Đi Hái Dừa | có | chưa | chưa | chưa |  |
 | 14 | 024 | Nếu Điệp Viên Số Một Huấn Luyện Bi Thì Bí Mật Nào Cũng Lộ | có | chưa | chưa | chưa |  |
@@ -27,4 +27,4 @@ Bảng này do máy đọc thư mục mà viết ra. "Dài" lấy theo phụ đ�
 | 19 | 011 | Nếu Bi Thành Siêu Nhân Thì Cả Làng Chỉ Nhờ Đuổi Gà | có | có | có | có | 10:27 |
 | 20 | 002 | Nếu Bi Biết Tàng Hình Thì Cả Làng Chỉ Thấy Đôi Dép Tổ Ong | có | có | có | có | 10:03 |
 
-Đã dựng xong 13/20 phim lô 1. Video MP4 gửi riêng, không nằm trong repo.
+Đã dựng xong 14/20 phim lô 1. Video MP4 gửi riêng, không nằm trong repo.
