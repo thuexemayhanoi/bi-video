@@ -1,0 +1,17 @@
+name: Thử tốc độ máy
+on: {push: {branches: [thu-may]}}
+permissions: {contents: read}
+jobs:
+  thu:
+    strategy: {fail-fast: false, matrix: {may: [ubuntu-latest, ubuntu-24.04-arm]}}
+    runs-on: ${{ matrix.may }}
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - run: sh xuong/dai/cai-may.sh; lscpu | grep -E 'Model name|^CPU'
+      - run: |
+          . ~/may.env; mkdir -p /tmp/tam; python3 xuong/dai/dich.py phim-dai/phim-012 /tmp/tam | tail -1
+          for L in 2 4; do node xuong/dai/quay.mjs /tmp/tam --xem /tmp/x$L --w 1280 --h 720 --N 2 --luong $L --dong 20-50; done
