@@ -1,0 +1,157 @@
+phim: 93
+ten: Nếu Tôn Ngộ Không Dạy Bi 72 Phép Thì Chỉ Biến Được Thành Cái Gối
+tieude: Nếu Tôn Ngộ Không Dạy Bi 72 Phép Thì Chỉ Biến Được Thành Cái Gối 🐵 Phim Hài 3D Bi Đến Rồi
+mota: Bi chui vào hang sau thác nước tìm chỗ ngủ trưa, ai ngờ gặp Tôn Ngộ Không đang tuyển đệ tử. Bảy mươi hai phép thần thông, phép nào Bi học cũng ra... một cái gối. Gối tròn, gối dài, gối bà bầu. Rồi yêu vương mất ngủ năm trăm năm kéo cả đại quân tới đòi đấu phép.
+tukhoa: tôn ngộ không, 72 phép, tây du ký hài, nếu bi thì, bi đến rồi, phim hoạt hình 3d, hoạt hình hài hước, phép thuật, biến hình, yêu quái, hoạt hình việt nam, phim dài hoạt hình, truyện giả tưởng, viễn tưởng hài
+hashtag: #BiDenRoi #NeuBiThi #HoatHinh3D #PhimHaiHuoc
+ghim: Nếu bạn chỉ biến được thành ĐÚNG MỘT món đồ, bạn chọn món gì? 🐵🛏️
+bia: 72 PHÉP/RA GỐI
+bia_khung: BC101 trung | NV093.dung.gi@-.05,-.1 DC252@.8,.5*1.05
+bia_lech: .24
+bia_gan: 1.0
+# mo NH005
+BC101 rong+ nen=AT046 | NV095.dung.gi@-.9 NV094.dung.gi@1.5,-.3*1.1 | [[nhan:Nhân vật tưởng tượng, giọng AI]] Trên một đám mây rộng bằng ba cái sân bóng, đại quân yêu quái dàn trận. Giáo dựng lên trời như *rừng tre*. Trống đánh rung cả mây. ~AT154@3:-4
+can | NV094.noi.gao^song | {QUAI} Tôn Ngộ Không đâu! Ra đây đấu phép với ta!
+BC101 trung! | TP001.dung.so@0 *suong | Người bước ra không phải Ngộ Không. Người bước ra là Bi. Bi nhắm mắt, Bi *lẩm nhẩm câu thần chú*, Bi hô: Biến!
+trung! | HU064@0 | *Bùm!* Khói cuồn cuộn. Sấm nổ. Cả đại quân lùi lại ba bước, che mặt. Thứ gì sẽ hiện ra đây? Rồng lửa? Hay sư tử chín đầu? ~AT190@.1:0 ~AT074@.6:-6 !!BIẾN!
+trung | DC252@0*1.5 | Khói tan. Giữa chiến trường là... *một cái gối ôm*. +.8s ~AT063@.6:-4
+rong | NV095.nn@-1.2 DC252@.6,.2*1.1 | Gió thổi qua. Một con yêu quái ho khẽ. Một con khác thì thầm: "Hay là... nó đang *lừa mình*?" ~AT021@.4:-9
+can | NV095.noi.nt | {NHI} Đại vương ơi, trông nó... êm lắm ạ.
+==! NẾU NGỘ KHÔNG DẠY BI 72 PHÉP/THÌ… PHÉP NÀO CŨNG RA GỐI
+== HANG SAU THÁC NƯỚC
+# vd NH012
+RU~trua rong+ | BI.di.bn@-1.4^di.8 | Chuyện bắt đầu từ một buổi trưa nóng tới mức *con ve cũng khàn tiếng*. Bi đi tìm chỗ mát để ngủ. Gốc đa thì có kiến. Bờ ao thì có vịt. ~AT080@.5:-9
+trung | BI.ngoi.bn@0 %Vịt@1.1,.2 | Bi thử nằm cạnh bờ ao. Con vịt đầu tiên tới xem. Rồi nó về *gọi cả họ*. Bi thử leo lên cây. Trên cây có tổ ong, ong cũng đang ngủ trưa, và ong *không thích ngủ chung*. ~AT018@4:-8
+BC100 trung nen=AT174 | BI.dung.nn@0 | Bi đi mãi thì gặp một cái thác. Sau thác là một cái hang. Trong hang mát rượi, sạch bong, có cả giường đá. Bi bảo: ai để phí *một phòng ngủ* thế này!
+trung | BI.ngu.nguu@0/-.75^nam^zz | Bi nằm xuống. Ba giây sau thì ngáy. ~AT142@.6:-5
+BC100 trung! | NV093.lui.nn@-.6 BI.ngu.nguu@.7^zz | Bi đâu biết hang này có chủ. Chủ hang đi hái đào vừa về. Lông vàng, mắt sáng, đầu đội kim cô. Đó là *Tôn Ngộ Không*. Hàng thật. ~AT144@7:-6
+can | NV093.dung.nt^hoi | Ngộ Không nhìn quanh. Lão nhìn cái biển ngoài cửa hang, xem mình có *đi nhầm nhà* không. Không nhầm. Lão nhìn lại trên giường. Vẫn còn ngáy.
+can | NV093.noi.gi | {KHI} Kẻ nào to gan! Dám ngủ trên giường của Lão Tôn!
+trung! | NV093.nem.gi@-.8 BI.ngu.nguu@.8 | Ngộ Không ném một quả đào. Quả đào bay vèo tới trán Bi. Đúng lúc ấy Bi *trở mình*. Đào trượt. ~AT138@1.5:-4
+trung! | NV093.nem.gao@-.8 BI.ngu.nguu@.8 | Ném quả nữa. Bi gãi lưng. Trượt. Ném cả rổ. Bi nghiêng trái, nghiêng phải, co chân, duỗi chân, *không trúng một quả nào*. ~AT138@.4:-5 ~AT138@1.6:-5 ~AT138@3:-5
+can! | NV093.dung.nn^than | Ngộ Không đánh rơi cái rổ. Năm trăm năm nay, chưa ai né được đào của Lão Tôn. Mà thằng bé này né trong lúc... *đang ngủ*!
+can | NV093.dung.nt | Lão thử lần cuối. Lão rón rén lại gần, ghé sát tai Bi, *hét một tiếng* thật to. Bi chỉ lẩm bẩm: "Mẹ ơi, năm phút nữa." ~AT005@3:-6
+can | NV093.noi.gao^song | {KHI} Kỳ tài! Đúng là kỳ tài! Dậy đi, ta nhận ngươi làm đồ đệ!
+trung | BI.dung.bn@-.5 NV093.dung.vui@.5 | Bi dụi mắt. Bi thấy một con khỉ mặc giáp vàng đang nhảy choi choi. Bi hỏi: "Bác ơi, làm đồ đệ thì... có được *ngủ trưa* không ạ?"
+can | NV093.noi.th | {KHI} Ngủ gì mà ngủ! Ta sẽ dạy ngươi bảy mươi hai phép thần thông!
+trung | BI.dung.nt@0^hoi | Bi nhẩm tính. Bảy mươi hai phép, học mỗi ngày một phép, thì hơn hai tháng *được nghỉ học toán*. Bi gật đầu luôn.
+SN~chieu trung | ME.dung.nt@-.6 BI.noi.ct@.2 NV093.dung.vui@1.1 | Bi về xin phép mẹ. Mẹ nhìn sư phụ từ đầu tới chân. Mẹ chỉ hỏi đúng một câu: "Thế bác *có rụng lông* không?"
+can | ME.noi.nt | {ME} Học gì thì học. Tối phải về rửa bát.
+== PHÉP THỨ NHẤT TỚI PHÉP THỨ MƯỜI
+# rac NH012
+SN~chieu trung | MI.dung.ct@-.5 BI.dung.th@.5 | Mít xin đi theo làm sư muội. Bi bảo không được, học phép nguy hiểm lắm. Mít nhìn Bi từ đầu tới chân, Mít nói: "Vâng, em thấy rồi. *Nguy hiểm cho người dạy* ạ."
+BC090~sang rong nen=AT046 | NV093.dung.th@-.6 TP001.dung.th@.6 | Bài học đầu tiên trên đỉnh núi. Ngộ Không vung tay, xoay người một vòng. Bùm! Lão biến thành *con đại bàng*, sải cánh che cả mặt trời. ~AT178@5:-3
+trung! | HU064@0 | Tới lượt Bi. Bi đọc thần chú, Bi xoay một vòng, Bi hô: Đại bàng! *Bụp!* ~AT190@3.8:0
+trung | NV093.dung.nn@-.6 DC252@.6*1.2 | Khói tan. Một cái gối. Ngộ Không cúi xuống, lật qua lật lại. Lão hỏi: "Cánh đâu?" Cái gối đáp: "Dạ... *con chưa kịp mọc*."
+can | DC252*1.4 | Muốn biến lại thành người thì phải hô "Hiện nguyên hình!". Nhưng cái gối thì mồm bé quá. Bi hô cả buổi, sư phụ mới nghe ra. Lão cứ tưởng *có con muỗi*. ~AT021@6:-9
+can | NV093.noi.nt | {KHI} Không sao. Lần đầu ai chả thế. Làm lại! Con hổ!
+trung! | DC253@0*1.2 *sao | *Bụp!* Gối vằn da hổ. *Bụp!* Con cá, ra gối hình vảy cá. *Bụp!* Cây thông, ra gối màu xanh, thơm mùi thông. ~AT190@.1:-1 ~AT190@2.2:-1 ~AT190@5:-1 !!LẠI GỐI!
+trung | NV093.dung.xiu@-.7 DC253@.7,.1 | Hết ngày thứ nhất: mười phép, *mười cái gối*. Có cái tròn, có cái dài, có cái chữ U đeo cổ, loại đi xe khách đường dài.
+can | NV093.dung.da | Đêm ấy Ngộ Không trằn trọc. Lão từng quậy Thiên cung, từng vào lò luyện đan, từng đi lấy kinh qua *tám mươi mốt kiếp nạn*. Đây là kiếp nạn thứ tám mươi hai.
+can | NV093.noi.gi | {KHI} Ngươi đang nghĩ cái gì trong đầu hả? Phép biến hình là nghĩ gì ra nấy!
+can | TP001.dung.ng | Bi thật thà: "Dạ, lúc thầy bảo nghĩ tới đại bàng, con nghĩ tới đại bàng... *đang ngủ*. Nó gối đầu lên cái gì thì con biến thành cái ấy."
+trung | NV093.noi.th@-.5 DC255@.8,.1*1.2 | Ngộ Không quyết định dạy bằng hình minh họa. Lão nhổ một sợi lông, thổi một cái, ra một con khỉ con để *làm mẫu*. ~AT178@4:-4
+trung | NV093.dung.vui@-.8*.45 DC252@.6*1.2 | Con khỉ con làm mẫu rất tốt. Nó biến thành con hổ, con cá, cái cây. Rồi tới lượt nó nhìn Bi làm. Nhìn một lúc, nó *trèo lên gối ngủ luôn*. ~AT142@8:-6
+trung! | NV093.dung.da@-.5 DC255@.8,.1*1.4 | Minh họa con hổ, nhổ một sợi. Minh họa con voi, nhổ ba sợi. Bi vẫn ra gối. Lão nhổ cả nắm. Tới chiều thì bên cạnh lão là *một rổ lông*. ~AT163@8:-5
+can | NV093.dung.so | Lão sờ lên cánh tay. Trơn láng. Lão thấy *hơi lạnh*. Năm trăm năm dưới núi đá, mưa gió bão bùng, lão chưa từng rụng một sợi.
+can | NV093.noi.buon | {KHI} Trời ơi, trông ta giống quả đào chưa gọt!
+BE~toi trung | ME.dung.vui@-.4 DC253@.7,.1 | Riêng mẹ thì vui. Tối nào Bi về cũng mang theo một cái gối mẫu mới. Mẹ bảo đỡ phải mua. Mẹ còn *đặt hàng*.
+can | ME.noi.ct | {ME} Mai con biến cho mẹ cái gối tựa lưng nhé. Màu mận.
+can | BO.dung.bn | Bố thì khen gối êm. Bố nằm thử một cái, bảo là thử thôi. Sáng hôm sau bố đi làm muộn, bố đổ tại *khoa học công nghệ*. ~AT142@2:-6
+PC~sang trung | BR.dung.ct@-.6 DC253@.6,.1 | Cả phố kéo nhau đến xem. Người xin gối cho em bé, người xin gối cho bà. Bà bán rau ngồi lên thử một cái, bà bảo ngồi thế này thì *mất cả ý chí bán hàng*. ~AT143@3:-8
+trung | HX.dung.nt@-.5 DC253@.7,.1 | Ông hàng xóm khó tính cũng sang. Ông chê cái này cứng, chê cái kia mềm. Ông chê đủ bảy mươi cái. Tới cái thứ bảy mươi mốt thì ông *không chê nữa*, vì ông ngủ rồi. ~AT142@8:-5
+BC090~chieu trung | NV093.dung.so@-.5 TP001.dung.cm@.5 | Ngộ Không ngồi trên đỉnh núi, thở dài. Người ta học phép để lên trời. Đệ tử của lão học phép để *mở đại lý chăn ga gối đệm*.
+== GẬY NHƯ Ý VÀ CÂN ĐẨU VÂN
+# rac NH005
+BC090 trung nen=AT046 | NV093.BK211.th@-.6 TP001.dung.nn@.9 | Thôi, tạm bỏ phép biến hình. Ngộ Không lấy ra báu vật: gậy Như Ý. Lão múa một đường, *gió nổi lên*, lá bay đầy trời. ~AT138@4:-4
+trung | TP001.dung.nn@1.3 DC254@-.3,-.1*1.1 | [[so:Gậy Như Ý/13.500 CÂN/mà Ngộ Không cầm nhẹ như cầm đũa/Nguồn: Tây Du Ký, Ngô Thừa Ân]] Trong truyện kể, cây gậy này nặng *mười ba nghìn năm trăm cân*. Muốn dài thì dài tới trời, muốn bé thì bé bằng cây kim, giắt vào lỗ tai.
+trung! | TP001.nga.xiu@0 *rung *bui | Ngộ Không đưa gậy cho Bi. Bi đưa hai tay ra đỡ. Rồi Bi đi đâu mất. Phải *đào ba mét* mới thấy. ~AT048@1.6:0 ~AT044@2:-3 !!RẦM!
+can | NV093.noi.ng | {KHI} Ấy chết. Ta quên bảo nó nhẹ đi.
+SN~trua trung | HU066@0 | Bi thích nhất cái đoạn "dài ra". Bi mang gậy về nhà, Bi bảo: dài ra! Gậy dài từ sân nhà mình sang tận *sân nhà ông hàng xóm*.
+SN~trua rong | DC254@0,-.2*1.4 ME.dung.vui@-1.7 MI.dung.ct@1.8 | Và thế là báu vật trấn giữ biển Đông năm xưa, giờ có một công việc mới. Nó làm *cây sào phơi đồ*. Phơi được quần áo của cả xóm, còn thừa chỗ phơi chiếu.
+can | ME.dung.vui | Mẹ gõ gõ vào cây gậy, mẹ khen: "Sào này tốt thật. *Mưa cũng không gỉ*." Rồi mẹ hỏi sư phụ mua ở đâu, còn cái nào không, bác bên cạnh cũng muốn lấy một cây.
+can | NV093.khoc | {KHI} Cây gậy từng đánh lên tận Thiên cung... đang phơi cái quần hoa!
+BC090 trung | NV093.noi.th@-.6 TP001.dung.nt@.6 HU065@0,-.6 | Còn một môn nữa: cân đẩu vân. Lộn một vòng trên mây là bay xa *mười vạn tám nghìn dặm*. Ngộ Không dặn rất kỹ: đếm tới ba là phải nhảy xuống.
+MA trung! | TP001.BK210.gao@0^bay.8 *gio | Bi lộn một vòng. Mây bay vút đi. Một! Hai! Tới số ba thì... mây êm quá. Bi *ngủ mất*. ~AT179@.6:-2 ~AT142@6:-6
+MA rong | TP001.ngu.nguu@0^bay.5^zz *gio | Mây cứ thế bay. Bay qua núi, qua sông, qua biển, vượt qua một cái máy bay. Hành khách bên cửa sổ dụi mắt. Cô tiếp viên thì chỉ hỏi: "Em kia có cần *thêm chăn* không ạ?" ~AT179@1:-7
+QT~chieu rong! | NV080.votay.ct@-.5 =Mâm_cỗ@1.3,.2*1.2 *phao | Bi tỉnh dậy ở một chỗ rất lạ. Có đèn, có hoa, có nhạc. Đấy là một *đám cưới*, ở một tỉnh cách nhà rất nhiều ngày đường. ~AT135@.1:-12
+trung! | DC252@0/.3*1.2 PHU.nn@-1.0 | Giật mình quá, Bi định biến thành người vô hình cho khỏi ngượng. *Bụp!* Trên ghế của cô dâu có thêm một cái gối. ~AT190@5:-1
+can | BL.dung.cm | Một bà cụ đi tới, cầm cái gối lên, vỗ vỗ hai cái cho phồng, đặt xuống ghế, rồi... *ngồi lên*. !!ỐI!
+can | BL.noi.cm | {BA} Gối nhà này êm quá. Mà sao nó cứ thở nhỉ?
+trung | BL.ngoi.cm@-.3 =Mâm_cỗ@1.0,.1 DC252@-.3,.05*.8 | Bi nằm im dưới bà cụ suốt ba tiếng đồng hồ. Nghe hết *hai mươi bảy bài hát*, trong đó có chín bài giống nhau. ~AT143@4:-9
+trung | PHU.dung.ct@-1.7 NV080.votay.ct@.7,-.3 | Tới lúc chụp ảnh gia đình, bác trưởng họ còn dặn: "*Mang cả cái gối vào*, trông nó phúc hậu." Thế là trong ảnh cưới nhà người ta, hàng đầu, chính giữa, có Bi. ~AT120@7:-6
+can | NV093.noi.gi | {KHI} Ta tìm ngươi khắp ba mươi sáu tầng trời! Hóa ra ngươi đi ăn cỗ!
+can | DC252*1.2 | Bi nói vọng ra từ trong gối: "Thầy ơi, *con có được ăn miếng nào đâu ạ*!"
+== YÊU VƯƠNG MẤT NGỦ
+# khung NH003
+BC102 rong+ nen=AT174 | NV094.dung.gi@0*1.1 DC256@1.8,-.6 | Trong khi đó, ở một cái hang cách đấy bảy ngọn núi, có một yêu vương đang *trợn mắt nhìn trần nhà*. Lão đã nhìn cái trần nhà ấy được năm trăm năm.
+can | NV094.dung.xiu | Lão không ngủ được. Năm trăm năm nay lão chưa chợp mắt lấy một phút. Lão đã đếm cừu tới con thứ chín tỉ. *Con nào lão cũng thuộc tên*.
+can | NV094.dung.nt | Con cừu số một tên là Bông, con số hai tên là Đậu. Con cừu số ba triệu hai thì *đang giận con số ba triệu mốt*. Lão nắm hết chuyện nhà chúng nó.
+trung | NV094.dung.gi@-.4*1.1 NV095.run.so@1.2 | Người thiếu ngủ thì hay cáu. Yêu vương thiếu ngủ năm trăm năm thì *đốt núi*. Lính tráng nói to, đốt. Lính tráng nói nhỏ quá, cũng đốt. ~AT035@5:-3
+can | NV095.noi.so | {NHI} Đại vương ơi, đại vương thử uống sữa ấm chưa ạ?
+trung! | NV094.noi.gao^lua@0*1.1 | Uống rồi! Uống hết *ba con bò* rồi! Tắm nước nóng rồi! Nghe tiếng mưa rồi! Chẳng ăn thua gì hết! ~AT035@.3:-2
+trung | NV095.noi.so@-.6 NV094.dung.gi@.9*1.1 | Một con yêu quái giơ tay: "Hay đại vương thử đọc *sách giáo khoa*?" Yêu vương đọc rồi. Đọc hết cả bộ, giờ lão giải được phương trình bậc hai, mà vẫn chưa ngủ được.
+trung | NV094.dung.gi@-.5*1.1 DC256@1.6,-.5 | Lão đổi nệm chín trăm lần. Nệm lông ngỗng, nệm rơm, nệm mây hái tận trên trời. Lão còn bắt cả lính *nằm xếp lớp* cho lão nằm thử. Lính cũng không ngủ được, vì lão nặng.
+can | NV094.noi.gi | {QUAI} Chỉ tại con khỉ ấy! Năm xưa nó đánh ta một gậy, đau tới giờ chưa ngủ được! Kéo quân!
+BC090~u rong! nen=AT046 | NV095.chay.gao@-.8 NV094.chay.gi@1.4*1.1 *set | Trống trận nổi lên. Một vạn yêu quái cưỡi mây đen kéo tới núi của Ngộ Không. Trời đang trưa mà *tối như chín giờ đêm*. ~AT074@1:-2 ~AT154@3:-3
+trung | NV095.chay.so@0 *gio | Chỉ có điều, đội quân này hành quân hơi chậm. Vì cứ đi được một đoạn lại có đứa *đi đâm vào cây*. Năm trăm năm thiếu ngủ mà. ~AT048@6:-4
+BC100 trung nen=AT174 | NV093.dung.run@-.5^run TP001.dung.nn@.6 | Ngộ Không đứng dậy. Lão vung gậy. Gậy đang bận phơi đồ. Lão vỗ ngực. Ngực trơn láng, *không còn sợi lông nào* để thổi ra đàn khỉ. ~AT166@7:-5
+can | NV093.noi.buon | {KHI} Đồ đệ à... Lông của ta... ngươi học hết rồi.
+trung | NV093.dung.buon@-.5^run TP001.dung.buon@.5 | Bi nhìn sư phụ. Con khỉ oai phong hôm nào, giờ ngồi co ro, quấn cái chăn hoa của mẹ. Bi thấy *trong ngực nhói một cái*. Tại Bi học dốt nên thầy mới lạnh.
+can | TP001.noi.th | Bi thắt lại đai áo. Bi bảo: "Thầy ngồi đây cho ấm. *Để con ra*."
+can | NV093.dung.nn | Ngộ Không ngẩng lên. Mấy trăm năm nay lão là người đi cứu người khác. Chưa có ai đứng chắn *đằng trước lão* bao giờ. Mà người đứng chắn lại chỉ cao tới thắt lưng.
+can | NV093.noi.nn | {KHI} Ngươi ra thì ngươi biến thành cái gì?
+can | TP001.dung.ng | Bi gãi đầu: "Dạ, chắc là... *gối* ạ. Nhưng con sẽ cố biến thành cái gối *thật dữ*."
+== TRẬN ĐẤU PHÉP
+# khung NH012
+BC101~u rong! nen=AT046 | NV095.dung.gi@-1.1 NV094.dung.gi@1.0,-.2*1.1 *gio | Thế là quay về cảnh đầu phim. Mây đen, giáo mác, trống trận. Một vạn yêu quái ở bên này. Bên kia, *một thằng bé* mặc võ phục rộng thùng thình.
+trung! | NV094.BK187.gi@0*1.2^lua *set | Yêu vương ra tay trước. Lão biến thành rồng đen, phun lửa đỏ rực một góc trời. Biến thành núi, đè nát ba đám mây. Biến thành cơn bão, *thổi bay cả mùa hè*. ~AT035@.4:-1 ~AT044@3:-3 ~AT057@5:-3
+rong | NV095.votay.ct@-.8 NV094.dung.th@1.3*1.1 | Đại quân vỗ tay rào rào. Đứa ở hàng cuối không nhìn thấy gì cũng vỗ. Vỗ để *cho khỏi ngủ gật*. ~AT135@.2:-4
+can | NV094.noi.cg | {QUAI} Tới lượt ngươi! Có phép gì ghê gớm nhất thì mang hết ra!
+can | TP001.dung.so^run | Bi hít một hơi. Bi cố nghĩ tới rồng. Cố nghĩ tới sư tử. Nhưng gió trên này mát quá, mây trên này mềm quá, và *hai con mắt* của Bi thì... ~AT141@6:-5
+trung! | HU064@0 | *Bùm!* ~AT190@.1:0 ~AT074@.5:-6 +1s
+trung | DC252@0*1.5 | Khói tan. Một cái gối ôm. Có mặt Bi. Đang *cố làm mặt dữ*. +.5s
+can | NV095.dung.nn^hoi | Một con yêu quái lật sách phép ra tra. Tra vần G. Có gió, có gấu, có gươm thần. *Không thấy có gối*. Nó gấp sách lại, mặt rất nghiêm trọng: "Đây là phép mới."
+rong | NV095.omb.ct@-.8 NV094.omb.ct@1.3*1.1 | Rồi một vạn yêu quái cười. Cười lăn, cười bò. Có con cười tới mức *rơi khỏi mây*. ~AT143@.3:-2
+can | NV094.dung.gi | Yêu vương không cười. Lão thấy bị xúc phạm. Lão tới đây để đấu phép với kẻ mạnh nhất tam giới, thế mà người ta gửi cho lão *một cái gối*!
+trung! | NV094.cam.gao@-.3*1.1 DC252@.2,.6/1.35*1 | Lão chộp lấy cái gối. Lão giơ lên cao. Lão định *xé làm đôi*! ~AT164@.5:-4 ~AT168@3:-3
+can | DC252*1.4 | Bi nhắm tịt mắt. Bi nghĩ: thôi xong, phen này *ruột bông tung tóe*, mẹ lại phải khâu. Bi chỉ thương mẹ, vì mẹ khâu hay đâm vào tay.
+can | NV094.dung.nt | Nhưng mà... khoan. Lão bóp thử một cái. Mềm. Lão bóp cái nữa. *Mềm thật*. ~AT165@4:-6
+trung | NV094.om.nt@0*1.1 DC252@.35,.6/1.25*.9 | Lão đưa lên mũi. Thơm mùi nắng, mùi thóc phơi, mùi tóc trẻ con. Lão áp má vào. Nó *âm ấm*. Lại còn phập phồng như có ai đang thở đều đều.
+can | NV094.dung.bn | {QUAI} Cái gối này... nó... nó hư... nó hư lắm...
+# giai
+can | NV094.dung.ngap | Yêu vương há miệng. Cả đại quân nín thở: đại vương sắp phun lửa! Không. Đại vương... *ngáp*. Cái ngáp dài năm trăm năm. ~AT141@5.5:-1
+trung! | NV094.ngu.nguu@0*1.1^zz DC252@.4,.6/1.15*.9 | Lão ôm gối, nghiêng người, ngã xuống đám mây. *Khò.* ~AT139@3:-2 ~AT191@4.5:-1 !!NGỦ RỒI!
+rong | NV095.nn@-.6 NV094.ngu.nguu@1.3*1.1^zz | Một vạn yêu quái đứng im như tượng. Không con nào dám tin. Đại vương ngủ rồi. *Năm trăm năm*, đại vương ngủ rồi. +.6s
+can | NV095.dung.khoc | Rồi một con yêu quái già, răng rụng gần hết, ngồi thụp xuống mà mếu. Nó thổi sáo ru đại vương từ hồi nó còn *mọc răng sữa*. ~AT146@6:-8
+can | NV095.noi.khoc | {NHI} Suỵt! Suỵt! Đứa nào đánh trống thì liệu hồn!
+trung | NV095.ron.vui@0 | Trống được bọc chăn. Giáo được đặt xuống nhẹ như đặt trứng. Một vạn yêu quái *đi bằng đầu ngón chân*. Rồi có con ngáp. Rồi hai con. Rồi cả một vạn.
+rong | NV095.ngu.nguu@-.8^zz NV094.ngu.nguu@1.2*1.1^zz *sao | Vì đại vương không ngủ thì lính làm sao mà ngủ. Bọn nó cũng *thức năm trăm năm* rồi còn gì. ~AT191@1:-3 ~AT142@3:-7
+can | DC252*1.4 | Chỉ khổ cái gối. Bi bị ôm chặt cứng, không nhúc nhích được. Hễ Bi cựa một cái thì yêu vương nhíu mày. Bi đành nằm im, *ba ngày ba đêm*.
+can | DC252*1.4^zz | Mà nằm im ba ngày ba đêm thì... Bi *giỏi nhất*. Bi ngủ luôn.
+trung | NV094.ngu.cm@0*1.1^zz DC252@.4,.6/1.15*.9 | Tới đêm thứ hai, yêu vương nói mơ. Lão gọi tên từng con cừu. Lão bảo: "Thôi, *các con về đi*, bố ngủ được rồi."
+BC101~sang trung | NV093.dung.nn@-.8 NV094.ngu.cm@.5*1.1^zz | Sáng ngày thứ tư, Ngộ Không mò tới, tay cầm gậy, run lập cập, định liều chết cứu đồ đệ. Lão thấy một bãi chiến trường... *đang ngáy*.
+can | NV093.dung.nn^hoi | Lão đứng ngẩn ra. Cả đời lão đánh nhau với yêu quái, dùng đủ bảy mươi hai phép. Mà chưa bao giờ lão nghĩ tới việc hỏi xem *chúng nó có mệt không*.
+trung | NV093.ron.cm@-.7 DC252@.5,.1*1.2 | Ngộ Không cất gậy. Lão không đánh. Lão nhẹ nhàng gỡ từng ngón tay yêu vương ra, nhét vào đấy một cái gối khác, rồi *bế cái gối có mặt Bi về*. Lão đi rất khẽ. Cả đời lão chưa đi khẽ như thế.
+== TRÚNG MỘT PHÉP LÀ ĐỦ
+# ket NH012
+BC102~sang trung nen=AT174 | NV094.dung.vui@-.4*1.1 DC256@1.5,-.5 | Yêu vương ngủ dậy. Lão vươn vai một cái. Da dẻ hồng hào, mắt trong veo. Lão nhìn ra cửa hang, nói một câu mà lính tráng *chưa nghe bao giờ*.
+can | NV094.noi.ct | {QUAI} Ô, hôm nay trời đẹp nhỉ! Các con ăn sáng chưa?
+trung | NV095.khoc.vui@0 | Cả một vạn yêu quái *khóc như mưa*. Hóa ra đại vương của chúng nó không ác. Đại vương của chúng nó chỉ... thiếu ngủ. ~AT146@1:-6
+BC100 rong nen=AT174 | NV094.cui.cm@-1.3*1.1 NV093.dung.th@.0 TP001.dung.ng@1.1 | Yêu vương sang tận hang sau thác, cúi đầu xin lỗi. Lão không đòi đấu phép nữa. Lão chỉ hỏi nhỏ: "Cái gối ấy... *còn hàng* không ạ?"
+can | NV094.noi.ng | {QUAI} Loại nào mà... nó biết thở ấy.
+can | TP001.noi.ct | Bi bảo còn! Còn đủ bảy mươi mốt kiểu! Bác thích gối tròn, gối dài, hay gối chữ U đi xe khách?
+trung | DC253@-.7*1.2 NV095.vui@1.0 | Từ đó yêu quái bỏ nghề cướp. Chúng nó mở *xưởng làm gối*. Mỗi con một cái móng nhọn, khâu nhanh hơn máy. ~AT145@6:-6
+rong | NV095.vui@-.9 DC256@1.2,-.2 | Trên cửa hang, chúng nó treo biển: "Gối yêu quái, ôm là ngáy." Bảo hành *năm trăm năm*. Vì đấy là khoảng thời gian chúng nó đã thử không có gối.
+trung | NV093.dung.vui@-.4 DC255@.8,.1*1.2 | Bông thừa thì đem nhồi cho Ngộ Không cái áo. Rồi mùa xuân tới, lông của lão mọc lại, *vàng óng, dày gấp đôi*. Lão soi gương cả ngày. ~AT167@7:-5
+can | NV093.noi.cm | {KHI} Này đồ đệ. Ta sống mấy trăm năm, có bảy mươi hai phép, mà chưa ru ngủ được ai.
+can | NV093.dung.cm | Lão bảo, hôm đó mà lão ra trận, thì đánh ba ngày ba đêm. Đánh xong lão thắng. Rồi năm trăm năm sau, nó lại tới. Vì có ai *chữa cho nó* đâu.
+trung | NV093.dung.cm@-.5 TP001.dung.cm@.5 | "Người ta cứ tưởng nhiều phép mới là giỏi," Ngộ Không bảo. "Hóa ra chỉ cần một phép thôi. Miễn là *đúng cái người ta đang cần*."
+can | TP001.dung.vui | Bi cười tít mắt. Bi hỏi: "Thế là con tốt nghiệp rồi ạ? Con khỏi phải học *sáu mươi hai phép còn lại* đúng không thầy?"
+can | NV093.noi.gi | {KHI} Ai bảo thế! Sáng mai năm giờ, học phép thứ mười một!
+LH~sang trung | TN.chi.gi@-.7 BI.dung.so@.7 | Sáng hôm sau, ở lớp. Thầy Nghiêm mở sổ. Ngón tay thầy đi xuống, đi xuống, rồi dừng lại: "*Bi, lên bảng.*" ~AT168@4:-6
+trung! | HU064@.6 TN.dung.nn@-.8 | *Bụp!* ~AT190@.1:0 +.9s
+can | DC252/.3*1.3 | Trên ghế của Bi có một cái gối. Có mặt. Đang nhắm tịt mắt, *giả vờ là đồ vật*. !!KHÔNG CÓ AI!
+can | TN.noi.nt | {TN} Cái gối kia. Lên bảng.
+PN~toi trung | BIN.ngu.cm@-.4^zz NV093.ngu.cm@.7^zz | Tối ấy sư phụ ngủ lại nhà Bi. Một người một khỉ, mỗi đứa một cái gối. Ngoài cửa sổ, tận bảy ngọn núi bên kia, có tiếng ngáy vọng lại, *đều như sóng biển*. ~AT191@6:-8 +.6s
+SN~chieu trung | TP001.vay.ct@-.7 NV093.vay.vui@.5 | [[ket:PHIM DÀI: NẾU BI… THÌ]] Còn bạn, nếu chỉ biến được thành đúng một món đồ, bạn chọn món gì? Đăng ký kênh, rồi xem tiếp phim bên cạnh nhé. +7s
