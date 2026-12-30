@@ -16,6 +16,7 @@ VAI_NOI = json.loads((G / 'xuong/dai/giong-vai.json').read_text('utf8'))['vai']
 Loi = S.Loi; am = S.am; sach = S.sach; FPS = 30
 CHO = {1: [(0, 0)], 2: [(-.62, 0), (.62, 0)], 3: [(-1.05, .05), (0, -.15), (1.05, .05)], 4: [(-1.55, 0), (-.52, .15), (.52, .15), (1.55, 0)], 5: [(-1.95, -.1), (-.98, .15), (0, -.2), (.98, .15), (1.95, -.1)]}
 NENCU = {d['ten'].split('Tiếng nền: ')[1]: m for m, d in DM.items() if d['ten'].startswith('Tiếng nền: ')}
+NGHI = (.36, .42)   # khoảng thở sau một khối kể, sau một câu thoại
 NHAC = {'mo': 'NH001', 'ket': 'NH008'}
 def doi(v): return DM[v]['ten'] if isinstance(v, str) and re.fullmatch(r'(DC|DO|SV|NV|TP)\d+', v) else v
 def mon(tk):
@@ -41,7 +42,7 @@ def mon(tk):
     for p in o['f']: p[1] = doi(p[1])
     return o
 def doc(f, dong=None):
-    D, C, doan, nhac, cu, cs = {}, [], 'mo', None, None, 0; dau = not dong
+    D, C, doan, nhac, cu, cs = {}, [], 'mo', None, None, 0; dau = not dong; LOI = []
     for n, l in enumerate(dong or pathlib.Path(f).read_text('utf8').splitlines(), 1):
         l = l.strip()
         if not l or l.startswith('//'): continue
@@ -67,12 +68,15 @@ def doc(f, dong=None):
                 if g not in S.SET: raise Loi(f'bối cảnh hoặc góc máy lạ: {t}')
                 nha = g in S.NHA and s != 'NX:hoa'; moi = g[:2] == 'BC' and g[2:].isdigit()
                 cu = {'canh': S.SET[g] + (f' – {S.BIEN[s]}' if ':' in s else ''), 'ma': g, 'troi': S.TROI.get(z[0]) if z and not nha else None, 'den': S.DEN.get({'bao': 'toi', 'mua': 'toi', 'dem': 'toi', 'sao': 'toi'}.get(z[0], z[0]) if nha else z[0]) if z else None}
-            q.update({k: v for k, v in cu.items() if v}); q['mon'] = [mon(t) for t in re.findall(r'"[^"]+"[^\s]*|\S+', b)]
+            q.update({k: v for k, v in cu.items() if v}); L_ = re.findall(r'"[^"]+"[^\s]*|\S+', b); q['phu'] += [t[1:] for t in L_ if t[0] == '*']; q['mon'] = [mon(t) for t in L_ if t[0] != '*']
+            if any(p not in S.PHU for p in q['phu']): raise Loi('hiệu ứng khung cảnh lạ ' + str(q['phu']))
             for t in re.findall(r'~([A-Z]{2}\d+)(?:@([\d.]+))?(?::(-?\d+))?', c): q['tieng'].append([t[0], S.so(t[1]), S.so(t[2])])
             m = re.search(r'\[\[(\w+):([^\]]*)\]\]', c)
             if m:
                 t = [x.strip() for x in m[2].split('/')]
-                if m[1] == 'so': q['the'] = {'kieu': 'so', 'o': dict(zip(('ten', 'so', 'phu', 'nguon'), t))}; assert len(t) == 4 and t[3].startswith('Nguồn'), f'dòng {n}: thẻ số cần tên/số/nghĩa/Nguồn: …'; q.setdefault('lech', .21)
+                if m[1] == 'so':
+                    if len(t) != 4 or not t[3].startswith('Nguồn'): raise Loi('thẻ số cần tên/số/nghĩa/Nguồn: …')
+                    q['the'] = {'kieu': 'so', 'o': dict(zip(('ten', 'so', 'phu', 'nguon'), t))}; q.setdefault('lech', .21)
                 elif m[1] == 'nhac': q['the'] = {'kieu': 'nhac', 'o': {'chu': m[2]}}
                 elif m[1] == 'nhan': q['the'] = {'kieu': 'nhan', 'o': {'chu': m[2]}}
                 elif m[1] == 'ngay': q['the'] = {'kieu': 'ngay', 'o': {'ngay': m[2]}}
@@ -89,7 +93,8 @@ def doc(f, dong=None):
             q['loi'] = c
             if not c and not q['giu']: q['giu'] = 2.
             C.append(q)
-        except (Loi, KeyError, ValueError) as e: raise SystemExit(f'{f} dòng {n}: {type(e).__name__} {e}\n  {l}')
+        except (Loi, KeyError, ValueError, TypeError) as e: LOI.append(f'dòng {n}: {type(e).__name__} {e}\n  {l[:150]}')
+    if LOI: raise SystemExit('\n'.join(LOI))
     for i, q in enumerate(C):   # thẻ tên phim, thẻ chương: mượn cảnh bên cạnh làm nền
         if q.get('muon'):
             r = C[i - 1] if q['muon'] == 'truoc' else C[i + 1]; q['muon_dong'] = r['dong']; q.update(json.loads(json.dumps({k: r[k] for k in ('canh', 'ma', 'troi', 'den', 'mon', 'nen') if k in r}))); q['phu'] = [p for p in r['phu'] if p not in ('rung',)]; q['may'] = {'kieu': 'rong', 'dich': []}
@@ -143,7 +148,7 @@ def canh_giong(C, R, d):
         i = 0; dat.append((round(t, 3), m['bat_dau'], m['ket_thuc']))
         for k in a:
             w = [q for q in C[k]['loi'].split() if am(q)]; C[k]['tu'] = [(q, t + bd[i + j], t + kt[i + j]) for j, q in enumerate(w)]; C[k]['bd'] = C[k]['tu'][0][1]; i += len(w)
-        t += dai + (.26 if v else .2) + C[a[-1]]['giu']
+        t += dai + (NGHI[1] if v else NGHI[0]) + C[a[-1]]['giu']
     return dat, t
 def uoc(C, R):
     t = .15
@@ -151,7 +156,7 @@ def uoc(C, R):
         if v is None: C[a[0]]['bd'] = t; C[a[0]]['tu'] = []; t += C[a[0]]['giu']; continue
         for k in a:
             w = [q for q in C[k]['loi'].split() if am(q)]; s = .202 if v else .186; C[k]['tu'] = [(q, t + j * s, t + (j + 1) * s) for j, q in enumerate(w)]; C[k]['bd'] = t; t += len(w) * s + .1 * len(re.findall(r'[,.!?]', C[k]['loi']))
-        t += .22 + C[a[-1]]['giu']
+        t += (NGHI[1] if v else NGHI[0]) + C[a[-1]]['giu']
     return [], t
 def phu_de(C, dai):
     R = []

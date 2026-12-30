@@ -1,0 +1,158 @@
+phim: 12
+ten: Nếu Bi Bị Nhện Phép Cắn Thì Nhả Tơ Ra Toàn Bún
+tieude: Nếu Bi Bị Nhện Phép Cắn Thì Nhả Tơ Ra Toàn Bún 🕷️🍜 Phim Hài 3D Bi Đến Rồi
+mota: Một con nhện phép đeo nơ cắn nhầm vào ngón chân Bi. Từ đó Bi bám được trần nhà, còn tơ nhả ra thì... là bún tươi. Phơi đồ bằng bún, đu dây bằng bún, cả phố xếp hàng xin ăn tơ. Cho tới hôm mưa to, cây cầu gãy, và một chiếc xe buýt chỉ còn biết trông vào lưới bún của Bi.
+tukhoa: nhện phép, tơ là bún, nếu bi thì, bi đến rồi, phim hoạt hình 3d, hoạt hình hài hước, siêu năng lực hài, bám tường, giải cứu xe buýt, bún, hoạt hình việt nam, phim dài hoạt hình, truyện giả tưởng, viễn tưởng hài
+hashtag: #BiDenRoi #NeuBiThi #HoatHinh3D #PhimHaiHuoc
+ghim: Nếu tay bạn bắn ra được một món ăn, bạn chọn món gì? 🍜🕸️
+bia: TƠ LÀ… BÚN/AI CŨNG XIN
+bia_khung: BC095 trung | TP012.lui.nn@-.1 SV025@1.0,.5*1.0
+bia_lech: .235
+bia_gan: 1.15
+# mo
+PN~sang rong+ nen=AT006 | ME.dung.nt@-.6 MI.dung.nn@.6 | [[nhan:Nhân vật tưởng tượng, giọng AI]] Sáu giờ sáng, mẹ vào phòng gọi Bi dậy. Chăn còn ấm, gối còn thấm nước miếng, mà *Bi thì không có*.
+can | ME.noi.nn | {ME} Bi ơi! Con trốn dưới gầm giường à?
+trung | MI.ngo@.3 ME.ngo@-.5 | Dưới gầm giường không có. Trong tủ cũng không có. Rồi mẹ nghe tiếng ngáy. Tiếng ngáy ấy *ở trên đầu*. ~AT142@4:-4
+BC097 trung! | TP012.ngu.nguu@0^zz | Bi đang nằm trên trần nhà. Nằm sấp, tay chân dang ra bốn góc, dính chặt như *miếng cao dán*. !!TRÊN TRẦN!
+can | TP012.ngu.nguu | Nước miếng của Bi không chảy ra má. Nó rơi thẳng xuống, *bộp*, trúng cái mũi của Mít. ~AT139@3.5:-10
+PN~sang trung | MI.noi.gi@.4 ME.dung.nt@-.5 | {MI} Mẹ ơi, trần nhà nhà mình bị dột anh Bi!
+BE trung | ME.cam.cg@0^cam=Bát_đũa =Nồi_nước_dùng@1.1,-.2 | Mẹ không hét. Mẹ bán bún mười lăm năm, cái gì mẹ chả gắp được. Mẹ đi lấy đôi đũa cả, loại dài một mét, mẹ *nhắm cho chuẩn*. ~AT163@6:-5
+PN trung! | ME.cam.cg@-.6^cam=Bát_đũa TP012.ngu.nguu@.5^roi2.5 | Rồi mẹ gắp Bi xuống, *như gắp một miếng thịt* trong nồi. Gắp xong mẹ còn vẩy vẩy hai cái cho ráo. ~AT139@1.7:-3
+==! NẾU BI BỊ NHỆN PHÉP CẮN/THÌ… TƠ LÀ BÚN
+== VẾT CẮN CÓ NƠ
+# vd
+QB~toi rong- | SV025@.0,.2*1.3 | Chuyện bắt đầu từ đêm hôm trước. Trong góc quán bún của mẹ có một con nhện. Nó không giống nhện thường. Nó đeo một *cái nơ đỏ* trên đầu, và nó đang đói meo.
+can | SV025*1.4 | Đây là nhện phép. Nhện phép cắn ai thì người ấy được *một siêu năng lực*. Nhưng nhện phép kén lắm, trăm năm mới cắn một lần.
+QB~toi trung | BIN.ngu.nguu@-.5^zz SV025@.7,.3 | Đúng tối ấy Bi ra quán xin mẹ bát bún khuya, ăn xong thì ngủ gục luôn dưới gầm bàn. Hai cái chân thò ra ngoài. Trắng, tròn, *nóng hôi hổi*.
+can | SV025*1.4^tim | Con nhện nhìn cái ngón chân. Nó tưởng là *bánh bao*. Nó nuốt nước miếng, nó chắp tay, nó cắn một miếng.
+trung! | SV025@0*1.3^run | Cắn xong nó đứng hình. Không phải bánh bao. Trăm năm phép thuật của nó, nó vừa tiêu hết vào... *một ngón chân cái*. ~AT166@2:-5 !!NHẦM RỒI!
+can | SV025*1.4^song | {NHI} Trời ơi! Thôi chết rồi! Bánh bao gì mà lại có móng!
+trung | BIN.ngu.nguu@-.4 SV025@.6,.3 =Thiệp_cảm_ơn@.1,.6/.0*.9 | Nhện phép là nhện có học. Nó để lại một tấm thiệp, viết nắn nót: "Xin lỗi vì đã cắn nhầm. Hàng đã giao, *miễn đổi trả*." Rồi nó chuồn mất. ~AT161@4:-6
+PN~sang trung | TP012.ngoi.nt@0 | Thế nên sáng nay Bi mới dính trên trần. Bi ngồi nhìn hai bàn tay. Bi thử sờ vào tường. Tay *dính*. Sờ vào tủ. Dính. Sờ vào má Mít. ~AT184@3.5:-5
+trung | TP012.dung.ng@-.35 MI.dung.gi@.35 | Dính luôn. Hai anh em phải đứng má kề tay như thế từ lúc đánh răng tới lúc *ăn xong bữa sáng*.
+can | MI.noi.gi | {MI} Anh ơi, em phải đi học! Anh trả cái má cho em!
+PK trung | TP012.dung.vui@-.5 %Mèo_mướp@.6,.2*1.3 | Con mèo mướp đi qua, Bi quen tay *vuốt một cái*. Thế là hôm ấy Bi đi đâu cũng có một con mèo ở lòng bàn tay, mặt mèo rất không vui. ~AT028@4:-4
+BE trung | TP012.vay.nn@-.3 =Tô_bún@.9,.1/.75*1.3 | Bi giật mạnh một cái. Tay rời ra. Và từ cổ tay của Bi, *phụt* một phát, bắn ra một sợi trắng, dài, mềm, thơm. ~AT186@3:-1
+SN~sang trung | NL003@0 | Bi mừng quá: là tơ! Tơ nhện! Bi sắp thành *siêu anh hùng* rồi! ~AT186@.3:-3 ~AT186@2.2:-4
+can | ME.an.nt@0 | Mẹ cầm sợi tơ lên. Mẹ ngửi. Mẹ cho vào miệng nhai. Mẹ là chuyên gia, mẹ phán đúng một câu.
+can | ME.noi.bt | {ME} Đây là bún. Bún tươi loại một. Hơi thiếu muối.
+can! | TP012.dung.ngo^than | Các siêu anh hùng khác thì bắn ra lửa, ra điện, ra tơ thép. Còn Bi thì bắn ra *bữa trưa*. ~AT166@4:-5 !!BÚN!?
+== ĐU DÂY BẰNG BÚN
+# rac
+MN~trua rong | TP012.dung.th@-.4 TI.dung.nt@.8 TE.dung.cg@1.7,-.2 | Có tài thì phải thử. Bi rủ Tí với Tèo lên mái nhà. Bi quấn khăn tắm làm áo choàng, Bi *chống nạnh* đúng kiểu người sắp cứu thế giới.
+can | TI.noi.so | {TI} Bi ơi, siêu anh hùng người ta có mặc đồ ngủ không?
+can | TP012.dung.th | Bi bảo có chứ. Mặc sẵn đồ ngủ thì cứu xong *ngủ luôn*, khỏi phải thay.
+MN~trua trung! | TP012.BK207.gao@0^bay.6 HU060@.8,-.2 | [[nhac:ĐỪNG LÀM THEO Ở NHÀ!]] Bi vung tay, sợi bún bay vút sang mái nhà bên kia. Bi nhún chân, Bi hô một tiếng thật oai, Bi *đu*! ~AT186@.5:-2 ~AT138@4:-4
+rong! | TP012.lui.so@0^roi4 HU060@.5,-.3 | Đu được đúng một mét rưỡi thì sợi bún kêu *phựt*. Vì nó là bún. ~AT186@.4:-6 ~AT139@1.5:-2 !!PHỰT!
+SN trung | TP012.nga.xiu@0 =Đống_rơm@.3,-.6*1.4 *laxanh | May quá, ở dưới có đống rơm. Bi thò cái đầu ra, trên tóc dính một cọng rơm và *hai cọng bún*. ~AT140@.2:-5
+can | TE.omb.ct | {TE} Đu dây kiểu này thì tới nơi chỉ còn cái áo choàng thôi!
+SN trung | TP012.cam.nt@-.5^cam=Vở_bài_tập_biết_chạy TI.viet.nt@.5 | Bi không bỏ cuộc. Ba đứa ngồi nghiên cứu. Bún tươi thì đứt. Bún khô thì giòn. Bún ngâm qua đêm thì *thôi khỏi nói*.
+BE trung | TP012.dem.vui@-.4 =Nồi_canh@.7,.0*1.5 =Đồng_hồ_bấm_giờ@1.5,.2/.5*1.2 | Thử tới lần thứ hai mươi mốt thì ra công thức: chần đúng hai phút, vớt ra, dội nước lạnh. Dai như dây thừng, mà *vẫn ngon*. ~AT159@.5:-8 ~AT165@6:-4
+DL rong *gio | TP012.BK207.gao@-.4^bay1.0 | Từ đó Bi đu được thật. Từ cây cau này sang cây cau kia, từ cột điện này sang cột điện nọ. Đu tới đâu, chim sẻ *bay theo ăn dây tới đó*. ~AT138@1:-5 ~AT067@5:-5
+trung | %Chim_sẻ@-.8/1.4*1.3 %Chim_sẻ@.2/1.7*1.3 %Chim_sẻ@1.0/1.3*1.3 TP012.chay.so@-1.6^di1.6 | Cho nên muốn đu xa, Bi phải đu *nhanh hơn chim ăn*. Hôm nào chim đói quá thì Bi đi bộ.
+DL trung | TP012.lui.so@-.4 %Trâu_và_nghé@1.2,-.2 | Đu thì được, nhưng *dừng* thì chưa ai dạy. Lần nào Bi cũng dừng bằng một cái cây, một đống rơm, hoặc một con trâu đang ăn cỏ, chẳng làm gì nên tội. ~AT097@5:-3 ~AT139@7:-4
+can | %Trâu_và_nghé*1.3 | Con trâu bị ôm cổ, nó quay lại nhìn Bi một lúc lâu. Rồi nó thò lưỡi ra, *liếm sạch bún* trên áo Bi. Thế là huề.
+can | TI.noi.nt | {TI} Lần sau cậu hét trước đi, để trâu nó còn tránh.
+BC091 trung nen=AT173 | TN.chi.bt@1.4 DC245@-.2,.1*1.2 | [[so:Muốn bám tường như tắc kè/CỠ GIÀY 145/thì người lớn mới đủ chỗ dính để giữ mình/Nguồn: Đại học Cambridge, 2016]] Thầy Nghiêm biết chuyện, thầy giảng luôn một bài. Con tắc kè nhỏ, nhẹ, nên bàn chân bé tí cũng đủ dính. Còn người lớn mà muốn bám tường kiểu ấy, thì phải đi *giày cỡ một trăm bốn mươi lăm*.
+trung | BI.dung.nn@-1.0 DC245@.4,.1*1.5 | Cỡ một trăm bốn mươi lăm nghĩa là chiếc dép dài gần *bằng cái thuyền thúng*. Đi vào thì bám được tường. Nhưng bước một bước là hết nhà.
+can | TN.noi.nt | {TN} Cho nên em Bi bám được là nhờ phép. Còn điểm hai môn toán thì không phép nào cứu được.
+== ANH HÙNG KHÔNG AI NHỜ
+# khung NH005
+PC~dem rong | TP012.ron.cg@-.3 =Đèn_đường@1.6,-.6 | Có tài rồi thì phải cứu người. Bi đi tuần cả tối. Phố yên tĩnh. Không có cướp, không có cháy, *không có ai cần cứu*. Bi buồn lắm.
+trung! | TP012.vay.gao@-.8 N12.chay.so@.8^di1.6 HU060@.1 | Bỗng có một bóng người trèo qua hàng rào nhà Bi, tay ôm cái bao. Trộm! Bi vung tay, *phụt phụt phụt*, trói gọn trong ba giây. ~AT186@4:-2 ~AT186@4.6:-3 ~AT186@5.2:-3
+SN~dem trung | BO.dung.ng@0 =Bao_muối@.9,.2*1.3 HU061@0,-.2*.8 | Bật đèn lên thì ra là *bố*. Bố quên chìa khóa. Bố nằm trong mớ bún như miếng đậu trong bát. ~AT019@.2:-6 ~AT166@2:-5
+trung | ME.dung.nt@-.5 BO.dung.ng@.5 | Mẹ phải cầm kéo ra gỡ. Gỡ tới đâu, mẹ bỏ vào rổ tới đó. Sáng hôm sau, cả nhà ăn sáng bằng món *bún trói bố*.
+can | BO.noi.cg | {BO} Con trói giỏi lắm. Tiện tay thì cho bố xin thêm ít nước mắm.
+PC trung | TP012.vay.gao@-.8 %Mèo_đen@.9,-.2/1.6*1.2 =Cột_điện@1.0,-.5 | Hôm sau có tiếng mèo kêu trên cột điện. Cơ hội đây rồi! Bi bắn một sợi bún lên cho nó *tụt xuống*. ~AT087@1:-4 ~AT186@5:-3
+can | %Mèo_đen@0/.6*1.8 | Con mèo ăn luôn sợi bún. Ăn hết, nó ngồi im, há miệng chờ sợi nữa. Nó ngồi trên cột điện *ba ngày*. Nó không mắc kẹt. Nó ở đấy để *ăn buffet*.
+SN~trua trung | ME.dung.nt@-.8 DC247@.7,-.3*1.1 | Không cứu được ai thì Bi giúp mẹ vậy. Bi giăng cho mẹ một cái *giàn phơi bằng tơ bún*, dài từ cổng vào tới bếp. Quần áo cả nhà treo lên, trắng tinh, thẳng tắp.
+trung! | DC247@0,-.3*1.1^lac %Chim_sẻ@-.9/1.6 %Chim_sẻ@.0/1.8 %Chim_sẻ@.9/1.5 %Gà_trống_và_gà_mái@1.6,.4*1.1 | Nhưng tới trưa, đàn chim sẻ rủ nhau tới. Rồi gà cũng tới. Chúng nó ăn từ hai đầu dây ăn vào. Quần áo *rơi lần lượt*, như có người bấm nút. ~AT067@.6:-4 ~AT076@2.5:-5 ~AT139@5:-7
+can | ME.dung.gi | {ME} Nhà người ta mất quần áo vì trộm. Nhà mình mất vì gà!
+LH trung | TN.chi.gi@.9 TP012.viet.so@-.4 | Ở lớp còn khổ hơn. Thầy Nghiêm gọi Bi lên bảng. Bi sợ, tay toát mồ hôi. Mà tay Bi cứ *toát mồ hôi là dính*. ~AT168@2:-7
+trung! | TP012.BK206.so@0^bay.5 =Bảng_đen@0,-.9*1.4 | Bi dính cứng vào bảng đen. Cả lớp xúm lại kéo. Kéo ra được *cái giày*. ~AT184@.3:-3 ~AT143@3:-7 !!DÍNH RỒI!
+can | TN.dung.buon | Thầy Nghiêm thở dài. Thầy dạy hết tiết ấy bằng cách viết chữ *vòng quanh người Bi*. Bài hôm đó là bài hình tròn. ~AT161@3:-6
+LH trung | NV082.omb.ct@-.3*.9 TP012.BK206.ng@1.5^bay.5 | Cả lớp bảo chưa bao giờ học dễ nhớ như thế. Chu vi là *đi vòng quanh Bi*. Đường kính là đi xuyên qua Bi.
+== CẢ PHỐ XẾP HÀNG
+# rac NH010
+QB trung | ME.dung.nn@-.5 =Nồi_nước_dùng@.9,-.1 =Tủ_kính_quán@1.9,-.6 | Rồi một buổi trưa, quán mẹ hết bún. Khách ngồi kín bàn, bát có thịt, có rau, có nước dùng, mà *không có bún*. Mẹ nhìn Bi. Bi nhìn mẹ.
+can | ME.noi.cg | {ME} Bi. Lại đây mẹ nhờ tí.
+trung | TP012.vay.vui@-.4 =Tô_bún@.6,.2/.7*1.4 | Bi đứng cạnh nồi nước. Khách gọi một bát thì Bi *phụt một cái*. Khách gọi thêm bún thì Bi phụt thêm nửa cái. ~AT186@2.5:-2 ~AT186@5.5:-4
+QB rong | NV080.an.ct@-.6 =Bàn_nhựa@1.4,.2 | Khách ăn xong, buông đũa, im lặng. Rồi cả quán đứng dậy *vỗ tay*. Bún gì mà dai, mà thơm, mà nóng như vừa ra khỏi tay người. ~AT145@3.5:-4
+can | BC.noi.ct | {BC} Ôi giời, ngon nhũn cả chân! Cho thêm một mét nữa đi cháu!
+PC~sang rong | BK188@-.3 | Sáng hôm sau khách xếp hàng từ cửa quán ra tới đầu phố. Người ta không gọi bún theo bát nữa. Người ta *gọi theo mét*. ~AT143@2:-8
+trung | ME.dung.th@-.5 =Bảng_giá@.8,-.2*1.4 | Mẹ phải viết lại bảng giá. Bún nửa mét cho trẻ con. Bún một mét cho người lớn. Bún ba mét cho *người vừa cãi nhau với vợ*.
+trung | NV085.noi.ct@-.6 TP012.dung.ng@.6 =Máy_ảnh@1.6,.1*1.2 | Truyền hình huyện cũng xuống quay. Phóng viên hỏi Bi: em có bí quyết gì không? Bi thật thà: "Dạ, *ngủ cho chân thò ra ngoài* ạ."
+can | NV085.noi.nn | {MC} Thưa quý vị, bí quyết là... thò chân! Xin nhắc lại, thò chân!
+PN~dem trung | NV080.ngu@0^zz | Đêm hôm ấy cả làng đi ngủ, *không ai đắp chăn vào chân*.
+PC~sang trung | HX.dung.nt@-.5 TP012.dung.bt@.6 =Thước_đo_chiều_cao@1.5,-.2 | Ông hàng xóm tới, mang theo thước dây. Ông bảo: "Hôm qua cháu bán cho tôi ba mét, về nhà tôi đo lại *có hai mét chín*."
+can | HX.noi.gi | {HX} Mười phân bún cũng là tiền! Bắn bù cho tôi!
+trung | TP012.dung.xiu@0^run =Bánh_bao@1.0,.2/.6 | Nhưng bắn nhiều thì đói. Một mét bún bắn ra là Bi phải ăn vào *hai bát cơm*. Bi vừa bắn vừa ăn, vừa ăn vừa bắn, như cái máy hỏng nút tắt.
+can | TI.noi.nt | {TI} Khoan. Thế cậu ăn bún để ra bún... thì rốt cuộc là ai đang ăn ai?
+trung | TP012.dung.nt@-.4^hoi TI.dung.nt@.5 | Cả hai đứng nghĩ mười phút. Nghĩ xong thì *càng đói hơn*.
+PC trung | SV025@0/.0*1.3 =Biển_hiệu@1.3,-.7 | Trong khi đó, con nhện phép quay lại. Nó nấp sau cái biển hiệu, nó nhìn cả phố xì xụp ăn tơ. Nó *tự ái* lắm. Tơ nhà nó trăm năm nay, chưa ai khen lấy một câu.
+BC095~u rong+ | NV081.nn@-.3 TP012.chay.vui@1.7,.3 HU060@.6 | Khách đông quá, Bi giăng tơ ra khắp phố để ai ở đâu ăn ở đấy. Giăng từ cột điện này sang ban công kia, từ hiệu thuốc sang tiệm tóc. Tới chiều thì cả phố nằm trong một *cái mạng bún*.
+trung | XO.dung.nn@-.4 =Xe_máy@.6,.0 HU061@.7,.2*.7 | Bác xe ôm nổ máy, xe không đi. Bánh xe quấn bún. Chị giao hàng kẹt ở ngã ba. Con mèo mướp thì nằm *đung đưa*, nó thấy thế này là tốt rồi. ~AT156@.5:-6
+trung | DC246@0,-.1*1.2 ON.ngu.cm@0,.1/.6^zz | Ông nội còn tận dụng làm luôn cái *võng bún*. Ông nằm võng, nghe đài, đói thì với tay ra... ăn cái mép võng. ~AT142@5:-9
+can | ON.noi.cm | {ON} Nằm hết trưa là hết võng. Tiện thật!
+# lang
+BC095~u can | TP012.ngo.nt | Đúng lúc ấy có một giọt nước rơi xuống mũi Bi. Rồi hai giọt. Rồi *cả bầu trời*. ~AT014@3:-6
+BC095~mua *mua trung! | HU061@0*1.4 N2.lui.so@-1.4 N4.lui.so@1.5 | Và Bi quên mất một chuyện mà ai nấu bún cũng biết. Bún gặp nước thì... *nở*. ~AT017@5:-1 !!NỞ RA!
+rong! | HU061@-1.3,-.2*1.6 HU061@1.2,-.4*1.8 NV080.chay.so@0,.6*.9 | Sợi bún to bằng ngón tay. Rồi bằng cổ tay. Rồi bằng *cái cột nhà*. Cả phố ép vào nhau, cửa không mở được, xe không nhúc nhích được. ~AT044@1:-5 ~AT144@3:-5
+trung | MI.chi.nn@-.5 TP012.dung.so@.5 | Mít kéo tay áo Bi. Mít chỉ ra phía bờ sông. Ở đằng ấy, tiếng nước đang réo, và có một tiếng gì đó, nghe như ai *bẻ cành khô*. ~AT187@6:-6
+== CÂY CẦU
+# khung NH003
+BC096~mua *mua rong *rung nen=AT014 | =Xe_buýt@.3,-.3*1.0^run | Mà mưa to thì nước sông lên. Ở đầu làng có cây cầu cũ, bố hẹn sửa từ năm ngoái. Trên cầu lúc ấy có *chiếc xe buýt* chở đội văn nghệ của các cụ đi hội diễn về. ~AT187@2:-2
+trung! | =Xe_buýt@0,-.2^nghieng8^run | Cầu kêu *rắc*. Rồi rắc rắc. Rồi giữa cầu rơi mất một khúc. Chiếc xe buýt chúi đầu ra ngoài, đung đưa. ~AT187@.4:-1 ~AT187@2:-1 ~AT187@3.5:0 !!RẮC!
+XB trung | NV083.run@0*.95 | Trong xe, các cụ nắm tay nhau. Bác tài toát mồ hôi. Có cụ bảo: "Thôi, hát nốt bài thứ ba đi, *lỡ đang tập dở*."
+can | TA.noi.so | {TR} Không ai được ngồi dồn về phía trước! Cụ Bảy, cụ bỏ cái trống xuống!
+BC095~mua *mua trung | TI.chay.so@-.9^di.2 TP012.lui.nn@.9 | Tí chạy đến, thở không ra hơi: "Bi ơi! Cầu gãy! Các cụ!" Bi nhìn cả phố bún. Bi nhìn hai cổ tay. Tay Bi *run run*.
+can | TP012.dung.so | Vì Bi biết, tơ của Bi không phải tơ thép. Tơ của Bi là bún. Bún thì *đứt*. Bún thì nở. Bún thì... chim cũng ăn được.
+can | ME.noi.th | {ME} Đứt thì bện lại! Mẹ bán bún mười lăm năm, mẹ chưa thấy sợi nào bện ba mà đứt cả!
+BC096~mua *mua *gio xoay | TP012.BK194.gi@0 | Bi chạy ra bờ sông. Bi đứng tấn, hai tay dang ra. Và Bi bắn. Không bắn một sợi. Bi bắn *một trăm sợi*. ~AT186@3:-1 ~AT186@3.8:-1 ~AT186@4.6:0 ~AT186@5.4:0 +1s
+BC096~mua *mua trung | NL003@0*1.2 HU060@1.4,-.3 | Sợi này bện vào sợi kia, ba thành một, chín thành ba. Một tấm lưới trắng toát hiện ra dưới gầm cầu, *đỡ gọn* bụng chiếc xe buýt.
+rong | =Xe_buýt@0,-.2/.4^lac DC246@0,.1*1.5 TP012.day.da@-2.0,.3 | Xe nằm im trên lưới. Cả làng reo lên. Reo được đúng ba giây thì mọi người nhớ ra: *trời đang mưa*. ~AT181@2:-3 ~AT166@6:-3
+can | TP012.dung.so | Lưới bắt đầu nở. Bún hút nước, nặng thêm một cân, mười cân, một tạ. Lưới nặng quá thì nó sẽ *kéo sập nốt* nửa cây cầu còn lại. ~AT187@5:-3
+can | CO.noi.nn | {CO} Nặng vì nở à? Thế thì... ăn bớt đi là nhẹ!
+trung! | ME.dung.th@-.3 DC248@.8,.2*1.3 | Cả bờ sông im phăng phắc. Rồi mẹ bước ra, tay ôm cái rổ to. Trong rổ có *ba trăm đôi đũa*. !!ĐŨA CỨU HỘ!
+can | ME.noi.gao^song | {ME} Bà con ơi! Ăn cứu người! Mỗi nhà một góc lưới!
+# giai NH010
+BC096~mua *mua rong! | NV080.an.ct@-1.2 NV081.an.ct@1.3,-.2 =Nồi_nước_dùng@0,.5 | Chưa bao giờ có cuộc cứu hộ nào như thế. Người bê nồi nước dùng, người thái hành, người vắt chanh. Cả làng đứng dọc bờ sông, *ăn như bão*. ~AT158@1:-3 ~AT143@4:-8
+trung | BO.an.gi@-.7 MI.an.gi@0 HX.an.vui@.8 | Ông hàng xóm ăn khỏe nhất. Ông bảo: cả đời ông mới gặp một bữa vừa được ăn no, vừa được khen, mà *không mất tiền*.
+trung | TE.an.ct@-.6 CO.an.ct@.0 TI.an.xiu@.7 | Bọn trẻ con ăn thi. Tèo ăn sáu bát. Tí ăn bốn bát, Tí nới thắt lưng. Cốm ăn một bát, nhưng Cốm *ghi sổ xem ai ăn gian*.
+can | CO.noi.nt | {CO} Tèo! Cậu vớt thịt ra để lại bún! Quay lại ăn cho hết!
+XB trung | NV083.mua.ct@0*.95 | Trên xe, các cụ ngửi thấy mùi nước dùng. Các cụ thò cả bát ra cửa sổ xin một ít hành. Và các cụ hát luôn bài thứ tư, bài này *có trống*. ~AT154@3:-6
+BC096~mua *mua can | HX.noi.ct | {HX} Đoạn này tôi thầu! Ai tranh tôi kiện!
+BC096~mua *mua trung | TP012.dung.nt@0^hoi =Xe_buýt@1.7,-.8/.3*.8^lac | Ăn thì nhẹ đi. Nhưng ăn mãi rồi lưới cũng hết, mà cái xe vẫn treo lơ lửng. Phải kéo được nó vào bờ. *Lấy gì mà kéo*?
+can | MI.noi.nn | {MI} Anh Bi, lúc em ăn sợi bún dài, em hút một cái là miếng thịt ở đầu kia chạy vào mồm em luôn!
+can! | TP012.dung.ngo^than | Bi trợn mắt. Bi nhìn sợi bún. Bi nhìn cái xe. Bi nhìn ba trăm cái mồm. *Bi hiểu rồi*. ~AT165@3:-1
+rong | NV080.dung@-1.9 NV081.dung@-.1,-.3 NV082.dung@1.8*.9 | Bi buộc một trăm sợi bún vào đầu xe buýt. Mỗi người ngậm một đầu dây. Cả làng đứng thành ba hàng, *má phồng lên*, mắt trợn ngược, chờ hiệu lệnh.
+can | HX.dung.th | Ông hàng xóm đòi đứng đầu hàng. Ông bảo ông hút bún bốn mươi năm nay, *chưa rơi một giọt* nước dùng nào ra ngoài.
+trung | MI.dung.gi@-.6 NV082.dung.gi@.8,-.3*.9 | Mít ngậm sợi bún, hai tay chống hông. Cả lớp Bi cũng thế. Gió thổi, mưa rơi, *ba trăm sợi bún căng như dây đàn*. ~AT168@4:-5
+can | TP012.noi.gao^song | Bi giơ tay lên. Một! Hai! Ba! *Hút*! !!HÚÚÚT! +.4s
+rong! *gio | NV080.an.gao@-1.6 NV081.an.gao@1.6,-.2 | *Soạạạt!* Ba trăm người hút cùng một lúc. Tiếng xì xụp to tới mức làng bên tưởng có tàu hỏa. ~AT188@.2:-9 ~AT138@1:-1 ~AT044@1.2:-4 +1.2s
+can | BO.noi.gao^song | {BO} Hơi nữa! Lấy hơi bằng bụng! Hai... ba!
+rong! *gio | NV082.an.gao@-1.6*.9 NV083.an.gao@1.7*.95 =Xe_buýt@0,-1.6*.9^lac | Hút lần thứ hai. Cái xe nhích được một gang. Hút lần thứ ba. Bánh trước *chạm bờ*. Có người hút khỏe quá, hút luôn cả đôi đũa của người đứng cạnh. ~AT138@.6:-2 ~AT138@3:-1
+trung | =Xe_buýt@-1.2^di1.0 *bui | Và chiếc xe buýt từ từ, từ từ... *chạy lùi lên bờ*, như sợi bún chui vào miệng. ~AT157@1:-4
+rong | NV083.votay.ct@-.6 TA.dung.vui@1.3 =Xe_buýt@.6,-1.4 *phao | Các cụ bước xuống, không ai xước một cái móng tay. Cụ Bảy còn hỏi: "Tới nơi chưa? *Sao đông người ra đón thế*?" ~AT181@.5:-2 ~AT037@.4:-4
+can | OC.noi.ct | {ON} Ơ, có bún à? Cho lão xin một bát, ngồi xe rung quá đói hết cả bụng!
+== RỬA BÁT TỚI ĐÓ
+# ket NH010
+QT~chieu trung | TP012.dung.th@0 HU057@0,-.4 NV080.votay.ct@1.9,-.5*.9 | Chiều ấy trời tạnh. Cả làng khiêng Bi đi một vòng. Bi đứng trên vai mọi người, gió thổi khăn tắm bay phần phật. Cuối cùng Bi cũng *cứu được người*. ~AT145@2:-4
+trung | SV025@0*1.4^run =Cầu_gỗ@1.2,-.9 | Con nhện phép bò ra từ gầm cầu, mắt rưng rưng. Nó bảo: trăm năm nay, đây là lần đầu tiên tơ nhà nó *cứu được một xe buýt*. Nó hết tự ái rồi.
+can | SV025*1.4^song | {NHI} Tớ đóng dấu cho cậu nhé! Siêu anh hùng hạng nhất! À mà... phép này chỉ dùng được bảy ngày thôi.
+can | TP012.dung.vui | Bi không buồn. Bi gật đầu cái rụp. Bảy ngày cũng được. Bi mệt rồi, Bi chỉ muốn về nhà, *nằm trên giường*, giường ở dưới đất ấy.
+BE~toi trung | ME.dung.cg@-.5 TP012.dung.nn@.5 =Chồng_bát@1.5,.0*2.0 =Chồng_bát@2.2,-.3*2.4 | Nhưng về tới nhà thì mẹ đứng chờ sẵn. Sau lưng mẹ là một ngọn núi. Ngọn núi ấy trắng, tròn, xếp chồng lên nhau. *Ba trăm cái bát*. ~AT158@7:-2 !!300 CÁI BÁT!
+can | ME.noi.cm | {ME} Con cứu người giỏi lắm. Giờ con cứu mẹ đi.
+trung | TP012.gocua.xiu@-.2 =Bồn_rửa@.7,-.3 =Chồng_bát@1.8,-.2*2.2 *bong | Bi rửa từ sáu giờ tối. May mà tay Bi dính, cái bát nào cũng *không rơi được*. Khổ cái là cái bát nào cũng không rời ra được. ~AT056@1:-7 ~AT158@4:-6
+trung | TP012.gocua.bn@0 MI.cam.ct@-1.0^cam=Khăn_tay BO.ngoi.cm@1.1 | Mít cầm khăn lau. Bố ngồi úp bát. Rửa tới cái thứ một trăm thì Bi hiểu ra một điều mà *không phim siêu anh hùng nào chịu kể*.
+can | BO.noi.cm | {BO} Con ạ, bố sửa xe hai chục năm. Lúc xe chạy thì ai cũng khen cái xe.
+can | BO.dung.cm | "Chẳng ai khen người *lau vết dầu dưới sàn*." Bố nói xong, bố úp cái bát cuối cùng của phần mình, rồi bố với tay lấy thêm mười cái *trong phần của Bi*.
+can | TP012.dung.nt | Người ta chỉ quay cảnh anh hùng cứu thế giới. Chứ *cứu xong ai dọn*, thì cấm có thấy ai quay.
+trung | ME.dung.cm@-.5 TP012.dung.bn@.5 =Chồng_bát@1.6,-.2*2.2 | Mười một giờ đêm thì xong. Ba trăm cái bát xếp ngay ngắn, trắng tinh. Mẹ cầm tay Bi lên xem. Tay nhăn nheo như *quả mơ khô*. Mẹ thổi phù phù vào từng ngón.
+can | ME.noi.cm | {ME} Đấy, tay này mới là tay anh hùng.
+PN~sang trung | BIN.ngu.cm@0^zz | Sáng ngày thứ tám, Bi ngủ dưới giường, đúng chỗ, đúng cách, đắp chăn đàng hoàng. Tay hết dính. Phép hết rồi. Mẹ vào gọi, mẹ *mỉm cười*.
+can | ME.dung.nn | Mẹ quay ra gọi bố. Giường của bố trống trơn. Chăn còn ấm. Mẹ nghe có tiếng ngáy. Tiếng ngáy ấy... *ở trên đầu*. ~AT142@5:-3 +.4s
+BC097 trung! | BO.ngu.nguu@0^zz SV025@1.0,.2 | Bố nằm trên trần, tay dang ra. Bố hắt xì một cái. Từ cổ tay bố, *leng keng*, rơi xuống ba con ốc. ~AT030@4:-1 !!THỪA ỐC!
+can | SV025*1.4^song | {NHI} Lại nhầm nữa rồi... Tại ngón chân nhà này giống bánh bao quá!
+MN~chieu trung | TP012.dung.cm@0 | Thế mới biết, được cho một sức mạnh thì sướng thật. Nhưng ở nhà Bi có luật: sức mạnh tới đâu, thì *rửa bát tới đó*. +.6s
+SN~chieu trung | TP012.vay.ct@-.6 SV025@.8,.3*1.2 | [[ket:PHIM DÀI: NẾU BI… THÌ]] Còn bạn, nếu tay bạn bắn ra được một món ăn, thì bạn chọn món gì? Đăng ký kênh, rồi xem tiếp phim bên cạnh nhé. +7s

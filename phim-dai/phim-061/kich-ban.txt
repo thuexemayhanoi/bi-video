@@ -1,0 +1,156 @@
+phim: 61
+ten: Nếu Bi Nhân Bản Thành 100 Bi Thì Vẫn Không Ai Chịu Rửa Bát
+tieude: Nếu Bi Nhân Bản Thành 100 Bi Thì Vẫn Không Ai Chịu Rửa Bát 🖨️ Phim Hài 3D Bi Đến Rồi
+mota: Bố sửa xong cái máy photo, thừa ba con ốc. Bi gục đầu lên mặt kính ngủ một giấc, thế là máy in ra... một Bi nữa. Rồi mười Bi. Rồi một trăm Bi. Việc nhà chia cho một trăm người, vậy mà cái bát bẩn vẫn nằm nguyên giữa sân. Và tới hôm sinh nhật mẹ, một trăm Bi đứng nhìn nhau: không ai nhớ hôm nay là ngày gì.
+tukhoa: 100 bi, nhân bản, máy photo ra người, nếu bi thì, bi đến rồi, phim hoạt hình 3d, hoạt hình hài hước, rửa bát, sinh nhật mẹ, gia đình, hoạt hình việt nam, phim dài hoạt hình, truyện giả tưởng, viễn tưởng hài
+hashtag: #BiDenRoi #NeuBiThi #HoatHinh3D #PhimHaiHuoc
+ghim: Nếu có 100 bản sao của bạn, việc đầu tiên bạn bắt chúng làm là gì? 😂 Và ai sẽ rửa bát?
+bia: 100 BI/1 CÁI BÁT
+bia_khung: BC099 trung | NV092.nn@-.75,.3 NV091.gi@.15,.25 NV090.xiu@1.0,.35 =Tô_bún@.1,1.1/.0*.9
+bia_lech: .23
+bia_gan: 1.12
+# mo
+SN~chieu trung+ | =Tô_bún@0,.2/.0*1.3 | [[nhan:Nhân vật tưởng tượng, giọng AI]] Giữa sân nhà Bi có một cái bát bẩn. Đúng *một cái*. Trong bát còn dính hai cọng hành.
+SN~chieu rong | NV089@0,-.3 | Đứng quanh cái bát là một trăm thằng Bi. Một trăm cái áo vàng. Một trăm cái chỏm tóc. Và *một trăm cặp mắt* đang nhìn lên trời.
+can | BI.huyt.ngo@0 | Bi số một huýt sáo. Bi số hai đếm mây. Bi số ba bỗng nhiên rất quan tâm tới *một con kiến*.
+trung | NV092.dung.nt@-.8 NV091.dung.gi@.1 NV090.dung.bn@.95 | Cái bát nằm đó từ trưa. Bây giờ là năm giờ chiều. *Chưa ai động vào*. ~AT063@1:-6
+can | NV091.noi.gi | {BIDAM} Nhìn gì mà nhìn! Tao rửa hôm qua rồi! Trong mơ!
+can | NV090.noi.nt | {BIMO} Ơ... cái bát là cái gì ấy nhỉ?
+trung+ | ME.dung.nt@0 =Tô_bún@.8,.3/.0*1.1 | Mẹ đứng ở cửa bếp, khoanh tay. Mẹ có một trăm đứa con trai, và mẹ *vẫn phải tự rửa bát*.
+==! NẾU BI NHÂN BẢN THÀNH 100 BI/THÌ… AI RỬA BÁT?
+== THỪA BA CON ỐC
+# vd
+XM~sang trung | BO.dung.th@-.7 DC249@.7,-.2*1.2 | Chuyện bắt đầu từ cái máy photo. Máy của ủy ban xã, hỏng từ năm ngoái, người ta cho bố. Bố sửa ba ngày. Sửa xong bố thừa *đúng ba con ốc*. ~AT049@.1:-14 ~AT030@6:-4
+can | BO.noi.cg | {BO} Chạy tốt! Còn ba con này chắc họ lắp nhầm từ đầu.
+XM trung | BI.dung.bn@-.5 DC249@.7,-.2*1.2 | Bi mang tờ bài tập ra nhờ máy in hộ một bản, để nộp cho thầy. Mà cái mặt kính của máy thì *ấm ấm, phẳng phẳng*, nó cứ như cái gối.
+can | BI.ngu.nguu^zz | Bi áp má lên. Bi bảo Bi chỉ thử thôi. Thử được *hai mươi phút*. ~AT142@3:-7
+trung! | DC249@0*1.4^lac^dien | Trong lúc ấy, khuỷu tay Bi đè đúng vào cái nút màu xanh. Máy kêu cạch cạch. Đèn quét qua một lượt. Khay giấy *phồng lên*. ~AT189@1:-1
+trung! | DC249@.9,-.2*1.2 NV092.lui.nn@-.4^khoi | Và từ khay giấy bước ra... *một thằng Bi*. Còn ấm. Còn thơm mùi mực. ~AT072@.3:-3 ~AT144@2:-5 !!BI THỨ HAI!
+can | BI.dung.nn@-.35 NV092.dung.nn@.35 | Hai đứa nhìn nhau. Hai đứa cùng gãi đầu. Hai đứa cùng nói: "*Ơ, đẹp trai thế*."
+trung | BK212@0 | Bi giơ tay trái, nó giơ tay trái. Bi thè lưỡi, nó thè lưỡi. Bi ngáp một cái, nó ngáp *to hơn*. ~AT141@5:-5
+can | BI.dung.cg^than | Và một ý tưởng lóe lên trong đầu Bi. Ý tưởng này nguy hiểm, vì đây là ý tưởng của một người *không muốn rửa bát*. ~AT165@1:-3
+PN trung | BI.viet.cg@-.4 =Sổ_đen@.7,.2/.7*1.5 | Bi lập kế hoạch. In mười Bi. Một Bi đi học, một Bi làm bài, một Bi quét nhà, một Bi rửa bát, một Bi cho gà ăn. Còn Bi thật thì... *ngủ thay cho cả đội*.
+XM rong! | NL004@0 | Cạch cạch cạch. Một ra mười. Mười Bi đứng xếp hàng, số áo từ một tới mười, *ngay ngắn như bánh mì ra lò*. ~AT189@.2:0
+can | TI.dung.nn@0 | Tí đi ngang qua, thấy mười Bi. Tí dụi mắt. Tí đi về nhà *đi ngủ lại từ đầu*.
+can | BI.noi.th | Bi hắng giọng: "Các đồng chí! Từ hôm nay, chúng ta có mười người, mỗi người chỉ phải làm *một phần mười* việc!"
+rong | NV092.dung.cm@-1.6 BI.dung.cm@-.55 NV091.dung.nt@.55 NV090.dung.bn@1.6 | Mười Bi vỗ tay rào rào. Rồi mười Bi cùng ngáp. Rồi mười Bi cùng nói một câu: "Thế thì tớ nhận... *phần ngủ*." ~AT145@.4:-6 ~AT141@3:-5
+can | BI.dung.xiu | Đấy là lúc Bi phát hiện ra lỗ hổng của kế hoạch. In ra mười người chăm thì mới có ích. Đằng này, in ra... *mười thằng Bi*. ~AT166@6:-5 !!TOÀN BI!
+== CÒN MỘT PHẦN MƯỜI
+# rac NH011
+LH trung | CG.cam.bt@-1.0^cam=Sổ_liên_lạc BI.dung.nt@0 NV092.dung.cm@.7 NV091.dung.gi@1.4 | Sáng thứ hai, mười Bi cùng tới lớp. Vì đứa nào cũng tưởng *đứa khác ở nhà*. Cô điểm danh: "Bi?"
+LH trung! | BK208@0 | *Dạ!* Mười cái miệng cùng dạ. Cái đèn tuýp rung lên. Cô giáo đánh rơi cây bút. ~AT188@.1:-1 !!DẠ!
+can | CG.noi.nn | {CG} Các em... các em ngồi vào... một chỗ thôi nhé.
+LH trung | BI.viet.so@-1.1 NV092.viet.nt@-.35 NV091.viet.gi@.4 NV090.viet.bn@1.15 | Hôm ấy có bài kiểm tra mười câu. Mười Bi mừng lắm: mỗi đứa làm một câu, *mười phút là xong*! Rồi mười Bi nhìn vào đề. ~AT161@3:-6
+can | BI.dung.nn^hoi | Bi số một chỉ nhớ bảng nhân hai. Bi số bốn chỉ nhớ bảng nhân năm. Còn Bi số chín thì chỉ nhớ mỗi *số điện thoại nhà bà ngoại*.
+trung | CG.dung.nn@-1.0 BI.noi.ct@-.1 NV092.noi.ct@.6 NV091.noi.gi@1.3 | Cô gọi Bi lên trả bài cửu chương. Mười Bi cùng đứng lên, đọc *tiếp sức*: hai lần một là hai. Đổi người. Hai lần hai là bốn. Đổi người. Đọc xong bảng chín thì hết giờ.
+can | CG.noi.xiu | {CG} Đúng hết... Nhưng cô thấy cô già đi mười tuổi.
+BC091 trung nen=AT173 | TN.chi.bt@1.2 DC234@-.7,-.3*1.2 | Thầy Nghiêm ngó qua là hiểu ngay. Thầy vẽ một hình tròn. Đây là trí nhớ của em Bi. In một ra mười, thì cái bánh này phải *cắt làm mười miếng*.
+can | TN.noi.bt | {TN} Mỗi bản sao cầm một miếng. Không ai cầm cả cái bánh. Kể cả em Bi thật!
+can | BI.dung.so | Bi thật sờ lên đầu. Đúng là thấy nhẹ hơn mọi hôm. Bi quên mất dép để ở đâu. Nhưng cái đó thì *hôm nào Bi chả quên*, nên Bi không lo.
+XM trung | BI.dung.nt@-.6 NV091.dung.gi@.2 DC249@1.4,-.3*1.1 | Thay vì dừng lại, Bi tính thế này: mười người chưa đủ chăm, thì *in thêm*. Đông thì thể nào chả có một đứa chịu rửa bát!
+trung! | DC249@0*1.4^lac^khoi | Cạch cạch cạch cạch. Máy nóng ran. Tới Bi thứ sáu mươi thì *gần hết mực*. ~AT189@.1:-1 ~AT189@2.6:-1
+trung | NV090@0 | Mấy bản in cuối ra mờ mờ, nhìn xuyên qua được. Bi bản mờ thì *đãng trí* lắm. Nó đi được ba bước là quên mình đang đi.
+can | NV090.noi.cm | {BIMO} Chào cậu. Cậu tên gì? Ơ, tên hay thế. Trùng với tên... ai ấy nhỉ?
+trung | BO.dung.cg@-.7 DC249@.8,-.2*1.2^khoi | Bố thương tình, bố đổ thêm mực. Bố đổ *hơi quá tay*.
+trung! | NV091.dung.gi@0 | Mấy bản sau ra đậm sì. Bi bản đậm thì cục cằn. Nhìn cái gì nó cũng *cãi*. ~AT163@.3:-3
+can | NV091.noi.gao | {BIDAM} Ai bảo hôm nay thứ ba? Thứ ba là do ai quyết? Gọi ra đây!
+XM rong- | HU063@0,-.3 NV089@0,-.6 | Tới khi máy hết giấy thì trong tiệm sửa xe của bố có đúng *một trăm thằng Bi*. ~AT037@.5:-6 ~AT181@3:-3 !!100 BI!
+== NHÀ CHẬT KÍN
+# khung
+BC098~sang rong+ | MI.dung.nn@1.6,.6 | Nhà Bi có ba phòng. Một trăm Bi vào nhà thì cái nhà *kêu răng rắc*. Muốn đi từ giường ra cửa phải chui qua mười hai cái nách. ~AT187@4:-8
+BC098 can | ME.noi.gao^song | {ME} Bi ơi, ra ăn cơm!
+BC098 trung! | BK208@0 | *Dạ!* Một trăm tiếng dạ cùng một lúc. Ngói trên mái *nhảy lên một cái* rồi rơi về chỗ cũ. Con gà nhà hàng xóm đẻ luôn một quả trứng. ~AT188@.1:0 ~AT044@.4:-4 ~AT076@5:-4 !!DẠẠẠ!
+BE trung | ME.dung.nn@-.6 =Nồi_cơm@.4,.1*1.3 =Nồi_cơm@1.1,-.1*1.3 =Nồi_cơm@1.8,.1*1.3 | Mẹ nấu cơm bằng nồi bánh chưng. Rồi bằng cái thùng tắm của Mít. Gạo ăn một năm, một trăm Bi *ăn hết trong bữa sáng*. ~AT159@.4:-9
+can | ME.dung.da | {ME} Hết gạo rồi. Trong thùng còn đúng... một cái gáo.
+PT trung | BI.dung.da@-.8 NV092.dung.da@0 NV091.run.gi@.8 | Sáng nào trước cửa nhà vệ sinh cũng có một hàng dài. Bi đứng cuối hàng thì tới trưa mới vào được. Có đứa vào rồi, ngủ quên luôn trong đấy, *khóa cửa cẩn thận*. ~AT151@4:-4
+can | NV091.noi.gao | {BIDAM} Đứa nào ở trong ra ngay! Tao đếm tới ba! Một! Hai! Hai rưỡi!
+PC trung | N9.cam.nn@-.7 BI.ngoi.cm@.4 NV092.dung.cm@1.1 | Mẹ dắt cả bọn đi cắt tóc. Ông thợ cắt xong một đứa, quay ra đã thấy *y nguyên đứa ấy* ngồi vào ghế. Ông cắt lại. Quay ra, lại y nguyên.
+can | N9.dung.xiu | Tới cái đầu thứ ba mươi thì ông thợ đặt kéo xuống. Ông tưởng ông bị *kẹt trong một ngày*. Chiều ấy ông xin về quê nuôi vịt.
+CH trung | NV090.di.cm@-1.0^di.6 =Quang_gánh@1.2,-.2 | Mẹ sai một Bi đi mua muối, trúng ngay Bi bản mờ. Nó đi từ sáng. Tới trưa nó về, tay ôm một con vịt, một cái phanh xe đạp, và *một ông cụ lạ*. ~AT081@6:-5
+can | NV090.noi.cm | {BIMO} Mẹ ơi, con mua đúng thứ mẹ dặn rồi ạ. Mà mẹ dặn cái gì ấy nhỉ?
+trung | OC.dung.cm@.5 ME.dung.nn@-.5 | Ông cụ bảo không sao. Ông cũng *quên đường về nhà*, đi cùng cho vui.
+HL trung | =Đôi_dép_tổ_ong@-1.2,.3*1.1 =Đôi_dép_tổ_ong@-.4,.0*1.1 =Đôi_dép_tổ_ong@.4,.3*1.1 =Đôi_dép_tổ_ong@1.2,.0*1.1 | Khổ nhất là chuyện dép. Trước cửa có hai trăm chiếc dép tổ ong, *giống nhau y hệt*. Tìm đúng đôi của mình thì vừa kịp tan học.
+PK trung | BA.dung.nt@-.6 BI.dung.ng@.3 NV092.dung.ng@1.0 | Bà ngoại lên chơi. Bà rút trong túi ra một cái kẹo, bà bảo cho cháu Bi. Rồi bà ngẩng lên. Bà nhìn một trăm bàn tay đang xòe ra. Bà lặng lẽ *cất cái kẹo vào túi*. ~AT163@9:-5
+can | BA.noi.xiu | {BA} Thôi, để bà về bán con lợn đã.
+SC rong | MI.dung.ct@-1.4 NV089@.6,-.3 | Riêng Mít thì sướng. Mít có một trăm anh trai. Mít chơi kéo co, Mít thắng cả xã. Mít chơi trốn tìm thì... tìm chỗ nào *cũng ra một ông anh*. ~AT145@3:-6
+can | MI.noi.ct | {MI} Thấy anh rồi! Thấy anh rồi! Thấy anh rồi! Ơ, sao vẫn còn?
+PC trung | HX.dung.gi@-.6 BI.dung.ng@.4 NV091.dung.gi@1.1 | Ông hàng xóm sang mắng Bi tội trèo cây ổi. Mắng xong một đứa thì đứa thứ hai đi ra. Ông mắng từ sáng tới *đứa thứ bốn mươi* thì khản tiếng.
+can | HX.noi.xiu | {HX} Thôi... sáu mươi đứa còn lại... tôi ghi nợ...
+PK~dem rong | NV089@0,-.4 | Tới đêm mới gay. Một trăm Bi, một cái giường. Xếp ngang, xếp dọc, xếp chồng lên nhau như *đống củi*. Đứa dưới cùng ngáy, đứa trên cùng rung. ~AT142@5:-4
+PC~dem trung | NV081.run.so@0 DC235@2.2,-.7 *rung | Một trăm cái mũi ngáy cùng một nhịp. Cửa kính cả phố rung lên bần bật. Loa phường phải thông báo: bà con *đừng hoảng*, đây không phải động đất, đây là nhà anh Bi. ~AT142@.5:-3 ~AT044@1:-7
+PK~dem can | BI.ngoi.buon@0 | Còn Bi thật không có chỗ nằm. Bi ngồi ở góc nhà. Cả đời Bi chỉ mê ngủ, thế mà đêm nay, nhà có một trăm người ngủ, *trừ Bi*.
+== MỘT TRĂM ỨNG CỬ VIÊN
+# rac NH005
+BC099 rong+ | NV089@0,-.8 TR.dung.nn@1.9,.4 | Thế này thì loạn. Phải có tổ trưởng! Một trăm Bi kéo ra sân đình họp. Bác trưởng thôn cho mượn cái chuông với điều kiện *trả lại đúng một cái*.
+BC099 trung | NV092.noi.th@-.6 =Bục_phát_biểu@.5,-.2 | Bỏ phiếu kín. Ai được nhiều phiếu nhất thì làm. Mở thùng phiếu ra đếm: Bi, một phiếu. Bi, một phiếu. Bi, một phiếu. *Một trăm người, mỗi người một phiếu.* ~AT160@4:-6
+can | BI.dung.ng^hoi | Vì đứa nào cũng bầu cho Bi. Mà *đứa nào chả là Bi*.
+trung | BK190@0 | Thế là cãi nhau. Cãi nhau với chính mình thì khổ lắm. Mình vừa nghĩ ra câu hay để cãi, thì nó cũng *vừa nghĩ ra đúng câu ấy*. ~AT143@2:-7
+can | NV091.noi.gao | {BIDAM} Tao phản đối! Phản đối cái gì thì nói sau!
+trung | NV092.lui.nn@0 | Cuối cùng chức tổ trưởng về tay Bi số ba mươi bảy. Vì nó đi vệ sinh, nó về sau cùng, nó *không kịp từ chối*. ~AT163@5:-4
+can | NV092.noi.th | {BITT} Tôi xin nhận nhiệm vụ. Nhiệm vụ đầu tiên: tìm người làm hộ nhiệm vụ của tôi.
+PC trung | NV092.di.th@-1.2^di.8 NV091.di.gi@-1.9^di.1 | Tổ trưởng đeo băng đỏ, đi trước. Chín mươi chín Bi đi theo sau, xếp hàng dọc, *đều răm rắp*. Đi tới ngã ba thì cả hàng tự động rẽ vào quán kem.
+SN trung | NV092.chi.th@-.6 DC240@.8,.2/.6*1.3 | Tổ trưởng lập lịch trực. Rửa bát: mỗi Bi một ngày. Nghĩa là một trăm ngày mới tới lượt mình *một lần*! Cả sân reo hò. Đây đúng là thiên đường! ~AT145@6:-4
+can | NV090.noi.nt | {BIMO} Thế hôm nay là ngày của ai ạ?
+trung | BI.dung.nt@-1.2 NV092.ngo.nt@-.4 NV091.dung.gi@.4 NV090.dung.bn@1.2 | Im lặng. Một trăm cái đầu quay đi. Có đứa bỗng nhiên *đau bụng*. Có đứa bỗng nhiên nói tiếng nước ngoài.
+SN trung | BK209@0 | Cái bát được đẩy từ Bi này sang Bi kia. Đi hết một vòng một trăm đứa, nó quay về *đúng chỗ cũ*. Hai cọng hành vẫn còn nguyên. ~AT158@1:-4 ~AT158@3:-5
+can | NV092.noi.tinh | {BITT} Oẳn tù tì! Ai thua thì rửa! Công bằng tuyệt đối!
+trung | NV092.noi.th@-.4 =Bát_đũa@.8,.1/.4*1.2 | Luật thi như sau: ai thắng thì được nghỉ. Ai thua thì rửa bát. Ai hòa thì *chơi lại*. Nghe hợp lý không? Nghe hợp lý lắm.
+trung! | BI.nem.gao@-.7 NV091.nem.gao@.1 NV092.nem.gao@.9 | Oẳn tù tì, ra cái gì, ra cái này! Một trăm bàn tay cùng giơ ra. Một trăm *cái bao*. Lại nào. Một trăm cái búa. Lại nào. Một trăm cái kéo. ~AT163@3:-3 ~AT163@5:-3 ~AT163@7:-3
+can | BI.dung.xiu | Vì cùng là Bi, nên cùng nghĩ như Bi. Chơi oẳn tù tì với chính mình thì *hòa tới già*.
+SN~chieu rong | NV089@0,-.4 | Thế nên mới có cảnh lúc đầu phim. Một cái bát, năm giờ chiều, và một trăm Bi *ngắm mây*.
+trung | ME.dung.buon@-.3 =Tô_bún@.6,.2/.0 | Mẹ đi ra. Mẹ cầm cái bát lên. Mẹ chẳng nói gì. Mẹ mang vào bếp, mẹ rửa. *Mẹ rửa mất mười giây*. ~AT158@4:-7
+# lang
+can | ME.dung.buon | Rồi mẹ đứng ở cửa, nhìn ra sân, nhìn từng đứa một. Trông mẹ hôm nay là lạ. Như là mẹ đang *chờ cái gì*.
+can | ME.noi.cm | {ME} Bi này... con có nhớ hôm nay là ngày gì không?
+SN~chieu trung! | BK208@0 | *Dạ có!* Một trăm cái miệng nhanh nhảu. Mẹ cười. Mẹ hỏi: "Ngày gì?" ~AT188@.1:-3
+rong | NV089@0,-.4 | Rồi thì... im phăng phắc. Một trăm Bi nhìn nhau. Không ai nhớ. *Không một ai*. ~AT063@.5:-4 +1s
+can | ME.dung.cm | {ME} Ừ. Không có gì đâu. Vào rửa tay đi, mẹ dọn cơm.
+trung | ME.di.buon@0^di1.6 | Mẹ quay vào. Mẹ vẫn cười. Nhưng vai mẹ thấp xuống *một tẹo*. Một tẹo thôi, mà một trăm Bi đều nhìn thấy.
+== MỘT TRĂM MẨU NHỚ
+# nghi NH011
+PN~toi trung | MI.noi.nt@-.4 BI.dung.nn@.5 | Bi chạy đi hỏi Mít. Mít tròn mắt: "Em biết chứ! Nhưng em tưởng *các anh đang giấu* để làm bất ngờ. Đông thế cơ mà! Thế nên em không nói."
+can | MI.noi.buon | {MI} Hóa ra... một trăm anh mà không ai nhớ thật ạ?
+can | BI.dung.buon | Mít còn định nói tiếp thì Bi giơ tay: "Khoan. Đừng nói. *Để bọn anh tự nhớ.*" Vì nếu được nhắc thì đâu còn là quà nữa.
+BC099~toi rong nen=AT020 | NV089@0,-.8 | Đêm ấy họp khẩn cấp. Không ai cãi nữa. Tổ trưởng đứng lên, giọng run run: *hôm nay là ngày gì*? Ai nhớ được cái gì thì nói ra hết đi!
+can | BI.dung.nt@0 | Bi thật nhắm mắt lại, lục trong đầu. Trong đầu Bi bây giờ chỉ còn *một phần trăm*. Nó như cái ngăn kéo trống, lăn lóc mỗi một cái cúc áo.
+can | BI.noi.nt | Bi nói: "Tớ nhớ... có *mùi nến*. Mùi lúc vừa thổi tắt ấy." ~AT167@2:-6
+can | NV092.noi.nn | {BITT} Tớ nhớ... một cái áo dài. Treo trong tủ. Bọc ni lông cẩn thận lắm.
+can | NV091.noi.buon | {BIDAM} Tao nhớ có người bảo... "mẹ không cần quà gì đâu". Mà nói xong thì quay mặt đi.
+can | NV090.noi.buon | {BIMO} Tớ chỉ nhớ... trời mưa. Có ai đó cõng tớ. Lưng ấm lắm.
+trung | DC250@0*1.3 | Mỗi đứa một mẩu. Mẩu thì cái nơ, mẩu thì con số hai mươi, mẩu thì nửa câu hát ru. Một trăm mẩu nhỏ như *một trăm mảnh ghép*, đặt xuống sân đình. ~AT160@2:-6 ~AT160@5:-6
+can | NV092.noi.buon | {BITT} Tớ còn nhớ... có người thức tới khuya, khâu lại cái cặp cho tớ. Kim đâm vào tay, người ta mút một cái, rồi khâu tiếp.
+can | BI.dung.buon | Cả sân đình lặng đi. Vì cái cặp ấy, *đứa nào cũng đang đeo*, đường khâu vẫn còn ở quai bên trái.
+trung | NV092.quy.nt@-.8 DC250@.3,.1*1.2 BI.quy.nt@1.4 | Ghép góc trước. Rồi ghép viền. Bi bản mờ cứ cầm một mảnh là quên, phải nhắc lại *mười bảy lần*, nhưng không ai mắng nó.
+can | NV091.dung.khoc | Kể cả Bi bản đậm cũng không cãi câu nào. Nó cặm cụi tìm mảnh cho người khác. Nó còn nói một từ chưa ai nghe thấy bao giờ: "*Xin lỗi*."
+trung! | DC250@0*1.6^sang | Gần sáng thì mảnh cuối cùng khớp vào. Hiện ra một cái bánh, hai mươi ngọn nến xếp vội, và gương mặt của *mẹ*. ~AT167@2:-1 ~AT181@6:-5 +.5s
+can! | BI.dung.nn | Sinh nhật mẹ. Hôm qua là *sinh nhật mẹ*! !!SINH NHẬT MẸ!
+# giai NH011
+BE~sang rong | NV092.quet.vui@-1.4 NV091.gocua.vui@-.4 BI.cam.vui@.6^cam=Bánh_sinh_nhật NV090.quet.cm@1.6 | Năm giờ sáng, mẹ còn ngủ. Một trăm Bi rón rén vào nhà. Và lần đầu tiên trong lịch sử, *không cần phân công*. ~AT147@.5:-9
+trung | NV092.gocua.ct@-.4 =Bồn_rửa@.6,-.3 =Chồng_bát@1.6,-.2*1.6 *bong | Bát được rửa. Rửa tới lần thứ ba. Có đứa rửa cả cái bát chưa bẩn. Có đứa bản mờ rửa xong *quên là mình đã rửa*, rửa tiếp. ~AT056@.5:-8
+SN~sang trung | BI.day.gi@-.8 NV091.day.gi@.2 =Chum_nước@1.3,-.2 | Đứa gánh nước, đứa bổ củi, đứa lau nhà. Đứa đi vay gạo trả gạo. Đứa ra đồng hái *một bó hoa cải*, to tới mức phải mười đứa khiêng.
+BE trung | NV091.gocua.gi@-.4 =Nồi_canh@.6,.0*1.3 NV090.an.cm@1.4 | Bánh thì không biết làm, nên làm liều. Bi số tám nhớ được bột. Bi số hai mươi nhớ được trứng. Không đứa nào nhớ *đường*. Nên cái bánh hơi mặn, tại có đứa khóc vào. ~AT146@8:-9
+SN~sang trung | ON.dung.nn@-.6 BO.dung.nn@.5 | Bố dậy, thấy nhà sạch quá, bố tưởng *vào nhầm nhà*, bố đi ra, xin lỗi, rồi gõ cửa vào lại. ~AT151@5:-4
+PN~sang trung | ME.dung.nn@0 =Hoa_cải@1.1,-.1*1.6 | Mẹ mở mắt. Quanh giường là một trăm Bi, tóc ướt, tay ướt, mắt đỏ hoe, cầm một cái bánh *méo như cái mũ*. Một trăm cái miệng cùng nói.
+trung! | BK208@0 | "*Chúng con chúc mừng sinh nhật mẹ... muộn một ngày ạ!*" ~AT188@.2:-3 ~AT037@.4:-5
+can | ME.khoc.cm | Mẹ bật cười. Mẹ bật khóc. Rồi mẹ giơ hai tay ra, mẹ bảo: "*Lại đây với mẹ nào.*" ~AT129@.1:-12
+trung | ME.om.cm@-.3 BI.om.cm@.35 | Đứa thứ nhất chạy vào ôm. Rồi đứa thứ hai, đứa thứ ba. Mẹ ôm *một trăm cái ôm*. Ôm từ sáng tới lúc gà gáy trưa.
+can | ME.dung.nt | Nhưng ôm tới đứa cuối cùng thì mẹ dừng lại. Mẹ nhìn một trăm khuôn mặt. Mẹ hỏi rất khẽ: "Thế... *Bi của mẹ đâu*?"
+rong | NV089@0,-.4 | Một trăm Bi định dạ. Mà *không đứa nào dạ được*. Đứa nhớ mùi nến thì không nhớ lời ru. Đứa nhớ lời ru thì không nhớ mặt bà. Không đứa nào đủ.
+can | BI.dung.buon | Mỗi cái ôm của chúng nó, mẹ bảo, ấm lắm. Nhưng chỉ ấm *một phần trăm*. +.6s
+== MỘT MÌNH CHO ĐỦ
+# ket NH011
+XM~chieu rong | DC249@1.4,-.3*1.2 NV092.dung.th@-1.6 NV091.dung.nt@-.7 BI.dung.buon@.2 | Chiều hôm ấy, cả đội kéo ra tiệm. Trên máy photo có một cái nút đỏ, bố dán băng dính lên, ghi: "*Không biết để làm gì*." Tổ trưởng đọc sách hướng dẫn: nút thu hồi bản sao.
+can | NV092.noi.th | {BITT} Báo cáo Bi! Tổ trưởng số ba mươi bảy xin trả lại một phần trăm! Nhớ giữ cho kỹ nhé.
+can | NV091.noi.ng | {BIDAM} Tao về đây. Mà này... lần sau rửa bát thì rửa luôn đi. Có mười giây chứ mấy.
+trung! | HU062@0 | Từng đứa một bước vào máy. Cạch, cạch, cạch. Mỗi tiếng cạch là một mẩu nhớ *chạy về*: bảng nhân bảy, chỗ để dép, mùi tóc của mẹ, buổi chiều mưa có người cõng. ~AT189@.3:-2 ~AT189@3:-3 ~AT167@6:-4
+trung | BI.dung.ngo@0^sang | Tới tiếng cạch cuối cùng thì trong tiệm chỉ còn một Bi. Đầu nặng trịch. Mắt cay cay. *Nhớ hết*. ~AT051@2:-5
+can | BI.dung.cm | Nhớ cả chuyện mẹ thích ăn bánh đúc. Nhớ cả chuyện cái áo dài, mẹ để dành, mẹ bảo mặc thế thì phí. Và nhớ là mình đang nợ mẹ *một trăm lần rửa bát*.
+BE~toi trung | ME.om.cm@-.3 BI.om.cm@.35 | Bi chạy một mạch về nhà, ôm mẹ. Một cái thôi. Mẹ đứng im một lúc, rồi mẹ cười. Mẹ bảo: "Đây rồi. *Đủ rồi*." +.8s ~AT129@.1:-10
+QT~chieu trung | MET.dung.cm@-.5 BI.dung.ct@.4 MI.dung.ct@1.1 *hoa | Hôm sau mẹ mặc cái áo dài ra chợ. Đi bên cạnh có đúng *một thằng Bi*. Một thôi, mà nói suốt đường, xách hết đồ, và rơi mất một củ hành.
+BE~toi trung | BI.gocua.cm@-.3 =Chồng_bát@.7,.0*1.3 *bong | Tối ấy ăn cơm xong, trên bàn có một cái bát bẩn. Bi nhìn trái, nhìn phải. Không còn ai để đẩy. Bi tự cầm lên, rửa. *Mười giây*. Đúng thật. ~AT158@6:-6
+can | BI.dung.cm | Hóa ra có một trăm mình cũng không bằng có một mình, mà *cho đủ*.
+PN~dem trung | BI.ngu.nguu@-.5^zz =Tủ_quần_áo@1.3,-.5 | Bi ngủ một giấc ngon lành, một mình một giường. Còn trong tủ quần áo thì có tiếng *lạch cạch*. ~AT149@5:-4
+trung! | NV090.dung.nt@0 =Tủ_quần_áo@.9,-.6 | Cánh cửa tủ hé ra. Một Bi bản mờ thò đầu ra, ngái ngủ. Nó quên mất hôm nay phải đi về. !!CÒN MỘT ĐỨA!
+can | NV090.noi.cm | {BIMO} Ơ... mọi người đi đâu hết rồi ấy nhỉ? Thôi, có cái bát này chưa rửa, để tớ rửa.
+BE~dem trung | NV090.gocua.cm@-.2 =Chồng_bát@.8,.0*1.2 | Từ đó, sáng nào mẹ dậy cũng thấy bát đã sạch bong. Bi bảo không phải Bi. Bố bảo không phải bố. Còn có một người thì *đang quên là mình vừa rửa*. ~AT158@1:-7 ~AT163@8:-5
+SN~chieu trung | BI.vay.ct@-.6 NV090.vay.ct@.6 | [[ket:PHIM DÀI: NẾU BI… THÌ]] Còn bạn, nếu có một trăm bạn, thì ai sẽ rửa bát? Đăng ký kênh, rồi xem tiếp phim bên cạnh nhé. +7s

@@ -1,33 +1,320 @@
 {
  "ghi_chu": "Người kể duy nhất vẫn là giọng MC Bi đã khóa (Bi nói cũng là giọng này). Các vai khác nói câu ngắn bằng giọng dựng sẵn của VieNeu-TTS (Apache-2.0), chỉnh cao độ; không nhân bản giọng người thật. cao: tỉ lệ cao độ, nhanh: tỉ lệ tốc độ, hieu: robot | vang | nhay | xa",
  "vai": {
-  "ME": {"giong": "Ngọc Huyền", "cao": 1.0, "nhanh": 1.12, "ma": ["ME", "MEN", "MEC", "MET"], "ten": ["Mẹ"]},
-  "BO": {"giong": "Phạm Tuyên", "cao": 0.94, "nhanh": 1.10, "ma": ["BO", "BOX"], "ten": ["Bố"]},
-  "MI": {"giong": "Đoan Trang", "cao": 1.30, "nhanh": 1.10, "ma": ["MI", "MIN"], "ten": ["Mít"]},
-  "TI": {"giong": "Quốc Tuấn", "cao": 1.24, "nhanh": 1.12, "ma": ["TI", "TIH", "TIS"], "ten": ["Tí"]},
-  "TE": {"giong": "Hải Đăng", "cao": 1.20, "nhanh": 1.14, "ma": ["TE", "TEH"], "ten": ["Tèo"]},
-  "CO": {"giong": "Mai Anh", "cao": 1.20, "nhanh": 1.10, "ma": ["CO"], "ten": ["Cốm"]},
-  "ON": {"giong": "Thiền Tâm Đức", "cao": 0.92, "nhanh": 1.04, "ma": ["ON"], "ten": ["Ông nội"]},
-  "BA": {"giong": "Kim Thanh", "cao": 0.92, "nhanh": 1.02, "ma": ["BA"], "ten": ["Bà ngoại"]},
-  "TN": {"giong": "Minh Đức", "cao": 0.94, "nhanh": 1.08, "ma": ["TN", "HP"], "ten": ["Thầy Nghiêm"]},
-  "CG": {"giong": "Ngọc Linh", "cao": 1.04, "nhanh": 1.10, "ma": ["CG"], "ten": ["Cô giáo"]},
-  "HX": {"giong": "Thanh Bình", "cao": 0.96, "nhanh": 1.14, "ma": ["HX", "HXN"], "ten": ["Ông hàng xóm"]},
-  "BC": {"giong": "Quỳnh Anh", "cao": 0.94, "nhanh": 1.16, "ma": ["BC", "BR"], "ten": ["Bà bán"]},
-  "TR": {"giong": "Xuân Vĩnh", "cao": 0.92, "nhanh": 1.08, "ma": ["TR", "BV"], "ten": ["Bác trưởng thôn", "Bác bảo vệ"]},
-  "NAM": {"giong": "Hải Đăng", "cao": 1.0, "nhanh": 1.12, "ma": [], "ten": []},
-  "NU": {"giong": "Trúc Ly", "cao": 1.0, "nhanh": 1.10, "ma": [], "ten": []},
-  "THAN": {"giong": "Thái Sơn", "cao": 0.72, "nhanh": 1.10, "hieu": "nhay", "ma": [], "ten": ["Than"]},
-  "THAY": {"giong": "Thiện Minh", "cao": 0.86, "nhanh": 1.02, "ma": [], "ten": ["Sư phụ", "Cụ", "Lão"]},
-  "BUA": {"giong": "Thái Sơn", "cao": 0.80, "nhanh": 1.12, "ma": [], "ten": ["Bác Búa"]},
-  "KHI": {"giong": "Adam bựa", "cao": 1.22, "nhanh": 1.20, "ma": [], "ten": ["Tôn Ngộ Không"]},
-  "QUAI": {"giong": "Minh Triết", "cao": 0.70, "nhanh": 1.08, "hieu": "vang", "ma": [], "ten": []},
-  "ROBOT": {"giong": "Mai Anh", "cao": 1.0, "nhanh": 1.12, "hieu": "robot", "ma": [], "ten": ["Robot"]},
-  "ROBOTB": {"giong": "Minh Đức", "cao": 0.86, "nhanh": 1.10, "hieu": "robot", "ma": [], "ten": ["Robot"]},
-  "NHI": {"giong": "Mỹ Duyên", "cao": 1.42, "nhanh": 1.14, "ma": [], "ten": []},
-  "BE": {"giong": "Thục Đoan", "cao": 1.36, "nhanh": 1.08, "ma": [], "ten": []},
-  "PHU": {"giong": "Mỹ Duyên", "cao": 1.0, "nhanh": 1.06, "ma": [], "ten": []},
-  "VUA": {"giong": "Đức Trí", "cao": 0.88, "nhanh": 1.04, "hieu": "vang", "ma": ["VU", "QU"], "ten": ["Nhà vua", "Ông quan"]},
-  "MC": {"giong": "Minh Triết", "cao": 1.0, "nhanh": 1.18, "ma": [], "ten": []},
-  "BI2": {"giong": "MC", "cao": 1.10, "nhanh": 1.06, "ma": [], "ten": ["Bi"]}
+  "ME": {
+   "giong": "Ngọc Huyền",
+   "cao": 1.0,
+   "nhanh": 1.12,
+   "ma": [
+    "ME",
+    "MEN",
+    "MEC",
+    "MET"
+   ],
+   "ten": [
+    "Mẹ"
+   ]
+  },
+  "BO": {
+   "giong": "Phạm Tuyên",
+   "cao": 0.94,
+   "nhanh": 1.1,
+   "ma": [
+    "BO",
+    "BOX"
+   ],
+   "ten": [
+    "Bố"
+   ]
+  },
+  "MI": {
+   "giong": "Đoan Trang",
+   "cao": 1.3,
+   "nhanh": 1.1,
+   "ma": [
+    "MI",
+    "MIN"
+   ],
+   "ten": [
+    "Mít"
+   ]
+  },
+  "TI": {
+   "giong": "Quốc Tuấn",
+   "cao": 1.24,
+   "nhanh": 1.12,
+   "ma": [
+    "TI",
+    "TIH",
+    "TIS"
+   ],
+   "ten": [
+    "Tí"
+   ]
+  },
+  "TE": {
+   "giong": "Hải Đăng",
+   "cao": 1.2,
+   "nhanh": 1.14,
+   "ma": [
+    "TE",
+    "TEH"
+   ],
+   "ten": [
+    "Tèo"
+   ]
+  },
+  "CO": {
+   "giong": "Mai Anh",
+   "cao": 1.2,
+   "nhanh": 1.1,
+   "ma": [
+    "CO"
+   ],
+   "ten": [
+    "Cốm"
+   ]
+  },
+  "ON": {
+   "giong": "Thiền Tâm Đức",
+   "cao": 0.92,
+   "nhanh": 1.04,
+   "ma": [
+    "ON"
+   ],
+   "ten": [
+    "Ông nội"
+   ]
+  },
+  "BA": {
+   "giong": "Kim Thanh",
+   "cao": 0.92,
+   "nhanh": 1.02,
+   "ma": [
+    "BA"
+   ],
+   "ten": [
+    "Bà ngoại"
+   ]
+  },
+  "TN": {
+   "giong": "Minh Đức",
+   "cao": 0.94,
+   "nhanh": 1.08,
+   "ma": [
+    "TN",
+    "HP"
+   ],
+   "ten": [
+    "Thầy Nghiêm"
+   ]
+  },
+  "CG": {
+   "giong": "Ngọc Linh",
+   "cao": 1.04,
+   "nhanh": 1.1,
+   "ma": [
+    "CG"
+   ],
+   "ten": [
+    "Cô giáo"
+   ]
+  },
+  "HX": {
+   "giong": "Thanh Bình",
+   "cao": 0.96,
+   "nhanh": 1.14,
+   "ma": [
+    "HX",
+    "HXN"
+   ],
+   "ten": [
+    "Ông hàng xóm"
+   ]
+  },
+  "BC": {
+   "giong": "Quỳnh Anh",
+   "cao": 0.94,
+   "nhanh": 1.16,
+   "ma": [
+    "BC",
+    "BR"
+   ],
+   "ten": [
+    "Bà bán"
+   ]
+  },
+  "TR": {
+   "giong": "Xuân Vĩnh",
+   "cao": 0.92,
+   "nhanh": 1.08,
+   "ma": [
+    "TR",
+    "BV"
+   ],
+   "ten": [
+    "Bác trưởng thôn",
+    "Bác bảo vệ"
+   ]
+  },
+  "NAM": {
+   "giong": "Hải Đăng",
+   "cao": 1.0,
+   "nhanh": 1.12,
+   "ma": [],
+   "ten": []
+  },
+  "NU": {
+   "giong": "Trúc Ly",
+   "cao": 1.0,
+   "nhanh": 1.1,
+   "ma": [],
+   "ten": []
+  },
+  "THAN": {
+   "giong": "Thái Sơn",
+   "cao": 0.72,
+   "nhanh": 1.1,
+   "hieu": "nhay",
+   "ma": [],
+   "ten": [
+    "Than"
+   ]
+  },
+  "THAY": {
+   "giong": "Thiện Minh",
+   "cao": 0.86,
+   "nhanh": 1.02,
+   "ma": [],
+   "ten": [
+    "Sư phụ",
+    "Cụ",
+    "Lão"
+   ]
+  },
+  "BUA": {
+   "giong": "Thái Sơn",
+   "cao": 0.8,
+   "nhanh": 1.12,
+   "ma": [],
+   "ten": [
+    "Bác Búa"
+   ]
+  },
+  "KHI": {
+   "giong": "Adam bựa",
+   "cao": 1.22,
+   "nhanh": 1.2,
+   "ma": [],
+   "ten": [
+    "Tôn Ngộ Không"
+   ]
+  },
+  "QUAI": {
+   "giong": "Minh Triết",
+   "cao": 0.7,
+   "nhanh": 1.08,
+   "hieu": "vang",
+   "ma": [],
+   "ten": []
+  },
+  "ROBOT": {
+   "giong": "Mai Anh",
+   "cao": 1.0,
+   "nhanh": 1.12,
+   "hieu": "robot",
+   "ma": [],
+   "ten": [
+    "Robot"
+   ]
+  },
+  "ROBOTB": {
+   "giong": "Minh Đức",
+   "cao": 0.86,
+   "nhanh": 1.1,
+   "hieu": "robot",
+   "ma": [],
+   "ten": [
+    "Robot"
+   ]
+  },
+  "NHI": {
+   "giong": "Mỹ Duyên",
+   "cao": 1.42,
+   "nhanh": 1.14,
+   "ma": [],
+   "ten": []
+  },
+  "BE": {
+   "giong": "Thục Đoan",
+   "cao": 1.36,
+   "nhanh": 1.08,
+   "ma": [],
+   "ten": []
+  },
+  "PHU": {
+   "giong": "Mỹ Duyên",
+   "cao": 1.0,
+   "nhanh": 1.06,
+   "ma": [],
+   "ten": []
+  },
+  "VUA": {
+   "giong": "Đức Trí",
+   "cao": 0.88,
+   "nhanh": 1.04,
+   "hieu": "vang",
+   "ma": [
+    "VU",
+    "QU"
+   ],
+   "ten": [
+    "Nhà vua",
+    "Ông quan"
+   ]
+  },
+  "MC": {
+   "giong": "Minh Triết",
+   "cao": 1.0,
+   "nhanh": 1.18,
+   "ma": [],
+   "ten": []
+  },
+  "BI2": {
+   "giong": "MC",
+   "cao": 1.1,
+   "nhanh": 1.06,
+   "ma": [],
+   "ten": [
+    "Bi"
+   ]
+  },
+  "BIMO": {
+   "giong": "MC",
+   "cao": 1.14,
+   "nhanh": 1.0,
+   "ma": [],
+   "ten": [
+    "Bi bản in mờ"
+   ]
+  },
+  "BIDAM": {
+   "giong": "MC",
+   "cao": 0.88,
+   "nhanh": 1.14,
+   "ma": [],
+   "ten": [
+    "Bi bản in đậm"
+   ]
+  },
+  "BITT": {
+   "giong": "MC",
+   "cao": 1.05,
+   "nhanh": 1.12,
+   "ma": [],
+   "ten": [
+    "Bi tổ trưởng"
+   ]
+  }
  }
 }
