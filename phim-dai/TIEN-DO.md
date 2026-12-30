@@ -25,6 +25,6 @@ Bảng này do máy đọc thư mục mà viết ra. "Dài" lấy theo phụ đ�
 | 17 | 054 | Nếu Bi Nuôi Rồng Con Thì Quán Bún Khỏi Mua Gas | có | chưa | chưa | chưa |  |
 | 18 | 081 | Nếu Người Ngoài Hành Tinh Bắt Bi Thì Hôm Sau Họ Xin Trả Lại | có | chưa | chưa | chưa |  |
 | 19 | 011 | Nếu Bi Thành Siêu Nhân Thì Cả Làng Chỉ Nhờ Đuổi Gà | có | chưa | chưa | chưa |  |
-| 20 | 002 | Nếu Bi Biết Tàng Hình Thì Cả Làng Chỉ Thấy Đôi Dép Tổ Ong | có | chưa | chưa | chưa |  |
+| 20 | 002 | Nếu Bi Biết Tàng Hình Thì Cả Làng Chỉ Thấy Đôi Dép Tổ Ong | có | có | có | có | 10:03 |
 
-Đã dựng xong 6/20 phim lô 1. Video MP4 gửi riêng, không nằm trong repo.
+Đã dựng xong 7/20 phim lô 1. Video MP4 gửi riêng, không nằm trong repo.
