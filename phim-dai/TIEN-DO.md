@@ -24,7 +24,7 @@ Bảng này do máy đọc thư mục mà viết ra. "Dài" lấy theo phụ đ�
 | 16 | 075 | Nếu Bi Đến Năm 3026 Thì Bị Trưng Trong Bảo Tàng | có | chưa | chưa | chưa |  |
 | 17 | 054 | Nếu Bi Nuôi Rồng Con Thì Quán Bún Khỏi Mua Gas | có | chưa | chưa | chưa |  |
 | 18 | 081 | Nếu Người Ngoài Hành Tinh Bắt Bi Thì Hôm Sau Họ Xin Trả Lại | có | chưa | chưa | chưa |  |
-| 19 | 011 | Nếu Bi Thành Siêu Nhân Thì Cả Làng Chỉ Nhờ Đuổi Gà | có | chưa | chưa | chưa |  |
+| 19 | 011 | Nếu Bi Thành Siêu Nhân Thì Cả Làng Chỉ Nhờ Đuổi Gà | có | có | có | có | 10:27 |
 | 20 | 002 | Nếu Bi Biết Tàng Hình Thì Cả Làng Chỉ Thấy Đôi Dép Tổ Ong | có | có | có | có | 10:03 |
 
-Đã dựng xong 10/20 phim lô 1. Video MP4 gửi riêng, không nằm trong repo.
+Đã dựng xong 11/20 phim lô 1. Video MP4 gửi riêng, không nằm trong repo.
