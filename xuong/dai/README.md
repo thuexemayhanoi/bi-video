@@ -11,6 +11,7 @@ Mỗi phim là một tệp chữ `phim-dai/phim-XXX/kich-ban.txt`. Máy đọc t
 5. `quay.mjs` quay từng khung bằng three.js (dùng chung nhân vật, bối cảnh với `xuong/`).
 6. `ghep.py` ghép hình với tiếng, cân độ to -14 LUFS.
 7. `kiem.sh` đo thời lượng, số khung, độ to, tìm khung đen và đoạn đứng hình, xuất `bang.jpg` để xem nhanh.
+8. `python3 xuong/dai/soat.py` soát SRT, JPG, JSON của mọi phim trong `phim-dai/`: độ dài tiêu đề, thẻ, phụ đề chồng nhau, cỡ ảnh bìa, cờ nội dung AI, giờ màn kết.
 
 ## Dựng bằng máy GitHub
 
@@ -44,3 +45,4 @@ can | ME.noi.gi | {ME} Câu nói của mẹ.
 - Khóc có nước mắt: `dung.khoc`, `noi.khoc`, `om.khoc`. Buồn lặng: `khoc.buon`. Rưng rưng mà cười: `khoc.cm`.
 - Ôm nhau là `om` (hai người đứng cách nhau khoảng .5); `omb` là cười ôm bụng.
 - Trời tối ngoài sân phải dùng `~dem`.
+- Số trong thẻ `[[so:…]]` chạy đếm từ 0 lên trong khoảng 1 giây đầu; viết kiểu Việt `1.000`, `13.500`. Khi xem lại phim, dừng ở giây thứ ba của thẻ để đọc số cuối cùng.
