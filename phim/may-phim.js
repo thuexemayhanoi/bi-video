@@ -6,8 +6,9 @@ import {SV} from '../tai-san/kho/con-vat.js';
 import {DONGTAC,BIEUCAM} from '../tai-san/kho/nhan-vat.js';
 import {veMat} from '../tai-san/kho/nguoi.js';
 import {vat} from '../tai-san/kho/boi-canh.js';
-import {hat,chu3D,quang} from '../tai-san/kho/hieu-ung.js';
-export {L,vat,hat,chu3D,quang,SV};
+import {hat,chu3D,quang,HU} from '../tai-san/kho/hieu-ung.js';
+import {NLUC,DIEN} from '../tai-san/kho/dai/kho-dai.js';   // nối 1.434 món hình của kho phim dài vào các bảng tra
+export {L,vat,hat,chu3D,quang,SV,HU,NLUC,DIEN};
 export const {THREE,dung,rng}=L;
 export const {sin,cos,PI,min,max,abs}=Math;
 export const V=(x=0,y=0,z=0)=>new THREE.Vector3(x,y,z);
@@ -18,7 +19,7 @@ const cau=new THREE.SphereGeometry(1,20,14);
 export class Nv{
  constructor(sc,ten,x=0,z=0,ry=0){this.p=VAI[ten]();this.J=this.p.J;this.ti=this.J.dau.getWorldPosition(V()).y/1.03;this.g=new THREE.Group();this.q=new THREE.Group();this.tam=.85*this.ti;this.q.position.y=this.tam;this.q.add(this.p.g);this.p.g.position.y=-this.tam;this.g.add(this.q);this.g.position.set(x,0,z);this.g.rotation.y=ry;sc.add(this.g);this.k=new Map();this.b=new THREE.Mesh(cau,bong);this.b.visible=false;this.J.dau.add(this.b);}
  mat(ten){if(this.m===ten)return this;this.m=ten;const v=this.J.matVe;if(!this.k.has(ten)){const e=typeof ten==='string'?MAT[ten]:ten;this.k.set(ten,L.tex(veMat({...(this.p.o?.mat||{}),matKieu:undefined,vui:false,them:[],...e})));if(!this.rieng){v.material=v.material.clone();this.rieng=1;}}v.material.map=this.k.get(ten);v.material.needsUpdate=true;return this;}
- dien(ten,t,giuMat){const r=DONGTAC[ten](this.J,t)||{};const g=this.p.g;g.position.set(r.x||0,(r.y||0)-this.tam,r.z||0);g.rotation.set(r.rx||0,0,r.rz||0);this.q.rotation.set(0,0,0);if(typeof r.cam==='string'&&!giuMat)this.mat(r.cam);return this;}
+ dien(ten,t,giuMat){const r=DONGTAC[ten](this.J,t)||{};const g=this.p.g;g.position.set(r.x||0,(r.y||0)-this.tam,r.z||0);g.rotation.set(r.rx||0,r.ry||0,r.rz||0);this.q.rotation.set(0,0,0);if(typeof r.cam==='string'&&!giuMat)this.mat(r.cam);return this;}
  the(o){for(const k in o)this.J[k].rotation.set(...o[k]);return this;}
  // ngủ bay: y là cao độ tâm người; kieu 'dung' nghiêng nghiêng, 'nam' nằm nghiêng quay mặt ra, 'sap' úp xuống đất
  bay(t,y,kieu='dung',s=1){DONGTAC['lơ lửng'](this.J,t);this.p.g.position.set(0,-this.tam,0);this.p.g.rotation.set(0,0,0);const a=sin(t*1.7),b=sin(t*1.1+1);
@@ -40,6 +41,8 @@ export class Canh{
  xoa(){for(const c of[...this.g.children]){this.g.remove(c);if(c.isInstancedMesh)c.dispose();else c.traverse(m=>m.isMesh&&m.userData.tam&&m.geometry.dispose());}}
  nhin(o,n,f=42,nghieng=0,t=0,tho=1){const c=this.cam;c.position.set(o[0]+.018*tho*sin(t*1.9),o[1]+.014*tho*sin(t*2.6+1),o[2]);c.fov=f;c.up.set(0,1,0);c.lookAt(n[0]+.010*tho*sin(t*2.3+2),n[1]+.010*tho*sin(t*1.7),n[2]);if(nghieng)c.rotateZ(nghieng);c.updateProjectionMatrix();}
  day(a,b,vong=.3,r=.018,m='#d9a860'){const c=a.clone().lerp(b,.5);c.y-=vong;const e=new THREE.Mesh(new THREE.TubeGeometry(new THREE.QuadraticBezierCurve3(a,c,b),24,r,6),this.md??=new THREE.MeshStandardMaterial({color:m,roughness:.9}));e.castShadow=true;e.userData.tam=1;this.g.add(e);}
+ // hiệu ứng, năng lực hoặc cảnh diễn trong kho, gọi mỗi khung theo u 0..1. o: {x,y,z,k,ry, khongNguoi:true nếu phim đã có diễn viên riêng}
+ hieu(ten,u,o={}){const f=HU[ten]||NLUC[ten]||DIEN[ten];if(!f)throw Error('không có hiệu ứng '+ten);const K=(this.nhoHieu??=new Map()),k=ten+(o.i||0);if(!K.has(k))K.set(k,new Map());const S={nho:K.get(k),g:new THREE.Group(),p:null,phim:true,khongNguoi:o.khongNguoi};S.g.position.set(o.x||0,o.y||0,o.z||0);S.g.rotation.y=o.ry||0;S.g.scale.setScalar(o.k||1);f.ve(kep(u),S);this.g.add(S.g);return S;}
  z(i,p,t,k=1){while(this.zs.length<=i){const L3=[0,1,2].map(j=>{const c=chu3D('Z',['#ffffff','#bfe0ff','#ffe9a8'][j],{co:.42,day:.06,long:['#6a8af0','#5a7ae0','#ffb23e'][j]});this.sc.add(c);return c;});this.zs.push(L3);}this.zs[i].forEach((c,j)=>{const u=(t*.55+j/3)%1;c.position.set(p.x+(.18+u*.42+.07*sin(u*8))*k,p.y+(.1+u*.95)*k,p.z+.15);c.quaternion.copy(this.cam.quaternion);c.rotateZ(-.2+.3*sin(u*6+j));c.scale.setScalar(k*(.55+u*.75)*(u<.15?u/.15+.01:u>.85?(1-u)/.15+.01:1));});}
  bui(u,x,y,z,n=26,R=1.2,cao=.5,m='#e6cf9c',sd=3,co=1){if(u<=0||u>=1)return;const M=new THREE.MeshStandardMaterial({roughness:1,transparent:true,opacity:.95*(1-u*u)});hat(this,n,cau,M,(i,r)=>{const a=r()*6.28,k=.35+r()*.65,e=1-(1-u)**2.6;return{p:[x+cos(a)*R*k*e,y+.08+cao*e*(.2+r()),z+sin(a)*R*k*e],s:co*(.06+r()*.10)*(.5+e*1.1),c:m};},sd);}
  manh(u,x,y,z,n=30,m=['#e9c96f','#d2a74a','#f4dc92'],sd=5,v=2.2){if(u<=0||u>=1)return;this.mm??=new THREE.MeshStandardMaterial({roughness:.9});hat(this,n,this.gb??=new THREE.BoxGeometry(1,1,1),this.mm,(i,r)=>{const a=r()*6.28,k=.4+r()*.9,h=1.2+r()*1.9;return{p:[x+cos(a)*v*k*u,max(.02,y+h*2*u-4.6*u*u),z+sin(a)*v*.8*k*u],s:[.20*(1-u*.4),.018,.03],r:[i+u*9,i*2,u*11],c:m[i%m.length]};},sd);}

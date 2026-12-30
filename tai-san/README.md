@@ -15,6 +15,35 @@
 
 Tên đầy đủ của từng mã: [danh-muc.json](danh-muc.json).
 
+## Kho phim dài: thêm 1.768 món cho 100 phim 16:9
+
+Danh sách và điểm từng món: [danh-muc-dai.json](danh-muc-dai.json), [qa-dai.csv](qa-dai.csv), hoặc trang "Tài sản mới" trong [file Excel](../phim-dai/BI_DEN_ROI_100_PHIM_DAI.xlsx). Tên không trùng với kho cũ.
+
+| Nhóm | Mã | Số món | QA trung bình | Bảng ảnh |
+|---|---|---:|---:|---|
+| Nhân vật | NV080–311 | 232 | 8,5 | [1](bang/dai-NV-1.jpg) · [2](bang/dai-NV-2.jpg) |
+| Con vật, sinh vật | SV025–070 | 46 | 8,3 | [1](bang/dai-SV-1.jpg) |
+| Trang phục | TP001–058 | 58 | 8,5 | [1](bang/dai-TP-1.jpg) |
+| Đạo cụ | DC232–606 | 375 | 8,3 | [1](bang/dai-DC-1.jpg) · [2](bang/dai-DC-2.jpg) · [3](bang/dai-DC-3.jpg) · [4](bang/dai-DC-4.jpg) |
+| Bối cảnh | BC087–355 | 269 | 8,5 | [1](bang/dai-BC-1.jpg) · [2](bang/dai-BC-2.jpg) · [3](bang/dai-BC-3.jpg) |
+| Năng lực (skill) | NL001–103 | 103 | 8,2 | [1](bang/dai-NL-1.jpg) |
+| Hiệu ứng | HU048–253 | 206 | 8,4 | [1](bang/dai-HU-1.jpg) · [2](bang/dai-HU-2.jpg) |
+| Động tác, máy quay, khung chữ | BK181–325 | 145 | 8,2 | [1](bang/dai-BK-1.jpg) · [2](bang/dai-BK-2.jpg) |
+| Tiếng | AT169–393 | 225 | 8,0 | [tệp](am/dai) |
+| Nhạc | NH001–109 | 109 | 8,0 | [tệp](am/dai) |
+
+Điểm hình do Claude chấm bằng mắt trên ảnh mẫu. Điểm tiếng và nhạc là điểm máy, tối đa 8, vì **chưa có người nghe**. Máy đo độ lớn, đỉnh, lặng đầu, cân hai tai, mối nối vòng, độ giống nhau giữa các bản, và cho một mô hình nghe thử xem có nhận ra đúng loại tiếng không.
+
+Mã dựng nằm ở `kho/dai/`. `phim/may-phim.js` đã nối sẵn, nên phim gọi theo tên như kho cũ:
+
+```js
+const c=new Canh('Phố giăng kín mạng bún'); c.cam.aspect=16/9;     // bối cảnh mới
+const n=c.nv('Bi Nhện, đồ ngủ kẻ ô',-.8,1,.2);                     // nhân vật mới
+c.hieu('Sợi bún căng rồi đứt',t/d,{x:.2,z:1.6});                   // hiệu ứng, năng lực, cảnh diễn mới, u từ 0 đến 1
+```
+
+Âm thanh: `python3 tai-san/am/cong-cu/dai/lam_dai.py AT184` sinh lại một tiếng, `NH` sinh lại cả 109 bản nhạc. `nghe_dai.py` cho máy nghe lại.
+
 ## QA: đạt từ 7/10
 
 Điểm từng món nằm ở [qa.csv](qa.csv) (mở bằng Excel). Món dưới 7 đã được làm lại, nên bảng hiện không còn món nào dưới 7.

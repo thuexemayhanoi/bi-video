@@ -1,5 +1,5 @@
 import json,collections,re,unicodedata
-DM=json.load(open('/home/claude/thuexemayhanoi/bi-video/tai-san/danh-muc.json'))
+DM=json.load(open(__import__('pathlib').Path(__file__).resolve().parents[2]/'tai-san/danh-muc.json',encoding='utf8'))
 LOAI=['Nhân vật','Con vật, sinh vật','Trang phục','Đạo cụ, đồ vật','Bối cảnh','Năng lực (skill)','Hiệu ứng hình','Động tác, máy quay','Khung hình, chữ','Tiếng động','Bài nhạc','Bộ ghép khác']
 K={'N':('NV',LOAI[0]),'S':('SV',LOAI[1]),'T':('TP',LOAI[2]),'D':('DC',LOAI[3]),'B':('BC',LOAI[4]),'P':('NL',LOAI[5]),'H':('HU',LOAI[6]),'M':('BK',LOAI[7]),'G':('BK',LOAI[8]),'A':('AT',LOAI[9]),'K':('NH',LOAI[10])}
 def loaikho(x):

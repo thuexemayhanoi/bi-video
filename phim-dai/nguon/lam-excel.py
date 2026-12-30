@@ -71,9 +71,9 @@ def trang(ws,ngang=True,lap='1:1'):
     ws.sheet_properties.pageSetUpPr.fitToPage=True
     if lap: ws.print_title_rows=lap
 wb=Workbook(); N=len(rows)+1; NL=len(lai)+1; NK=len(KHO)+1; NM=101
-R=lambda c:f"'Cần dựng mới'!${c}$2:${c}${N}"
+R=lambda c:f"'Tài sản mới'!${c}$2:${c}${N}"
 L=lambda c:f"'Dùng lại từ kho'!${c}$2:${c}${NL}"
-Q=lambda c:f"'Kho đang có'!${c}$2:${c}${NK}"
+Q=lambda c:f"'Kho cũ'!${c}$2:${c}${NK}"
 T=lambda c:f"'100 chủ đề'!${c}$2:${c}${NM}"
 muc=lambda ws,r,t:setattr(ws.cell(r,1,t),'font',f(bold=True,size=12,color=MAU))
 def tong(ws,r,a,cols,het):
@@ -81,20 +81,20 @@ def tong(ws,r,a,cols,het):
     for c in cols: ws[f'{c}{r}']=f'=SUM({c}{a}:{c}{r-1})'; ws[f'{c}{r}'].number_format='#,##0'
     for j in range(1,het+1): c=ws.cell(r,j); c.font=f(bold=True); c.border=TREN; c.fill=NEN
 ws=wb.active; ws.title='Tổng kết'; ws.sheet_view.showGridLines=False
-ws['A1']='100 chủ đề phim dài "Nếu Bi… Thì…" và thống kê tài sản'; ws['A1'].font=f(bold=True,size=15,color=MAU)
+ws['A1']='100 chủ đề phim dài "Nếu Bi… Thì…" và kho tài sản'; ws['A1'].font=f(bold=True,size=15,color=MAU)
 ws['A2']='Kênh Bi Đến Rồi. Phim ngang 16:9, dài 12 đến 18 phút.'; ws['A2'].font=f(color='595959')
-for i,(a,x) in enumerate([('Số chủ đề',f"=COUNT({T('A')})"),('Món phải dựng mới',f"=COUNTA({R('A')})"),('Trong đó bắt buộc',f'=COUNTIFS({R("F")},"Bắt buộc")'),('Trong đó thêm cho đa dạng',f'=COUNTIFS({R("F")},"Đa dạng")'),('Món cũ lấy ra dùng lại',f"=COUNTA({L('A')})"),('Kho đang có',f"=COUNTA({Q('A')})"),('Đã dựng xong',f'=COUNTIFS({R("H")},"Xong")')],4):
-    ws.cell(i,1,a).font=f(); c=ws.cell(i,2,x); c.font=f(bold=True,size=12); c.number_format='#,##0'; c.alignment=Alignment(horizontal='right')
+for i,(a,x) in enumerate([('Số chủ đề',f"=COUNT({T('A')})"),('Món mới cho 100 phim',f"=COUNTA({R('A')})"),('Trong đó bắt buộc',f'=COUNTIFS({R("F")},"Bắt buộc")'),('Trong đó thêm cho đa dạng',f'=COUNTIFS({R("F")},"Đa dạng")'),('Món cũ lấy ra dùng lại',f"=COUNTA({L('A')})"),('Kho cũ',f"=COUNTA({Q('A')})"),('Đã dựng xong',f'=COUNTIFS({R("H")},"Xong")'),('Điểm QA trung bình',f'=AVERAGE({R("I")})'),('Điểm QA thấp nhất',f'=MIN({R("I")})')],4):
+    ws.cell(i,1,a).font=f(); c=ws.cell(i,2,x); c.font=f(bold=True,size=12); c.number_format='0.0' if 'Điểm' in a else '#,##0'; c.alignment=Alignment(horizontal='right')
     for j in(1,2): ws.cell(i,j).fill=NEN; ws.cell(i,j).border=O
-r=12; muc(ws,r,'Theo loại món'); r+=1
-head(ws,r,['Loại','Riêng từng phim','Dùng chung','Tổng dựng mới','Bắt buộc','Dùng lại từ kho','Kho đang có','Kho sau khi dựng']); a0=r+1
+r=14; muc(ws,r,'Theo loại món'); r+=1
+head(ws,r,['Loại','Riêng từng phim','Dùng chung','Món mới','Bắt buộc','Dùng lại từ kho','Kho cũ','Kho hiện có','Đã xong','QA trung bình','QA thấp nhất']); a0=r+1
 for t in LOAI:
     r+=1
-    v=[t,f'=D{r}-C{r}',f'=COUNTIFS({R("C")},A{r},{R("D")},"Dùng chung")',f'=COUNTIFS({R("C")},A{r})',f'=COUNTIFS({R("C")},A{r},{R("F")},"Bắt buộc")',f'=COUNTIFS({L("C")},A{r})',f'=COUNTIFS({Q("C")},A{r})',f'=D{r}+G{r}']
-    for j,x in enumerate(v,1): c=ws.cell(r,j,x); c.font=f(bold=j==4); c.border=O; c.number_format='#,##0'
-r+=1; tong(ws,r,a0,'BCDEFGH',8)
+    v=[t,f'=D{r}-C{r}',f'=COUNTIFS({R("C")},A{r},{R("D")},"Dùng chung")',f'=COUNTIFS({R("C")},A{r})',f'=COUNTIFS({R("C")},A{r},{R("F")},"Bắt buộc")',f'=COUNTIFS({L("C")},A{r})',f'=COUNTIFS({Q("C")},A{r})',f'=D{r}+G{r}',f'=COUNTIFS({R("C")},A{r},{R("H")},"Xong")',f'=IF(D{r}=0,"–",AVERAGEIFS({R("I")},{R("C")},A{r}))',f'=IF(D{r}=0,"–",_xlfn.MINIFS({R("I")},{R("C")},A{r}))']
+    for j,x in enumerate(v,1): c=ws.cell(r,j,x); c.font=f(bold=j==4); c.border=O; c.number_format='0.0' if j>9 else '#,##0'; c.alignment=Alignment(horizontal='right' if j>1 else 'left')
+r+=1; tong(ws,r,a0,'BCDEFGHI',11); ws[f'J{r}']=f'=AVERAGE({R("I")})'; ws[f'K{r}']=f'=MIN({R("I")})'; ws[f'J{r}'].number_format=ws[f'K{r}'].number_format='0.0'
 r+=3; ws.row_breaks.append(Break(id=r-1)); muc(ws,r,'Theo lô 10 phim'); r+=1
-head(ws,r,['Lô','Số phim','Tổng dựng mới','Bắt buộc','Số phút phim','Phim, xếp theo thứ tự làm']); ws.merge_cells(start_row=r,start_column=6,end_row=r,end_column=8); b0=r+1
+head(ws,r,['Lô','Số phim','Món mới','Bắt buộc','Số phút phim','Phim, xếp theo thứ tự làm']); ws.merge_cells(start_row=r,start_column=6,end_row=r,end_column=8); b0=r+1
 for l in range(1,11):
     r+=1; ps=sorted((n for n in I if lo[n]==l),key=thutu.get)
     for j,x in enumerate([l,f'=COUNTIFS({T("D")},A{r})',f'=COUNTIFS({R("G")},A{r})',f'=COUNTIFS({R("G")},A{r},{R("F")},"Bắt buộc")',f'=SUMIFS({T("O")},{T("D")},A{r})',', '.join(map(str,ps))],1):
@@ -104,10 +104,11 @@ for l in range(1,11):
 r+=1; tong(ws,r,b0,'BCDE',8)
 r+=3; muc(ws,r,'Cách đọc bảng')
 for t in ['Bắt buộc: thiếu món đó thì phim không kể được luật chính. Đa dạng: có thêm thì phim đỡ lặp hình, cần gấp thì bớt được.',
- 'Chỗ để điền: cột Trạng thái ở trang "Cần dựng mới" (Chưa dựng, Đang dựng, Xong). Đổi ở đó thì các con số ở trang này tự tính lại.',
+ 'Trang "Tài sản mới" ghi điểm từng món, cách chấm và tên tệp trong repo bi-video. Đổi cột Trạng thái hoặc Điểm QA ở đó thì các con số ở trang này tự tính lại.',
+ 'Hình: Claude chấm bằng mắt trên ảnh mẫu, máy đo kiểm lỗi dựng. Tiếng và nhạc: chỉ có máy đo, chưa có người nghe, nên tối đa 8 điểm.',
  'Mỗi lô có đủ 10 nhóm, nên 10 phim liền nhau không giống nhau. Lô 1 và lô 2 có đủ các ý chủ kênh đã nêu.',
- 'Dòng nền vàng là phim lô 1, nên làm trước. Dòng nền xanh nhạt ở trang "Cần dựng mới" là món dùng chung.',
- 'Lô 1 nặng hơn các lô sau vì phải dựng gần hết đồ dùng chung. Món dùng chung chỉ đếm một lần.',
+ 'Dòng nền vàng là phim lô 1, nên làm trước. Dòng nền xanh nhạt ở trang "Tài sản mới" là món dùng chung.',
+ 'Món dùng chung chỉ đếm một lần, xếp vào lô đầu tiên cần tới nó.',
  'Đồ đứng tên một phim vẫn dùng lại được cho phim khác khi viết kịch bản.',
  'Danh sách dùng lại từ kho là mức tối thiểu. Hiệu ứng, máy quay, tiếng động cũ dùng tự do nên không liệt kê.',
  'Đã chạy thử 86 bối cảnh cũ ở khung ngang: không cảnh nào lỗi hay hở mép, nên không phải dựng lại.',
@@ -115,7 +116,7 @@ for t in ['Bắt buộc: thiếu món đó thì phim không kể được luật
  'Điểm hài, điểm hình (1 đến 10) và mức dễ tìm là đánh giá của Claude, không phải số đo lượt xem hay lượt tìm.',
  'Giọng kể vẫn là giọng Bi đang dùng, không tính vào tài sản.']:
     r+=1; c=ws.cell(r,1,'• '+t); c.font=f(); c.alignment=W; ws.merge_cells(start_row=r,start_column=1,end_row=r,end_column=8); ws.row_dimensions[r].height=14*math.ceil(len(t)/140)+3
-cot(ws,(30,15,14,15,13,15,14,17)); trang(ws,True,None)
+cot(ws,(30,15,14,13,13,15,12,14,11,12,12)); trang(ws,True,None)
 # --- 100 chủ đề
 ws=wb.create_sheet('100 chủ đề')
 C=['Phim','Tên video','Nhóm','Lô','Thứ tự làm','Món mới','Bắt buộc','Dùng lại','Skill của Bi','Luật kỳ lạ','Cảnh mở (15 giây đầu)','Leo thang','Cái giá','Gỡ rối và cú lật','Phút','Câu chốt','Chữ trên bìa','Kiểu kết','Điểm hài','Điểm hình','Dễ tìm','Số liệu thật','Lưu ý']
@@ -147,17 +148,21 @@ i=102; ws.cell(i,2,'Tổng món riêng')
 for j in range(4,nc+2): ws.cell(i,j,f'=SUM({CL(j)}2:{CL(j)}{NM})').alignment=Alignment(horizontal='center'); ws.cell(i,j).number_format='#,##0'
 for j in range(1,nc+4): c=ws.cell(i,j); c.font=f(bold=True); c.border=TREN; c.fill=NEN
 cot(ws,(7,50,6)+(11,)*len(MOI)+(12,13,12)); ws.row_dimensions[1].height=46; ws.freeze_panes='C2'; ws.auto_filter.ref=f'A1:{CL(nc+3)}{NM}'; trang(ws)
-# --- Cần dựng mới
-ws=wb.create_sheet('Cần dựng mới'); head(ws,1,['Mã','Tên món','Loại','Phim','Dùng cho phim','Mức','Lô','Trạng thái'])
+# --- Tài sản mới
+import pathlib; TS=pathlib.Path(__file__).resolve().parents[2]/'tai-san'; QA={x['ma']:x for x in json.load(open(TS/'qa-dai.json',encoding='utf8'))}; assert {x[0] for x in rows}=={*QA},'mã trong bảng và trong kho phải khớp'
+assert all(QA[x[0]]['ten']==x[1] for x in rows)
+ws=wb.create_sheet('Tài sản mới'); head(ws,1,['Mã','Tên món','Loại','Phim','Dùng cho phim','Mức','Lô','Trạng thái','Điểm QA','Cách chấm','Tệp'])
 for i,x in enumerate(rows,2):
+    q=QA[x[0]]; x=[*x[:7],'Xong' if q['diem']>=7 else 'Đang dựng',q['diem'],q['cach_cham'][0].upper()+q['cach_cham'][1:],q['tep']]
     for j,v in enumerate(x,1):
-        c=ws.cell(i,j,v); c.font=f(); c.border=O; c.alignment=G if j in(4,6,7,8) else W
+        c=ws.cell(i,j,v); c.font=f(); c.border=O; c.alignment=G if j in(4,6,7,8,9) else W
+        if j==9: c.number_format='0.0'
         if x[3]=='Dùng chung': c.fill=NEN
     ws.row_dimensions[i].height=13.5*max(math.ceil(len(x[1])*1.1/54),math.ceil(len(x[4] or '')*1.05/36),1)+3
 dv=DataValidation(type='list',formula1='"Chưa dựng,Đang dựng,Xong"',allow_blank=True); ws.add_data_validation(dv); dv.add(f'H2:H{N}')
 ws.conditional_formatting.add(f'H2:H{N}',FormulaRule(formula=['$H2="Xong"'],fill=PatternFill('solid',bgColor='C6EFCE'),font=Font(color='006100')))
 ws.conditional_formatting.add(f'H2:H{N}',FormulaRule(formula=['$H2="Đang dựng"'],fill=PatternFill('solid',bgColor='FFEB9C'),font=Font(color='7F6000')))
-cot(ws,(10,54,22,13,36,11,7,14)); ws.freeze_panes='C2'; ws.auto_filter.ref=f'A1:H{N}'; trang(ws)
+cot(ws,(10,54,22,13,36,11,7,14,10,30,30)); ws.freeze_panes='C2'; ws.auto_filter.ref=f'A1:K{N}'; trang(ws)
 # --- Dùng lại
 ws=wb.create_sheet('Dùng lại từ kho'); head(ws,1,['Mã','Tên món','Loại','Số phim dùng','Phim'])
 for i,(m,p) in enumerate(sorted(lai.items(),key=lambda z:(-len(z[1]),z[0])),2):
@@ -166,7 +171,7 @@ for i,(m,p) in enumerate(sorted(lai.items(),key=lambda z:(-len(z[1]),z[0])),2):
     ws.row_dimensions[i].height=13.5*math.ceil(len(s)*1.05/70)+3
 cot(ws,(10,34,20,10,70)); ws.freeze_panes='A2'; ws.auto_filter.ref=f'A1:E{NL}'; trang(ws,False)
 # --- Kho
-ws=wb.create_sheet('Kho đang có'); head(ws,1,['Mã','Tên món','Loại','Dùng lại đợt này'])
+ws=wb.create_sheet('Kho cũ'); head(ws,1,['Mã','Tên món','Loại','Dùng lại đợt này'])
 for i,m in enumerate(sorted(KHO,key=lambda m:(LOAI.index(KHO[m][1]),m)),2):
     for j,v in enumerate([m,KHO[m][0],KHO[m][1],f'=IF(COUNTIFS({L("A")},A{i})>0,"Có","")'],1): c=ws.cell(i,j,v); c.font=f(); c.border=O; c.alignment=G if j==4 else W
     ws.row_dimensions[i].height=13.5*math.ceil(len(KHO[m][0])*1.05/56)+3
@@ -203,6 +208,6 @@ for k,t,u in NG:
     ws.row_dimensions[r].height=13.5*max(math.ceil(len(t)*1.1/44),sum(math.ceil(len(z)*1.15/70) for z in u.split(' ; ')))+4
 r+=2; c=ws.cell(r,1,'Các phim còn lại chưa gắn số liệu. Khi viết kịch bản, câu nào nói như sự thật thì tra nguồn trước.'); c.font=f(); 
 cot(ws,(32,9,44,70)); trang(ws,True,None)
-OUT='Bi Den Roi - 100 chu de phim dai va tai san.xlsx'; wb.save(OUT); json.dump({'rows':rows,'lo':lo,'thutu':thutu},open('ket-qua.json','w'),ensure_ascii=False)
+OUT=str(pathlib.Path(__file__).resolve().parent.parent/'BI_DEN_ROI_100_PHIM_DAI.xlsx'); wb.save(OUT); json.dump({'rows':rows,'lo':lo,'thutu':thutu},open('ket-qua.json','w'),ensure_ascii=False)
 Z=collections.Counter; print(len(rows),Z(x[5] for x in rows),sorted(Z(x[6] for x in rows).items()),Z(x[2] for x in rows),'lại',len(lai),'chung',sum(x[3]=='Dùng chung' for x in rows))
 for l in range(1,11): print(l,[(n,I[n][10][0]) for n in sorted((n for n in I if lo[n]==l),key=thutu.get)])
