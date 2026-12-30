@@ -65,7 +65,7 @@ BC149,Bối cảnh,Cánh đồng có vòng tròn lúa,81,Đa dạng,7.5,mắt + 
 BC150,Bối cảnh,Phố trong tâm bão,11,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC150.webp
 BC151,Bối cảnh,Trụ sở siêu nhân trong chuồng gà cũ,11,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC151.webp
 BC152,Bối cảnh,Tiệm sửa xe lúc nửa đêm,2,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC152.webp
-BC153,Bối cảnh,Kho bột mì của lò bánh,2,Đa dạng,0.0,lỗi dựng,LÀM LẠI,tai-san/anh-mau/BC153.webp
+BC153,Bối cảnh,Kho bột mì của lò bánh,2,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC153.webp
 BC154,Bối cảnh,Rừng cổ thụ ban đêm,chung,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC154.webp
 BC155,Bối cảnh,Bãi thi đấu giáp của huyện,13,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC155.webp
 BC156,Bối cảnh,Xưởng làm giáp giữa đêm,13,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC156.webp
@@ -268,6 +268,151 @@ BC352,Bối cảnh,Sân khấu giải toàn quốc,30,Bắt buộc,9.0,mắt + m
 BC353,Bối cảnh,Chân đê nứt trong đêm,5,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC353.webp
 BC354,Bối cảnh,Bên trong lỗ tai Bi (cảnh tưởng tượng),5,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC354.webp
 BC355,Bối cảnh,Tổ muỗi trong bụi chuối,5,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC355.webp
+BK181,"Động tác, máy quay",Máy bay lướt toàn cảnh,chung,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK181.webp
+BK182,"Động tác, máy quay",Máy xoay vòng lúc cao trào,chung,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK182.webp
+BK183,"Động tác, máy quay",Bay theo nhân vật,chung,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK183.webp
+BK184,"Động tác, máy quay",Chia đôi màn hình,chung,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK184.webp
+BK185,"Động tác, máy quay",Nhảy ngày: ghép nhanh cảnh luyện tập,chung,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK185.webp
+BK186,"Động tác, máy quay","Bay, lượn, hạ cánh",chung,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK186.webp
+BK187,"Động tác, máy quay",Bộ thế võ cơ bản (6 thế),chung,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK187.webp
+BK188,"Động tác, máy quay",Xếp hàng dài,chung,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK188.webp
+BK189,"Động tác, máy quay",Đứng hình rồi quay đầu nhìn máy,chung,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK189.webp
+BK190,"Động tác, máy quay",Cãi nhau tay chỉ tay,chung,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK190.webp
+BK191,"Động tác, máy quay",Bật khóc rồi cười,chung,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK191.webp
+BK192,"Động tác, máy quay",Ngồi ăn cả nhà quanh mâm,chung,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK192.webp
+BK193,"Động tác, máy quay","Bế, cõng, dắt tay",chung,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK193.webp
+BK194,"Động tác, máy quay","Đứng tấn, giữ thăng bằng",chung,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK194.webp
+BK195,"Động tác, máy quay","Trượt chân, ngã ngửa",chung,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK195.webp
+BK196,"Động tác, máy quay",Giơ tay phát biểu,chung,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK196.webp
+BK197,"Khung hình, chữ","Tên phim mở đầu kiểu ""Nếu Bi… Thì…""",chung,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK197.webp
+BK198,"Khung hình, chữ",Thẻ chương,chung,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK198.webp
+BK199,"Khung hình, chữ",Chữ chạy và nhãn to cho khung ngang,chung,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK199.webp
+BK200,"Khung hình, chữ",Khuôn ảnh bìa ngang 1280×720,chung,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK200.webp
+BK201,"Khung hình, chữ",Màn hình kết thúc 3 thành phần của Bi Đến Rồi,chung,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK201.webp
+BK202,"Khung hình, chữ",Khung số liệu có ghi nguồn,chung,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK202.webp
+BK203,"Khung hình, chữ","Dòng nhắc ""Đừng làm theo ở nhà""",chung,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK203.webp
+BK204,"Khung hình, chữ","Nhãn ""Nhân vật tưởng tượng, giọng AI""",chung,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK204.webp
+BK205,"Động tác, máy quay",Tay tự làm trái ý chủ,51,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK205.webp
+BK206,"Động tác, máy quay",Bò trên trần,12,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK206.webp
+BK207,"Động tác, máy quay",Đu dây lộn vòng,12,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK207.webp
+BK208,"Động tác, máy quay",Trăm người dạ cùng lúc,61,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK208.webp
+BK209,"Động tác, máy quay",Đẩy bát cho nhau thành vòng,61,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK209.webp
+BK210,"Động tác, máy quay",Nhào lộn cân đẩu vân,93,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK210.webp
+BK211,"Động tác, máy quay",Múa gậy,93,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK211.webp
+BK212,"Động tác, máy quay",Bi này bắt chước Bi kia,72,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK212.webp
+BK213,"Động tác, máy quay",Nhảy lên đập đầu,87,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK213.webp
+BK214,"Động tác, máy quay",Bị điều khiển giật cục,87,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK214.webp
+BK215,"Động tác, máy quay","Bộ đòn đấm thẳng, móc, né",21,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK215.webp
+BK216,"Động tác, máy quay",Nhảy dây,21,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK216.webp
+BK217,"Động tác, máy quay",Bộ thái cực chậm sáu thế,31,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK217.webp
+BK218,"Động tác, máy quay",Đẩy tay hai người,31,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK218.webp
+BK219,"Động tác, máy quay",Bay ngược lên nóc,31,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK219.webp
+BK220,"Động tác, máy quay",Chạy đuổi cả nhóm,chung,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK220.webp
+BK221,"Động tác, máy quay",Khiêng đồ cả nhóm,chung,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK221.webp
+BK222,"Động tác, máy quay",Vươn vai,91,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK222.webp
+BK223,"Động tác, máy quay",Quất bụi tre,91,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK223.webp
+BK224,"Động tác, máy quay",Robot đi ngang như cua,69,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK224.webp
+BK225,"Động tác, máy quay",Robot đá xoáy,69,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK225.webp
+BK226,"Động tác, máy quay",Chạy khinh công,32,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK226.webp
+BK227,"Động tác, máy quay",Đứng một chân trên ngọn cây,32,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK227.webp
+BK228,"Động tác, máy quay",Hiện ra lộn đầu,46,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK228.webp
+BK229,"Động tác, máy quay",Ngồi không như một nghệ thuật,75,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK229.webp
+BK230,"Động tác, máy quay",Rồng tập bay loạng choạng,54,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK230.webp
+BK231,"Động tác, máy quay",Hỏi liên tục không ngừng,81,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK231.webp
+BK232,"Động tác, máy quay",Cả phi hành đoàn ngủ trưa,81,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK232.webp
+BK233,"Động tác, máy quay",Đôi dép tự đi một mình,2,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK233.webp
+BK234,"Động tác, máy quay",Khâu vá không trung,79,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK234.webp
+BK235,"Động tác, máy quay",Đi lê chân tập thể,55,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK235.webp
+BK236,"Động tác, máy quay",Vượt mặt rồi ngoái lại,55,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK236.webp
+BK237,"Động tác, máy quay",Nhảy kiểu Mặt Trăng,82,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK237.webp
+BK238,"Động tác, máy quay",Đuổi bắt sợi bún,82,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK238.webp
+BK239,"Động tác, máy quay",Vẫy tay dời núi,92,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK239.webp
+BK240,"Động tác, máy quay",Hai thần khoanh tay giận nhau,92,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK240.webp
+BK241,"Động tác, máy quay",Múa chổi sáu thế,35,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK241.webp
+BK242,"Động tác, máy quay",Ngồi ngay ngắn tăm tắp,35,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK242.webp
+BK243,"Động tác, máy quay",Trôi lộn ngược cầm cờ lê,26,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK243.webp
+BK244,"Động tác, máy quay",Cả nhà trôi trong khoang,84,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK244.webp
+BK245,"Động tác, máy quay",Đấu đũa năm thế,37,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK245.webp
+BK246,"Động tác, máy quay",Lật mâm né đòn,37,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK246.webp
+BK247,"Động tác, máy quay",Vịt giơ cánh phát biểu,43,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK247.webp
+BK248,"Động tác, máy quay",Vung khăn ảo thuật,27,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK248.webp
+BK249,"Động tác, máy quay",Trượt cổ khủng long xuống đất,56,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK249.webp
+BK250,"Động tác, máy quay",Người đi kiểu chó,97,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK250.webp
+BK251,"Động tác, máy quay",Chó đi kiểu người ngái ngủ,97,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK251.webp
+BK252,"Động tác, máy quay",Robot nằm võng gác chân,62,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK252.webp
+BK253,"Động tác, máy quay",Buộc dây giày,62,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK253.webp
+BK254,"Động tác, máy quay",Né đồ rơi không cần nhìn,71,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK254.webp
+BK255,"Động tác, máy quay",Làm mọi việc thuộc lòng,71,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK255.webp
+BK256,"Động tác, máy quay",Dắt mây đi dạo,45,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK256.webp
+BK257,"Động tác, máy quay",Bơi đuôi cá,59,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK257.webp
+BK258,"Động tác, máy quay",Lên bảng bằng thau,59,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK258.webp
+BK259,"Động tác, máy quay",Đảo đều tay thành chưởng,38,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK259.webp
+BK260,"Động tác, máy quay",Quỳ nhận bí kíp,38,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK260.webp
+BK261,"Động tác, máy quay",Giơ tay gọi đồ,86,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK261.webp
+BK262,"Động tác, máy quay",Đấu bằng ý nghĩ,86,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK262.webp
+BK263,"Động tác, máy quay",Bay người bắt bóng,29,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK263.webp
+BK264,"Động tác, máy quay",Sút phạt đền,29,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK264.webp
+BK265,"Động tác, máy quay",Đi từng bước né gạch,63,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK265.webp
+BK266,"Động tác, máy quay",Quỳ lạy cái đèn pin,74,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK266.webp
+BK267,"Động tác, máy quay",Bịt miệng mình lại,95,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK267.webp
+BK268,"Động tác, máy quay",Búng tay,20,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK268.webp
+BK269,"Động tác, máy quay",Hai người làm y hệt nhau lệch nhịp,67,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK269.webp
+BK270,"Động tác, máy quay",Quỳ tâu đọc sớ,96,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK270.webp
+BK271,"Động tác, máy quay",Cưỡi cá,96,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK271.webp
+BK272,"Động tác, máy quay",Lướt rón rén sát tường,22,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK272.webp
+BK273,"Động tác, máy quay",Lộn vòng nấp,22,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK273.webp
+BK274,"Động tác, máy quay",Bò lười từng phân,85,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK274.webp
+BK275,"Động tác, máy quay",Đẩy cả hành tinh,85,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK275.webp
+BK276,"Động tác, máy quay",Chỉ điểm huyệt,33,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK276.webp
+BK277,"Động tác, máy quay",Cười lăn ra đất,33,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK277.webp
+BK278,"Động tác, máy quay",Đứng hình giữa động tác,33,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK278.webp
+BK279,"Động tác, máy quay",Ngủ treo ngược,52,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK279.webp
+BK280,"Động tác, máy quay",Cùng nhau chạy trốn ngủ trưa,77,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK280.webp
+BK281,"Động tác, máy quay",Gà vỗ cánh kết luận,70,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK281.webp
+BK282,"Động tác, máy quay",Mở bảng điểm giữa không trung,88,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK282.webp
+BK283,"Động tác, máy quay",Đi bộ trên tường,80,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK283.webp
+BK284,"Động tác, máy quay",Ném nắp vung bay vòng,15,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK284.webp
+BK285,"Động tác, máy quay",Bay người có dây,99,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK285.webp
+BK286,"Động tác, máy quay",Đi bộ trước vụ nổ,99,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK286.webp
+BK287,"Động tác, máy quay",Nói chuyện bằng tay,34,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK287.webp
+BK288,"Động tác, máy quay",Đuổi theo dép,53,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK288.webp
+BK289,"Động tác, máy quay",Vẫy đuôi không kiềm được,53,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK289.webp
+BK290,"Động tác, máy quay",Hai quái vật giằng gối,57,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK290.webp
+BK291,"Động tác, máy quay",Gõ cửa bằng móng,57,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK291.webp
+BK292,"Động tác, máy quay",Nhà đi rón rén,64,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK292.webp
+BK293,"Động tác, máy quay",Lăn chào hỏi,90,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK293.webp
+BK294,"Động tác, máy quay",Đứng tấn chặn dốc,90,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK294.webp
+BK295,"Động tác, máy quay",Gảy đàn,94,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK295.webp
+BK296,"Động tác, máy quay",Buông giáo ngồi xuống,94,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK296.webp
+BK297,"Động tác, máy quay",Diễn lại một động tác nhiều kiểu,73,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK297.webp
+BK298,"Động tác, máy quay",Đi giật lùi,73,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK298.webp
+BK299,"Động tác, máy quay",Vái chào võ lâm,39,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK299.webp
+BK300,"Động tác, máy quay",Cúi chào ba kiểu,23,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK300.webp
+BK301,"Động tác, máy quay",Rút kiếm tra kiếm,23,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK301.webp
+BK302,"Động tác, máy quay",Bộ ngã tám kiểu,40,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK302.webp
+BK303,"Động tác, máy quay",Lảo đảo né đòn,40,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK303.webp
+BK304,"Động tác, máy quay",Xếp hàng ngay ngắn một mình,60,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK304.webp
+BK305,"Động tác, máy quay",Chào kiểu các hành tinh,83,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK305.webp
+BK306,"Động tác, máy quay",Ngồi xuống cùng mâm,83,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK306.webp
+BK307,"Động tác, máy quay",Bật cười ác ngửa cổ,18,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK307.webp
+BK308,"Động tác, máy quay",Gõ thước ra oai,98,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK308.webp
+BK309,"Động tác, máy quay",Chuyền giấy lén,98,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK309.webp
+BK310,"Động tác, máy quay","Hai người ngáp, gãi đầu y hệt nhau",76,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK310.webp
+BK311,"Động tác, máy quay",Tranh nhau cái võng,76,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK311.webp
+BK312,"Động tác, máy quay",Ba tay cãi nhau,65,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK312.webp
+BK313,"Động tác, máy quay",Tự bắt tay mình,65,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK313.webp
+BK314,"Động tác, máy quay",Đi chéo như quân cờ,28,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK314.webp
+BK315,"Động tác, máy quay",Chuyền tay quạt cả hàng người,58,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK315.webp
+BK316,"Động tác, máy quay",Chó robot tập nằm ườn,68,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK316.webp
+BK317,"Động tác, máy quay",Tương bắt chước robot,68,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK317.webp
+BK318,"Động tác, máy quay",Vua ngồi trượt khỏi ngai,100,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK318.webp
+BK319,"Động tác, máy quay",Truyền công tay áp lưng,36,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK319.webp
+BK320,"Động tác, máy quay",Đá cầu,36,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK320.webp
+BK321,"Động tác, máy quay",Sách nhảy lạch bạch,44,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK321.webp
+BK322,"Động tác, máy quay",Lặp lại một động tác chờ,89,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK322.webp
+BK323,"Động tác, máy quay",Chó đứng hai chân chỉ tay,30,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK323.webp
+BK324,"Động tác, máy quay","Người lăn vòng, bắt tay",30,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK324.webp
+BK325,"Động tác, máy quay",Áp tai xuống đất nghe,5,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BK325.webp
 DC232,Đạo cụ,Bảng Cấp Độ 1 tới 10,chung,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC232.webp
 DC233,Đạo cụ,"Thẻ Ngày 1, Ngày 100, Năm 10",chung,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC233.webp
 DC234,Đạo cụ,Bảng đen có bánh xe để giải thích số liệu,chung,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC234.webp
@@ -643,6 +788,315 @@ DC603,Đạo cụ,Đôi tai nghe bằng gối bông,5,Bắt buộc,7.5,mắt + m
 DC604,Đạo cụ,Nút bịt tai bằng bã mía,5,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC604.webp
 DC605,Đạo cụ,Kèn nghe đất của Bi,5,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC605.webp
 DC606,Đạo cụ,Bao đất đắp đê,5,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/DC606.webp
+HU048,Hiệu ứng,Đám đông đông người mà máy vẫn nhẹ,chung,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU048.webp
+HU049,Hiệu ứng,Vòng sóng khi năng lực bật,chung,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU049.webp
+HU050,Hiệu ứng,Nổ bụi hài hước,chung,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU050.webp
+HU051,Hiệu ứng,Nứt đất và dấu chân lún,chung,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU051.webp
+HU052,Hiệu ứng,Nước lũ dâng dần,chung,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU052.webp
+HU053,Hiệu ứng,Vệt chuyển động chậm,chung,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU053.webp
+HU054,Hiệu ứng,Bản vẽ khoa học hiện lên cạnh người,chung,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU054.webp
+HU055,Hiệu ứng,Khung truyện tranh chia ô,chung,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU055.webp
+HU056,Hiệu ứng,Hạt phép bay theo tay,chung,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU056.webp
+HU057,Hiệu ứng,Hào quang lúc đắc ý,chung,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU057.webp
+HU058,Hiệu ứng,Chất nhầy chảy ngược lên người,51,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU058.webp
+HU059,Hiệu ứng,Bề mặt sóng sánh ánh tím,51,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU059.webp
+HU060,Hiệu ứng,Sợi bún căng rồi đứt,12,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU060.webp
+HU061,Hiệu ứng,Bún gặp nước nở bung,12,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU061.webp
+HU062,Hiệu ứng,Người nhập lại thành một,61,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU062.webp
+HU063,Hiệu ứng,Giấy bay như tuyết,61,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU063.webp
+HU064,Hiệu ứng,Khói biến hình,93,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU064.webp
+HU065,Hiệu ứng,Cân đẩu vân vệt dài,93,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU065.webp
+HU066,Hiệu ứng,Gậy dài ra mãi,93,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU066.webp
+HU067,Hiệu ứng,Rách không gian hình cánh cửa,72,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU067.webp
+HU068,Hiệu ứng,Các thế giới lật qua như sách,72,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU068.webp
+HU069,Hiệu ứng,Người vỡ thành điểm ảnh,87,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU069.webp
+HU070,Hiệu ứng,Nhấp nháy khi mất mạng,87,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU070.webp
+HU071,Hiệu ứng,Cú đấm trượt kéo gió,21,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU071.webp
+HU072,Hiệu ứng,Mồ hôi văng chậm,21,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU072.webp
+HU073,Hiệu ứng,Gió ngáp cuốn mái tôn,1,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU073.webp
+HU074,Hiệu ứng,Bóng người che cả huyện,1,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU074.webp
+HU075,Hiệu ứng,Phép hình sợi bún sáng,41,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU075.webp
+HU076,Hiệu ứng,Bóng tối bị gắp ra từng miếng,41,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU076.webp
+HU077,Hiệu ứng,Vòng khí âm dương xoay chậm,31,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU077.webp
+HU078,Hiệu ứng,Đòn đánh trượt cong đi,31,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU078.webp
+HU079,Hiệu ứng,Vươn vai cao vọt,91,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU079.webp
+HU080,Hiệu ứng,Lửa ống bô ngựa sắt,91,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU080.webp
+HU081,Hiệu ứng,Tre quét tung châu chấu,91,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU081.webp
+HU082,Hiệu ứng,Ghép robot từng khớp,69,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU082.webp
+HU083,Hiệu ứng,Bụi khi robot vấp ngã,69,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU083.webp
+HU084,Hiệu ứng,Vòng nước dưới gót chân,32,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU084.webp
+HU085,Hiệu ứng,Gió cuốn người như lá,32,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU085.webp
+HU086,Hiệu ứng,Lưới tia đỏ phòng bí mật,24,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU086.webp
+HU087,Hiệu ứng,Hai tai sáng như đèn,24,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU087.webp
+HU088,Hiệu ứng,Bụp khói tròn khi hiện ra,46,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU088.webp
+HU089,Hiệu ứng,Viền sáng cắt ngang đồ vật,46,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU089.webp
+HU090,Hiệu ứng,Bảng thông tin nổi,75,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU090.webp
+HU091,Hiệu ứng,Còi báo động vui vẻ đổi màu,75,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU091.webp
+HU092,Hiệu ứng,Lửa hắt hơi,54,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU092.webp
+HU093,Hiệu ứng,Đốm lửa rơi đúng bếp,54,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU093.webp
+HU094,Hiệu ứng,Chùm sáng hút lên,81,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU094.webp
+HU095,Hiệu ứng,Tàu trôi lệch giữa sao,81,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU095.webp
+HU096,Hiệu ứng,Áo choàng khăn tắm tung bay,11,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU096.webp
+HU097,Hiệu ứng,Sóng đáp đất tung bụi,11,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU097.webp
+HU098,Hiệu ứng,Dấu chân bột hiện dần,2,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU098.webp
+HU099,Hiệu ứng,Viền nước mưa quanh người vô hình,2,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU099.webp
+HU100,Hiệu ứng,Khói đen phụt từ gót chân,13,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU100.webp
+HU101,Hiệu ứng,Tia lửa va giáp,13,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU101.webp
+HU102,Hiệu ứng,Phép lẫn khói xăng,50,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU102.webp
+HU103,Hiệu ứng,Phép tắt như cúp điện,50,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU103.webp
+HU104,Hiệu ứng,Vết rách trên không khí,79,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU104.webp
+HU105,Hiệu ứng,Đường chỉ khâu phát sáng,79,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU105.webp
+HU106,Hiệu ứng,Khói xe đẩy ngược lên trời,66,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU106.webp
+HU107,Hiệu ứng,Vệt bay gập ghềnh,66,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU107.webp
+HU108,Hiệu ứng,Màu da ấm lại khi nhớ ra,55,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU108.webp
+HU109,Hiệu ứng,Sương xanh tan,55,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU109.webp
+HU110,Hiệu ứng,Giọt nước dùng to như quả bóng,4,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU110.webp
+HU111,Hiệu ứng,Nước đông thành giọt tròn bay,82,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU111.webp
+HU112,Hiệu ứng,Bụi trăng bay chậm,82,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU112.webp
+HU113,Hiệu ứng,Đất trồi thành núi,92,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU113.webp
+HU114,Hiệu ứng,Cột nước dựng đứng,92,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU114.webp
+HU115,Hiệu ứng,"Sông thông, nước rút",92,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU115.webp
+HU116,Hiệu ứng,Rồng lá khô,35,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU116.webp
+HU117,Hiệu ứng,Lốc bụi hút ngược,35,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU117.webp
+HU118,Hiệu ứng,Lửa tên lửa phóng lên,26,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU118.webp
+HU119,Hiệu ứng,Chữ Z bay trong khoang,26,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU119.webp
+HU120,Hiệu ứng,Vòi rồng nhỏ,7,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU120.webp
+HU121,Hiệu ứng,Lông chim bay tung,7,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU121.webp
+HU122,Hiệu ứng,Bão cát đỏ,84,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU122.webp
+HU123,Hiệu ứng,Tàu chắp vá cất cánh,84,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU123.webp
+HU124,Hiệu ứng,Vệt đũa chớp sáng,37,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU124.webp
+HU125,Hiệu ứng,Giọt mưa đứng yên bị gắp,37,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU125.webp
+HU126,Hiệu ứng,Lông và vảy lật từng mảng,43,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU126.webp
+HU127,Hiệu ứng,Bị hút vào mũ,27,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU127.webp
+HU128,Hiệu ứng,Khói lấp lánh khi biến mất,27,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU128.webp
+HU129,Hiệu ứng,Cây mọc thành rừng tua nhanh,56,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU129.webp
+HU130,Hiệu ứng,Đất rung theo bước chân,56,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU130.webp
+HU131,Hiệu ứng,Hai luồng sáng đổi chỗ,97,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU131.webp
+HU132,Hiệu ứng,Mùi hương hiện thành màu,97,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU132.webp
+HU133,Hiệu ứng,Màn hình mặt robot buồn ngủ,62,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU133.webp
+HU134,Hiệu ứng,Tia hàn tí tách,62,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU134.webp
+HU135,Hiệu ứng,Hơi nóng xì ra lỗ tai,14,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU135.webp
+HU136,Hiệu ứng,Người xẹp như bong bóng,14,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU136.webp
+HU137,Hiệu ứng,Khung hình tua ngược về sáng,71,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU137.webp
+HU138,Hiệu ứng,Dấu vết các Bi của lần trước,71,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU138.webp
+HU139,Hiệu ứng,Sấm theo gót mẹ ra chợ,17,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU139.webp
+HU140,Hiệu ứng,Đất lún quanh búa,17,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU140.webp
+HU141,Hiệu ứng,Ranh giới nắng mưa cắt đôi sân,45,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU141.webp
+HU142,Hiệu ứng,Bão xoay quanh một đứa trẻ,45,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU142.webp
+HU143,Hiệu ứng,Vảy ánh lên đổi màu,59,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU143.webp
+HU144,Hiệu ứng,Tia nắng xuyên nước,59,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU144.webp
+HU145,Hiệu ứng,Chưởng gió mùi hành phi,38,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU145.webp
+HU146,Hiệu ứng,Người mềm như bánh flan,38,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU146.webp
+HU147,Hiệu ứng,Sóng ý nghĩ quanh trán,86,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU147.webp
+HU148,Hiệu ứng,Đồ vật xoay thành vòng,86,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU148.webp
+HU149,Hiệu ứng,Vệt lửa sau đế dép,3,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU149.webp
+HU150,Hiệu ứng,Vòng gió xoáy quanh sân,3,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU150.webp
+HU151,Hiệu ứng,Quả bóng xoáy bốc lửa,29,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU151.webp
+HU152,Hiệu ứng,Vạch vôi tung bụi,29,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU152.webp
+HU153,Hiệu ứng,Hình chiếu tương lai xấu thử,63,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU153.webp
+HU154,Hiệu ứng,Vòng số liệu quanh người,63,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU154.webp
+HU155,Hiệu ứng,Hoa văn trống đồng xoay mở cổng,74,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU155.webp
+HU156,Hiệu ứng,Đèn pin thành mặt trời nhỏ,74,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU156.webp
+HU157,Hiệu ứng,Điều ước đóng dấu cộp,95,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU157.webp
+HU158,Hiệu ứng,Việc nhà vơi đúng một nửa,95,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU158.webp
+HU159,Hiệu ứng,Vật tan thành bụi sáng một bên,20,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU159.webp
+HU160,Hiệu ứng,Đường ghép lóe sáng,20,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU160.webp
+HU161,Hiệu ứng,Người hiện dần từng lớp,67,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU161.webp
+HU162,Hiệu ứng,Giấy phun như vòi nước,67,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU162.webp
+HU163,Hiệu ứng,Lửa bếp chiếu lại cảnh trong nhà,96,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU163.webp
+HU164,Hiệu ứng,Cá chép hóa rồng hụt,96,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU164.webp
+HU165,Hiệu ứng,Phồng xẹp nối nhau,47,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU165.webp
+HU166,Hiệu ứng,Bọt hai màu trộn xoáy,47,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU166.webp
+HU167,Hiệu ứng,Bóng bay thủng mây,6,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU167.webp
+HU168,Hiệu ứng,Dấu tay in vào sắt,6,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU168.webp
+HU169,Hiệu ứng,Người hiện ra từ hoa văn tường,22,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU169.webp
+HU170,Hiệu ứng,Khói mù tan,22,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU170.webp
+HU171,Hiệu ứng,Sao chổi lớn dần trên trời,85,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU171.webp
+HU172,Hiệu ứng,Hành tinh nhích sang bên,85,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU172.webp
+HU173,Hiệu ứng,Chấm huyệt phát sáng,33,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU173.webp
+HU174,Hiệu ứng,Sóng cười lan từ người sang người,33,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU174.webp
+HU175,Hiệu ứng,Tóe khói nhẹ khi gặp nắng,52,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU175.webp
+HU176,Hiệu ứng,Hóa đàn dơi lạc đường,52,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU176.webp
+HU177,Hiệu ứng,Màu phim cũ hơi ngả vàng,77,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU177.webp
+HU178,Hiệu ứng,Tay Bi trong suốt dần,77,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU178.webp
+HU179,Hiệu ứng,Vòng phép rực sáng,48,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU179.webp
+HU180,Hiệu ứng,Lưỡi thằn lằn phóng dài,48,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU180.webp
+HU181,Hiệu ứng,Hai tia sáng từ mắt,8,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU181.webp
+HU182,Hiệu ứng,Nước mắt nổ pháo hoa,8,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU182.webp
+HU183,Hiệu ứng,Đường cháy đỏ trên giấy,8,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU183.webp
+HU184,Hiệu ứng,Tiếng kêu hóa thành chữ bay,70,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU184.webp
+HU185,Hiệu ứng,Máy dịch chập khói,70,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU185.webp
+HU186,Hiệu ứng,Điểm cộng trừ bật lên,88,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU186.webp
+HU187,Hiệu ứng,Cột sáng lên cấp,88,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU187.webp
+HU188,Hiệu ứng,Phố cuộn lên thành ống,80,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU188.webp
+HU189,Hiệu ứng,Giật tỉnh dây chuyền từng tầng,80,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU189.webp
+HU190,Hiệu ứng,Sóng dội hình vành khăn,15,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU190.webp
+HU191,Hiệu ứng,Chữ bay vòng ngược,15,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU191.webp
+HU192,Hiệu ứng,Mưa bắn tóe quanh nắp vung,15,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU192.webp
+HU193,Hiệu ứng,Vụ nổ giả hoành tráng,99,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU193.webp
+HU194,Hiệu ứng,Phông xanh hiện hậu cảnh,99,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU194.webp
+HU195,Hiệu ứng,Bột nổ trắng phố,25,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU195.webp
+HU196,Hiệu ứng,Ánh đèn rọi vào một sợi bún,25,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU196.webp
+HU197,Hiệu ứng,Sóng gầm uốn cong cây cối,34,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU197.webp
+HU198,Hiệu ứng,Mây bị thổi thủng lỗ,34,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU198.webp
+HU199,Hiệu ứng,Biến hình hụt thành cục bông,53,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU199.webp
+HU200,Hiệu ứng,Vẩy nước tung tóe,53,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU200.webp
+HU201,Hiệu ứng,Mọi thứ lật ngược như trang giấy,42,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU201.webp
+HU202,Hiệu ứng,Phép tan thành mưa bụi,42,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU202.webp
+HU203,Hiệu ứng,Bọt xà phòng trùm phố,57,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU203.webp
+HU204,Hiệu ứng,Sóng tràn đường phố,57,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU204.webp
+HU205,Hiệu ứng,Cửa sổ chớp như mắt,64,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU205.webp
+HU206,Hiệu ứng,Vân sáng chạy trên tường,64,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU206.webp
+HU207,Hiệu ứng,Cả phố lăn dây chuyền,90,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU207.webp
+HU208,Hiệu ứng,Bi chèn dốc tóe lửa,90,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU208.webp
+HU209,Hiệu ứng,Nốt nhạc ấm lan ra,94,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU209.webp
+HU210,Hiệu ứng,Lửa trại hai bên hòa vào nhau,94,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU210.webp
+HU211,Hiệu ứng,Khói đặc có hình mặt người,16,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU211.webp
+HU212,Hiệu ứng,Gió hắt hơi thổi tung,16,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU212.webp
+HU213,Hiệu ứng,Bóng mờ các lần thử chồng nhau,73,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU213.webp
+HU214,Hiệu ứng,Mặt trời giật tới giật lui,73,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU214.webp
+HU215,Hiệu ứng,Chiêu loa phường thổi tung mũ,39,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU215.webp
+HU216,Hiệu ứng,Mưa ốc vít,39,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU216.webp
+HU217,Hiệu ứng,Chuyển cảnh chui vào tai người,9,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU217.webp
+HU218,Hiệu ứng,Khói ý nghĩ đổi màu,9,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU218.webp
+HU219,Hiệu ứng,Dưa hấu bung thành hoa,23,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU219.webp
+HU220,Hiệu ứng,Lá rơi đứng giữa trời,23,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU220.webp
+HU221,Hiệu ứng,Khung hình chao đảo,40,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU221.webp
+HU222,Hiệu ứng,Bọt mía bay thành vệt,40,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU222.webp
+HU223,Hiệu ứng,Ba đầu xoay tranh nói,60,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU223.webp
+HU224,Hiệu ứng,Khói tan khi yêu quái học được,60,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU224.webp
+HU225,Hiệu ứng,Bản dịch cử chỉ hiện sai,83,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU225.webp
+HU226,Hiệu ứng,Hạm đội tắt đèn từng chiếc,83,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU226.webp
+HU227,Hiệu ứng,Khói sân khấu của kẻ xấu,18,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU227.webp
+HU228,Hiệu ứng,Kính lóe sáng khi đổi vai,98,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU228.webp
+HU229,Hiệu ứng,Khói nguyền xanh đổi thành vàng,49,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU229.webp
+HU230,Hiệu ứng,Người mờ dần từng lần,76,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU230.webp
+HU231,Hiệu ứng,Nắng cuối ngày kéo dài,76,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU231.webp
+HU232,Hiệu ứng,Đèn cảm xúc ở lòng bàn tay,65,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU232.webp
+HU233,Hiệu ứng,Trường đổi dáng theo trăm năm,10,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU233.webp
+HU234,Hiệu ứng,Mũi tên nước đi tỏa ra,28,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU234.webp
+HU235,Hiệu ứng,Bốn mùa trôi qua cửa sổ,28,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU235.webp
+HU236,Hiệu ứng,Tan chảy nhỏ giọt,58,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU236.webp
+HU237,Hiệu ứng,Hơi lạnh tràn sàn,58,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU237.webp
+HU238,Hiệu ứng,Lưới quét tìm mùi,68,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU238.webp
+HU239,Hiệu ứng,Đèn mắt robot dịu lại,68,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU239.webp
+HU240,Hiệu ứng,Lời nói đóng thành ấn đỏ,100,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU240.webp
+HU241,Hiệu ứng,Luật mới dán kín phố,100,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU241.webp
+HU242,Hiệu ứng,Luồng khí ấm chạy qua tay,36,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU242.webp
+HU243,Hiệu ứng,Ký ức bay ra như đom đóm,36,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU243.webp
+HU244,Hiệu ứng,Chữ bay ra khỏi trang,44,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU244.webp
+HU245,Hiệu ứng,Trang sách lật thành bão,44,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU245.webp
+HU246,Hiệu ứng,Bi Chăm bốc khói vì quá tải,19,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU246.webp
+HU247,Hiệu ứng,Vệt lau nhà sáng loáng,19,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU247.webp
+HU248,Hiệu ứng,Bụi trăm năm rơi khỏi người,78,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU248.webp
+HU249,Hiệu ứng,Phố mọc cao dần quanh giấc ngủ,78,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU249.webp
+HU250,Hiệu ứng,Thế giới tải chậm từng mảng,89,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU250.webp
+HU251,Hiệu ứng,Đèn máy chủ tắt dần,89,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU251.webp
+HU252,Hiệu ứng,Mưa sóng âm đủ màu,5,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU252.webp
+HU253,Hiệu ứng,Vết nứt đê lan dần,5,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/HU253.webp
+NL001,Năng lực,Mặc áo nào điều khiển người đó,51,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL001.webp
+NL002,Năng lực,"Vươn tay, bám tường kiểu nhầy",51,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL002.webp
+NL003,Năng lực,Bám tường và nhả tơ bún,12,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL003.webp
+NL004,Năng lực,"In một ra mười, trí nhớ chia đều",61,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL004.webp
+NL005,Năng lực,Phép nào cũng ra gối,93,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL005.webp
+NL006,Năng lực,Mỗi cửa một vũ trụ,72,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL006.webp
+NL007,Năng lực,"Ba mạng, chơi lại từ đầu",87,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL007.webp
+NL008,Năng lực,Né đòn bằng gật gù,21,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL008.webp
+NL009,Năng lực,Mỗi cái ngáp cao gấp đôi,1,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL009.webp
+NL010,Năng lực,Phép chỉ chạy khi có đủ đôi,41,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL010.webp
+NL011,Năng lực,Lấy mềm thắng cứng,31,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL011.webp
+NL012,Năng lực,Một nong cơm cao một mét,91,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL012.webp
+NL013,Năng lực,Năm người đồng ý mới bước được,69,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL013.webp
+NL014,Năng lực,"Vui thì nhẹ, buồn thì nặng",32,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL014.webp
+NL015,Năng lực,Nói dối là tai đỏ rực,24,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL015.webp
+NL016,Năng lực,Dịch chuyển lệch vài chục mét,46,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL016.webp
+NL017,Năng lực,Hệ thống đo niềm vui,75,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL017.webp
+NL018,Năng lực,Ăn ớt vào thì lửa to,54,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL018.webp
+NL019,Năng lực,Chùm sáng hút người,81,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL019.webp
+NL020,Năng lực,Khăn tắm có siêu lực,11,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL020.webp
+NL021,Năng lực,"Người tàng hình, quần áo thì không",2,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL021.webp
+NL022,Năng lực,Giáp chạy như xe số cũ,13,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL022.webp
+NL023,Năng lực,Sửa xong thì chạy kiểu bố,50,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL023.webp
+NL024,Năng lực,Rách chỗ nào thời đó rơi ra,79,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL024.webp
+NL025,Năng lực,Hỏng mới bay được,66,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL025.webp
+NL026,Năng lực,Chỉ đuổi người chạy,55,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL026.webp
+NL027,Năng lực,Bé đi một trăm lần,4,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL027.webp
+NL028,Năng lực,"Nhảy cao gấp sáu, rơi thật chậm",82,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL028.webp
+NL029,Năng lực,Vẫy tay dời đất,92,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL029.webp
+NL030,Năng lực,Mười tám thế quét,35,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL030.webp
+NL031,Năng lực,Bình tĩnh tới mức ngủ được,26,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL031.webp
+NL032,Năng lực,Chỉ bay được khi quay lưng,7,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL032.webp
+NL033,Năng lực,Bố sửa gì cũng thừa ốc,84,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL033.webp
+NL034,Năng lực,Gắp được mọi thứ đang bay,37,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL034.webp
+NL035,Năng lực,Kêu sai thì biến sai,43,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL035.webp
+NL036,Năng lực,"Biến đi được, gọi về không được",27,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL036.webp
+NL037,Năng lực,Một ngày ăn hết một vườn,56,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL037.webp
+NL038,Năng lực,Đổi hồn tới khi hiểu nhau,97,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL038.webp
+NL039,Năng lực,Chủ sao robot vậy,62,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL039.webp
+NL040,Năng lực,Tức một phần cao một mét,14,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL040.webp
+NL041,Năng lực,Sáng nào cũng quay lại,71,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL041.webp
+NL042,Năng lực,Búa chọn người nhiều việc nhất,17,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL042.webp
+NL043,Năng lực,Tâm trạng nào trời đó,45,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL043.webp
+NL044,Năng lực,Khô là mọc vảy ngứa,59,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL044.webp
+NL045,Năng lực,Câu nấu ăn hóa thành chiêu,38,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL045.webp
+NL046,Năng lực,Nghĩ gì đồ đó bay tới,86,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL046.webp
+NL047,Năng lực,Càng nhanh càng đói,3,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL047.webp
+NL048,Năng lực,Đuổi kịp chính mình lúc nãy,3,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL048.webp
+NL049,Năng lực,"Đổ sai hướng, trúng đúng bóng",29,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL049.webp
+NL050,Năng lực,Tính ra mọi rủi ro,63,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL050.webp
+NL051,Năng lực,Đổi quá khứ thì ảnh mờ đi,74,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL051.webp
+NL052,Năng lực,"Nói ra là tính, nửa điều ra một nửa",95,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL052.webp
+NL053,Năng lực,Búng tay mất một nửa,20,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL053.webp
+NL054,Năng lực,Nửa nào đúng đôi thì hút nhau,20,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL054.webp
+NL055,Năng lực,In cả tính nết,67,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL055.webp
+NL056,Năng lực,Thấy gì tâu nấy,96,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL056.webp
+NL057,Năng lực,"Đỏ thì to, xanh thì bé",47,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL057.webp
+NL058,Năng lực,Chạm đâu mạnh gấp nghìn lần,6,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL058.webp
+NL059,Năng lực,Càng giỏi càng không ai thấy,22,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL059.webp
+NL060,Năng lực,Chăm là phạm luật,85,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL060.webp
+NL061,Năng lực,Mỗi huyệt một phản ứng,33,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL061.webp
+NL062,Năng lực,"Sợ tỏi, sợ nắng, nghiện ngọt",52,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL062.webp
+NL063,Năng lực,Bố mẹ không quen thì Bi mờ,77,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL063.webp
+NL064,Năng lực,Gọi ra theo tính người,48,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL064.webp
+NL065,Năng lực,Nhìn chăm chăm là nóng lên,8,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL065.webp
+NL066,Năng lực,Hiểu mọi tiếng kêu,70,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL066.webp
+NL067,Năng lực,Làm gì cũng tính điểm,88,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL067.webp
+NL068,Năng lực,Ngủ trong mơ là xuống một tầng,80,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL068.webp
+NL069,Năng lực,Dội mọi thứ về chỗ cũ,15,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL069.webp
+NL070,Năng lực,Càng sai càng hay,99,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL070.webp
+NL071,Năng lực,Càng đẹp càng ít,25,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL071.webp
+NL072,Năng lực,Thì thầm cũng như sấm,34,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL072.webp
+NL073,Năng lực,Trăng tròn là hóa cún,53,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL073.webp
+NL074,Năng lực,Ước gì ra ngược lại,42,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL074.webp
+NL075,Năng lực,Hắt xì ra sóng,57,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL075.webp
+NL076,Năng lực,Nhà tự học cách chăm chủ,64,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL076.webp
+NL077,Năng lực,Cái gì tròn là lăn,90,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL077.webp
+NL078,Năng lực,Nghe đàn là nói thật lòng,94,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL078.webp
+NL079,Năng lực,Mỗi người một siêu lực dở hơi,16,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL079.webp
+NL080,Năng lực,Lùi lại đúng mười giây,73,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL080.webp
+NL081,Năng lực,Mỗi nghề một tuyệt chiêu,39,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL081.webp
+NL082,Năng lực,Nghe được tiếng nghĩ,9,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL082.webp
+NL083,Năng lực,Cúi chào càng đúng càng mạnh,23,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL083.webp
+NL084,Năng lực,Ngã kiểu gì cũng thành chiêu,40,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL084.webp
+NL085,Năng lực,Ba đầu ba ý,60,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL085.webp
+NL086,Năng lực,Cử chỉ mỗi nơi một nghĩa,83,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL086.webp
+NL087,Năng lực,Cười ác tập trước gương,18,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL087.webp
+NL088,Năng lực,Đeo kính vào là thành thầy,98,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL088.webp
+NL089,Năng lực,Nguyền gì cũng tìm ra chỗ lợi,49,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL089.webp
+NL090,Năng lực,Kể tương lai thì mờ đi,76,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL090.webp
+NL091,Năng lực,Tay thứ ba có ý riêng,65,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL091.webp
+NL092,Năng lực,"Không già, không lên lớp",10,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL092.webp
+NL093,Năng lực,Nhìn đâu cũng ra nước đi,28,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL093.webp
+NL094,Năng lực,Nóng một độ sụt một ký,58,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL094.webp
+NL095,Năng lực,Robot biết mọi thứ trừ làm nũng,68,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL095.webp
+NL096,Năng lực,Nói đùa cũng thành luật,100,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL096.webp
+NL097,Năng lực,Càng mạnh càng quên,36,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL097.webp
+NL098,Năng lực,Vừa lòng sách mới mở trang,44,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL098.webp
+NL099,Năng lực,Gương thả ra bản chăm chỉ,19,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL099.webp
+NL100,Năng lực,Ngủ một giấc qua trăm năm,78,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL100.webp
+NL101,Năng lực,Chỉ được nói một câu,89,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL101.webp
+NL102,Năng lực,Lệnh truyền từ chó sang người,30,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL102.webp
+NL103,Năng lực,Tai thính gấp nghìn lần,5,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL103.webp
 NV080,Nhân vật,"Dân làng nhóm A, nhìn gần được (6 người)",chung,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV080.webp
 NV081,Nhân vật,"Dân làng nhóm B, nhìn gần được (6 người)",chung,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV081.webp
 NV082,Nhân vật,Học sinh lớp Bi (nhóm 8),chung,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV082.webp
