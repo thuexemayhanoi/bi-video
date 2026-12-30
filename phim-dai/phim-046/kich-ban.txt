@@ -1,0 +1,149 @@
+phim: 46
+ten: Nếu Bi Dịch Chuyển Tức Thời Thì Lần Nào Cũng Rơi Vào Chuồng Gà
+tieude: Nếu Bi Dịch Chuyển Tức Thời Thì Lần Nào Cũng Rơi Vào Chuồng Gà 🐔 Phim Hài 3D
+mota: Nhắm mắt nghĩ tới chỗ nào là tới chỗ đó, chỉ sai có vài chục mét. Mà chuồng gà ông hàng xóm lại nằm đúng giữa làng. Mỗi chuyến đi Bi để quên một chiếc dép, cho tới hôm Bi lạc thật ở bên kia thế giới và phải tự tìm đường về.
+tukhoa: dịch chuyển tức thời, siêu năng lực, nếu bi thì, bi đến rồi, phim hoạt hình 3d, hoạt hình hài hước, chuồng gà, vòng quanh thế giới, phim hài gia đình, hoạt hình việt nam, giả tưởng, phim dài hoạt hình
+hashtag: #BiDenRoi #NeuBiThi #DichChuyen #HoatHinh3D
+ghim: Nhắm mắt một cái là tới nơi: bạn muốn "bụp" tới đâu đầu tiên? 🐔💨
+bia: LẠI/CHUỒNG GÀ
+bia_khung: BC139 trung | BI.dung.xiu@.1 SV029@-.75,.7*.8 HU088@.1
+bia_lech: .22
+bia_gan: 1.3
+# mo NH005
+BC139~sang rong+ | SV029@0 | [[nhan:Nhân vật tưởng tượng, giọng AI]] Sáng sớm. Chuồng gà nhà ông hàng xóm yên tĩnh lắm. Con thì ngủ. Con thì ấp trứng. Con thì *nhìn đồng hồ*. ~AT020@6:-8
+can | %Gà_trống_và_gà_mái@0 | Con gà trống đếm trong đầu. Ba. Hai. Một. +.3s
+trung! | HU088@0 BI.nga.xiu@0 *bui | *Bụp!* ~AT214@0:0 ~AT224@.6:-5 !!BỤP!
+can | BI.dung.xiu | Bi hiện ra giữa đống rơm, trên đầu có một quả trứng. Đàn gà không con nào giật mình. Chúng nó *nhích sang một bên*, chừa chỗ cho Bi ngồi như thường lệ. ~AT215@8:-3
+can | HX.noi.gao^song | {HX} Lại mày! Lần thứ ba mươi mốt rồi đấy!
+==! NẾU BI DỊCH CHUYỂN TỨC THỜI/THÌ… LẦN NÀO CŨNG RƠI VÀO CHUỒNG GÀ
+== CÁI NẤC BUỔI SÁNG
+# vd NH022
+PN~sang trung | BI.ngu.nguu@.3^nam^zz | Mọi chuyện bắt đầu từ một buổi sáng thứ hai. Chăn thì ấm. Trường thì xa. Đồng hồ thì kêu lần thứ sáu rồi. ~AT058@6:-9
+can | ME.noi.gao^song | {ME} Bi! Dậy! Trễ học bây giờ!
+can | BI.dung.bn | Bi ngồi dậy, mắt nhắm tịt. Bi nghĩ: đi học thì được, chứ *đi tới trường* thì mệt quá. Giá mà nhắm mắt lại, mở ra, là thấy mình ở lớp rồi. ~AT024@1:-9
+can | BI.dung.nn^hoi | Đúng lúc ấy thì Bi nấc cụt. "*Ức!*"
+trung! | HU089@0 HU088@0 BI.dung.nn@0 | Có một tia sáng chạy từ đầu xuống chân. Người Bi nhẹ bẫng. Tai Bi ù đi. Rồi... *bụp*. ~AT214@6:0
+BC139~sang trung | BI.ngoi.nn@0 %Gà_trống_và_gà_mái@.9 | Bi mở mắt ra. Không thấy bảng đen. Không thấy thầy Nghiêm. Chỉ thấy một con gà mái đang nhìn Bi, *nhìn từ rất gần*. ~AT020@7:-5
+can | BI.noi.nt | Bi hỏi: "Đây là lớp mấy ạ?" Con gà *không trả lời*. ~AT215@3:-4
+SN~sang trung | BI.dung.ng@-.5 MI.dung.nt@.5 | Về nhà, Bi với Mít thử đi thử lại cả buổi. Thử tới lần thứ mười thì hiểu ra luật. Nhắm mắt, nghĩ tới chỗ nào, nấc một cái, là tới chỗ ấy. Có điều... *hơi lệch*. ~AT120@11:-9
+trung! | NL016@0 | Lệch bao nhiêu? Lệch vài chục mét. Nghĩ tới cổng trường thì rơi vào ao. Nghĩ tới ao thì *rơi vào cổng trường*. Mít bảo hay anh nghĩ ngược lại đi. Bi thử. Bi rơi vào chuồng gà. ~AT214@8:-4
+can | BO.noi.nguu | {BO} Hay là tại máy lệch tâm? Đứng im bố vặn cho.
+can | BI.dung.xiu | Bố cầm cờ lê đi một vòng quanh Bi. Bố gõ vào đầu gối, vào khuỷu tay, vào lưng. Bố bảo máy móc vẫn chắc chắn lắm. *Chỉ có cái tính là lười thôi*. ~AT048@4:-7 ~AT048@5.2:-7 ~AT048@6.4:-7
+trung | TR.dung.ng@-.4 =Bảng_đen@.8 | Bác trưởng thôn mang thước ra đo. Đo xong bác vẽ lên bảng. Nhà Bi ở phía đông. Trường ở phía tây. Chợ phía nam. Đình phía bắc. Chính giữa làng là *cái chuồng gà*.
+can | TR.noi.nt | {TR} Tóm lại, cháu đi đâu thì cũng lệch về đấy.
+can | HX.dung.gi | Ông hàng xóm khoanh tay, hỏi thế sao không dời trường đi chỗ khác. Bác trưởng thôn bảo *dời chuồng gà nhanh hơn*. Hai người cãi nhau tới trưa. ~AT016@8:-9
+can | MI.noi.cg | {MI} Còn một lỗi nữa. Anh nhìn xuống chân anh đi.
+trung | BI.dung.nn@-.4 =Đôi_dép_tổ_ong@.6*1.3 | Bi nhìn xuống. Chân trái có dép. Chân phải *không có*. Hóa ra mỗi lần bụp một cái, là Bi để quên lại một chiếc dép ở chỗ cũ. Lần nào cũng thế. ~AT053@9:-6
+# rac NH022
+trung | BI.dung.nt@-.5 =Đôi_dép_tổ_ong@.6*1.3 | Bi tính toán. Đi một chuyến mất một chiếc. Về một chuyến mất thêm một chiếc. Vậy là đi với về thì *hết đúng một đôi*. Bi thấy phép tính này đẹp quá. Mẹ thì không.
+can | ME.noi.gi | {ME} Mua dép đôi mà mất dép chiếc. Mẹ biết mua bù kiểu gì?
+== ĐI HỌC KHÔNG TỚI MỘT GIÂY
+# rac NH005
+LH~sang trung! | HU088@.5 TN.lui.nn@-.6 | Nhưng tiện thì tiện thật. Bảy giờ kém một giây Bi còn đang ngủ. Bảy giờ đúng Bi đã ở trường. Cụ thể là *trong tủ đựng phấn của thầy Nghiêm*. ~AT214@10:-1
+can | TN.noi.nn | {TN} Bi? Em vào đây từ bao giờ?
+can | BI.dung.bt | Bi bảo em vào từ sớm ạ. Bi trắng toát từ đầu tới chân, hắt hơi một cái, cả lớp *không nhìn thấy bảng nữa*. ~AT057@4:-7
+can | TN.dung.bn | Từ hôm ấy, trước giờ vào lớp, thầy Nghiêm mở tủ phấn ra xem trước. Mở cả ngăn kéo. Mở cả cái cặp của thầy. *Cho chắc*.
+trung | TI.dung.nn@-.6 TE.dung.nn@.6 | Hôm thứ ba Bi rơi xuống nóc lớp. Hôm thứ tư rơi vào giữa giờ chào cờ, *ngay trên đầu cột cờ*. Tí với Tèo bắt đầu cá xem mai Bi rơi vào đâu. Ai đoán gần nhất được một cái kẹo. ~AT214@4:-6 ~AT214@8:-6
+can | TE.noi.ct | {TE} Tao đặt chuồng gà. Lúc nào cũng đặt chuồng gà.
+can | TI.dung.xiu | Một tuần sau, Tèo có sáu cái kẹo. Còn Tí thì *vỡ nợ*.
+QB~trua trung! | HU088@.5 ME.dung.nn@-.6 | Mẹ thì thấy có tiền trong chuyện này. Mẹ giao cho Bi mang bún đi. Bụp một cái, khách ở xã bên có bún nóng hổi. Chỉ phải tội trong bát bún *có thêm một cái lông gà*. ~AT214@7:-3
+can | ME.noi.ct | {ME} Quà tặng kèm. Ghi là quà tặng kèm.
+PK~toi trung | ME.ngoi.nt@-.6 =Tivi@.8 | Tối thứ sáu, mẹ ngồi xem thời sự. Cô phát thanh viên đang đọc tin rất nghiêm trang. Mẹ thì vừa xem vừa nhặt rau. ~AT120@7:-10
+BC089 rong+ | NV128.noi.nt@0 | {NU} Thời tiết ngày mai: trời nắng nhẹ, không có gì bất thường.
+trung! | HU088@.7 NV128.lui.nn@-.4 BI.nga.xiu@.7 | *Bụp!* ~AT214@0:0 !!LÊN TIVI RỒI!
+can | BI.dung.vui | Bi rơi đúng lên bàn thời sự. Cả nước nhìn Bi. Bi nhìn cả nước. Bi không biết làm gì, Bi *vẫy tay*, rồi đọc nốt bản tin hộ cô: "Hết ạ." ~AT053@8:-4
+can | NV128.dung.nn | Cô phát thanh viên là người chuyên nghiệp. Cô chỉnh lại tóc. Cô bảo: "Và vừa rồi là... *mưa rải rác, có Bi*."
+PK~toi can! | ME.noi.gao^song | {ME} Bi! Đi về ăn cơm!
+can | ME.dung.gi | Mẹ quát vào cái tivi. Thế mà ở tận trên đài, Bi *đứng phắt dậy*. Con thì có thể đi xa tới đâu cũng được. Tiếng mẹ thì đi xa hơn. ~AT214@7:-3
+== NỬA CÁI BÀN
+# rac NH005
+LH~trua trung | DC307@.3 BI.dung.nn@-.7 | Rồi Bi biết thêm một luật nữa. Tay đang cầm cái gì, thì cái ấy *đi theo*. Hôm ấy Bi đang tì tay lên bàn thì nấc cụt. Bi về tới nhà. Cùng với *nửa cái bàn*. ~AT214@10:-1
+trung! | HU089@0 TN.dung.nn@.9 | Nửa còn lại vẫn ở lớp. Đứng một mình. Trên hai chân. Thầy Nghiêm nhìn nửa cái bàn, thầy *lấy phấn đánh dấu vào sổ*: vắng có phép, một nửa. ~AT048@5:-7
+can | BO.noi.nt | {BO} Không sao. Bố đóng nốt cho nửa kia.
+SN~chieu trung | BO.dung.ng@-.5 DC307@.7 | Bố đóng thật. Thế là một cái bàn thành hai cái bàn. Trường có thêm bàn mới, thầy hiệu trưởng khen. Bố bảo cứ đà này *vài hôm nữa mở được cửa hàng*. ~AT048@2:-7 ~AT048@3:-7
+trung | %Tương,_chó_của_Bi@.5 BI.dung.nn@-.6 | Con Tương thì mê lắm. Nó phát hiện ra, chỉ cần cắn gấu quần Bi là được đi chơi. Từ đấy nó *không rời cái gấu quần nửa bước*, mắt nhìn chằm chằm, đợi Bi nấc. ~AT214@11:-5
+can | MI.noi.cg | {MI} Đi đâu nó cũng rơi trúng chuồng gà. Nó thích ở chỗ ấy đấy.
+trung | HX.ngoi.nn@.2 BI.dung.xiu@-.8 | Nhưng không phải thứ gì cũng nên mang theo. Có hôm Bi đang vịn vào cái ghế của ông hàng xóm. Trên ghế có ông hàng xóm. Và ông hàng xóm thì *đang ăn mì*. ~AT019@8:-6
+MN~chieu trung! | HU088@.2 HX.ngoi.nn@.2 *bui | *Bụp!* Ông gắp miếng mì cuối cùng, ngẩng lên, thấy mình đang ngồi *trên nóc nhà văn hóa*. ~AT214@0:0
+can | HX.noi.gao^song | {HX} Đưa tôi xuống! Mì nguội hết rồi!
+can | BI.noi.xiu | Bi xin lỗi rối rít. Bi nấc thêm cái nữa cho ông về nhà. Hai ông cháu rơi vào... thì cũng *gọi là về nhà*. Chuồng gà cũng là nhà của ông mà. ~AT214@7:-3 ~AT215@9:-3
+BC139~chieu trung | HX.dung.gi@-.4 DC245@.7,0,38 | Lần nào ông cũng quát. Lần nào quát xong, đợi Bi đi rồi, ông cũng lom khom nhặt một cái gì đó trong đống rơm. Ông phủi phủi. Ông *cất vào sau cái máng*. ~AT053@10:-9
+== VÒNG QUANH THẾ GIỚI GIỜ RA CHƠI
+# rac NH006
+ST~sang trung | BI.dung.ng@-.6 CO.dung.nt@0 MI.dung.nt@.7 | Trong làng đi hết rồi. Bi bắt đầu nghĩ xa hơn. Giờ ra chơi có mười lăm phút. Mười lăm phút thì thừa sức... *đi một vòng thế giới*.
+can | CO.noi.nt | {CO} Nhớ về trước lúc trống đánh đấy nhé!
+BC140~trua rong+ | HU088@0 BI.dung.nn@0 | *Bụp!* Sa mạc. Cát nóng tới mức Bi phải nhảy lò cò. Bi định đi xem cây xương rồng, thì chiếc dép bên phải *đã ở lại mất rồi*. ~AT214@0:-1 ~AT179@1:-8
+trung | BI.nhay.xiu@0 *bui | Nhảy lò cò trên cát nóng là một điệu múa rất hay. Có con lạc đà đi ngang qua, nó đứng lại xem. Nó xem hết bài, nó *gật đầu*. Bi cảm ơn. ~AT044@2:-9 ~AT044@3:-9
+BC141 rong | HU088@0 BI.dung.nn@0 | *Bụp!* Đỉnh một ngọn tháp cao tít giữa mây. Gió thổi phần phật. Bi không dám nhìn xuống. Bi nhắm mắt lại, và vì nhắm mắt nên Bi... *bụp tiếp*. ~AT214@0:-1 ~AT179@2:-4 ~AT214@9:-1
+BC090~sang trung! | HU088@0 BI.lui.nn@0 *tuyet | *Bụp!* Một chỗ toàn tuyết. Bi mặc quần đùi. Bi đứng đúng ba giây. Trong ba giây ấy Bi kịp hắt hơi, kịp đắp một cục tuyết, kịp hối hận. *Bụp tiếp*. ~AT214@0:-1 ~AT057@6:-6 ~AT214@11.5:-1
+can | BI.dung.xiu | Cục tuyết thì Bi vẫn cầm trong tay. Bi định mang về cho Mít. Nhưng chặng sau lại là sa mạc. Thế là Bi mang về cho Mít... *một vốc nước*.
+PC~dem rong | NV129.dung.nn@.2 | Một thành phố xa lắm. Ở nhà đang là buổi sáng mà ở đây trời tối om. Bi rơi vào giữa đám đông. Mọi người *giật mình cùng một lúc*, theo năm thứ tiếng khác nhau. ~AT214@.3:-2 ~AT182@9:-8
+trung | NV129.votay.vui@.4 BI.dung.vui@-1.0 | Bi không biết nói tiếng của họ. Họ không biết nói tiếng của Bi. Bi chìa ra gói xôi mẹ gói. Một bạn nhỏ cắn một miếng. Mắt bạn ấy sáng lên. Thế là *hiểu nhau hết*. ~AT137@7:-6
+can | BI.dung.th | Mười hai chỗ. Mười lăm phút. Mười hai chiếc dép. Bi về tới sân trường đúng lúc *trống đánh tùng một cái*. ~AT058@6:-6
+ST~sang trung | TI.dung.nn@-.6 BI.noi.ct@.5 | Tí hỏi cậu vừa đi đâu mà áo toàn cát. Bi kể: sa mạc nóng lắm, tháp cao lắm. Tí hỏi *thế còn gì nữa*? Bi nghĩ một lúc. +.4s
+can | MI.noi.nt | {MI} Thế trên tháp có gì đẹp không anh?
+can | BI.dung.bn | Bi không nhớ. Bi đi nhanh quá. Chỗ nào Bi cũng chỉ đứng có... *mỗi một phút*.
+== LẠC THẬT
+# lang NH008
+ST~chieu rong | BI.dung.ng@0 | Từ hôm ấy Bi không đi bộ nữa. Từ giường tới bàn ăn, bụp. Từ bàn ăn tới lớp, bụp. Mít rủ đi bắt dế, Bi bảo để anh bụp ra trước. *Mít chạy theo không kịp*. ~AT214@4.5:-6 ~AT214@6.5:-6
+SN~chieu trung | BA.dung.nt@-.5 BI.dung.ng@.6 | Bà ngoại đang nhổ cỏ ngoài ngõ. Bà bảo hoa bưởi nở rồi đấy, ra mà ngửi. Bi nói: "Vâng ạ!" Nói xong thì *bụp*. Bà quay lại, chỉ còn một chiếc dép đang ngửi hộ. ~AT214@8:-4
+can | BA.noi.nt | {BA} Đi nhanh thế, thì có đi qua cái gì đâu.
+DR~chieu can | MI.dung.buon | Lúc Mít chạy ra tới đồng thì Bi đã chán, đã bụp đi chỗ khác mất rồi. Mít đứng một mình, tay cầm hai cái lọ đựng dế. *Một cái của Bi*. +.5s
+BE~toi trung | BO.dung.nt@-.5 =Mâm_cỗ@.6 | Tới bữa cơm, Bi ăn miếng này ở nhà, miếng sau bụp sang nhà Tèo, miếng sau nữa ở nhà bà. Bữa nào cũng ba nhà. Mà hỏi ăn gì thì Bi *cũng chịu*. ~AT214@4:-7 ~AT214@6:-7
+BC140~chieu rong | BI.dung.nn@0 HU088@0 | Chiều chủ nhật, Bi quyết đi xa thật xa. Xa hơn mọi lần. Một cái nấc. Hai cái nấc. Ba, bốn, năm, *mười cái liền một lúc*. ~AT214@6:-3 ~AT214@7:-3 ~AT214@7.8:-3 ~AT214@8.5:-3 ~AT214@9.1:-3
+trung | BI.dung.ng@0 | Rồi Bi dừng lại. Chung quanh toàn là cát. Mặt trời đang xuống. Bi phủi tay, bảo thôi, về ăn cơm. Bi nhắm mắt lại, nghĩ tới nhà. *Ức*. ~AT214@11:-3
+BC141~chieu rong | BI.dung.nn@0 | Không phải nhà. Trên mây. Bi nhắm mắt lần nữa. *Ức*. ~AT214@5:-3
+can | BI.noi.xiu | Bi bắt đầu lo. Bi cởi nốt chiếc dép cuối cùng ra xem. Đế mòn vẹt. Bi nói với chiếc dép: "*Mình về thôi*." Chiếc dép cũng muốn về lắm. +.3s
+BC140~dem trung | BI.dung.so@0 *khuya | Lại sa mạc. Mà lại là chỗ khác. Trời tối rồi. Bi nấc. Bi nấc nữa. Lần nào mở mắt ra cũng là một chỗ lạ hoắc. ~AT214@5:-4 ~AT214@6.5:-4
+can | BI.dung.buon | Bi ngồi xuống, cố nghĩ cho thật rõ: nhà mình trông thế nào nhỉ? Có cái cổng. Cổng màu gì? Đường đi học rẽ mấy lần? Có cây gì ở đầu ngõ? +.4s
+can | BI.dung.nn^hoi | Bi *không nhớ*. Lâu lắm rồi, Bi có đi bộ qua đấy đâu. Bi toàn bụp một cái là tới. Bi chưa bao giờ nhìn. +.6s
+rong | BI.ngoi.buon@0 *khuya | Bi thì đi được khắp thế giới. Mà bây giờ, Bi *không biết đường về nhà*. ~AT179@3:-14 +.7s
+can | BI.noi.buon | Bi gọi: "Mẹ ơi!" Sa mạc rộng quá. Tiếng Bi đi một lúc rồi *mất hút*, không thấy ai trả lời. +.6s
+SN~dem trung | ME.dung.buon@-.5 BO.dung.buon@.5 | Ở nhà, mẹ gọi. Mẹ gọi ra ngõ. Mẹ gọi vào cả cái tivi. Tiếng mẹ đi xa lắm, nhưng lần này *vẫn không tới*. +.5s
+can | MI.noi.buon | {MI} Em không giận anh nữa đâu. Anh về đi.
+can | HX.dung.buon | Bên kia hàng rào, ông hàng xóm nghe thấy. Ông không nói gì. Ông vào nhà, *lấy cái đèn dầu*, rồi đi ra chuồng gà. ~AT053@7:-10
+== DẤU DÉP
+# khung NH008
+BC140~dem trung | DC245@0,0,38 *khuya | Bi đi chân đất trên cát. Đi một lúc thì vấp phải một cái gì đó. Bi cúi xuống sờ. Mềm mềm. Có lỗ. Đấy là một *chiếc dép tổ ong*. ~AT057@4:-5
+can | BI.dung.nn^hoi | Dép của Bi! Bi đã tới đây rồi. Lần nào đi Bi cũng bỏ lại một chiếc. Vậy thì chỗ nào có dép, chỗ ấy *là đường Bi đã đi*!
+can | BI.noi.ng | Bi ôm chiếc dép vào lòng. Nhắm mắt lại. Lần này Bi không nghĩ tới chỗ nào cả. Bi nghĩ tới *chiếc dép còn lại của nó*. *Ức!* ~AT214@9:0
+# giai NH006
+BC141~sang trung! | HU088@0 BI.dung.vui@0 DC245@.8,0,38 | Bụp! Ngọn tháp giữa mây. Bác gác tháp đang ngồi uống trà, cạnh chân bác là chiếc dép, có viên gạch chèn lên *cho gió khỏi thổi mất*. ~AT214@0:-1
+can | BI.dung.nn | Bác gác tháp chỉ cho Bi xem một cái tổ chim ở góc tường. Trong tổ có hai con chim non. Bác bảo hôm trước cháu *suýt giẫm vào đấy*. Cháu đi vội quá.
+can | BI.noi.cm | Bi cảm ơn bác. Lần này Bi không đi ngay. Bi đứng lại một lúc. Từ trên này nhìn xuống, *mây có màu như kẹo*. Hôm trước Bi đứng đúng chỗ này, mà Bi có biết đâu.
+PC~dem trung | HU088@-.8 NV129.votay.vui@.4 BI.dung.nn@-1.0 | Bụp! Thành phố có năm thứ tiếng. Bạn nhỏ hôm nọ chạy ra. Bạn ấy đã rửa chiếc dép sạch bong, cắm vào đấy *một bông hoa*. ~AT214@0:-1 ~AT182@7:-8
+can | BI.dung.cm | Bạn ấy đưa cho Bi một cái bánh. Bi đưa cho bạn ấy sợi dây chun buộc xôi. Hai đứa đứng cười. Hôm trước Bi quên hỏi tên. Hôm nay, *Bi hỏi*.
+BC090~sang rong | HU088@0 BI.dung.vui@0 *tuyet | Bụp! Chỗ toàn tuyết. Chiếc dép ở đây đã đông cứng như viên gạch. Có mấy bạn nhỏ đang lấy nó làm *mũi cho người tuyết*. Bi xin lại, đổi bằng một củ cà rốt. ~AT214@0:-1
+can | BI.dung.cm | Bi ở lại chơi ném tuyết đúng mười phút. Tay lạnh cóng, mà bụng thì ấm. Lần này nếu Tí hỏi có gì vui, Bi *kể được tới tối*. ~AT044@2:-9
+PC~chieu trung! | HU088@0 BI.dung.vui@0 | Bụp. Bụp. Bụp. Bảy chiếc. Tám chiếc. Chín chiếc. Chiếc nào cũng có người giữ. Người thì treo lên cành cây. Người thì cho vào túi bóng. Người thì *viết giấy: dép ai đấy*? ~AT214@0:-3 ~AT214@1:-3 ~AT214@2:-3
+BC140~dem trung | BI.ngoi.buon@0 *khuya | Chiếc thứ mười hai. Rồi hết. Từ đây về tới làng, không còn chiếc dép nào nữa cả. Mà cái làng thì Bi vẫn *không nhớ nổi hình*. +.5s
+can | BI.dung.xiu | Bi nghĩ tới cổng nhà. Mờ lắm. Nghĩ tới lớp học. Cũng mờ. Bi mếu. Có chỗ nào ở làng mà Bi nhớ thật rõ không? *Một chỗ thôi cũng được*. +.5s
+can | BI.dung.nn^hoi | Khoan đã. Có.
+can nen=AT171 | BI.dung.bn | Gió thổi. Cát chui vào tai. Bi ngồi im, lần giở từng thứ trong đầu, y như mẹ *lục túi áo tìm chìa khóa*. +.4s
+trung! | SV029@0 *sao | Có một chỗ Bi nhớ từng cọng rơm. Nhớ con gà mái hay nhìn gần. Nhớ cái máng gỗ. Nhớ mùi. Nhớ cả *cái giọng quát*. Bi đã rơi vào đấy ba mươi mốt lần cơ mà! ~AT020@4:-6 ~AT135@12:-6
+can! | BI.noi.gao^song | Bi nhắm tịt mắt, ôm mười hai chiếc dép, lấy hết hơi. Chuồng gà! Chuồng gà! *Chuồng gà*! Ức! ~AT214@8.5:1
+# ket NH022
+BC139~dem trung! | HU088@0 BI.nga.xiu@0 *bui | *Bụp!* ~AT214@0:0 ~AT224@.7:-5 !!LẠI CHUỒNG GÀ!
+== CÓ NGƯỜI GIỮ DÉP
+# ket NH022
+can | BI.dung.nn | Rơm. Mùi gà. Con gà mái nhìn từ rất gần. Bi chưa bao giờ thấy con gà nào *đẹp như thế*. ~AT215@5:-4
+trung | =Đèn_dầu@-1.0 HX.ngoi.cm@.5 | Rồi Bi thấy có ánh đèn. Ông hàng xóm ngồi trên cái ghế con, khoác cái chăn. Ông ngồi đấy từ chập tối. Chín giờ. Mười giờ. *Mười một giờ đêm*. +.4s
+can | HX.noi.nt | {HX} Lần thứ ba mươi hai. Hôm nay muộn thế.
+trung | DC306@0,.6 HX.dung.cm@1.0 | Trước mặt ông là một hàng dép. Ba mươi mốt chiếc, chiếc nào cũng phủi sạch, *xếp thẳng hàng, mũi quay ra ngoài*. Để lúc nào Bi về thì xỏ vào là đi được ngay. +.5s
+can | BI.dung.khoc | Bi nhìn hàng dép. Lần nào ông cũng quát. Mà lần nào ông *cũng nhặt*. Bi òa lên, ôm chầm lấy ông, ôm cả con gà. ~AT215@9:-5
+can | HX.noi.ng | {HX} Khóc cái gì. Làm gà nó thức hết bây giờ.
+can | HX.noi.nt | {HX} Tao ngồi đây cho có đèn. Tối thế, mày biết đường nào mà rơi.
+SN~dem trung! | ME.omb.khoc@-.3 BI.dung.khoc@.4 | Mẹ chạy sang, suýt làm đổ cả hàng rào. Mẹ ôm Bi. Bố ôm mẹ. Mít ôm chân cả nhà. Ông hàng xóm đứng cầm đèn, mắt nhìn đi chỗ khác. *Khói đèn cay mắt quá*. +.4s
+PC~sang rong | BI.di.nt@-.6 MI.di.vui@.5 | Sáng thứ hai, Bi đi bộ tới trường. Cổng nhà mình màu xanh. Đầu ngõ có cây khế. Rẽ trái, rẽ phải, rồi rẽ trái. Ba lần. *Có thế thôi mà*. ~AT020@8:-8
+trung | %Mèo_mướp@.7 BI.dung.nt@-.5 | Cây khế đang có hoa, hoa tím, bé tí. Dưới gốc khế có con mèo mướp nằm phơi bụng. Bi đi qua chỗ này một nghìn lần rồi, mà *hôm nay mới gặp nó*.
+can | BI.noi.cm | Bi vừa đi vừa nhìn. Bi dừng lại chào bà bán rau, chào con mèo, chào cái cột điện. Tới lớp thì *muộn mất năm phút*. Thầy Nghiêm ghi sổ. Bi thấy vẫn lãi.
+ST~chieu trung | BI.dung.vui@-.5 MI.dung.vui@.5 | Chiều, hai anh em đi bắt dế. Đi bộ. Mít một lọ, Bi một lọ. Cả buổi bắt được đúng một con dế. Mà là buổi chiều *dài nhất, vui nhất* từ đầu năm tới giờ. ~AT020@5:-9
+PN~dem can | BI.noi.cm | Đêm ấy Bi nằm nhắm mắt. Bi thử nghĩ tới cổng nhà. *Rõ mồn một*. Có cả vết sơn tróc. Có cả con kiến đang bò lên cái chốt cửa.
+BC139~chieu trung | BI.dung.ct@-.5 HX.dung.ng@.6 | Thỉnh thoảng Bi vẫn bụp. Mỗi tuần một lần thôi. Đi đâu thì đi, giờ về Bi hẹn trước với ông hàng xóm. Ông treo ở cửa chuồng gà một cái biển: "*Bến đỗ của Bi*." ~AT214@4:-6
+can | HX.noi.gi | {HX} Tiền gửi dép mỗi chiếc một nghìn nhé!
+# rac NH005
+can | HX.dung.nn^hoi | Vừa nói dứt câu thì ông nấc cụt. "Ức!" Ông đứng im. Ông *nhìn xuống chân*. +.4s
+trung! | HU088@.6 BI.lui.nn@-.6 | *Bụp!* Trên nền rơm chỉ còn lại đúng một chiếc dép. ~AT214@0:0 !!ÔNG BIẾN MẤT!
+BC141~chieu rong | HX.dung.nn@0 SV029@.9*.7 | Trên đỉnh ngọn tháp giữa mây, có một ông mặc áo sọc xanh đang ngơ ngác. Tay ông đang vịn vào cái cửa chuồng. Thế là *cả chuồng gà cũng đi theo*. ~AT179@2:-5 ~AT224@10:-4
+can | HX.noi.gao^song | {HX} Bi ơi! Đón bác!
+SN~chieu trung | BI.vay.ct@-.5 MI.vay.vui@.5 | [[ket:PHIM DÀI: NẾU BI… THÌ]] Còn bạn, nhắm mắt lại, bạn nhớ rõ đường về nhà mình không? Có mấy ngã rẽ? Kể cho Bi nghe, rồi đăng ký kênh và xem tiếp phim bên cạnh nhé. +7s
