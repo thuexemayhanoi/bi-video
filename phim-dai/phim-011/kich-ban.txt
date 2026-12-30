@@ -1,0 +1,146 @@
+phim: 11
+ten: Nếu Bi Thành Siêu Nhân Thì Cả Làng Chỉ Nhờ Đuổi Gà
+tieude: Nếu Bi Thành Siêu Nhân Thì Cả Làng Chỉ Nhờ Đuổi Gà 🦸 Phim Hài 3D Bi Đến Rồi
+mota: Khoác khăn tắm của mẹ vào là Bi bay được, khỏe như voi. Bi mơ đánh quái vật, còn cả làng thì nhờ Bi đuổi gà lúc năm giờ sáng, gỡ diều, mở nắp lọ tương. Lịch hai trăm việc vặt, không ô nào ghi Bi ăn cơm. Rồi bão tới thật.
+tukhoa: siêu nhân nhí, siêu nhân hài, nếu bi thì, bi đến rồi, phim hoạt hình 3d, hoạt hình hài hước, khăn tắm siêu nhân, đuổi gà, chống bão, phim cảm động gia đình, hoạt hình việt nam, phim dài hoạt hình
+hashtag: #BiDenRoi #NeuBiThi #SieuNhan #HoatHinh3D
+ghim: Siêu nhân trong nhà bạn là ai? Hôm nay người ấy đã ăn cơm chưa? 🍚
+bia: SIÊU NHÂN/ĐUỔI GÀ
+bia_khung: SN~sang trung | TP018.dung.nn@.15,.2 SV034@-.1,-2.4*.85
+bia_lech: .17
+bia_gan: 1.05
+# mo NH028
+CH~trua rong+ | BR.dung.nt@-.8 CG.dung.nt@.6 | [[nhan:Nhân vật tưởng tượng, giọng AI]] Chợ huyện, chín giờ sáng. Người mua kẻ bán đông vui. Bỗng có người chỉ tay lên trời: "Nhìn kìa! Là chim à? Là máy bay à?" ~AT182@.3:-10 ~AT222@8:-4
+can | HX.noi.nn | {HX} Là cái khăn tắm!
+trung! | HU097@0 *rung *bui | *Rầm!* Một bóng người đáp xuống giữa chợ. Một gối quỳ, một tay chống đất. Bụi tung mù mịt. Khăn bay phần phật. *Oai không chịu được*. ~AT044@0:1 ~AT222@4:-3 !!RẦM!
+trung | DC322@.5 TP018.dung.xiu@-.8 | Oai được đúng ba giây. Vì cái chỗ vừa đáp xuống là *sạp hoa quả của bà bán rau*. ~AT057@4:-3
+can | BR.noi.gi | {CG} Siêu nhân cái gì! Đền dưa đây!
+==! NẾU BI THÀNH SIÊU NHÂN/THÌ… CẢ LÀNG CHỈ NHỜ ĐUỔI GÀ
+== CÁI KHĂN TẮM CỦA MẸ
+# vd NH022
+SN~sang trung | ME.dung.nt@-.5 =Dây_phơi@.6 | Mọi chuyện bắt đầu từ một chai nước xả vải khuyến mãi. Trên chai ghi: "Siêu mềm. Siêu thơm. Siêu..." Chữ cuối cùng thì *bị rách mất*. Mẹ đổ cả chai vào chậu. ~AT043@10:-7
+can | HX.noi.nn | {HX} Sao cái khăn nhà chị phơi mà nó cứ đòi bay thế kia?
+can | ME.dung.nt | Mẹ phải kẹp mười hai cái kẹp. Cái khăn vẫn phần phật, kéo lệch cả cọc. Mẹ bảo chắc tại *hôm nay gió mạnh*. Hôm ấy trời lặng như tờ. ~AT222@3:-6
+PT~toi trung | BI.dung.bt@0 | Tối ấy Bi tắm xong, quơ đại cái khăn hồng của mẹ, khoác lên vai cho đỡ lạnh. Bi bước ra khỏi phòng tắm. Một bước. Hai bước. Bước thứ ba thì *không thấy sàn nhà đâu nữa*. ~AT222@10:-3
+PK~toi trung! | TP018.dung.nn@0/.8^bay *gio | Đầu Bi cộc vào cái quạt trần. Cái quạt gãy cánh. Đầu Bi *không sao cả*. ~AT048@1.5:0 ~AT057@3:-2 !!BI BAY!
+can | BO.dung.nn | Bố đang xem bóng đá. Bố nhìn lên. Bố nhìn cái quạt. Bố nói một câu rất bình tĩnh: "Con xuống lấy cho bố *cái tua vít*."
+SN~dem trung! | TP018.dung.vui@0/1.0^bay=2 *gio | Bi bay một vòng quanh nhà. Ngang qua cửa sổ phòng tắm, mẹ đang gội đầu. Mẹ tưởng là con dơi. Mẹ *cho con dơi một gáo nước*. ~AT222@.5:-3 ~AT044@9:-2
+PN~dem trung | NL020@0 | Bi với Mít thử tới nửa đêm thì ra luật. Khoác khăn vào: bay được, nhấc được cái tủ lạnh bằng một tay. Tháo khăn ra: *nhấc cái cặp cũng kêu nặng*. ~AT222@4:-6
+can | MI.noi.ng | {MI} Khăn khô thì khỏe. Khăn ướt thì yếu. Đừng có đi mưa.
+can | TP018.noi.th | Bi đứng trước gương, chống nạnh. Bi biết rồi. Số phận đã chọn Bi. Từ nay thế giới này có một người hùng mới. Tên là... Bi nghĩ mãi. Tên là *Người Khăn*. ~AT223@11:-3
+can | MI.noi.ct | {MI} Nghe như cửa hàng bán khăn.
+trung | TP018.dung.ng@-.4 MI.dung.nguu@.6 | Rồi phải tập đứng. Đứng thế nào cho oai. Tay chống nạnh, cằm hếch lên, khăn bay sang bên trái. Trong nhà không có gió, nên Mít phải *cầm cái quạt nan đứng quạt*. ~AT210@10:-5
+can | TP018.noi.gao^song | Rồi phải có nhạc hiệu. Bi tự hát bằng mồm: "Tèn ten ten ten! *Tèn tén ten*!" ~AT223@4:-2
+BC151~toi rong+ | TP018.dung.ng@0 | Siêu nhân thì phải có trụ sở mật. Bi chọn cái chuồng gà cũ. Bi treo bản đồ, treo khẩu hiệu, bày cả ghế cho khách. Mùi thì *hơi khó giữ bí mật*. ~AT020@9:-9
+trung | DC321@.4 TP018.dung.ng@-.8 | Rồi phải có đường dây nóng. Hai cái ống bơ, một sợi chỉ, nối từ trụ sở tới nhà bác trưởng thôn. Bi ngồi canh. Bi đợi tiếng kêu cứu *đầu tiên của nhân loại*. ~AT048@5:-8
+== CUỘC GỌI ĐẦU TIÊN
+# rac NH028
+BC151~sang can | TP018.ngu.bt@0^zz | Năm giờ sáng. Trời còn tối mịt. Ống bơ rung lên bần bật. Có người gọi! Bi bật dậy, tim đập thình thịch. Quái vật à? *Người ngoài hành tinh à*? ~AT058@4:-2
+can | HX.noi.gao^song | {HX} Bi à? Gà nhà bác sổng chuồng rồi. Ra đuổi hộ bác cái!
+can | TP018.dung.nn | Bi đứng hình mất ba giây. Trong đầu Bi vẫn còn đang bật *nhạc đánh quái vật*. ~AT223@2:-5
+SN~sang rong! | SV034@0 | Cả đàn gà đang mở hội trên sân. Con đứng trên nóc nhà gáy. Con đứng trên dây phơi nhảy. Có con trèo lên cái đài, *vặn to hết cỡ*. ~AT224@.3:-2 ~AT020@3:-5
+trung! | TP018.BK186.th@0 *gio | Bi lao tới nhanh như chớp. Siêu tốc độ! Siêu sức mạnh! Đàn gà nhìn cái bóng hồng hồng vụt qua. Rồi chúng nó *nhìn nhau, rồi chạy về tám hướng*. ~AT222@.5:-2 ~AT179@2:-3 ~AT224@8:-3
+trung! | TP018.nem.gao@-.5 %Gà_trống_và_gà_mái@.7 *bui | Bi vồ con này, con kia chui qua háng. Bi dồn con kia, con này nhảy lên đầu. Có con gà mái đứng im cho Bi bắt. Bi vừa cúi xuống thì nó *đẻ vào tay Bi một quả trứng*. ~AT224@1:-5 ~AT020@10:-3
+can | TP018.dung.xiu | Bi khỏe hơn mười con voi. Bi nhanh hơn viên đạn. Mà Bi mất *một tiếng rưỡi* mới bắt đủ mười một con gà. Gà thì chúng nó không sợ siêu nhân.
+can | HX.noi.nt | {HX} Ừ, được đấy. Mai giờ này lại ra nhé.
+PC~sang trung! | DC323@.5/.6*.8 TP018.day.gao@-.7 *gio | Nhưng cũng có lúc oai thật. Trưa hôm ấy gió to, cái mái tôn nhà văn hóa bật tung lên. Bi bay tới, giơ hai tay, *đỡ gọn*. Cả phố hò reo. ~AT222@5:-2 ~AT044@8:-4 ~AT182@10:-3
+can | TI.noi.gao^song | {TI} Người Khăn! Người Khăn! Người Khăn!
+rong | TI.nhay.gao@-1.0 TE.nhay.gao@0 CO.nhay.vui@1.0 | Bọn trẻ con hô tên Bi. Tí xin chữ ký. Tèo xin sờ vào cái khăn. Bi bay một vòng, hai vòng. Chưa bao giờ Bi thấy mình *cao như thế*. ~AT182@.2:-4
+trung | BO.dung.th@-.5 ME.dung.cm@.5 | Bố đi đâu cũng khoe. Bố bảo cái tua vít hôm ấy là *chính tay bố đưa cho nó*. Còn mẹ thì chỉ hỏi: "Bay trên ấy có lạnh không? Có mặc thêm áo không?"
+BC089 trung | NV085.noi.ct@-.4 TP018.dung.th@.6 | Đài truyền hình huyện tới phỏng vấn. Chú phóng viên hỏi: "Xin anh cho biết, sức mạnh của anh từ đâu mà có?" Bi đáp rất khiêm tốn: "Dạ, từ *phòng tắm* ạ." ~AT053@10:-5
+can | NV085.noi.ng | {NAM} Và quái vật đáng sợ nhất anh từng gặp là gì ạ?
+can | TP018.dung.nguu | Bi nghĩ. Bi không muốn nói là gà. Bi bảo: "*Bí mật quốc gia*."
+== HAI TRĂM VIỆC VẶT
+# rac NH005
+BC151~sang trung | TP018.dung.xiu@0 *rung | Hôm sau, hai cái ống bơ kêu từ sáng tới tối. Tiếng gọi chồng lên nhau. Ai cũng mở đầu bằng một câu y hệt: "*Có tí việc này thôi*." ~AT058@1:-6 ~AT058@3:-6 ~AT058@5:-6
+can | HX.noi.cm | {HX} Bi à, có tí việc thôi. Khiêng hộ bác cái tủ sang bên kia.
+can | TP018.dung.nt | Bi khiêng cái tủ sang bên kia. Ông ngắm nghía. Ông bảo thôi, *khiêng về bên này đẹp hơn*. ~AT048@2:-6 ~AT048@7:-6
+SN~sang trung | BA.dung.cm@-.5 TP018.dung.nt@.5 | Bà cụ đầu ngõ không mở được cái lọ tương. Bi mở. Bi mở hơi mạnh. Cái lọ thì mở được. Mà cái bếp thì *cũng mở ra theo*. ~AT053@7:-4 ~AT057@9:-3
+RU~trua trung! | TP018.BK186.vui@0 *la | Diều mắc cây, gọi Bi. Mèo mắc cây, gọi Bi. Bi lên cứu con mèo, con mèo tự nhảy xuống. Còn *Bi thì mắc cây*. ~AT222@.5:-4 ~AT020@7:-5
+can | TE.noi.ct | {TE} Bi ơi, làm hộ tao bài văn tả con vật nuôi đi. Siêu nhân viết nhanh lắm mà.
+QB~trua trung | NV123.dung.vui@.5 TP018.dung.ng@-.9 | Rồi thì hâm chè bằng mắt. Phơi chăn trên mây. Kéo cái xe tải chết máy. Gãi lưng cho ông cụ, *đúng chỗ, dịch sang trái tí nữa, đấy, đấy*. ~AT053@9:-6
+can | TR.noi.ng | {TR} Loạn quá! Phải có tổ chức! Để tôi lập cái lịch!
+SN~chieu trung | DC320@.5 TR.dung.th@-.7 | Bác trưởng thôn làm việc rất khoa học. Bác kẻ một tấm bảng to. Hai trăm ô vuông. Mỗi ô một việc. Bảy ngày một tuần. *Hai mươi tư giờ một ngày*. ~AT028@6:-8
+can | TP018.dung.nn | Bi nhìn cái bảng, thấy hoa cả mắt. Thứ hai: đuổi gà. Thứ ba: đuổi gà. Thứ tư: đuổi gà, chia đều cho cả tuần. Chỗ nào trống thì *đuổi vịt*. ~AT020@6:-8
+can | BR.dung.nt | Có người còn hỏi thêm: "Thế ban đêm nó *có rảnh không*?" Bác trưởng thôn gật gù. Bác kẻ thêm hai hàng nữa. ~AT028@7:-9
+can | TP018.noi.xiu | Bi định nói cái gì đấy. Nhưng cả làng đang vỗ tay. Mà siêu nhân thì ai lại *kêu mệt* bao giờ. ~AT015@4:-5 +.4s
+trung! | TP018.di.xiu@0 *gio | Bốn giờ đuổi gà. Năm giờ gánh nước. Sáu giờ đỡ cái cột điện. Bảy giờ đi học. Thầy Nghiêm gọi lên bảng, Bi *ngủ đứng*, tay vẫn giơ thẳng như đang bay. ~AT048@2:-9 ~AT043@4:-9 ~AT024@10:-5
+LH~sang can | TN.noi.nt | {TN} Siêu nhân cũng phải làm bài tập nhé.
+ST~chieu trung | TP018.dung.nn@.4 =Cặp_sách@-.7*1.2 | Tan học, Bi mở cặp ra tìm bút. Trong cặp có ba cái diều, một cái tua vít, một lọ tương chưa mở, với *một con gà*. Con gà nhìn Bi. Nó cũng không biết sao mình ở đây. ~AT020@10:-5
+MN~toi trung | TP018.ngoi.bn@0 | Tối đến, Bi ngồi trên nóc nhà, nhìn xuống làng. Nhà nào cũng sáng đèn. Nhà nào cũng *thơm mùi cơm*. Bụng Bi kêu một tiếng rõ to. ~AT053@8:-8 +.4s
+can | TP018.noi.xiu | Bi bảo: "Vâng, *cháu ra ngay ạ*." Tiếng Bi nhỏ hơn mọi hôm. Ở đầu dây bên kia, *chẳng ai để ý*. +.4s
+can | TP018.dung.nn^hoi | Bi định bay về ăn cơm thì ống bơ lại rung. "Bi ơi, *con gà nhà bác nó nhìn bác lạ lắm*!" ~AT058@3:-4
+# lang NH022
+BE~toi trung | DC324@0 | Trong bếp có một bát cơm, úp cái đĩa bên trên. Mẹ để phần. Bảy giờ, cơm còn nóng. Tám giờ, cơm âm ấm. Mười giờ đêm, *cơm nguội ngắt*. +.6s
+can | BO.noi.nt | {BO} Nó vẫn chưa về à? Hay anh ra đón?
+trung | ME.ngoi.buon@-.5 =Bàn_ăn@.7*.9 | Mẹ ngồi cạnh bát cơm. Mẹ hâm lại một lần. Hai lần. Mẹ không gọi vào ống bơ. Mẹ sợ con đang *bận cứu ai đấy*. +.7s
+== SIÊU NHÂN CÓ ĐƯỢC MỆT KHÔNG
+# lang NH022
+PN~dem trung | TP018.ngu.xiu@.3^nam *khuya | Bi về tới nhà lúc nửa đêm. Bi không kịp tháo khăn, không kịp rửa chân. Bi nằm xuống, mà hai tay *vẫn tự làm động tác đuổi gà*. ~AT053@9:-10
+can | MI.dung.buon | Mít ngồi dậy. Mít nhìn anh. Cái khăn hồng đã sờn, thủng hai lỗ. Đầu gối Bi có ba miếng băng. Mít hỏi: "Anh ơi. *Siêu nhân có được mệt không*?" +.4s
+can | TP018.noi.bn | Bi nói mà mắt vẫn nhắm: "Không. Siêu nhân thì không được mệt." +.4s
+can | MI.noi.buon | {MI} Thế... anh Bi có được mệt không?
+can | TP018.dung.buon | Bi không trả lời. Bi mở mắt ra, nhìn lên trần nhà *rất lâu*. +.9s
+can | MI.dung.nt | Mít lấy kim chỉ ra. Mít khâu lại hai cái lỗ thủng. Mũi khâu xiêu xiêu vẹo vẹo. Khâu xong, Mít đắp cái khăn lên người anh, *đắp như đắp chăn*. +.6s
+SN~sang trung | TP018.dung.xiu@-.5 HX.dung.nt@.6 | Hôm sau là sinh nhật Mít. Bi hứa về sớm thổi nến. Nhưng bác này nhờ khiêng cái chum, bác kia nhờ thông cái cống. Ai cũng bảo: "*Tí thôi, nhanh ấy mà*."
+can | TP018.noi.xiu | Tám giờ. Bi ngẩng lên nhìn trời. Bi nhớ ra rồi. Bi bay nhanh hết sức. Mà cái khăn mệt quá, *bay cứ xẹp xẹp*. ~AT222@4:-6
+PK~toi trung | MI.dung.buon@-.4 =Bánh_bao@.6*1.4 | Lúc Bi về tới nhà, nến đã cháy hết. Mít ngồi ngủ gật cạnh cái bánh. Miếng to nhất vẫn còn, có cắm cái que ghi: "*Phần anh Bi, không phải phần siêu nhân*." +.7s
+can | TP018.khoc.buon | Bi thổi một ngọn nến không có lửa. Bi nói rất khẽ: "Chúc mừng sinh nhật Mít." Mít *vẫn ngủ*. +.7s
+can | TP018.dung.buon | Bi gỡ cái khăn xuống. Lần đầu tiên, Bi thấy nó nặng. *Nặng hơn cái tủ lạnh*. +.6s
+== BÃO TỚI THẬT
+# khung NH007
+QT~chieu rong nen=AT172 | TR.noi.so@0 *gio | Rồi cái ngày ấy tới. Cái ngày mà siêu nhân nào cũng chờ. Loa phường rè lên một tiếng, rồi báo: tối nay, *bão lớn vào thẳng làng mình*. ~AT177@6:-3 ~AT211@8:-6
+can | HX.noi.vui | {HX} Lo gì! Đã có thằng Bi rồi!
+can | TR.noi.vui | {TR} Phải! Có siêu nhân rồi! Bà con cứ về ngủ!
+can | TP018.dung.so | Bi nhìn trời. Mây đen như đít nồi. Bi muốn nói là Bi sợ. Nhưng ai cũng *vỗ vai Bi rồi đi về mất rồi*. +.5s
+BC150~bao rong! nen=AT172 | TP018.dung.so@0 *mua *gio *set | Cả làng đóng cửa đi ngủ. Ngoài đường còn đúng một mình Bi. Gió rít như một trăm cái còi. Cái khăn hồng *quất vào mặt Bi đau rát*. ~AT211@.2:-2 ~AT222@6:-1 ~AT074@9:-1
+trung! nen=AT172 | DC323@.6 TP018.day.gao@-.6 *mua *gio | Mái nhà thứ nhất bật lên. Bi đỡ. Mái thứ hai. Bi đỡ. Cây đa nghiêng. Bi chống. Cột điện đổ. Bi ôm. Bi có hai tay, mà *cả làng có một trăm hai mươi cái mái*. ~AT044@2:-2 ~AT044@4.5:-2 ~AT057@8:-2
+can nen=AT172 | TP018.noi.gao^song | Bi gọi vào ống bơ: "Có ai không ạ? Ra giúp cháu với!" Đầu dây bên kia chỉ có *tiếng ngáy*. ~AT024@8:-6 +.4s
+trung! nen=AT172 | TP018.omb.gao@0 *mua *gio | Bi lấy lưng đỡ cái cột. Lấy vai đỡ cái mái. Lấy chân chặn cái cổng. Trên người Bi không còn chỗ nào mà *không đang đỡ một cái gì đó*. ~AT044@3:-3 ~AT045@6:-5
+can nen=AT172 | TP018.dung.gao | Bi bay từ đầu làng tới cuối làng. Từ cuối làng về đầu làng. Từ sáng tới giờ Bi *chưa ăn gì*. Hôm qua cũng chưa. Tay Bi bắt đầu run. ~AT222@2:-2
+can nen=AT172 | TP018.dung.xiu | Mưa ngấm vào cái khăn. Mít dặn rồi. *Khăn ướt thì yếu*. Từng sợi, từng sợi một, sức mạnh của Bi trôi theo nước mưa xuống cống. ~AT043@6:-4 +.4s
+trung! nen=AT172 | TP018.nga.xiu@0 *mua *rung | Mái nhà thứ ba mươi hai rơi xuống. Bi giơ tay ra. *Xoạc*. Cái khăn rách làm đôi. Và Bi rơi. ~AT057@4:0 ~AT179@6:-1 ~AT044@8:0 !!KHĂN RÁCH RỒI!
+can nen=AT172 | BI.ngu.xiu^nam | Bi nằm giữa đường, ướt sũng. Bé tí. Không còn siêu nhân nào nữa. Chỉ còn *một thằng bé tám tuổi chưa ăn cơm*. +.9s
+== MỖI NGƯỜI MỘT CÁI KHĂN
+# lang NH022
+trung nen=AT172 | ME.omb.buon@-.3 BI.dung.xiu@.4 *mua | Mẹ là người chạy ra đầu tiên. Mẹ không đội nón. Mẹ bế Bi lên. Mẹ hỏi: "*Con ăn cơm chưa*?" +.6s
+can nen=AT172 | ME.omb.buon | Mẹ cởi cái áo mưa của mẹ, quấn quanh người Bi. Quấn thật chặt. *Y như hồi Bi mới đẻ*. +.6s
+can nen=AT172 | BI.noi.xiu | Bi thều thào: "Con xin lỗi. Con còn... *tám mươi tám cái mái nữa*." +.7s
+NX~toi trung | HX.dung.buon@-.4 DC320@.8*.8 | Mẹ bế Bi vào hiên nhà ông hàng xóm. Trong nhà ông, treo ngay cửa, là một bản sao cái lịch hai trăm ô. Mọi người chạy tới. Mọi người *cùng nhìn cái bảng*. +.4s
+can | TR.dung.buon | Đuổi gà. Khiêng chum. Mở nắp. Gãi lưng. Bác trưởng thôn dò từ ô đầu tới ô cuối. Bác dò lại lần nữa. Hai trăm ô. Không có ô nào ghi: "*Bi ăn cơm*." +.9s
+can | CG.dung.buon | Không ai dám nhìn ai. Ai cũng tìm thấy tên việc nhà mình ở trên bảng. Ai cũng nhớ, hôm ấy mình đã nói: "*Có tí thôi mà*." +.7s
+can | HX.dung.xiu | Ông hàng xóm cúi mặt xuống. Trong hai trăm ô ấy, *bốn mươi ô là gà nhà ông*. +.6s
+can | TR.noi.buon | {TR} Mình nhờ nó hết việc của mình. Mà nó thì mới có tám tuổi.
+can | HX.dung.ng | Ngoài kia lại có tiếng mái tôn bật. Không ai nói gì. Rồi ông hàng xóm đứng dậy. Ông vào buồng. Ông đi ra, trên vai khoác... *cái khăn tắm kẻ sọc*. ~AT057@3:-6 ~AT222@12:-4
+can | HX.noi.ng | {HX} Tôi không bay được. Nhưng tôi có hai cái tay.
+trung! | TR.dung.gao@-.7 ME.dung.ng@.1 BO.dung.gao@.9 | Bác trưởng thôn khoác khăn hoa. Bố khoác khăn mặt. Thầy Nghiêm khoác cái khăn bông in hình con vịt. Mẹ khoác *hai nửa cái khăn hồng, buộc lại với nhau*. ~AT222@2:-5 ~AT222@5:-5 ~AT223@9:-4
+# giai NH007
+BC150~bao rong! nen=AT172 | TP019.dung.gao@0 *mua *gio | Và cả làng ùa ra đường. Một trăm cái khăn tắm bay phần phật trong gió. Không ai có siêu năng lực cả. Họ chỉ *đông thôi*. ~AT222@.5:-1 ~AT182@5:-2 !!CẢ LÀNG RA RỒI!
+can nen=AT172 | HX.noi.gao^song | {HX} Giữ chắc vào! Hôm nay để thằng bé nó ngủ!
+trung! nen=AT172 | TP019.day.gao@0 *mua *gio | Bốn người một mái nhà. Người giữ, người chằng, người buộc. Mái thứ ba mươi ba. Mái thứ năm mươi. Mái thứ *một trăm*. ~AT045@2:-5 ~AT048@4:-4 ~AT048@6:-4
+can nen=AT172 | TN.noi.gao^song | {TN} Hai, ba, kéo! Đội bốn sang giữ cây đa!
+can nen=AT172 | BO.noi.gao^song | {BO} Đưa tôi cuộn dây! Cái này bố làm được!
+trung nen=AT172 | TI.dung.gao@-.6 TE.dung.gao@.1 CO.dung.gao@.8 *mua | Cả ba đứa Tí, Tèo, Cốm cũng trùm khăn, chạy đi gõ cửa từng nhà, gọi các cụ già sang chỗ khô. Tèo cõng một cụ. Cụ *cõng con mèo của cụ*. ~AT048@5:-7 ~AT048@5.5:-7
+trung nen=AT172 | HX.dung.gao@-.4 %Gà_trống_và_gà_mái@.8 *mua | Ông hàng xóm ôm mười một con gà vào lòng, hai con đứng trên đầu. Lần này gà không chạy. Gà *chui hết vào trong khăn*. ~AT224@1:-6
+can nen=AT172 | BA.noi.gao | {BA} Ai mệt thì vào ăn cháo! Ăn xong ra thay ca!
+PK~dem trung | BI.ngu.bt@.3^nam^zz | Còn Bi thì ngủ. Ngủ trong cái chăn bông, tay vẫn nắm mẩu khăn hồng. Đêm ấy bão to nhất trong ba mươi năm. Mà là đêm Bi *ngủ ngon nhất tháng*. ~AT024@8:-7 +.5s
+== Ô TRỐNG DÀNH CHO BI
+# ket NH022
+SN~sang rong+ | BI.dung.nn@0 *la | Bi ngủ một mạch hai ngày. Lúc tỉnh dậy thì trời nắng chang chang. Bi chạy ra sân. Một trăm hai mươi cái mái nhà vẫn *còn đủ một trăm hai mươi*. ~AT020@6:-8
+rong | TP019.dung.vui@.3 | Trên khắp làng, dây phơi nào cũng treo khăn tắm. Đủ màu. Bay phần phật. Người thì dán cao vào lưng, người thì xoa dầu vào vai. Ai gặp Bi cũng *cười ngượng ngượng*. ~AT222@4:-7
+can | HX.noi.buon | {HX} Bi này. Bác xin lỗi. Từ mai bác tự đuổi.
+can | HX.dung.xiu | Ông nói xong thì đưa cho Bi một cái giỏ. Trong giỏ có mười một quả trứng. *Mỗi con gà xin lỗi một quả*. ~AT020@7:-6
+trung | DC320@.5 TR.dung.cm@-.7 | Bác trưởng thôn đã kẻ lại cái lịch. Vẫn hai trăm ô. Nhưng bây giờ mỗi ô là một cái tên khác nhau. Nhà nào *cũng có tên*. ~AT028@6:-8
+can | BI.dung.nt | Bi dò tìm tên mình. Bi thấy rồi. Ở chính giữa bảng, ô to nhất, tô màu hồng. Trong ấy viết: "Bi. Mười hai giờ trưa. *Ăn cơm. Rồi đi ngủ*." +.5s
+can | TR.noi.nt | {TR} Việc này là bắt buộc. Ai cũng phải nhắc cháu.
+can | BI.dung.cm | Bi đọc đi đọc lại. Đọc xong, Bi quay đi, *dụi mắt bảo có bụi*. +.5s
+BE~trua trung | ME.dung.cm@-.5 BI.ngoi.vui@.5 | Mẹ mở cái đĩa úp trên bát cơm. Khói bay lên. *Cơm nóng*. Có cả quả trứng. Bi ăn liền bốn bát, không ai gọi vào ống bơ. ~AT137@7:-5
+trung | MI.dung.vui@-.4 =Bánh_bao@.5*1.4 | Rồi cả nhà thổi nến lại cho Mít. Mít ước xong, Mít thì thầm vào tai Bi: "Em ước cho anh *được nghỉ thứ bảy, chủ nhật*." ~AT053@8:-6
+can | MI.noi.cm | {MI} Bánh hôm nay không cần cắm que đâu. Anh ngồi đây rồi.
+MN~chieu trung | BI.ngoi.cm@-.4 MI.ngoi.vui@.5 | Mẹ đã khâu lại cái khăn hồng. Thỉnh thoảng Bi vẫn khoác. Khi có việc thật to, việc mà mười người lớn cũng chịu. Còn *mở nắp lọ tương thì tự mở nhé*. ~AT222@6:-8
+can | BI.noi.cm | Bi nghĩ ra rồi. Siêu nhân đâu phải là người không bao giờ mệt. Siêu nhân là người *tới, vào lúc người khác mệt*. Hôm ấy, cả làng đều là siêu nhân. +.5s
+# rac NH028
+SN~sang trung | HX.dung.th@-.5 =Cửa_gỗ@.8 | Năm giờ sáng hôm sau. Trời còn tối mịt. Ông hàng xóm khoác khăn kẻ sọc, chống nạnh, bước ra sân. Hôm nay ông *tự mình đuổi gà*. ~AT223@9:-3
+rong! | SV034@0 *gio | Ông đứng sững lại. Đàn gà đã xếp hàng chờ sẵn. Trên lưng mỗi con... có buộc *một cái khăn mặt*. ~AT224@6:-3 +.3s !!SIÊU GÀ!
+can | HX.noi.gao^song | {HX} Bi ơi! Chúng nó bay được rồi!
+trung | BI.vay.ct@-.5 MI.vay.vui@.5 | [[ket:PHIM DÀI: NẾU BI… THÌ]] Còn bạn, siêu nhân trong nhà bạn là ai? Hôm nay người ấy đã ăn cơm chưa? Hỏi thử xem nhé. Đăng ký kênh rồi xem tiếp phim bên cạnh nhé. +7s
