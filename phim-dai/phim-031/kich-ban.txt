@@ -1,0 +1,135 @@
+phim: 31
+ten: Nếu Trương Tam Phong Dạy Bi Võ Công Thì Đứa Chậm Nhất Lại Thắng
+tieude: Nếu Trương Tam Phong Dạy Bi Võ Công Thì Đứa Chậm Nhất Lại Thắng 🐢 Phim Hài 3D Bi Đến Rồi
+mota: Bi chậm nhất trường, chậm hơn cả con rùa của ông nội. Mẹ sai Bi bưng bát bún lên đỉnh núi, ba ngày mới tới nơi, vậy mà nước không sánh giọt nào. Ông cụ râu bạc nhìn cái bát, và nhận Bi làm đồ đệ. Rồi cao thủ nhanh nhất võ lâm tìm tới.
+tukhoa: trương tam phong, thái cực, võ công hài, nếu bi thì, bi đến rồi, phim hoạt hình 3d, hoạt hình hài hước, võ thuật, sư phụ đồ đệ, truyền thuyết, hoạt hình việt nam, phim dài hoạt hình, giả tưởng hài
+hashtag: #BiDenRoi #NeuBiThi #VoThuat #HoatHinh3D
+ghim: Bạn là người nhanh hay người chậm? Kể một lần chậm mà lại hay đi 🐢
+bia: CHẬM/MÀ THẮNG
+bia_khung: BC122 trung | TP001.dung.cm@.15,.2 NV116.dung.gao@1.15,-.2
+bia_lech: .22
+bia_gan: 1.0
+# mo NH005
+BC122 rong+ nen=AT171 | TP001.dung.cm@-1.1 NV116.dung.gi@1.2 *gio | [[nhan:Nhân vật tưởng tượng, giọng AI]] Trên sân đấu lơ lửng giữa mây, có hai người đứng đối diện nhau. Bên phải là cao thủ *nhanh nhất võ lâm*. ~AT203@.2:-2
+trung nen=AT171 | NV116.chay.gao@0 *gio | Nhanh tới mức nào ư? Buổi sáng ông ấy đánh răng, tới lúc nhổ nước ra thì *người đã ở tỉnh khác*. ~AT179@3:-3
+trung nen=AT171 | TP001.dung.bn@0 | Bên trái là Bi. Bi đang xỏ giày. Bi bắt đầu xỏ giày *từ hôm kia*.
+trung! nen=AT171 | NV116.chay.gao@.7 TP001.dung.cm@-.8 *gio | Trống điểm. Cao thủ lao tới. Nhanh quá, chỉ còn thấy một vệt sáng. Còn Bi thì từ từ... từ từ... *giơ một ngón tay lên*. ~AT154@.2:-1 ~AT179@1.5:0
+trung! | HU078@0 | Vụt! Cú đấm đi cong. Người cũng đi cong theo. Cao thủ bay một vòng rất đẹp, rồi... ~AT138@.1:0 ~AT202@1:-2
+trung! | NV116.BK219.nn@0 | ...*mắc trên nóc đình*. ~AT044@.4:0 ~AT048@1:-3 !!NÓC ĐÌNH!
+can | TP001.dung.ng | Bi nhìn lên. Bi nhìn ngón tay mình. Bi nói: "Ơ, em... *em mới định gãi tai*."
+==! NẾU TRƯƠNG TAM PHONG DẠY BI VÕ CÔNG/THÌ… ĐỨA CHẬM NHẤT LẠI THẮNG
+== ĐỨA CHẬM HƠN CẢ RÙA
+# vd NH018
+ST~sang trung | TI.chay.vui@-.8 TE.chay.vui@.1 BI.di.bn@.9 | Chuyện bắt đầu từ hội thao của trường. Chạy một trăm mét. Tí về nhất, mười bốn giây. Bi về cuối. *Mười bốn phút*. ~AT179@4:-7
+can | TE.noi.ct | {TE} Con rùa của ông nội mày nó còn về trước mày!
+ST~sang trung | %Rùa_nhỏ@.4*1.4 BI.dung.ng@-.6 | Câu này không phải nói quá đâu. Con rùa hôm ấy đi lạc vào đường chạy. Nó *về thứ sáu*. Bi về thứ bảy. Nó còn đứng ở vạch đích đợi Bi.
+can | BI.dung.buon | Cái biệt danh của Bi trong lớp là "Tuần Sau". Vì ai nhờ Bi cái gì, thì *tuần sau mới có*. Kể cả mượn cục tẩy.
+BE~toi trung | ME.dung.nt@-.6 BI.ngoi.bn@.5 =Bàn_ăn@0,.3*.85 | Bi chậm từ bé. Ăn cơm thì cả nhà rửa bát xong Bi mới hết nửa bát. Kể chuyện cười thì kể tới đoạn cuối, *mọi người đã đi ngủ*.
+can | ME.noi.nt | {ME} Con ơi, con cứ thế này thì lớn lên làm nghề gì?
+QB~sang trung | ME.dung.cm@-.5 BI.dung.nn@.5 =Tô_bún@1.2,.2*1.2 | Rồi một hôm, có người đặt bún từ trên đỉnh núi. Một tô. Mang đi. Không ai chịu giao. Mẹ nhìn quanh, cả nhà ai cũng bận, chỉ có Bi là... *đang nhai bữa sáng hôm qua*.
+can | ME.noi.gi | {ME} Bưng cẩn thận! Đổ một giọt là khách chê đấy!
+BC123 rong+ nen=AT171 | BI.di.nt@-.6 | Đường lên núi có một nghìn bậc đá. Người khỏe đi nửa ngày. Bi bưng tô bún đi *ba ngày ba đêm*. Đi qua một trận mưa, hai trận gió, với một đàn khỉ. ~AT144@8:-8
+can nen=AT171 | BI.di.cm | Người đi xuống hỏi: "Cháu lên chơi à?" Bi trả lời: "Dạ." Lúc Bi nói xong chữ "dạ", người ấy *đã về tới nhà rồi*.
+trung nen=AT171 | BI.di.bn@0 | Bi không vội. Chân này đặt xuống cho chắc rồi mới nhấc chân kia. Mắt nhìn vào tô nước. Tô nước *đứng im như mặt gương*. Trong ấy có mây, có chim bay qua.
+BC121 trung nen=AT171 | NV115.dung.cm@-.6 BI.cui.ng@.6 | Trên đỉnh núi có một cái đạo quán nhỏ. Một ông cụ râu trắng ra mở cửa. Áo thụng, dép cỏ, tay cầm phất trần. Tương truyền ông tên là *Trương Tam Phong*. ~AT203@7:-6
+can nen=AT171 | NV115.noi.nt | {THAY} Bún của ta đấy à? Ta đặt hôm thứ hai cơ mà.
+trung nen=AT171 | NV115.dung.nn@-.5 =Tô_bún@.6*1.4 | Ông cụ mở nắp. Bún trương lên to như cái đũa. Nước lạnh ngắt. Ông cụ định mắng. Rồi ông khựng lại. Ông cúi xuống nhìn *vành tô*.
+can | NV115.dung.nn^hoi | Khô ráo. Không một vệt nước. Một nghìn bậc đá, ba ngày ba đêm, mưa gió, đàn khỉ. Mà nước *không sánh ra một giọt*.
+can | NV115.noi.cm | {THAY} Cả thiên hạ học võ để nhanh. Ta tìm mười năm, mới thấy một đứa biết chậm.
+trung nen=AT171 | NV115.an.cm@0 =Tô_bún@1.0,.2*1.1 | Rồi ông cụ ngồi xuống ăn hết tô bún trương. Ăn từng sợi. Ăn xong ông còn tráng tô, uống cạn. Ông bảo: "Người ta bưng ba ngày. *Mình ăn ba phút thì phí*." ~AT137@4:-6
+can | BI.dung.nn^hoi | Bi quay ra đằng sau xem ông nói với ai. Từ bé tới giờ, chưa có ai nói chữ "chậm" với Bi mà *kèm theo nụ cười*. +.5s
+== MỘT TRĂM NGÀY VỚI CÁI CỘT
+# rac NH004
+BC121~sang rong nen=AT170 | NV115.dung.th@-.7 TP001.dung.th@.7 | Bi ở lại học võ. Bi tưởng sẽ được học bay, học đấm vỡ đá. Bài học đầu tiên của Trương Tam Phong là: *ra đẩy cái cột*.
+trung nen=AT170 | DC283@.7*1.1 TP001.day.gao@-.5 | Cái cột chống nhà, to bằng ba người ôm. Bi đẩy. Cột không nhúc nhích. Bi đẩy mạnh. Bi *trượt ngược ra sau*. Đẩy hết một ngày, cột vẫn là cột. ~AT163@4:-6
+can | NV115.noi.cm | {THAY} Con đẩy nó, thì nó đẩy lại con. Thử đừng đẩy xem nào.
+can | TP001.dung.xiu | Bi nghĩ mãi không ra. Không đẩy thì sao gọi là đẩy cột? Bi hỏi cái cột. Cái cột *không nói gì*. Nó cũng là cái cột chậm.
+trung nen=AT170 | DC283@.55*1.1 TP001.ngu.cm@-.15^zz | Không đẩy thì dễ quá. Bi *dựa vào cột*. Bi nhắm mắt. Người ta đi ngang tưởng thằng bé đang luyện công. Luyện sâu lắm. Luyện tới mức có tiếng ngáy. ~AT142@8:-6
+trung | DC233@.6 TP001.dung.bn@-.6 | Ngày thứ mười. Ngày thứ năm mươi. Ngày thứ một trăm. Trên cây cột hiện ra một chỗ lõm, nhẵn thín, in hình đúng một cái má. *Má bên trái của Bi*. ~AT188@.3:-6
+can | NV115.dung.th | Ông cụ sờ vào chỗ lõm ấy, gật gù: "Đá không làm mòn được gỗ này. Búa không làm mòn được. Thế mà *cái má nó làm mòn được*."
+trung nen=AT170 | NV117.an.vui@.5 TP001.nhin.buon@-.9 | Chỉ có điều, chậm thì có cái giá của chậm. Đạo quán có ba chú tiểu đồng quét núi, chú nào cũng ăn khỏe. Bi tới nhà ăn thì bữa nào cũng *tới lúc rửa nồi*. ~AT137@7:-5
+can | NV117.dung.th | Chú thứ nhất tên Nhanh. Chú thứ hai tên Nhanh Hơn. Chú thứ ba tên *Hết Rồi*. Vì lần nào Bi tới, chú ấy cũng là người ra thông báo.
+can | NV117.noi.ng | {TI} Sư huynh ơi, bọn em có để phần. Nhưng đợi lâu quá nên...
+can | TP001.dung.buon | Bi nhìn cái nồi. Nồi sạch bong, soi gương được. Bi thấy trong ấy có một thằng bé *đang đói*. ~AT146@5:-10
+BC121~toi trung | NV115.ngoi.cm@-.5 TP001.an.cm@.5 | Đêm hôm ấy, ông cụ gọi Bi ra sau bếp. Trong tro có vùi một củ khoai, còn nóng. Ông bảo: "Khoai này phải vùi *hai canh giờ*. Đứa nào vội thì chỉ được ăn khoai sống."
+can | TP001.dung.sm | Bi thổi phù phù. Bi bẻ đôi, đưa thầy một nửa. Củ khoai ngọt lịm. Bi nghĩ, hóa ra trên đời cũng có thứ *chỉ dành cho người chậm*. ~AT137@6:-6
+== BÁT NƯỚC, CON TRÂU VÀ CƠN GIÓ
+# rac NH018
+BC121~sang trung nen=AT171 | DC282@.7*1.1 TP001.BK217.nt@-.5 | Bài thứ hai: múa với bát nước. Đặt bát nước lên tay, đi một vòng quanh sân. Đổ một giọt thì làm lại. Ba chú tiểu đồng cũng thử. Cả ba *đổ vào đầu nhau*. ~AT045@8:-7
+can | NV115.noi.nt | {THAY} Đừng nhìn cái bát. Nhìn mặt nước trong bát ấy.
+can | TP001.dung.cm | Bi thì quen rồi. Bi đi một vòng hết buổi sáng. Có con chuồn chuồn đậu lên mép bát, *ngủ một giấc*, rồi mới bay đi.
+trung nen=AT171 | SV026@.5 TP001.BK217.bn@-.9 | Bài thứ ba: tập cùng trâu. Con trâu của đạo quán nổi tiếng lì. Nó đứng chắn giữa cổng, mười người đẩy không đi. Bi không đẩy. Bi đứng cạnh, *nhai cỏ cùng nhịp với nó*. ~AT009@4:-7
+can | NV117.noi.nn | {TI} Ơ kìa! Nó tự đi rồi kìa!
+trung nen=AT171 | SV026@.4 TP001.vay.cm@-.9 | Con trâu ngước lên nhìn Bi. Nó thấy cuối cùng cũng có một người *không thúc nó*. Nó đứng tránh sang một bên, còn lấy đuôi quét lối cho Bi đi.
+BC121~chieu trung nen=AT171 | NV115.noi.cm@-.6 TP001.dung.nn@.6 *lapl | [[so:Tương truyền kể rằng/RẮN VÀ CHIM/đánh nhau, con mềm lại thắng con cứng/Nguồn: truyền thuyết về Trương Tam Phong]] Ông cụ kể: ngày xưa có lần ông nằm nhìn một con chim mổ một con rắn. Chim mổ nhanh như chớp. Rắn thì *cứ mềm ra mà tránh*. Mổ mãi, chim mệt quá, bay đi.
+can | NV115.noi.th | {THAY} Từ hôm ấy ta hiểu. Lấy mềm mà thắng cứng.
+can | TP001.dung.nt | Bi ngẫm nghĩ rất lâu. Lâu tới nỗi trời tối. Rồi Bi hỏi: "Thầy ơi, thế thầy nằm xem chúng nó đánh nhau *mất bao lâu*?"
+can | NV115.dung.ng | {THAY} Ờ... Cả buổi chiều. Hôm ấy ta... trốn việc.
+trung nen=AT171 | TP001.dung.nt@0 *gio *la | Bài thứ tư: tập cùng gió. Thầy bảo gió thổi bên trái thì ngả sang phải. Gió thổi bên phải thì ngả sang trái. Bi thử. Gió đổi chiều liên tục. Bi *lắc lư như cây lúa*. ~AT171@.2:-4
+can | TP001.dung.cm | Tập được mười ngày thì gió chán, gió đi chơi chỗ khác. Bi vẫn lắc lư. Thầy bảo thế là được rồi đấy. Bi *không dừng lại kịp*.
+BC121~trua trung nen=AT171 | BK218@0 | Bài cuối cùng: đẩy tay với thầy. Bi đẩy thầy, thì thầy không còn ở đấy. Bi thôi không đẩy, thì tự nhiên Bi... *ngồi bệt xuống đất*. ~AT202@3:-4 ~AT044@8:-5
+trung nen=AT171 | HU077@0 *la | Một năm. Hai năm. Ba năm. Lá rụng quanh Bi mà không chiếc nào chạm vào áo. Gió tới gần thì tự rẽ. Không phải Bi tránh gió. Là *gió thấy Bi thong thả quá, nó ngại*. ~AT202@1:-4
+can | TP001.dung.th | Bi thấy mình giỏi lắm rồi. Bi viết thư về khoe mẹ. Viết từ mùa xuân. Tới mùa đông thì xong được *chữ "Mẹ ơi"*.
+== CẢ SỌT THƯ THÁCH ĐẤU
+# khung NH003
+BC121~sang rong nen=AT171 | DC285@.8*1.1 NV117.dung.so@-.6 | Rồi tiếng đồn lan xuống núi. Người ta kháo nhau: Trương Tam Phong có một đồ đệ chân truyền. Thế là thư thách đấu bay lên. Một lá, mười lá, rồi *cả sọt*. ~AT045@7:-6
+rong! | NV086.dung.gi@0 *gio | Cao thủ bốn phương kéo tới. Người vác đao, người vác chùy, người vác cả cái bàn. Bậc đá nghìn bậc chật như nêm. Hàng nước chân núi *tăng giá ba lần trong một buổi*. ~AT169@1:-4
+can | NV086.dung.gi | Có người còn dắt theo cả đội cổ vũ. Có người mang theo người viết sử, dặn sẵn: "Lát nữa ta thắng thì ghi cho to. *Thua thì khỏi ghi*."
+trung | NV116.dung.th@0 *gio | Nhưng ai cũng dạt ra khi người ấy bước tới. Áo xanh, băng trán trắng. Biệt hiệu *Tia Chớp*. Nhanh nhất võ lâm. Chưa ai nhìn rõ mặt ông ấy, vì lúc nào cũng bị nhòe. ~AT179@.3:-2
+can | NV116.noi.gi | {MC} Đâu? Đệ tử đâu? Ra nhanh! Ta còn ba trận nữa trước bữa trưa!
+trung | NV116.an.gi@0 *gio | Tia Chớp làm gì cũng nhanh. Ăn một tô bún mất hai giây. Ngủ một đêm mất mười lăm phút. Hỏi bún có ngon không, ông ấy bảo: "*Bún nào?*" ~AT137@4:-3
+can | NV116.dung.nt | Hỏi vợ con thế nào. Ông ấy bảo hình như có. Lần cuối ông ấy về nhà, *chưa ai kịp mở cửa* thì ông ấy đã đi rồi. +.5s
+BC121 trung nen=AT171 | NV117.run.so@-.8 TP001.dung.bn@.7 | Ba chú tiểu đồng run cầm cập, chạy đi báo cho Bi. Bi đang quét lá. Bi gật đầu, bảo: "Ừ, để tớ *quét nốt cái lá này*." Ba canh giờ sau Bi mới dựng chổi. ~AT201@8:-8
+can | TP001.dung.so | Nói thật là Bi cũng sợ. Bi có biết đánh nhau đâu. Bi học ba năm, mới chỉ biết *đứng*, biết đi, với biết không đổ nước.
+trung | NV115.dung.cm@-.5 TP001.dung.so@.5 | Bi hỏi: "Thầy ơi, nhỡ chú ấy đấm trúng con thì sao ạ?" Thầy bảo: "Muốn đấm trúng con thì nó phải *đợi con tới chỗ đứng* đã. Mà nó thì không biết đợi."
+can | NV115.noi.cm | {THAY} Thế là đủ rồi. Con cứ ra đấy mà đứng.
+== TRẬN ĐẤU CHẬM NHẤT LỊCH SỬ
+# khung NH018
+BC122 rong+ nen=AT171 | NV086.dung.nt@.7 TP001.di.cm@-1.2 | Sân đấu trên mây. Trọng tài hô bắt đầu. Bi đi từ góc sân ra giữa sân. Có mười hai bước chân. *Mất bốn mươi phút*. ~AT203@.2:0
+trung | BR.dung.bn@-.6 HX.dung.nt@.5 | Khán giả lúc đầu còn hò reo. Rồi khán giả ngồi xuống. Rồi có người về nhà nấu cơm, ăn cơm, rửa bát, quay lại, hỏi: "*Tới đâu rồi?*" Người bên cạnh bảo: "Bước thứ chín."
+can | HX.noi.gi | {HX} Trận này tôi mua vé từ hồi còn tóc đấy!
+trung! nen=AT171 | NV086.chay.gao@.7 TP001.BK217.cm@-1.0 *gio | Người vác chùy sốt ruột quá, xông lên trước. Chùy vung thẳng vào Bi. Bi đang giơ tay che nắng. Cái chùy lướt qua tay Bi, *lướt luôn ra ngoài sân*, kéo theo cả người. ~AT138@4:-1 ~AT202@5:-3
+trung! nen=AT171 | HU078@0 | Người vác đao chém xuống. Trượt. Vì chém mạnh quá, ông ấy *quay ba vòng*, tự buộc mình vào dải thắt lưng. ~AT138@.6:-1 ~AT179@2:-4
+trung! nen=AT171 | NV086.nga.xiu@.4 TP001.dung.nn@-1.1 *bui | Hai anh em sinh đôi đánh cùng một lúc, một bên trái, một bên phải. Bi cúi xuống *nhặt cái cúc áo*. Hai cái trán gặp nhau. Cốp. ~AT048@8:0
+can | NV117.noi.ct | {TI} Sư huynh thắng bốn trận rồi! Mà sư huynh chưa đánh ai cả!
+can | NV086.dung.nn | Mấy ông còn lại xì xào. Họ lấy sổ ra ghi: "Chiêu thứ nhất: Che Nắng. Chiêu thứ hai: Nhặt Cúc Áo." Họ bảo *cao siêu thật*, sách nào cũng chưa thấy viết.
+can | TP001.dung.ng | Bi thật thà nói với trọng tài: "Dạ, em chưa sẵn sàng. *Bao giờ em sẵn sàng thì em báo* ạ." Cả võ lâm nghe câu ấy, lạnh sống lưng.
+trung! nen=AT171 | NV116.dung.gao@.9 TP001.dung.cm@-.9 *gio *set | Tới lượt Tia Chớp. Ông ấy bẻ cổ. Ông ấy cười. Rồi ông ấy *biến mất*. Trên sân chỉ còn những vệt sáng, chạy ngang chạy dọc, vèo vèo. ~AT074@3:-2 ~AT179@5:-1 ~AT179@6:-1
+can nen=AT171 | NV116.noi.gao | {MC} Trái! Phải! Trên! Dưới! Ngươi có thấy ta không?
+can | TP001.dung.bn | Bi không thấy gì hết. Mắt Bi có theo kịp đâu. Bi chỉ thấy *một luồng gió mát*. Mà có gió mát thì Bi lại buồn ngủ.
+trung! nen=AT171 | NV116.BK215.gao@.5 TP001.BK217.cm@-.8 *gio | Một trăm cú đấm trong một giây! Một nghìn cú! Tất cả đều trúng. Trúng vào *không khí*. Vì trong lúc ông ấy đấm, Bi đã từ từ... ngồi xuống buộc dây giày. ~AT138@.8:-2 ~AT138@1.4:-2 ~AT138@2:-2 ~AT138@2.6:-2
+can | NV116.dung.da | Đấm xong một nghìn cú, Tia Chớp dừng lại, thở. Lần đầu tiên trong đời ông ấy phải *đứng đợi người ta buộc dây giày*. Đợi mãi. Bi buộc hình cái nơ. Chưa đẹp, Bi tháo ra buộc lại.
+trung! nen=AT171 | NV116.BK219.nn@0 | Rồi tới đoạn đầu phim. Bi giơ ngón tay lên định gãi tai. Tia Chớp né ngón tay ấy, né quá đà, *bay lên nóc đình*. ~AT179@5:-1 ~AT044@7:-1
+== VÁCH NÚI
+# giai NH003
+trung! nen=AT171 | NV116.dung.gi@0^lua *gio | Cả võ lâm cười ầm lên. Tia Chớp đỏ mặt. Cả đời ông ấy chưa thua ai. Ông ấy lùi lại, lùi thật xa, dồn hết sức vào *một cú lao cuối cùng*. ~AT143@.3:-4
+trung! nen=AT171 | NV116.chay.gao@.6 TP001.dung.nn@-.9 *gio *chop | Nhanh nhất từ trước tới nay! Nhanh hơn cả tiếng hét của chính mình! Ông ấy lao qua Bi, lao qua vạch, lao qua mép sân, và... *hết sân rồi*. ~AT179@.3:0 ~AT179@3:0
+rong! | *gio *vuc NV116.lui.so@1.0/-.6 | Đằng sau lưng Bi là vách núi. Sâu ba nghìn thước. Tia Chớp dừng không kịp. Nhanh như thế thì *ai mà dừng kịp*. +.3s
+can! | NV115.dung.so | Trương Tam Phong đứng bật dậy. Cả võ lâm nín thở. Không ai chạy tới kịp. Không ai trên đời này *nhanh hơn Tia Chớp* để mà chạy tới. +.4s
+trung! | TP001.dung.gao@-.3 NV116.treo.so@.6/-.7 | Thế mà có một bàn tay *đã ở đấy từ trước rồi*. Bàn tay của Bi. Chìa ra ngoài vách núi, mở sẵn, chờ. Tia Chớp rơi trúng vào đấy. Bụp. ~AT048@8.5:-4 !!KỊP RỒI!
+can | NV116.noi.nn | {MC} Sao... sao ngươi kịp được? Ngươi chậm nhất thiên hạ cơ mà!
+can | TP001.noi.ng | Bi thở hổn hển: "Dạ, em chậm thật. Nên em phải *đi sớm*. Lúc chú còn đứng ở nóc đình, em thấy chú tức, em đoán thế nào chú cũng lao. Em bắt đầu giơ tay *từ lúc ấy*." +.7s
+can | NV116.dung.buon | Tia Chớp ngồi bệt xuống mép núi. Tay vẫn chưa buông tay Bi ra. Ông ấy nói rất nhỏ: "Cả đời ta chạy. Ta *chưa bao giờ nghĩ có ai đứng đợi ta*."
+rong nen=AT171 | NV086.dung.nn@-.8 NV116.dung.nt@1.2 | Trên đỉnh núi không ai nói gì. Chỉ có gió. Rồi từng người một, cao thủ bốn phương *đặt đao xuống*, đặt chùy xuống, đặt cả cái bàn xuống.
+trung | NV115.dung.cm@-.5 TP001.dung.cm@.5 | Trương Tam Phong vuốt râu, cười: "Các vị thấy chưa. Nhanh là để tới nơi. Còn chậm... chậm là để *đứng vững*. Đứng vững thì mới đỡ được người khác."
+can | NV086.dung.ct*1 | Cả võ lâm quỳ xuống xin bái sư. Riêng câu xin bái sư thì họ nói... *rất chậm*. Sợ nói nhanh thầy không nhận.
+== TÔ BÚN ĐẦU TIÊN
+# ket NH008
+BC121~chieu trung nen=AT171 | NV115.ngoi.cm@-.5 TP001.ngoi.nt@.5 DC286@0,.4 | Tối hôm ấy, hai thầy trò ngồi trên chiếu. Bi hỏi một câu Bi thắc mắc suốt ba năm: "Thầy ơi, ngày xưa thầy nghĩ ra môn võ chậm thế này *bằng cách nào* ạ?"
+can | NV115.dung.nt | Trương Tam Phong nhìn trái. Nhìn phải. Không có ai. Ông cúi xuống, ghé sát tai Bi, *thì thầm*.
+can | NV115.noi.ng | {THAY} Thật ra hồi đấy... thầy bị đau lưng.
+can! | TP001.dung.nn | "Đau lưng nên múa gì cũng phải chậm. Người ta đứng xem, người ta bảo: *thâm sâu quá*. Thầy cũng không tiện đính chính." !!ĐAU LƯNG!
+can | TP001.dung.ct | Bi ôm bụng cười. Cười xong thì trăng đã lên tới đỉnh đầu. Ông cụ cũng cười. Hai thầy trò ngồi cười, *chậm rãi*, tới tận nửa đêm. ~AT143@3:-8
+QB~sang trung | NV116.ngoi.nt@-.5 =Bàn_nhựa@0,.6 ME.dung.cm@.8 | Còn Tia Chớp thì xuống núi, ghé quán của mẹ Bi. Mẹ đặt trước mặt ông ấy một tô bún riêu. Ông ấy cầm đũa lên. Ông ấy định húp một phát hết luôn. Rồi ông ấy *dừng lại*.
+trung | NV116.an.sm@0 | Ông ấy gắp một sợi. Nhai. Nhai thật kỹ. Rồi ông ấy trợn mắt. Trời ơi. Có vị cua. Có vị cà chua. Có cả vị hành phi. Bốn mươi năm nay, đây là *tô bún đầu tiên ông ấy ăn*. ~AT137@5:-6
+can | NV116.noi.khoc | {MC} Bà chủ... Bún... bún ngon thế này từ bao giờ thế?
+can | NV116.dung.cm | Ăn xong, ông ấy đi bộ về nhà. Đi thong thả. Lần này thì vợ con *kịp mở cửa*. +.8s
+ST~sang trung | TI.chay.ct@-.8 TE.chay.vui@.1 BI.di.cm@.9 | Bi trở về trường, đúng dịp hội thao. Ai cũng hồi hộp. Đồ đệ chân truyền của Trương Tam Phong cơ mà! Còi vang lên. Bi *vẫn về cuối*. ~AT179@4:-7
+ST~sang trung | %Rùa_nhỏ@.4*1.4 BI.dung.vui@-.6 | Lần này con rùa về thứ năm. Nó tiến bộ hơn. Bi cũng tiến bộ. Bi chạy có *mười ba phút*. Hai đứa đập tay nhau. Mất một lúc mới trúng.
+trung | CO.nga.da@.4 BI.ngoi.cm@-.6 | Nhưng có chuyện này không ai ghi vào bảng thành tích. Giữa đường chạy, Cốm bị ngã. Ai cũng chạy vượt qua. Vì họ *nhanh quá, có nhìn thấy đâu*. +.4s
+can | CO.noi.cm | {CO} Cậu dừng lại thế này thì về bét đấy.
+can | BI.noi.cm | Chỉ có đứa chạy cuối cùng là nhìn thấy. Bi đỡ Cốm dậy, phủi bụi cho bạn. Rồi hai đứa đi về đích, vừa đi vừa *nói chuyện con chuồn chuồn*.
+QB~chieu trung | ME.dung.nt@-.5 BI.dung.cm@.5 =Tô_bún@1.2,.2*1.2 | Về tới nhà, mẹ dúi ngay vào tay Bi một tô bún: "Trên núi lại đặt đấy con. Ông cụ dặn đích danh con giao." Bi *thở dài một cái*. Rất chậm.
+can | ME.noi.gi | {ME} Mà lần này con nhờ ông ăn giúp cho nóng. Hôm nọ ba ngày mới tới!
+BC123~sang rong nen=AT171 | BI.di.cm@-.8 %Rùa_nhỏ@.4*1.3 | Bi có cách rồi. Bi bưng đi *từ ba hôm trước*. ~AT188@.3:-8 +.6s
+SN~chieu trung | TP001.vay.cm@-.5 NV115.vay.vui@.5 | [[ket:PHIM DÀI: NẾU BI… THÌ]] Còn bạn, bạn đã bao giờ chậm mà lại thấy vui chưa? Đăng ký kênh, rồi xem tiếp phim bên cạnh nhé. +7s
