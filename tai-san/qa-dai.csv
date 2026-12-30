@@ -1,0 +1,337 @@
+﻿ma,nhom,ten,phim,muc,diem,cach_cham,ket_qua,tep
+NV080,Nhân vật,"Dân làng nhóm A, nhìn gần được (6 người)",chung,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV080.webp
+NV081,Nhân vật,"Dân làng nhóm B, nhìn gần được (6 người)",chung,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV081.webp
+NV082,Nhân vật,Học sinh lớp Bi (nhóm 8),chung,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV082.webp
+NV083,Nhân vật,Các cụ trong làng (nhóm 4),chung,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV083.webp
+NV084,Nhân vật,"Khán giả khán đài, đám đông nhẹ",chung,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV084.webp
+NV085,Nhân vật,Phóng viên truyền hình huyện,chung,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV085.webp
+NV086,Nhân vật,Cao thủ võ lâm bốn phương (nhóm 6),chung,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV086.webp
+NV087,Nhân vật,"Than, cục nhầy đội nón lá",51,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV087.webp
+NV088,Nhân vật,Đồng bọn của Than (nhóm 3),51,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV088.webp
+NV089,Nhân vật,Một trăm Bi (đám đông có nét riêng),61,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV089.webp
+NV090,Nhân vật,Bi bản in mờ,61,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV090.webp
+NV091,Nhân vật,Bi bản in đậm cục cằn,61,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV091.webp
+NV092,Nhân vật,Bi tổ trưởng,61,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV092.webp
+NV093,Nhân vật,Tôn Ngộ Không (tạo hình riêng),93,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV093.webp
+NV094,Nhân vật,Yêu vương mất ngủ,93,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV094.webp
+NV095,Nhân vật,Đại quân yêu quái nhỏ (nhóm 6),93,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV095.webp
+NV096,Nhân vật,Bi Tỷ Phú,72,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV096.webp
+NV097,Nhân vật,Bi Cướp Biển,72,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV097.webp
+NV098,Nhân vật,Bi Phản Diện,72,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV098.webp
+NV099,Nhân vật,Bi Vô Địch Thế Giới,72,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV099.webp
+NV100,Nhân vật,Bi Đi Phao Vịt,72,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV100.webp
+NV101,Nhân vật,Hội đồng nghìn Bi (đám đông),72,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV101.webp
+NV102,Nhân vật,Trùm rau luộc,87,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV102.webp
+NV103,Nhân vật,Lính nấm vuông (nhóm 4),87,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV103.webp
+NV104,Nhân vật,Bi bản điểm ảnh,87,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV104.webp
+NV105,Nhân vật,"Bác Búa, võ sĩ về hưu",21,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV105.webp
+NV106,Nhân vật,Đối thủ chung kết,21,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV106.webp
+NV107,Nhân vật,Trọng tài võ đài,21,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV107.webp
+NV108,Nhân vật,Bi 20 tuổi,21,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV108.webp
+NV109,Nhân vật,Bi khổng lồ (bản chi tiết nhìn gần),1,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV109.webp
+NV110,Nhân vật,Đoàn người làng tí hon nhìn từ trên xuống,1,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV110.webp
+NV111,Nhân vật,Hiệu trưởng trường phép Làng Cối,41,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV111.webp
+NV112,Nhân vật,"Nhỏ bạn ghét Bi, học giỏi nhất",41,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV112.webp
+NV113,Nhân vật,Thầy dạy pha nước chấm phép,41,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV113.webp
+NV114,Nhân vật,Bóng tối biết nuốt phép,41,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV114.webp
+NV115,Nhân vật,Trương Tam Phong (tạo hình riêng),31,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV115.webp
+NV116,Nhân vật,Cao thủ nhanh nhất võ lâm,31,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV116.webp
+NV117,Nhân vật,Đạo đồng quét núi (nhóm 3),31,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV117.webp
+NV118,Nhân vật,Quân lính thời xưa (nhóm 6),chung,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV118.webp
+NV119,Nhân vật,Sứ giả rao tìm người tài,91,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV119.webp
+NV120,Nhân vật,Mẹ Gióng kể chuyện,91,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV120.webp
+NV121,Nhân vật,Robot năm xe máy ghép,69,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV121.webp
+NV122,Nhân vật,Quái vật máy ép rác,69,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV122.webp
+NV123,Nhân vật,Dân huyện bên ngước nhìn,32,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV123.webp
+NV124,Nhân vật,Điệp viên số một,24,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV124.webp
+NV125,Nhân vật,Trùm địch hay nghi ngờ,24,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV125.webp
+NV126,Nhân vật,Hai tay sai mặc vest,24,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV126.webp
+NV127,Nhân vật,Bà ngoại trùm điệp viên,24,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV127.webp
+NV128,Nhân vật,Phát thanh viên bị Bi chen vào sóng,46,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV128.webp
+NV129,Nhân vật,Người các nước giật mình (nhóm 5),46,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV129.webp
+NV130,Nhân vật,Robot bảo vệ bảo tàng,75,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV130.webp
+NV131,Nhân vật,Người tương lai (nhóm 6),75,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV131.webp
+NV132,Nhân vật,Thuyết minh viên bảo tàng,75,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV132.webp
+NV133,Nhân vật,Thuyền trưởng ngoài hành tinh,81,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV133.webp
+NV134,Nhân vật,Phi hành đoàn ba mắt (nhóm 5),81,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV134.webp
+NV135,Nhân vật,Nhà khoa học ghi chép về Bi,81,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV135.webp
+NV136,Nhân vật,Hai tên trộm vụng về,2,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV136.webp
+NV137,Nhân vật,Bi trong suốt chỉ còn viền,2,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV137.webp
+NV138,Nhân vật,Ban giám khảo ba người,chung,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV138.webp
+NV139,Nhân vật,Kỹ sư làng bên áo trắng,13,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV139.webp
+NV140,Nhân vật,Giáp bóng loáng làng bên,13,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV140.webp
+NV141,Nhân vật,Ông thần đèn đòi bảo hành,50,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV141.webp
+NV142,Nhân vật,Hội phù thủy đi kiện (nhóm 4),50,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV142.webp
+NV143,Nhân vật,Gương thần nói thật,50,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV143.webp
+NV144,Nhân vật,Lính đội nón dấu đi xe buýt,79,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV144.webp
+NV145,Nhân vật,Người tiền sử đi siêu thị,79,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV145.webp
+NV146,Nhân vật,Thuyền trưởng cướp biển lạc ao,79,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV146.webp
+NV147,Nhân vật,Robot tương lai tưởng hội hóa trang,79,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV147.webp
+NV148,Nhân vật,Ông trăng cảnh sát giao thông,66,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV148.webp
+NV149,Nhân vật,Nhà vô địch xe hãng xịn,66,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV149.webp
+NV150,Nhân vật,Đoàn thây ma lịch sự (nhóm 8),55,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV150.webp
+NV151,Nhân vật,Bà cụ thây ma nhớ ra tên,55,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV151.webp
+NV152,Nhân vật,Ông lão thây ma thích đánh cờ,55,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV152.webp
+NV153,Nhân vật,Kiến chúa áo mũ chỉnh tề,4,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV153.webp
+NV154,Nhân vật,Đội kiến lính (nhóm 12),4,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV154.webp
+NV155,Nhân vật,Tướng gián phe địch,4,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV155.webp
+NV156,Nhân vật,Chú Cuội mặt trăng,82,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV156.webp
+NV157,Nhân vật,Khách Mặt Trăng (nhóm 4),82,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV157.webp
+NV158,Nhân vật,Sơn Tinh (tạo hình riêng),92,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV158.webp
+NV159,Nhân vật,Thủy Tinh (tạo hình riêng),92,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV159.webp
+NV160,Nhân vật,Trưởng phái Máy Hút Bụi,35,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV160.webp
+NV161,Nhân vật,Trưởng lão phái Chổi,35,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV161.webp
+NV162,Nhân vật,"Mẹ, chưởng môn phái Chổi",35,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV162.webp
+NV163,Nhân vật,Huấn luyện viên phi hành,26,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV163.webp
+NV164,Nhân vật,Chị học viên mơ bay,26,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV164.webp
+NV165,Nhân vật,Dàn học viên giỏi (nhóm 5),26,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV165.webp
+NV166,Nhân vật,Chủ phi thuyền sốt ruột,84,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV166.webp
+NV167,Nhân vật,Đại Hiệp Dao Phay,37,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV167.webp
+NV168,Nhân vật,Kiếm khách đội nón sụp,37,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV168.webp
+NV169,Nhân vật,Chủ tiệc trăm mâm,37,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV169.webp
+NV170,Nhân vật,Ảo thuật gia đãng trí,27,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV170.webp
+NV171,Nhân vật,Dân thành phố Biến Mất (nhóm 5),27,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV171.webp
+NV172,Nhân vật,Con thỏ quản lý thành phố,27,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV172.webp
+NV173,Nhân vật,Nhà khoa học xin khủng long (nhóm 3),56,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV173.webp
+NV174,Nhân vật,Chú bắt chó đi lạc,97,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV174.webp
+NV175,Nhân vật,Robot giúp việc của Bi,62,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV175.webp
+NV176,Nhân vật,Công đoàn robot phố (nhóm 6),62,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV176.webp
+NV177,Nhân vật,Robot được thuê làm hộ,62,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV177.webp
+NV178,Nhân vật,Kẻ bắt nạt cao kều,14,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV178.webp
+NV179,Nhân vật,Ông cụ đợi thư,71,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV179.webp
+NV180,Nhân vật,Thiên Lôi dân gian,17,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV180.webp
+NV181,Nhân vật,Thư ký Thiên Lôi,17,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV181.webp
+NV182,Nhân vật,Hai nhà đòi trời ngược nhau,45,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV182.webp
+NV183,Nhân vật,Bi người cá,59,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV183.webp
+NV184,Nhân vật,Vua Thủy Tề,59,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV184.webp
+NV185,Nhân vật,Lính tôm (nhóm 4),59,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV185.webp
+NV186,Nhân vật,Minh chủ võ lâm,38,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV186.webp
+NV187,Nhân vật,Bốn trưởng phái đi cướp bí kíp,38,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV187.webp
+NV188,Nhân vật,Ông tổ viết sách nấu ăn,38,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV188.webp
+NV189,Nhân vật,Chiến binh vũ trụ già,86,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV189.webp
+NV190,Nhân vật,Học trò bóng tối,86,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV190.webp
+NV191,Nhân vật,Thủ môn huyền thoại,29,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV191.webp
+NV192,Nhân vật,Tiền đạo cao hai mét,29,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV192.webp
+NV193,Nhân vật,Đội bóng robot (nhóm 5),29,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV193.webp
+NV194,Nhân vật,Bình luận viên làng,29,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV194.webp
+NV195,Nhân vật,"Viên bi ve biết nói, có mặt",63,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV195.webp
+NV196,Nhân vật,Vua Hùng (tạo hình riêng),74,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV196.webp
+NV197,Nhân vật,Ông cụ giữ lửa giống ông nội,74,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV197.webp
+NV198,Nhân vật,Lính thời Hùng Vương (nhóm 5),74,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV198.webp
+NV199,Nhân vật,Sứ giả nước láng giềng,74,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV199.webp
+NV200,Nhân vật,Ông Bụt nói nhỏ,95,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV200.webp
+NV201,Nhân vật,Thư ký ghi điều ước,95,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV201.webp
+NV202,Nhân vật,Người giữ Kho Nửa Kia,20,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV202.webp
+NV203,Nhân vật,Nửa ông hàng xóm đi tìm nửa kia,20,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV203.webp
+NV204,Nhân vật,Thầy Nghiêm số hai,67,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV204.webp
+NV205,Nhân vật,Dãy thầy Nghiêm in lỗi (nhóm 5),67,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV205.webp
+NV206,Nhân vật,Ngọc Hoàng dễ đói,96,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV206.webp
+NV207,Nhân vật,Các Táo đi kiện (nhóm 4),96,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV207.webp
+NV208,Nhân vật,Thiên thần giữ cổng,96,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV208.webp
+NV209,Nhân vật,Thầy Nghiêm trong hộp diêm,47,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV209.webp
+NV210,Nhân vật,Gà con mới nở biết ngơ ngác,6,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV210.webp
+NV211,Nhân vật,Thầy ninja không ai thấy mặt,22,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV211.webp
+NV212,Nhân vật,Đội ninja đi tìm Bi (nhóm 5),22,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV212.webp
+NV213,Nhân vật,Cảnh sát nằm ghế lăn,85,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV213.webp
+NV214,Nhân vật,Vua lười quên mình là vua,85,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV214.webp
+NV215,Nhân vật,Tiến sĩ môn ngủ,85,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV215.webp
+NV216,Nhân vật,Dân hành tinh lười (nhóm 5),85,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV216.webp
+NV217,Nhân vật,Danh y điểm huyệt,33,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV217.webp
+NV218,Nhân vật,Ông hàng xóm hồi bé thả diều,33,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV218.webp
+NV219,Nhân vật,Bi răng nanh mặt ngái ngủ,52,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV219.webp
+NV220,Nhân vật,Đại hội ma cà rồng (nhóm 5),52,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV220.webp
+NV221,Nhân vật,Bố 10 tuổi,77,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV221.webp
+NV222,Nhân vật,Mẹ 10 tuổi,77,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV222.webp
+NV223,Nhân vật,Ông nội thời trẻ,77,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV223.webp
+NV224,Nhân vật,Bà con xóm cũ (nhóm 5),77,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV224.webp
+NV225,Nhân vật,Bạn học gọi ra hổ,48,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV225.webp
+NV226,Nhân vật,Trọng tài linh thú,48,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV226.webp
+NV227,Nhân vật,Gà trống phát ngôn viên,70,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV227.webp
+NV228,Nhân vật,Đại biểu các loài (nhóm 6),70,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV228.webp
+NV229,Nhân vật,Ông hàng xóm cấp 99,88,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV229.webp
+NV230,Nhân vật,Thầy Nghiêm múa quạt,80,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV230.webp
+NV231,Nhân vật,Bi gác cổng từng tầng mơ,80,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV231.webp
+NV232,Nhân vật,Người bán nắp vung nhái,15,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV232.webp
+NV233,Nhân vật,Đạo diễn hay hét,99,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV233.webp
+NV234,Nhân vật,Siêu sao phim bom tấn,99,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV234.webp
+NV235,Nhân vật,Đoàn làm phim (nhóm 5),99,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV235.webp
+NV236,Nhân vật,Đầu bếp năm sao,25,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV236.webp
+NV237,Nhân vật,Nhà phê bình khó tính,25,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV237.webp
+NV238,Nhân vật,Hàng khách đói (nhóm 6),25,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV238.webp
+NV239,Nhân vật,Bà cụ lãng tai,34,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV239.webp
+NV240,Nhân vật,Đoàn người bốn mươi làng về ăn cơm,34,Đa dạng,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV240.webp
+NV241,Nhân vật,Khách tới nhờ ước xấu (nhóm 4),42,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV241.webp
+NV242,Nhân vật,Chú chỉ huy đội cứu hộ hay cuống,57,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV242.webp
+NV243,Nhân vật,Ngôi nhà có mặt,64,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV243.webp
+NV244,Nhân vật,Dân thành phố tròn (nhóm 8),90,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV244.webp
+NV245,Nhân vật,Bác sĩ tròn,90,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV245.webp
+NV246,Nhân vật,Cô giáo dạy lăn,90,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV246.webp
+NV247,Nhân vật,Thạch Sanh (tạo hình riêng),94,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV247.webp
+NV248,Nhân vật,Lý Thông bầu sô,94,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV248.webp
+NV249,Nhân vật,Quân mười tám nước (nhóm 8),94,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV249.webp
+NV250,Nhân vật,Hoàng tử nước giặc mê nhạc,94,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV250.webp
+NV251,Nhân vật,Ông Khói sợ ồn,16,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV251.webp
+NV252,Nhân vật,Tí siêu nói nhanh,16,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV252.webp
+NV253,Nhân vật,Bà bán cá siêu giọng,16,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV253.webp
+NV254,Nhân vật,Ông lão bán đồng hồ,73,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV254.webp
+NV255,Nhân vật,Chưởng môn phái Loa Phường,39,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV255.webp
+NV256,Nhân vật,Chưởng môn phái Sửa Xe,39,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV256.webp
+NV257,Nhân vật,Chưởng môn phái Học Thuộc Lòng,39,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV257.webp
+NV258,Nhân vật,Người chưa thua ai,39,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV258.webp
+NV259,Nhân vật,Trọng tài bịt tai,39,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV259.webp
+NV260,Nhân vật,Tương triết gia đeo kính,9,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV260.webp
+NV261,Nhân vật,Thầy Nghiêm trong đầu toàn bún,9,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV261.webp
+NV262,Nhân vật,Một nghìn nỗi lo của mẹ (đám mây có mặt),9,Đa dạng,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV262.webp
+NV263,Nhân vật,Samurai già,23,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV263.webp
+NV264,Nhân vật,Kiếm khách làng bên,23,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV264.webp
+NV265,Nhân vật,Học trò cúi chào (nhóm 4),23,Đa dạng,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV265.webp
+NV266,Nhân vật,Lão sư phụ nước mía,40,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV266.webp
+NV267,Nhân vật,Bốn mươi học trò học ngã,40,Đa dạng,7.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV267.webp
+NV268,Nhân vật,Đối thủ cầm thước đo,40,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV268.webp
+NV269,Nhân vật,Yêu quái ba đầu,60,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV269.webp
+NV270,Nhân vật,Giám khảo thi làm người,60,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV270.webp
+NV271,Nhân vật,Người làng chen lấn (nhóm 6),60,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV271.webp
+NV272,Nhân vật,Sứ thần ba mắt nghiện bún,83,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV272.webp
+NV273,Nhân vật,Sứ thần tảng thạch,83,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV273.webp
+NV274,Nhân vật,Sứ thần đám khói,83,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV274.webp
+NV275,Nhân vật,Tướng hành tinh nóng tính,83,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV275.webp
+NV276,Nhân vật,Ông hàng xóm hóa trang kẻ xấu,18,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV276.webp
+NV277,Nhân vật,Bà cụ ứng viên kẻ xấu,18,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV277.webp
+NV278,Nhân vật,Fan hâm mộ kẻ xấu,18,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV278.webp
+NV279,Nhân vật,Đoàn thanh tra dự giờ (nhóm 3),98,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV279.webp
+NV280,Nhân vật,Phù thủy buồn ba trăm năm,49,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV280.webp
+NV281,Nhân vật,Bi hóa đá ngáp dở,49,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV281.webp
+NV282,Nhân vật,Phù thủy hồi còn trẻ,49,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV282.webp
+NV283,Nhân vật,Bi 60 tuổi,76,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV283.webp
+NV284,Nhân vật,Cánh tay máy Ba,65,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV284.webp
+NV285,Nhân vật,Ba có thân mình riêng,65,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV285.webp
+NV286,Nhân vật,Con của Tèo,10,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV286.webp
+NV287,Nhân vật,Chắt của Tèo,10,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV287.webp
+NV288,Nhân vật,Thầy giáo tương lai,10,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV288.webp
+NV289,Nhân vật,Thầy Nghiêm bằng tượng đồng,10,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV289.webp
+NV290,Nhân vật,Vua cờ,28,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV290.webp
+NV291,Nhân vật,Đối thủ phủ mạng nhện,28,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV291.webp
+NV292,Nhân vật,Quân cờ sống (nhóm 6),28,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV292.webp
+NV293,Nhân vật,Người tuyết trốn nóng,58,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV293.webp
+NV294,Nhân vật,Thợ săn ảnh (nhóm 2),58,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV294.webp
+NV295,Nhân vật,Quan nịnh khen cả tiếng ợ,100,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV295.webp
+NV296,Nhân vật,Quần thần (nhóm 6),100,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV296.webp
+NV297,Nhân vật,Dân đi kiện vua (nhóm 4),100,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV297.webp
+NV298,Nhân vật,Ông nội trẻ khỏe trở lại,36,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV298.webp
+NV299,Nhân vật,Bà nội trong ký ức,36,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV299.webp
+NV300,Nhân vật,Sách phép cằn nhằn,44,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV300.webp
+NV301,Nhân vật,Tên trộm phép,44,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV301.webp
+NV302,Nhân vật,Sách thư viện hiền lành (nhóm 4),44,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV302.webp
+NV303,Nhân vật,Bi Siêu Chăm,19,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV303.webp
+NV304,Nhân vật,Chắt của Mít,78,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV304.webp
+NV305,Nhân vật,Người phố trăm năm sau (nhóm 6),78,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV305.webp
+NV306,Nhân vật,Hiệp sĩ nhân vật chính,89,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV306.webp
+NV307,Nhân vật,Người chơi (nhóm 6),89,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV307.webp
+NV308,Nhân vật,Người chơi cũ quay lại,89,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV308.webp
+NV309,Nhân vật,Quái vật tân thủ nghỉ việc,89,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV309.webp
+NV310,Nhân vật,Thầy dạy thú,30,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV310.webp
+NV311,Nhân vật,Ban giám khảo thi chó,30,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NV311.webp
+SV025,"Con vật, sinh vật",Con nhện phép đeo nơ,12,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV025.webp
+SV026,"Con vật, sinh vật",Trâu tập võ cùng Bi,31,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV026.webp
+SV027,"Con vật, sinh vật",Ngựa sắt bằng xe máy cũ,91,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV027.webp
+SV028,"Con vật, sinh vật",Đàn châu chấu khổng lồ,91,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV028.webp
+SV029,"Con vật, sinh vật",Đàn gà ông hàng xóm quen mặt Bi,46,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV029.webp
+SV030,"Con vật, sinh vật",Rồng con mới nở,54,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV030.webp
+SV031,"Con vật, sinh vật",Rồng choai cỡ xe buýt,54,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV031.webp
+SV032,"Con vật, sinh vật",Rồng mẹ che kín trời,54,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV032.webp
+SV033,"Con vật, sinh vật",Đĩa bay có tính cách,81,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV033.webp
+SV034,"Con vật, sinh vật",Đàn gà quậy năm giờ sáng,11,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV034.webp
+SV035,"Con vật, sinh vật",Con cua càng to,chung,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV035.webp
+SV036,"Con vật, sinh vật",Đàn cò xếp làn,66,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV036.webp
+SV037,"Con vật, sinh vật",Bọ ngựa cưỡi được,4,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV037.webp
+SV038,"Con vật, sinh vật",Thỏ Ngọc bán bún cạnh tranh,82,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV038.webp
+SV039,"Con vật, sinh vật",Đàn vịt trời xếp hàng,7,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV039.webp
+SV040,"Con vật, sinh vật",Đội chim sẻ thổi còi,7,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV040.webp
+SV041,"Con vật, sinh vật",Bi vịt đeo cặp,43,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV041.webp
+SV042,"Con vật, sinh vật",Bi mèo nằm ườn,43,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV042.webp
+SV043,"Con vật, sinh vật",Bi trâu mệt lử,43,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV043.webp
+SV044,"Con vật, sinh vật",Bi muỗi hoảng hốt,43,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV044.webp
+SV045,"Con vật, sinh vật",Bi đầu gà mình trâu,43,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV045.webp
+SV046,"Con vật, sinh vật",Khủng long con mới nở,56,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV046.webp
+SV047,"Con vật, sinh vật",Khủng long cổ dài,56,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV047.webp
+SV048,"Con vật, sinh vật",Cá ao tâm sự (nhóm 3),59,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV048.webp
+SV049,"Con vật, sinh vật",Cá chép say sóng,96,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV049.webp
+SV050,"Con vật, sinh vật",Con kiến to bằng xe máy,47,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV050.webp
+SV051,"Con vật, sinh vật",Trâu bay lơ lửng ngơ ngác,6,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV051.webp
+SV052,"Con vật, sinh vật",Trâu cười hở lợi,33,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV052.webp
+SV053,"Con vật, sinh vật",Thằn lằn thần chép miệng,48,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV053.webp
+SV054,"Con vật, sinh vật",Hổ linh thú,48,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV054.webp
+SV055,"Con vật, sinh vật",Phượng linh thú,48,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV055.webp
+SV056,"Con vật, sinh vật",Rồng thật nhận họ hàng,48,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV056.webp
+SV057,"Con vật, sinh vật",Đàn muỗi phép,48,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV057.webp
+SV058,"Con vật, sinh vật",Sư tử đi lạc hiền khô,34,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV058.webp
+SV059,"Con vật, sinh vật",Bi cún lông xù,53,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV059.webp
+SV060,"Con vật, sinh vật",Sói đầu đàn,53,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV060.webp
+SV061,"Con vật, sinh vật",Bầy sói núi (nhóm 5),53,Đa dạng,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV061.webp
+SV062,"Con vật, sinh vật",Quái vật núi mê tắm,57,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV062.webp
+SV063,"Con vật, sinh vật",Quái vật thứ hai giành gối,57,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV063.webp
+SV064,"Con vật, sinh vật",Tương phiên bản tròn,90,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV064.webp
+SV065,"Con vật, sinh vật",Bi cóc hài lòng,49,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV065.webp
+SV066,"Con vật, sinh vật",Chó robot,68,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV066.webp
+SV067,"Con vật, sinh vật",Tương đời thứ mười lăm,78,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV067.webp
+SV068,"Con vật, sinh vật",Dàn chó thi đấu (5 giống),30,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV068.webp
+SV069,"Con vật, sinh vật",Đôi muỗi biết nói xấu,5,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV069.webp
+SV070,"Con vật, sinh vật",Đàn kiến họp chợ,5,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/SV070.webp
+TP001,Trang phục,"Bi, võ phục vải thô",chung,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP001.webp
+TP002,Trang phục,"Bi, áo choàng học phép",chung,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP002.webp
+TP003,Trang phục,"Bi, áo hoodie mới",chung,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP003.webp
+TP004,Trang phục,"Bi, áo khoác lạnh màu cam",chung,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP004.webp
+TP005,Trang phục,"Mẹ, đồ bán hàng mùa lạnh",chung,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP005.webp
+TP006,Trang phục,"Bố, áo thợ máy mới",chung,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP006.webp
+TP007,Trang phục,"Mít, váy mùa hè",chung,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP007.webp
+TP008,Trang phục,"Mít, áo khoác tai thỏ",chung,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP008.webp
+TP009,Trang phục,"Ông nội, áo gi lê",chung,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP009.webp
+TP010,Trang phục,"Bi, áo có Than bám",51,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP010.webp
+TP011,Trang phục,"Mẹ, áo bị Than bám nhầm",51,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP011.webp
+TP012,Trang phục,"Bi Nhện, đồ ngủ kẻ ô",12,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP012.webp
+TP013,Trang phục,"Bi, đồ võ sĩ quần đùi dài",21,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP013.webp
+TP014,Trang phục,"Bi, đồ phi hành gia",chung,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP014.webp
+TP015,Trang phục,Năm bộ đồ lái năm màu,69,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP015.webp
+TP016,Trang phục,"Bi, vest đen quá khổ",24,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP016.webp
+TP017,Trang phục,"Bi, đồ bụi chuối",24,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP017.webp
+TP018,Trang phục,"Bi, khăn tắm siêu nhân",11,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP018.webp
+TP019,Trang phục,Cả làng khoác khăn tắm,11,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP019.webp
+TP020,Trang phục,"Bi, giáp sắt xe máy cũ",13,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP020.webp
+TP021,Trang phục,"Mẹ, đồ phi hành đeo tạp dề",82,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP021.webp
+TP022,Trang phục,Môn sinh phái Chổi (áo đồng phục),35,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP022.webp
+TP023,Trang phục,"Tèo, đồ võ",chung,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP023.webp
+TP024,Trang phục,"Tí, đồ võ",chung,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP024.webp
+TP025,Trang phục,"Cả nhà, đồ phi hành tự may",84,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP025.webp
+TP026,Trang phục,"Bi, áo hiệp khách vá",37,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP026.webp
+TP027,Trang phục,"Bi, áo đuôi tôm",27,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP027.webp
+TP028,Trang phục,"Tương trong xác Bi, đeo cặp",97,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP028.webp
+TP029,Trang phục,Bi trong xác Tương,97,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP029.webp
+TP030,Trang phục,Bi phình to màu tím mắm tôm,14,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP030.webp
+TP031,Trang phục,"Bi, áo tập ý nghĩ",86,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP031.webp
+TP032,Trang phục,"Bi, bộ đồ chạy cháy sém",3,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP032.webp
+TP033,Trang phục,"Bi, đồ thủ môn quá khổ",29,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP033.webp
+TP034,Trang phục,"Bi, đồ thời Hùng Vương",74,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP034.webp
+TP035,Trang phục,"Bi, áo mũ Táo Quân",96,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP035.webp
+TP036,Trang phục,"Bi, đồ ninja vải chăn",22,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP036.webp
+TP037,Trang phục,"Bi, áo choàng bằng rèm",52,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP037.webp
+TP038,Trang phục,"Mít, đồ săn ma cà rồng",52,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP038.webp
+TP039,Trang phục,"Bi, đồ đóng thế",99,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP039.webp
+TP040,Trang phục,"Bi, áo bếp trắng mũ cao",25,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP040.webp
+TP041,Trang phục,"Tương, khăn đại ca",53,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP041.webp
+TP042,Trang phục,"Nhà, tạp dề ngày nghỉ",64,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP042.webp
+TP043,Trang phục,Đồng phục biệt đội nhầm cỡ,16,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP043.webp
+TP044,Trang phục,"Tèo, mặt nạ khăn giấy",16,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP044.webp
+TP045,Trang phục,"Mít, áo chỉ huy",16,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP045.webp
+TP046,Trang phục,"Bi, áo kiếm sinh",23,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP046.webp
+TP047,Trang phục,"Yêu quái, đồ đồng phục học sinh",60,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP047.webp
+TP048,Trang phục,"Bi, áo đại sứ",83,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP048.webp
+TP049,Trang phục,Áo choàng kẻ xấu may từ rèm,18,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP049.webp
+TP050,Trang phục,"Bi, đồ anh hùng thất nghiệp",18,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP050.webp
+TP051,Trang phục,"Bi, đồ thầy giáo",98,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP051.webp
+TP052,Trang phục,"Thầy Nghiêm, đồng phục học sinh",98,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP052.webp
+TP053,Trang phục,"Bi 60 tuổi, đồ mượn của bố",76,Đa dạng,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP053.webp
+TP054,Trang phục,"Bi, long bào quét đất",100,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP054.webp
+TP055,Trang phục,"Bi Siêu Chăm, áo sơ mi cài kín cổ",19,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP055.webp
+TP056,Trang phục,"Bi, áo nhân vật phụ",89,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP056.webp
+TP057,Trang phục,"Tương, áo huấn luyện viên",30,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP057.webp
+TP058,Trang phục,"Bi, vòng cổ thi đấu",30,Đa dạng,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/TP058.webp

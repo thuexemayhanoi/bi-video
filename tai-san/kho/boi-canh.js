@@ -5,6 +5,7 @@ import DC from './do-vat-2.js';
 import {nha,cay,dua,hangrao} from './cay-nha.js';
 const {THREE,dung,vl,mat,mix,rng}=L;
 const KHO={...DO,...DC},dem=new Map();
+export const themVat=o=>Object.assign(KHO,o);
 export function vat(ten){let g=dem.get(ten);if(!g){const f=KHO[ten];if(!f)throw Error('cảnh thiếu đồ: '+ten);g=typeof f==='string'?dung(f):f();const b=new THREE.Box3().setFromObject(g);if(b.min.y<-.015){const G=new THREE.Group();g.position.y-=b.min.y;G.add(g);g=G;}dem.set(ten,g);}const c=g.clone();c.name=ten;return c;}
 // "Tên@x,z,góc,tỉ lệ,cao; ..."
 export function xep(G,s){for(const q of s.split(';').map(v=>v.trim()).filter(Boolean)){const[ten,p='']=q.split('@');const[x=0,z=0,r=0,k=1,y=0]=p.split(',').map(Number);const o=vat(ten.trim());o.position.set(x,(o.position.y||0)+y,z);o.rotation.y=r*Math.PI/180;o.scale.setScalar(k);G.add(o);}return G;}

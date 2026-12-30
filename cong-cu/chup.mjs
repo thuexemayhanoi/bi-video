@@ -2,8 +2,8 @@
 import http from 'node:http';import fs from 'node:fs';import path from 'node:path';
 const {chromium}=await import(process.env.PLAYWRIGHT||'/opt/npm-tools/node_modules/playwright/index.mjs');
 const goc=path.resolve(import.meta.dirname,'../tai-san/kho');const [ra,loc='',ts='{}']=process.argv.slice(2);
-const dm=JSON.parse(fs.readFileSync(path.join(goc,'../danh-muc.json'),'utf8'));const T=loc.split(',').filter(Boolean);
-const ds=dm.filter(d=>d.nhom!=='Âm thanh'&&(!T.length||T.some(t=>d.ma===t||(/^[A-Z]+$/.test(t)&&d.ma.startsWith(t))||d.con===t||d.ten===t||(t.includes('-')&&d.ma>=t.split('-')[0]&&d.ma<=t.split('-')[1]&&d.ma.slice(0,2)===t.slice(0,2)))));
+const dm=JSON.parse(fs.readFileSync(path.join(goc,'../danh-muc.json'),'utf8'));try{dm.push(...JSON.parse(fs.readFileSync(path.join(goc,'../danh-muc-dai.json'),'utf8')).map(d=>({con:'',...d})));}catch{}const T=loc.split(',').filter(Boolean);
+const ds=dm.filter(d=>d.nhom!=='Âm thanh'&&d.nhom!=='Bài nhạc'&&(!T.length||T.some(t=>d.ma===t||(/^[A-Z]+$/.test(t)&&d.ma.startsWith(t))||d.con===t||d.ten===t||(t.includes('-')&&d.ma>=t.split('-')[0]&&d.ma<=t.split('-')[1]&&d.ma.slice(0,2)===t.slice(0,2)))));
 const ty={'.html':'text/html','.js':'text/javascript','.json':'application/json','.woff2':'font/woff2','.png':'image/png','.webp':'image/webp'};
 const srv=http.createServer((q,s)=>fs.readFile(path.join(goc,'..',decodeURIComponent(q.url.split('?')[0])),(e,d)=>{if(e){s.writeHead(404);return s.end();}s.writeHead(200,{'content-type':ty[path.extname(q.url.split('?')[0])]||'application/octet-stream'});s.end(d);})).listen(0);
 fs.mkdirSync(ra,{recursive:true});const N=+(process.env.LUONG||2);const kq={};let i=0,loi=0;const t0=Date.now();

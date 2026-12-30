@@ -3,7 +3,7 @@ import {THREE,dung,vl,mat,mix,cv,tex,vlBong,rng} from './loi.js';
 import {vaiDien,dat,gan,PHUC,TOC} from './nhan-vat.js';
 import {veMat} from './nguoi.js';
 const BAC='#d9d6d0',NAU='#3a2114',DEN='#18141a',SAM='#241814';
-const N={
+export const N={
  bi:{toc:'bi',phuc:'bi',seed:7,da:'#efae7c',tocMau:'#17131a',mat:{mieng:'cuoiTo',nhin:[.1,0],may:.4}},
  mit:{toc:'bui',phuc:{ao:'#e8503a',quan:'#e8503a',vay:true,veAo:(x,W,H)=>{x.fillStyle='#fff';x.beginPath();x.ellipse(W/2,-6,130,70,0,0,7);x.fill();x.fillStyle='#ffd23e';for(const[a,b]of[[120,190],[390,240],[250,330],[110,420],[400,440]]){x.beginPath();x.roundRect(a-22,b-22,44,44,14);x.fill();}}},da:'#f3b98a',tocMau:'#2a1812',dep:'#ff9fb8',ti:.80,seed:5,mat:{mieng:'cuoiTo',mi:true,mau:'#4a2a14',may:.35}},
  me:{khung:'người lớn dáng gầy',toc:'tóc búi',tocMau:SAM,da:'#f3b98a',phuc:{ao:'#46b5a5',quan:'#5a4a6a',dai:true},pk:['tạp dề'],mat:{mieng:'cuoi',mi:true,mau:'#4a2a14',them:['sonMoi0']},seed:3},
