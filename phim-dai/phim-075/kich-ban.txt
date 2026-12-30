@@ -1,0 +1,146 @@
+phim: 75
+ten: Nếu Bi Đến Năm 3026 Thì Bị Trưng Trong Bảo Tàng
+tieude: Nếu Bi Đến Năm 3026 Thì Bị Trưng Trong Bảo Tàng 🏛️ Phim Hài 3D Bi Đến Rồi
+mota: Bi trốn rửa bát, chui vào cái tủ lạnh bố sửa và tỉnh dậy ở năm 3026. Người tương lai chưa từng thấy ai rảnh như Bi, nên phong Bi làm báu vật thế giới. Cả thành phố bỏ việc ra chơi ô ăn quan, hệ thống báo lỗi: con người đang vui.
+tukhoa: xuyên không, du hành thời gian, năm 3026, nếu bi thì, bi đến rồi, phim hoạt hình 3d, hoạt hình hài hước, bảo tàng tương lai, robot, ô ăn quan, viễn tưởng hài, hoạt hình việt nam
+hashtag: #BiDenRoi #NeuBiThi #TuongLai #HoatHinh3D
+ghim: Nghìn năm sau, món đồ nào trong nhà bạn sẽ được đưa vào bảo tàng? 🩴🏛️
+bia: NGƯỜI/CỔ ĐẠI
+bia_khung: BC142 trung | BI.ngoi.bn@0,.5*1.25 NV131.dung.nn@0,-2.2*.8
+bia_lech: .23
+bia_gan: 1.15
+# mo NH025
+BC142~trua rong+ | BK188@0 | [[nhan:Nhân vật tưởng tượng, giọng AI]] Năm 3026. Trước cửa bảo tàng lớn nhất thế giới, người ta xếp hàng từ ba giờ sáng. Hàng dài tới mức người cuối hàng *phải đi xe bay lên đầu hàng để xem hàng dài bao nhiêu*. ~AT182@4:-9
+trung | NV132.noi.ct@0 | {NU} Mời quý khách giữ yên lặng. Trước mặt chúng ta là báu vật quý nhất.
+can | NV131.dung.nn@0 | Cả đoàn nín thở. Có người rơi nước mắt. Có người lấy tay che miệng. Sau lớp kính, dưới ánh đèn vàng, báu vật ấy đang... *không làm gì cả*. ~AT135@9:-4
+trung! | BI.ngoi.bn@0 | Báu vật ấy là Bi. Bi ngồi. Bi nhìn cái trần nhà. Bi gãi lưng một cái. *Cả bảo tàng vỗ tay*. ~AT015@6.5:-1 !!VỖ TAY!
+can | NV131.noi.nn@0 | {NAM} Trời ơi. Nó... rảnh thật kìa!
+==! NẾU BI ĐẾN NĂM 3026/THÌ… BỊ TRƯNG TRONG BẢO TÀNG
+== CÁI TỦ LẠNH CỦA BỐ
+# vd NH022
+BE~toi trung | =Chồng_bát@.6*1.2 ME.dung.gi@-.6 | Một nghìn năm trước, cũng vào một buổi tối, có một chồng bát. Chồng bát cao tới cằm mẹ. Và hôm ấy là *phiên của Bi*.
+can | ME.noi.gi | {ME} Bi! Rửa bát! Mẹ đếm tới ba!
+can | BI.dung.nguu | Trong đầu Bi có một cái còi báo động. Bi nhìn trái, nhìn phải. Gầm giường thì hôm qua trốn rồi. Nóc tủ thì hôm kia trốn rồi. Chỉ còn *cái tủ lạnh hỏng ở ngoài tiệm của bố*. ~AT058@2:-9
+XM~toi trung | =Tủ_lạnh@.5*1.1 BO.dung.th@-.6 | Cái tủ lạnh này bố nhặt về sửa đã ba tháng. Bố thay cho nó cái quạt xe máy, cái đồng hồ treo tường, với cái núm vặn của máy giặt. Bố bảo nó *lạnh nhanh lắm*. ~AT048@6:-7
+can | BO.noi.ct | {BO} Chỉ có điều vặn quá số ba là bố không chắc nó ra cái gì.
+trung! | =Tủ_lạnh@.3*1.1 BI.di.nguu@-.7 *khuya | Bi chui vào, đóng cửa lại. Tối om. Mát rượi. Lưng Bi tựa vào cái núm. Cái núm kêu tạch. Tạch. Tạch, tạch, tạch. Nó *không dừng ở số ba*. ~AT048@8:-4 ~AT048@9:-4 ~AT048@10:-3 ~AT048@10.4:-3
+can | BO.noi.nt | {BO} Ơ, ai để cái tủ lạnh chạy thế này? Tốn điện quá!
+can | BI.dung.xiu | Bố đi ngang qua. Bố thấy đèn sáng, bố *đẩy cửa cho chặt thêm*. Bố tiện tay vặn núm lên hết cỡ, cho nó chạy thử xem có khỏe không. ~AT048@5:-3 ~AT048@9:-3
+can! | BI.dung.nn *rung | Số trên cái đồng hồ nhảy như điên. Hai nghìn hai trăm. Hai nghìn năm trăm. Ba nghìn. Rồi có tiếng *tinh*, y như tiếng lò nướng báo bánh chín. ~AT179@1:-4 ~AT053@10:0
+BC143~trua rong+ | BI.dung.nn@0 | Bi mở cửa tủ ra. Không thấy tiệm sửa xe. Không thấy bố. Chỉ thấy *một nghìn năm đã trôi qua*. ~AT216@.3:-3
+can | BI.noi.nn | Câu đầu tiên của Bi ở tương lai là: "Thôi chết. *Chồng bát chắc mốc rồi*."
+== THÀNH PHỐ KHÔNG AI NGỒI
+# vd NH006
+trung | DC309@.4 BI.dung.nn@-.9 | Ở đây cái gì cũng bay. Xe bay. Cửa hàng bay. Cái biển "cấm bay" *cũng bay*. Bi đứng dưới đất ngửa cổ lên nhìn tới mỏi cả gáy. ~AT216@2:-6
+trung | DC310@.4 BI.dung.vui@-.9 | Đi một đoạn thì Bi thấy quán bún. Bi mừng suýt khóc. Đứng bán là một con robot. Bi bảo cho cháu một tô, nhiều nước. Con robot đưa ra... *một viên thuốc*. ~AT205@8:-7
+can | BI.noi.nn^hoi | Robot giải thích: trong viên ấy có đủ bún, thịt, hành, tương ớt, và cả *cảm giác đã ăn no*. Nuốt mất nửa giây. Tiết kiệm được hai mươi phút.
+can | BI.dung.xiu | Bi nuốt. No thật. Bi đứng một lúc. Bi hỏi: "Thế lúc nào thì *được húp*?" Con robot tra cứu chữ "húp". Nó không tìm thấy. ~AT053@9:-6
+can | BI.noi.nt | Bi hỏi có phở viên không. Có. Có chè viên không. Có. Thế có viên nào *lúc ăn thì thổi phù phù* không ạ? Con robot xin phép đi sạc pin.
+trung | NV131.di.nt@0 | Người tương lai thì lạ lắm. Tóc xanh, tóc hồng, ai cũng đẹp, mà ai cũng đi như chạy. Họ ngủ mỗi ngày ba phút. Họ chào nhau bằng *một cái chớp mắt, cho nhanh*. ~AT210@6:-9
+can | NV131.noi.ng@0 | {NAM} Tránh ra nào! Tôi trễ mất hai phần nghìn giây rồi!
+trung | NV131.dung.ng@.4 BI.dung.nt@-1.0 | Bi níu một chú lại hỏi đường. Chú trả lời bằng tốc độ nhanh gấp tám lần. Nghe như tiếng *con ong bị nhốt trong lon*. Nói xong chú chúc Bi một ngày tốt lành, rồi biến mất. ~AT210@10:-4
+can | BI.noi.xiu | Bi đứng lại nhìn theo. Bi nói: "Dạ... *cháu mới nghe được chữ dạ* thôi ạ."
+trung | BI.di.xiu@0 | Bi đi mãi, mỏi chân quá. Bi nhìn quanh tìm ghế đá. Cả thành phố *không có một cái ghế nào*. Có ai ngồi đâu mà cần ghế.
+can | BI.dung.bn | Thế là Bi làm một việc mà ở quê Bi, ngày nào Bi cũng làm. Bi *ngồi bệt xuống vỉa hè*. +.3s
+rong! | BI.ngoi.bn@0 NV131.lui.nn@1.4 | Và cả thành phố dừng lại. Xe bay phanh kít giữa trời. Người đi bộ đâm vào nhau. Hàng trăm con mắt nhìn một thằng bé đang ngồi, *không làm gì*. ~AT058@4:-5 ~AT057@6:-5 ~AT182@7:-9
+trung | NV130.dung.ng@.4 BI.ngoi.nn@-.9 | Một con robot to tướng mặc đồng phục bước tới. Nó giơ máy quét. Nó quét Bi từ đầu tới chân. Quét lại lần nữa *cho chắc*. ~AT205@5:-5 ~AT053@10:-5
+can | NV130.noi.nn | {ROBOT} Phát hiện sinh vật quý hiếm. Trạng thái: rảnh.
+trung | NV131.votay.vui@.5 BI.ngoi.xiu@-1.0 | Người ta xin chụp ảnh chung. Người ta xin sờ thử vào cái đầu gối bẩn. Có một chú quỳ xuống hỏi nhỏ: "Xin ngài chỉ cho tôi, làm sao để... *không vội*?" ~AT053@4:-7
+can | NV131.dung.nn@0 | Đám đông ồ lên. Người rảnh! Người ta tưởng loài ấy *tuyệt chủng tám trăm năm nay rồi*! Có bà cụ ôm cháu, chỉ tay: "Nhìn kìa con. Ngày xưa người ta như thế đấy." ~AT182@1:-6
+== KHO BÁU TOÀN DÉP
+# rac NH005
+BC142~trua rong+ | BI.dung.nn@0 | Họ đưa Bi về bảo tàng bằng ba lớp xe hộ tống. Họ trải thảm. Họ cho Bi một cái tủ kính to nhất, có đệm, có đèn, có cả *cái quạt quay y như cái quạt nhà mình*.
+trung | HU090@0 BI.dung.nt@0 | Cạnh tủ có một tấm bảng phát sáng. "Người Rảnh. Tìm thấy ở vỉa hè. Tuổi: khoảng một nghìn. Thức ăn: *không rõ*. Công dụng: *không có*."
+can | BI.noi.gi | Bi giận lắm. Bi bảo cháu có công dụng chứ! Cháu biết đuổi gà! Cô thuyết minh ghi vội vào sổ: "*Biết phát ra tiếng*."
+can | MI.noi.ct@0 | Nếu Mít mà ở đây, thế nào Mít cũng nói: báu vật gì mà *tai còn chưa rửa*. +.3s
+BC144~toi rong+ | BI.dung.nn@0 | Rồi cô dẫn Bi xuống kho cổ vật. Kho rộng như cái sân đình, kệ cao tới trần. Trên kệ có mười nghìn món báu vật. Cả mười nghìn món đều là... *dép tổ ong*. ~AT216@3:-14
+trung | NV132.noi.th@-.5 BI.dung.nn@.6 | Cô giải thích, giọng rất xúc động. Tổ tiên đội thứ này lên đầu *để thu năng lượng mặt trời*. Các lỗ tròn là để gọi điện cho nhau. ~AT053@8:-7
+can | BI.noi.nt | Bi bảo: "Không cô ơi. Cái đấy *đi vào chân* ạ."
+trung | BI.dung.ct@-.4 =Đôi_dép_tổ_ong@.6*1.3 | Bi làm mẫu. Xỏ vào chân. Đi vài bước. Lẹp, bẹp. Lẹp, bẹp. Cả kho im phăng phắc. Rồi cô thì thầm: "Ôi. *Nó còn có nhạc nữa*." ~AT053@11:-5
+can | NV132.dung.nn | Cô làm rơi cái bảng điện tử. Ba trăm nhà khoa học đã viết sách về cái mũ này. Không có ai nghĩ tới *chân*.
+trung | =Bát_đũa@-.6*1.3 BI.dung.nguu@.5 | Bi đi một vòng, sửa hộ. Đôi đũa không phải ăng ten. Cái rổ không phải áo giáp. Còn cái này, các cô ghi là "vũ khí tối thượng" thì... Bi nhìn kỹ. Đúng rồi. *Cái chổi lông gà của mẹ*. ~AT058@11:-9
+can | BI.dung.so | Cái này thì ghi đúng ạ.
+BC142~sang trung | BI.ngoi.bn@0 | Từ hôm ấy, Bi có lịch làm việc hẳn hoi. Tám giờ: ngồi không. Chín giờ: gãi lưng. Mười giờ: *ngáp*. Suất ngáp bán hết vé trước hai tháng. ~AT024@8:-3
+can | NV131.noi.vui@0 | {NAM} Nó ngáp rồi! Nó ngáp rồi! Tôi thấy tận mắt!
+trung | BI.ngoi.nt@-.4 NV131.dung.nn@1.0 | Có một bác giáo sư ngày nào cũng tới. Bác nhìn Bi vẽ lên lớp hơi mờ trên mặt kính. Bi vẽ con gà, con gà *tan đi mất*. Bi vẽ lại. Bác giáo sư bật khóc. ~AT020@8:-12
+can | BI.dung.th | Các nhà khoa học ngồi ghi chép suốt đêm. Một đứa trẻ có thể nhìn một con kiến *trong bốn mươi phút*. Để làm gì? Không để làm gì. Họ gạch chân chữ "không để làm gì" ba lần. ~AT120@8:-9
+can | BI.noi.nguu | Thỉnh thoảng Bi tăng ca. Bi nằm bò ra sàn, thổi một cái lông gà cho nó bay lên. Lông rơi xuống, Bi lại thổi. Suất ấy phải *mua vé chợ đen*.
+trung | BI.dung.vui@-.4 HU090@.6 | Bi được tặng huân chương. Được đóng dấu "báu vật thế giới". Mẹ ngày nào cũng mắng Bi cái tội ngồi không. Mẹ mà thấy cảnh này thì *mẹ chỉ có ngã ngửa*.
+# lang NH022
+can | BI.dung.buon | Nghĩ tới mẹ, tự nhiên Bi thấy cái đệm không êm nữa. +.5s
+can | BI.noi.buon | Bi gõ vào mặt kính. Cốc cốc. Bi hỏi: "Có ai... *vào chơi với cháu không*?" Ngoài kia, người ta đọc bảng hướng dẫn: "Xin đừng trả lời hiện vật." ~AT048@2:-6 ~AT048@2.4:-6
+trung | BI.ngoi.buon@0 *khuya | Tối đến, bảo tàng tắt đèn. Khách về hết. Bi ngồi một mình trong tủ kính. Lần đầu tiên trong đời, Bi *rảnh mà không vui*. +.7s
+== MƯỜI Ô VUÔNG VẼ BẰNG PHẤN
+# rac NH022
+trung | BI.viet.nguu@-.4 | Ngồi buồn, Bi sờ túi quần. Có một mẩu phấn. Có mấy viên sỏi. Bi vẽ xuống sàn mười ô vuông nhỏ. Hai đầu vẽ hai cái *vòng cung thật to*. ~AT028@4:-6
+can | NV131.noi.nn@0 | {CO} Cái gì thế ạ? Bản đồ kho báu ạ?
+trung | EB.dung.nn@-.5 BI.noi.ct@.5 | Có một em bé tí hon đứng nép ngoài cửa tủ. Em lẻn ở lại. Bi mở cửa cho em vào. Bi bảo: "Ô ăn quan đấy. Ngồi xuống đây. *Anh dạy cho*."
+can | EB.noi.nt | {CO} Thắng thì được thưởng gì ạ? Điểm hay là xu?
+can | BI.dung.nt | Bi nghĩ mãi không ra. Từ bé tới giờ Bi chơi, có được thưởng gì đâu. Bi bảo: "Thắng thì được... *chơi ván nữa*."
+can | BI.noi.nt | Mỗi ô năm viên sỏi. Bốc một ô lên, rải đi, mỗi ô thả một viên. Hết sỏi mà gặp ô trống thì được ăn ô kế tiếp. Dễ ợt. *Không cần cắm điện*. ~AT048@4:-9 ~AT048@4.6:-9 ~AT048@5.2:-9
+can | EB.dung.nn | Em bé cầm viên sỏi. Lăn trong lòng bàn tay. Em chưa bao giờ cầm một cái gì... mà nó *không phát sáng, không nói, không đo nhịp tim mình*. +.3s
+trung! | EB.votay.vui@-.5 BI.dung.xiu@.6 *sao | Ván đầu em thua. Ván hai em thua. Ván ba em ăn được cả hai ô quan. Em nhảy cẫng lên, em hét. *Rồi em tự giật mình vì tiếng hét của em*. ~AT015@6:-4 ~AT135@6:-6
+BC143~sang trung | NV131.ngoi.vui@0 | Hôm sau, em dạy cho mẹ em. Mẹ em dạy cho cả tòa nhà. Tòa nhà dạy cho cả phố. Tới trưa thì khắp thành phố, người ta *ngồi bệt xuống đất*. ~AT182@8:-8
+trung | NV131.ngoi.ct@0 | Có chú đi họp, vội lắm. Chú định dừng lại xem đúng một giây. Tới chiều người ta vẫn thấy chú ngồi đấy. Chú đang *cãi nhau vì một viên sỏi*. Mặt chú hạnh phúc vô cùng. ~AT016@9:-9
+rong | NV131.votay.vui@.4 DC310@-1.0*.9 | Phấn bán hết sạch. Sỏi đắt hơn vàng. Con robot bán bún cũng bỏ quán ra xem. Nó nghiên cứu xong, nó tự nấu một nồi nước dùng thật. Để cho người ta *ngồi húp trong lúc chờ lượt*. ~AT137@9:-6
+can | NV131.noi.vui@0 | {NAM} Hôm nay tôi trễ hai tiếng! Mà tôi không biết là trễ cái gì!
+can | BI.dung.vui | Có hai người hàng xóm ở cạnh nhà nhau bảy mươi năm. Hôm nay, chờ lượt đi, họ mới *hỏi tên nhau*. +.3s
+== LỖI: CON NGƯỜI ĐANG VUI
+# khung NH008
+BC142~toi trung! | HU091@0 *rung | Bỗng cả thành phố đỏ rực. Còi hú inh ỏi. Màn hình nào cũng hiện một dòng chữ. *Lỗi. Lỗi. Lỗi*. ~AT217@.2:-2 ~AT217@5:-3 !!BÁO LỖI!
+can | NV130.noi.ng | {ROBOTB} Cảnh báo. Con người đang vui. Không rõ nguyên nhân.
+trung | NL017@0 | Hệ thống điều khiển thành phố đo thử. Độ vui: tám mươi chín phần trăm. Bình thường chỉ có ba. Nó kiểm tra lại dây điện. Dây vẫn tốt. Nó khởi động lại. *Vẫn vui*. ~AT217@4:-6 ~AT053@13:-6
+can | NV131.dung.so@0 | Người ta đứng dậy, nhìn nhau, lúng túng giấu viên sỏi ra sau lưng. Như lũ trẻ bị bắt quả tang. Phố xá *lại im phăng phắc*. +.3s
+can | NV132.dung.so | Hệ thống tìm ra thủ phạm trong đúng một giây. Thủ phạm là một hiện vật ở tủ số một. Hiện vật ấy *bị rò rỉ niềm vui ra ngoài*.
+can | NV130.noi.ng | {ROBOTB} Quyết định: niêm phong hiện vật. Vĩnh viễn.
+can | BI.dung.so | "Vĩnh viễn" là bao lâu ạ? Cô thuyết minh cúi mặt. Cô bảo là... *lâu hơn cả một nghìn năm*. Từ sáng mai, cái tủ kính này sẽ không mở ra nữa. +.4s
+BC144~dem trung | BI.di.buon@0 *khuya | Đêm ấy Bi xin xuống kho nhìn đôi dép quê mình một lần nữa. Bi đi dọc theo cái kệ. Mười nghìn chiếc dép. Chiếc nào cũng giống chiếc nào. ~AT179@4:-14
+trung | DC245@0,0,38*.8 *khuya | Rồi Bi dừng lại trước một cái hộp kính nhỏ. Trong hộp chỉ có một chiếc. Bé hơn những chiếc khác. Quai đứt, đã được *khâu lại bằng chỉ đỏ*. +.3s
+can | BI.noi.nt | Bi nhớ ra rồi. Đôi dép hồi lớp một. Bi làm đứt quai, mẹ vừa khâu vừa mắng. Mắng mãi, mà mũi khâu thì *đều tăm tắp*. +.4s
+can | BI.dung.nn^hoi | Dưới đế có hai chữ, viết bằng bút bi, nét run run. Mẹ viết hôm khai giảng, cho khỏi lẫn với dép của bạn. Chữ ấy là: "*Bi*". +.7s
+can | BI.noi.buon | Tấm bảng nhỏ bên dưới ghi: "Chủ nhân: không rõ. Chỉ biết rằng có người đã *giữ nó rất, rất lâu*." +.9s
+can | BI.khoc.buon | Bi áp trán vào mặt kính. Bi không muốn làm báu vật nữa. Bi muốn về nhà. Bi muốn *rửa chồng bát ấy*. +.6s
+== BẢO TÀNG THÔNG MINH NHẤT
+# khung NH005
+BC142~dem trung nen=AT212 | BI.di.ng@0 *khuya | Muốn về thì phải trốn. Mà đây là bảo tàng thông minh nhất thế giới. Một trăm cái máy quay. Hai trăm cái cảm biến. Cái thảm chùi chân *cũng biết báo động*. ~AT212@.3:-4
+can nen=AT212 | BI.dung.so | Bi còn chưa kịp thò chân, cánh cửa thứ nhất đã nói: "Mời báu vật *cẩn thận bậc thềm*." Rồi nó khóa lại. Cạch. ~AT048@7:-2
+can nen=AT212 | BI.dung.nguu | Bi trùm cái chăn lên người, giả làm cái ghế. Cái máy quay thứ nhất quay lại. Nó nói rất lễ phép: "*Chào báu vật. Chăn đẹp quá*." ~AT053@7:-4
+can | BI.dung.xiu | Bi đi giật lùi, để dấu chân chỉ hướng ngược lại. Cái thảm chùi chân bảo: "Báu vật *đi lùi dễ ngã lắm ạ*." Thông minh quá thể đáng. ~AT053@7:-6
+trung | BI.lui.so@-.7 NV130.dung.ng@.6 *khuya | Tới cánh cửa cuối cùng thì Bi đâm sầm vào một cái chân bằng sắt. Con robot bảo vệ. Cao gấp đôi bố. Hai con mắt sáng lên *trong bóng tối*. ~AT057@4:-2 ~AT205@7:-3
+can | NV130.noi.ng | {ROBOT} Dừng lại. Hiện vật không được rời tủ.
+can | BI.noi.buon | Bi ngồi thụp xuống. Bi bảo: "Bác ơi, cho cháu về đi. Mẹ cháu đếm tới ba rồi. Mà cháu *đi mất một nghìn năm*." +.4s
+can | NV130.dung.bn | Con robot không nhúc nhích. Nó đứng gác ở cánh cửa này đã ba trăm năm. Ba trăm năm, người ta đi qua nó mỗi ngày. *Chưa ai hỏi nó câu nào*.
+can | BI.noi.nt | Bi hỏi: "Bác đứng thế này *có mỏi chân không ạ*?" +.4s
+trung | BI.dung.nt@-.7 NV130.dung.nt@.6 | Bi ngẩng lên, quệt nước mũi. Rồi Bi moi trong túi ra mấy viên sỏi. Bi hỏi: "Hay là... bác *chơi với cháu một ván* không?" +.5s
+can | NV130.dung.nn | Trong bụng con robot có tiếng quạt chạy. Nó tra cứu. Ba trăm năm nay, đây là lần đầu có người dùng với nó hai chữ "*với cháu*". ~AT205@1:-5
+# giai NH022
+trung | NV130.ngoi.nt@.5 BI.ngoi.ct@-.8 | Con robot ngồi xuống. Kêu ken két. Nó chưa ngồi bao giờ. Bi vẽ mười ô vuông lên sàn. Con robot nhìn bàn cờ đúng một giây, và *tính ra hết*. ~AT048@2:-6 ~AT048@3:-6 ~AT028@7:-7
+can | NV130.noi.nt | {ROBOT} Tôi đã thấy một tỷ cách thắng. Ván này xong sau bốn giây.
+can | BI.dung.xiu | Bi xịu mặt. Bốn giây thì *chưa kịp vui*. +.3s
+can | NV130.dung.bn | Con robot cầm viên sỏi lên. Nó dừng lại. Thắng thì hết ván. Hết ván thì thằng bé đi. Hết ván thì lại *đứng một mình ba trăm năm nữa*. +.5s
+can | NV130.dung.cm | Thế là lần đầu tiên trong đời, con robot thông minh nhất thế giới quyết định... *đi chậm lại*. +.4s
+can | NV130.noi.nt | {ROBOT} Kể thêm đi. Đoạn con gà mổ vào chân bố ấy.
+can | BI.noi.vui | Bi kể đi kể lại đoạn con gà bốn lần. Lần nào con robot cũng cười. Tiếng cười của nó nghe như *cái máy xay hết điện*. Nó tập mãi mới ra được như thế. ~AT205@6:-4
+rong | NV130.ngoi.vui@.5 BI.ngoi.vui@-.8 *khuya | Nó rải từng viên. Nó hỏi Bi chuyện ngày xưa. Bi kể chuyện con Tương, chuyện nồi nước dùng, chuyện ông hàng xóm. Ván cờ ấy *kéo dài tới tận sáng*. ~AT048@2:-9 ~AT048@4:-9 ~AT048@6:-9
+can | BI.dung.vui | Kết quả là hòa. Con robot bảo đây là ván *đẹp nhất trong một tỷ ván*.
+trung! | NV130.dung.cm@.6 =Tủ_lạnh@-.7*1.1 | Rồi nó đứng dậy, quay lưng về phía một trăm cái máy quay, dang hai tay ra che. Nó *mở cửa*. Bên ngoài là cái tủ lạnh của bố, nó đã đánh bóng từ hôm qua. ~AT213@8:-2
+can | NV130.noi.cm | {ROBOT} Tôi không thấy gì hết. Mắt tôi đang bận... rảnh.
+can | NV130.noi.nt | {ROBOT} Về rửa bát đi. Mẹ cháu đang đếm.
+can! | BI.omb.khoc | Bi ôm chặt cái chân sắt lạnh ngắt. Rồi Bi dúi vào tay nó mẩu phấn với *năm viên sỏi*. Để bác còn rủ người khác. +.4s
+== ĐÚNG MỘT, HAI, BA
+# ket NH022
+BE~toi trung! | BI.lui.nn@-.4 =Chồng_bát@.7*1.2 | Tạch, tạch, tạch. *Tinh!* Bi ngã lăn ra khỏi tủ lạnh, chạy một mạch vào bếp. Chồng bát vẫn còn đấy. Chưa mốc. Mẹ đang giơ ngón tay thứ ba. ~AT048@0:-3 ~AT048@.5:-3 ~AT048@1:-3 ~AT053@1.6:0
+can | ME.noi.gi | {ME} ...ba! Ơ? Hôm nay ra nhanh thế?
+trung! | ME.dung.nn@.4 BI.omb.khoc@-.4 | Bi ôm lấy mẹ. Ôm chặt như người *đi vắng một nghìn năm mới về*. Mẹ sờ trán Bi. Mẹ hỏi con đau ở đâu. +.4s
+can | BI.dung.cm | Bi rửa hết chồng bát. Rửa cả cái chậu. Rồi Bi lấy bút bi, tô lại hai chữ dưới đế dép cho *thật đậm*. Nhỡ nghìn năm nữa có đứa cần đọc. ~AT043@2:-6
+XM~toi trung | BO.dung.nt@-.5 =Tủ_lạnh@.6*1.1 | Bố thì sờ sờ cái tủ lạnh. Bố bảo lạ nhỉ, sao nó bóng loáng thế này. Bên trong còn có *một viên bún*. Bố nếm thử. Bố khen: "Thiếu nước dùng." ~AT053@8:-6
+SN~toi trung | BO.ngoi.nt@-.8 MI.ngoi.vui@0 BI.ngoi.vui@.8 | Tối ấy, cả nhà ngồi bệt ngoài sân, chơi ô ăn quan. Không ai làm được việc gì ra hồn cả. Mà ai cũng thấy hôm nay là *một ngày rất được việc*. ~AT020@4:-8
+can | BI.noi.cm | Nghìn năm sau, cái gì cũng có máy làm hộ. Chỉ có mỗi việc ngồi chơi với nhau là máy *không làm thay được*. Phải ngồi xuống. Tự mình ngồi.
+BC142~sang rong+ | NV130.dung.vui@-.7 NV131.ngoi.vui@.7 | Còn ở năm 3026, hệ thống đã sửa xong lỗi. Nó sửa dòng chữ "con người đang vui" từ màu đỏ *sang màu xanh*. ~AT053@7:-3
+# rac NH005
+trung | NV132.noi.ng@0 | {NU} Mời quý khách sang tủ số một. Hiện vật mới của chúng tôi!
+can | NV131.dung.nn@0 | Cả đoàn nín thở. Sau lớp kính, có một ông mặc áo sọc xanh. Tối qua ông sang tiệm sửa xe, *mở nhầm tủ lạnh tìm chai nước*. +.3s
+trung! | HX.dung.gi@0 | Khoanh tay. Nhíu mày. Ông nhìn đám đông, ông thở hắt ra một cái. *Cả bảo tàng vỗ tay*. ~AT024@5:-3 ~AT015@7:0 !!BÁU VẬT MỚI!
+can | HX.noi.gi | {HX} Nhìn gì mà nhìn! Có ai biết cái núm này vặn về kiểu gì không?
+can | NV132.dung.th | Cô thuyết minh xúc động ghi vào bảng: "Người Càu Nhàu. *Cực kỳ quý hiếm*."
+SN~sang trung | BI.vay.ct@-.5 MI.vay.vui@.5 | [[ket:PHIM DÀI: NẾU BI… THÌ]] Còn bạn, lần gần nhất bạn ngồi chơi mà không cần cắm điện là khi nào? Kể cho Bi nghe, rồi đăng ký kênh và xem tiếp phim bên cạnh nhé. +7s
