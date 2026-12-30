@@ -126,12 +126,12 @@ can | BI.dung.vui | Kết quả là hòa. Con robot bảo đây là ván *đẹp
 trung! | NV130.dung.cm@.6 =Tủ_lạnh@-.7*1.1 | Rồi nó đứng dậy, quay lưng về phía một trăm cái máy quay, dang hai tay ra che. Nó *mở cửa*. Bên ngoài là cái tủ lạnh của bố, nó đã đánh bóng từ hôm qua. ~AT213@8:-2
 can | NV130.noi.cm | {ROBOT} Tôi không thấy gì hết. Mắt tôi đang bận... rảnh.
 can | NV130.noi.nt | {ROBOT} Về rửa bát đi. Mẹ cháu đang đếm.
-can! | BI.omb.khoc | Bi ôm chặt cái chân sắt lạnh ngắt. Rồi Bi dúi vào tay nó mẩu phấn với *năm viên sỏi*. Để bác còn rủ người khác. +.4s
+trung! | NV130.dung.cm@.45 BI.om.khoc@-.45 | Bi ôm chặt cái chân sắt lạnh ngắt. Rồi Bi dúi vào tay nó mẩu phấn với *năm viên sỏi*. Để bác còn rủ người khác. +.4s
 == ĐÚNG MỘT, HAI, BA
 # ket NH022
 BE~toi trung! | BI.lui.nn@-.4 =Chồng_bát@.7*1.2 | Tạch, tạch, tạch. *Tinh!* Bi ngã lăn ra khỏi tủ lạnh, chạy một mạch vào bếp. Chồng bát vẫn còn đấy. Chưa mốc. Mẹ đang giơ ngón tay thứ ba. ~AT048@0:-3 ~AT048@.5:-3 ~AT048@1:-3 ~AT053@1.6:0
 can | ME.noi.gi | {ME} ...ba! Ơ? Hôm nay ra nhanh thế?
-trung! | ME.dung.nn@.4 BI.omb.khoc@-.4 | Bi ôm lấy mẹ. Ôm chặt như người *đi vắng một nghìn năm mới về*. Mẹ sờ trán Bi. Mẹ hỏi con đau ở đâu. +.4s
+trung! | ME.om.nn@.25 BI.om.khoc@-.25 | Bi ôm lấy mẹ. Ôm chặt như người *đi vắng một nghìn năm mới về*. Mẹ sờ trán Bi. Mẹ hỏi con đau ở đâu. +.4s
 can | BI.dung.cm | Bi rửa hết chồng bát. Rửa cả cái chậu. Rồi Bi lấy bút bi, tô lại hai chữ dưới đế dép cho *thật đậm*. Nhỡ nghìn năm nữa có đứa cần đọc. ~AT043@2:-6
 XM~toi trung | BO.dung.nt@-.5 =Tủ_lạnh@.6*1.1 | Bố thì sờ sờ cái tủ lạnh. Bố bảo lạ nhỉ, sao nó bóng loáng thế này. Bên trong còn có *một viên bún*. Bố nếm thử. Bố khen: "Thiếu nước dùng." ~AT053@8:-6
 SN~toi trung | BO.ngoi.nt@-.8 MI.ngoi.vui@0 BI.ngoi.vui@.8 | Tối ấy, cả nhà ngồi bệt ngoài sân, chơi ô ăn quan. Không ai làm được việc gì ra hồn cả. Mà ai cũng thấy hôm nay là *một ngày rất được việc*. ~AT020@4:-8

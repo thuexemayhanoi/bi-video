@@ -41,5 +41,6 @@ can | ME.noi.gi | {ME} Câu nói của mẹ.
 - Bay cao trong nhà làm máy quay lọt ra ngoài trần: để cảnh bay cao ở ngoài trời.
 - BC136 (mái nhà mưa): cho người đứng cao thêm `/.7` để khỏi lún xuống mái.
 - BC147 (khoang tàu): đặt người ở `,2.2` để tránh lớp sương trong ống.
-- Khóc buồn dùng `khoc.buon`; `dung.khoc` cho nét cười rưng rưng.
+- Khóc có nước mắt: `dung.khoc`, `noi.khoc`, `om.khoc`. Buồn lặng: `khoc.buon`. Rưng rưng mà cười: `khoc.cm`.
+- Ôm nhau là `om` (hai người đứng cách nhau khoảng .5); `omb` là cười ôm bụng.
 - Trời tối ngoài sân phải dùng `~dem`.

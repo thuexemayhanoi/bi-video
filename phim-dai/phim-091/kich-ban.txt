@@ -106,7 +106,7 @@ rong | SV027@-.6,0,55*1.1 BI.dung.th@.6 | Bố đứng dưới chân núi, thở
 # giai NH020
 BC130~sang rong+ | BI.quet.cm@-.5*1.2 NO.dung.nn@1.0 | Sáng hôm sau, cả làng thức dậy vì tiếng động ngoài đồng. Bi đang lội ruộng. Bi cởi áo giáp, xắn quần. Bi đang *cấy lúa*. ~AT044@4:-8
 can | BI.noi.cm | "Cháu ăn của bác hai lon," Bi nói với bác nông dân, tay không ngừng cấy. "Cháu trả bác thửa này. Cháu ăn của bà cụ một nắm. *Cháu trả bà thửa kia*."
-can | NO.dung.khoc | Bác nông dân bảo thôi, bác cho mà, ai lại tính. Nhưng bác cũng cởi áo, *lội xuống cấy cùng*. Bác bảo cấy một mình buồn lắm.
+can | NO.khoc.cm | Bác nông dân bảo thôi, bác cho mà, ai lại tính. Nhưng bác cũng cởi áo, *lội xuống cấy cùng*. Bác bảo cấy một mình buồn lắm.
 trung | SV027@.4,0,55*1.1 BO.dung.th@-.8 | Ngựa sắt cũng làm. Bố lắp cái bừa vào đằng sau. Nó đi tới đâu, đất tơi ra tới đó. Hóa ra nó *hợp với việc này hơn*. Nó còn bấm còi chào con trâu. ~AT207@2:-3 ~AT009@8:-6
 can | BI.dung.da | Mà cấy lúa thì khó hơn đánh giặc nhiều. Đánh giặc mất một buổi sáng. Cấy lúa thì đau lưng, nắng gắt, với lại *đỉa*. Con đỉa nó không sợ bụng Bi kêu.
 trung | ON.dung.cm@-.5 BI.dung.da@.5 | Ông nội ra bờ ruộng, đưa cho Bi bát nước chè xanh. Ông không khen. Ông chỉ nhìn hàng mạ, rồi bảo: "*Hàng này hơi cong*." Bi nhổ lên, cấy lại cả hàng.
@@ -125,7 +125,7 @@ BC128~chieu rong | DC288@0,.2 NV080.vui@0,-.5 | Bốn tháng sau, lúa chín. M�
 can | BL.noi.cm | {BA} Gạo năm nay không mọt đâu nhé. Bà nhặt từng hạt rồi.
 trung | BI.an.cm@-.4 MI.an.ct@.5 | Bi ăn đúng hai bát. Mẹ hỏi: "Có ăn nữa không con?" Bi lắc đầu. Bi nhìn cái nồi, bảo: "*Để phần bà cụ cuối xóm* đi mẹ." ~AT137@4:-6
 trung | TI.an.ct@-.5 CO.an.vui@.5 | Tí khoe trong bát của Tí có *đúng hạt gạo hôm nọ* Tí góp. Cốm hỏi sao biết. Tí bảo nhìn mặt là biết. ~AT137@7:-6
-can | ME.dung.khoc | Mẹ quay đi, mẹ bảo khói bếp cay mắt. Mẹ nhìn con. Nó cao đúng một mét hai mươi lăm. Mà mẹ thấy, chưa bao giờ mẹ thấy nó *lớn như hôm nay*. +.7s
+can | ME.khoc.cm | Mẹ quay đi, mẹ bảo khói bếp cay mắt. Mẹ nhìn con. Nó cao đúng một mét hai mươi lăm. Mà mẹ thấy, chưa bao giờ mẹ thấy nó *lớn như hôm nay*. +.7s
 trung | NV120.noi.cm@-.4 MI.nhin.nt@.6 | Tối ấy bà cụ đầu làng lại kể chuyện. Mít hỏi: "Sao anh Bi không bay về trời như ông Gióng?" Bà cụ cười: "Ông Gióng là *người của trời*. Còn anh Bi..."
 can | NV120.noi.cm | {BA} Ăn cơm của làng thì ở lại với làng, cháu ạ.
 SN~dem trung | SV027@.4,0,55*1.1 BO.dung.cm@-.7 | Còn con ngựa sắt thì được đỗ ở sân, *gạt chân chống đàng hoàng*. Sáng nào mẹ cũng cưỡi nó đi chợ. Cái giỏ đằng trước tiện thật. ~AT207@7:-5

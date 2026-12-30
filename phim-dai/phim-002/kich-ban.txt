@@ -115,7 +115,7 @@ can | BO.noi.cm | {BO} Bi đấy à con?
 can | NV137.noi.xiu | Bi sụt sịt: "Bố... bố không sợ ma dép ạ?"
 can | BO.noi.nt | {BO} Dép này bố mua mà. Bố sợ gì.
 can | NV137.dung.buon | Lâu lắm rồi, mới có người gọi đúng tên Bi. Bi không nói được gì. Đôi dép chỉ nhích lên *một bước nhỏ*. ~AT225@7:-5 +.6s
-trung | BO.omb.cm@0 | Bố dang tay ra, ôm vào khoảng không. Bố chẳng nhìn thấy gì cả. Thế mà *bố ôm trúng*. Trúng ngay từ lần đầu. +1.0s
+trung | BO.om.cm@0 | Bố dang tay ra, ôm vào khoảng không. Bố chẳng nhìn thấy gì cả. Thế mà *bố ôm trúng*. Trúng ngay từ lần đầu. +1.0s
 can | NV137.dung.khoc | Bi vùi mặt vào cái áo dính dầu. Trước mắt vẫn tối om. Nhưng lần đầu tiên trong mấy ngày, Bi *không thấy tối nữa*. +.8s
 can | BO.noi.nt | {BO} Con nhà mình, nhắm mắt bố cũng biết cao tới đâu.
 SN~bao trung | HU099@0 *mua | Sáng ra trời mưa. Bi đứng ngoài sân. Mưa rơi xuống, chảy quanh một khoảng trống. Khoảng trống ấy có hình *một thằng bé tóc chổng ngược*. Mẹ nhìn thấy, mẹ chạy ra. +.5s

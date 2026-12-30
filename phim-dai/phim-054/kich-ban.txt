@@ -132,7 +132,7 @@ can | ME.noi.xiu | {ME} Thôi rồi. Sáng mai lấy gì cho khách ăn.
 can | BI.dung.nn^hoi | Bi chưa kịp nói gì thì nghe có tiếng vù vù trên cao. Rất cao. Rồi rất khẽ, từ tít trên mây, có một tiếng: *hắt xì*. ~AT219@4:-9 ~AT218@9:-7 +.3s
 trung! | HU093@0 *sao | Một đốm lửa bé xíu rơi xuống. Qua mây. Qua mưa. Qua cái ống khói. *Rơi đúng vào bếp nhà mẹ*. ~AT179@1:-6 ~AT044@8:-3 ~AT135@8.5:-4 +.5s
 can | MI.noi.vui | {MI} Em bảo mà! Nó có quên đâu!
-can | BI.dung.khoc | Nồi nước dùng sôi. Lửa cháy đều, vừa đủ để ninh xương. Nó vẫn nhớ. Nhớ cả *mẹ thích để lửa liu riu*. ~AT043@1:-5 +.5s
+can | BI.khoc.cm | Nồi nước dùng sôi. Lửa cháy đều, vừa đủ để ninh xương. Nó vẫn nhớ. Nhớ cả *mẹ thích để lửa liu riu*. ~AT043@1:-5 +.5s
 trung | ME.dung.cm@-.5 BI.dung.cm@.5 | Từ đấy, mùa đông nào cũng thế. Cứ đêm rét nhất là có một đốm lửa rơi xuống. Mẹ bảo Bi: nuôi lớn một đứa là *để cho nó bay*. Bay được rồi, nó mới biết đường về thăm. +.5s
 SN~dem can | HX.dung.nn | Cả làng đứng ngoài sân nhìn lên. Trên trời, mây tách ra một chút. Có hai cái bóng bay song song. Một lớn. Và một... *lớn không kém*. ~AT219@7:-8 +.4s
 QB~toi can | BI.noi.nguu | Bi nghĩ một lúc. Bi hỏi: "Thế... *con bay được chưa ạ*?"

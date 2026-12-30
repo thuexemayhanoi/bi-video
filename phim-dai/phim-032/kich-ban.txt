@@ -121,7 +121,7 @@ rong! nen=AT172 | NV080.di.cm@.4 TP001.dung.gao@-1.3/.7 *mua | Mười người.
 trung nen=AT172 | TP001.dung.bn@0/.7 *mua *nuoc | Bi đứng như thế suốt đêm. Chân tê cứng. Vai mỏi nhừ. Mấy lần Bi buồn ngủ díp mắt. Mà cứ hễ sợi dây trong tay *giật nhẹ một cái*, là Bi lại mở mắt ra.
 can nen=AT172 | ME.dung.nt@0/.7 | Đầu dây bên kia, cứ một lúc mẹ lại giật nhẹ một cái. Hai mẹ con không nói gì. Mà suốt đêm, *hai mẹ con cứ nói chuyện với nhau như thế*. +.6s
 BC088~sang rong | NV080.vui@.5 TP001.ngoi.cm@-.8 | Trời sáng thì nước rút. Cả xóm ngồi trên bờ đê, đếm đi đếm lại. Đủ cả. Bi ngồi thở. Hai bàn tay đỏ ửng, *vẫn chưa duỗi ra được*, vì nắm chặt quá. ~AT008@1:-8
-can | ME.dung.khoc | Mẹ lau mặt cho Bi. Mẹ không nói gì. Mẹ chỉ kéo sợi dây lại, *buộc một đầu vào tay mẹ*, chứ không buộc vào cái ấm nữa. +.7s
+can | ME.khoc.cm | Mẹ lau mặt cho Bi. Mẹ không nói gì. Mẹ chỉ kéo sợi dây lại, *buộc một đầu vào tay mẹ*, chứ không buộc vào cái ấm nữa. +.7s
 == NẶNG LÒNG THÌ VỀ
 # ket NH022
 PK~chieu trung | BI.dung.cm@-.5 =Bàn_trà@.6 | Quyển bí kíp giờ được đặt trên bàn thờ tổ. Còn chân bàn thì kê bằng vở bài tập của Bi. Bố bảo kê bằng cái này *vững hơn hẳn*.

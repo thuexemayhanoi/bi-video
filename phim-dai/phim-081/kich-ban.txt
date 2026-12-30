@@ -110,7 +110,7 @@ can | BI.noi.cm@0,2.2 | Bi bảo: "Cháu cũng thế. Cháu toàn *để mẹ n�
 trung | NV133.dung.khoc@0,2.2 | Ông bấm nút. Màn hình hiện ra một bà cụ tóc bạc, cũng ba con mắt, cũng đỏ hoe. Bà nói một câu dài bằng tiếng ngoài hành tinh. Bi không hiểu chữ nào, mà *Bi hiểu ngay*. ~AT220@9:-5 +.4s
 can | BI.dung.cm@0,2.2 | Vì ở hành tinh nào thì các mẹ cũng hỏi *đúng một câu ấy thôi*: "Ăn cơm chưa con?" +.9s
 # rac NH022
-trung | NV133.dung.khoc@.5,2.2 BI.dung.cm@-.6,2.2 | Ông chưa kịp trả lời thì bà cụ đã mắng. Sao gầy thế. Sao tóc dài thế. Sao tàu bừa thế. Thuyền trưởng oai phong nhất dải ngân hà đứng khoanh tay, *dạ, dạ, dạ*. ~AT220@2:-6 +.4s
+trung | NV133.khoc.cm@.5,2.2 BI.dung.cm@-.6,2.2 | Ông chưa kịp trả lời thì bà cụ đã mắng. Sao gầy thế. Sao tóc dài thế. Sao tàu bừa thế. Thuyền trưởng oai phong nhất dải ngân hà đứng khoanh tay, *dạ, dạ, dạ*. ~AT220@2:-6 +.4s
 trung | NV133.di.nt@0,2.2 | Sáng hôm sau, trên cửa buồng lái có dán một tờ giấy. "Thuyền trưởng nghỉ phép. *Về thăm mẹ*." Bên dưới có cả chữ ký, đóng dấu, đúng quy trình. ~AT048@2:-9
 == TÁM TỶ NGƯỜI NHƯ THẾ
 # rac NH005

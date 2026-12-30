@@ -96,15 +96,15 @@ can | TP018.dung.so | Bi nhìn trời. Mây đen như đít nồi. Bi muốn nó
 BC150~bao rong! nen=AT172 | TP018.dung.so@0 *mua *gio *set | Cả làng đóng cửa đi ngủ. Ngoài đường còn đúng một mình Bi. Gió rít như một trăm cái còi. Cái khăn hồng *quất vào mặt Bi đau rát*. ~AT211@.2:-2 ~AT222@6:-1 ~AT074@9:-1
 trung! nen=AT172 | DC323@.6 TP018.day.gao@-.6 *mua *gio | Mái nhà thứ nhất bật lên. Bi đỡ. Mái thứ hai. Bi đỡ. Cây đa nghiêng. Bi chống. Cột điện đổ. Bi ôm. Bi có hai tay, mà *cả làng có một trăm hai mươi cái mái*. ~AT044@2:-2 ~AT044@4.5:-2 ~AT057@8:-2
 can nen=AT172 | TP018.noi.gao^song | Bi gọi vào ống bơ: "Có ai không ạ? Ra giúp cháu với!" Đầu dây bên kia chỉ có *tiếng ngáy*. ~AT024@8:-6 +.4s
-trung! nen=AT172 | TP018.omb.gao@0 *mua *gio | Bi lấy lưng đỡ cái cột. Lấy vai đỡ cái mái. Lấy chân chặn cái cổng. Trên người Bi không còn chỗ nào mà *không đang đỡ một cái gì đó*. ~AT044@3:-3 ~AT045@6:-5
+trung! nen=AT172 | TP018.day.gao@0 *mua *gio | Bi lấy lưng đỡ cái cột. Lấy vai đỡ cái mái. Lấy chân chặn cái cổng. Trên người Bi không còn chỗ nào mà *không đang đỡ một cái gì đó*. ~AT044@3:-3 ~AT045@6:-5
 can nen=AT172 | TP018.dung.gao | Bi bay từ đầu làng tới cuối làng. Từ cuối làng về đầu làng. Từ sáng tới giờ Bi *chưa ăn gì*. Hôm qua cũng chưa. Tay Bi bắt đầu run. ~AT222@2:-2
 can nen=AT172 | TP018.dung.xiu | Mưa ngấm vào cái khăn. Mít dặn rồi. *Khăn ướt thì yếu*. Từng sợi, từng sợi một, sức mạnh của Bi trôi theo nước mưa xuống cống. ~AT043@6:-4 +.4s
 trung! nen=AT172 | TP018.nga.xiu@0 *mua *rung | Mái nhà thứ ba mươi hai rơi xuống. Bi giơ tay ra. *Xoạc*. Cái khăn rách làm đôi. Và Bi rơi. ~AT057@4:0 ~AT179@6:-1 ~AT044@8:0 !!KHĂN RÁCH RỒI!
 can nen=AT172 | BI.ngu.xiu^nam | Bi nằm giữa đường, ướt sũng. Bé tí. Không còn siêu nhân nào nữa. Chỉ còn *một thằng bé tám tuổi chưa ăn cơm*. +.9s
 == MỖI NGƯỜI MỘT CÁI KHĂN
 # lang NH022
-trung nen=AT172 | ME.omb.buon@-.3 BI.dung.xiu@.4 *mua | Mẹ là người chạy ra đầu tiên. Mẹ không đội nón. Mẹ bế Bi lên. Mẹ hỏi: "*Con ăn cơm chưa*?" +.6s
-can nen=AT172 | ME.omb.buon | Mẹ cởi cái áo mưa của mẹ, quấn quanh người Bi. Quấn thật chặt. *Y như hồi Bi mới đẻ*. +.6s
+trung nen=AT172 | ME.om.buon@-.25 BI.dung.xiu@.25 *mua | Mẹ là người chạy ra đầu tiên. Mẹ không đội nón. Mẹ bế Bi lên. Mẹ hỏi: "*Con ăn cơm chưa*?" +.6s
+can nen=AT172 | ME.om.buon | Mẹ cởi cái áo mưa của mẹ, quấn quanh người Bi. Quấn thật chặt. *Y như hồi Bi mới đẻ*. +.6s
 can nen=AT172 | BI.noi.xiu | Bi thều thào: "Con xin lỗi. Con còn... *tám mươi tám cái mái nữa*." +.7s
 NX~toi trung | HX.dung.buon@-.4 DC320@.8*.8 | Mẹ bế Bi vào hiên nhà ông hàng xóm. Trong nhà ông, treo ngay cửa, là một bản sao cái lịch hai trăm ô. Mọi người chạy tới. Mọi người *cùng nhìn cái bảng*. +.4s
 can | TR.dung.buon | Đuổi gà. Khiêng chum. Mở nắp. Gãi lưng. Bác trưởng thôn dò từ ô đầu tới ô cuối. Bác dò lại lần nữa. Hai trăm ô. Không có ô nào ghi: "*Bi ăn cơm*." +.9s

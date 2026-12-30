@@ -133,7 +133,7 @@ trung | DC306@0,.6 HX.dung.cm@1.0 | Trước mặt ông là một hàng dép. Ba
 can | BI.dung.khoc | Bi nhìn hàng dép. Lần nào ông cũng quát. Mà lần nào ông *cũng nhặt*. Bi òa lên, ôm chầm lấy ông, ôm cả con gà. ~AT215@9:-5
 can | HX.noi.ng | {HX} Khóc cái gì. Làm gà nó thức hết bây giờ.
 can | HX.noi.nt | {HX} Tao ngồi đây cho có đèn. Tối thế, mày biết đường nào mà rơi.
-SN~dem trung! | ME.omb.khoc@-.3 BI.dung.khoc@.4 | Mẹ chạy sang, suýt làm đổ cả hàng rào. Mẹ ôm Bi. Bố ôm mẹ. Mít ôm chân cả nhà. Ông hàng xóm đứng cầm đèn, mắt nhìn đi chỗ khác. *Khói đèn cay mắt quá*. +.4s
+SN~dem trung! | ME.om.khoc@-.25 BI.om.khoc@.25 | Mẹ chạy sang, suýt làm đổ cả hàng rào. Mẹ ôm Bi. Bố ôm mẹ. Mít ôm chân cả nhà. Ông hàng xóm đứng cầm đèn, mắt nhìn đi chỗ khác. *Khói đèn cay mắt quá*. +.4s
 PC~sang rong | BI.di.nt@-.6 MI.di.vui@.5 | Sáng thứ hai, Bi đi bộ tới trường. Cổng nhà mình màu xanh. Đầu ngõ có cây khế. Rẽ trái, rẽ phải, rồi rẽ trái. Ba lần. *Có thế thôi mà*. ~AT020@8:-8
 trung | %Mèo_mướp@.7 BI.dung.nt@-.5 | Cây khế đang có hoa, hoa tím, bé tí. Dưới gốc khế có con mèo mướp nằm phơi bụng. Bi đi qua chỗ này một nghìn lần rồi, mà *hôm nay mới gặp nó*.
 can | BI.noi.cm | Bi vừa đi vừa nhìn. Bi dừng lại chào bà bán rau, chào con mèo, chào cái cột điện. Tới lớp thì *muộn mất năm phút*. Thầy Nghiêm ghi sổ. Bi thấy vẫn lãi.

@@ -114,7 +114,7 @@ rong! | =Thùng_rác@0*1.5 *rung *bui | Năm giờ đúng. Đèn vàng quay quay
 trung | NV126.dung.xiu@0 *rung | Trong thùng rác tối om. Một người hỏi: "Đại ca ơi, *hay là nó nói thật*?" Ông trùm im lặng. Lần đầu tiên trong đời, ông thấy có một câu nghe... hợp lý. ~AT028@8:-10
 can! | HX.dung.vui | Ông hàng xóm dậy sớm tưới cây, nhìn thấy cái xe rác đi ngang qua. Trong xe có người hô: "Thằng bé nói thật! *Thằng bé nói thật từ đầu*!" Ông vẫy tay chào. ~AT020@5:-5
 BC138~toi trung | BI.dung.nt@0 | Trong hang chỉ còn lại mỗi Bi. Bi đợi một lúc. Không thấy ai quay lại. Bi đứng dậy, *gấp chăn, xếp ghế, tắt đèn*, rồi đi bộ về nhà. Lễ phép là phải thế. ~AT053@8:-6
-QB~sang trung! | ME.omb.khoc@-.3 BI.dung.xiu@.4 | Mẹ chạy ra ôm chặt lấy Bi. Mẹ hỏi con có sợ không. Bi bảo: "*Dạ không ạ*."
+QB~sang trung! | ME.om.khoc@-.25 BI.om.xiu@.25 | Mẹ chạy ra ôm chặt lấy Bi. Mẹ hỏi con có sợ không. Bi bảo: "*Dạ không ạ*."
 can! | BI.dung.xiu HU087@0 | Hai cái tai đỏ rực. Sáng bừng cả quán bún. Mẹ nhìn, mẹ không nói gì. Mẹ *ôm Bi chặt hơn nữa*. ~AT053@.4:-3 +.6s
 can | NV124.dung.xiu | Bi đi tới trước mặt chú Số Một. Bi cúi gằm. Bi bảo: "Cháu xin lỗi chú. Cháu khai hết rồi." Chú ngồi xuống cho ngang tầm mắt Bi. Chú nói: "*Chú biết*."
 can | NV124.noi.cm | {NAM} Nhờ cháu khai hết, nên chúng nó chẳng tin câu nào.

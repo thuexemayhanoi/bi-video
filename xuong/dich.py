@@ -62,6 +62,7 @@ def mon(tk):
         o.update(loai='nv', ten=VAI[ten], ma=ten)
         for a in dm:
             if a in DIEN and 'd' not in o: o['d'] = DIEN[a]
+            elif a == 'khoc': o['m'] = MAT['kh']; o['d'] = DIEN['khoc'] if o.get('d') == DIEN['dung'] else o['d']   # đứng ở chỗ nét mặt thì khóc có nước mắt
             elif a in MAT: o['m'] = MAT[a]
             elif a in DIEN: o['d'] = DIEN[a]
             else: raise Loi(f'không có động tác hoặc nét mặt: {a}')
