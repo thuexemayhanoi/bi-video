@@ -1,0 +1,138 @@
+phim: 32
+ten: Nếu Bi Biết Khinh Công Thì Mẹ Thuê Đi Hái Dừa
+tieude: Nếu Bi Biết Khinh Công Thì Mẹ Thuê Đi Hái Dừa 🥥 Phim Hài 3D Bi Đến Rồi
+mota: Quyển bí kíp khinh công nhà Bi vẫn dùng để kê chân bàn. Trang đầu dạy: bỏ hết điều nặng trong lòng xuống. Bi là đứa vô lo nhất làng nên học xong trong năm phút, và mẹ có ngay một thợ hái dừa. Nhưng vui thì nhẹ, buồn thì nặng, đang bay mà nhớ nhà là rơi.
+tukhoa: khinh công, võ công hài, nếu bi thì, bi đến rồi, phim hoạt hình 3d, hoạt hình hài hước, kiếm hiệp hài, bay trên mái nhà, hái dừa, giả tưởng, hoạt hình việt nam, phim dài hoạt hình, phim gia đình
+hashtag: #BiDenRoi #NeuBiThi #KhinhCong #HoatHinh3D
+ghim: Nếu biết khinh công, nơi đầu tiên bạn bay tới là đâu? 🥥🍃
+bia: BI BAY/THEO GIÓ
+bia_khung: BC134 trung | TP001.BK227.nn@.35
+bia_lech: .2
+bia_gan: 1.0
+# mo NH005
+BC134 rong+ nen=AT171 | TP001.BK227.sm@0 | [[nhan:Nhân vật tưởng tượng, giọng AI]] Trên ngọn tre cao nhất làng, chỗ mà chim sẻ đậu còn phải nín thở, có một người đang đứng. Đứng bằng *một chân*. ~AT171@.2:-4
+trung nen=AT171 | TP001.BK227.sm@0 =Tô_bún@.9/1.6*.8 | Tay trái người ấy bưng bát bún. Tay phải người ấy cầm đũa. Ngọn tre đung đưa. Người ấy gắp một sợi, *húp*, không rơi một giọt. ~AT137@7:-3
+can | HX.dung.nn^hoi | Dưới gốc tre, cả làng ngửa cổ lên nhìn. Có người bảo đấy là tiên. Có người bảo đấy là *đại hiệp ẩn danh*. ~AT016@3:-9
+can | ME.noi.gao^song | {ME} Ăn nhanh lên rồi xuống đây! Còn mười hai quả dừa nữa chưa hái kìa!
+trung! nen=AT171 | TP001.dung.nn@0/.8^bay *gio | Đại hiệp giật mình. Đại hiệp đánh rơi cái thìa. Gió thổi tới, và đại hiệp... *bay mất*. ~AT179@3:-1 ~AT210@3:-2 !!BAY MẤT RỒI!
+==! NẾU BI BIẾT KHINH CÔNG/THÌ… MẸ THUÊ ĐI HÁI DỪA
+== QUYỂN SÁCH KÊ CHÂN BÀN
+# vd NH022
+PK~sang trung | BI.ngoi.bn@-.5 =Bàn_trà@.6 | Chuyện bắt đầu từ cái bàn bị vênh. Từ hồi Bi chưa đẻ, chân bàn nhà Bi đã được kê bằng một quyển sách cũ. Bìa sách in hình *vết cốc cà phê*.
+can | BI.dung.nn | Hôm ấy Bi làm rơi cục tẩy. Bi lười cúi, Bi lấy chân khều. Khều nhầm, quyển sách văng ra. Cái bàn đổ kềnh. Trên bìa sách có bốn chữ: "*Khinh công nhập môn*." ~AT048@6:-3
+can | BO.noi.nt | {BO} À, cái ấy của cụ tổ để lại. Nhà mình không ai đọc. Kê bàn thì tốt lắm.
+trung | BI.dung.nt@-.5 =Chồng_sách@.6*.8 | Sách có ba trăm trang. Mà bà nội ngày xưa lấy gói xôi hết rồi, chỉ còn đúng *ba trang*. Trang một, trang hai. Trang ba thì dính chặt vào bìa vì hạt xôi.
+can | BI.noi.nt | Bi đánh vần trang một: "Muốn nhẹ như lá, thì phải *bỏ hết điều nặng trong lòng xuống*." Bi gật gù. Bi ngồi nghĩ xem trong lòng mình có cái gì nặng.
+can | BI.dung.nt^hoi | Bài tập? Bi quên rồi. Điểm ba hôm qua? Bi cũng quên rồi. Ngày mai kiểm tra? Mai hẵng hay. Bi nghĩ mãi, nghĩ mãi, mà *không tìm thấy cái gì cả*.
+trung! | TP001.lui.nn@0/.5^bay *gio | Thế là hai cái chân Bi tự nhiên... *rời khỏi mặt đất*. Các đại hiệp ngày xưa luyện ba mươi năm. Bi luyện năm phút. ~AT210@3:0 !!NĂM PHÚT!
+SN~sang trung! | TP001.dung.nn@-.4/.9^bay BO.nhay.gao@.8 | Bi trôi ra khỏi cửa sổ. Bố chạy theo, bố nhảy lên túm chân. Túm được đúng *một chiếc dép*. Bố cầm chiếc dép, bố đứng nhìn con trai trôi qua giàn mướp. ~AT210@1:-3
+can | BO.noi.nn | {BO} Ơ! Con! Con còn nợ bố bài toán!
+trung | TP001.lui.xiu@0/.3^bay | Vừa nghe tới chữ "bài toán", trong lòng Bi *nặng thêm một tẹo*. Bi từ từ hạ xuống, đậu ngay cạnh cái chum. Bố không biết là bố vừa giải xong một nửa quyển bí kíp. ~AT053@7:-8
+can | BI.noi.cm | [[nhac:KHÔNG TRÈO CAO! KHÔNG NHỊN ĂN ĐỂ NHẸ NGƯỜI!]] Mà các bạn để ý nhé. Sách nói nhẹ là *nhẹ trong lòng*. Chứ bụng thì Bi vẫn ăn ba bát. Ăn xong bay còn khỏe hơn.
+SN~sang trung | MI.dung.nt@-.7 TP001.dung.vui@.5/.6^bay | Mít từ trong nhà đi ra, thấy anh lơ lửng ngang tầm dây phơi. Mít nhìn dưới chân anh. Không có ghế. Mít nói với vào bếp: "Mẹ ơi, *anh Bi hỏng rồi*."
+== ĐƯỜNG TRÊN MÁI NHÀ
+# rac NH022
+BC135~sang rong+ | TP001.BK226.vui@0 HU084@.8 | Buổi đầu tiên, Bi ra ao sen tập chạy. Mũi chân chạm lá sen, chạm một cái thôi, là người đã lướt đi mấy thước. Con ếch trên lá *còn chưa kịp thức*. ~AT210@2:-3 ~AT044@3:-10 ~AT044@4:-10
+trung | %Rùa_nhỏ@-.5*1.1 TP001.BK226.vui@.7 | Đàn cá dưới ao ngẩng lên nhìn. Con rùa cũng ngẩng lên. Từ bé tới giờ, đây là lần đầu tiên Bi chạy mà *không vấp*. Vì làm gì có cái gì để mà vấp.
+MN~sang trung! | TP001.BK226.vui@0 *gio | Rồi tới mái nhà. Đường dưới đất thì tắc, thì ổ gà, thì có thầy Nghiêm. Đường trên mái thì *rộng thênh thang*, chỉ có mèo. Bi đi học sớm lần đầu tiên trong đời. ~AT210@3:-3 ~AT020@8:-6
+trung! | TI.nhay.gao@-.7 TE.nhay.gi@.7 *gio | Tí với Tèo thấy thế thì đòi học theo. Tí nhắm mắt, bỏ hết điều nặng trong lòng. Tí nhấc được một gót chân. Rồi Tí sực nhớ ra ở nhà *còn miếng xôi gà*. ~AT044@8:-4
+can | TE.noi.buon | {TE} Tao thì chịu. Tao đang nợ cái Mít hai nghìn.
+can | MI.dung.nguu | Mít đứng dưới sân, khoanh tay, gật đầu. Hai nghìn thôi mà *nặng thế đấy*.
+can | TN.dung.nn | Thầy Nghiêm đứng ở cổng trường, tay cầm sổ đi muộn, mắt nhìn đường. Bi đáp xuống sau lưng thầy, chào to. Thầy *ghi luôn tên mình vào sổ*. ~AT210@5:-3
+QB~trua trung | ME.dung.nt@-.5 TP001.dung.vui@.5/.4^bay | Mẹ đứng trong bếp quan sát. Mẹ không hỏi vì sao con biết bay. Mẹ là người làm ăn. Trong đầu mẹ, có một cái máy tính đang *kêu tạch tạch*. ~AT120@8:-8
+can | ME.noi.cm | {ME} Bi này. Con bay thế thì... mang vác được bao nhiêu cân?
+MN~trua trung! | TP001.BK226.cm@0 *gio | Quán bún của mẹ có thêm một dòng trên biển: "*Giao tận nóc nhà*." Bún tới nơi còn sôi. Khách ngồi chờ trên mái ngói, chân buông thõng, vỗ tay. ~AT210@2:-3 ~AT135@8:-7
+can | HX.noi.gi | {HX} Sao lại để bún trên ống khói nhà tôi? Tôi trèo lên lấy kiểu gì?
+trung | NV123.xemay.gi@0 | Ông chủ quán đối diện ghen tị, thuê hẳn ba xe máy giao cho nhanh. Xe chạy tới nơi thì bún đã nở, còn bún của mẹ thì *khách ăn xong, đang gọi bát thứ hai*. ~AT020@7:-8
+can | TN.noi.gi | Có hôm giao nhầm. Bát bún riêu của bác cả lại đáp xuống nóc nhà thầy Nghiêm. Thầy đang phơi quần áo. Thầy nhìn trời, thầy bảo: "Trời cho, *mình không dám từ chối*."
+trung | TR.dung.nt@-.5 TP001.dung.ng@.6/.4^bay | Đông khách quá thì trưởng thôn phải ra tay. Bác cho kẻ vạch sơn trên mái ngói. Có làn đi, có làn về, có chỗ dành cho mèo *được ưu tiên qua đường*.
+can | TR.noi.gi | {TR} Cháu vừa bay ngược chiều. Dừng lại! Hạ cánh! Cho xem giấy tờ!
+can | TP001.dung.xiu^bay | Bi chưa đủ tuổi có giấy tờ. Thế là Bi bị phạt. Phạt gì? Phạt *quét lá trên mái cho cả xóm*, từ nhà ông hàng xóm tới nhà bà bán rau.
+DL~trua trung | =Cây_dừa@-1.0*1.1 ME.dung.th@.3 DC299@1.3*.8 | Nhưng món lời nhất là dừa. Làng Bi có một nghìn cây dừa, mà thợ hái thì *đau lưng cả lượt*. Mẹ nhận khoán hết. Năm nghìn một quả. Mẹ thu tiền trước. ~AT053@7:-6
+can | ME.noi.nt | Mẹ dặn kỹ lắm. Phải buộc dây. Phải đội mũ. Có bố đứng dưới giữ cái lưới. Dân làng cũng dặn con mình: nó bay được thì nó hái, *chúng mày không bay được thì đứng im đấy*.
+trung! | TP001.BK186.da@0 DC299@1.0 *la | Từ đấy, ngày nào Bi cũng nhảy từ ngọn dừa này sang ngọn dừa kia. Bốp. Một quả. Bốp. Hai quả. Đại hiệp người ta *hành hiệp trượng nghĩa*. Đại hiệp nhà mẹ thì hái dừa. ~AT048@3:-3 ~AT048@4.5:-3
+trung | BO.lui.so@-.4 DC299@.7 *la | Bố giữ lưới bên dưới. Dừa rơi quả nào, bố né quả ấy. Tới trưa thì bố *né giỏi hơn cả võ sĩ*. Mẹ đứng xem, mẹ bảo hai bố con đều có năng khiếu. ~AT048@5:-3 ~AT057@5.6:-6
+can | TP001.noi.ng | Bi thắc mắc: "Mẹ ơi, trong phim, đại hiệp có phải hái dừa đâu?" Mẹ bảo tại người ta *không chiếu đoạn ấy*. Chứ không hái dừa thì đại hiệp lấy gì mà ăn.
+can | MI.noi.cg | {MI} Anh Bi là đại hiệp Dừa. Em đặt tên rồi đấy.
+== BUỘC VÀO ẤM NƯỚC
+# rac NH005
+SN~trua trung! | TP001.dung.vui@0/.8^bay=2 *gio *la | Chỉ có một cái khổ. Nhẹ quá thì *không tự chủ được*. Gió thổi bên trái, Bi dạt bên phải. Ai đi ngang bật cái quạt là Bi dán vào tường. ~AT210@2:-2 ~AT048@8:-4
+trung | %Chim_sẻ@-.6*1.2 TP001.dung.xiu@.5/.5^bay | Chim sẻ thì tưởng Bi là cành cây. Sáng dậy, trên đầu Bi có *một cái tổ*. Trong tổ có ba quả trứng. Thế là Bi phải lơ lửng đứng im đúng mười hai ngày.
+can | TP001.noi.th^bay | Ngày thứ mười hai, trứng nở. Ba con chim non mở mắt, nhìn thấy Bi đầu tiên. Từ đấy, cứ Bi bay ngang là ba đứa *há mỏ đòi ăn*. ~AT020@1:-10
+trung | HU085@0 *gio | Có hôm Bi đang đứng gãi lưng thì có cơn gió mùa. *Vèo!* Bi chỉ kịp nói "ơ". Lúc nói xong chữ "ơ" thì nhìn xuống, thấy cái biển: "Kính chào quý khách tới huyện bên." ~AT179@3.5:0 ~AT057@3:-3
+PC~chieu trung | NV123.dung.nn@0 | Dân huyện bên đang phơi thóc. Họ ngẩng lên. Một thằng bé bay ngang qua, vẫy tay, hỏi: "Các bác ơi, *cho cháu hỏi đường về*?" Có bà cụ tưởng là diều, chạy theo tìm dây.
+can | NV123.noi.nn | {BC} Con nhà ai mà thả không buộc dây thế kia?
+SN~chieu trung | ME.dung.gi@-.6 TP001.dung.ng@.6/.6^bay | Bi về tới nhà lúc chín giờ tối, nhờ có gió đông. Mẹ đứng chống nạnh. Mẹ không mắng. Mẹ vào bếp, mang ra một cuộn dây dù với *cái ấm đun nước*.
+trung | DC298@0*1.2 | Từ hôm ấy, một đầu dây buộc vào lưng quần Bi, một đầu buộc vào quai ấm. Ấm mà cạn thì Bi bay cao. Ấm đầy thì Bi bay thấp. Mẹ chỉ việc *châm thêm nước*. ~AT043@6:-7
+PC~sang trung | MI.di.vui@-.5 TP001.dung.nt@.5/1.3^bay | Đi chợ, Mít cầm dây dắt anh đi, y như người ta *cầm quả bóng bay*. Có đứa bé khóc đòi mua một cái. Bố nó phải giải thích là hết hàng.
+ST~sang trung | TI.di.vui@-.7 TP001.dung.gi@.4/1.2^bay | Ở trường còn khổ hơn. Giờ ra chơi, Tí xin mượn dây, kéo Bi chạy quanh sân. Tí bảo hôm nay gió đẹp, *thả anh em một lúc*. ~AT210@3:-7
+trung | CG.dung.nt@-.6 TP001.dung.ng@.6/1.0^bay | Tới tiết thể dục, thầy đo nhảy cao. Bi nhảy một cái, thầy đợi. Thầy đợi mãi. Trống tan học, thầy ghi: "*Chưa thấy xuống*." ~AT120@7:-8
+can | TP001.dung.buon^bay | Bi xấu hổ lắm. Ai đời đại hiệp mà bị buộc dây. Nhưng nói thật, Bi cũng hơi thích. Vì cứ tới giờ cơm là *có người kéo dây xuống*. +.4s
+== VUI THÌ NHẸ, BUỒN THÌ NẶNG
+# khung NH008
+LH~sang trung | TN.dung.gi@-.5 TP001.dung.vui@.6/.6^bay | Rồi Bi phát hiện ra trang hai. Trang hai chỉ có một câu: "Vui thì nhẹ. *Buồn thì nặng*." Bi đọc xong, chưa kịp hiểu, thì thầy Nghiêm trả bài kiểm tra.
+trung! | TP001.nga.nn@0 *rung *bui | Hai điểm. *Rầm!* Bi rơi thẳng từ trên trần xuống, thủng luôn cái ghế. Thầy Nghiêm nhìn cái lỗ. Thầy bảo: "Từ lúc đi dạy, chưa thấy ai *nhận điểm mà rơi nhanh thế*." ~AT044@1.5:0 ~AT048@1.6:-2 !!RẦM!
+PK~sang trung | ME.dung.cm@-.5 TP001.dung.vui@.5/.8^bay | Bi thử lại cho chắc. Mẹ khen một câu, Bi bay lên ngang cái quạt trần. Mẹ hỏi sao chưa rửa bát, Bi *rơi bịch xuống ghế*. ~AT044@8:-3
+can | BO.noi.nt | {BO} Hay nhỉ. Nhà mình khỏi cần mua thang.
+trung! | TP001.dung.vui@.4/1.0^bay BO.dung.nt@-.6 | Từ hôm ấy, muốn thay bóng đèn, bố kể cho Bi nghe chuyện cười. Muốn Bi xuống, bố đọc *bảng điểm học kỳ một*. ~AT210@4:-7 ~AT044@8:-3
+SN~chieu trung | %Tương,_chó_của_Bi@.5 TP001.dung.buon@-.5 | Mấy hôm sau con Tương bỏ ăn. Bi ngồi cạnh nó cả buổi. Tới lúc đứng lên thì chân Bi *không nhấc nổi*. Mỗi bên chân nặng như buộc một cái cối đá. ~AT024@4:-9
+can | TP001.noi.buon | Bi vuốt lưng nó. Bi bảo ăn đi, ăn một miếng thôi. Con Tương liếm tay Bi, rồi thở dài. Mà cái nặng này nó lạ. Bi *không muốn bỏ nó xuống*.
+can | TP001.dung.nt | Nó ăn lại thì Bi nhẹ như cũ. Bi ngồi ngẫm. Ra là thế. Trong lòng có ai thì chân nặng. Càng thương nhiều người thì *càng khó bay*.
+can | TP001.noi.nt | Vậy muốn bay cao nhất thì sao? Bi nghĩ ra ngay. Dễ ợt. Thì *đừng nghĩ tới ai nữa*. +.5s
+BC090~sang rong+ nen=AT171 | TP001.dung.th@0/1.0^bay *gio | Sáng hôm ấy Bi cởi dây khỏi cái ấm. Bi hít một hơi. Bi không nghĩ tới mẹ. Không nghĩ tới bố. Không nghĩ tới Mít. Người Bi nhẹ bẫng, bay vút lên, *qua cả tầng mây*. ~AT210@9:-1
+trung nen=AT171 | TP001.dung.cm@0/1.2^bay | Trên này đẹp thật. Yên tĩnh thật. Không ai gọi hái dừa. Không ai hỏi bài tập. Không ai giành cái đùi gà. Không ai *gì cả*. ~AT171@.2:-3
+rong nen=AT171 | TP001.dung.vui@0/1.0^bay *la | Bi nằm ngửa ra, gối đầu lên một đám mây. Bi kể một câu chuyện cười thật hay. Kể xong, Bi đợi. Mây *không cười*. Mây cứ thế trôi qua, lịch sự, im lặng.
+can nen=AT171 | TP001.dung.nt^bay | Bi đếm mây. Một đám giống cái nồi. Một đám giống con Tương đang ngủ. Một đám giống Mít lúc chống nạnh. Bi buột miệng: "*Mít ơi, nhìn kìa!*" +.5s
+can nen=AT171 | TP001.dung.bn^bay | Không có ai chạy ra nhìn cả. +.8s
+can nen=AT171 | TP001.dung.bn^bay | Bi bay hết buổi sáng. Bi bay hết buổi trưa. Có một đàn cò đi ngang qua, líu ríu nói chuyện với nhau. Bi chào. Chúng nó không hiểu. Bi bay thêm một đoạn, *không biết là đang đi đâu*.
+can | TP001.noi.nt^bay | Bi định kể cho ai đó nghe là ở trên này mây có mùi như kẹo bông. Bi quay sang bên trái. Quay sang bên phải. Rồi Bi *ngậm miệng lại*. +.6s
+trung nen=AT171 | TP001.nhin.buon@0/1.0^bay | Chiều xuống. Ở tít bên dưới, có một đốm khói bếp bé bằng sợi tóc. Không hiểu sao Bi nhận ra ngay là *khói nhà mình*. Hình như mẹ đang phi hành. Bi hít một cái.
+trung! | TP001.nga.nn@0/1.0^bay=2 *gio | Chỉ một cái thôi. Mà lòng Bi *nặng trĩu*. Thế là Bi rơi. ~AT179@4:0 !!RƠI RỒI!
+SN~chieu trung! | BO.lui.nn@-.8 =Đống_rơm@.5*1.2 *bui | Bi rơi xuyên qua mây, xuyên qua đàn cò, xuyên qua cái dây phơi, rồi cắm thẳng vào *đống rơm sau nhà*. Chỉ còn hai cái chân giơ lên trời. ~AT179@1:-1 ~AT044@7:0
+can | ME.noi.gi | {ME} Bay đi đâu cả ngày? Rửa tay ăn cơm!
+trung | MI.dung.gi@-.5 TP001.dung.xiu@.5 | Mít không nói gì. Mít chìa ra một cái bát, trong bát có *cái đùi gà*. Để dành từ trưa. Nguội rồi, mà Bi thấy đấy là cái đùi gà ngon nhất từ bé tới giờ.
+can | TP001.dung.cm | Bi ăn liền bốn bát. Rồi Bi lẳng lặng đi lấy sợi dây, *tự buộc lại* vào cái ấm nước. +.6s
+== ĐÊM NƯỚC LÊN
+# khung NH007
+BC136~bao rong! nen=AT172 | NV080.dung.so@0 *mua *set | Tháng tám năm ấy mưa lớn. Nửa đêm, nước từ thượng nguồn đổ về. Nhanh tới mức gà chưa kịp gáy. Cả xóm phải trèo lên mái nhà, *ôm nhau ngồi chờ sáng*. ~AT211@.2:0 ~AT074@4:-2
+can nen=AT172 | TR.noi.gao@0/.7^song | {TR} Còn ai chưa lên mái không? Điểm danh! Điểm danh ngay!
+can nen=AT172 | HX.dung.so@0/.7 | Ông hàng xóm ngồi trên nóc nhà mình, ôm cái ống khói, răng đánh vào nhau lập cập. Ông bảo ông không sợ. Ông chỉ *đang tập nhai thôi*.
+trung nen=AT172 | BA.dung.so@-.6/.7 CO.dung.so@.3/.7 EB.dung.khoc@1.1/.7 *mua | Mái nhà này cách mái nhà kia một con ngõ, giờ thành một dòng nước xiết. Bên này có dây thừng, bên kia có trẻ con. Thuyền thì *trôi mất từ chập tối*.
+can nen=AT172 | CO.noi.gao@0/.7^song | {CO} Nhà tớ kêu răng rắc rồi! Có ai không?
+can nen=AT172 | ME.dung.so@0/.7 | Ai cũng nghĩ tới một người. Mà không ai nói ra. Mẹ nắm chặt sợi dây buộc Bi. Mẹ bảo: "Không được. Nước to lắm. *Con không được đi*."
+can nen=AT172 | TP001.noi.so@0/.7 | Bi nhìn dòng nước đen ngòm. Tim Bi đập thình thịch. Bi nói nhỏ: "Mẹ ơi, con sợ." Rồi Bi nói tiếp: "Nhưng mà *Cốm đang ở bên ấy*." +.4s
+can nen=AT172 | ME.dung.buon@0/.7 | Mẹ nhìn sang bên kia. Mẹ nhìn Bi. Mẹ kiểm tra nút buộc ở lưng Bi một lần. Hai lần. Ba lần. Rồi mẹ quấn đầu dây còn lại *ba vòng quanh tay mình*.
+can | ME.noi.nt@0/.7 | {ME} Mẹ giữ đầu này. Con thấy nặng quá thì quay về.
+trung! nen=AT172 | TP001.BK226.so@0/.7 HU084@.3/.7 *mua | Mẹ buông tay. Bi cầm đầu dây, chạy ra mặt nước. Một bước. Hai bước. Chân lướt trên sóng. Tới bước thứ ba thì Bi nhìn thấy cái mái nhà của Cốm *đang nghiêng*. ~AT210@3:-1 ~AT044@4:-4 ~AT044@5:-4
+trung! nen=AT172 | TP001.dung.so@0/.15^run *mua *nuoc | Bi lo quá. Mà lo thì nặng. Chân Bi *thụt xuống*. Nước ngập tới gối. Tới bụng. Bi càng cuống thì càng chìm. ~AT044@4:0 !!NẶNG QUÁ!
+can nen=AT172 | TP001.dung.xiu@0/.7 | Phải bỏ xuống thôi. Bi nhắm mắt, cố không nghĩ tới ai như hôm trên mây. Đừng nghĩ tới mẹ. Đừng nghĩ tới Cốm. Bi cố. Mà Bi *không làm được nữa*. +.5s
+can nen=AT172 | MI.noi.gao@0/.7^song | {MI} Anh Bi ơi! Trang ba! Em bóc được trang ba rồi!
+# giai NH022
+trung nen=AT172 | MI.dung.gao@-.4/.7 =Chồng_sách@.5/.7*.7 *mua | Mít đứng trên mái, che quyển sách trong áo mưa. Nước mưa làm hạt xôi mềm ra, trang ba bong khỏi bìa. Mít đánh vần, *hét từng chữ một* qua tiếng gió.
+can nen=AT172 | MI.noi.gao@0/.7^song | {MI} Nặng vì sợ... thì chìm! Nặng vì thương... thì đứng vững!
+can nen=AT172 | TP001.dung.nn@0/.7^hoi | Bi mở mắt ra. Bi không bỏ ai xuống nữa. Bi nghĩ tới mẹ. Nghĩ tới bố. Nghĩ tới Cốm, bà ngoại, thầy Nghiêm, *cả ông hàng xóm*. Bi ôm hết vào lòng. +.4s
+trung! nen=AT172 | TP001.dung.th@0/.7 *mua *sao | Và chân Bi chạm phải một cái gì đó. *Chắc như mặt đất*. Nước vẫn chảy xiết quanh chân, mà Bi không trôi đi đâu cả. Bi đứng sừng sững giữa dòng, như một cái cọc cầu. ~AT053@3:-3
+can nen=AT172 | TP001.noi.nt@0/.7 | Bi hiểu ra rồi. Hôm trên mây, Bi nhẹ, mà gió thổi đâu Bi trôi đấy. Hôm nay Bi nặng, mà *nước không đẩy nổi Bi*. Hóa ra nặng cũng là một môn võ.
+trung! nen=AT172 | DC300@.3/.7*1.2 TP001.day.gao@-.8/.7 *mua | Bi buộc đầu dây vào mái nhà Cốm. Kéo! Cốm qua được. Em bé qua được. Mỗi người nắm vào tay Bi, thì Bi lại *vững thêm một chút*. ~AT045@3:-5 ~AT044@6:-5
+can nen=AT172 | HX.noi.so@0/.7 | {HX} Cháu ơi! Bác nữa! Bác ăn bún trên ống khói cũng được, bác không kêu nữa đâu!
+can nen=AT172 | TR.noi.gao@0/.7^song | {TR} Nắm chặt tay nhau! Không ai được buông! Đếm từng người một!
+can nen=AT172 | EB.dung.khoc@0/.7 | Em bé nhà bên khóc to quá, Bi bảo em thử đếm xem có mấy cái dép đang trôi. Em đếm tới mười bốn thì *quên cả khóc*.
+rong! nen=AT172 | NV080.di.cm@.4 TP001.dung.gao@-1.3/.7 *mua | Mười người. Hai mươi người. Bốn mươi người, nối nhau thành một hàng dài, tay nắm tay, đi dọc theo sợi dây. Đầu dây bên kia là mẹ. *Mẹ không buông*. ~AT211@.3:-2
+trung nen=AT172 | TP001.dung.bn@0/.7 *mua *nuoc | Bi đứng như thế suốt đêm. Chân tê cứng. Vai mỏi nhừ. Mấy lần Bi buồn ngủ díp mắt. Mà cứ hễ sợi dây trong tay *giật nhẹ một cái*, là Bi lại mở mắt ra.
+can nen=AT172 | ME.dung.nt@0/.7 | Đầu dây bên kia, cứ một lúc mẹ lại giật nhẹ một cái. Hai mẹ con không nói gì. Mà suốt đêm, *hai mẹ con cứ nói chuyện với nhau như thế*. +.6s
+BC088~sang rong | NV080.vui@.5 TP001.ngoi.cm@-.8 | Trời sáng thì nước rút. Cả xóm ngồi trên bờ đê, đếm đi đếm lại. Đủ cả. Bi ngồi thở. Hai bàn tay đỏ ửng, *vẫn chưa duỗi ra được*, vì nắm chặt quá. ~AT008@1:-8
+can | ME.dung.khoc | Mẹ lau mặt cho Bi. Mẹ không nói gì. Mẹ chỉ kéo sợi dây lại, *buộc một đầu vào tay mẹ*, chứ không buộc vào cái ấm nữa. +.7s
+== NẶNG LÒNG THÌ VỀ
+# ket NH022
+PK~chieu trung | BI.dung.cm@-.5 =Bàn_trà@.6 | Quyển bí kíp giờ được đặt trên bàn thờ tổ. Còn chân bàn thì kê bằng vở bài tập của Bi. Bố bảo kê bằng cái này *vững hơn hẳn*.
+trung | BA.dung.cm@-.5 TP001.dung.nt@.5 | Bà ngoại đeo kính vào, bà lật trang ba ra đọc lại. Bà cười. Bà bảo ngày xưa cụ tổ cũng bay giỏi lắm. Mà cụ bay đi đâu thì *tới giờ cơm cũng có mặt*.
+can | BI.noi.cm | Bi vẫn bay được. Nhưng Bi biết rồi. Nhẹ người thì bay đi. Mà *nặng lòng thì mới biết đường về*. Người ta cần cả hai thứ ấy.
+DL~trua trung! | TP001.BK186.vui@-.2 DC299@1.0 *la | Cả làng góp công sửa nhà. Dừa thì mẹ cho không. Bi hái, Mít đếm. Lần này không ai buộc dây cả, mà tới giờ cơm Bi *tự nhiên hạ cánh*. ~AT048@3:-4 ~AT210@6:-4
+can | TN.noi.nt | {TN} Lần này đi muộn vì cứu người. Thầy ghi vào sổ là đi sớm.
+XM~chieu trung | BO.nhay.gao@-.3 =Chồng_sách@.7*.8 | Bố cũng đòi học. Bố đọc trang một, bố nhắm mắt, bố cố bỏ hết điều nặng trong lòng xuống. Bố *nhích lên được hai phân*. Rồi có người gõ cửa thu tiền điện. ~AT044@8.5:-3
+can | BO.noi.buon | {BO} Thôi. Môn này để cho trẻ con.
+NX~chieu trung | HX.dung.nt@0 | Còn ông hàng xóm thì ngồi ngoài vườn, dò vé số. Ông dò con số thứ nhất. Trúng. Con thứ hai. Trúng. Ông dụi mắt. Ông *đứng bật dậy*. +.3s
+can! | HX.dung.vui | {HX} Trúng rồi! Tôi trúng rồi! Trúng năm mươi nghìn!
+SN~chieu trung! | HX.lui.nn@0/1.0^bay=2 *gio *la | Vui thì nhẹ. Mà ông thì cả đời *chưa vui thế bao giờ*. ~AT210@1:0 ~AT179@2:-1 !!ÔNG BAY RỒI!
+can | HX.noi.gao^song | {HX} Kéo tôi xuống! Ai đó! Mang cái ấm nước ra đây!
+SN~chieu trung | TP001.vay.ct@-.5 MI.vay.vui@.5 | [[ket:PHIM DÀI: NẾU BI… THÌ]] Còn bạn, nghĩ tới ai thì lòng bạn thấy muốn về nhà nhất? Đăng ký kênh, rồi xem tiếp phim bên cạnh nhé. +7s
