@@ -1,0 +1,147 @@
+phim: 24
+ten: Nếu Điệp Viên Số Một Huấn Luyện Bi Thì Bí Mật Nào Cũng Lộ
+tieude: Nếu Điệp Viên Giỏi Nhất Huấn Luyện Bi Thì Bí Mật Nào Cũng Lộ 🕶️ Phim Hài 3D
+mota: Dưới gầm quán bún của mẹ có một trụ sở mật. Điệp viên giỏi nhất huyện chọn trúng Bi, đứa duy nhất không biết nói dối. Hỏi gì khai nấy, tai đỏ rực. Nhưng khi rơi vào tay trùm địch hay nghi ngờ, lời khai thật của Bi lại thành mật mã không ai dám tin.
+tukhoa: điệp viên hài, điệp viên nhí, nếu bi thì, bi đến rồi, phim hoạt hình 3d, hoạt hình hài hước, mật vụ quán bún, không biết nói dối, phim hài gia đình, hoạt hình việt nam, giả tưởng, phim dài hoạt hình
+hashtag: #BiDenRoi #NeuBiThi #DiepVien #HoatHinh3D
+ghim: Mỗi lần nói dối, bộ phận nào của bạn tố cáo bạn đầu tiên? 😳 Bi thì là hai cái tai!
+bia: KHAI/HẾT RỒI
+bia_khung: BC138 trung | BI.dung.nn@0 HU087@0
+bia_lech: .24
+bia_gan: 1.4
+# mo NH023
+PC~dem rong+ nen=AT212 | TP016.di.ng@0 *khuya | [[nhan:Nhân vật tưởng tượng, giọng AI]] Mười giờ đêm. Cả làng đã tắt đèn. Có một bóng người mặc vest đen đang đi sát chân tường. Đi rất khẽ. Rất *chuyên nghiệp*. ~AT212@.2:-4
+trung nen=AT212 | DC235@.8 TP016.dung.ng@-.5 *khuya | Bóng người dừng lại dưới một cái cột. Nhìn trái. Nhìn phải. Không có ai. Bóng người ghé sát vào một vật tròn tròn, thì thầm cho đồng đội nghe *mật khẩu tối mật*.
+can nen=AT212 | TP016.noi.nguu | Thì thầm thế này: "Bún không hành... *thêm hành*."
+trung! | DC235@.2*1.2 HU215@.4 *khuya | Chỉ có điều, cái vật tròn tròn ấy là *loa phường*. Và loa phường thì đang bật. ~AT177@1:0 ~AT177@4:0 !!ĐANG BẬT!
+can | TR.noi.gi@0 | {TR} Đứa nào gọi bún giờ này đấy?
+==! NẾU ĐIỆP VIÊN SỐ MỘT HUẤN LUYỆN BI/THÌ… BÍ MẬT NÀO CŨNG LỘ
+== TUYỂN NHẦM NGƯỜI
+# vd NH022
+QB~trua trung | BI.ngoi.cm@-.5 =Tô_bún@.5*1.2 | Mọi chuyện bắt đầu vì một bát bún. Trưa hôm ấy, Bi ngồi ở bàn số bảy trong quán của mẹ. Bi gọi: "Cho con bún không hành!" Rồi Bi nghĩ lại. "À, *thêm hành* ạ."
+can | NV124.dung.nn | Ở góc quán, có một chú mặc vest đen đang ăn dở. Chú *đánh rơi đôi đũa*. Mười năm rồi, chưa có ai nói đúng câu ấy.
+trung | NV124.dung.ng@-.5 BI.dung.nt@.6 | Chú này là điệp viên giỏi nhất huyện. Giỏi tới mức không ai biết chú là ai. Giỏi tới mức hôm sinh nhật chú, *chú quên mất, vì chú giấu kỹ quá*.
+can | NV124.noi.ng | {NAM} Bàn số bảy. Đúng mật khẩu. Cháu là người được cử đến?
+can | BI.noi.nt | Bi bảo cháu được mẹ cử đến ăn trưa. Chú gật đầu. Chú khen: "*Giỏi. Kín miệng lắm*."
+trung | DC304@.6 NV124.dung.ct@-.6 | Chú dẫn Bi ra sau quán. Chú vỗ vào thùng rác ba cái. Thùng rác mở ra. Bên trong thùng rác, có một cái *cầu thang*. Bi đổ rác ở đây tám năm, chưa bao giờ biết. ~AT213@6:-1
+BC137~toi rong+ nen=AT212 | BI.dung.nn@0 | Và bên dưới quán bún của mẹ là một *trụ sở ngầm*. Có bản đồ. Có máy tính. Có ghế xoay. Góc phòng có một cái nồi hứng nước dùng nhỏ giọt từ trên bếp xuống. ~AT213@.3:-3
+trung nen=AT212 | NV124.noi.ct@-.5 BI.dung.nn@.6 | Chú điệp viên tự giới thiệu: gọi chú là chú Số Một. Trên huyện này chỉ có một điệp viên thôi, nên chú vừa là *số một, vừa là số cuối*.
+can | NV124.noi.ng | {NAM} Nhiệm vụ: bảo vệ công thức nước dùng của mẹ cháu.
+can | BI.dung.nn^hoi | Hóa ra công thức nước dùng của mẹ là *bí mật cấp huyện*. Có một ông trùm đã theo dõi quán suốt ba năm, ăn thử đủ sáu trăm bát, mà vẫn chưa đoán ra.
+trung | TP016.dung.th@0 | Thế là Bi được phát một bộ vest. Vest cỡ người lớn. Mặc vào thì ống tay chạm đất. Bi soi gương, thấy mình *cực kỳ nguy hiểm*. ~AT053@3:-5
+can | NV124.noi.ng | {NAM} Bài đầu tiên. Có ai hỏi, cháu nói cháu là ai?
+can | TP016.noi.th | Bi đứng nghiêm, trả lời dõng dạc: "Dạ cháu là Bi, con mẹ Bi, nhà số chín, *cháu là điệp viên ạ*!"
+can | NV124.dung.bn | Chú Số Một tháo kính ra. Lau kính. Đeo kính vào. Chú nhìn Bi thật lâu. Trong ba mươi năm hành nghề, đây là lần đầu tiên chú *muốn xin nghỉ hưu*. +.4s
+== HAI CÁI TAI ĐỎ RỰC
+# rac NH005
+trung | DC305@0 TP016.ngoi.xiu@-.9 | Chú không bỏ cuộc. Chú lôi ra một cái máy đo. Chú bảo làm điệp viên là phải biết nói dối. Nói dối một câu dễ thôi. Ví dụ: hôm nay cháu *đã đánh răng chưa*? ~AT120@5:-8
+can | TP016.noi.nguu | Bi hít một hơi thật sâu. Bi nói: "Dạ rồi ạ."
+can! | TP016.dung.xiu HU087@0 | Và hai cái tai Bi bừng lên. *Đỏ rực*. Đỏ như hai quả cà chua. Sáng tới mức chú Số Một phải đeo lại kính râm. Bi chưa đánh răng. ~AT053@1.5:0 ~AT135@2:-6 !!TAI ĐỎ RỰC!
+trung! | TP016.dung.so@0 HU087@0 | Thử lại câu khác. Cháu có sợ ma không? Dạ không. *Đỏ*. Cháu có thích ăn rau không? Dạ thích lắm. *Đỏ nhấp nháy*. Có hay trêu em không? Dạ không bao giờ. *Còi cũng kêu*. ~AT135@3:-6 ~AT135@6.5:-5 ~AT058@10:-8
+can | MI.noi.ct | {MI} Nhà em tắt điện là em hỏi anh ấy một câu. Sáng cả phòng.
+can | NV124.noi.nt | Chú Số Một nghĩ rất lung. Rồi chú bảo thôi, không biết nói dối thì học thứ khác. Chú mở ra một cái va li. Bên trong toàn là *đồ nghề điệp viên*.
+trung | DC303@0*1.1 | Lớp trên cùng là bát bún. Lớp thứ hai là đũa. Lớp thứ ba là tương ớt. Bi hỏi đồ nghề đâu ạ. Chú bảo đây là *đồ nghề đấy*. Điệp viên đói thì khai nhanh lắm. ~AT137@1:-6
+SN~trua trung | DC301@.5 TP016.dung.nn@-.6 | Món thứ nhất là cái máy ghi âm hình quả ớt. Để cạnh ai là ghi hết. Chú giao cho Bi mang đi đặt ở quán đối diện. *Đặt nhẹ nhàng, đừng để ai biết*.
+can | HX.dung.gao | Ông hàng xóm đang ăn phở. Ông thấy quả ớt. Ông *cắn một miếng*. ~AT019@3:-1
+can | HX.noi.gao^song | {HX} Ớt gì mà cứng thế này! Ớt gì mà biết nói thế này!
+can | NV124.dung.nt | Từ hôm ấy, cứ ông hàng xóm ợ một cái là trong bụng ông phát ra tiếng Bi hôm trước thử máy: "*A lô, a lô, một hai ba bốn*." ~AT177@6:-8
+SN~sang trung | DC302@-.5 TP016.dung.vui@.7 | Món thứ hai là kính râm chiếu phim. Đeo vào thì thấy bản đồ, thấy đường đi, thấy kẻ địch. Bi bấm nhầm sang *kênh hoạt hình*. Bi vừa đi theo dõi, vừa cười khúc khích.
+trung! | TP016.lui.nn@0 =Cột_điện@.7 *sao | Kẻ địch đi thẳng. Bi cũng đi thẳng. Kẻ địch rẽ. Bi thì *không rẽ*. Cộp! ~AT057@4.5:0 !!CỘP!
+SN~trua trung | TP016.di.ng@-.5 %Gà_trống_và_gà_mái@.8 | Bài đi khẽ. Đi sao cho con gà không ngẩng đầu lên. Bi đi rất khẽ. Mỗi tội đôi dép tổ ong nó kêu *lẹp, bẹp, lẹp, bẹp*. Con gà không ngẩng đầu. Con gà đi theo nhịp. ~AT020@7:-6
+can | TP016.noi.nt | Bài thư mật. Viết bằng nước chanh, hơ lửa mới hiện chữ. Bi viết xong, sợ chú không biết, nên Bi *ghi chú thích bên ngoài*: "Thư này viết bằng nước chanh ạ."
+can | NV124.dung.xiu | Chú Số Một cầm lá thư. Chú hỏi còn lại nửa quả chanh đâu. Bi bảo cháu *vắt vào bát bún rồi ạ*.
+BC137~toi rong! nen=AT212 | HU086@0 TP016.di.ng@0 | Rồi tới bài khó nhất: phòng tia đỏ. Chạm vào một tia thôi là chuông kêu. Điệp viên giỏi phải uốn người như con rắn. Chú Số Một làm mẫu, *đẹp như múa*. ~AT212@.3:-4
+trung! | HU086@0 TP016.votay.vui@0 | Tới lượt Bi. Bi không uốn. Bi giơ tay, Bi *gõ cửa phòng bên cạnh, hỏi xin cô lao công tắt điện hộ*. Cô tắt. Tia đỏ tắt. Bi đi qua, còn cảm ơn cô. ~AT015@3:-2 ~AT053@8:-3
+can | NV124.dung.nn^hoi | Chú Số Một đứng im. Ba mươi năm nay chú uốn. Chưa bao giờ chú nghĩ ra là có thể... *hỏi*.
+== BỤI CHUỐI BIẾT ĐI
+# rac NH005
+CH~sang rong+ | TP017.dung.ng@0 | Nhiệm vụ thật đầu tiên. Ở chợ có tay trong của ông trùm. Chú nghi ngờ bà bán cá. Sáng nào bà cũng hô một câu: "Cá tươi đây! Cá tươi đây!" Mà cá thì hôm nào cũng... *hơi ươn*. ~AT016@6:-9
+can | NV124.noi.ng | {NAM} Mật hiệu. Chắc chắn là mật hiệu. Theo dõi bà ấy.
+trung | TP017.dung.ct@-.4 =Sạp_cá@.8 | Bi hóa trang thành bụi chuối. Hóa trang rất giống. Bụi chuối đứng cạnh sạp cá. Bà bán cá đi mười bước, bụi chuối *đi mười bước*. Bà dừng, bụi chuối dừng. ~AT048@6:-9
+can | CG.dung.nn | Người đi chợ bắt đầu để ý. Có cô dừng lại, bẻ thử *một tàu lá để gói giò*. Bi cắn răng. Điệp viên thì phải chịu được đau.
+trung | SV026@-.5*.8 TP017.dung.so@.8 | Rồi tới con trâu của bác Tư. Nó nhìn bụi chuối. Bụi chuối nhìn nó. Nó thè lưỡi ra. *Nó liếm*. ~AT053@7:-4
+can | TP017.dung.th | Lá chuối thì nhột. Mà Bi thì có máu buồn. Bụi chuối bắt đầu rung. Bụi chuối *cười hi hí*. ~AT011@4:-4
+can | BR.noi.nt | {CG} Bi đấy à con? Đứng đấy làm gì thế?
+can! | TP017.noi.xiu HU087@0 | Bi ngẩng lên, đáp ngay: "Dạ không, *cháu là chuối ạ*." Hai cái tai bừng đỏ giữa đám lá xanh. Cả chợ tưởng là chuối trổ hoa. ~AT053@2.5:-1 ~AT135@4:-6
+can | BR.noi.vui | Bà bán cá cười ngất. Bà bảo cá hơi ươn thật, tại cái tủ đá hỏng ba tuần rồi. *Bà cũng ngại, mà chưa dám nói*. Hôm sau, Bi rủ bố ra sửa cái tủ. Hết bí mật.
+can | NV124.dung.nt | Chú Số Một ghi vào sổ: phá xong một vụ. Không tốn viên đạn nào. Tốn *một cái tủ đá*.
+# khung NH008
+trung! nen=AT212 | NV126.dung.gi@.2 *khuya | Nhưng đúng lúc ấy, sau lưng bụi chuối, có hai người mặc vest đen thật. Họ nhìn nhau. Họ gật đầu. Rồi họ *bê luôn cả bụi chuối đi*. ~AT212@.2:-3 ~AT210@8:-2 !!BỊ BẮT!
+== LỜI KHAI QUÁ THẬT
+# khung NH008
+BC138~toi rong+ nen=AT212 | NV125.ngoi.ng@0 | Lúc bỏ lá chuối ra khỏi mắt, Bi thấy mình ở trong một cái hang. Hang tím, có máy móc, có đèn nhấp nháy. Giữa hang có một cái ghế xoay. Cái ghế *từ từ quay lại*. ~AT213@8:-2
+can | NV125.dung.ng | Đây là ông trùm. Ông trùm nổi tiếng vì không tin ai bao giờ. Ông không tin đồng hồ, nên ông đeo ba cái. Ba cái chỉ ba giờ khác nhau. *Ông cũng không tin cái nào*.
+can | NV125.noi.gi | {BUA} Thằng bé kia. Khai mau. Mày là ai?
+can | TP016.noi.xiu | Bi sợ quá. Chân Bi run. Mà mẹ dặn người lớn hỏi thì phải trả lời. Bi nói: "Dạ cháu là Bi. Cháu là *điệp viên* ạ. Cháu học được hai tuần, mà dở lắm ạ."
+trung | NV125.dung.nt@-.5 NV126.dung.nt@1.0 | Cả hang im phăng phắc. Hai tay sai nhìn ông trùm. Ông trùm nheo mắt. Điệp viên nào mà lại *tự nhận mình là điệp viên*?
+can | NV125.noi.nguu | {BUA} Hừm. Thằng này không phải dạng vừa.
+trung nen=AT212 | NV125.dung.gi@-.6 TP016.ngoi.so@.6 | Ông hỏi tiếp: trụ sở ở đâu? Bi khai: "Dạ ở dưới quán bún mẹ cháu. Chui vào *thùng rác đằng sau* là xuống được ạ. Vỗ ba cái."
+can | NV126.dung.nn@0 | Hai tay sai ghi lia lịa. Ghi xong đọc lại. Đọc xong *cười phá lên*. Trụ sở bí mật mà ở trong thùng rác. Ai mà tin.
+can | NV125.noi.gi | {BUA} Im! Nó đang gài mình đấy!
+trung | DC305@0 TP016.ngoi.so@-.9 | Họ mang máy đo ra. Máy này hễ ai nói thật là kêu một tiếng "tinh". Mật khẩu là gì? Bún không hành, thêm hành. *Tinh*. Bao giờ đổi gác? Chú ấy không đổi, chú có một mình. *Tinh*. ~AT053@7:-3 ~AT053@12:-3
+trung! | DC305@0 TP016.ngoi.xiu@-.9 *rung *bui | Mẹ mày tên gì? Tinh. Mày sợ gì nhất? Sợ mẹ biết cháu trốn ngủ trưa. *Tinh tinh tinh*! Cái máy kêu liên tục, nóng ran, bốc khói, rồi *nổ cái bụp*. ~AT053@1:-3 ~AT053@5.5:-2 ~AT053@6.2:-2 ~AT053@6.9:-2 ~AT044@10:0
+can | NV125.dung.nn^hoi | Ông trùm lùi lại một bước. Trong đời ông, chưa ai vượt qua được cái máy này. Thằng bé này còn làm cho máy... *xin hàng*.
+can | NV125.noi.nguu | {BUA} Khóa cửa vào! Đừng để nó thoát!
+can | TP016.noi.nt | Bi bảo: "Chú ơi, cái khóa này hỏng rồi. Cháu vừa tựa vào nó *bung ra ấy ạ*." Ông trùm tái mặt. Nó mở được khóa mà nó còn... báo cho mình biết?
+trung | NV126.lui.so@.3 TP016.dung.nt@-.9 | Hai tay sai lùi vào góc. Một người run run mang cho Bi cốc nước. Người kia *mang thêm cái gối*. Không ai bảo ai, họ bắt đầu gọi Bi bằng "anh". ~AT057@4:-7
+trung | NV126.dung.nt@0 =Bảng_đen@1.3 | Suốt đêm ấy, cả băng không ngủ. Họ viết lời khai lên bảng, phân tích từng chữ. "Dở lắm ạ" nghĩa là *cực kỳ giỏi*. "Có một mình" nghĩa là *có cả nghìn người*. ~AT028@4:-9
+can | NV126.noi.so@0 | {NAM} Đại ca ơi. "Thêm hành" nghĩa là gì ạ?
+can | NV125.dung.so | Ông trùm mất hai tiếng nghĩ về cọng hành. Ông vẽ sơ đồ cọng hành. Ông cắt đôi cọng hành ra xem bên trong có gì. Bên trong *có hành*. Ông toát mồ hôi. ~AT120@9:-8
+trung | TP016.ngu.bt@.3^nam^zz | Còn Bi thì ngủ ngon lành. Ngủ trên cái ghế xoay của ông trùm. Vì Bi *khai hết rồi*, trong lòng chẳng còn gì phải giữ. ~AT024@5:-8
+== MÌNH LÀM HỎNG HẾT RỒI
+# lang NH022
+can nen=AT212 | BI.dung.buon | Nửa đêm Bi tỉnh dậy. Bi cởi bộ vest ra, gấp lại. Bấy giờ Bi mới nghĩ ra. Trụ sở, Bi khai rồi. Mật khẩu, Bi khai rồi. Chú Số Một tin Bi như thế, mà Bi *không giữ nổi một điều gì*. +.4s
+can | BI.dung.bn | Bi nhớ cái lưng của chú lúc dạy uốn người qua tia đỏ. Chú đau lưng lắm, mà chú làm đi làm lại *mười hai lần cho Bi xem*. +.4s
+can | BI.noi.buon | Bi tập một mình trong bóng tối. Bi nói thầm: "Cháu không biết. Cháu không biết." Hai cái tai lại sáng lên, *soi rõ cả cái hang*. ~AT135@6:-7
+QB~dem trung | ME.dung.buon@-.5 NV124.dung.xiu@.6 | Ở nhà, mẹ dọn cơm, bát thứ tư vẫn úp. Chú Số Một đứng ngoài cửa, tay cầm một cái lá chuối. Ba mươi năm chú *chưa để mất đồng đội nào*. Vì chú chưa có đồng đội nào cả.
+can | NV124.noi.xiu | {NAM} Chị ạ. Tôi có chuyện này phải nói thật.
+can | ME.dung.gi | Chú định bịa ra một lý do. Chú nhìn cái bát úp. Rồi chú kể hết. Kể từ đầu tới cuối. Kể xong chú đứng chờ, *sẵn sàng ăn một cái muôi vào đầu*.
+can | BA.noi.nt | {BA} Con ngồi xuống. Để mẹ.
+trung nen=AT212 | BA.dung.ng@0 | Mọi người quay lại. Bà ngoại từ trong bếp đi ra. Bà cởi cái áo bông. Bên trong là một *bộ đồ đen bóng*. Bà rút từ búi tóc ra một cái kính râm. ~AT213@7:-2
+BC137~toi trung! | NV127.dung.ng@-.3 NV124.lui.nn@.9 *sao | Chú Số Một đứng nghiêm, chân đập vào nhau cái "cộp". Hóa ra trùm của chú, người ba mươi năm nay chỉ gửi lệnh qua giấy gói xôi, chính là *bà ngoại của Bi*. ~AT057@3:-4 ~AT135@10:-3 !!BÀ LÀ TRÙM!
+can | NV127.noi.ct | {BA} Nó khai chưa?
+can | NV124.noi.xiu | Chú bảo với tính của Bi thì chắc là khai rồi ạ. Khai hết rồi ạ. Bà ngoại nghe xong thì gật gù. Bà *mỉm cười*.
+can | NV127.noi.cm | {BA} Tốt. Thế thì tụi nó chết với cháu tôi.
+== CHUI VÀO THÙNG RÁC
+# khung NH005
+BC138~toi trung | NV125.dung.nguu@-.5 NV126.dung.nt@.8 | Năm giờ sáng, ông trùm đập bàn. Ông giải được rồi. Nó khai đường vào là thùng rác, vỗ ba cái. Vậy thì thùng rác *chắc chắn là bẫy*. ~AT044@2:-3
+can | BI.noi.nt | Bi dụi mắt, bảo: "Không phải bẫy đâu ạ. Vào bằng đấy thật mà. Nhưng các chú *đừng vào lúc năm giờ sáng*, vì xe rác tới đấy ạ."
+can | NV125.noi.vui | {BUA} Ha ha! Nó sợ rồi! Nó không muốn mình vào lúc năm giờ!
+can | BI.dung.nn^hoi | Bi ngớ ra. Bi nói: "Không, cháu nói thật mà. *Xe rác tới thật mà*." Ông trùm càng cười to. Ông bảo nó diễn đạt quá, phải cho nó một giải.
+PC~toi trung! | NV126.di.ng@-.5 DC304@.8 *khuya | Năm giờ kém một phút. Ông trùm với hai tay sai rón rén ra sau quán bún. Vì "không phải bẫy" tức là bẫy, nên bọn họ *không vỗ ba cái*. Họ chui thẳng vào thùng rác bên cạnh. ~AT212@.3:-3
+can | NV126.noi.nn@0 | {NAM} Đại ca ơi, mùi bí mật ghê quá.
+rong! | =Thùng_rác@0*1.5 *rung *bui | Năm giờ đúng. Đèn vàng quay quay. Tiếng nhạc vui vẻ ở đầu ngõ. Hai bác lao công nhấc cái thùng lên. *Nặng hơn mọi hôm*. ~AT020@3:-3 ~AT044@8:-2
+trung | NV126.dung.xiu@0 *rung | Trong thùng rác tối om. Một người hỏi: "Đại ca ơi, *hay là nó nói thật*?" Ông trùm im lặng. Lần đầu tiên trong đời, ông thấy có một câu nghe... hợp lý. ~AT028@8:-10
+can! | HX.dung.vui | Ông hàng xóm dậy sớm tưới cây, nhìn thấy cái xe rác đi ngang qua. Trong xe có người hô: "Thằng bé nói thật! *Thằng bé nói thật từ đầu*!" Ông vẫy tay chào. ~AT020@5:-5
+BC138~toi trung | BI.dung.nt@0 | Trong hang chỉ còn lại mỗi Bi. Bi đợi một lúc. Không thấy ai quay lại. Bi đứng dậy, *gấp chăn, xếp ghế, tắt đèn*, rồi đi bộ về nhà. Lễ phép là phải thế. ~AT053@8:-6
+QB~sang trung! | ME.omb.khoc@-.3 BI.dung.xiu@.4 | Mẹ chạy ra ôm chặt lấy Bi. Mẹ hỏi con có sợ không. Bi bảo: "*Dạ không ạ*."
+can! | BI.dung.xiu HU087@0 | Hai cái tai đỏ rực. Sáng bừng cả quán bún. Mẹ nhìn, mẹ không nói gì. Mẹ *ôm Bi chặt hơn nữa*. ~AT053@.4:-3 +.6s
+can | NV124.dung.xiu | Bi đi tới trước mặt chú Số Một. Bi cúi gằm. Bi bảo: "Cháu xin lỗi chú. Cháu khai hết rồi." Chú ngồi xuống cho ngang tầm mắt Bi. Chú nói: "*Chú biết*."
+can | NV124.noi.cm | {NAM} Nhờ cháu khai hết, nên chúng nó chẳng tin câu nào.
+== BÁT BÚN CỦA ÔNG TRÙM
+# giai NH022
+QB~trua trung | NV125.dung.xiu@0 *la | Trưa hôm sau, ông trùm quay lại. Người ông có mùi vỏ dưa. Trên đầu ông có *một cái vỏ chuối*. Ông không mang theo ai. Ông ngồi phịch xuống bàn số bảy.
+can | NV125.noi.xiu | {BUA} Ta chịu rồi. Nói đi. Nước dùng có bí mật gì?
+can | BI.noi.nt | Bi trả lời ngay: "Dạ có xương ống. Có hành nướng, gừng nướng. Có một ít nước mắm. Với cả mẹ cháu *dậy từ ba giờ sáng* ạ."
+can | NV125.dung.nt | Ông trùm nheo mắt. Ông bảo không thể nào chỉ có thế. Chắc chắn còn thứ gì nữa. Thứ gì mà ba năm nay, sáu trăm bát, ông về nấu lại *không bao giờ ra được vị ấy*.
+can | BI.noi.nt | Bi nghĩ một lúc. Rồi Bi nói: "Hay là tại chú ăn một mình ạ?" +.7s
+can | NV125.dung.buon | Ông trùm không trả lời. Ông nhìn cái ghế trước mặt. Ghế trống. Ba năm nay, cái ghế ấy *lúc nào cũng trống*. Vì ông có tin ai bao giờ đâu mà rủ. +.5s
+trung | ME.dung.cm@-.5 NV125.ngoi.nn@.6 | Mẹ bưng ra một bát bún. Rồi mẹ kéo cái ghế trống, mẹ ngồi xuống. Bi cũng ngồi. Mít cũng ngồi. Bà ngoại ngồi. Chú Số Một *ngồi sát mép ghế, vẫn cảnh giác*.
+can | NV125.an.khoc | Ông trùm gắp một miếng. Ông dừng lại. Mắt ông đỏ hoe. Ông bảo: "Đây rồi. *Đúng cái vị này rồi*." ~AT137@1:-4 +.4s
+can | ME.noi.cm | {ME} Nồi vẫn nồi ấy. Hôm nay đông người thôi.
+trung | NV125.quet.vui@-.4 NV126.votay.vui@.9 | Từ hôm ấy, quán mẹ có thêm ba người rửa bát. Ông trùm rửa kỹ lắm. Rửa xong ông vẫn đếm lại ba lần. Tính *đa nghi mà rửa bát* thì hóa ra lại hay.
+== MẬT MÃ KHÔNG AI GIẢI NỔI
+# ket NH022
+BC137~toi trung | NV127.dung.cm@-.5 TP016.dung.nt@.6 | Bà ngoại gọi Bi xuống trụ sở, đưa lại cho Bi bộ vest. Bà bảo cả đời bà gặp nhiều người nói dối giỏi lắm. Giỏi mấy rồi cũng có người giỏi hơn *đoán ra*.
+can | NV127.noi.cm | {BA} Còn nói thật như cháu, chưa ai giải nổi.
+trung | TP016.dung.vui@.4 NV124.votay.vui@-.6 | Chú Số Một thì đổi tên. Từ nay chú là chú Số Hai. Vì trên huyện đã có hai điệp viên. Chú bảo *số hai nghe đỡ cô đơn hơn hẳn*. ~AT015@5:-6
+can | TP016.dung.cm | Bi được thăng chức. Bà gắn cho Bi một cái huy hiệu. Huy hiệu hình *cọng hành*. Bi sờ sờ cái huy hiệu, tự hào tới mức quên cả thở. ~AT053@4:-4
+can | NV127.noi.ng | {BA} Nhớ nhé. Chuyện bà là trùm, tuyệt đối không được kể.
+can | TP016.noi.nguu | Bi giơ tay lên thề. Bi hứa sẽ không kể với *bất kỳ người nào*.
+PC~dem trung nen=AT212 | DC235@.8 TP016.dung.cm@-.5 *khuya | Bi giữ lời lắm. Bi không kể cho một người nào. Tối hôm ấy Bi chỉ kể cho *cái cột* thôi. Cái cột có cái vật tròn tròn. Bi thì thầm thật khẽ. ~AT177@9:-1
+rong! | DC235@.4*1.2 HU215@.6 | Cả làng nghe rõ mồn một: "Cột ơi, *bà ngoại tớ là trùm điệp viên* đấy!" ~AT177@.3:0 !!CẢ LÀNG NGHE RỒI!
+trung | HX.dung.vui@-.6 TR.dung.vui@.5 | Cả làng im lặng đúng ba giây. Rồi *cả làng cười ồ lên*. Ông hàng xóm cười chảy cả nước mắt. Trưởng thôn ôm bụng. ~AT016@4:-2
+can | HX.noi.vui | {HX} Bà cụ hay ngủ gật mà là trùm điệp viên á? Khéo bịa!
+QB~dem trung | NV125.quet.nt@-.5 NV126.dung.nt@.8 | Chỉ có ba người ở bồn rửa bát là không cười. Họ nhìn nhau. Ông trùm nói nhỏ: "*Nó nói thật đấy*." Rồi ba người cúi xuống, rửa nhanh gấp đôi. ~AT043@8:-7
+PK~dem trung nen=AT212 | BA.dung.cm@0 =Bàn_trà@1.0 | Trong nhà, bà ngoại đang nằm nghe loa. Bà nhấp ngụm chè. Bà lấy cái kính râm trong búi tóc ra, lau lau. Bà khẽ nói: "*Hoàn hảo*." ~AT213@8:-5
+SN~sang trung | TP016.vay.ct@-.5 MI.vay.vui@.5 | [[ket:PHIM DÀI: NẾU BI… THÌ]] Còn bạn, đã bao giờ bạn nói thật mà không ai tin chưa? Kể cho Bi nghe, rồi đăng ký kênh và xem tiếp phim bên cạnh nhé. +7s
