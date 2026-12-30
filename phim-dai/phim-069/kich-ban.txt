@@ -1,0 +1,138 @@
+phim: 69
+ten: Nếu Bi Lái Robot Khổng Lồ Ghép Từ 5 Xe Máy Thì Không Ai Chịu Làm Chân
+tieude: Nếu Bi Lái Robot Khổng Lồ Ghép Từ 5 Xe Máy Thì Không Ai Chịu Làm Chân 🤖 Phim Hài 3D Bi Đến Rồi
+mota: Bố mua năm chiếc xe máy cũ, ghép lại thành một con robot cao ba mươi mét. Năm đứa trẻ con ngồi năm khoang, và phải cùng đồng ý thì robot mới bước được. Ai cũng đòi làm đầu, không ai chịu làm chân. Rồi con quái vật máy ép rác thức dậy.
+tukhoa: robot khổng lồ, robot biến hình, xe máy biến thành robot, nếu bi thì, bi đến rồi, phim hoạt hình 3d, hoạt hình hài hước, viễn tưởng, quái vật, tình bạn, hoạt hình việt nam, phim dài hoạt hình, đồng đội
+hashtag: #BiDenRoi #NeuBiThi #Robot #HoatHinh3D
+ghim: Nếu cùng lái một con robot, bạn nhận làm bộ phận nào? Thật lòng đi 🤖🦵
+bia: CHÂN TRÁI/ĐANG DỖI
+bia_khung: DR trung | NV121.dung.gi@.35,-.1
+bia_lech: .2
+bia_gan: 1.0
+# mo NH005
+DR rong+ | NV121.dung.bt@0 | [[nhan:Nhân vật tưởng tượng, giọng AI]] Giữa cánh đồng có một con robot. Cao ba mươi mét. Tay bằng cổng đình, vai rộng bằng cái sân bóng. Nó đứng *im phăng phắc*. ~AT205@.3:-3
+thap | NV121.dung.bt@0^xoay=.5 | Báo đài kéo tới. Người ta bảo nó đang nạp năng lượng. Người ta bảo nó đang tính toán đường đi nước bước của *cả vũ trụ*.
+BC133 trung | NV085.noi.ct@-.5 TR.dung.th@.5 | Phóng viên chĩa micro lên trời, hỏi: "Xin robot cho biết, vì sao ngài đứng đây đã *ba ngày*?" Từ trên đầu robot, có tiếng một đứa trẻ vọng xuống. ~AT205@8:-6
+can | NV085.noi.nn | {NU} Thưa quý vị, robot đã lên tiếng! Giọng rất trẻ!
+can | BI.noi.ng^song | "Dạ thưa cô!" Bi thò đầu ra khỏi con mắt trái của robot, gãi tai. "Tại cái chân trái của bọn cháu... nó *đang dỗi* ạ!" ~AT209@5:-3 !!ĐANG DỖI!
+==! NẾU BI LÁI ROBOT KHỔNG LỒ/THÌ… KHÔNG AI CHỊU LÀM CHÂN
+== NĂM CHIẾC XE VÀ MỘT TRANG BỊ CHUỘT GẶM
+# vd NH021
+XM~sang rong | BO.dung.th@-.7 DC294@.6*1.1 | Chuyện bắt đầu từ một vụ mua hớ. Bố đi mua một cái ốc. Bố về với *năm chiếc xe máy cũ*. Bố bảo người ta khuyến mại. ~AT034@7:-8
+can | ME.noi.gi | {ME} Mua một cái ốc mà thành năm cái xe là sao?
+trung | DC296@0*1.3 | Đi kèm với năm chiếc xe là một quyển sách hướng dẫn, bìa dính mỡ. Trên bìa viết: "*Ghép thành gì thì ghép*." Chữ ký của một ông cụ nào đó, không để lại tên. ~AT045@5:-9
+trung | MI.dung.nt@-.5 BO.dung.ng@.5 | Năm chiếc xe thì mỗi chiếc một tật. Chiếc đỏ hay hắt hơi. Chiếc xanh không chịu rẽ trái. Chiếc vàng *cứ thấy quán nước là tắt máy*. Mít bảo giống bố.
+can | BO.dung.nn | Bố giở ra xem. Trang một: tháo bánh. Trang mười: lắp vai. Trang năm mươi: vẽ hình một con robot, mắt *sáng quắc*. Bố dụi mắt. Bố giở lại từ đầu.
+trung | BI.dung.nn@-.5 =Chồng_sách@.6*.9 | Trang cuối cùng có một dòng in đậm: "Lưu ý quan trọng nhất! Khi lái robot, năm người nhất định phải..." Rồi hết. Góc giấy ấy đã bị *chuột gặm mất*. ~AT014@8:-7
+can | MI.dung.nt | Mít đoán là: năm người nhất định phải đánh răng. Bi đoán là: năm người nhất định phải *ngủ đủ giấc*. Bi thấy câu ấy hợp lý nhất.
+can | BO.noi.cm | {BO} Chắc là phải thắt dây an toàn. Có gì đâu mà quan trọng.
+XM~toi trung! | HU082@0 *sao *chop | Ba đêm liền, xưởng sáng đèn. Cạch! Vai vào khớp. Cạch! Tay vào khớp. *Cạch! Cạch! Cạch!* Năm chiếc xe máy đứng dậy, ôm lấy nhau, và... ~AT208@2:0 ~AT208@6:0
+DR~sang rong! | NV121.vay.vui@0 *bui | ...một con robot khổng lồ vươn vai giữa cánh đồng! Đèn pha làm mắt. Ống bô làm khuỷu tay. Trước ngực còn nguyên *cái yếm xe Dream của ông nội*. ~AT205@.5:0 ~AT208@2:-2 !!ROBOT!
+BC133~sang trung | ME.dung.nn@-.4 HX.dung.nn@.6 | Mẹ chạy ra, tay còn cầm rổ rau. Mẹ nhìn từ dưới lên, nhìn mãi mới thấy đầu. Mẹ nói đúng một câu: "Thế này thì *đỗ ở đâu*?"
+can | MI.noi.nn | {MI} Ôi! Nó có biển số xe!
+can | BO.dung.ng | Bố định lái thử. Nhưng bụng bố vướng, bố chui vào khoang tới nửa người thì kẹt. Kéo ra mất một tiếng. Bố bảo thôi, *việc này dành cho trẻ con*.
+== AI LÀM ĐẦU?
+# rac NH021
+BC131 rong | DC295@0,-.4 BI.dung.sm@0 | Trong bụng robot có năm khoang lái. Một khoang ở đầu. Hai khoang ở hai tay. Hai khoang ở hai chân. Cần đúng *năm người lái*.
+trung | TP015@0 | Thế là đủ mặt. Bi, Mít, Tí, Tèo, Cốm. Năm bộ đồ năm màu, may từ *áo mưa của mẹ*. Năm đứa đứng tạo dáng. Rất oai. Được đúng ba giây.
+can | TE.noi.gi | {TE} Tao làm đầu!
+can | TI.noi.gi | {TI} Không, tớ làm đầu! Tớ học giỏi nhất!
+can | MI.noi.gi | {MI} Em làm đầu! Em xinh nhất!
+can | BI.noi.nt | "Thế có ai xung phong *làm chân* không?" Bi hỏi. Tự nhiên cả bọn ai cũng bận nhìn lên trần nhà.
+trung | CO.dung.nt@-.5 BI.dung.ng@.5 | Cốm thì bảo ai làm đầu cũng được, *miễn là Cốm*. Bi giải thích: Bi phải làm đầu, vì ở đầu có cái ghế bật ngửa ra được. Nằm được. Đấy là lý do kỹ thuật.
+can | TI.noi.nt | {TI} Theo khoa học thì người học giỏi phải ngồi gần não.
+can | MI.noi.cg | {MI} Robot làm gì có não. Có mỗi cái đèn pha.
+trung | TE.dung.gao@-.5 TI.dung.gao@.5 | Thế là oẳn tù tì. Ván thứ nhất, năm đứa ra năm cái bao. Ván thứ mười. Ván thứ ba mươi. Tới *ván thứ sáu mươi ba* thì trời tối. ~AT120@4:-6 ~AT120@6:-6
+can | BI.dung.th | Bi thắng. Bi thắng vì Bi ngủ gật, tay để nguyên cái búa từ ván thứ mười. *Kiên định* là như thế đấy.
+trung | MI.dung.cm@-.9 CO.dung.cm@0 TI.dung.nt@.9 | Mít được tay trái. Cốm được tay phải. Tí được chân phải. Tí hơi buồn, nhưng thôi. Còn lại đúng một khoang. Tất cả từ từ quay sang *nhìn Tèo*.
+can | TE.noi.gi | {TE} Chân trái á? Tao mà phải làm chân trái á?
+can | BI.noi.cm | Bi động viên: "Chân quan trọng lắm Tèo ơi. Không có chân thì *đứng bằng gì*?" Tèo bảo: "Thế thì mày xuống đi." Bi bảo Bi trót chỉnh ghế rồi.
+trung nen=AT205 | TE.dung.gi@-.4 =Lốp_xe@.6*1.1 | Khoang chân trái ở tận dưới cùng. Chật, tối, ẩm. Nhìn ra ngoài không thấy trời, không thấy mây. Chỉ thấy *bùn và một con cóc*. Con cóc nhìn lại. ~AT013@8:-6
+== ĐI NGANG NHƯ CUA
+# rac NH005
+DR~sang thap | NV121.dung.th@0 | Bi ngồi vào ghế đầu. Bi hô: "Robot, *tiến lên*!" Robot đứng im. Vì luật là thế này: cả năm người cùng gật thì nó mới bước. ~AT205@5:-3
+thap! | NV121.BK224.nn@0 | Bốn người gật, một người lắc. Chân phải bước lên. Chân trái đứng lại. Chân phải bước nữa. Cứ thế, con robot oai nhất huyện... *đi ngang như cua*. ~AT199@3:0 ~AT199@5:0 ~AT199@7:0
+BC133~sang trung | %Gà_trống_và_gà_mái@0 | Đàn gà nhà ông hàng xóm chưa thấy con cua nào to như thế. Chúng nó đứng xếp hàng, nghiêng đầu nhìn theo, rồi *bắt đầu đi ngang*. ~AT007@6:-6
+can | HX.noi.gi | {HX} Ê! Ê! Đấy là vườn rau nhà tôi! Đi thẳng giùm cái!
+BC126 thap! | NV121.BK224.cg@0 *bui | Muốn ra chợ thì phải quay mặt sang bên trái, rồi đi ngang. Muốn về nhà thì *quay mặt sang bên phải*. Ô tô trên đường quốc lộ phải học lại luật nhường đường. ~AT036@6:-4
+can | TR.dung.xiu | Bác trưởng thôn phải ra đứng giữa đường phân luồng. Xe đi thẳng, đi bên phải. Robot đi ngang, *đi cả hai bên*. Bác thổi còi tới mức hết hơi. ~AT120@8:-10
+can | MI.dung.nt | Tới lượt hai cánh tay. Mít ở bên trái muốn vẫy chào mọi người. Cốm ở bên phải muốn gãi lưng. Hai tay *vướng vào nhau*, thắt nút. ~AT205@7:-4
+thap | NV121.votay.ct@0 | Gỡ ra được thì hai tay lại quay sang chơi oẳn tù tì với nhau. Bi ở trên đầu ra lệnh dừng lại. Hai tay *không nghe*. Đang tới đoạn hay.
+thap | NV121.dung.vui@0 | Con robot còn có một tật nữa. Nó phải đi dép. Vì mẹ bảo *đi đất là bẩn nhà*. Bố phải lấy hai tấm phản, đóng quai vào. Đi loẹt quẹt, cả huyện nghe thấy. ~AT199@8:-3
+CH~trua trung! | BC.lui.nn@-.6 DC297@.7*1.1 | Có hôm mẹ nhờ robot đi mua hành. Nó ra tới chợ, nó cúi xuống, *hai ngón tay to bằng hai cái cột*, gắp đúng một cọng hành. Rồi nó ngồi xuống nghỉ. Ngồi lên quầy cá. ~AT053@9:-1
+can | BC.noi.gi | {BC} Đứng dậy! Đứng dậy ngay! Có thấy ai ngồi lên cá không?
+trung | CO.dung.gi@-.5 MI.dung.gi@.5 | Tới bữa trưa thì tay trái đút bánh mì vào mồm robot. Mà robot *làm gì có bụng*. Bánh mì rơi xuống, rơi trúng khoang của Tí. Tí ngồi dưới ấy, người đầy pa tê.
+BC133 trung | BI.dung.ng@-.4 TE.dung.gi@.6 | Tối hôm ấy có báo. Báo viết: "Cái đầu thông minh. Đôi tay khéo léo." Cả bọn chuyền nhau đọc, sung sướng. Tèo giở mặt trước, giở mặt sau. *Không có chữ nào về chân*. +.4s
+can | TE.dung.buon | Cả ngày hôm nay, ai là người dẫm phải phân trâu? Ai là người lội xuống mương? Ai đỡ cả cái thân ba mươi tấn? Tèo không nói gì. Tèo *đặt tờ báo xuống*.
+can | BI.dung.ngap | Bi định hỏi Tèo có mệt không. Nhưng ghế êm quá. Bi bảo mai hỏi. Các bạn ạ, trên đời có nhiều chuyện *hỏng vì chữ "mai"* lắm. ~AT141@2:-5
+== CHÂN TRÁI ĐANG DỖI
+# khung NH008
+DR~sang rong | NV121.dung.bt@0 | Sáng hôm sau, Bi hô tiến lên. Chân phải bước. Tay trái vẫy. Tay phải vẫy. Riêng chân trái thì... *khoanh lại*. ~AT209@8:-1 ~AT205@2:-5
+BC133~sang can | TE.noi.gi | {TE} Không đi. Bao giờ chân được lên báo thì đi.
+can | BI.dung.nn | "Chân ơi, đi đi mà!" Bi gọi. Chân không đi. "Chân đẹp trai ơi!" Mấy ngón chân nhúc nhích một tí. Rồi lại *im re*. ~AT209@6:-3
+DR~sang thap | NV121.ngoi.buon@0 | Dỗ thế nào cũng không được. Tí đọc cho Tèo nghe một bài văn về *tầm quan trọng của cái chân*. Tèo bịt tai. Mít cho Tèo cái kẹo mút dở. Tèo nhận kẹo, vẫn dỗi.
+DR thap | %Chim_sẻ@-.5*1.1 NV121.dung.bt@.8,-.6 | Một ngày. Hai ngày. Ba ngày. Chim sẻ tới làm tổ trên vai robot. Trẻ con trong xóm lấy bắp chân nó *làm cầu trượt*. ~AT016@3:-7
+BC133 trung | BR.dung.vui@-.4 =Ghế_nhựa@.6 | Bà bán rau mở luôn quán nước dưới gầm. Bà bảo vị trí đẹp, vừa mát vừa có bóng. Chỉ có điều lâu lâu lại nghe từ trên cao vọng xuống *tiếng cãi nhau*. ~AT045@9:-9
+can | BI.dung.buon | Bi ngồi trên đầu, nhìn thấy hết mọi thứ. Thấy cả huyện, thấy cả biển. Mà *không đi tới đâu được cả*. Bi gọi xuống ống nghe: "Tèo ơi." Không ai trả lời.
+can | TE.dung.buon | Dưới khoang chân trái, Tèo ngồi ôm đầu gối. Nói thật là Tèo hết giận từ hôm qua rồi. Nhưng chưa có ai xuống tận nơi gọi, nên Tèo *ngại không dám thôi dỗi*.
+trung | TE.dung.buon@-.4 %Rùa_nhỏ@.6 | Chỉ có con cóc với con rùa là ngồi cạnh Tèo. Con rùa chìa cho Tèo cọng cỏ. Tèo bẻ đôi, chia lại nó một nửa. +.4s
+can | TI.dung.nt | Tí thì tính toán ra giấy. Muốn robot chạy mà không cần chân trái thì phải nhảy lò cò. Cả bọn thử. *Rầm*. Sách không nói tới chuyện nhảy lò cò. ~AT044@8:0
+== BÃI RÁC SỐNG DẬY
+# khung NH003
+BC132~u rong! | NV122.dung.gi@.3*1.2 *khuya *set | Đúng lúc ấy, ở bãi rác cuối huyện có cái gì cựa mình. Một cái máy ép rác bị bỏ quên mười năm. Nó đói. Nó mở một con mắt đỏ, rồi *mở cái mồm*. ~AT205@3:-1 ~AT152@8:-2
+trung | HX.nem.vui@-.5 =Thùng_rác@.6 | Ngày xưa nó chăm lắm. Ai mang gì tới, nó ép gọn gàng. Rồi người ta quên bật điện. Người ta cứ vứt, vứt mãi, vứt cả đống, mà *không ai hỏi nó ăn được món nào*.
+can | NV122.noi.gi | {QUAI} Rác... Cho ta rác...
+trung! | NV122.an.gao@0*1.2 *bui | Nó ăn vỏ chai. Nó ăn lốp xe. Nó ăn cái tủ lạnh hỏng. Ăn tới đâu ép tới đấy, vuông vắn như *cái bánh chưng*. Hết bãi rác, nó ngẩng lên, nhìn về phía phố. ~AT048@2:-1 ~AT053@5:-1
+BC126~chieu trung! | NV122.di.gi@.5*1.2 NV080.chay.so@-1.2 *rung *bui | Nó đi tới đâu, cột điện đổ tới đó. Nó cắn một cái biển quảng cáo. Nhai. Khen giòn. Dân phố chạy toán loạn, *ôm theo cả nồi cơm*. ~AT199@2:-1 ~AT048@4:-1
+trung! | NV122.an.vui@.3*1.1 BO.lui.nn@-1.1 | Nó húp luôn cả cái biển "Sửa Xe Ba Bi". Bố đứng nhìn, tiếc đứt ruột. Cái biển ấy bố *mới sơn lại hôm qua*. ~AT048@2:-1
+can | TR.noi.gao^song | {TR} Robot đâu! Robot ơi! Cứu bà con với!
+BC133~chieu trung | TI.dung.so@-.9 MI.dung.so@0 CO.dung.so@.9 | Năm đứa nhìn nhau. Tèo thở dài, tụt xuống khoang chân trái. Tèo bảo: "Tao vẫn còn dỗi đấy nhé. Tao *tạm dừng dỗi*, chứ chưa hết đâu." ~AT209@7:-4
+can | CO.noi.nt | {CO} Lên thôi. Có gì đánh xong rồi cãi tiếp.
+BC126~chieu rong! | NV121.dung.gao@-1.0 NV122.dung.gi@1.2*1.1 *gio | Trận đấu bắt đầu! Bên trái, robot năm xe máy. Bên phải, quái vật ép rác. Cả huyện trèo lên mái nhà, *nín thở*. ~AT205@2:-1 ~AT154@.3:-2
+can | HX.noi.nt | {HX} Hai con thì một con đi ngang. Tôi đặt cửa con kia.
+thap! | NV121.BK224.gao@-.4 | Bi hô: đấm! Tay trái đấm lên, tay phải đấm xuống. Hai nắm đấm *trúng nhau*. Tí bảo lùi, Tèo bảo tiến. Hai chân đi hai đường, robot xoạc ra thành chữ bát. ~AT048@4:0 ~AT053@9:-1
+can | TI.noi.gi | {TI} Lùi! Tớ đã bảo lùi cơ mà!
+can | TE.noi.gi | {TE} Chân này là chân của tao!
+can | MI.noi.gi | {MI} Tay này của em! Anh đừng có bấm nút của em!
+can | CO.noi.gi | {CO} Ai vừa bật xi nhan đấy?
+thap! | NV121.run.xiu@0 *rung | Năm người, năm ý. Con robot giật đùng đùng, như người đứng trên tổ kiến lửa. Nó tự gãi. Nó tự vỗ vào mặt mình. Quái vật dừng nhai, *đứng xem*. ~AT205@1:0 ~AT048@3:-1 ~AT048@5:-1
+trung! | HU083@0 *bui | Rồi chân phải ngoắc vào chân trái. Ba mươi mét sắt thép nghiêng... nghiêng... và *rầm!* Robot tự vấp chân mình. Chưa ai đụng vào nó cả. ~AT044@5.5:0 ~AT199@5.6:0 !!TỰ NGÃ!
+can | HX.dung.nt | Trên mái nhà, cả huyện ôm mặt. Ông hàng xóm bảo ông biết ngay mà. Ông đòi *trả lại vé*. Người ta bảo có ai bán vé đâu.
+can | NV122.noi.cg*1.2 | {QUAI} Ha ha... Sắt... Nhiều sắt... Ngon...
+thap! | NV122.di.cg@.6*1.2 NV121.ngoi.xiu@-.9 *khuya | Quái vật chảy nước dầu ròng ròng. Nó bò tới. Cái mồm mở ra, to bằng cái cổng làng. Trong khoang lái, năm đứa vẫn còn đang *cãi nhau xem lỗi tại ai*. ~AT152@3:-3
+can | BI.dung.so | Bi nhìn đồng hồ. Đèn đỏ nháy khắp nơi. Hết cách rồi. Bi nhắm mắt lại. Và đúng lúc ấy, từ rất xa, từ tận cuối phố, có *một giọng nói vang lên*. +.5s
+== ĐÓI CÙNG LÚC
+# giai NH021
+trung! | BI.dung.nn@-.5 TE.dung.nn@.5 | Một giọng nói mà cả năm đứa, dù đang ở đâu, đang làm gì, đang ghét nhau tới mức nào, cũng *không bao giờ dám giả vờ không nghe thấy*.
+QB~chieu can | ME.noi.gao^song | {ME} Bi! Mít! Tí! Tèo! Cốm! Về ăn cơm! Hôm nay có chả!
+BC131 trung! | TE.dung.nn@-1.1 TI.dung.nn@-.35 MI.dung.nn@.4 CO.dung.nn@1.1 | Năm cái bụng *réo lên cùng một lúc*. Trong đầu năm đứa hiện ra đúng một thứ. Đĩa chả. Nóng. Vàng ruộm. Chỉ có mười hai miếng. ~AT146@1:-6
+can! | TE.dung.sm | Không ai hô gì cả. Không ai oẳn tù tì cả. Chân trái bước. Chân phải bước. Tay vung lên. *Cả năm người cùng một nhịp*! !!CHẢ!
+can | TI.noi.gao | {TI} Tèo! Tèo ơi nhanh lên! Còn mười hai miếng thôi!
+can | TE.noi.gao | {TE} Bám chắc vào! Chân này để tao lo!
+BC126~chieu rong! | NV121.chay.vui@0 *gio *bui | Robot bật dậy như lò xo. Nó chạy! Lần đầu tiên nó chạy thẳng! Ba mươi mét sắt thép, nhẹ nhàng như *con nai ngửi thấy mùi cỏ non*. ~AT199@1:0 ~AT199@2:0 ~AT199@3:0 ~AT205@.3:-1
+thap! | NV121.BK225.vui@-.5 NV122.lui.nn@1.0*1.1 *gio | Có cái gì đó chắn đường. To, đen, đỏ mắt. Không ai để ý là cái gì. Chân trái vung lên, *đá một phát cho gọn đường*. ~AT179@6:0 ~AT053@7.5:0
+rong! | NV122.nga.xiu@0/1.2^bay=2^xoay=3 *gio *sao | *Coong!* Quái vật bay vút lên trời, xoay chín vòng, thành một chấm nhỏ, thành một ngôi sao, rồi *mất hút*. ~AT053@.1:0 ~AT179@.6:0
+can | NV085.noi.nn | {NU} Thưa quý vị! Một cú đá không cần nhìn! Đẳng cấp! Quá đẳng cấp!
+trung | NV080.dung.nn@0 | Cả huyện há hốc mồm. Ba giây im lặng. Rồi tiếng hò reo nổ ra, vang tới tận sông. Còn con robot thì đã *chạy khuất sau rặng tre* từ lâu rồi. ~AT182@5:0
+QB~toi trung | TE.an.sm@-1.0 TI.an.sm@-.35 BI.an.sm@.3 MI.an.sm@1.0 | Trong quán, năm đứa ăn chả. Không ai nói với ai câu nào. Bố chạy vào, thở hổn hển: "Các con! Các con vừa *đá bay quái vật* kìa!" ~AT137@2:-6
+can | ME.dung.cm | Mẹ đếm. Mười hai miếng chả, năm đứa. Mỗi đứa hai miếng, còn thừa hai. Mẹ đang nghĩ xem chia thế nào, thì mẹ thấy bốn đứa cùng gắp, cùng bỏ vào *bát của Tèo*. +.5s
+can | BI.dung.nn^hoi | Năm đứa ngẩng lên, mồm đầy chả: "*Quái vật nào ạ?*" +.7s
+== DÒNG CHỮ BỊ MẤT
+# ket NH021
+XM~toi trung | %Đàn_chuột@.4*1.2 BI.dung.nt@-.6 | Đêm ấy Bi xuống xưởng tắt đèn. Có con chuột từ gầm tủ chui ra, vẻ *áy náy*. Nó nhả xuống chân Bi một mẩu giấy, dính nước bọt, rồi chạy mất. ~AT014@2:-5
+trung | DC296@0*1.3 | Bi ghép mẩu giấy vào trang cuối cùng. Vừa khít. Dòng chữ in đậm hiện ra đầy đủ: "Lưu ý quan trọng nhất! Khi lái robot, năm người nhất định phải... *đói cùng lúc*." +.6s
+can | BO.noi.nn | {BO} Trời ơi. Hóa ra thế. Hồi bố ghép thử, bố vừa ăn no xong.
+BC133~sang trung | TE.dung.nn@-.4 NV085.noi.ct@.5 | Sáng hôm sau, báo ra số đặc biệt. Trang nhất, chữ to bằng nắm tay: "*CÁI CHÂN TRÁI ĐÃ CỨU CẢ HUYỆN*." Tèo mua mười tờ. Tèo dán kín phòng.
+trung | BI.di.ng@-.5 TE.dung.nt@.5 | Hôm ấy, lần đầu tiên Bi trèo từ đầu xuống tận chân. Ba mươi mét. Bi mang theo cái gối của mình. Bi bảo: "Hôm nay *đổi chỗ* nhé. Mày lên đầu nằm thử đi."
+can | TE.dung.th | Tèo lên ngồi đúng mười phút. Rồi Tèo tụt xuống. Tèo bảo trên ấy chán lắm, toàn trời với mây. Ở dưới này còn có *con cóc với con rùa*.
+can | TE.dung.khoc | Tèo bảo Tèo có khóc đâu. Tại mực in nó cay. Rồi Tèo đi rửa sạch bùn ở khoang chân trái, *treo rèm*, cho con cóc một cái ghế.
+BC132~sang trung | NV122.dung.vui@.3*1.1 TR.dung.th@-1.0 | Còn quái vật thì ba hôm sau rơi về đúng bãi rác. Nó hiền rồi. Hóa ra nó chỉ là một cái máy *bị bỏ đói mười năm*. Bác trưởng thôn cho nó ăn đúng giờ, rác nào ra rác nấy. ~AT044@2:-3
+can | NV122.noi.vui*1.2 | {QUAI} Vỏ chai để riêng. Vỏ chuối để riêng. Cảm ơn bà con.
+BC126~trua rong | NV121.vay.vui@0 | Con robot thì làm việc cho cả huyện. Kê lại cầu, dựng lại cột điện, phơi thóc. Muốn nó đi đâu, chỉ cần tới gần giờ cơm, *mở vung nồi ra*. ~AT205@3:-5
+trung | BR.dung.buon@-.4 =Ghế_nhựa@.6 | Chỉ có bà bán nước là hơi buồn, vì mất bóng mát. Robot thấy thế, chiều nào cũng ghé qua, *đứng che cho bà một lúc*. Đứng bằng hai chân, đàng hoàng.
+can | BI.noi.cm | Bi nghĩ ra một điều. Đi cùng nhau không cần giống nhau, không cần nghe lời nhau. Chỉ cần *đói cùng lúc*, và biết là có người đang đợi cơm.
+BC133~chieu trung | BI.dung.ct@-.5 MI.dung.ct@.4 | Mọi chuyện thế là êm đẹp. Bi leo lên ghế đầu, bật ngửa ra, gác chân, hô: "Robot, *tiến lên*!" ~AT205@6:-3 +.4s
+can | BI.dung.nn^hoi | Robot đứng im. ~AT209@.6:-2 +.6s
+can | TI.noi.gi | {TI} Báo nào cũng viết về chân trái! Thế còn chân phải thì sao?
+DR~chieu thap | NV121.ngoi.buon@0 | Từ dưới sâu, có tiếng *khoanh chân lại*. Lần này thì bên phải. ~AT209@1:0 +.8s
+SN~chieu trung | BI.vay.ct@-.9 MI.vay.vui@0 TE.vay.ct@.9 | [[ket:PHIM DÀI: NẾU BI… THÌ]] Còn bạn, nếu cùng lái robot, bạn nhận làm bộ phận nào? Đăng ký kênh, rồi xem tiếp phim bên cạnh nhé. +7s
