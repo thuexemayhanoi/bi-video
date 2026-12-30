@@ -23,8 +23,8 @@ Bảng này do máy đọc thư mục mà viết ra. "Dài" là độ dài thậ
 | 15 | 046 | Nếu Bi Dịch Chuyển Tức Thời Thì Lần Nào Cũng Rơi Vào Chuồng Gà | có | có | có | có | 10:45 |
 | 16 | 075 | Nếu Bi Đến Năm 3026 Thì Bị Trưng Trong Bảo Tàng | có | có | có | có | 11:01 |
 | 17 | 054 | Nếu Bi Nuôi Rồng Con Thì Quán Bún Khỏi Mua Gas | có | có | có | có | 10:32 |
-| 18 | 081 | Nếu Người Ngoài Hành Tinh Bắt Bi Thì Hôm Sau Họ Xin Trả Lại | có | chưa | chưa | chưa |  |
+| 18 | 081 | Nếu Người Ngoài Hành Tinh Bắt Bi Thì Hôm Sau Họ Xin Trả Lại | có | có | có | có | 10:52 |
 | 19 | 011 | Nếu Bi Thành Siêu Nhân Thì Cả Làng Chỉ Nhờ Đuổi Gà | có | có | có | có | 10:35 |
 | 20 | 002 | Nếu Bi Biết Tàng Hình Thì Cả Làng Chỉ Thấy Đôi Dép Tổ Ong | có | có | có | có | 10:11 |
 
-Đã dựng xong 19/20 phim lô 1. Video MP4 gửi riêng, không nằm trong repo.
+Đã dựng xong 20/20 phim lô 1. Video MP4 gửi riêng, không nằm trong repo.
