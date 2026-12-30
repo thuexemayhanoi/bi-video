@@ -14,8 +14,8 @@ Bảng này do máy đọc thư mục mà viết ra. "Dài" lấy theo phụ đ�
 | 6 | 087 | Nếu Bi Bị Hút Vào Trò Chơi Điện Tử Thì Hết Mạng Vì Vấp Dép | có | có | có | có | 11:05 |
 | 7 | 021 | Nếu Nhà Vô Địch Hạng Nặng Dạy Bi 10 Năm Boxing Thì Đối Thủ Thua Vì Cái Ngáp | có | có | có | có | 11:02 |
 | 8 | 001 | Nếu Bi Biến Thành Khổng Lồ Thì Một Cái Ngáp Bay Cả Mái Chợ | có | có | có | có | 10:56 |
-| 9 | 041 | Nếu Bi Vào Trường Phép Thuật Thì Đũa Phép Là Đũa Quán Bún | có | chưa | chưa | chưa |  |
-| 10 | 031 | Nếu Trương Tam Phong Dạy Bi Võ Công Thì Đứa Chậm Nhất Lại Thắng | có | chưa | chưa | chưa |  |
+| 9 | 041 | Nếu Bi Vào Trường Phép Thuật Thì Đũa Phép Là Đũa Quán Bún | có | có | có | có | 10:54 |
+| 10 | 031 | Nếu Trương Tam Phong Dạy Bi Võ Công Thì Đứa Chậm Nhất Lại Thắng | có | có | có | có | 10:16 |
 | 11 | 091 | Nếu Bi Ăn Cơm Kiểu Thánh Gióng Thì Cả Làng Hết Gạo | có | chưa | chưa | chưa |  |
 | 12 | 069 | Nếu Bi Lái Robot Khổng Lồ Ghép Từ 5 Xe Máy Thì Không Ai Chịu Làm Chân | có | có | có | có | 10:07 |
 | 13 | 032 | Nếu Bi Biết Khinh Công Thì Mẹ Thuê Đi Hái Dừa | có | chưa | chưa | chưa |  |
@@ -27,4 +27,4 @@ Bảng này do máy đọc thư mục mà viết ra. "Dài" lấy theo phụ đ�
 | 19 | 011 | Nếu Bi Thành Siêu Nhân Thì Cả Làng Chỉ Nhờ Đuổi Gà | có | có | có | có | 10:27 |
 | 20 | 002 | Nếu Bi Biết Tàng Hình Thì Cả Làng Chỉ Thấy Đôi Dép Tổ Ong | có | có | có | có | 10:03 |
 
-Đã dựng xong 11/20 phim lô 1. Video MP4 gửi riêng, không nằm trong repo.
+Đã dựng xong 13/20 phim lô 1. Video MP4 gửi riêng, không nằm trong repo.
