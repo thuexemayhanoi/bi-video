@@ -14,3 +14,8 @@ import VT2 from './vat-2.js';
 import VT3 from './vat-3.js';
 export const vatDai={...VT1,...VT2,...VT3};themVat(vatDai);
 export const anhDai=()=>null;
+import {CANH} from '../boi-canh.js';
+import CA1 from './canh-1.js';
+import CA2 from './canh-2.js';
+import CA3 from './canh-3.js';
+export const canhDai={...CA1,...CA2,...CA3};Object.assign(CANH,canhDai);

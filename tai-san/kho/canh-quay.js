@@ -16,7 +16,7 @@ export function canhQuay(ten,o={}){const c=typeof ten==='string'?CANH[ten]():ten
  const tr=!!troi;return{sc,cam,c,tam:new THREE.Vector3(K[3],K[4],K[5]),may:{R:tr?10:6.2,tam:[0,tr?1:1.2,tr?-2.4:-.6],xa:26,mo:.06,...may,...(o.may||{})}};}
 const mk=(d,M,c,them={})=>({anh:c.toDataURL('image/webp',.88),nan:0,co:[0,0,0],day:0,roi:null,mau:99,...them});
 export function giai(sc){const g=new Set();sc.traverse(m=>{if(m.isMesh)g.add(m.geometry);});}
-export const BC=(d,M,o={})=>{const q=canhQuay(d.ten,o);if(o.bi!==false){const b=biMau();b.g.position.set(o.bx??.0,0,o.bz??.55);b.g.rotation.y=.12;q.sc.add(b.g);}const e=M.chup(q.sc,q.cam,{N:o.N||9,...q.may});return mk(d,M,e,dem(q.c.g));};
+export const BC=(d,M,o={})=>{const q=canhQuay(d.ten,o);if(o.bi!==false){const b=biMau();b.g.position.set(o.bx??.0,0,o.bz??.55);b.g.rotation.y=.12;q.sc.add(b.g);}const e=M.chup(q.sc,q.cam,{N:o.N||9,...q.may});let nan=0;q.c.g.traverse(m=>{if(m.isMesh){const p=m.geometry.attributes.position.array;for(let i=0;i<p.length;i+=7)if(!isFinite(p[i]))nan++;if(!isFinite(m.position.x+m.position.y+m.position.z))nan++;}});return mk(d,M,e,{...dem(q.c.g),nan});};
 export const MAUDO='#ff2d2d';
 const NUI='Đường làng';
 export const BK2={
