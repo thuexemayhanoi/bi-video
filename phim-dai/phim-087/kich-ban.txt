@@ -1,0 +1,143 @@
+phim: 87
+ten: Nếu Bi Bị Hút Vào Trò Chơi Điện Tử Thì Hết Mạng Vì Vấp Dép
+tieude: Nếu Bi Bị Hút Vào Trò Chơi Điện Tử Thì Hết Mạng Vì Vấp Dép 🎮 Phim Hài 3D Bi Đến Rồi
+mota: Bi trốn ngủ trưa để chơi máy điện tử cũ của bố, và bị hút thẳng vào trong. Ba mạng, không có nút dừng, trùm cuối là một đĩa rau luộc. Mà người cầm máy ở bên ngoài lại là Mít, đứa em chơi dở nhất nhà.
+tukhoa: bị hút vào game, trò chơi điện tử, nếu bi thì, bi đến rồi, phim hoạt hình 3d, hoạt hình hài hước, anh em, xuyên không vào game, viễn tưởng, giả tưởng hài, hoạt hình việt nam, phim dài hoạt hình, trùm cuối
+hashtag: #BiDenRoi #NeuBiThi #TroChoi #HoatHinh3D
+ghim: Nếu bị hút vào game, bạn muốn AI là người cầm máy cho mình? 🎮
+bia: THUA/VÌ DÉP
+bia_khung: BC107 trung | NV104.dung.xiu@.2,.2*1.2 DC245@1.05,.3,38*.62
+bia_lech: .2
+bia_gan: 1.0
+# mo NH005
+BC107 rong+ nen=AT194 | NV104.chay.vui@0^di.7 DC262@1.3 | [[nhan:Nhân vật tưởng tượng, giọng AI]] Đây là trận đấu cuối cùng. Người anh hùng đã qua bốn màn chơi, đã hạ một đội quân nấm, đã thắng cả *trùm rau luộc*. ~AT179@1:-6
+trung | NV104.chay.vui@0^di.5 DC263@1.4,-.4*.8 | Cửa ra ở ngay kia rồi. Còn mười bước. Còn năm bước. Còn *ba bước*. Khán giả nín thở.
+trung! | BI.dung.nn@0/-.75^nam *bui | Oạch! ~AT044@.3:0 ~AT048@.5:-2 +.3s
+trung | DC245@0,0,38*1.1 | Trên đường đi có một chiếc dép tổ ong. Của ai không biết. Vứt *đúng giữa đường*.
+rong! | DC260@0,-.9*1.3 NV104.dung.xiu@-1.7,.4^nam | Từ trên trời, hai chữ to như hai cái nhà rơi xuống. ~AT195@.1:0 ~AT053@2:-1 !!THUA RỒI!
+can | BI.dung.ng@0 | Người anh hùng nằm sấp, nhìn chiếc dép. Người anh hùng nhận ra chiếc dép. Đấy là *dép của mình*. +.6s
+==! NẾU BI BỊ HÚT VÀO TRÒ CHƠI/THÌ… HẾT MẠNG VÌ VẤP DÉP
+== CÁI MÁY CÓ HAI NÚT "CÓ"
+# vd NH014
+PK~trua trung | BO.dung.th@-.5 BI.dung.nn@.6 =Hộp_đồ_nghề@0,.3*.8 | Chuyện bắt đầu từ cái hộp bụi trong kho của bố. Bên trong là một máy điện tử đời cũ. Nút bấm mòn vẹt. Nút "Dừng" thì mất, bố thay tạm bằng *cái cúc áo*.
+can | BO.noi.th | {BO} Hồi bé bố phá đảo cái này rồi đấy. À không. Gần phá đảo.
+PK~trua trung | ME.chi.gi@-.7 BI.dung.ng@.7 | Mẹ ra lệnh: ngủ trưa xong mới được chơi. Bi nằm xuống. Bi nhắm mắt. Bi ngáy. Ngáy to quá nên mẹ biết ngay là *ngáy giả*. ~AT142@8:-5
+PK~trua trung | BI.dung.sm@0 =Tivi@0,-.5*1.2 | Mẹ vừa đi khỏi, Bi đã ngồi trước ti vi. Màn hình hiện một dòng chữ: "Bạn có muốn chơi không?" Bên dưới có hai nút. Nút thứ nhất là Có. Nút thứ hai cũng là... *Có*.
+can | BI.dung.nt^hoi | Người khác thì sẽ thấy hơi lạ. Bi thì thấy *tiện*. Đỡ phải nghĩ. Bi bấm. ~AT120@7:-3
+trung! | HU069@0 *chop | Cái màn hình phồng lên như bong bóng. Nó hít một hơi. Tóc Bi bị hút vào trước, rồi tới mũi, rồi tới bụng. Vướng cái bụng một tí, rồi... *tọt*! ~AT179@1:-1 ~AT190@8.5:0
+PK~trua trung | MI.nhin.nn@-.4 DC261@.7*1.2 | Mít ngủ dậy, đi ra. Anh Bi đâu mất rồi. Trên sàn còn cái tay cầm, dây vẫn *đung đưa*. Trên màn hình có một đứa bé bằng ô vuông, tóc dựng, đang đấm vào kính.
+can | MI.dung.nt | Mít nhìn đứa bé ấy. Mít nhìn chiếc dép ở cửa. Mít nói: "*Anh Bi to thế, chui vào kiểu gì nhỉ?*"
+BC107 rong+ nen=AT194 | NV104.lui.nn@0 DC263@1.5,-.4 | Còn Bi thì đứng giữa một thế giới toàn khối vuông. Cây vuông, mây vuông, mặt trời cũng vuông. Bi hốt hoảng sờ lên mặt mình. Mặt mình... à, *từ trước tới giờ vẫn vuông*. ~AT194@.1:-6
+trung nen=AT194 | BI.dung.nn@-.6 NV104.dung.nn@.7 | Lạ một điều là, từ ngoài nhìn vào thì Bi là một mớ ô vuông. Còn từ trong này, Bi nhìn mình thì *vẫn thấy mình bình thường*. Chỉ có điều là hai cái chân... không nghe lời nữa.
+trung nen=AT194 | DC263@0*1.4 | Một giọng nói vang lên từ trên trời, đều đều như cô tổng đài. "Bạn có ba mạng. Hết ba mạng thì *chơi lại từ đầu*. Trò chơi không có nút dừng."
+trung nen=AT194 | BI.nhin.nt@0^xoay | Bi thử đi một vòng xem có lối ra không. Đi hết cái đồi thì lại thấy *đúng cái đồi ấy*. Đám mây trôi qua, lát sau nó lại trôi qua. Người làm trò chơi này chắc cũng lười như Bi.
+can | BI.noi.so@0 | Bi hỏi: "Thế nếu người cầm máy bỏ đi thì sao ạ?" Cái giọng im một lúc rồi đáp: "Thì bạn *ở lại đây*. Ở đây cũng vui. Có nhạc."
+can | BI.dung.cm@0 | Bi yên tâm. Người cầm máy thì chắc là bố. Bố giỏi. Bố gần phá đảo cơ mà. Rồi trên trời hiện ra dòng chữ: "Người chơi số một: *Mít*." +.4s
+can! | BI.dung.xiu | Mít là đứa từng chơi trò xếp hình mà... *thua trước khi khối đầu tiên rơi xuống*. ~AT195@.5:-3 !!MÍT Á?
+== MÀN MỘT: LÍNH NẤM CHỜ MÃI
+# rac NH014
+trung | BI.dung.so@0^run | Bi chắp tay lạy ông mặt trời vuông. Bi hứa từ nay ngủ trưa đủ giấc. Ông mặt trời không nói gì. Ông mặt trời hiện lên dòng chữ: "*Mời người chơi bấm nút bất kỳ*."
+BC107 trung! nen=AT194 | BI.BK214.nn@0 | Mít cầm máy. Mít bấm nút đi tới. Bi đi lùi. Mít bấm nhảy. Bi *cúi chào*. Mít bấm lung tung cả bốn nút. Bi vừa nhảy vừa chào vừa đi lùi. ~AT120@1:-5 ~AT120@3:-5 ~AT120@5:-5
+PK~chieu can | MI.noi.nt | {MI} Ơ, cái nút này để làm gì nhỉ?
+BC107 rong nen=AT194 | NV104.BK214.gi@-.8 NV103.dung.gi@1.3 | Phía trước là một đội lính nấm, mặt mũi hung dữ. Chúng nó xông lên, hò hét. Mà Bi thì vẫn đang... *nhảy tại chỗ*. Bốn mươi cái liền. ~AT179@3:-7
+trung nen=AT194 | NV103.dung.nt@0 | Lính nấm đứng lại đợi. Đợi một phút. Đợi năm phút. Có đứa ngồi xuống. Có đứa lấy bài ra đánh. Có đứa hỏi bạn: "Hay hôm nay *nó không đánh mình nữa*?"
+trung nen=AT194 | NV103.dung.cm@.5 BI.dung.ng@-1.0 | Bi ngượng quá, vẫy tay chào. Lính nấm vẫy lại. Một đứa còn mời Bi *uống trà đá*. Bi đang định ngồi xuống thì cái chân tự động bật lên.
+trung! nen=AT194 | BI.dung.nn@0/-.5^nghieng *bui | Rồi Mít tìm ra nút đi tới. Bi lao đi vun vút. Tốt lắm! Giỏi lắm! Thẳng tiến! Và rơi thẳng xuống *cái hố đầu tiên*. ~AT179@3:-3 ~AT195@9:0
+trung | HU070@0 DC263@1.3,-.3 | Mất một mạng. Bi nhấp nháy ba cái rồi hiện ra ở chỗ cũ. Trông như *đèn trang trí Tết*. ~AT195@.2:-3
+can | BI.noi.gao@0^song | Bi hét lên trời: "Mít ơi! *Nhảy trước cái hố*! Đừng nhảy trong cái hố!" Nhưng ở bên ngoài, Mít chỉ thấy mồm anh mấp máy, còn chữ hiện ra thì toàn ô vuông.
+PK~chieu can | MI.noi.cm | {MI} Anh Bi đang khen em đấy!
+PK~chieu trung | MI.dung.gi@-.4 DC261@.7*1.2 | Mít cũng tiến bộ. Lần thứ mười, Mít phát hiện ra là phải *nhìn vào màn hình*. Trước đấy nó toàn nhìn vào cái tay cầm.
+BC107 trung nen=AT194 | BI.dung.da@0^nghieng HU070@1.2*.7 | Lần thứ mười lăm, Bi ngã xuống hố thì gặp người quen. Một lính nấm cũng *ngã ở đó*. Hai đứa ngồi dưới đáy hố, chia nhau nửa cái bánh vuông. ~AT195@.3:-6
+BC107 trung! nen=AT194 | NV104.BK213.gao@0 DC262@.9/1.6 | Lần thứ hai mươi mốt thì qua được hố. Rồi tới đoạn phải nhảy lên cho đầu đập vào cái hộp. Đập một cái, ra một đồng xu. Đập mười cái, ra *mười cục u*. ~AT048@5:-3 ~AT048@6.5:-3
+trung nen=AT194 | DC262@0*1.5 | Hết màn một, Bi có mười hai đồng xu và một cái đầu hình... *chùm nho*. Ở đời thì mười hai đồng xu mua được một que kem. Ở đây thì không có kem. ~AT188@1:-7
+can | BI.dung.buon@0 | Bi ngồi bệt xuống. Từ bé tới giờ Bi toàn bảo Mít tránh ra cho anh chơi. Bây giờ thì cả người Bi, cả tính mạng Bi, đang nằm *trong tay nó*. Mà tay nó thì vừa ăn bim bim.
+== MÀN HAI: MẬT KHẨU LÀ GÌ
+# rac NH005
+BC108 rong+ nen=AT194 | NV104.dung.nn@0 | Màn hai là một mê cung. Tường bằng bàn phím, đường cũng bằng bàn phím. Mỗi phím to bằng cái chiếu. Dẫm vào chữ nào thì trên trời *hiện ra chữ ấy*.
+trung | BI.BK214.nn@0 | Cửa ra có khóa. Muốn qua phải gõ đúng mật khẩu. Mít điều khiển Bi chạy lên chạy xuống, dẫm loạn xạ. Trên trời hiện ra: "A, a, a, *gâu*." ~AT120@4:-4 ~AT120@5:-4
+trung nen=AT194 | BI.BK214.nn@0 | Lại dẫm tiếp. Trên trời hiện ra: "Phở, phở, phở, hai bát, *không hành*." Bi tức quá, vì Bi đang đói. ~AT120@2:-5 ~AT120@4:-5
+can | BI.dung.nt@0 | Có một dòng gợi ý: "Mật khẩu là *điều mà bạn không bao giờ chịu nói*." Bi nghĩ mãi. Bi có điều gì không chịu nói nhỉ?
+trung | NV104.BK213.gao@0 | Bi thử: "Con chưa học bài." Sai. Bi nói câu này suốt. Bi thử: "Con ăn vụng." Sai. Câu này *ai cũng biết rồi*. ~AT121@4:-4 ~AT121@9:-4
+PK~chieu can | MI.noi.cg | {MI} Hay là mật khẩu là... Mít xinh nhất nhà?
+BC108 can | BI.BK214.xiu | Mít điều khiển Bi dẫm từng chữ một. Chữ M. Chữ I. Bi cố ghì chân lại, mà chân không nghe lời Bi. Dẫm tới chữ cuối cùng thì... *cửa mở*. ~AT122@8:-1 !!TRỜI ƠI!
+can | BI.dung.gi@0 | Bi bảo đấy là máy hỏng. Chắc chắn là máy hỏng. Nhưng trên cánh cửa còn hiện thêm một dòng: "Nói thêm lần nữa để *nhận quà*."
+can | BI.dung.ng@0 | Bi nhìn trái. Bi nhìn phải. Không có ai. Bi lầm bầm một câu, bé như tiếng muỗi. Một trái tim rơi xuống. Bi được *thêm một mạng*. ~AT188@7:-3
+PK~chieu trung | MI.dung.vui@-.4 DC261@.7*1.2 | Bên ngoài, Mít không nghe thấy gì. Nhưng Mít thấy đứa bé trong màn hình đỏ mặt. Mít cười khúc khích, *chùi tay vào váy*, cầm máy cho chắc hơn.
+== MÀN BA: ĐUA XE VỚI BỐ
+# rac NH014
+PK~chieu trung | BO.dung.nn@-.6 MI.noi.ct@.5 | Bố đi làm về. Mít kể hết. Bố nghiêm mặt lại. Bố không hoảng. Bố xắn tay áo, cầm lấy tay cầm thứ hai, và nói một câu *rất là bố*.
+can | BO.noi.th | {BO} Để bố. Món này bố gần phá đảo rồi.
+trung! | BO.lui.nn@0^xoay=2 *chop | Bố vừa bấm "Có", thì... tọt! *Bố cũng vào luôn*. Trên sàn còn lại đôi dép bố, để ngay ngắn, thẳng hàng. ~AT179@1:-1 ~AT190@3:0
+can | MI.dung.nn | Mít nhìn hai đứa bé vuông trong màn hình. Một đứa tóc dựng, một đứa có ria. Mít lẩm bẩm: "Nhà này... *chui vào hết rồi* thì ai nấu cơm?"
+BC109 rong+ nen=AT194 | DC264@-.8*1.1 NV104.dung.nn@.6 | Màn ba là đường đua trong nhà. Chạy qua gầm sofa, vòng qua chân tủ, leo dốc bằng *quyển từ điển*. Mười hai tay đua, ai về nhất thì được qua. ~AT037@3:-6
+trung nen=AT194 | BO.xemay.th@0 | Bố ngồi lên xe. Bố đội mũ bảo hiểm. Bố chỉnh gương. Bố kiểm tra xăng. Bố kiểm tra lốp. Tiếng còi xuất phát vang lên *từ nãy rồi*. ~AT034@8:-4
+trung! nen=AT194 | BI.dapxe.gao@0 *gio | Mười một xe lao đi như tên bắn. Mít bấm ga, xe Bi cũng phóng. Đâm vào chân ghế. Lùi. Đâm vào *đúng cái chân ghế ấy*. ~AT036@.5:-3 ~AT048@4:-1 ~AT048@7:-1
+trung nen=AT194 | BO.xemay.cm@0 | Còn bố thì đi ba mươi cây số một giờ. Tới khúc cua, bố bật xi nhan. Gặp con kiến qua đường, bố *dừng lại nhường*. ~AT034@5:-8
+can | BI.dung.gi@0 | Bi gào lên: "Bố ơi, đây là *đua xe* mà bố!" Bố bảo bố biết. Bố đang đua đây. Nhưng ở khu dân cư thì chỉ được chạy ba mươi thôi.
+can | BO.noi.cm | {BO} Nhanh một phút, chậm cả đời, con ạ.
+rong! nen=AT194 | DC264@-1.0^nghieng DC264@.3,.4^nghieng DC264@1.4,-.2^nghieng *bui | Phía trước, mười một tay đua chen nhau, húc nhau, vượt nhau ở khúc cua gầm tủ. Rầm! Rầm! Rầm! Cả mười một xe *chất thành một đống*. ~AT048@4:0 ~AT048@4.8:0 ~AT048@5.6:0
+can nen=AT194 | DC264@0*1.3^nghieng | Cả mười một tay đua chui ra, cãi nhau xem lỗi tại ai. Người này bảo tại người kia. Người kia bảo *tại gầm tủ*. Không ai để ý có một bác đi xe máy đang tới.
+trung nen=AT194 | BO.xemay.th@0 *hoa | Hai mươi phút sau, bố đi tới. Bố xuống xe, hỏi thăm từng người, gọi hộ xe cứu hộ. Rồi bố lên xe đi tiếp, bật xi nhan, *về nhất*. ~AT122@8:-2
+can | BI.dung.nn@0 | Bi há hốc mồm. Cả đời Bi chê bố đi xe chậm. Hóa ra chậm cũng là một chiến thuật. Chiến thuật ấy tên là... *về được tới nơi*.
+trung nen=AT194 | BO.xemay.cm@0 =Đèn_giao_thông@1.2 | Nhưng ngay trước cổng màn bốn có một cái đèn đỏ. Bố dừng lại. Bố bảo Bi đi bộ thì cứ sang trước, bố *chờ đèn xanh*. Bi gật đầu, chạy qua cổng.
+== MÀN BỐN: TRÙM RAU LUỘC
+# khung NH003
+BC110 rong! nen=AT194 | NV102.dung.gi@.6*1.2 NV104.lui.so@-1.1 *suong | Màn bốn. Một tòa lâu đài xanh lè, bốc hơi nghi ngút. Trên ngai là trùm cuối. Nó không có sừng. Nó không có nanh. Nó là... *một đĩa rau luộc khổng lồ*. ~AT152@3:-4
+can | NV102.noi.cg | {QUAI} Ha ha ha! Ta là thứ mà ngươi luôn gạt sang bát của em gái!
+trung! | NV102.nem.gao@.6*1.1 BI.chay.so@-.9 | Nó ném rau muống. Nó ném su su. Nó ném cả nước luộc rau, chua chua, có *vắt chanh*. Bi chạy. Mít bấm nút đấm. Bi đấm vào cọng rau. Cọng rau mềm oặt. ~AT138@1:-4 ~AT138@3:-4
+can | NV102.dung.cg | Thanh máu của trùm không giảm một tí nào. Trên trời hiện dòng chữ: "Trùm này *không đánh được*. Trùm này chỉ *ăn được* thôi."
+can | BI.dung.nt@0 | Bi giơ tay: "Dạ cho hỏi, có *trùm gà rán* không ạ?" Cái giọng trên trời trả lời không cần nghĩ: "Có. Nhưng đấy là màn dành cho người đã ăn hết rau."
+can! | BI.dung.so^run | Ăn rau? Cả một đĩa to bằng cái nhà? Bi thà nhảy xuống hố còn hơn. Mà nói tới hố thì... Mít *bấm nhầm nút*. ~AT195@8:0
+trung | HU070@0 DC263@1.3,-.3 | Mất một mạng. Lại lên. Lại trượt vỏ chanh. Mất một mạng nữa. Đếm đi đếm lại, chỉ còn *đúng một trái tim*, và nó đang nhấp nháy. ~AT195@.3:-2 ~AT195@4:-2
+trung nen=AT194 | NV102.dung.cg@.5*1.1 BI.dung.buon@-1.1 | Trùm rau luộc ngồi xuống, gác chân lên. Nó bảo cứ từ từ. Nó đợi Bi *chín năm nay rồi*, ngày hai bữa, bữa nào nó cũng bị gạt sang một bên.
+PK~toi trung | TI.dung.th@-.5 MI.dung.buon@.6 | Đúng lúc ấy thì Tí sang chơi. Tí là tay chơi giỏi nhất xóm. Mít mừng quá, đưa tay cầm cho Tí. Tí bẻ ngón tay răng rắc: "Dễ. *Xem anh đây*."
+BC110 trung! nen=AT194 | BI.chay.gao@0^nhay *gio | Tí chơi hay thật. Bi bay, Bi lộn, Bi lướt như gió. Lần đầu tiên trong đời, Bi thấy mình... *dẻo*. Tới trước mặt trùm, vẫn thua. Vì Bi nhất định *không chịu há mồm*. ~AT179@1:-4 ~AT195@9:-1
+PK~toi can | TI.noi.gi | {TI} Game này lỗi rồi! Chơi ba lần không qua. Chán! Anh về đây.
+can | MI.dung.buon | Tí đặt tay cầm xuống. Trong màn hình, thế giới tối đi một góc. Mít vội cầm lên, *góc ấy sáng lại*. Mít hiểu rồi. Mít không dám bỏ tay ra nữa, kể cả lúc mũi ngứa.
+PK~toi trung | TE.dung.nt@-.5 MI.dung.buon@.6 | Tèo cũng thử. Tèo bấm nhanh như gõ mõ. Được năm lần thì Tèo ngáp, bảo mai chơi tiếp. Tèo giơ tay định *rút phích điện*. ~AT045@6:-8
+can! | MI.noi.gao | {MI} Đừng! Anh Bi ở trong đấy!
+can | TE.dung.nt | Tèo cười. Tèo bảo làm gì có chuyện đó. Rồi Tèo cũng về. Những người chơi giỏi về hết. Trong phòng còn lại mỗi *đứa chơi dở nhất*. +.6s
+== LẦN THỨ HAI TRĂM
+# khung NH008
+PK~toi trung | MI.ngoi.buon@-.3 DC261@.7*1.2 | Mít kéo cái ghế nhựa lại gần ti vi. Trời đã tối. Mẹ đi chợ đêm chưa về. Mít cầm lấy tay cầm. Ngón tay cái của nó *đỏ ửng* rồi.
+can | MI.dung.gi | Mít thử một mẹo. Mít lè lưỡi ra lúc bấm. Bố bảo lúc sửa xe khó, bố cũng *lè lưỡi*. Đúng là đỡ hơn thật. Lần này đi được thêm ba bước.
+BC107 trung! nen=AT194 | BI.dung.da@0/-.75^nam *bui | Lần thứ chín mươi. Ngã. Lần thứ một trăm. Ngã. Lần một trăm mười. Rơi hố. Lần nào cũng phải chơi lại từ đầu. Lần nào Mít cũng bấm "Có", rồi *hít mũi một cái*. ~AT195@2:-3 ~AT195@4:-3 ~AT195@7:-3
+trung nen=AT194 | BI.dung.buon@-.7 DC262@.9*1.2 | Bi thương em quá. Bi nghĩ ra một cách. Bi ôm hết số đồng xu, xếp xuống đất thành chữ, để Mít nhìn thấy từ trên cao. Chữ là: "*Mít nghỉ đi*." ~AT188@6:-6
+PK~toi can | MI.dung.khoc | Mít đọc. Mít đánh vần từng chữ một. Rồi Mít lắc đầu, hai cái bím tóc *quật qua quật lại*.
+can | MI.dung.khoc | Nước mắt rơi xuống tay cầm. Mít lau bằng tay áo, rồi *bấm tiếp*. Vì sợ mờ mắt thì anh lại rơi xuống hố.
+can | MI.noi.khoc | {MI} Không! Hôm bé em bị lạc ở chợ, anh có nghỉ đâu.
+BC107 can nen=AT194 | BI.dung.khoc@0 | Bi đứng lặng. Hôm ấy Bi đi tìm em từ trưa tới tối. Bi quên mất rồi. Hóa ra *nó vẫn nhớ*. +.8s
+BC110 can nen=AT194 | BI.dung.th@0 | Bi quệt mũi. Bi quay lại nhìn đĩa rau luộc to như cái nhà. Bi nói: "Thôi được. *Lại đây*."
+# giai NH014
+BC110 trung! nen=AT194 | BI.an.gao@-.7 NV102.lui.nn@.9*1.1 | Bi nhắm mắt, há mồm, cắn một miếng. Khoan. Nó... cũng bình thường. Nó *hơi ngọt*. Bi cắn miếng nữa. Trùm rau luộc la oai oái, tụt mất một vạch máu. ~AT137@2:-3 ~AT137@7:-3
+can | BI.dung.xiu@0 | Nhưng một mình Bi ăn không xuể. Bụng Bi căng tròn, mà bụng vuông thì càng căng càng *thủng góc*. Còn nguyên nửa đĩa nữa.
+can | BI.dung.buon@0 | Bi ngồi phịch xuống, thở không ra hơi. Bi nhìn lên trời, nói nhỏ: "Mít ơi, *anh no quá rồi*. Giá mà có ai ăn hộ anh một miếng."
+BE~toi trung | MI.an.gao@0 =Bàn_ăn@0,.6*.8 | Ở bên ngoài, Mít chạy vào bếp. Trên bàn có đĩa rau luộc mẹ để phần cơm tối. Mít cũng ghét rau y như anh. Mít bê ra trước ti vi, *nhắm mắt nhắm mũi* mà nhai. ~AT137@6:-2
+BC110 trung! nen=AT194 | NV102.dung.xiu@.3*1.1 *sao | Mít nuốt một miếng, trùm mất một vạch. Bi nuốt một miếng, trùm mất vạch nữa. Anh ở trong, em ở ngoài, hai đứa *ăn thi với nhau*. ~AT053@7:-2
+can | NV102.noi.vui | {QUAI} Ợ... Lần đầu tiên... có người ăn hết ta... Cảm ơn hai cháu.
+trung! | *hoa *sao DC262@0*1.4 | Trùm rau luộc tan thành một trận mưa đồng xu. Cánh cửa cuối cùng mở ra. Ánh sáng rực rỡ. Cửa ra! Mít bấm nút chạy! ~AT122@.5:0 ~AT188@3:-4 !!THẮNG RỒI!
+BC107 trung! nen=AT194 | BI.chay.vui@0^di.6 *gio | Còn mười bước. Còn năm bước. Còn ba bước. Các bạn có nhớ *đoạn này* không? ~AT179@.5:-4
+trung | DC245@0,0,38*1.1 | Đúng rồi. Chiếc dép. Ở ngoài đời, ngày nào Bi cũng đá dép mỗi nơi một chiếc. Mẹ vấp, bố vấp, Mít vấp. Hôm nay thì *tới lượt Bi*. +.4s
+can! | BI.dung.so | Bi hét lên. Mít thấy rồi! Mít cuống cuồng. Nhảy? Không kịp. Đấm? Không được. Trên tay cầm còn một nút, bé tí, từ sáng tới giờ *chưa ai bấm*. Chính là cái cúc áo của bố.
+trung! | BI.cui.nn@-1.1 DC306@.4,.2 | Mít bấm. Bi *khựng lại*. Bi cúi xuống. Bi nhặt chiếc dép lên. Bi tìm chiếc còn lại. Rồi Bi xếp hai chiếc cạnh nhau, ngay ngắn, sát mép tường. ~AT120@.5:-2 +.5s
+can | BI.dung.cm@0 | Lính nấm chạy ra xem. Mười một tay đua cũng ra xem. Cả thế giới vuông vây quanh một thằng bé *đang xếp dép*. Có đứa cầm bút ghi chép.
+rong! | *hoa *sao *chop DC421@0*1.2 | Cả bầu trời nổ pháo hoa. Giọng nói trên trời lần đầu tiên nghe như sắp khóc: "Hai mươi năm rồi. *Cuối cùng cũng có người cất dép*." ~AT122@.2:0 ~AT135@2:-3 !!QUA MÀN!
+== QUÊN AI ẤY NHỈ
+# ket NH008
+PK~toi trung! | HU069@-.2 MI.lui.nn@1.0 *chop | Ti vi phồng lên, hắt hơi một cái. Hắt xì! Bi văng ra, lăn ba vòng, *dừng lại dưới chân em*. ~AT021@2:0 ~AT190@3:-1
+trung | BI.om.cm@-.25 MI.om.khoc@.25 | Hai anh em ôm nhau. Bi định nói cảm ơn. Bi định nói một câu thật hay. Cuối cùng Bi chỉ nói: "*Mồm em có rau kìa*."
+can | MI.noi.ct | {MI} Mồm anh cũng có!
+can | BI.dung.ng | Bi nhớ ra một món nợ. Bi ngó quanh xem có ai không, rồi nói thật nhanh, thật nhỏ: "Mít xinh nhất nhà." Mít bắt anh *nói lại cho to*. Bi bảo hết mạng rồi.
+PK~toi trung | BI.dung.cm@-.5 MI.ngu.cm@.5^zz | Rồi Mít dựa vào vai anh, ngủ mất. Tay vẫn cầm chặt cái tay cầm. Chơi dở thì dở thật. Nhưng cả ngày hôm nay, nó là người *duy nhất không bấm nút bỏ cuộc*. ~AT142@8:-9
+can | BI.dung.cm | Tí chơi giỏi, Tí về từ lần thứ ba. Mít chơi dở, Mít ở lại tới lần thứ hai trăm. Bi nghĩ, hóa ra muốn qua màn thì *không cần đứa giỏi*. Cần cái đứa lì.
+PK~toi trung | BI.cui.cm@-.4 DC306@.6*1.2 | Bi bế em vào giường. Đi qua cửa, Bi dừng lại, xếp dép cho cả nhà. Dép mẹ, dép Mít, dép mình. Còn một đôi nữa, rất to, *để thẳng hàng từ lúc nào*.
+can | BI.dung.nt^hoi | Bi nhìn đôi dép ấy. Bi thấy hình như mình quên cái gì. Quên cái gì ấy nhỉ? Thôi, *mai nhớ sau*.
+BE~toi trung | ME.dung.nt@-.6 BI.ngoi.cm@.6 =Bàn_ăn@0,.3*.9 | Mẹ về. Mẹ dọn cơm. Bốn cái bát, mà có ba người. Mẹ đếm lại lần nữa. Mẹ hỏi: "Ơ, *bố đâu*?" +.4s
+can! | BI.dung.nn | Hai đứa nhìn nhau. Hai đứa quay ra nhìn cái ti vi. !!BỐ!
+BC109 trung nen=AT194 | BO.xemay.cm@0 =Đèn_giao_thông@1.2 | Trong màn hình, bố vẫn ngồi trên xe, thẳng lưng, hai tay trên ghi đông. Cái đèn đỏ ấy bị hỏng. *Từ năm một nghìn chín trăm chín mươi chín*. ~AT034@8:-6
+can | BO.dung.cm | Bên cạnh bố, mười một tay đua cũng xếp hàng ngay ngắn, *ai cũng bật xi nhan*. Bố dạy hết rồi.
+can | BO.noi.cm | {BO} Chắc sắp xanh rồi.
+PK~toi trung | ME.dung.th@-.3 DC261@.7*1.2 | Mẹ thở dài. Mẹ lau tay vào tạp dề. Mẹ cầm lấy tay cầm. Ngón tay mẹ bay trên bốn nút, *không ai nhìn kịp*. Năm màn. Mười một giây. ~AT120@5:-5 ~AT122@9:0
+trung! | BO.lui.nn@-.4 ME.dung.th@.6 *chop | *Tọt!* Bố rơi ra giữa phòng, vẫn trong tư thế ngồi xe máy. Bố nhìn quanh, câu đầu tiên bố hỏi là: "*Xanh rồi à?*" ~AT190@.1:0
+can | ME.noi.ct | {ME} Hồi trẻ, mẹ phá đảo cái máy này. Bố con thua mẹ nên mới phải cưới đấy.
+SN~chieu trung | BI.vay.ct@-.5 MI.vay.vui@.5 | [[ket:PHIM DÀI: NẾU BI… THÌ]] Còn bạn, nếu bị hút vào trò chơi, bạn muốn ai cầm máy cho mình? Đăng ký kênh, rồi xem tiếp phim bên cạnh nhé. +7s
