@@ -1,0 +1,160 @@
+phim: 51
+ten: Nếu Cục Nhầy Đen Ở Trọ Trong Áo Bi Thì Nó Phải Đi Học Thay
+tieude: Nếu Cục Nhầy Đen Ở Trọ Trong Áo Bi Thì Nó Phải Đi Học Thay 🖤 Phim Hài 3D Bi Đến Rồi
+mota: Tay áo của Bi tự giơ lên phát biểu, còn Bi thì đang ngủ. Trong áo có một cục nhầy đen tên Than, từ vũ trụ xuống đòi làm bá chủ. Nhưng đã ở trọ thì phải trả tiền trọ: quét nhà, làm bài, đi học thay. Rồi tàu đón Than hạ cánh, và cục nhầy phải chọn giữa một hành tinh với một bát bún có ghi tên mình.
+tukhoa: cục nhầy đen, áo biết nói, nếu bi thì, bi đến rồi, phim hoạt hình 3d, hoạt hình hài hước, phim viễn tưởng hài, người ngoài hành tinh, đi học thay, hoạt hình việt nam, phim dài hoạt hình, truyện giả tưởng, gia đình, bún mắm tôm
+hashtag: #BiDenRoi #NeuBiThi #HoatHinh3D #PhimHaiHuoc
+ghim: Nếu cái áo của bạn biết nói, câu đầu tiên nó mắng bạn sẽ là gì? 🖤😂
+bia: ÁO BIẾT NÓI/ĐI HỌC THAY
+bia_khung: LH trung | TP010.BK205.nguu@-.1 NV087@.82,.5*.8
+bia_luc: .3
+bia_lech: .19
+bia_gan: 1.22
+# mo
+LH rong+ | CG.chi.cm@-1.7,-.6 NV082@.9,-.7*.9 BI.ngu.nguu@.2,.9^zz | [[nhan:Nhân vật tưởng tượng, giọng AI]] Tiết toán, cô giáo hỏi một câu khó tới mức cái quạt trần cũng *ngừng quay* để nghĩ.
+LH trung | CG.noi@0 | {CG} Chín trăm chín mươi chín nhân với bảy bằng mấy? Em nào xung phong?
+can | BI.ngu.nguu^zz | Cả lớp cúi xuống tìm bút. Còn Bi thì ngủ. Bi ngủ có tiếng, có nhạc, có cả *nước miếng*.
+trung! | TP010.BK205.nguu@0 | Thế mà tay áo của Bi giơ lên. Tay áo giơ thẳng, năm ngón xòe đều, *lịch sự chưa từng thấy*. ~AT184@.2:-3 !!TAY AI ĐÂY?
+can | TP010.ngu.nguu^song | {THAN} Thưa cô, sáu nghìn chín trăm chín mươi ba. Câu này trẻ con hành tinh tôi học từ hồi còn trong trứng.
+rong | NV082.nn@-.6,-.3 CG.lui.nn@1.6,-.5 | Cả lớp quay lại. Môi Bi không hề động đậy. *Cái áo* vừa trả lời. ~AT144@.4:-4
+trung | TI.dung.so@-.6 TP010.ngu.nguu@.6^zz | {TI} Bi ơi... áo cậu... nó biết tính nhẩm kìa!
+can! | TP010.dung.nn | Bi giật mình tỉnh dậy, vỗ vỗ cái áo: "Suỵt! Đã bảo ở lớp thì *nói nhỏ thôi* mà!" ~AT184@.3:-4
+==! NẾU CỤC NHẦY Ở TRỌ TRONG ÁO BI/THÌ… NÓ ĐI HỌC THAY
+== KHÁCH TRỌ TỪ TRÊN TRỜI
+# vd
+BC094~sao rong- nen=AT020 | DC244@0,-.6/2.2*1.2^roi3 HU032 | Chuyện bắt đầu từ ba đêm trước. Một giọt nước to bằng cái xe lam rơi từ trên trời xuống, rơi đúng *sau chuồng gà* nhà ông hàng xóm. ~AT139@1.6:-2 ~AT183@1.8:-4
+BC094~sao trung | DC244@.9,-.5*1.1 NV087@-.5,.2 | Cửa giọt nước bật ra. Bước xuống là một cục đen thui, bóng loáng, mắt tròn như hạt nhãn. Việc đầu tiên nó làm là *đội cái nón lá* của ông hàng xóm. ~AT184@.3:-3
+can | NV087^song | {THAN} Hỡi loài người! Ta là Than! Ta tới để làm bá chủ hành tinh này!
+trung | NV087@-.8 %Gà_trống_và_gà_mái@.7*1.4 | Loài người đi ngủ hết rồi. Chỉ có con gà trống mở một mắt ra nhìn. Rồi con gà nhắm lại, *không thèm gáy*. ~AT166@4:-7
+trung | NV087@0 HU058@0 | Than có một tài: bám vào áo ai là *điều khiển được người đó*. Nên việc đầu tiên của một bá chủ là đi tìm một cái áo.
+NX~dem rong | =Dây_phơi@0,-.4*1.2 NV087@-1.2,.4^di.6 | Áo ông hàng xóm thì toàn mùi dầu gió. Áo bà bán cá thì khỏi phải nói. Than thử cái nào cũng *hắt hơi* ba cái. ~AT184@1:-4
+PN~dem trung | BIN.ngu.nguu@-.7^zz NV087@.9,.3 =Tủ_quần_áo@2.0,-.9 | Cuối cùng nó chui vào phòng Bi. Trên ghế có một cái áo vàng, mặc bốn hôm chưa giặt, *ấm như ổ bánh mì*. ~AT149@.3:-7
+BC093 trung | NV087^phu@-.6 DC243@.9,-.2 | Bên trong túi áo có nửa cái kẹo, ba viên bi, một vé xe buýt cũ. Than nhìn quanh. Than bảo: *phòng này rộng đấy chứ*!
+PN~sang trung! | TP010.lui.nn@0 | Sáng ra Bi mặc áo vào. Cái áo... *mặc lại Bi*. ~AT184@.2:-2 !!Ủa?
+can | TP010.dung.nn^song | {THAN} Nghe đây, cậu bé! Từ giờ thân xác này là của ta! Chúng ta sẽ chinh phục cả thế giới!
+can | TP010.dung.bn | Bi ngáp một cái dài bốn giây. Rồi Bi hỏi đúng một câu: "Thế anh có biết *làm bài tập về nhà* không?" ~AT141@.2:-6
+trung | TP010.noi.cg@-.5 DC240@.8,.2/.7*1.3 | Than đứng hình. Chinh phục mười hai hành tinh rồi, chưa nơi nào hỏi nó câu ấy. Còn Bi thì đã lấy giấy bút ra, viết: *Hợp đồng ở trọ*. ~AT161@4:-6
+PN can | =Hợp_đồng@0/.9*2.4 | Điều một: ở trong áo thì *phải trả tiền trọ*. Điều hai: không có tiền thì trả bằng việc nhà. Điều ba: cấm chinh phục thế giới trước giờ ăn cơm.
+trung | TP010.BK205.ct@0 | Than ký. Nó ký bằng tay của Bi, nên nhìn từ ngoài vào là Bi *tự ký hợp đồng với chính mình*. ~AT161@.5:-5 ~AT165@4:-6
+== BÁ CHỦ TẬP SỰ
+# rac
+SN~trua rong | TP010.dung.bt@-.3 =Cây_dừa@2.0,-.8 | Than không bỏ cuộc. Nó quyết định huấn luyện Bi thành *chiến binh vũ trụ*. Bài một: vươn tay.
+trung | NL002@0 | [[nhac:ĐỪNG LÀM THEO Ở NHÀ!]] Tay áo dài ra, dài mãi, vượt qua sân, dính chặt vào bức tường gạch, rồi giật một cái là cả người *bay theo*. ~AT184@.3:-2 ~AT031@2:-6
+can | TP010.dung.nn^song | {THAN} Thấy chưa! Với cánh tay này, ta từng kéo sập một mặt trăng!
+PK trung | TP010.ngoi.ct@-1.1^taydai1.9~0 =Quạt_điện@1.5,-.3*1.3 | Bi gật gù, ngồi xuống ghế, vươn tay từ đầu này phòng sang đầu kia phòng, và... *bật cái quạt*. ~AT184@.6:-3 ~AT019@4:-8
+can | TP010.dung.gi^song | {THAN} Cậu dùng cánh tay kéo sập mặt trăng... để bật quạt?
+PK trung | TP010.ngoi.cm@-.4 =Đôi_dép_tổ_ong@1.3,.3*1.5^di.3 =Que_kem@-.2,.5/1.2*1.2 | Không chỉ bật quạt. Bi vươn tay lấy dép, vươn tay lấy kem, vươn tay gãi lưng *từ phía bên kia nhà*. !!TIỆN QUÁ!
+trung | MI.ngoi.nt@-.9 TP010.ngoi.ct@.8^taydai1.2~180 | Mít đang ăn bánh thì thấy một bàn tay từ dưới gầm bàn thò lên, *bốc cái bánh đi*. Mít nhìn theo cánh tay. Cánh tay dài mãi, dài mãi, ra tới tận ngoài hiên.
+can | MI.noi.gi | {MI} Anh Bi! Tay anh đi học thêm ở đâu mà dài thế?
+SN trung | TP010.ngoi.bn@-.5 =Võng@.9,-.2*1.2 | Bài hai: leo tường. Than hô một, hai, ba. Bi leo được nửa mét thì dừng lại, vì trên tường *mát quá*, Bi áp má vào ngủ luôn.
+SN trung | TP010.dung.gi@-.5 %Tương,_chó_của_Bi@.8,.1*1.3 | Bài hai rưỡi: *ánh mắt sát thủ*. Than bảo, nhìn đối thủ thật sâu, cho nó run lên. Bi nhìn con Tương thật sâu. Con Tương nhìn lại. Hai bên nhìn nhau được mười giây.
+trung | TP010.ngu.nguu@-.5^zz %Tương,_chó_của_Bi@.8,.1*1.3^zz | Rồi cả hai cùng *lăn ra ngủ*. Than tính là hòa.
+SN trung | HU059@1.0,-.2 TP010.ngu.nguu@-.4^zz | Tối hôm ấy Than báo cáo về vũ trụ: "Quân số: một. Tinh thần chiến đấu: *đang ngáy*." ~AT142@4:-8
+PC~toi trung | NV087@-.5 DC235@1.1,-.4 | Bài ba, Than tự làm lấy cho nhanh. Nửa đêm nó bò lên cột loa phường, định tuyên chiến với cả hành tinh. ~AT177@3:-5
+can | NV087^song | {THAN} A lô! A lô! Kể từ giờ phút này, thế giới có chủ mới!
+PC~sang trung | NV080@0 | Sáng ra cả phố bàn tán: đêm qua loa phường báo *đổi chủ*, chắc tiệm tạp hóa sang tên cho người khác. Rồi ai đi chợ nấy. ~AT143@5:-8
+PN trung | NV087@-.5^run TP003.ngoi.cm@.7 | Than chui vào túi áo, buồn thiu. Bi thò tay vào, đưa cho nó nửa cái kẹo còn lại. Bi bảo: "Không sao đâu. Em cũng *tuyên bố đi ngủ sớm* mãi mà có ai tin đâu."
+== TIỀN TRỌ HẰNG THÁNG
+# khung
+PK rong | TP010.quet.bn@-.3 ME.dung.nn@1.5 | Rồi tới ngày đóng tiền trọ. Than tưởng Bi quên. Bi quên bài tập, quên khăn quàng, quên cả thứ mấy, nhưng *tiền trọ thì Bi nhớ*.
+trung | TP010.quet.ngu@0^zz | Than phải quét nhà. Người ngoài nhìn vào thì thấy Bi vừa quét nhà *vừa nhắm mắt ngáy*. ~AT142@2:-9
+can | ME.dung.nn | {ME} Trời ơi, con tôi chăm tới mức quét nhà trong lúc ngủ!
+BE trung | TP010.gocua.gi@-.4 =Chồng_bát@.7,.1*1.6^lac | Than rửa bát. Than là cục nhầy, nên bát nào qua tay nó cũng *dính vào tay* luôn. Rửa xong, nó đeo mười hai cái bát như đeo găng. ~AT158@2:-5 ~AT184@4:-5
+can | TP010.dung.gi^song | {THAN} Ta đã đánh bại hạm đội sao Diêm Vương! Thế mà cái nồi khê này... nó không chịu thua!
+PN~toi trung | TP010.viet.nguu@0^zz =Sách_ôn_thi@.9,.2/.6*1.3 | Đêm tới, Than ngồi làm bài tập hộ. Toán thì dễ. Than giải xong *cả quyển sách* trong lúc Bi trở mình một cái. ~AT161@3:-6
+can | TP010.viet.nt | Nhưng tới môn văn thì Than bí. Đề bài ghi: Em hãy *tả mẹ của em*.
+trung | NV087@0 HU003@1.3,-.3*.7 | Cục nhầy không có mẹ. Cục nhầy sinh ra từ một cái giếng dầu trên sao Mộc. Nên Than ngồi trong túi áo, *nhìn mẹ Bi suốt một buổi tối*, rồi ghi lại.
+LH trung | TN.cam.nn@-.6^cam=Bài_kiểm_tra NV082@1.0,-.6*.85 | Hôm sau thầy Nghiêm đọc to bài văn trước lớp. "Mẹ em là *chỉ huy căn cứ*. Vũ khí của mẹ là cái muôi." ~AT160@.5:-5
+can | TN.noi.nn | {TN} "Mẹ đứng gác bếp từ bốn giờ sáng, không ai thay ca. Em đã đi qua mười hai hành tinh, chưa thấy chỉ huy nào ăn sau cùng như mẹ."
+trung | NV082.khoc@-.3 TN.dung.buon@1.6,-.3 | Cả lớp im phăng phắc. Có bạn sụt sịt. Thầy Nghiêm tháo kính ra lau, lau mãi, mà kính thì *đâu có bẩn*. ~AT146@1:-8
+can | TP010.dung.ng | Bi được chín điểm. Bi ngượng quá, vì Bi biết ai viết bài này. *Cái túi áo* thì phồng lên, chắc là đang tự hào. ~AT145@.4:-7
+HL trung | TI.noi.nt@-.6 TP010.lui.so@.6 | {TI} Này, sao từ hôm có cái áo ấy, cậu vừa ngủ vừa giỏi lên thế?
+PN~sang trung | BIN.ngu.bn@-.5^zz NV087@.8,.2 | Rồi tới một buổi sáng mưa phùn, Bi sốt nhẹ, Bi nằm bẹp. Mà hôm ấy lại *kiểm tra một tiết*. Bi nhìn Than. Than nhìn ra cửa sổ, giả vờ không hiểu. ~AT163@6:-6
+can | NV087 | {THAN} Không. Hợp đồng không có điều này. Ta là tướng quân.
+PN can | =Hợp_đồng@0/.5*1.6 | Bi lật mặt sau tờ hợp đồng. Ở góc dưới cùng, chữ bé như con kiến, có ghi: "Khi chủ nhà ốm, *khách trọ đi học thay*." ~AT160@.4:-4 ~AT165@4:-5
+DL~sang trung | =Áo_trắng@-.2/.55*1.5^di1.0^nhay =Cặp_sách@-.75,-.1/.45*1.2^di.45^nhay | Thế là sáng hôm ấy, người ta thấy trên đường làng có một *cái áo đi học một mình*. Áo đeo cặp, áo đi sát lề, gặp người già áo còn cúi chào. ~AT184@1:-5
+trung | NV083.lui@.3 | Mấy cụ ngồi uống trà nhìn theo. Một cụ bảo: "Trẻ con bây giờ *gầy quá*."
+LH trung | CG.cam.bt@-.9^cam=Sổ_liên_lạc NV087@.9,.2 | Vào lớp, cô điểm danh: "Bi?" Cái áo giơ tay: "Có!" Cô ngẩng lên, nhìn cái áo, nhìn vào sổ, rồi *đánh dấu có mặt*. Vì trong sổ cũng đâu có ô nào ghi là "có áo".
+can | NV087^song | {THAN} Thưa cô, cho em nộp bài sớm ạ. Em làm xong từ hôm qua.
+ST trung | NV087@0 NV082@1.5,-.7*.85 | Giờ ra chơi, cả bọn rủ áo bắn bi. Than chưa thua ai trong mười hai hành tinh, thế mà hôm ấy nó *thua sạch mười sáu viên*. Thằng Tèo mười tuổi, tay run run, bắn phát nào trúng phát ấy.
+can | TE.noi.cg | {TE} Áo ơi, áo chơi non lắm. Về bảo bố mẹ áo dạy thêm cho.
+ST~chieu trung | NV087@-.3 =Chổi@.7,.1*1.3^lac | Cuối buổi, tới phiên Bi trực nhật. Than quét lớp, lau bảng, đổ rác, tưới cây. Quét xong nó đứng ngắm cái lớp sạch bong, và nó thấy trong bụng *vui vui*. Nó hoảng quá.
+can | NV087^run | {THAN} Ta... vừa thấy vui... vì quét lớp? Không ổn rồi!
+SC trung | TP010.chay.gao@-1.2^di1.4 =Quả_bóng_đá@1.3,.2/.3^di2.4 | Tới giờ thể dục còn lộ hơn nữa. Bi đuổi theo bóng, còn cái áo thì *chạy nhanh hơn Bi*, kéo Bi đi như kéo diều. ~AT126@.1:-12 ~AT138@.4:-5
+can! | TN.dung.nn^than | Thầy Nghiêm thổi còi. Thầy bảo: thầy đi dạy ba mươi năm, lần đầu thấy một học sinh *bị áo dắt đi*.
+== CẤM MẶC NHẦM
+# rac NH005
+PK trung | ME.dung.nt@-.3^cam=Áo_trắng =Chồng_bát@1.0,-.2 | Rắc rối tới vào chủ nhật. Mẹ hết áo khô, mẹ vớ tạm cái áo của Bi mặc vào nấu cơm. Bi hét lên thì *đã muộn*. ~AT164@2:-8
+trung! | TP011.lui.nn@0 HU058@0 | Than bám ngay vào mẹ. Than nghĩ: người lớn, tay khỏe, có vũ khí. *Đây mới là bá chủ*! ~AT184@.2:-2 !!THÔI XONG!
+BE trung | TP011.noi.gao^song@0 | {THAN} Hỡi cái bếp! Hãy quỳ xuống trước ta!
+trung | TP011.dung.gi@-.4 BO.dung.nn@1.0,-.3 | Mẹ nghe thấy có người nói bằng tay áo của mẹ. Mẹ không sợ ma. Mẹ chỉ hỏi: *ai cho nói to trong lúc nồi đang sôi*?
+can | ME.noi.gi | {ME} Đứa nào ở trong áo, ra đây! Nhặt rau!
+BE trung | TP011.ngoi.ng@-.3 DC239@1.0,.1*1.1 | Và lần đầu tiên trong lịch sử vũ trụ, cục nhầy *bị cái áo điều khiển ngược*. Than nhặt hết hai mớ rau muống, không sót một lá sâu. ~AT166@1:-8
+can | NV087^run | {THAN} Bi ơi... cứu ta... Mẹ cậu mạnh quá... Ta không bá chủ được...
+PN trung | MI.dung.cg@0 =Búp_bê@1.0,.1*1.5 | Hôm sau tới lượt Mít. Mít không mặc nhầm. Mít *mặc cố ý*. Vì Mít cần một người chơi đồ hàng, mà người chơi cùng phải ngồi yên được hai tiếng.
+can | MI.noi.ct | {MI} Than làm em bé nhé. Em bé há miệng ra nào, cháo đây!
+trung | NV087@-.3^run MI.ngoi.ct@.8 | Vị tướng của mười hai hành tinh ăn hết ba bát cháo làm bằng *cát với lá bàng*. Ăn xong còn bị vỗ lưng cho ợ. ~AT166@4:-6
+MN~chieu trung | BO.treo.gao@0 =Hộp_đồ_nghề@1.2,.3 | Thứ hai, tới lượt bố mặc nhầm. Bố đang nói "mái nhà dột, hôm nào bố sửa", thì cái áo đưa bố *lên thẳng mái nhà*. ~AT031@3:-5
+rong! | BO.lui.so@-.6 =Ăng_ten@1.3,-.4*1.3^lac | Than khỏe nhưng Than ẩu. Mái hết dột thật. Nhưng cái ăng ten thì chỉ còn bắt được một kênh: *kênh của người ngoài hành tinh*. ~AT019@4:-4
+can | BO.dung.cg | Bố đứng trên nóc, trong tay còn thừa đúng ba con ốc. Bố bảo: "Đấy, nhà nào chả *thừa ba con ốc*."
+LH~mua trung | TN.dung.da@0 =Ô_che_mưa@1.3,.0*1.4 | Thứ ba trời mưa. Thầy Nghiêm ướt hết, Bi thương thầy, Bi cho thầy *mượn cái áo*. Bi thương người nhưng Bi hay quên. ~AT014@.1:-12
+LH trung! | TN.mua.nn^song@0 NV082.votay.ct@1.6,-.8*.8 | Tiết ấy cả trường nhớ mãi. Thầy Nghiêm vừa giảng định lý, vừa *lộn một vòng trên bục giảng*, vừa hô "nghiêm" bằng hai giọng. ~AT138@3:-5 ~AT143@4:-8
+can | TN.dung.ng | {TN} Hôm nay... chúng ta học... sự bất ngờ trong toán học.
+QB trung | NV087@-.6 DC241@.6,.1*1.3 | Còn một chuyện nữa làm Than quên hẳn chuyện bá chủ. Hôm ấy ở quán bún, Than ngửi thấy một mùi lạ. Nó mở nắp ra. Đó là *hũ mắm tôm*.
+can! | NV087^tim HU011@.9,-.2 | Cả vũ trụ này, hành tinh nào ngửi thấy mùi ấy cũng bỏ chạy. Riêng Than thì đứng im. Hai mắt nó *rưng rưng*. !!YÊU RỒI!
+can | NV087^song | {THAN} Đây... đây là mùi quê ta! Mùi cái giếng dầu nơi ta sinh ra!
+QB trung | NV087@.5 DC241@-.6,.1*1.3^nghieng60 ME.dung.nn@1.9,-.3 | Từ hôm đó, trưa nào Than cũng vét sạch hũ mắm. Khách đến ăn bún đậu phải ăn với *muối*. Mẹ tưởng nhà có chuột to. ~AT158@.8:-6
+trung | TP010.an.ct@-.4 ME.dung.cm@.7 =Tô_bún@.15,.4/.75*1.4 | Mẹ chẳng nói gì. Chỉ có điều, từ hôm ấy, mẹ múc *thêm một bát*, để ở góc bàn, úp cái lồng bàn lên. Bi hỏi thì mẹ bảo: để phần. ~AT129@.1:-14
+== TÀU ĐÓN TỚI RỒI
+# lang NH003
+BC094~sao rong *rung nen=AT020 | DC244@-1.2,-.6*1.1^roi3 DC244@.6,-.9*1.0^roi4 DC244@2.0,-.5*.9^roi5 | Rồi một đêm, sau chuồng gà lại có tiếng *bịch*. Rồi bịch. Rồi bịch nữa. Con gà trống mở mắt ra đếm, đếm tới ba thì nó dọn đồ *sang nhà khác ngủ*. ~AT139@1.2:-2 ~AT139@2.6:-3 ~AT139@3.8:-4
+trung! | NV088@0 | Đồng bọn của Than tới. Một cục đỏ, một cục xanh, một cục vàng. Cục nào cũng *khệnh khạng*.
+can | NV088^song | {QUAI} Than! Một tháng rồi không báo cáo! Hành tinh này chinh phục xong chưa?
+trung | TP010.lui.so@-1.3 NV087@-.2,.3 NV088@1.5,-.4 | Than bò ra khỏi túi áo. Nó đội cái nón lá cho ngay ngắn. Nó ấp úng: "Cũng... cũng *gần xong*. Còn mỗi cái bếp."
+can | NV088^song | {NHI} Thế thì tối nay xong luôn! Mỗi đứa một cái áo, sáng mai cả làng là của ta!
+trung | NV087@-.8^run NV088@1.0,-.1 | Than vội vàng can. Nó bảo: các ngươi chưa biết đâu. Ở đây có một người *tay cầm muôi*, nói một câu là nồi đang sôi cũng phải nín.
+can | NV088^song^chi1 | {QUAI} Ngươi sợ... cái muôi à? Ngươi ở lâu quá, ngươi mềm ra rồi!
+PN~dem trung | BIN.ngoi.buon@-.6 NV087@.7,.2 | Đêm ấy Bi không ngủ. Chuyện này hiếm tới mức *cái đồng hồ* cũng phải dừng lại nhìn. Bi ngồi trên giường, hỏi: "Mai anh đi thật à?"
+can | NV087 | {THAN} Ta là tướng. Tướng thì phải về với quân. Ngủ đi, mai còn tiết toán.
+trung | BIN.ngu.buon@-.6 NV087@.7,.2 | Bi quay mặt vào tường. Than cũng quay mặt vào túi. Hai bên đều giả vờ ngủ. Và đây là lần đầu tiên trong đời, Bi *giả vờ ngủ mà không ngủ được*.
+CH~sang rong | NV080.chay@-.9 NV081.chay@1.5,-.5 HU058@.2 | Sáng hôm sau, chợ loạn. Cứ ba người thì có một người *tay làm một đằng, mồm nói một nẻo*. ~AT143@1:-6 ~AT184@.4:-3 ~AT126@.1:-11
+CH trung | BC.BK214.nn^song@-.3 =Sạp_cá@1.1,-.3 | Cục đỏ bám vào bà bán cá. Nó hô: "Tất cả quỳ xuống!" Bà bán cá giơ tay lên, và theo thói quen ba mươi năm, bà *chặt luôn con cá*, cạo vảy, bỏ túi, thối tiền. ~AT158@4:-5
+can | BC.noi.gao | {BC} Quỳ gì mà quỳ, mua đi, bốn chục một cân!
+CH trung | BC.noi.gi@.6 N2.noi.nt@-.6 | Một bà khách đi qua trả giá ba mươi nghìn. Cục đỏ chưa kịp nghĩ thì cái mồm bà bán cá đã đáp: ba tám. Ba mốt. Ba bảy. Hai bên giằng co, *căng hơn chiến tranh giữa các vì sao*.
+CH trung! | BC.dung.gi@-.5 NV088@.6*.8^run^chi1 | Mười phút sau thì cục đỏ mệt lử. Nó đã cân ba mươi con cá, mà *chưa ai chịu quỳ*. ~AT166@3:-7
+NX:hoa trung | HX.BK214.gi^song@-.4 NV088@.9,.1*.8^chi2 | Cục xanh thì bám ông hàng xóm. Nó định bắt ông đi đốt làng. Nhưng ông vừa ra tới cổng đã quay lại, vì ông *tiếc que diêm*.
+can | HX.noi.nt | {HX} Một que diêm hai trăm đồng! Đốt làng thì hết bao nhiêu que? Anh đền tôi à?
+ST trung | TN.BK214.gao@-.5 NV082@1.4,-.6*.85 | Cục vàng khôn hơn, nó chọn thầy Nghiêm. Nó vừa mở miệng định ra lệnh thì chuông reo. Thầy Nghiêm dắt nó vào lớp, *dạy liền năm tiết*. ~AT154@3.5:-3
+LH can | NV088^run^hoi^chi3 | Hết năm tiết, cục vàng bò ra, mắt đờ đẫn. Nó thuộc bảng cửu chương, nhưng nó *quên mất tên hành tinh của mình*.
+DA rong | NV088@-.8 NV087@.9 | Chiều hôm ấy, ba cục ngồi thở dốc dưới gốc đa. Cục đỏ thở ra mùi cá. Cục xanh thở ra mùi dầu gió. Than đứng nhìn, *không biết nên cười hay nên khóc*.
+can | NV088^song | {QUAI} Hành tinh này đáng sợ quá! Than, lên tàu, về nhà thôi!
+# nghi NH009
+DA~chieu trung | NV087@-.4 DC244@1.6,-.6*1.1 | Tàu mở cửa sẵn. Ánh sáng tím hắt ra. Về nhà nghĩa là không phải quét nhà, không phải rửa bát, không phải *tả ai hết*.
+can | TP010.dung.buon@0 | Bi đứng cạnh, tay cầm cái hợp đồng. Bi nói rất nhỏ: "Hợp đồng ghi là... khách trọ muốn đi lúc nào *cũng được* mà."
+trung | TP010.dung.buon@-.7 NV087@.6,.2 | Than bước một bước về phía tàu. Rồi nó dừng lại. Nó bảo: đợi ta một tí, ta *để quên một thứ*. +.6s
+can | NV088^song | {NHI} Quên cái gì? Vũ khí à? Bản đồ à?
+# giai NH009
+QB~toi trung | NV087@-1.0^di.0 NV088@1.6,-.7*.9 | Than dẫn cả bọn vào quán bún. Quán đã đóng cửa, đèn còn một bóng. Ở góc bàn có một cái *lồng bàn* úp sẵn. ~AT149@.4:-6
+trung+ | DC242@0,.3/.35*1.5 | Than mở ra. Bên trong là một bát bún, còn ấm, hai miếng đậu, thêm một thìa mắm tôm đầy có ngọn. Trên thành bát dán một mẩu giấy, chữ của mẹ, viết đúng bốn chữ cái: *THAN*. +1.2s ~AT167@3:-7
+trung | NV088@-.6^run NV087@1.0,.2 | Ba cục nhầy nhìn cái bát. Ở hành tinh của chúng, *chưa ai viết tên ai lên cái gì* bao giờ.
+can | NV088^song | {QUAI} Cái này... là vũ khí gì vậy?
+can | NV087 | {THAN} Không phải vũ khí. Người ta để phần cho ta đấy.
+QB~toi trung | ME.dung.cm@-.6 NV087@.7,.2 | Mẹ đứng ở cửa bếp từ lúc nào. Mẹ không ngạc nhiên. Mẹ biết từ cái hôm nhặt rau rồi. Mẹ chỉ hỏi: "Thế *các bạn con* đã ăn gì chưa?"
+can | ME.noi.cm | {ME} Đứng đấy làm gì, vào rửa tay đi. Mà... tay các con ở đâu nhỉ?
+rong | BO.an.ct@-2.0,-.2 MI.an.ct@-1.1,-.3 TP010.an.ct@-.1,-.3 ME.dung.cm@.9,-.4 NV088@2.1,-.2*.75 =Bàn_ăn@-.3,.5*1.3 | Đêm ấy quán bún có thêm bốn khách. Cục đỏ ăn ba bát. Cục xanh ăn xong *còn biết úp bát*. Cục vàng thì đọc bảng cửu chương cho Mít nghe. ~AT143@5:-10
+BE~toi trung | NV088@-.3 =Chồng_bát@1.1,.0*1.6^lac | Ăn xong thì phải rửa bát, khách cũng thế. Ba cục nhầy thò tay vào chậu. Mười giây sau, cả chồng bát sạch bong, và *dính hết vào người* ba đứa. ~AT158@4:-4
+can | MI.noi.ct | {MI} Đẹp quá! Trông như ba cái chạn bát biết đi!
+== NGƯỜI NHÀ
+# ket NH009
+SN~sang trung | NV088@-.4^bay2.5 NV087@1.2,.2 | Sáng ra tàu cất cánh. Đồng bọn về một mình, mang theo hai hũ mắm tôm và *một bản hợp đồng mẫu*, để về đấy cho thuê trọ. ~AT031@1:-3
+can | TP010.dung.cm@-.35 NV087@.6,.2 | Bi hỏi: "Sao anh không về? Đằng ấy anh là tướng cơ mà." Than nghĩ một lúc lâu.
+can | NV087 | {THAN} Ở đấy ta có một hạm đội. Ở đây ta có một cái bát.
+PN trung | TP010.dung.ct@0 =Hợp_đồng@1.1,.1/.8*1.5 | Bi lấy hợp đồng ra, gạch chữ "khách trọ". Bi viết đè lên: *người nhà*. Tiền trọ từ nay miễn hết. Riêng rửa bát thì... vẫn phải rửa. ~AT161@2:-5 ~AT165@4:-5
+can | TP010.dung.gi^song | {THAN} Khoan! Người nhà mà vẫn phải rửa bát à?
+BE trung | MI.noi.ct@-.6 TP010.dung.ng@.6 | {MI} Người nhà mới phải rửa bát chứ. Khách thì ai bắt!
+SN trung | TP010.cam.ct@-.4^cam=Lá_thư NV087@.7,.2 | Một tháng sau có thư từ vũ trụ gửi về, dán tem hình cái muôi. Thư viết: "Bọn tôi mở nhà trọ rồi. Khách đầu tiên là một cục đá. Nó *không chịu rửa bát*. Làm thế nào ạ?" ~AT160@.5:-5
+can | NV087^song | {THAN} Gọi mẹ ra! Chỗ nào cũng phải có một người mẹ!
+LH~sang rong | NV082@.8,-.6*.9 TP010.ngu.nguu@-1.3,.5^zz | Sáng thứ hai. Tiết toán. Cô giáo hỏi một câu khó. Cả lớp cúi xuống tìm bút. Còn Bi thì *ngủ*.
+trung! | TP010.BK205.nguu@0 | Tay áo giơ lên, thẳng tắp, lịch sự. Cô giáo thở dài một cái: "Mời... *cái áo*." ~AT184@.2:-2 ~AT163@4:-4 !!MỜI CÁI ÁO!
+can | NV087^tim | Thế mới biết, ở trọ thì tính theo tháng. Chứ ở lâu, có người để phần cho mình một bát bún, thì *thành người nhà* mất rồi. +.5s
+SN~chieu trung | TP010.vay.ct@-.7 NV087@.8,.2 | [[ket:PHIM DÀI: NẾU BI… THÌ]] Còn nhà bạn thì sao, có cái áo nào *đang nghe trộm* không? Đăng ký kênh, rồi xem tiếp phim bên cạnh nhé. +7s
