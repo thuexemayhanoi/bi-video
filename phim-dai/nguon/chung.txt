@@ -1,0 +1,108 @@
+N|!Dân làng nhóm A, nhìn gần được (6 người)|*
+N|!Dân làng nhóm B, nhìn gần được (6 người)|*
+N|!Học sinh lớp Bi (nhóm 8)|*
+N|Các cụ trong làng (nhóm 4)|*
+N|!Khán giả khán đài, đám đông nhẹ|13 14 21 28 29 30 39 48 66 99
+N|Phóng viên truyền hình huyện|2 11 18 20 29 37 46 57 58 66 72 81 99
+N|Ban giám khảo ba người|14 30 39 48 60 66
+N|Cao thủ võ lâm bốn phương (nhóm 6)|31 33 35 37 38 39 40
+N|Quân lính thời xưa (nhóm 6)|74 91 94 100
+T|!Bi, võ phục vải thô|31 32 33 34 35 36 37 38 39 40
+T|!Bi, áo choàng học phép|41 42 44 45 46 47 48
+T|!Bi, đồ phi hành gia|26 81 82 84
+T|Bi, áo hoodie mới|*
+T|Bi, áo khoác lạnh màu cam|*
+T|Mẹ, đồ bán hàng mùa lạnh|*
+T|Bố, áo thợ máy mới|*
+T|Mít, váy mùa hè|*
+T|Mít, áo khoác tai thỏ|*
+T|Ông nội, áo gi lê|10 23 31 36 67 74 76 77 84 91
+T|Tèo, đồ võ|27 33 39 40
+T|Tí, đồ võ|27 33 39 40
+B|!Toàn cảnh làng và thị trấn từ trên cao|*
+B|!Bờ đê và cánh đồng mùa lũ|1 5 32 92
+B|!Sân đình ngày hội thi|14 17 33 39 40 91
+B|!Trường quay truyền hình huyện|11 18 20 29 46 57 72 81
+B|!Khoảng không vũ trụ đầy sao|26 81 82 83 84 85 86
+B|!Đỉnh núi mây|17 31 38 50 54 93
+B|!Phòng thí nghiệm giải thích khoa học|1 2 3 4 8 12 20 28 47 82
+B|Rừng cổ thụ ban đêm|22 48 49 53 55 86
+B|Đường quốc lộ chạy dài|3 7 13 34 57 66 69
+B|Hang động lớn|38 44 60 93
+B|Khúc sông rộng có thuyền|32 36 59 74 92
+D|!Bảng Cấp Độ 1 tới 10|*
+D|!Thẻ Ngày 1, Ngày 100, Năm 10|3 10 21 22 23 26 31 36 71
+D|!Bảng đen có bánh xe để giải thích số liệu|1 2 3 4 8 12 20 28 47 82 91
+D|!Loa phường trên cột|*
+D|Băng rôn thay chữ được|*
+D|Tivi thời sự có hình chèn|*
+D|Bộ biển báo thay chữ được|*
+D|Bộ đồ ăn quán bún nhìn gần (12 món)|*
+D|Bộ đồ nghề sửa xe nhìn gần (8 món)|13 36 50 62 65 66 69 77 84 91
+D|Bàn ghế dài liên hoan|16 34 37 55 83 91
+H|!Đám đông đông người mà máy vẫn nhẹ|*
+H|!Vòng sóng khi năng lực bật|*
+H|!Nổ bụi hài hước|*
+H|!Nứt đất và dấu chân lún|1 6 14 17 56 57 69 91 92
+H|!Nước lũ dâng dần|1 5 32 92
+H|!Vệt chuyển động chậm|3 13 21 29 31 37 99
+H|!Bản vẽ khoa học hiện lên cạnh người|1 2 3 4 8 12 20 28 47 82
+H|Khung truyện tranh chia ô|*
+H|Hạt phép bay theo tay|41 42 44 45 46 48 49 50 93 95
+H|Hào quang lúc đắc ý|*
+M|!Máy bay lướt toàn cảnh|*
+M|!Máy xoay vòng lúc cao trào|*
+M|!Bay theo nhân vật|3 7 11 13 32 41 46 50 54 66 93
+M|!Chia đôi màn hình|*
+M|!Nhảy ngày: ghép nhanh cảnh luyện tập|3 6 10 21 22 23 26 29 31 36 71 86
+M|!Bay, lượn, hạ cánh|7 11 13 32 41 50 54 66 93
+M|!Bộ thế võ cơ bản (6 thế)|21 22 23 31 33 35 37 38 39 40
+M|!Chạy đuổi cả nhóm|2 11 16 18 43 46 53 55 69 73 77 79 91
+M|!Xếp hàng dài|12 17 18 25 42 45 55 60 75
+M|Đứng hình rồi quay đầu nhìn máy|*
+M|Cãi nhau tay chỉ tay|14 16 19 61 65 67 69 72
+M|Khiêng đồ cả nhóm|11 13 34 58 59 69
+M|Bật khóc rồi cười|*
+M|Ngồi ăn cả nhà quanh mâm|*
+M|Bế, cõng, dắt tay|*
+M|Đứng tấn, giữ thăng bằng|12 23 31 32 40 90
+M|Trượt chân, ngã ngửa|*
+M|Giơ tay phát biểu|*
+G|!Tên phim mở đầu kiểu "Nếu Bi… Thì…"|*
+G|!Thẻ chương|*
+G|!Chữ chạy và nhãn to cho khung ngang|*
+G|!Khuôn ảnh bìa ngang 1280×720|*
+G|!Màn hình kết thúc 3 thành phần của Bi Đến Rồi|*
+G|Khung số liệu có ghi nguồn|1 2 3 4 8 12 20 21 28 31 47 82 91 93
+G|Dòng nhắc "Đừng làm theo ở nhà"|7 8 21 32 40 99
+G|Nhãn "Nhân vật tưởng tượng, giọng AI"|*
+A|!Nền khán đài đông người|13 14 21 28 29 30 39 48 66 99
+A|!Nền võ đường|22 23 31 33 35 37 38 39 40
+A|!Nền ngoài vũ trụ và khoang tàu|26 81 82 83 84 85 86
+A|Nền rừng đêm|22 48 49 53 55 86
+A|!Nền gió trên cao|7 13 17 31 50 54 66
+A|!Nền nước lũ|1 5 32 92
+A|Nền phòng máy, phòng thí nghiệm|1 2 3 4 8 12 20 28 47 62 67 82
+A|Nền hang động|38 44 60 93
+A|!Tiếng mở chương|*
+A|!Tiếng leo cấp ba nấc|*
+A|!Tiếng loa phường rè rồi nói|*
+A|!Tiếng phép bật|41 42 44 45 46 48 49 50 93 95
+A|Tiếng bay vút và hạ cánh|7 11 13 32 41 50 54 66 93
+A|Tiếng đấm đá hài hước|21 31 33 37 38 39 40
+A|Tiếng robot và mô tơ|13 29 62 65 68 69 75 79
+A|Tiếng cả làng ồ, cả làng thở phào|*
+A|Tiếng đám đông hô tên Bi|11 14 21 29 30 48 69
+A|Tiếng nổ bụi hài hước|*
+K|!Nhạc mở đầu phim dài|*
+K|!Nhạc sang chương|*
+K|!Nhạc leo thang ba mức|*
+K|!Nhạc luyện tập|3 6 10 21 22 23 26 29 31 36 71 86
+K|!Nhạc võ thuật hài|22 23 31 33 35 37 38 39 40
+K|!Nhạc phép thuật|41 42 44 45 46 47 48 49 50
+K|!Nhạc vũ trụ|26 81 82 83 84 85 86
+K|Nhạc sử thi làng quê|1 11 57 69 74 91 92
+K|!Nhạc kết phim dài|*
+D|!Bộ giấy tờ thay chữ được (đơn, thư, vé, phiếu, hợp đồng, sổ, lịch)|*
+D|Hũ mắm tôm|14 51 83
+S|Con cua càng to|4 17

@@ -1,0 +1,195 @@
+#81
+N: !Thuyền trưởng ngoài hành tinh; Phi hành đoàn ba mắt (nhóm 5); Nhà khoa học ghi chép về Bi
+D: !Giỏ quà xin đừng quay lại; Báo cáo về Trái Đất; Bảng điều khiển sửa kiểu bố; Khay đồ ăn vũ trụ vét sạch; Máy quét loài người
+B: !Bên trong đĩa bay; Phòng nghiên cứu trên tàu; Cánh đồng có vòng tròn lúa
+P: Chùm sáng hút người
+H: !Chùm sáng hút lên; Tàu trôi lệch giữa sao
+M: !Hỏi liên tục không ngừng; Cả phi hành đoàn ngủ trưa
+A: !Tiếng ngôn ngữ ngoài hành tinh; Tiếng tàu mẹ thở dài
+S: Đĩa bay có tính cách
+L: me bo mit DR SN
+#82
+N: !Chú Cuội mặt trăng; Khách Mặt Trăng (nhóm 4)
+S: !Thỏ Ngọc bán bún cạnh tranh
+D: !Quả cầu nước dùng lơ lửng; Bún trong bong bóng; Sổ nợ của chú Cuội; Giày chì giữ người; Biển quán bún Mặt Trăng; Đèn trung thu cả làng giơ lên
+B: !Quán bún trên Mặt Trăng; !Gốc đa cung trăng; Làng nhìn từ Mặt Trăng
+P: !Nhảy cao gấp sáu, rơi thật chậm
+H: !Nước đông thành giọt tròn bay; Bụi trăng bay chậm
+M: !Nhảy kiểu Mặt Trăng; Đuổi bắt sợi bún
+A: !Tiếng nói trong mũ kín; Tiếng im lặng ngoài mũ
+T: Mẹ, đồ phi hành đeo tạp dề
+L: me bo mit QB SN
+#83
+N: !Sứ thần ba mắt nghiện bún; Sứ thần tảng thạch; Sứ thần đám khói; Tướng hành tinh nóng tính
+D: !Mâm bún hòa bình; Hiệp ước trên giấy gói bún; Từ điển cử chỉ các hành tinh; Bình mắm tôm bị niêm phong; Dây băng đại sứ
+B: !Phòng họp liên hành tinh; Hai trăm tàu dàn trận trên trời
+P: !Cử chỉ mỗi nơi một nghĩa
+H: !Bản dịch cử chỉ hiện sai; Hạm đội tắt đèn từng chiếc
+M: !Chào kiểu các hành tinh; Ngồi xuống cùng mâm
+A: !Tiếng tuyên chiến bằng kèn; Tiếng xì xụp nhiều loài
+T: Bi, áo đại sứ
+L: me tt mit bo QT SN
+#84
+N: Chủ phi thuyền sốt ruột
+D: !Phi thuyền đậu sân nhà; !Ba con ốc thừa; Luống rau muống Sao Hỏa; Cờ lê bỏ quên; Xe tự hành cũ thiếu ba ốc; Điện thoại trễ mười phút
+B: !Mặt đất Sao Hỏa; Khoang phi thuyền chật cả nhà; Nhà kính trồng rau
+P: Bố sửa gì cũng thừa ốc
+H: !Bão cát đỏ; Tàu chắp vá cất cánh
+M: Cả nhà trôi trong khoang
+A: !Tiếng mẹ mắng trễ mười phút; Tiếng gió Sao Hỏa
+T: !Cả nhà, đồ phi hành tự may
+L: bo me mit ong tuong XM SN BE
+#85
+N: !Cảnh sát nằm ghế lăn; !Vua lười quên mình là vua; Tiến sĩ môn ngủ; Dân hành tinh lười (nhóm 5)
+D: !Còng tay bằng gối; Ghế lăn; Bằng tiến sĩ ngủ; Vương miện làm gối; Danh sách việc để mai
+B: !Phố toàn giường và võng; Tòa án nằm; Chân cần đẩy hành tinh
+P: !Chăm là phạm luật
+H: !Sao chổi lớn dần trên trời; Hành tinh nhích sang bên
+M: !Bò lười từng phân; Đẩy cả hành tinh
+A: !Tiếng còi cảnh sát ngái ngủ; Tiếng tòa tuyên án bằng ngáp
+L: TG CU
+#86
+N: !Chiến binh vũ trụ già; !Học trò bóng tối
+T: !Bi, áo tập ý nghĩ
+D: !Bốn mươi đôi dép bay; Cái tivi bay kèm điều khiển; Quả trứng tập trung; Cây đa bật gốc; Cái thang đang đổ của bố
+B: !Đền luyện ý nghĩ trên sao xa; Cả làng lơ lửng
+P: !Nghĩ gì đồ đó bay tới
+H: !Sóng ý nghĩ quanh trán; Đồ vật xoay thành vòng
+M: !Giơ tay gọi đồ; Đấu bằng ý nghĩ
+A: !Tiếng đồ bay ù ù; Tiếng dép rơi lộp độp
+L: bo me mit hx SN PK GL RT
+#87
+N: !Trùm rau luộc; Lính nấm vuông (nhóm 4); Bi bản điểm ảnh
+D: !Chữ THUA RỒI khổng lồ; Tay cầm chơi game của Mít; Đồng xu nhảy; Hộp quà bí mật; Ba trái tim mạng; Xe đua đồ chơi
+B: !Màn 1 đồi khối nhảy; !Màn 2 mê cung bàn phím; Màn 3 đường đua trong nhà; Màn 4 lâu đài rau luộc
+P: !Ba mạng, chơi lại từ đầu
+H: !Người vỡ thành điểm ảnh; Nhấp nháy khi mất mạng
+M: !Nhảy lên đập đầu; Bị điều khiển giật cục
+A: !Nhạc trò chơi tám bít; Tiếng mất mạng
+L: mit bo PK QN
+#88
+N: !Ông hàng xóm cấp 99
+D: !Thanh máu trên đầu; Bảng kỹ năng của Bi; Thẻ nhiệm vụ rửa bát; Bát bún hồi máu; Huy hiệu kháng mắng
+B: !Cả làng thành bản đồ nhiệm vụ; Hiên nhà bà cụ, nhiệm vụ không điểm
+P: !Làm gì cũng tính điểm
+H: !Điểm cộng trừ bật lên; Cột sáng lên cấp
+M: Mở bảng điểm giữa không trung
+A: !Tiếng lên cấp rộn ràng; Tiếng trừ điểm ỉu xìu
+L: me hx mit tn teo BE PC LH QB
+#89
+N: !Hiệp sĩ nhân vật chính; Người chơi (nhóm 6); Người chơi cũ quay lại; Quái vật tân thủ nghỉ việc
+T: !Bi, áo nhân vật phụ
+D: !Dấu chấm than trên đầu; Giếng làng trong game; Khung lời thoại; Bảng đếm ngược đóng máy chủ; Kiếm phát quà
+B: !Quảng trường làng tân thủ; Bản đồ game về đêm; Phòng nghỉ của nhân vật phụ
+P: !Chỉ được nói một câu
+H: !Thế giới tải chậm từng mảng; Đèn máy chủ tắt dần
+M: !Lặp lại một động tác chờ
+A: !Tiếng gõ bàn phím vọng từ trời; Tiếng thông báo máy chủ
+L: QN
+#90
+N: !Dân thành phố tròn (nhóm 8); Bác sĩ tròn; Cô giáo dạy lăn
+S: Tương phiên bản tròn
+D: !Ghế tròn không ngồi được; Bàn ăn lăn; Giấy khám bệnh vuông; Cái giũa mài góc; Xe không cần bánh
+B: !Thành phố tròn trên dốc; Trường dạy lăn; Bờ biển cuối dốc
+P: !Cái gì tròn là lăn
+H: !Cả phố lăn dây chuyền; Bi chèn dốc tóe lửa
+M: !Lăn chào hỏi; Đứng tấn chặn dốc
+A: !Tiếng thành phố lăn; Tiếng thắng két
+L: TG
+#91
+N: !Sứ giả rao tìm người tài; Mẹ Gióng kể chuyện
+S: !Ngựa sắt bằng xe máy cũ; !Đàn châu chấu khổng lồ
+D: !Bảy nong cơm; Ba nong cà; Áo giáp may bằng bao gạo; Bụi tre nhổ cả gốc; Mái bếp thủng; Sổ ghi gạo làng góp
+B: !Sân đình chất đầy nong cơm; Đồng lúa bị châu chấu phủ kín; Ruộng cấy trả làng
+P: !Một nong cơm cao một mét
+H: !Vươn vai cao vọt; Lửa ống bô ngựa sắt; Tre quét tung châu chấu
+M: !Vươn vai; Quất bụi tre
+A: !Tiếng ăn cơm ầm ầm; Tiếng ngựa sắt nổ máy
+L: me bo tt mit ong BE GL DR XM
+#92
+N: !Sơn Tinh (tạo hình riêng); !Thủy Tinh (tạo hình riêng)
+D: !Nhà ông hàng xóm trên đỉnh núi; Giếng làng giữa lớp học; Hòn non bộ đi lạc; Sổ nợ nghìn năm của hai thần; Bao rác dưới lòng sông
+B: !Đỉnh núi có nhà hàng xóm; Dòng sông tắc nghẽn; Núi cao thi với nước
+P: !Vẫy tay dời đất
+H: !Đất trồi thành núi; Cột nước dựng đứng; Sông thông, nước rút
+M: !Vẫy tay dời núi; Hai thần khoanh tay giận nhau
+A: !Tiếng núi chuyển mình; Tiếng nước dâng
+L: hx me tt mit tn NX DN BS LH
+#93
+N: !Tôn Ngộ Không (tạo hình riêng); !Yêu vương mất ngủ; Đại quân yêu quái nhỏ (nhóm 6)
+D: !Gối ôm có mặt Bi; Bộ vỏ gối bảy mươi hai kiểu; !Gậy như ý phơi đồ; Rổ lông khỉ; Nệm của yêu vương
+B: !Hang động sau thác nước; !Trận tiền trên mây; Phòng ngủ của yêu vương
+P: !Phép nào cũng ra gối
+H: !Khói biến hình; Cân đẩu vân vệt dài; Gậy dài ra mãi
+M: !Nhào lộn cân đẩu vân; Múa gậy
+A: !Tiếng bụp ra gối; Tiếng ngáy của yêu vương
+L: me mit PN SN DN TM
+#94
+N: !Thạch Sanh (tạo hình riêng); Lý Thông bầu sô; Quân mười tám nước (nhóm 8); Hoàng tử nước giặc mê nhạc
+D: !Đàn thần; Dây đàn đứt; Biển "Xin hát thêm"; Đống giáo làm hàng ghế; Vé xem hòa nhạc
+B: !Biên ải trước giờ đánh; Gốc đa nhà Thạch Sanh
+P: !Nghe đàn là nói thật lòng
+H: !Nốt nhạc ấm lan ra; Lửa trại hai bên hòa vào nhau
+M: !Gảy đàn; Buông giáo ngồi xuống
+A: !Tiếng đàn thần; Tiếng cả quân hát ru
+L: me tn CH LH GL
+#95
+N: !Ông Bụt nói nhỏ; Thư ký ghi điều ước
+D: !Đồng hồ đếm điều ước; Nửa điều ước trong lọ; Sổ biên nhận điều ước; Nửa cái bánh, nửa đôi giày; Bảng góp ý của làng
+B: !Văn phòng điều ước trên mây; Bụi tre nơi Bụt hiện
+P: !Nói ra là tính, nửa điều ra một nửa
+H: !Điều ước đóng dấu cộp; Việc nhà vơi đúng một nửa
+M: Bịt miệng mình lại
+A: !Tiếng ting mất điều ước; Tiếng Bụt thì thào
+L: me bo mit tt hx RT BE GL
+#96
+N: !Ngọc Hoàng dễ đói; Các Táo đi kiện (nhóm 4); Thiên thần giữ cổng
+S: !Cá chép say sóng
+T: !Bi, áo mũ Táo Quân
+D: !Sổ tội ăn vụng; Trang sau: ai để phần ai; Tàu lá chuối che thân; Đuốc bếp; Khay cỗ Thiên đình
+B: !Thiên đình ngày chầu; Đường mây cá chép bơi; Trong lòng bếp lửa
+P: !Thấy gì tâu nấy
+H: !Lửa bếp chiếu lại cảnh trong nhà; Cá chép hóa rồng hụt
+M: !Quỳ tâu đọc sớ; Cưỡi cá
+A: !Tiếng chuông chầu; Tiếng bụng Thiên đình réo
+L: me bo hx tt mit BE TM NX
+#97
+T: !Tương trong xác Bi, đeo cặp; !Bi trong xác Tương
+N: Chú bắt chó đi lạc
+D: !Bài điểm mười của Tương; Cặp có xương; Giấy mời thi học sinh giỏi; Lồng xe chó; Bát ăn đề tên Bi
+B: !Trước cửa nhà nhìn từ mắt chó; Phòng thi học sinh giỏi
+P: !Đổi hồn tới khi hiểu nhau
+H: !Hai luồng sáng đổi chỗ; Mùi hương hiện thành màu
+M: !Người đi kiểu chó; Chó đi kiểu người ngái ngủ
+A: !Tiếng Bi sủa ngượng; Tiếng Tương đọc bài rành rọt
+L: tuong me tn bo mit LH SN PC
+#98
+T: !Bi, đồ thầy giáo; !Thầy Nghiêm, đồng phục học sinh
+N: Đoàn thanh tra dự giờ (nhóm 3)
+D: !Cặp kính vuông đổi vai; Luật cấm ngáp; Chồng bài chấm tới khuya; Ngăn bàn phiếu bé ngoan; Giấy chuyền trong lớp; Bài thi thầy rớt
+B: !Phòng giáo viên lúc nửa đêm; Căng tin trường
+P: !Đeo kính vào là thành thầy
+H: Kính lóe sáng khi đổi vai
+M: !Gõ thước ra oai; Chuyền giấy lén
+A: !Tiếng thước gõ; Tiếng cả lớp nín ngáp
+L: tn teo ti mit LH HL ST PN
+#99
+N: !Đạo diễn hay hét; !Siêu sao phim bom tấn; Đoàn làm phim (nhóm 5)
+T: !Bi, đồ đóng thế
+D: !Máy quay phim lớn; Bảng clap; Dây an toàn và đệm hơi; Áp phích phim "Nhặt Dép"; Tượng giải thưởng hình chiếc dép; Kịch bản bị gạch
+B: !Phim trường phố nổ; Phông xanh khổng lồ; Buổi ra mắt thảm đỏ
+P: Càng sai càng hay
+H: !Vụ nổ giả hoành tráng; Phông xanh hiện hậu cảnh
+M: !Bay người có dây; Đi bộ trước vụ nổ
+A: !Tiếng "diễn!" và "cắt!"; Tiếng nổ phim trường
+L: me mit bo tuong QT
+#100
+N: !Quan nịnh khen cả tiếng ợ; Quần thần (nhóm 6); Dân đi kiện vua (nhóm 4)
+T: !Bi, long bào quét đất
+D: !Ngai vàng mỏi lưng; Đạo luật viết vội; Mâm trăm món; Kho bạc trống; Đệm lưng cho vua; Trống kêu oan
+B: !Cung điện bị tháo mái; Phòng ngủ vua dài như sân bóng; Chợ nơi vua đi một mình
+P: !Nói đùa cũng thành luật
+H: !Lời nói đóng thành ấn đỏ; Luật mới dán kín phố
+M: Vua ngồi trượt khỏi ngai
+A: !Tiếng "muôn tâu" dây chuyền; Tiếng ấn đóng cộp
+L: me tt hx mit CU CH PQ

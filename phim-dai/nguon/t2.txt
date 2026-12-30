@@ -1,0 +1,231 @@
+#26
+N: !Huấn luyện viên phi hành; !Chị học viên mơ bay; Dàn học viên giỏi (nhóm 5)
+D: !Ghế quay ly tâm; Bún đóng túi hút; Bảng điều khiển trăm nút; Vé lên tàu; Micro trực bộ đàm; Cuốn sổ mơ bay từ bé
+B: !Trung tâm huấn luyện phi hành; !Khoang tên lửa; !Bãi phóng lúc bình minh; Phòng trực bộ đàm đêm
+P: Bình tĩnh tới mức ngủ được
+H: !Lửa tên lửa phóng lên; Chữ Z bay trong khoang
+M: Trôi lộn ngược cầm cờ lê
+A: !Tiếng đếm ngược phóng; !Tiếng ly tâm rít; Tiếng bộ đàm xa
+L: me bo mit SN PN
+#27
+N: !Ảo thuật gia đãng trí; Dân thành phố Biến Mất (nhóm 5); Con thỏ quản lý thành phố
+T: !Bi, áo đuôi tôm
+D: !Chiếc mũ không đáy; Bộ bài bay; Tờ giấy phép hiện ra; Hộp cưa đôi người; Núi tất lẻ; Chìa khóa mọi nhà từng mất
+B: !Thành phố trong mũ; Sân khấu ảo thuật của trường
+P: !Biến đi được, gọi về không được
+H: !Bị hút vào mũ; Khói lấp lánh khi biến mất
+M: Vung khăn ảo thuật
+A: !Tiếng mũ nuốt cái ực; Tiếng trống ảo thuật
+L: tn teo ti mit bo LH HT
+#28
+N: !Vua cờ; !Đối thủ phủ mạng nhện; Quân cờ sống (nhóm 6)
+D: !Bàn cờ khổng lồ; Đồng hồ thi đấu bụi phủ; Sơ đồ trăm nghìn nước đi; Quân mã gãy tai; Bữa tối xếp như thế cờ
+B: !Khán phòng chung kết cờ; !Cả làng thành bàn cờ; Phòng họp trong đầu Bi
+P: !Nhìn đâu cũng ra nước đi
+H: !Mũi tên nước đi tỏa ra; Bốn mùa trôi qua cửa sổ
+M: !Đi chéo như quân cờ
+A: Tiếng đồng hồ cờ nặng nề; !Tiếng đặt quân vang phòng
+L: me bo mit tn PK BE HT
+#29
+N: !Thủ môn huyền thoại; !Tiền đạo cao hai mét; !Đội bóng robot (nhóm 5); Bình luận viên làng
+T: !Bi, đồ thủ môn quá khổ
+D: !Dép tổ ong cản bóng; Dưa hấu tập bắt; Khung thành có võng; Bảng tỉ số 0–0; Cúp giải huyện hình nồi cơm
+B: !Sân vận động có mái; Phòng thay đồ đội làng
+P: !Đổ sai hướng, trúng đúng bóng
+H: !Quả bóng xoáy bốc lửa; Vạch vôi tung bụi
+M: !Bay người bắt bóng; Sút phạt đền
+A: !Tiếng còi và khán đài vỡ òa; Tiếng bóng trúng dép
+L: teo ti bo tt tuong SB CH
+#30
+N: !Thầy dạy thú; Ban giám khảo thi chó
+T: !Tương, áo huấn luyện viên; Bi, vòng cổ thi đấu
+D: !Còi huấn luyện; Bánh thưởng hình xương; Vòng nhảy; Sổ liên lạc Tương ký; Bảng điểm chín; Cúp hình khúc xương
+B: !Sân tập chó; !Sân khấu giải toàn quốc
+P: Lệnh truyền từ chó sang người
+S: !Dàn chó thi đấu (5 giống)
+M: !Chó đứng hai chân chỉ tay; Người lăn vòng, bắt tay
+A: Tiếng còi lệnh ba kiểu; !Tiếng Tương ra lệnh
+L: tuong me tn bo HT PK BE
+#31
+N: !Trương Tam Phong (tạo hình riêng); !Cao thủ nhanh nhất võ lâm; Đạo đồng quét núi (nhóm 3)
+D: !Bát nước không sánh; Cột nhà mòn vết tay; Phất trần; Thư thách đấu cả sọt; Chiếu ngồi thiền
+B: !Đỉnh núi đạo quán; !Sân đấu trên mây; Bậc đá nghìn bậc
+P: !Lấy mềm thắng cứng
+H: !Vòng khí âm dương xoay chậm; Đòn đánh trượt cong đi
+M: !Bộ thái cực chậm sáu thế; !Đẩy tay hai người; Bay ngược lên nóc
+A: !Tiếng gió vòng tay; Tiếng cồng đạo quán
+S: Trâu tập võ cùng Bi
+L: me ong tt DL DN GL
+#32
+N: Dân huyện bên ngước nhìn
+D: !Ấm nước buộc dây giữ Bi; Quả dừa rơi hàng loạt; Đòn gánh bún trên không; !Dây cứu người qua lũ; Cái cân chỉ số không
+B: !Ngọn tre uốn cong; !Ao sen chạy trên lá; Mái nhà cả xóm bị nước ngập
+P: !Vui thì nhẹ, buồn thì nặng
+H: !Vòng nước dưới gót chân; Gió cuốn người như lá
+M: !Chạy khinh công; Đứng một chân trên ngọn cây
+A: !Tiếng áo lướt gió; Tiếng lũ ầm ầm đêm
+L: me bo mit tt AO MN DR QB
+#33
+N: Danh y điểm huyệt; !Ông hàng xóm hồi bé thả diều
+D: !Sơ đồ huyệt đạo hình người; Sổ huyệt chép nhầm; Diều cũ cất gác bếp; Ghế nghỉ cho người cười mệt; Khăn lau nước mắt cười
+B: !Sân làng cả trăm người cười; Cánh đồng tuổi thơ ông hàng xóm
+P: !Mỗi huyệt một phản ứng
+H: !Chấm huyệt phát sáng; Sóng cười lan từ người sang người
+M: !Chỉ điểm huyệt; !Cười lăn ra đất; Đứng hình giữa động tác
+S: Trâu cười hở lợi
+A: !Tiếng cười cả làng ba tầng; Tiếng điểm huyệt tách
+L: tt hx me tn NX GL SK
+#34
+S: !Sư tử đi lạc hiền khô
+N: !Bà cụ lãng tai; Đoàn người bốn mươi làng về ăn cơm
+D: !Loa phường xin nghỉ hưu; Kính cửa rung vỡ; Mâm cơm dài cả phố; Bảng chữ nói bằng tay; Kẹo ngậm to bằng quả bóng
+B: !Bàn cơm nối dài bốn mươi làng; Đỉnh đồi luyện giọng
+P: !Thì thầm cũng như sấm
+H: !Sóng gầm uốn cong cây cối; Mây bị thổi thủng lỗ
+M: !Nói chuyện bằng tay
+A: !Tiếng gầm gọi cơm; Tiếng im lặng êm tai
+L: mit me ca tt SN DN CH
+#35
+N: !Trưởng phái Máy Hút Bụi; Trưởng lão phái Chổi; !Mẹ, chưởng môn phái Chổi
+T: Môn sinh phái Chổi (áo đồng phục)
+D: !Cây chổi lông gà chưởng môn; !Máy hút bụi khổng lồ; Giá mười tám loại chổi; Lệnh bài hình ki hốt rác; Bia mộ hạt bụi cuối cùng
+B: !Võ đường phái Chổi; Đấu trường đầy lá
+P: !Mười tám thế quét
+H: !Rồng lá khô; Lốc bụi hút ngược
+M: !Múa chổi sáu thế; Ngồi ngay ngắn tăm tắp
+A: Tiếng chổi xé gió; !Tiếng máy hút gầm
+L: me bo mit tt GL SN BE
+#36
+N: !Ông nội trẻ khỏe trở lại; !Bà nội trong ký ức
+D: !Ấm nước sôi trên tay; Bảy cuộn giấy nhớ; Quả cầu nội công; Chăn ấm cả xóm đắp chung; Khăn thêu của bà
+B: !Trong ký ức của ông: bến đò năm xưa; Cây cầu ông bỏ quên nội công
+P: !Càng mạnh càng quên
+H: !Luồng khí ấm chạy qua tay; Ký ức bay ra như đom đóm
+M: !Truyền công tay áp lưng; Đá cầu
+A: !Tiếng khí ấm ù ù; Tiếng hát ru của bà
+L: ong ba bo mit PC PN DL TAU
+#37
+N: !Đại Hiệp Dao Phay; Kiếm khách đội nón sụp; Chủ tiệc trăm mâm
+T: Bi, áo hiệp khách vá
+D: !Đôi đũa thần; Miếng chả bay; Dao phay to bằng cánh cửa; Rổ rau sống phòng thủ; Khăn trải bàn làm khiên
+B: !Tiệc trăm mâm giữa rừng tre; !Tửu lầu ba tầng bán bún
+P: !Gắp được mọi thứ đang bay
+H: !Vệt đũa chớp sáng; Giọt mưa đứng yên bị gắp
+M: !Đấu đũa năm thế; Lật mâm né đòn
+A: !Tiếng đũa chạm keng; Tiếng nuốt nước miếng đồng loạt
+L: me ong tt QB RT
+#38
+N: !Minh chủ võ lâm; Bốn trưởng phái đi cướp bí kíp; Ông tổ viết sách nấu ăn
+D: !Bí kíp nấu ăn; !Nồi bún bò võ lâm; Kiếm cắm làm giá phơi bún; Trang sách dính nước mắm; Tạp dề có thêu chữ Hiệp
+B: !Hang giấu bí kíp; Đỉnh núi thành quán bún
+P: !Câu nấu ăn hóa thành chiêu
+H: !Chưởng gió mùi hành phi; Người mềm như bánh flan
+M: !Đảo đều tay thành chưởng; Quỳ nhận bí kíp
+A: !Tiếng mỡ xèo như sấm; Tiếng cả võ lâm húp bún
+L: me mit ong DN GL RT
+#39
+N: !Chưởng môn phái Loa Phường; Chưởng môn phái Sửa Xe; Chưởng môn phái Học Thuộc Lòng; !Người chưa thua ai; Trọng tài bịt tai
+D: !Cờ hiệu các phái (bộ 8); Lệnh bài phái Không Đánh; Bảng đấu loại; Chiêng khai hội; Ghế gỗ khán giả
+B: !Đấu trường sân đình ngày hội; Hậu trường các phái
+P: !Mỗi nghề một tuyệt chiêu
+H: !Chiêu loa phường thổi tung mũ; Mưa ốc vít
+M: Vái chào võ lâm
+A: !Tiếng khai hội; Tiếng chiêu thức mỗi phái
+L: tt bo me hx tn GL SK
+#40
+N: !Lão sư phụ nước mía; Bốn mươi học trò học ngã; Đối thủ cầm thước đo
+D: !Xe nước mía võ quán; Ca nước mía sủi bọt; Sơ đồ các kiểu ngã; Đệm rơm tập ngã; !Cái thang của mẹ
+B: !Võ quán nước mía; Đường làng nghiêng ngả trong mắt Bi
+P: !Ngã kiểu gì cũng thành chiêu
+H: !Khung hình chao đảo; Bọt mía bay thành vệt
+M: !Bộ ngã tám kiểu; Lảo đảo né đòn
+A: !Tiếng máy ép mía; Tiếng ngã bịch thành nhịp
+L: me teo ti tt CH DL SN
+#41
+N: !Hiệu trưởng trường phép Làng Cối; !Nhỏ bạn ghét Bi, học giỏi nhất; Thầy dạy pha nước chấm phép; Bóng tối biết nuốt phép
+D: !Chiếc đũa phép dính hành; !Bức tường chọn đũa; Chổi bay chỉ biết quét; Nồi phép mười ngăn; Thư mời viết trên lá sen; Cúp sân trường sạch nhất
+B: !Cổng trường phép trong cối đá; !Đại sảnh ống tre; Lớp nước chấm; Đường đua chổi trên ruộng bậc thang
+P: !Phép chỉ chạy khi có đủ đôi
+H: !Phép hình sợi bún sáng; Bóng tối bị gắp ra từng miếng
+A: !Tiếng đũa phép gõ bát; Tiếng chổi đua
+L: me mit bo QB DN
+#42
+N: Khách tới nhờ ước xấu (nhóm 4)
+D: !Đũa phép nghe ngược; Núi rác trên nóc nhà; Bảng hướng dẫn ước ngược; Điểm mười rơi như mưa; Đũa gãy làm đôi
+B: !Ngôi làng lộn tùng phèo; Quầy nhận ước ngược; Quán bún đông tới tận cánh đồng
+P: !Ước gì ra ngược lại
+H: !Mọi thứ lật ngược như trang giấy; Phép tan thành mưa bụi
+A: !Tiếng phép chạy ngược; Tiếng cả làng khóc kiểu hài
+L: me mit tn hx tt PK LH QB CH
+#43
+S: !Bi vịt đeo cặp; !Bi mèo nằm ườn; Bi trâu mệt lử; Bi muỗi hoảng hốt; !Bi đầu gà mình trâu
+D: !Sách dạy tiếng kêu động vật; Bàn học của vịt; Vợt muỗi trong tay mẹ; Dép tổ ong rơi bên bờ ao
+B: Chuồng nhốt nhầm Bi; !Căn bếp nhìn từ mắt muỗi
+P: !Kêu sai thì biến sai
+H: !Lông và vảy lật từng mảng
+M: Vịt giơ cánh phát biểu
+A: !Tiếng Bi kêu dở các loài; Tiếng biến hình bụp
+L: me mit bo tn tuong LH AO SN DR
+#44
+N: !Sách phép cằn nhằn; !Tên trộm phép; Sách thư viện hiền lành (nhóm 4)
+D: Kẹp sách làm tay sách; Xà phòng rửa tay phép; Kính lão của sách; Cũi nhốt sách; Tờ đơn bỏ nhà đi của sách
+B: !Phòng ngủ đầy ký hiệu phép; Hang của tên trộm phép; Khu sách cấm
+P: !Vừa lòng sách mới mở trang
+H: !Chữ bay ra khỏi trang; Trang sách lật thành bão
+M: Sách nhảy lạch bạch
+A: !Tiếng sách tặc lưỡi; Tiếng đóng bìa cái rầm
+L: me mit PN TV BE
+#45
+N: Hai nhà đòi trời ngược nhau
+D: !Quầy đặt hàng nắng mưa; Sổ đặt thời tiết; Đám mây riêng có dây dắt; Lọ gió lạnh; Kem bán giữa tuyết hè; Biển "hết nắng"
+B: !Sân nửa nắng nửa mưa; !Phố tuyết giữa hè; Tâm cơn bão của Bi
+P: !Tâm trạng nào trời đó
+H: !Ranh giới nắng mưa cắt đôi sân; Bão xoay quanh một đứa trẻ
+M: Dắt mây đi dạo
+A: !Tiếng thời tiết đổi trong một giây; Tiếng mưa đúng một luống rau
+L: me hx tt mit DR SN CH TH
+#46
+N: Phát thanh viên bị Bi chen vào sóng; Người các nước giật mình (nhóm 5)
+S: !Đàn gà ông hàng xóm quen mặt Bi
+D: !Dãy dép xếp thẳng hàng; Bản đồ ghim những chỗ đã rơi; Nửa cái bàn đi theo; Biển "Bi hạ cánh" trước chuồng gà
+B: !Chuồng gà ông hàng xóm; Sa mạc có một chiếc dép; Tháp cao giữa mây
+P: !Dịch chuyển lệch vài chục mét
+H: !Bụp khói tròn khi hiện ra; Viền sáng cắt ngang đồ vật
+M: Hiện ra lộn đầu
+A: !Tiếng bụp dịch chuyển; Tiếng gà thở dài
+L: hx me tn mit ST LH NX BB LT
+#47
+N: !Thầy Nghiêm trong hộp diêm
+S: !Con kiến to bằng xe máy
+D: !Lọ đỏ và lọ xanh giống nhau; !Bi ve to như thiên thạch; Bánh mì dài bằng con tàu; Trường học bỏ túi; Cây thước ba mét; Que diêm làm bảng
+B: !Lớp học trong hộp diêm; Con dốc bi ve lăn; Giếng làng sủi hai màu
+P: !Đỏ thì to, xanh thì bé
+H: !Phồng xẹp nối nhau; Bọt hai màu trộn xoáy
+A: !Tiếng bi ve lăn ầm ầm; Tiếng thầy nói bé như muỗi
+L: tn bo me mit LH PC GL LB
+#48
+N: Bạn học gọi ra hổ; Trọng tài linh thú
+S: !Thằn lằn thần chép miệng; !Hổ linh thú; !Phượng linh thú; Rồng thật nhận họ hàng; Đàn muỗi phép
+D: !Bùa gọi linh thú viết sai chính tả; Cúp linh thú; Nhà nhỏ cho thằn lằn; Sách phân loại linh thú
+B: !Sàn đấu linh thú; Tổ muỗi phép trên núi rác
+P: !Gọi ra theo tính người
+H: !Vòng phép rực sáng; Lưỡi thằn lằn phóng dài
+A: !Tiếng thằn lằn chép miệng; Tiếng rồng ngân
+L: teo ti mit me LH ST PN
+#49
+N: !Phù thủy buồn ba trăm năm; Bi hóa đá ngáp dở; Phù thủy hồi còn trẻ
+S: !Bi cóc hài lòng
+D: !Sổ lời nguyền đã dùng hết; Gậy nguyền mòn đầu; Đám mây mưa theo người; Tấm thiệp chúc cả làng viết; Vườn rau nhờ mưa nguyền
+B: !Nhà phù thủy trên cây khô; Bệ tượng giữa trường
+P: !Nguyền gì cũng tìm ra chỗ lợi
+H: !Khói nguyền xanh đổi thành vàng
+A: !Tiếng phù thủy cạn lời; Tiếng cóc thở phào
+L: me tn tt mit SN DR ST RT
+#50
+N: !Ông thần đèn đòi bảo hành; !Hội phù thủy đi kiện (nhóm 4); !Gương thần nói thật
+D: !Thảm bay có xi nhan; Đèn thần gắn bình ắc quy; Nồi phép chạy xăng; Chổi bay lắp bàn đạp; Phiếu bảo hành phép; Biển "Nhận sửa phép"
+B: !Tiệm sửa phép của bố; Bầu trời tắt hết phép; Phiên xử của hội phù thủy
+P: !Sửa xong thì chạy kiểu bố
+H: !Phép lẫn khói xăng; Phép tắt như cúp điện
+A: !Tiếng thảm bay bấm còi; Tiếng nồi phép nổ máy
+L: bo me mit tt XM PC

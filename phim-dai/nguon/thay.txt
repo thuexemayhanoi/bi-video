@@ -1,0 +1,80 @@
+2|Đôi dép|Đôi dép tổ ong
+3|Đồng hồ bấm|Đồng hồ bấm giờ
+4|Con cua|-
+9|Lá thư ông|Lá thư
+10|Cặp sách vá|Cặp sách
+12|Xe buýt|Xe buýt
+14|Cây đa|Cây đa
+14|Hũ mắm|-
+14|Quần co|-
+16|Bản đồ|Bản đồ
+16|Xe đội|Xe bánh mì
+16|Còi tập|Còi
+16|Mâm cơm|Mâm cỗ
+17|Con cua|-
+18|Bộ ria|-
+19|Vỏ chuối|Vỏ chuối
+23|Ấm trà|Ấm trà
+24|Loa phường|-
+25|Bát bún|Tô bún
+26|Cuốn sổ|Nhật ký
+26|Micro|Micro
+29|Dép tổ|Đôi dép tổ ong
+29|Dưa hấu|Dưa hấu
+29|Khung thành|Khung thành
+29|Bảng tỉ|Bảng tỉ số
+30|Còi huấn|Còi
+32|Đòn gánh|Quang gánh
+32|Cái cân|Cái cân
+33|Khăn lau|Khăn tay
+39|Ghế gỗ|Ghế gỗ
+40|Cái thang|Thang sắt
+42|Đũa gãy|-
+43|Dép tổ|Đôi dép tổ ong
+44|Kính lão|Kính lão
+45|Kem bán|Tủ kem
+46|Bản đồ|Bản đồ
+51|Hũ mắm|-
+52|Kính râm|-
+53|Đôi dép|Đôi dép tổ ong
+55|Bát bún|Tô bún
+55|Đèn quán|Đèn lồng
+57|Loa hướng|Loa cầm tay
+58|Kem hết|Tủ kem
+61|Cái bát|Bát đũa
+62|Võng|Võng
+63|Phao bơi|Phao bơi
+63|Bản đồ|Bản đồ
+64|Tủ lạnh|Tủ lạnh
+65|Bát rau|Đĩa rau
+69|Còi gọi|Còi
+71|Lá thư|Lá thư
+71|Bản đồ|Bản đồ
+72|Mâm cơm|Mâm cơm
+73|Bó hoa|Hoa héo
+73|Ổ bánh|Ổ bánh mì
+74|Ảnh gia|Ảnh gia đình
+75|Bàn ô|Bàn ô ăn quan
+76|Chùm chìa|Chùm chìa khóa
+76|Kính lão|Kính lão
+76|Bát bún|Tô bún
+77|Xe đạp|Xe đạp cũ
+78|Mạng nhện|Mạng nhện
+82|Đèn trung|Đèn ông sao
+83|Bình mắm|-
+84|Cờ lê|Hộp đồ nghề
+86|Cái tivi|Tivi
+86|Cây đa|Cây đa
+86|Cái thang|Thang sắt
+87|Hộp quà|Hộp quà
+88|Bát bún|Tô bún
+89|Giếng|Giếng làng
+92|Giếng|Giếng làng
+92|Hòn non|Hòn non bộ
+94|Dây đàn|-
+94|Đống giáo|Giáo gỗ
+97|Cặp có|Cặp sách
+97|Bát ăn|Bát đũa
+98|Cặp kính|Kính cận
+100|Ngai|Ngai vàng
+100|Trống|Trống lệnh

@@ -1,0 +1,281 @@
+#51
+N: !Than, cục nhầy đội nón lá; Đồng bọn của Than (nhóm 3)
+T: !Bi, áo có Than bám; Mẹ, áo bị Than bám nhầm
+D: !Bát bún ghi tên Than; Hũ mắm tôm vét sạch; Hợp đồng ở trọ; Móc áo cho Than ngủ; Tàu nhầy hình giọt nước
+B: !Trong túi áo Bi, phòng trọ của Than; Nơi đồng bọn hạ cánh sau chuồng gà
+P: !Mặc áo nào điều khiển người đó; !Vươn tay, bám tường kiểu nhầy
+H: !Chất nhầy chảy ngược lên người; Bề mặt sóng sánh ánh tím
+M: !Tay tự làm trái ý chủ
+A: !Tiếng nhầy lép nhép; Tiếng Than nói ồm ồm
+L: me mit tn bo LH QB PN MN
+#52
+N: !Bi răng nanh mặt ngái ngủ; Đại hội ma cà rồng (nhóm 5)
+T: !Bi, áo choàng bằng rèm; Mít, đồ săn ma cà rồng
+D: !Cây mía cắm răng; Chăn nắp quan tài; Kính râm chống nắng; Vòng tỏi treo cửa; Nồi bún không tỏi; Gương không có hình
+B: !Lớp học ca đêm một học sinh; Lâu đài họp ma cà rồng; Phòng ngủ dán kín cửa
+P: !Sợ tỏi, sợ nắng, nghiện ngọt
+H: !Tóe khói nhẹ khi gặp nắng; Hóa đàn dơi lạc đường
+M: Ngủ treo ngược
+A: !Tiếng hút mía rột rột; Tiếng dơi líu ríu
+L: me bo mit tn hx QB PN LH
+#53
+S: !Bi cún lông xù; !Sói đầu đàn; Bầy sói núi (nhóm 5)
+D: !Nơ và lược chải lông; Đôi dép để ném; Chậu tắm chó; Lịch trăng tròn; Bát cơm chung với Tương
+B: !Đồi trăng tròn; Bìa rừng nơi sói xuống
+P: !Trăng tròn là hóa cún
+H: !Biến hình hụt thành cục bông; Vẩy nước tung tóe
+M: !Đuổi theo dép; Vẫy đuôi không kiềm được
+A: !Tiếng hú bị vỡ giọng; Tiếng sói bối rối
+T: Tương, khăn đại ca
+L: tuong me bo mit SN DL RT
+#54
+S: !Rồng con mới nở; !Rồng choai cỡ xe buýt; !Rồng mẹ che kín trời
+D: !Quả trứng rồng trong nồi cơm điện; Yên cương bằng áo mưa; Sọt ớt cả chợ; Biển "Bếp rồng"; Vảy rồng làm bùa; Bình sữa khổng lồ
+B: !Bếp rồng của quán bún; Tổ rồng trên núi mây
+P: !Ăn ớt vào thì lửa to
+H: !Lửa hắt hơi; Đốm lửa rơi đúng bếp
+M: !Rồng tập bay loạng choạng
+A: !Tiếng rồng con nấc cụt lửa; Tiếng cánh rồng mẹ
+L: me bo mit tuong QB SN CH TM
+#55
+N: !Đoàn thây ma lịch sự (nhóm 8); !Bà cụ thây ma nhớ ra tên; Ông lão thây ma thích đánh cờ
+D: !Biển số xếp hàng; Bát bún gọi ký ức; Ảnh cũ của làng; Đèn quán đêm; Bẫy thây ma của bác trưởng thôn; Băng rôn "Chạy là bị đuổi"
+B: !Quán bún đêm cho thây ma; Đường làng sương xanh; Làng ngày xưa trong ký ức
+P: !Chỉ đuổi người chạy
+H: !Màu da ấm lại khi nhớ ra; Sương xanh tan
+M: !Đi lê chân tập thể; Vượt mặt rồi ngoái lại
+A: !Tiếng rên hóa ra là đói bụng; Tiếng cả đoàn húp bún
+L: me ong tt hx mit QB DL
+#56
+N: Nhà khoa học xin khủng long (nhóm 3)
+S: !Khủng long con mới nở; !Khủng long cổ dài
+D: !Trứng khủng long ngoài ruộng; Vòng cổ bằng lốp xe; Núi phân màu mỡ; Thời khóa biểu bị nhai; Cái thang cho chim trên lưng nó
+B: !Chợ dưới bụng khủng long; !Rừng non mọc quanh làng; Làng trụi hết cây
+P: !Một ngày ăn hết một vườn
+H: !Cây mọc thành rừng tua nhanh; Đất rung theo bước chân
+A: !Tiếng khủng long nhai rào rào; Tiếng kêu vọng cả vùng
+M: Trượt cổ khủng long xuống đất
+L: tt me bo mit tn LH DR CH SN
+#57
+N: !Chú chỉ huy đội cứu hộ hay cuống
+S: !Quái vật núi mê tắm; !Quái vật thứ hai giành gối
+D: !Xe quét đường kỳ lưng; Vịt cao su bằng nhà ba tầng; Bánh xà phòng to bằng xe tải; Khăn tắm bằng sân bóng; Loa hướng dẫn sơ tán
+B: !Hồ thành phố thành bồn tắm; Thành phố nhìn từ vai quái vật; Quả đồi làm gối
+P: Hắt xì ra sóng
+H: !Bọt xà phòng trùm phố; Sóng tràn đường phố
+M: !Hai quái vật giằng gối; Gõ cửa bằng móng
+A: !Tiếng quái vật hát khi tắm; Tiếng đất rền
+L: me bo mit PC QT DN
+#58
+N: !Người tuyết trốn nóng; Thợ săn ảnh (nhóm 2)
+D: !Tủ lạnh khách sạn; Quạt nan chuyền tay (bộ 20); Thùng đá bào; Chuông gọi phòng trong ngăn đá; Dép đi tuyết; Kem hết sạch cả phố; Cáng làm mát
+B: !Bên trong tủ lạnh, phòng khách sạn; Đỉnh núi tuyết quê bạn; Đường lên núi giữa nắng
+P: !Nóng một độ sụt một ký
+H: !Tan chảy nhỏ giọt; Hơi lạnh tràn sàn
+M: !Chuyền tay quạt cả hàng người
+A: !Tiếng run cầm cập; Tiếng tủ lạnh ngân nga
+L: me bo mit tt hx BE PK PC LT
+#59
+N: !Bi người cá; !Vua Thủy Tề; Lính tôm (nhóm 4)
+S: Cá ao tâm sự (nhóm 3)
+D: !Thau nước có bánh xe; Dù che thau; Vương miện san hô; Bao rác vớt từ ao; Biển cấm câu thầy
+B: !Long cung dưới ao làng; Hồ bơi trường; Đáy ao đầy rác
+P: !Khô là mọc vảy ngứa
+H: !Vảy ánh lên đổi màu; Tia nắng xuyên nước
+M: !Bơi đuôi cá; Lên bảng bằng thau
+A: !Tiếng nói sủi bọt; Tiếng thau nước óc ách
+L: bo me ca tn mit LH AO CH DL
+#60
+N: !Yêu quái ba đầu; !Giám khảo thi làm người; Người làng chen lấn (nhóm 6)
+T: !Yêu quái, đồ đồng phục học sinh
+D: !Sách dạy làm người; Giấy chứng nhận Làm Người; Vạch xếp hàng; Bộ ba cái mũ khác cỡ; Bảng mười bài thi
+B: !Phòng thi làm người; Hang yêu quái có bàn học
+P: Ba đầu ba ý
+H: !Ba đầu xoay tranh nói; Khói tan khi yêu quái học được
+M: !Xếp hàng ngay ngắn một mình
+A: !Tiếng ba giọng nói chen nhau; Tiếng chen lấn ngoài chợ
+L: me tt hx mit CH QB LH RT
+#61
+N: !Một trăm Bi (đám đông có nét riêng); !Bi bản in mờ; Bi bản in đậm cục cằn; Bi tổ trưởng
+D: !Máy photo in ra người; Cái bát bẩn duy nhất; Một trăm mẩu nhớ ghép sinh nhật; Bảng phân công trống trơn; Áo đánh số 1 tới 100
+B: !Nhà chật kín trăm Bi; Phòng họp trăm Bi ngoài sân đình
+P: !In một ra mười, trí nhớ chia đều
+H: !Người nhập lại thành một; Giấy bay như tuyết
+M: !Trăm người dạ cùng lúc; Đẩy bát cho nhau thành vòng
+A: !Tiếng trăm Bi cùng dạ; Tiếng máy photo cạch cạch
+L: me mit bo tn PK BE GL LH
+#62
+N: !Robot giúp việc của Bi; Công đoàn robot phố (nhóm 6); Robot được thuê làm hộ
+D: !Võng cho robot; Đơn xin nghỉ trưa; Biểu ngữ đình công robot; Nút khởi động bị giấu; Dây giày không ai biết buộc
+B: !Phố robot đình công; Trạm sạc có rèm ngủ
+P: !Chủ sao robot vậy
+H: !Màn hình mặt robot buồn ngủ; Tia hàn tí tách
+M: !Robot nằm võng gác chân; Buộc dây giày
+A: !Tiếng robot ngáp điện tử; Tiếng robot hô khẩu hiệu
+L: me bo mit SN PK PC XM
+#63
+N: !Viên bi ve biết nói, có mặt
+D: !Bảng 14 cách bị muộn; Áo giáp chống vấp; Biển cảnh báo khắp làng; Phao bơi đeo trên cạn; Bản đồ rủi ro ngõ nhà
+B: !Bên trong viên bi ve; Làng đóng cửa vì sợ rủi ro
+P: !Tính ra mọi rủi ro
+H: !Hình chiếu tương lai xấu thử; Vòng số liệu quanh người
+A: !Tiếng viên bi hắng giọng; Tiếng cảnh báo lịch sự
+M: Đi từng bước né gạch
+L: me mit teo ti tt PC ST CV PN
+#64
+N: !Ngôi nhà có mặt
+D: !Khóa cửa hỏi bài; Tủ lạnh khóa vì bố béo; Bảng điểm giấc ngủ; Chổi máy tự quét người; Bốn cái chân của ngôi nhà
+B: !Nhà nhổ móng đi bộ trên đồi; Mắt nhìn qua camera của ngôi nhà
+P: !Nhà tự học cách chăm chủ
+H: !Cửa sổ chớp như mắt; Vân sáng chạy trên tường
+M: !Nhà đi rón rén
+A: !Tiếng nhà nói qua ống nước; Tiếng cửa khóa liên hoàn
+T: Nhà, tạp dề ngày nghỉ
+L: me bo mit hx PK BE SN NX
+#65
+N: !Cánh tay máy Ba; !Ba có thân mình riêng
+D: !Giấy khai sinh của Ba; Găng tay riêng cho Ba; Bát rau bị tố giác; Bảng điểm danh ba tay; Bộ đồ nghề của Ba
+B: !Phòng làm giấy khai sinh; Xưởng bố đêm chế thân mình
+P: !Tay thứ ba có ý riêng
+H: Đèn cảm xúc ở lòng bàn tay
+M: !Ba tay cãi nhau; Tự bắt tay mình
+A: !Tiếng khớp máy ríu rít; Tiếng gõ ngón tay sốt ruột
+L: me bo tn hx mit XM BE LH NX
+#66
+N: Ông trăng cảnh sát giao thông; Nhà vô địch xe hãng xịn
+D: !Xe máy bay của bố; !Xe bay hãng xịn; Bằng lái đường trời; Hộp phụ tùng làm hỏng; Dây kéo xe giữa trời; Mũ bảo hiểm có cánh
+B: !Đường cao tốc trên mây; Hội thi sửa xe toàn quốc; Trạm xăng trên mây
+P: !Hỏng mới bay được
+H: !Khói xe đẩy ngược lên trời; Vệt bay gập ghềnh
+S: Đàn cò xếp làn
+A: !Tiếng xe khục khục trên không; Tiếng còi ông trăng
+L: bo me mit teo TM XM DL
+#67
+N: !Thầy Nghiêm số hai; Dãy thầy Nghiêm in lỗi (nhóm 5)
+D: !Máy in ra mọi thứ; Giờ ra chơi đóng thành hộp; Phiếu chấm điểm lẫn nhau; Hộp mực in tính nết; Sổ học trò cũ của thầy
+B: !Lớp học hai bảng hai thầy; Phòng máy in kẹt giấy
+P: !In cả tính nết
+H: !Người hiện dần từng lớp; Giấy phun như vòi nước
+M: !Hai người làm y hệt nhau lệch nhịp
+A: !Tiếng máy in rên; Tiếng hai thước gõ đối đáp
+L: tn teo ti bo mit LH HL XM
+#68
+S: !Chó robot
+D: !Sạc của chó robot; Ấm trà robot pha; Tay nải của Tương; Dép buồn; Bảng so sánh hai con chó
+B: !Đêm mưa Tương đi bụi; Góc nhà nơi Tương nằm; Mắt nhìn quét dữ liệu của robot
+P: Robot biết mọi thứ trừ làm nũng
+H: !Lưới quét tìm mùi; Đèn mắt robot dịu lại
+M: !Chó robot tập nằm ườn; Tương bắt chước robot
+A: !Tiếng chó robot sủa máy; Tiếng Tương rên ngoài mưa
+L: tuong me bo mit PK BE PC SN
+#69
+N: !Robot năm xe máy ghép; Quái vật máy ép rác
+D: !Năm xe máy tách rời có mặt; Khoang lái năm chỗ; Sách hướng dẫn ghép thiếu trang; Dép robot; Còi gọi về ăn cơm
+B: !Buồng lái năm người cãi nhau; Bãi rác sống dậy; Ruộng có robot đứng dỗi
+P: !Năm người đồng ý mới bước được
+H: !Ghép robot từng khớp; Bụi khi robot vấp ngã
+M: !Robot đi ngang như cua; Robot đá xoáy
+A: !Tiếng ghép robot rầm rập; Tiếng chân trái phụng phịu
+T: Năm bộ đồ lái năm màu
+L: bo me mit teo ti XM DR PC
+#70
+N: !Gà trống phát ngôn viên; Đại biểu các loài (nhóm 6)
+D: !Máy dịch đeo cổ; Bục họp báo của gà; Đơn đòi quyền gáy muộn; Micro hình hạt ngô; Sổ thơ của trâu
+B: !Phòng họp báo trong chuồng gà; Hội nghị các loài dưới gốc đa
+P: !Hiểu mọi tiếng kêu
+H: !Tiếng kêu hóa thành chữ bay; Máy dịch chập khói
+M: Gà vỗ cánh kết luận
+A: !Tiếng gà nói giọng phát thanh viên; Tiếng muỗi xin lỗi
+L: hx me tuong mit SN NX GL DR
+#71
+N: !Ông cụ đợi thư
+D: !Quả ổi rơi đúng giờ; Lịch chỉ có thứ Hai; Lá thư đi lạc; Bản đồ ai vấp ở đâu; Bài kiểm tra mười điểm lần thứ trăm; Lọ hạt gạo đã đếm
+B: !Con phố lúc 7 giờ 02 (cảnh lặp); Bưu điện làng
+P: !Sáng nào cũng quay lại
+H: !Khung hình tua ngược về sáng; Dấu vết các Bi của lần trước
+M: !Né đồ rơi không cần nhìn; Làm mọi việc thuộc lòng
+A: !Tiếng báo thức quen tới phát ghét; Tiếng dây cót thời gian
+L: me tn teo hx mit tt PN PC LH QB
+#72
+N: !Bi Tỷ Phú; !Bi Cướp Biển; !Bi Phản Diện; Bi Vô Địch Thế Giới; Bi Đi Phao Vịt; Hội đồng nghìn Bi (đám đông)
+D: !Tủ quần áo mở ra vũ trụ; Bàn họp vòng cung; Thẻ tên từng Bi; Máy chiếm vũ trụ; Mâm cơm đủ mặt cả nhà
+B: !Hành lang nghìn cánh cửa; !Hội trường nghìn Bi; Tàu cướp biển; Biệt thự Bi Tỷ Phú
+P: !Mỗi cửa một vũ trụ
+H: !Rách không gian hình cánh cửa; Các thế giới lật qua như sách
+M: Bi này bắt chước Bi kia
+A: !Tiếng cửa vũ trụ mở; Tiếng nghìn Bi xì xào
+L: me bo mit tuong PN PK BE CU
+#73
+D: !Đồng hồ tua mười giây; Bó hoa xin lỗi héo dần; Ổ bánh mì rơi mãi; Sổ ghi câu đã nói; Kim đồng hồ kẹt
+B: !Khoảng trống giữa hai giây; Bầu trời giật cục
+P: !Lùi lại đúng mười giây
+H: !Bóng mờ các lần thử chồng nhau; Mặt trời giật tới giật lui
+M: !Diễn lại một động tác nhiều kiểu; Đi giật lùi
+A: !Tiếng tua băng rẹt; Tiếng tích tắc phóng to
+N: Ông lão bán đồng hồ
+L: me tn mit teo BE LH SB PC
+#74
+N: !Vua Hùng (tạo hình riêng); !Ông cụ giữ lửa giống ông nội; Lính thời Hùng Vương (nhóm 5); Sứ giả nước láng giềng
+T: !Bi, đồ thời Hùng Vương
+D: !Trống đồng; Cối chày giã gạo; Dép tổ ong báu vật trên bệ; Nồi đất nấu bún; Mũ lông chim; Ảnh gia đình mờ dần
+B: !Cung điện nhà sàn Vua Hùng; !Quán bún đầu tiên dưới mái lá; Bến thuyền độc mộc
+P: !Đổi quá khứ thì ảnh mờ đi
+H: !Hoa văn trống đồng xoay mở cổng; Đèn pin thành mặt trời nhỏ
+A: !Tiếng trống đồng; Tiếng giã gạo nhịp đôi
+M: Quỳ lạy cái đèn pin
+L: ong me mit RT BS NB
+#75
+N: !Robot bảo vệ bảo tàng; Người tương lai (nhóm 6); Thuyết minh viên bảo tàng
+D: !Tủ kính trưng bày Bi; Biển "Đừng cho Bi ăn"; Xe bay cá nhân; Vé tham quan; Bàn ô ăn quan phát sáng; Quán bún robot
+B: !Bảo tàng năm 3026; !Thành phố năm 3026; Kho cổ vật toàn dép tổ ong
+P: Hệ thống đo niềm vui
+H: !Bảng thông tin nổi; Còi báo động vui vẻ đổi màu
+M: Ngồi không như một nghệ thuật
+A: !Tiếng thành phố bay; Tiếng máy báo lỗi: đang vui
+L: PQ GA TV
+#76
+N: !Bi 60 tuổi
+D: !Hai đôi dép tổ ong cũ và mới; Đồng hồ còn một ngày; Chùm chìa khóa hai Bi cùng quên; Kính lão có băng dính; Bát bún cuối ngày
+B: !Quán bún của mẹ năm mươi năm sau; Cánh cổng về tương lai sau bếp
+P: !Kể tương lai thì mờ đi
+H: !Người mờ dần từng lần; Nắng cuối ngày kéo dài
+M: !Hai người ngáp, gãi đầu y hệt nhau; Tranh nhau cái võng
+A: !Tiếng Bi già cười khà; Tiếng đồng hồ một ngày
+T: Bi 60 tuổi, đồ mượn của bố
+L: me bo mit ong tuong QB SN BE
+#77
+N: !Bố 10 tuổi; !Mẹ 10 tuổi; Ông nội thời trẻ; Bà con xóm cũ (nhóm 5)
+D: !Đài bị tháo tung; Xe đạp mẹ sửa hỏng; Sổ hạnh kiểm của bố; Ná bắn ổi bằng bã mía; Kẹp tóc của mẹ hồi bé
+B: !Xóm nhà năm bố lên mười; !Lớp học năm xưa; Gốc ổi hẹn nhau
+P: !Bố mẹ không quen thì Bi mờ
+H: !Màu phim cũ hơi ngả vàng; Tay Bi trong suốt dần
+M: Cùng nhau chạy trốn ngủ trưa
+A: !Tiếng đài rè rè; Tiếng ve trưa năm cũ
+L: ong DL SN GL
+#78
+N: !Chắt của Mít; Người phố trăm năm sau (nhóm 6)
+S: !Tương đời thứ mười lăm
+D: !Chăn phép ngủ quên; Mạng nhện trùm người; Bát bún để phần có nắp đậy; Cây phả hệ nhà Bi; Biển phố lên trời
+B: !Phố trên trời trăm năm sau; !Quán bún còn nguyên giữa phố mới; Phòng ngủ phủ bụi trăm năm
+P: Ngủ một giấc qua trăm năm
+H: !Bụi trăm năm rơi khỏi người; Phố mọc cao dần quanh giấc ngủ
+A: !Tiếng "cụ dậy rồi"; Tiếng mẹ gọi từ rất xa
+L: me mit PN BE
+#79
+N: !Lính đội nón dấu đi xe buýt; Người tiền sử đi siêu thị; Thuyền trưởng cướp biển lạc ao; Robot tương lai tưởng hội hóa trang
+D: !Kim chỉ mạng thời gian; Mụn vá trái tim; Vé xe buýt trả bằng tiền cổ; Xe đẩy siêu thị thời đồ đá; Biển đậu voi, đậu ngựa
+B: !Ngã tư đủ mọi thời đại; Siêu thị có người tiền sử; Vết rách nhìn từ bên trong
+P: !Rách chỗ nào thời đó rơi ra
+H: !Vết rách trên không khí; Đường chỉ khâu phát sáng
+M: !Khâu vá không trung
+A: !Tiếng vải thời gian rách; Tiếng mọi thời đại nói chen
+L: ba tn mit bo XB PC ST AO PQ
+#80
+N: !Thầy Nghiêm múa quạt; Bi gác cổng từng tầng mơ
+D: !Con quay báo còn đang mơ; Thang máy đi xuống giấc mơ; Vé tầng năm; Gối trong gối trong gối; Sợi mùi nước dùng
+B: !Tầng ba, phố gập đôi; !Tầng năm, biển lặng không bờ; Tầng bốn, ai cũng là Bi; Tầng hai, sân khấu múa quạt
+P: !Ngủ trong mơ là xuống một tầng
+H: !Phố cuộn lên thành ống; Giật tỉnh dây chuyền từng tầng
+M: Đi bộ trên tường
+A: !Tiếng còi tỉnh dậy; Nền tầng năm chỉ có hơi thở
+L: tn me mit PN TG QB

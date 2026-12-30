@@ -1,0 +1,222 @@
+#1
+N: !Bi khổng lồ (bản chi tiết nhìn gần); Đoàn người làng tí hon nhìn từ trên xuống
+D: !Mái tôn chợ đội trên đầu; !Hai chiếc thuyền làm dép; !Bồn nước đựng bún; Đôi đũa bằng cột điện; Khăn mặt bằng cánh buồm
+B: !Lòng bàn tay Bi làm sân chơi; !Khúc sông lũ có Bi nằm làm cầu; Làng nhìn từ đầu gối Bi
+P: !Mỗi cái ngáp cao gấp đôi
+H: !Gió ngáp cuốn mái tôn; Bóng người che cả huyện
+A: !Tiếng ngáp khổng lồ rung kính; Tiếng bước chân voi
+L: me bo mit tt hx CH QB BS DL
+#2
+N: Hai tên trộm vụng về; !Bi trong suốt chỉ còn viền
+D: !Đôi dép tổ ong tự đi; !Sợi bún lơ lửng trôi xuống bụng; Gói phấn rôm của Mít; Bẫy bắt người tàng hình của làng; Áp phích truy tìm đôi dép
+B: !Tiệm sửa xe lúc nửa đêm; Kho bột mì của lò bánh
+M: !Đôi dép tự đi một mình
+P: !Người tàng hình, quần áo thì không
+H: !Dấu chân bột hiện dần; Viền nước mưa quanh người vô hình
+A: !Tiếng dép lẹt xẹt không người; Tiếng ôm cột điện cái cốp
+L: tn mit bo teo ti tt LH XM PC LB
+#3
+D: !Bốn mươi nồi cơm xếp tháp; !Núi dép mòn; Đồng hồ bấm giờ quay tít; Biển báo tốc độ của làng; Giày sắt bố hàn
+B: !Phố nhòe khi chạy siêu tốc; Kho gạo làng trống trơn; Đường quê cho hai ông cháu đi bộ
+P: !Càng nhanh càng đói; Đuổi kịp chính mình lúc nãy
+H: !Vệt lửa sau đế dép; Vòng gió xoáy quanh sân
+T: Bi, bộ đồ chạy cháy sém
+A: !Tiếng vụt xé gió; !Tiếng bụng réo như trống; Tiếng phanh dép
+L: me ong mit tn PC DL QB LH ST
+#4
+N: !Kiến chúa áo mũ chỉnh tề; Đội kiến lính (nhóm 12); Tướng gián phe địch
+S: !Bọ ngựa cưỡi được; Con cua to như nhà
+D: !Chiếc thìa làm thuyền; !Sợi bún khổng lồ quẫy; Hạt cơm to bằng tảng đá; Áo len đan từ một sợi tóc; Vương miện hạt vừng
+B: !Mặt hồ trong bát bún; !Dãy núi sofa; Rừng cỏ sân nhà nhìn từ mặt đất; Cung điện tổ kiến
+P: !Bé đi một trăm lần
+H: Giọt nước dùng to như quả bóng
+A: !Tiếng kiến hành quân; Tiếng người khổng lồ nói ù ù
+L: mit me QB PK SN
+#5
+S: !Đôi muỗi biết nói xấu; Đàn kiến họp chợ
+D: !Đôi tai nghe bằng gối bông; Nút bịt tai bằng bã mía; Kèn nghe đất của Bi; Bao đất đắp đê
+B: !Chân đê nứt trong đêm; !Bên trong lỗ tai Bi (cảnh tưởng tượng); Tổ muỗi trong bụi chuối
+P: !Tai thính gấp nghìn lần
+H: !Mưa sóng âm đủ màu; Vết nứt đê lan dần
+M: Áp tai xuống đất nghe
+A: !Tiếng thì thầm chồng lớp; !Tiếng nước rỉ dưới đất; Tiếng muỗi nói giọng chua
+L: bo me tn hx tt tuong PN DL
+#6
+N: Gà con mới nở biết ngơ ngác
+D: !Căn nhà nhấc bổng được; !Quả trứng nghìn cân (với Bi); Cánh cửa rời bản lề; Loa bẹp của bác trưởng thôn; Găng tay bông mẹ may; Vỉ trứng tập luyện ba tuần
+B: !Mặt nền nhà khi nhà được nhấc lên; Sân tập cầm trứng
+P: !Chạm đâu mạnh gấp nghìn lần
+H: !Bóng bay thủng mây; Dấu tay in vào sắt
+S: Trâu bay lơ lửng ngơ ngác
+A: !Tiếng cửa bung bản lề; Tiếng trứng nứt khe khẽ
+L: me bo tt tuong SN PC GL SB
+#7
+S: !Đàn vịt trời xếp hàng; Đội chim sẻ thổi còi
+D: !Cặp gương chiếu hậu đeo vai; !Đèn xi nhan đeo lưng; Biển báo treo trên mây; Con diều khổng lồ có Mít
+B: !Ngã tư trên trời; !Bên trong cơn lốc; Dây phơi cao như cầu vượt
+P: !Chỉ bay được khi quay lưng
+H: !Vòi rồng nhỏ; Lông chim bay tung
+A: !Tiếng xi nhan tích tắc trên trời; Tiếng đàn vịt mắng
+L: mit bo tn tt ST LH MN TM
+#8
+D: !Kính hàn của bố; !Chín cái bánh đa nướng bằng mắt; Bài kiểm tra cháy lỗ; Hàng rào bị cắt đôi; Hộp khăn giấy chống cháy; Mặt nạ hàn bằng xoong
+B: !Bến làng chài đêm bão; !Ngọn hải đăng tắt đèn; Rạp chiếu phim bãi làng
+P: !Nhìn chăm chăm là nóng lên
+H: !Hai tia sáng từ mắt; !Nước mắt nổ pháo hoa; Đường cháy đỏ trên giấy
+A: !Tiếng tia xì xèo; Tiếng sóng bão làng chài
+L: me bo tn mit QB LH BB SN
+#9
+N: !Tương triết gia đeo kính; Thầy Nghiêm trong đầu toàn bún; Một nghìn nỗi lo của mẹ (đám mây có mặt)
+D: Ghế bành của triết gia chó; Cuốn sách "Đuôi vẫy ta"; Lá thư ông hàng xóm chưa gửi
+B: !Trong đầu thầy Nghiêm; !Trong đầu bác trưởng thôn trống trơn; Thư phòng trong đầu Tương
+P: !Nghe được tiếng nghĩ
+H: !Chuyển cảnh chui vào tai người; Khói ý nghĩ đổi màu
+A: !Tiếng nghĩ vang vọng; Tiếng Tương nói giọng trầm
+L: tn me tt hx tuong LH QB NX SN
+#10
+N: !Con của Tèo; !Chắt của Tèo; Thầy giáo tương lai; Thầy Nghiêm bằng tượng đồng
+D: !Một trăm tấm ảnh lớp; !Quyển vở bài tập nghìn năm; Cặp sách vá trăm mảnh; Bảng điểm bốn điểm; Huy hiệu lưu ban
+B: !Lớp học trên mây năm 3000; Lớp học năm 2100; Tường ảnh kỷ yếu dài vô tận
+P: !Không già, không lên lớp
+H: !Trường đổi dáng theo trăm năm
+A: Tiếng trống trường mỗi thời một khác; !Tiếng lật ảnh nghìn trang
+L: teo tn ti LH ST me TM
+#11
+T: !Bi, khăn tắm siêu nhân; !Cả làng khoác khăn tắm
+S: Đàn gà quậy năm giờ sáng
+D: !Lịch hai trăm việc vặt; Điện thoại siêu nhân bằng ống bơ; Sạp chợ gãy đôi; Mái nhà bay trong bão; Bát cơm để phần trên bàn
+B: !Phố trong tâm bão; Trụ sở siêu nhân trong chuồng gà cũ
+P: !Khăn tắm có siêu lực
+H: !Áo choàng khăn tắm tung bay; Sóng đáp đất tung bụi
+A: !Tiếng khăn phần phật; !Nhạc hiệu siêu nhân bằng mồm; Tiếng gà đuổi nhau
+L: me tt mit bo hx CH QB MN SN
+#12
+S: !Con nhện phép đeo nơ
+T: !Bi Nhện, đồ ngủ kẻ ô
+D: !Dép tổ ong cỡ 145; !Võng bún khổng lồ; Giàn phơi bằng tơ bún; Xe buýt treo lơ lửng; Rổ đũa cứu hộ cho cả làng
+B: !Phố giăng kín mạng bún; !Cây cầu gãy giữa chừng; Trần nhà bếp nhìn ngược
+P: !Bám tường và nhả tơ bún
+H: !Sợi bún căng rồi đứt; Bún gặp nước nở bung
+M: !Bò trên trần; Đu dây lộn vòng
+A: !Tiếng tơ bún bắn phụt; Tiếng cầu kêu răng rắc
+L: me bo tn tt mit QB BE LH PC
+#13
+N: !Kỹ sư làng bên áo trắng; !Giáp bóng loáng làng bên
+T: !Bi, giáp sắt xe máy cũ
+D: !Chân chống của giáp; Ống bô khói đen; Bình xăng đeo lưng; Còi và xi nhan của giáp; Bản vẽ giáp trên bìa cứng; Sợi dây an toàn bố giấu
+B: !Bãi thi đấu giáp của huyện; Xưởng làm giáp giữa đêm
+P: !Giáp chạy như xe số cũ
+H: !Khói đen phụt từ gót chân; Tia lửa va giáp
+A: !Tiếng đạp máy mười phát; !Tiếng giáp nổ bành bạch; Tiếng giáp xịn êm ru
+L: bo teo ti me tt XM DR SB
+#14
+N: Kẻ bắt nạt cao kều
+T: !Bi phình to màu tím mắm tôm
+D: !Danh sách cách chọc tức Bi; Ghế trọng tài thi chọc tức; Cây đa cần dời; Hũ mắm tôm to; Quần co giãn mẹ may
+B: !Sân thi chọc tức có khán đài; Sân đình nhìn từ trên vai Bi
+P: !Tức một phần cao một mét
+H: !Hơi nóng xì ra lỗ tai; Người xẹp như bong bóng
+A: !Tiếng phình căng da; !Tiếng xẹp xì xì; Tiếng gầm rồi nấc cụt
+L: tt teo mit me hx GL SN PC
+#15
+D: !Nắp vung thần; !Câu mắng thành cục chữ; !Lời khen hình bông hoa bị dội; Nắp vung của hàng nhái ngoài chợ; Tờ giấy phạt tự quay về
+B: !Mái ấm nắp vung (Bi trốn bên trong)
+P: !Dội mọi thứ về chỗ cũ
+H: !Sóng dội hình vành khăn; Chữ bay vòng ngược; Mưa bắn tóe quanh nắp vung
+M: Ném nắp vung bay vòng
+A: !Tiếng nắp vung ngân; Tiếng chữ va kim loại
+N: Người bán nắp vung nhái
+L: me bo tn mit QB BE LH PC
+#16
+N: !Ông Khói sợ ồn; Tí siêu nói nhanh; !Bà bán cá siêu giọng
+T: !Đồng phục biệt đội nhầm cỡ; Tèo, mặt nạ khăn giấy; Mít, áo chỉ huy
+D: !Bản đồ hẹn gặp ghi sai; Bảng tên đội bị gạch bốn lần; Xe đội trưởng là xe bánh mì; Còi tập hợp; Mâm cơm liên hoan của đội
+B: !Căn cứ biệt đội trong đình; Ngã năm nơi cả đội lạc nhau; Nhà máy khói của Ông Khói
+P: !Mỗi người một siêu lực dở hơi
+H: !Khói đặc có hình mặt người; Gió hắt hơi thổi tung
+A: !Tiếng cả đội cãi nhau một lúc; Tiếng hắt hơi bão
+L: teo ti mit ca tuong bo GL PC CH
+#17
+N: !Thiên Lôi dân gian; Thư ký Thiên Lôi
+D: !Búa sấm bằng đá; Con đội xe tải; Ròng rọc cần cẩu; Sổ lấy số nhấc búa; !Con cua to cần đập; Bảng chia việc nhà
+B: !Hố búa giữa sân; Sảnh Thiên Lôi trên mây
+P: !Búa chọn người nhiều việc nhất
+H: !Sấm theo gót mẹ ra chợ; Đất lún quanh búa
+A: !Tiếng búa rơi rền đất; !Tiếng sấm nhỏ kiểu gà con; Tiếng đập cua có sấm
+L: me bo tt mit SN CH TM BE
+#18
+N: !Ông hàng xóm hóa trang kẻ xấu; Bà cụ ứng viên kẻ xấu; Fan hâm mộ kẻ xấu
+T: !Áo choàng kẻ xấu may từ rèm; Bi, đồ anh hùng thất nghiệp
+D: !Tờ rơi tuyển kẻ xấu; !Bàn phỏng vấn; Bộ ria giả; Bản hợp đồng ác từ 8 giờ tới 5 giờ; Áp phích kẻ xấu nổi tiếng; Hộp cơm trưa cho kẻ xấu
+B: !Phòng phỏng vấn kẻ xấu; Hang ổ dựng bằng bìa cứng
+P: Cười ác tập trước gương
+H: Khói sân khấu của kẻ xấu
+M: !Bật cười ác ngửa cổ
+A: !Tiếng cười ác bị sặc; Tiếng dân làng hò reo nhầm phe
+L: hx tt me mit PC SK NX CV
+#19
+N: !Bi Siêu Chăm
+D: !Tấm gương thả người; !Lịch làm việc 26 giờ; Đàn gà xếp theo chiều cao; Vỏ chuối huyền thoại; Hộp đồ kỷ niệm bị dọn; Kế hoạch mười hai bước làm em cười
+B: !Phố sơn mới bóng loáng; Phòng khách sạch tới trống trơn; Sân khấu thi làm em cười
+P: !Gương thả ra bản chăm chỉ
+H: !Bi Chăm bốc khói vì quá tải; Vệt lau nhà sáng loáng
+A: !Tiếng chổi máy gun; Tiếng Mít cười nắc nẻ
+T: Bi Siêu Chăm, áo sơ mi cài kín cổ
+L: me mit bo tuong tn PK BE PC
+#20
+N: !Người giữ Kho Nửa Kia; Nửa ông hàng xóm đi tìm nửa kia
+D: !Bài tập còn một phần tám; !Nửa cái bàn vẫn đứng; Bảng tên "Thầy Ngh"; Nửa con thuyền; Cuộn băng keo ghép nửa
+B: !Kho Nửa Kia mênh mông; !Ngôi làng còn một nửa; Quầy ghép đôi của kho
+P: !Búng tay mất một nửa; Nửa nào đúng đôi thì hút nhau
+H: !Vật tan thành bụi sáng một bên; Đường ghép lóe sáng
+M: !Búng tay
+A: !Tiếng búng tay vang; Tiếng nửa đồ vật khớp cái cách
+L: me mit tn hx bo LH BE PC
+#21
+N: !Bác Búa, võ sĩ về hưu; !Đối thủ chung kết; Trọng tài võ đài; Bi 20 tuổi
+T: !Bi, đồ võ sĩ quần đùi dài
+D: !Bao cát biết thở dài; Dây nhảy; Găng tay đỏ sờn; Lịch mười năm trên tường; Trứng luộc ăn sáng; Đai vô địch bằng nắp nồi; Chuông võ đài
+B: !Võ đài chung kết; !Lò luyện của bác Búa; Đường chạy lúc bốn giờ sáng
+P: !Né đòn bằng gật gù
+H: !Cú đấm trượt kéo gió; Mồ hôi văng chậm
+M: !Bộ đòn đấm thẳng, móc, né; Nhảy dây
+A: !Tiếng đấm bao cát; Tiếng chuông võ đài
+L: me mit tt XM SN
+#22
+N: !Thầy ninja không ai thấy mặt; Đội ninja đi tìm Bi (nhóm 5)
+T: !Bi, đồ ninja vải chăn
+D: !Phi tiêu bánh đa; Khói mù bằng bột nghệ; Sào nhảy nóc nhà; Sổ điểm danh lớp trống; Ảnh cưới có Bi nấp; Chiếc lá che người
+B: !Võ đường ninja trong bụi tre; Nóc nhà đêm trăng
+P: !Càng giỏi càng không ai thấy
+H: !Người hiện ra từ hoa văn tường; Khói mù tan
+M: !Lướt rón rén sát tường; Lộn vòng nấp
+A: !Tiếng phi tiêu giòn rụm; Tiếng "có" từ chỗ trống
+L: me hx mit bo QB RT MN PK
+#23
+N: !Samurai già; !Kiếm khách làng bên; Học trò cúi chào (nhóm 4)
+T: !Bi, áo kiếm sinh
+D: !Kiếm gỗ gãi lưng; Dưa hấu cắt hoa; Giá treo kiếm trống; Chiếu tập cúi; Thước đo góc cúi chào; Ấm trà nghìn năm
+B: !Võ đường sàn gỗ có vườn đá; Cây cầu quyết đấu lúc hoàng hôn
+P: !Cúi chào càng đúng càng mạnh
+H: !Dưa hấu bung thành hoa; Lá rơi đứng giữa trời
+M: !Cúi chào ba kiểu; Rút kiếm tra kiếm
+A: !Tiếng kiếm tra vào vỏ; Tiếng lưng kêu rắc
+L: me ong SN DN
+#24
+N: !Điệp viên số một; !Trùm địch hay nghi ngờ; Hai tay sai mặc vest; Bà ngoại trùm điệp viên
+T: !Bi, vest đen quá khổ; Bi, đồ bụi chuối
+D: !Máy ghi âm hình quả ớt; Kính râm chiếu phim; Va li mật có bún; Loa phường quên tắt; Thùng rác có cửa mật; Máy phát hiện nói thật
+B: !Trụ sở ngầm dưới quán bún; Hang ổ có ghế xoay
+P: !Nói dối là tai đỏ rực
+H: Lưới tia đỏ phòng bí mật; !Hai tai sáng như đèn
+A: !Nhạc rình rập bằng miệng; Tiếng cửa mật xì mở
+L: ba ca tt me mit CH QB PC
+#25
+N: !Đầu bếp năm sao; !Nhà phê bình khó tính; Hàng khách đói (nhóm 6)
+T: !Bi, áo bếp trắng mũ cao
+D: !Đĩa to có một sợi bún; Thước đo cọng hành; Hũ nước mắm theo năm sinh; Chuông úp món; Kẹp gắp rau từng lá; Bát bún nguội của mẹ
+B: !Nhà hàng năm sao; Bếp trưng bày inox
+P: Càng đẹp càng ít
+H: !Bột nổ trắng phố; Ánh đèn rọi vào một sợi bún
+A: !Tiếng khách bụng réo dàn đồng ca; Tiếng nồi chảo loảng xoảng
+L: me bo mit QB BE PC CH
