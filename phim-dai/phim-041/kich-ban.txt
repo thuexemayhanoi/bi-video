@@ -1,0 +1,144 @@
+phim: 41
+ten: Nếu Bi Vào Trường Phép Thuật Thì Đũa Phép Là Đũa Quán Bún
+tieude: Nếu Bi Vào Trường Phép Thuật Thì Đũa Phép Là Đũa Quán Bún 🥢 Phim Hài 3D Bi Đến Rồi
+mota: Học viện Phép Làng Cối nằm trong cái cối đá của bà ngoại, và phép ở đây chỉ chạy khi có đủ một đôi đũa. Ai cũng được đôi đũa thần sáng choang. Bi được đúng một chiếc, lại còn dính cọng hành. Rồi bóng tối tới nuốt hết phép của cả trường.
+tukhoa: trường phép thuật, học viện phép thuật, đũa phép, nếu bi thì, bi đến rồi, phim hoạt hình 3d, hoạt hình hài hước, phép thuật hài, giả tưởng, hoạt hình việt nam, phim dài hoạt hình, tình bạn, phù thủy học đường
+hashtag: #BiDenRoi #NeuBiThi #PhepThuat #HoatHinh3D
+ghim: Nếu có đôi đũa phép, bạn sẽ gắp thứ gì đầu tiên? 🥢✨
+bia: PHÉP THUẬT/ĐŨA QUÁN BÚN
+bia_khung: BC118 trung | TP002.dung.ng@.1,.2 DC276@1.1,.2*.9
+bia_lech: .24
+bia_gan: 1.0
+# mo NH006
+BC118 rong+ | NV111.dung.th@-1.2 TP002.dung.sm@.2 NV112.dung.th@1.2 | [[nhan:Nhân vật tưởng tượng, giọng AI]] Đại sảnh Học viện Phép Làng Cối. Đêm nay là lễ chọn đũa thần. Mỗi học sinh bước lên, nhắm mắt, và một đôi đũa sẽ *tự bay ra khỏi tường*. ~AT178@8:-3
+trung | NV112.dung.th@0 DC277@1.3,-.4 | Bạn thứ nhất: đôi đũa gỗ mun, khảm trăng khuyết. Bạn thứ hai: đôi đũa thủy tinh, bên trong *có tuyết rơi*. Cả sảnh ồ lên. ~AT178@1:-3 ~AT178@5:-3
+trung! | TP002.dung.sm@0 *sao | Tới lượt Bi. Bi nhắm mắt. Bức tường rung lên. Gió nổi. Đèn chớp. Một chiếc đũa vụt ra, bay vòng quanh sảnh ba vòng, rồi *rơi bộp* vào tay Bi. ~AT179@4:-2 ~AT200@9:0
+trung | DC276@0*1.4 | Một chiếc. Chỉ có đúng một chiếc. Bằng tre. Đầu đũa mòn vẹt. Và trên đầu đũa còn dính *một cọng hành*. +.6s
+can | NV112.noi.cg | {CO} Kia là đũa quán bún mà?
+can | TP002.dung.ng | Bi nhìn kỹ. Bi ngửi thử. Bi kêu lên: "Ơ! Đũa này của *mẹ cháu*!" !!ĐŨA QUÁN BÚN!
+==! NẾU BI VÀO TRƯỜNG PHÉP THUẬT/THÌ… ĐŨA PHÉP LÀ ĐŨA QUÁN BÚN
+== TRƯỜNG HỌC TRONG CỐI ĐÁ
+# vd NH017
+QB~sang trung | BI.dung.nn@-.4 DC280@.7*1.1 | Chuyện bắt đầu từ một buổi sáng. Có một chiếc lá sen bay qua cửa sổ, đậu xuống bàn. Trên lá có viết chữ. Mà Bi thì đang cầm gói xôi, đang tìm *cái gì để gói*. ~AT179@2:-6
+can | BI.an.cm | Ăn hết xôi, Bi mới thấy trên lá có chữ. Chữ bị dính mỡ, chỉ còn đọc được một nửa: "Kính mời em Bi tới nhập học tại Học viện Phép Làng... *lạp xưởng*."
+can | ME.noi.nt | {ME} Học viện gì? Có thu tiền trái tuyến không con?
+can | BI.dung.th | Bi giải thích với mẹ: học phép thì khỏi cần học toán. Chỉ cần chỉ vào bài tập, hô một tiếng là xong. Mẹ nhìn Bi. Mẹ bảo: "*Thế thì phải học ngay*."
+NB~sang trung | BI.dung.nt@-.5 =Bình_gốm_lớn@.7 | Địa chỉ ghi rõ ràng: "Trong cái cối đá, sau nhà bà ngoại." Cái cối ấy bà vẫn dùng để giã cua. Bi cúi xuống nhìn. Trong cối có *tiếng trống trường*. ~AT154@8.5:-8
+trung! | BI.lui.nn@0^xoay=2 *gio | Bi thò một ngón tay vào. *Vèo!* Bi thu nhỏ lại, rơi xuống, xoay tròn theo thành cối, thơm thơm mùi cua, rồi... *bịch*. ~AT179@2:0 ~AT044@8:-2
+BC117 rong+ | TP002.dung.nn@0 | Trước mặt Bi là một cánh cổng khổng lồ, tạc bằng đá xanh. Bên trong có tháp, có cầu, có đèn lồng bay lơ lửng. Trên cổng khắc bốn chữ: "*Lau chân rồi vào*." ~AT178@1:-6
+BC117 trung | NV111.dung.th@-.5 TP002.cui.ng@.6 | Hiệu trưởng là một ông cụ râu dài tới gối. Râu ông có phép. Khi ông nói thật thì râu đứng yên. Khi ông nói phét thì râu *tự tết thành bím*.
+BC117 trung | %Gà_trống_và_gà_mái@.8 TP002.dung.nn@-.5 | Bảo vệ của trường là một con gà trống biết nói. Nó khám cặp của Bi. Nó tịch thu một gói bim bim. Rồi nó *ăn luôn tại chỗ*, bảo là để kiểm tra. ~AT008@4:-7
+can | NV111.noi.th | {THAY} Trường ta ba nghìn năm tuổi. Tất cả các pháp sư vĩ đại đều từng học ở đây.
+can | NV111.dung.ng | Râu ông tết lại *hai bím*. Ông ho một tiếng, lấy tay che đi.
+BC117 trung | NV111.noi.cm@-.5 TP002.dung.nn@.6 | Rồi ông nói luật của trường. Luật này thì thật, râu đứng im thin thít. "Ở đây, phép nằm trong đũa. Nhưng đũa thì phải *có đôi*. Một chiếc thì không gắp được cái gì hết."
+can | TP002.dung.th | Bi gật gù. Cái này mẹ Bi cũng dạy rồi. Mẹ dạy từ hồi Bi *hai tuổi*. Nên Bi nghĩ, trường này chắc dễ.
+== CHIẾC ĐŨA DÍNH HÀNH
+# rac NH006
+BC118 rong | TP002.dung.buon@-.5 NV111.dung.nn@.8 | Quay lại đêm chọn đũa. Hiệu trưởng cầm chiếc đũa của Bi, soi lên đèn, lắc lắc, ngửi ngửi. Ba nghìn năm nay, bức tường *chưa bao giờ đưa thiếu*.
+can | NV111.noi.nt | {THAY} Lạ thật. Chiếc còn lại đâu? Tường ơi, tường có giấu không đấy?
+BC118 trung | DC277@0*1.2 | Bức tường im lặng. Rồi nó khạc ra một tờ giấy: "*Hết hàng*. Chiếc kia có người đang dùng." ~AT045@3:-5
+trung | TP002.BK191.gao@0 DC276@1.2*.7 | Bi thử một chiếc đũa xem sao. Bi chỉ vào cái ghế, hô: Bay lên! Cái ghế *bay lên một nửa*. Hai chân trước bay, hai chân sau thì đứng. ~AT200@5:-1 ~AT178@6:-3
+trung! | TP002.dung.gao@-.5 =Cửa_gỗ@.8 | Bi hô: Cửa mở ra! Cánh cửa mở *đúng một gang*. Chui đầu thì lọt, chui người thì kẹt. Bi kẹt ở đấy tới giờ ăn trưa. ~AT200@2:-1 ~AT048@6:-3
+can | TP002.dung.ng^doi=Mũ_bảo_hiểm | Bi thử phép tàng hình. Biến mất được *mỗi cái tóc*. Cả trường tưởng Bi mới cạo đầu. Thầy giám thị còn khen gọn gàng.
+can | TP002.dung.buon | Tới phép đơn giản nhất: gọi gió. Gió có tới. Gió đi ngang qua, nhìn chiếc đũa lẻ của Bi, rồi *trượt mất*. Một chiếc đũa thì gắp gió cũng trượt.
+trung | NV112.dung.gi@-.5 TP002.dung.ng@.6 | Nhỏ bạn ngồi cạnh tên là Chanh. Chanh học giỏi nhất khóa. Đũa của Chanh là đôi đũa bạc, đẹp nhất trường. Và Chanh *ghét Bi ngay từ hôm đầu tiên*.
+can | NV112.noi.gi | {CO} Tớ ngồi học, còn cậu thì ngáy theo đúng nhịp thần chú của tớ!
+can | TP002.dung.ng | Đúng là có chuyện ấy thật. Hôm đó Chanh đang niệm chú gọi mưa. Bi ngáy một tiếng vào giữa câu. Thế là không ra mưa, mà ra... *một trận chè đỗ xanh*. ~AT142@6:-5
+can | TP002.noi.ng | Bi rụt rè hỏi: "Cậu ơi, cho tớ *mượn một chiếc đũa* được không?" Chanh ôm chặt đôi đũa bạc vào ngực. Chanh bảo: đũa của ai người ấy dùng.
+trung | TP002.di.buon@0 | Bi đi hỏi khắp trường. Không ai cho mượn. Ai cũng sợ mất đôi. Tối hôm ấy trong nhà ăn, năm trăm học sinh gắp thức ăn vèo vèo. Còn Bi thì... *xiên*. ~AT200@8:-4
+can | TP002.dung.nt | Bi xiên đậu phụ thì được. Xiên chả cũng được. Tới món canh thì Bi *ngồi nhìn canh*. Canh cũng nhìn Bi. Đêm đầu tiên ở trường phép, Bi đi ngủ với cái bụng lép.
+trung | NV112.nhin.nt@0 | Chanh nằm giường bên cạnh, nghe thấy bụng Bi kêu. Chanh trùm chăn lên đầu. Nhưng bụng Bi kêu to quá, kêu *đúng nhịp bảng cửu chương*. ~AT146@7:-14
+== LỚP HỌC NƯỚC CHẤM
+# rac NH017
+BC119 rong+ | NV113.dung.th@-.6 TP002.dung.sm@.7 | Môn đầu tiên là môn khó nhất trường: Pha Nước Chấm Phép. Thầy giáo đội mũ chóp, đeo tạp dề. Thầy nói một câu mà cả lớp *phải chép ba lần*.
+can | NV113.noi.th | {TN} Mặn, ngọt, chua, cay. Thiếu một thứ là nổ!
+can | TP002.dung.th | Cả lớp run. Riêng Bi thì ngồi thẳng lưng. Cuối cùng cũng tới môn *nhà mình có nghề*. Mẹ Bi pha nước chấm từ hồi trường này chưa có nóc.
+BC119 trung | NV112.dung.th@-.6 DC279@.7*1.1 | Chanh pha theo sách. Hai giọt chanh trăng rằm, một thìa đường mây, ba lát ớt rồng. Khuấy bằng đôi đũa bạc, ba mươi sáu vòng. Nước chấm *tỏa hào quang*. ~AT178@8:-3
+BC119 trung! | TP002.dung.th@-.5 DC279@.7*1.1 | Bi thì không cần sách. Bi pha y như mẹ. Một nước mắm, một đường, một chanh, năm nước. Nếm thử, *đúng rồi*! Giờ chỉ cần khuấy. Bi thò chiếc đũa vào... ~AT200@9:-3
+trung! | HU075@0 *bui | *Bùm!* Khuấy một chiếc đũa thì nó chỉ quay một chiều. Nước chấm quay theo. Cái nồi quay theo. Thầy giáo cũng *quay theo*. ~AT053@.1:0 ~AT179@3:-3
+can | NV113.dung.xiu^xoay | {TN} Vị... vị ngon đấy... Cho... cho thầy xuống...
+BC119 trung | NV113.dung.da@-.4 =Ghế_xoay@.7 | Thầy quay từ sáng tới chiều. Lúc dừng lại, bộ ria của thầy *mọc ở sau gáy*. Thầy bảo không sao. Thầy bảo như thế này ăn phở đỡ dính. ~AT045@7:-9
+BC119 trung | NV112.dung.gi@-.5 TP002.dung.ng@.6 | Vì Bi, cả tổ bị trừ mười điểm. Chanh giận tới mức mái tóc *dựng ngược lên*. Từ hôm ấy, Chanh kẻ một vạch phấn giữa bàn. Bi ngủ gật không được lấn sang.
+can | NV112.dung.buon | Nhưng có một chuyện không ai để ý. Bát nước chấm của Chanh tỏa hào quang, đẹp nhất lớp. Mà tới lúc tan học, nó vẫn đầy nguyên. *Không ai chấm chung với Chanh cả*. +.6s
+== BÀI THI TRIỆU HỒI RA MẸ
+# rac NH006
+BC118 rong | TP002.dung.so@0 | Giữa kỳ có bài thi triệu hồi. Mỗi học sinh phải gọi ra *người mạnh nhất mà mình biết*. Có đứa gọi ra tướng quân. Có đứa gọi ra rồng con. ~AT178@5:-3 ~AT178@7:-3
+trung! | NV112.BK191.gao@-.4 *set *sao | Chanh gọi ra được hẳn một pháp sư áo trắng, râu tóc bay phấp phới. Pháp sư nhìn quanh, hỏi: "Ai gọi ta?" Rồi *biến mất*, vì hết giờ. ~AT178@1:-1 ~AT074@1.4:-6
+can | TP002.dung.nt | Bi nghĩ mãi. Người mạnh nhất? Ông nội vật được trâu, nhưng *sợ bà nội*. Bố nhấc được xe máy, nhưng sợ mẹ. Bác trưởng thôn thì sợ loa hỏng.
+trung! | TP002.BK191.gao@0 *gio | Tới lượt Bi. Một chiếc đũa. Bi nhắm mắt, nghĩ thật lực tới người mạnh nhất trên đời. Bi hô: *Xuất hiện!* ~AT200@6:0
+trung! | ME.lui.nn@0 *sao *bui | Khói tan. Giữa đại sảnh là mẹ. Mẹ đeo tạp dề, một tay cầm dao, một tay cầm củ hành, *đang thái dở*. ~AT190@.1:0 ~AT074@.4:-6 !!MẸ!
+can | ME.noi.nn | {ME} Ơ, cái gì đây? Nồi nước dùng của tôi! Ai trông nồi cho tôi?
+can | ME.dung.nt | Rồi mẹ nhìn quanh. Mẹ nhìn cái sảnh ba nghìn năm tuổi. Mẹ quệt một ngón tay lên cột đá. Mẹ *giơ ngón tay lên cho cả trường xem*. Đen sì.
+can | ME.noi.gi | {ME} Ba nghìn năm mà không ai lau à? Hiệu trưởng đâu?
+trung | NV111.dung.so@.6 ME.chi.gi@-.6 | Hiệu trưởng ba nghìn năm đạo hạnh, người từng đánh nhau với bão, từ từ *trốn ra sau bộ râu*. Bốn mươi phút sau, đại sảnh sạch bong.
+can | NV111.dung.buon | Trước khi về, mẹ còn dặn hiệu trưởng: râu dài thế này thì lúc ăn canh phải *buộc lên*. Hiệu trưởng gật. Ba nghìn năm nay mới có người dặn ông câu ấy.
+can | NV113.noi.nn | {TN} Mười điểm! Đúng là người mạnh nhất!
+trung | ME.dung.nt@-.4 TP002.dung.cm@.5 | Trước khi biến mất, mẹ nhìn chiếc đũa trong tay Bi. Mẹ nhíu mày: "Ô, hóa ra ở đây. Sáng nay mẹ đếm, *thiếu đúng một chiếc*." Bi định hỏi chiếc kia đâu. Mẹ tan mất rồi. ~AT190@9:-3
+== CHỔI BAY CHỈ BIẾT QUÉT
+# rac NH017
+ST~sang trung | DC278@.6*1.2 TP002.dung.nn@-.5 | Ngày hội trường có giải đua chổi. Chổi của Chanh là chổi gió, nhanh nhất khóa. Chổi của Bi thì là chổi đót, mua ở chợ. Nó có một tật. Nó *không chịu được bẩn*.
+can | TP002.dung.th | Ngày xưa, người ta kể, nó là cây chổi của một bà cụ rất khó tính. Bà bay ngang qua nhà ai có rác là bà *hạ cánh xuống mắng*.
+BC120 rong! nen=AT171 | NV112.BK186.th@-1.0 TP002.BK186.so@.9 *gio | Đường đua chạy dọc ruộng bậc thang. Xuất phát! Hai mươi cây chổi vút lên trời. Chổi của Bi bay được mười mét, nhìn xuống, thấy *một cọng rơm*. ~AT201@.5:0 ~AT179@3:-3
+trung! nen=AT171 | TP002.quet.nn@0 | Nó lao xuống. Quét cọng rơm. Thấy cái lá. Quét cái lá. Nó cứ thế quét ngược lên từ ruộng thứ nhất. Người ta đua về đích, còn Bi thì... *đua với bụi*. ~AT201@2:-2 ~AT201@5:-2
+can | NV112.noi.cg | {CO} Ở phía sau có vui không đấy?
+trung nen=AT171 | NV112.BK186.ct@0 *gio | Chanh về nhất, bỏ xa mọi người. Cả trường vỗ tay. Vỗ đúng ba cái, rồi ai về nhà nấy. Chanh ôm cúp, đứng một mình giữa ruộng. *Gió thổi tà áo*. ~AT135@4:-6
+trung nen=AT171 | TP002.quet.cm@-.4 NO.dung.vui@.8 | Các bác nông dân dưới ruộng thì mừng lắm. Có bác chạy theo, chỉ chỗ: "Cháu ơi, *còn cái góc kia nữa*." Bi quét luôn cả chuồng trâu nhà bác. ~AT201@2:-6
+trung | DC281@0*1.3 | Hai hôm sau thì Bi tới đích. Không ai đợi, trừ bác bảo vệ. Bác trao cho Bi một cái cúp khác, làm bằng ki hốt rác: "*Ruộng sạch nhất ba nghìn năm*." ~AT122@6:-4
+can | TP002.dung.ct | Bi vui lắm. Bi mang cúp về khoe cả bàn ăn. Người này sờ, người kia sờ. Chanh ngồi ở bàn bên cạnh. Chanh *cất cái cúp vàng xuống gầm ghế*.
+can | NV112.dung.buon | Đêm ấy Chanh không ngủ được. Chanh lấy đôi đũa bạc ra nhìn. Đẹp thật. Sáng loáng. Mà đôi đũa ấy, từ trước tới giờ... *chưa gắp cho ai bao giờ*. +.8s
+== BÓNG TỐI ĂN PHÉP
+# khung NH003
+BC118~dem rong! | NV114.dung.gi@.8*1.2 NV111.lui.so@-1.0 *tat | Rồi một đêm, đèn trong trường tắt. Không phải tắt từng cái. Tắt *từng góc một*, như có ai đang ăn. Từ dưới sàn, một cái bóng đứng dậy. ~AT176@.2:-3 ~AT152@4:-4
+trung | NV114.noi.gi@0*1.2 *khuya | {QUAI} Đói... Đói quá... Cho ta phép...
+trung! | NV111.BK191.gao@-.9 NV114.dung.gi@.8*1.2 *set *khuya | Hiệu trưởng vung đũa. Một tia sét vàng bắn ra. Bóng tối há miệng, *nuốt chửng*. Nó to thêm một chút. Thầy dạy nước chấm ném cả nồi. Nó húp sạch, xin thêm. ~AT178@2:0 ~AT137@4.5:0
+can | NV113.noi.so | {TN} Nó còn chê nhạt!
+can | NV111.noi.so | {THAY} Đừng bắn nữa! Càng bắn nó càng lớn!
+trung! | NV112.BK191.gao@-1.1 NV114.dung.gi@.8*1.2 *khuya | Chanh xông lên. Chanh giỏi nhất khóa cơ mà. Chanh niệm câu chú dài mười hai dòng, không vấp một chữ. Bóng tối *liếm môi*. Nó giật luôn một chiếc đũa bạc trong tay Chanh, nuốt mất. ~AT178@5:0 ~AT137@9:0
+can! | NV112.dung.khoc | Chanh nhìn xuống. Trong tay còn đúng một chiếc. Phép tắt ngóm. Cả đời Chanh chưa bao giờ biết *một chiếc đũa thì lạnh thế nào*.
+rong! | NV082.chay.so@0 *tat *khuya | Năm trăm học sinh chạy vào góc tường. Đũa của ai cũng bị nuốt mất một chiếc. Đèn lồng tắt hết. Ba nghìn năm phép thuật, *chỉ còn lại tiếng thở*. ~AT176@1:-2
+can | NV111.dung.buon | Hiệu trưởng ngồi thụp xuống. Ông vuốt râu. Râu ông không tết bím nữa. "Ta chịu rồi," ông nói. Và đấy là câu thật nhất ông nói *trong ba nghìn năm*.
+can | TP002.dung.nt | Chỉ có Bi là không hoảng. Vì từ hôm nhập học tới giờ, Bi *vẫn có một chiếc*. Bi quen rồi.
+trung | TP002.dung.nn@-1.2 NV114.dung.buon@.7*1.1 *khuya | Bi nhìn cái bóng thật kỹ. Lúc nó há miệng, Bi thấy trong bụng nó, lẫn trong đêm đen, có hàng nghìn chiếc đũa. Chiếc tre, chiếc gỗ, chiếc gãy. Mà lạ là... *không chiếc nào có đôi*. +.5s
+can | TP002.dung.buon | Bi hiểu ra. Nó không phải quái vật. Nó là cái bóng của tất cả những chiếc đũa *lẻ đôi* trong trường. Bị bỏ quên trong ngăn kéo, sau chạn, dưới gầm bàn, suốt ba nghìn năm.
+can | TP002.dung.buon | Bi nhớ cái ngăn kéo ở nhà. Trong đấy cũng có mấy chiếc như thế. Mẹ không vứt đi. Mẹ bảo cứ để đấy, *thế nào cũng có ngày cần*.
+trung | NV114.noi.buon@0*1.2 *khuya | {QUAI} Không ai... dùng ta... Không ai... cần ta...
+== HAI CHIẾC ĐŨA KHÔNG GIỐNG NHAU
+# giai NH006
+trung | TP002.di.th@-.5 NV112.dung.khoc@.6 *khuya | Bi quay lại, đi tới chỗ Chanh. Cả trường tưởng Bi sẽ xin mượn đũa. Nhưng không. Bi chìa chiếc đũa dính hành ra, *đưa cho Chanh*. +.4s
+can | TP002.noi.cm | "Cậu cầm đi," Bi bảo. "Cậu giỏi hơn tớ. Một chiếc của cậu, một chiếc của tớ. *Thế là đủ đôi rồi*."
+can | NV111.noi.nn | {THAY} Cháu điên à? Đấy là chiếc đũa cuối cùng!
+can | NV112.dung.nn^hoi | Chanh nhìn chiếc đũa bạc sáng loáng. Chanh nhìn chiếc đũa tre mòn vẹt, dính cọng hành. Hai chiếc chẳng giống nhau tí nào. *Cái dài cái ngắn*.
+can | NV112.noi.khoc | {CO} Nhưng... nhưng tớ ghét cậu mà. Sao cậu lại đưa cho tớ?
+can | TP002.dung.ng | Bi gãi đầu: "Thì *cả trường này có mỗi cậu* chịu ngồi cạnh tớ." Chanh muốn cãi là tại cô giáo xếp chỗ. Mà tự nhiên Chanh không cãi nữa.
+trung! | NV112.dung.gi@-.4 TP002.dung.gao@.4 *sao *khuya | Nhưng tay Chanh run quá, một mình không cầm nổi. Bi nắm lấy một chiếc. Chanh nắm một chiếc. *Hai đứa, hai chiếc đũa*. Trên đầu đũa lóe lên một đốm sáng bé xíu. ~AT178@8:-2
+can! | NV112.noi.gi | {CO} Cậu gắp sang phải! Phải bên này cơ!
+trung! | TP002.cam.gao@.4 NV112.cam.gi@-.4 *khuya | Hai người cầm chung một đôi đũa thì khó lắm. Bi gắp lên, Chanh gắp xuống. Bi kẹp vào, Chanh mở ra. Đũa gõ vào nhau, lách cách, *trượt*. Bóng tối còn đứng lại xem. ~AT200@3:-2 ~AT200@4:-2 ~AT200@5:-2
+can | TP002.noi.nt | Bi bảo: "Khoan. Đừng nghĩ tới phép. Cậu nghĩ tới lúc *gắp chung sợi bún dài* với bạn ấy. Người này kéo thì người kia phải chờ."
+can | NV112.dung.buon | Chanh nói rất nhỏ: "Tớ chưa ăn chung với ai bao giờ." Bi ngẩn ra. Rồi Bi bảo: "Thế thì *hôm nay ăn*. Một, hai..."
+trung! | HU076@0 *sao | "*Gắp!*" Hai chiếc đũa khép lại. Trúng rồi! Một miếng bóng tối bị nhấc lên, mềm mềm, dẻo dẻo, giãy đành đạch như *miếng thạch đen*. ~AT200@.6:0 ~AT178@1.2:-1 !!GẮP ĐƯỢC RỒI!
+can | NV112.dung.vui | Chanh hét lên. Lần đầu tiên cả trường nghe Chanh hét mà *không phải để mắng ai*. Chanh quay sang Bi, mắt sáng rực: "Nữa! Miếng nữa!"
+trung! | DC279@0*1.3 | Bỏ vào nồi! Miếng nữa! Bỏ vào nồi! Hai đứa gắp mỗi lúc một nhanh. Bạc và tre, *lách cách như gõ phách*. Đằng sau, đèn lồng sáng lại từng cái một. ~AT200@1:-1 ~AT200@2.5:-1 ~AT200@4:-1 ~AT200@5.5:-1
+rong! | NV111.dung.nn@-1.2 NV082.dung.nn@0 NV113.dung.nn@1.3 | Cả trường nhìn thấy thế thì hiểu ra. Người có đũa đỏ tìm người có đũa xanh. Đứa lớp trên nắm tay đứa lớp dưới. Không ai hỏi đũa của ai nữa. *Hai trăm năm mươi đôi*, chẳng đôi nào giống đôi nào.
+can | NV114.dung.cm*.6 | Bóng tối bé dần, bé dần. Tới miếng cuối cùng, nó không giãy nữa. Nó nằm yên trên đầu đũa, *thở ra một cái nhẹ nhõm*. Cuối cùng cũng có người dùng tới nó.
+can | NV114.noi.cm | {QUAI} Ấm quá...
+# ket NH017
+== ĐŨA NÀO CŨNG PHẢI CÓ ĐÔI
+BC119 trung | NV113.dung.nt@-.5 DC279@.6*1.2 | Nồi phép đầy ắp bóng tối, sôi lục bục. Thầy dạy nước chấm nếm thử một thìa. Thầy trợn mắt. Thầy cho thêm đường, thêm nước cốt dừa. Hóa ra bóng tối nấu lên thì thành... *chè đỗ đen*. ~AT043@2:-6
+BC118 rong | NV082.vui@-.9 TP002.an.vui@.6 NV112.an.ct@1.4 | Đêm ấy cả trường ăn chè. Ngọt, bùi, mát lịm. Có người xin bát thứ tư. Có người hỏi *mai còn bóng tối không*. ~AT137@5:-6
+can | NV111.an.sm | Hiệu trưởng ăn xong ba bát. Quên không buộc râu. *Râu cũng ăn hết một bát*. ~AT137@5:-5
+BC118 trung | NV112.dung.cm@-.4 TP002.dung.vui@.4 | Chanh ngồi cạnh Bi. Chanh lấy khăn, *xóa cái vạch phấn* giữa bàn. Xóa xong, Chanh gắp cho Bi một miếng thạch. Gắp hơi run. Lần đầu mà.
+can | NV112.noi.ng | {CO} Từ mai... cậu ngáy cũng được. Nhưng nhỏ thôi.
+BC118 trung | NV111.dung.th@0 DC277@1.3,-.4 | Hiệu trưởng đứng lên, sửa lại luật nghìn năm. Từ nay, lễ chọn đũa, mỗi học sinh chỉ được phát *một chiếc*. Chiếc kia thì phải tự đi mà tìm. Râu ông đứng im.
+can | NV111.noi.th | {THAY} Và ta đã nghĩ ra điều này từ lâu rồi!
+can | NV111.dung.ng | Râu ông tết liền *bốn bím*.
+QB~chieu trung | BI.noi.ct@-.5 ME.dung.nt@.5 | Cuối tuần, Bi về nhà. Mẹ đang đếm đũa. Mẹ hỏi: "Chiếc đũa của mẹ đâu?" Bi bảo: "Con *cho bạn cầm một chiếc* rồi. Lát nữa nó mang sang."
+QB~chieu trung | NV112.ngoi.cm@.5 BI.ngoi.ct@-.5 =Bàn_nhựa@0,.6 | Chiều ấy Chanh tới thật. Tay cầm chiếc đũa tre, rửa sạch, lau khô, mà vẫn để nguyên *cọng hành*. Chanh bảo thầy dặn, cọng hành là phần quan trọng nhất.
+can | ME.noi.cm | {ME} Bạn Bi hả? Ngồi xuống ăn đi con. Nhà này đũa lệch nhau suốt ấy mà.
+QB~chieu trung | NV112.an.vui@.4 BI.an.ct@-.4 | Hai đứa gắp chung một sợi bún, dài thật dài. Người này kéo thì người kia chờ. *Không đứt*. ~AT137@6:-6 +.6s
+can | ME.dung.cm | Mẹ bảo: "Đũa thì phải có đôi. Nhưng đôi thì *không cần giống nhau* đâu. Như mẹ với bố mày đấy."
+can | BI.dung.nt^hoi | Bi chợt nhớ ra. Vậy còn chiếc đũa kia? Chiếc mà bức tường bảo là "*có người đang dùng*" ấy? Bi quay ra ngoài sân. +.3s
+XM~chieu trung | BO.dung.cm@-.4 =Xe_máy@.8 | Ngoài sân, bố đang sửa xe. Bố rút từ trong bình dầu ra một chiếc đũa tre, đen sì, soi soi lên trời. Bố gật gù: "*Còn nửa vạch*." ~AT034@5:-10
+can | ME.noi.gi^song | {ME} Ông lấy đũa của tôi đi thăm nhớt đấy à?
+trung! | BO.chay.so@0 *gio *sao | Bố giật mình, vung tay một cái. Từ đầu đũa phụt ra một tia sáng. *Vèo!* Cái xe máy bay thẳng lên trời. Bố nhìn theo. Bố nhìn chiếc đũa. ~AT178@3:0 ~AT179@4:0
+can | BO.noi.nn | {BO} Em ơi... Hình như... anh cũng có phép.
+SN~chieu trung | TP002.vay.ct@-.5 NV112.vay.vui@.5 | [[ket:PHIM DÀI: NẾU BI… THÌ]] Còn bạn, chiếc đũa còn lại của bạn đang ở nhà ai? Đăng ký kênh, rồi xem tiếp phim bên cạnh nhé. +7s
