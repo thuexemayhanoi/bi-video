@@ -21,10 +21,10 @@ Bảng này do máy đọc thư mục mà viết ra. "Dài" lấy theo phụ đ�
 | 13 | 032 | Nếu Bi Biết Khinh Công Thì Mẹ Thuê Đi Hái Dừa | có | chưa | chưa | chưa |  |
 | 14 | 024 | Nếu Điệp Viên Số Một Huấn Luyện Bi Thì Bí Mật Nào Cũng Lộ | có | chưa | chưa | chưa |  |
 | 15 | 046 | Nếu Bi Dịch Chuyển Tức Thời Thì Lần Nào Cũng Rơi Vào Chuồng Gà | có | chưa | chưa | chưa |  |
-| 16 | 075 | Nếu Bi Đến Năm 3026 Thì Bị Trưng Trong Bảo Tàng | có | chưa | chưa | chưa |  |
+| 16 | 075 | Nếu Bi Đến Năm 3026 Thì Bị Trưng Trong Bảo Tàng | có | có | có | có | 10:53 |
 | 17 | 054 | Nếu Bi Nuôi Rồng Con Thì Quán Bún Khỏi Mua Gas | có | chưa | chưa | chưa |  |
 | 18 | 081 | Nếu Người Ngoài Hành Tinh Bắt Bi Thì Hôm Sau Họ Xin Trả Lại | có | chưa | chưa | chưa |  |
 | 19 | 011 | Nếu Bi Thành Siêu Nhân Thì Cả Làng Chỉ Nhờ Đuổi Gà | có | có | có | có | 10:27 |
 | 20 | 002 | Nếu Bi Biết Tàng Hình Thì Cả Làng Chỉ Thấy Đôi Dép Tổ Ong | có | có | có | có | 10:03 |
 
-Đã dựng xong 14/20 phim lô 1. Video MP4 gửi riêng, không nằm trong repo.
+Đã dựng xong 15/20 phim lô 1. Video MP4 gửi riêng, không nằm trong repo.
