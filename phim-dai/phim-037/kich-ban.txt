@@ -1,0 +1,158 @@
+phim: 37
+ten: Nếu Bi Luyện Kiếm Bằng Đôi Đũa Thì Cao Thủ Nào Cũng Đói
+tieude: Nếu Bi Luyện Kiếm Bằng Đôi Đũa Thì Cao Thủ Nào Cũng Đói 🥢
+mota: Bi là đứa chậm đũa nhất nhà. Bà ngoại đưa cho Bi một đôi đũa cũ, gắp được mọi thứ đang bay: lá rơi, giọt mưa, chiếc dép của mẹ, cả mũi kiếm của cao thủ. Bi được mời lên đại hội võ lâm trăm mâm cỗ, nơi có một điều luật rất lạ: đánh xong mới được ăn.
+tukhoa: kiếm hiệp hài, võ lâm, đôi đũa thần, nếu bi thì, bi đến rồi, phim hoạt hình 3d, hoạt hình hài hước, mâm cỗ, bà và cháu, hoạt hình việt nam, phim dài hoạt hình, giả tưởng
+hashtag: #BiDenRoi #NeuBiThi #KiemHiepHai #HoatHinh3D
+ghim: Ở nhà bạn, ai là người hay gắp cho người khác rồi bảo "ăn đi, no rồi"? 🥢💚
+bia: ĐẤU/ĐŨA
+bia_khung: BC191 trung | TP026.BK191.ct@-.1*1.15 DC375@1.0,.3/.5*1.0 NV167.dung.gao@1.5,-1*1.1
+bia_lech: .23
+bia_gan: 1.12
+# mo NH042
+BC191 rong+ | BK245@0 | [[nhan:Nhân vật tưởng tượng, giọng AI]] Rừng tre. Gió lặng. Hai cao thủ đứng đối mặt. Họ *không chớp mắt*. ~AT458@.4:-8 ~AT021@.3:-12
+trung | NV168.dung.bt@0 | Người bên trái, nón lá sụp xuống. Mười năm luyện kiếm. Chưa thua ai bao giờ. ~AT460@.5:-8
+can | TP026.dung.ct@0 | Người bên phải, áo vá hai miếng. Chín tuổi. *Chưa ăn sáng.* ~AT237@5:-3
+trung! | BK245@0 | Họ cùng rút vũ khí. *Keng!* +.3s Đũa. Hai đôi đũa. ~AT254@1.7:1 ~AT138@.6:-5
+can! | DC375@0,0/.3*2 | Và ở giữa họ, một miếng chả đang *bay vòng vòng*. +.4s ~AT138@.6:-4 ~AT443@4:-7
+trung | NV169.dung.nn@0 | Xung quanh, một trăm mâm cỗ. Một nghìn người. Tất cả cùng nhìn miếng chả. Tất cả cùng... +.2s *ực*. ~AT255@6.4:1
+==! NẾU BI LUYỆN KIẾM BẰNG ĐÔI ĐŨA/THÌ… CAO THỦ NÀO CŨNG ĐÓI
+== ĐỨA CHẬM ĐŨA NHẤT NHÀ
+# vd NH116
+PK~toi trung | =Mâm_cơm@.1,.5*1.2 BO.ngoi.vui@-.7 MI.ngoi.vui@.8^tre=.66 | Muốn hiểu chuyện này thì phải bắt đầu từ *mâm cơm nhà Bi*. Nhà Bi ăn cơm là một môn thể thao. ~AT158@.5:-7
+can | BO.an.vui | Bố gắp nhanh. Bố quen tay cầm tua vít, gắp phát nào *trúng phát đấy*. ~AT254@3:-6
+can | MI.an.vui^tre=.66 | Mít thì nhỏ, nhưng Mít có chiến thuật. Mít chỉ tay: "Ơ, con gì kia!" Cả nhà quay lại. Đĩa trứng *vơi một nửa*. ~AT437@8:-6
+trung | %Tương,_chó_của_Bi@.2 BI.dung.xiu@-.5 | Dưới gầm bàn thì có Tương. Tương không cần đũa. Còn Bi, Bi vừa nhắm được miếng chả thì trong đĩa *chỉ còn cọng hành*. ~AT062@.5:-8 ~AT443@10:-5
+can | BI.dung.buon | Bi ăn hành ba năm rồi. Bi biết phân biệt *bảy loại hành*. ~AT439@.4:-12
+trung | BI.dung.nt@-.4 =Tô_bún@.5*1.2 | Hành ta thì hăng. Hành tây thì ngọt. Còn cái loại hành nằm lại một mình trong đĩa chả, nó có vị của *sự nuối tiếc*. ~AT439@3:-10 ~AT444@11:-7
+can | ME.noi.ng | {ME} Con ăn đi chứ, cứ ngồi ngắm mâm cơm thế à?
+SN~dem trung | BA.ngoi.bt@.4 BI.ngoi.buon@-.4 | Tối ấy bà ngoại gọi Bi ra hiên. Bà mở cái hòm gỗ, lật từng lớp vải. Dưới đáy hòm có *một đôi đũa*. ~AT149@5:-9 ~AT457@9:-7
+can | DC374@0*1.7 | Đũa tre, cũ, nước lên bóng, buộc một sợi chỉ đỏ. Bà bảo hồi trẻ bà nấu cỗ cho cả tổng, *đi đâu cũng mang theo nó*. ~AT459@4:-9
+can | BA.noi.bt | {BA} Đũa này lạ lắm. Cái gì đang bay, nó gắp được hết.
+can | BI.noi.nn | Bi hỏi thế còn cái đang nằm yên trong đĩa thì sao ạ. Bà đáp: "*Thì nó chịu.*" +.3s ~AT443@6:-5
+can | BA.noi.sm | {BA} Nằm yên trong đĩa thì ai gắp chả được. Cần gì tới thần.
+== GẮP LÁ, GẮP MƯA, GẮP DÉP
+# rac NH042
+SN~sang rong | TP026.BK191.ct@0 *lapl | Thế là Bi luyện. Mẹ khâu cho Bi một cái áo hiệp khách từ hai cái áo cũ của bố. Sáng nào Bi cũng ra gốc cây, đứng chờ *lá rơi*. ~AT034@8:-6
+trung | TP026.lui.nn@0 *la | Tuần đầu, lá rơi vào đầu Bi. Vào vai Bi. Vào cổ áo Bi. Một cái lá đậu đúng trên đôi đũa, nghỉ một lúc, rồi *đi tiếp*. ~AT034@.5:-6 ~AT443@10:-6
+trung! | HU124@.3 TP026.BK191.ct@-.4 *la | Tuần thứ hai, *tách*. +.3s Gắp được một cái. Tuần thứ ba, cây nhà Bi rụng cái nào, Bi xếp cái ấy thành chồng. Cây bắt đầu *ngại rụng*. ~AT254@2.6:-1 ~AT444@12:-6
+SN~u trung | HU125@.5 TP026.dung.ct@-.4 *mua | Trời mưa, bà bảo thử gắp một giọt xem. Giọt mưa tròn vo, dừng lại giữa hai đầu đũa. Bi nhìn vào trong. Thấy *cả nhà mình, lộn ngược*. ~AT457@7:-6 ~AT167@8:-8
+can | BA.noi.cm | {BA} Đừng bóp mạnh. Đũa là để đưa, không phải để chiếm.
+can | BI.dung.nt | Bi không hiểu lắm. Bi gật đầu cho phải phép. ~AT443@3:-10
+SN~sang trung! | ME.noi.gao@.4 BI.chay.so@-.6 *bui | Mà ra trận thật thì đến rất nhanh. Bi làm vỡ cái chum. Mẹ tháo dép. Mẹ *ném*. ~AT447@4:-2 ~AT138@7:0
+trung! | NL034@0 | Chiếc dép xoay ba vòng trên không. Và *dừng lại*. Kẹp giữa hai đầu đũa. Cách mũi Bi một gang. +.5s ~AT254@3.4:1 ~AT442@6:-6
+can | ME.dung.nn | Mẹ đứng im. Mười năm nay *chưa đứa nào đỡ được dép của mẹ*. ~AT446@.6:-5
+trung | MI.dung.nn@.5^tre=.66 BO.dung.nn@-.4 | Bố với Mít đứng ở cửa, vỗ tay. Vỗ được hai cái thì mẹ quay lại nhìn. Bố chuyển sang *vỗ muỗi*. ~AT048@3:-5 ~AT048@7.5:-6 ~AT443@8:-6
+can | ME.noi.nt | {ME} Ai dạy con cái trò này? ... Đưa đây mẹ xem lại phát nữa.
+LH~sang trung | TN.nem.gi@.4 BI.dung.sm@-.5 | Ở lớp, thầy Nghiêm ném viên phấn về phía đứa nói chuyện. Bi gắp gọn, rồi lễ phép *đặt lại lên bàn thầy*. Thầy ném viên nữa. Bi đặt lại viên nữa. ~AT138@5:-5 ~AT254@7:-3 ~AT254@12:-4
+can | TN.noi.gi | {TN} Lớp trưởng! Ghi vào sổ: em Bi... trả lại phấn cho thầy!
+ST~chieu trung! | TI.chay.vui@-.6 TE.chay.vui@.1 BI.dung.sm@.8 | Giờ ra chơi đá bóng, Bi được đứng làm thủ môn. Trước giờ chẳng ai cho Bi làm gì. Bóng bay tới, Bi *gắp*. Chín quả. Không lọt quả nào. ~AT139@6:-4 ~AT254@8:-2 ~AT145@11:-7
+can | TE.noi.nn | {TE} Khoan đã! Luật bóng đá có cho dùng đũa không?
+CH~sang trung | BC.dung.nn@.4 TP026.dung.vui@-.4 =Tô_bún@1.1*1.2 | Tiếng lành đồn xa. Bát rơi, Bi gắp. Trứng rơi, Bi gắp. Có ông khách hắt hơi văng cả hàm răng giả, *Bi cũng gắp*. Rồi Bi rửa đũa. Hai lần. ~AT344@9:-3 ~AT254@11:-3 ~AT464@14:-8
+can | BC.noi.vui | {BC} Đứng đây cả ngày cho bác nhé! Bác trả công một mớ rau!
+trung | BI.dung.nn@-.3 %Ong@.5/.6 | Có hôm Bi gắp được cả một con ong. Con ong nhìn Bi. Bi nhìn con ong. Nó xin lỗi. Bi *thả nó ra*, dặn về nhà sớm kẻo mẹ mong. ~AT463@1:-9 ~AT442@6:-8
+== KHÁCH LẠ ĐỘI NÓN
+# rac NH114
+QB~chieu rong | NV168.di.bt@.5 ME.dung.bt@-.6 | Một buổi chiều, có người khách lạ bước vào quán bún nhà Bi. Nón lá sụp xuống mắt. Sau lưng đeo kiếm. Khách ngồi xuống, *không gọi gì cả*. ~AT053@4:-5 ~AT458@.5:-10
+can | NV168.noi.bt | {KKH} Ta nghe nói ở đây có người gắp được dép.
+trung | TP026.dung.nn@-.5 NV168.dung.ct@.5 | Bi bảo dạ cháu. Khách đứng lên. Quán bún im phăng phắc. Có người *húp nốt cho xong* rồi mới im. ~AT442@5:-5 ~AT238@7:-4
+trung! | HU124@0 NV168.BK187.ct@.6 TP026.dung.so@-.6 | Kiếm rút ra nghe *xoẹt* một cái. Mũi kiếm đi tới. Nhanh tới mức cái áo của Bi bay trước, rồi Bi mới kịp sợ. ~AT138@1.4:1 ~AT456@1.6:-4
+trung! | TP026.BK191.ct@-.4 NV168.dung.nn@.5 | *Keng.* Bi mở mắt ra. Đầu mũi kiếm nằm giữa hai chiếc đũa. Đứng im. Như *con cá mắc lưới*. +.4s ~AT254@.2:1 ~AT063@3:-8
+can | NV168.dung.xiu | Khách kéo. Không ra. Khách đẩy. Không vào. Trán khách lấm tấm mồ hôi. Tay khách run. Rồi có một tiếng động *từ trong bụng khách phát ra*. ~AT237@11:1
+can | NV168.noi.ng | {KKH} Xin lỗi. Ba hôm nay ta chưa ăn gì.
+trung | ME.dung.gi@-.4 NV168.an.vui@.4 =Tô_bún@.9*1.4 | Mẹ gạt thanh kiếm sang một bên, đặt bát bún xuống. Khách ăn. Bát thứ hai. Bát thứ năm. Tới bát thứ bảy thì *cái nón mới ngẩng lên*. ~AT158@3:-4 ~AT238@6:-3
+can | NV168.dung.buon | Mẹ hỏi sao người học võ giỏi thế mà để đói. Khách thở dài. Khách bảo: "Bác không biết đâu. Trong giang hồ, *ai cũng đói*." ~AT438@6:-6
+can | NV168.noi.nt | {KKH} Trong phim người ta chỉ quay lúc đánh nhau thôi. Có ai quay lúc nấu cơm đâu.
+trung | ME.dung.nt@-.4 NV168.dung.xiu@.5 | Mẹ nghe xong thì mẹ gói cho khách ba nắm xôi. Mẹ bảo võ công cao tới đâu thì cũng phải *đúng bữa*. Khách nhận bằng hai tay. ~AT160@5:-8 ~AT459@9:-9
+trung | NV168.dung.nt@.4 =Lá_thư@-.6/.4*1.4 | Rồi khách đặt lên bàn một tấm thiệp đỏ. Đại hội võ lâm, *tiệc trăm mâm*. Mỗi năm một lần. Khách bảo năm nay trong thiệp có thêm một cái tên. ~AT160@2:-5 ~AT462@7:-8
+can | BI.noi.vui | Bi đọc đi đọc lại hai chữ. Không phải hai chữ "đại hội". Mà là hai chữ "*trăm mâm*". ~AT439@7:-9
+can | ME.noi.th | {ME} Đi thì đi cả nhà. Mang theo tăm.
+== ĐÁNH XONG MỚI ĐƯỢC ĂN
+# khung NH042
+BC191 rong+ | NV169.dung.vui@.4 | Trời ơi. Bi chưa bao giờ thấy nhiều chả đến thế. Chả quế. Giò lụa. Nem rán xếp cao như *đống rơm*. Khói còn bốc nghi ngút. ~AT433@.4:-16 ~AT255@11:-3
+trung | TP026.dung.vui@-.5 ME.dung.vui@.1 BA.dung.cm@.7 | Cả làng Bi kéo lên cổ vũ. Bác trưởng thôn mang loa. Ông hàng xóm mang *cặp lồng, để lấy phần*. ~AT177@6:-9
+can | HX.noi.sm | {HX} Tôi hỏi rồi. Cỗ này là được mang về đấy nhé.
+trung | NV169.noi.th@0 | Ông chủ tiệc bước ra, bụng tròn, mặt đỏ, tay cầm tờ giấy. Ông hắng giọng đọc *điều luật thứ nhất, và duy nhất*. ~AT440@8:-3 ~AT460@.5:-7
+can | NV169.noi.th | {CTI} Khi nào còn hai người chưa phân thắng bại, thì chưa ai được động đũa!
+trung | NV084@0,-2.2 | Bi nhìn quanh. Các cao thủ ngồi ngay ngắn. Mắt nhìn mâm. Bụng réo. *Một nghìn cái bụng* réo cùng một lúc, nghe như ếch sau mưa. ~AT237@7:1 ~AT255@11:-1
+can | NV168.dung.xiu | Người khách đội nón bảo năm kia đánh chín ngày. Tới lúc phân thắng bại thì *cỗ thiu*. Năm ngoái đánh mười một ngày. Người thắng cuộc phải khiêng về. ~AT443@7:-6
+trung | NV169.dung.sm@.4 =Đĩa_bánh@-.5*1.4 | Cứ mỗi canh giờ, ông chủ tiệc lại đi một vòng, hâm nóng từng mâm. Hâm cho khói bốc lên. Hâm cho thơm. Rồi ông đi về chỗ ngồi. Đấy gọi là *thử thách tinh thần*. ~AT454@3:-9 ~AT433@4:-13 ~AT443@12:-7
+can | BI.dung.nn | Bi hỏi sao không ăn trước rồi hãy đánh. Người ấy ngẩn ra. Người ấy bảo: "*Ừ nhỉ.*" +.5s ~AT442@6:-6 ~AT444@8:-6
+can | NV168.noi.nn | {KKH} Mấy trăm năm nay... không ai nghĩ ra.
+# rac NH115
+trung! | BK245@0 | Trống nổi lên. Trận thứ nhất, Bi gặp Song Đao. Song Đao đói quá, chém trượt, chém luôn vào *đĩa rau thơm*. ~AT461@.4:-5 ~AT138@6:-3 ~AT448@8:-5
+trung! | DC377@.6*1.4 TP026.BK191.ct@-.5 *la | Trận thứ hai, một bà lão tung cả rổ rau sống ra làm trận pháp. Húng, mùi, tía tô bay mù trời. Bi gắp từng lá, *xếp lại vào rổ, theo loại*. ~AT034@3:-3 ~AT254@8:-3 ~AT254@9:-4
+can | TR.noi.gao | {TR} A lô! Vận động viên làng ta vừa... nhặt rau xong! Rất sạch!
+trung! | DC378@.6*1.4 TP026.dung.nn@-.5 | Trận thứ ba, đối thủ giật khăn trải bàn làm khiên. Khăn thì bay. Mà cái gì bay thì *đũa Bi gắp được*. Đối thủ đứng lại, tay không, trông như người *bị mất chăn*. ~AT456@3:-4 ~AT254@8:-2
+trung | TP026.BK191.ct@-.4 NV168.dung.xiu@.5 | Trận thứ tư, gặp lại người đội nón. Hai bên cúi chào. Hai bên cùng nghĩ tới *nồi nước dùng của mẹ*. Đánh được ba chiêu thì người đội nón xin thua, để dành sức mà chờ ăn. ~AT254@3:-4 ~AT237@8:-4
+can | ME.noi.gao | {ME} Bi ơi! Đứng thẳng lưng lên con! Mẹ dặn bao nhiêu lần rồi!
+trung! | TR.noi.gao@-.4 NV080.nhay.vui@.5 | Khán đài làng Bi hò hét. Bác trưởng thôn tường thuật trực tiếp. Bác không hiểu võ, bác chỉ tường thuật *phần nhân bánh*. ~AT143@.5:-5 ~AT177@4:-8 ~AT443@9:-7
+trung | TP026.dung.xiu@0 | Tới chiều, Bi thắng chín trận. Cỗ vẫn chưa ai được ăn. Còn Bi thì bắt đầu thấy *hai cái mâm thay vì một*. ~AT237@6:-2
+can | TP026.dung.nguu@0 | Bi nhìn bác trọng tài, thấy bác giống cái giò. Bi nhìn đám mây, thấy đám mây giống *đĩa xôi*. Bi véo vào tay mình. Tay thì vẫn là tay. ~AT237@4:-5 ~AT442@8:-8
+can | NV169.noi.th | {CTI} Còn trận cuối! Mời Đại Hiệp Dao Phay!
+== DAO PHAY TO BẰNG CÁNH CỬA
+# khung NH113
+BC191 rong! | NV167.di.gi@0*1.15 *rung | Đất rung. *Thùm. Thùm. Thùm.* Người ta dạt ra hai bên. ~AT130@.5:0 ~AT044@1.2:0 ~AT044@2.2:1 ~AT044@3.2:2
+can | NV167.dung.gi@0 | Đại Hiệp Dao Phay. To như cái tủ. Vai vác một con dao, bản rộng *bằng cánh cửa*. Trên lưỡi dao có vết hành. ~AT131@.4:-10 ~AT460@1:-5
+can | NV167.noi.gi | {DPH} Đứa nào gắp được dao của ta?
+can | HX.noi.so | {HX} Cho tôi... cho tôi xin lại cái cặp lồng, tôi về trước!
+can | TP026.dung.so@0 | Bi nhìn con dao. Bi nhìn đôi đũa. Bi nuốt nước bọt. Lần này *không phải vì đói*. ~AT255@4.4:-3 ~AT164@.5:-8
+trung! | DC376@0*1.6 *bui | Dao vung lên. Nó không trúng Bi. Nó chỉ tạo ra gió. Mà gió ấy *lật tung cả trăm cái mâm*. ~AT021@1:3 ~AT158@6:2 ~AT447@7:-2
+trung! | NV167.BK246.gao@0 *lapl | Chả bay. Giò bay. Nem bay. Canh măng bay thành một dải, *lấp lánh như sông Ngân*. Một nghìn người cùng kêu lên một tiếng đau đớn. ~AT144@8:0 ~AT138@.6:-2 ~AT255@11:-4
+can! | HX.noi.gao^song | {HX} Ối giời ơi! Phần của tôi!
+can | TP026.dung.nn@0 | Bi ngẩng lên. Cả bầu trời toàn đồ ăn. Mà bà bảo gì nhỉ? *Cái gì đang bay...* +.5s ~AT167@6:-3 ~AT442@7:-6
+can | BA.dung.cm | Ở dưới kia, bà ngoại ngồi yên. Bà không kêu. Bà *mỉm cười, vuốt lại vạt áo*. ~AT459@4:-8
+trung! | TP026.BK191.ct@0 *lapl | Rồi Bi nhảy lên. ~AT179@.4:1 ~AT462@1:-6 !!TÁCH TÁCH TÁCH!
+trung! | NL034@0 | Miếng chả này về bát bác trưởng thôn. Cái nem này về bát ông hàng xóm. Cái đùi gà về bát *ông lão ngồi góc xa nhất*, người chưa ai để ý. ~AT254@.6:-2 ~AT254@3:-2 ~AT254@6:-2 ~AT254@9:-2
+trung | TP026.BK191.ct@.3 MI.dung.nn@-.6^tre=.66 | Bi chạy trên lưng ghế. Bi đạp vào thân tre. Mít đứng dưới đếm hộ: "Anh Bi ơi, *còn sáu trăm cái nem*!" ~AT053@.6:-5 ~AT254@4:-3 ~AT254@8:-4
+trung! | HU125@.5 TP026.BK191.ct@-.4 | Canh măng, Bi gắp từng giọt một, trả về đúng cái tô. Hạt cơm, Bi gắp *từng hạt*. Không rơi hạt nào. Vì ở nhà mà để rơi thì mẹ mắng. ~AT254@.6:-3 ~AT254@1.6:-4 ~AT254@2.6:-3 ~AT254@6:-4
+rong | NV084@0,-2.2 | Khi bụi lắng xuống, trước mặt mỗi người có một cái bát. *Đầy có ngọn.* +.4s ~AT063@1:-6 ~AT457@4:-6
+can | NV169.dung.nn | Ông chủ tiệc giở tờ luật ra. Luật cấm động đũa vào mâm. Luật không nói gì về chuyện đồ ăn *tự bay vào bát*. ~AT160@3:-6 ~AT443@8:-5
+can | NV169.noi.ng | {CTI} Thì... thì của trời cho, ai nỡ bỏ. Ăn đi bà con!
+trung | NV083.an.vui@-.5 HX.an.vui@.5 | Trời ơi, cái tiếng một nghìn người ăn cùng một lúc. Có ông cao thủ vừa nhai vừa khóc. Ông bảo *mười hai năm rồi mới được ăn nem nóng*. ~AT437@.4:-1 ~AT238@3:-3 ~AT439@8:-8
+can | NV168.an.khoc | {KKH} Hóa ra... giòn. Hóa ra nem nó giòn.
+== CÒN ĐÚNG MỘT MIẾNG
+# lang NH111
+BC191 trung | TP026.dung.xiu@-.5 NV167.dung.bt@.6 | Chỉ có hai người chưa ăn gì. Một người là Bi. Vì Bi *gắp cho mọi người, quên mất mình*. Người kia là Đại Hiệp Dao Phay. ~AT237@7:-2
+can! | DC375@0,0/.3*2 | Và trên trời thì còn đúng một miếng chả. Nó bay cao nhất. Giờ nó mới *từ từ rơi xuống*. ~AT138@3:-7 ~AT168@7:-6
+can | TP026.nhin.nt@0 | Bi đói lắm. Mắt Bi hoa lên. Chân Bi run. Miếng chả vàng ươm, xém cạnh, *đúng cái loại Bi thích*. Ba năm ăn hành, Bi chỉ chờ có thế. ~AT237@.6:-1 ~AT164@4:-9
+trung! | NV167.dung.gi@.6 TP026.BK191.ct@-.6 | Hai người cùng lao tới. Đũa của Bi nhanh hơn. *Tách.* Miếng chả nằm gọn. +.3s Cả rừng tre nín thở. ~AT138@.6:-2 ~AT254@4.2:1 ~AT442@7:-4
+can | TP026.dung.nt@0 | Bi há miệng ra. Đúng lúc ấy, Bi nghe thấy một tiếng động. Sâu lắm. To hơn cả trống. *Tiếng bụng của Đại Hiệp.* +.4s ~AT237@4:3 ~AT044@4.2:-8
+can | NV167.dung.buon | Đại Hiệp quay mặt đi. Con dao to bằng cánh cửa bỗng *trông nặng hẳn xuống*. ~AT438@2:-6
+can | NV167.noi.buon | {DPH} Ăn đi. Ta quen rồi.
+trung | NV167.dung.buon@.4 NV168.nhin.buon@-.6 | Người đội nón kể nhỏ cho Bi nghe. Đại Hiệp năm nào cũng thắng. Mà người thắng thì đánh *trận cuối cùng*. Ngồi được vào mâm thì cỗ nguội, người ta về hết. ~AT111@.4:-14
+can | NV167.nhin.buon | Dao ông to quá, chẳng ai dám ngồi chung. Hai mươi năm. Hai mươi bữa cỗ. *Chưa một lần có ai gắp cho ông.* +.6s ~AT111@.4:-15 ~AT457@9:-10
+trung | NV167.ngoi.buon@.3 DC376@-.8*1 | Nên cứ xong đại hội, ông ngồi ở mâm to nhất, một mình, giữa một trăm mâm trống. Ông tự gắp cho mình một miếng nguội. Rồi ông *rửa hết một trăm mâm bát*, cho đỡ buồn. ~AT158@9:-9 ~AT111@.4:-16
+can | TP026.dung.buon@0 | Bi nhìn miếng chả. Tự nhiên Bi nhớ tới bà. Bữa nào bà cũng gắp cho Bi, rồi bà bảo: "*Ăn đi. Bà no rồi.*" ~AT110@.4:-15
+can | TP026.dung.nn@0 | Bà no rồi. Bà no rồi. Bữa nào cũng no rồi. Bi đứng giữa đại hội võ lâm, và lần đầu tiên Bi hiểu ra là *không phải*. +.7s ~AT446@9:-7
+# giai NH110
+trung | TP026.dem.cm@-.4 NV167.dung.nn@.6 | Bi bước tới. Đôi đũa đưa ra. Chậm thôi. Chậm như hồi Bi mới học. Rồi Bi *đặt miếng chả vào bát của Đại Hiệp*. +.6s ~AT053@.6:-6 ~AT158@9:-6
+can | TP026.noi.cm@0 | Bi nói: "Bác ăn đi ạ. Cháu *no rồi*." +.2s ~AT237@3.2:0 ~AT444@4:-8
+trung! | NV167.dung.nn@.3 DC376@-.8*1.2 *bui | *Rầm.* Con dao rơi xuống đất. +.4s ~AT044@.2:2 ~AT449@.4:-3
+can | NV167.an.khoc | Đại Hiệp cầm bát bằng hai tay, như người ta cầm con chim non. Ông cắn một miếng. Ông nhai rất lâu. Nước mắt ông *rơi lộp bộp vào bát*. ~AT437@5:-6 ~AT146@8:-8
+can | NV167.noi.cm | {DPH} Còn... còn nóng.
+trung | NV084@0,-2.2 | Không ai vỗ tay. Người ta quên mất là phải vỗ tay. Chỉ nghe tiếng lá tre, và tiếng *sụt sịt của một ông mặt sẹo* ở mâm bốn mươi hai. ~AT034@4:-6 ~AT146@8:-9
+== BÁT CỦA BI
+# ket NH110
+BC191~toi trung | NV167.dung.nt@.4 TP026.dung.xiu@-.5 | Ăn được nửa miếng thì ông dừng lại. Ông nhìn nửa còn lại. Ông nhìn Bi. Ông *nhặt con dao lên*. ~AT168@6:-7 ~AT449@8:-8
+can | NV167.noi.th | {DPH} Hai mươi năm nay ta chỉ biết chém. Để ta thử thái.
+trung! | HU124@0 NV167.dung.ct@.6 | Con dao to bằng cánh cửa đi rất nhẹ. Xoẹt, xoẹt, xoẹt. Nửa miếng chả thành *hai trăm lát*. Mỏng tới mức soi thấy trăng ở đằng sau. ~AT138@4:-4 ~AT138@4.6:-4 ~AT138@5.2:-4 ~AT457@9:-6
+trung | NV168.dung.cm@.4 TP026.dung.nn@-.5 | Rồi người đội nón cầm đũa lên. Anh gắp một lát, đặt vào bát của Bi. Song Đao gắp một lát. Bà lão rau sống gắp một lát, *kèm hai lá tía tô*. ~AT254@4:-6 ~AT254@8:-6 ~AT254@11:-7
+can | HX.dung.ng | Ông hàng xóm mở cái cặp lồng ra. Đầy ắp. Ông nhìn. Ông thở dài. Ông *gắp cho Bi miếng to nhất*. ~AT438@6:-6 ~AT254@9:-5
+rong | NV080.dung.cm@-.9 TP026.dung.nn@0 NV083.dung.cm@.9 | Họ xếp hàng. Một nghìn người, từ cao thủ tới người bưng mâm. Ai cũng gắp cho Bi *một miếng trong bát mình*. Bát của Bi đầy. Bát của Bi cao như núi. ~AT254@.6:-8 ~AT110@.5:-14 ~AT459@11:-7
+can | TP026.dung.khoc@0 | Bi muốn nói cảm ơn, mà miệng Bi *đầy quá rồi*. +.4s ~AT437@.6:-4 ~AT439@4:-8
+can | NV168.noi.cm | {KKH} Đấy là chiêu gì vậy? Ta chưa thấy trong sách nào.
+can | TP026.dung.cm@0 | Bi nuốt xong mới trả lời được. Bi bảo đấy đâu phải chiêu. Đấy là *cách bà cháu ăn cơm*. ~AT459@6:-8
+trung | NV169.dung.vui@.4 ON.dung.cm@-.5 | Ông chủ tiệc xé tờ luật cũ. Ông viết tờ mới: "Điều một. *Ăn xong mới được đánh.*" ~AT456@2:-4 ~AT161@5:-5 ~AT462@8:-7
+trung | NV168.ngoi.vui@-.5 NV167.ngoi.vui@.5 | Từ đó đại hội võ lâm năm nào cũng đông. Chỉ có điều ăn xong rồi thì *không ai đứng dậy nổi để đánh nữa*. ~AT142@8:-5 ~AT143@.5:-12
+QB~sang trung | NV167.dung.vui@.4 ME.dung.vui@-.5 =Đĩa_bánh@1.1*1.3 | Còn Đại Hiệp thì xuống núi, mở hàng chả ngay cạnh quán bún của mẹ. Chả ông thái *mỏng nhất vùng*. Trước cửa ông kê một cái bàn dài. Không ai phải ngồi một mình. ~AT158@.5:-8 ~AT254@8:-8
+can | NV167.noi.vui | {DPH} Mời vào! Vào đây ngồi chung cho vui! Dao tôi để trong bếp rồi!
+PK~toi trung | =Mâm_cơm@.1,.5*1.2 BA.ngoi.cm@.7 BI.ngoi.cm@-.6 | Tối, nhà Bi ăn cơm. Có chả. Bà lại gắp cho Bi. Bà lại bảo: "Ăn đi. Bà no rồi." Bi nhìn bà. Bi *gắp trả lại vào bát bà*. ~AT254@6:-6 ~AT254@13:-5
+can | BI.noi.cm | Bi bảo: "Cháu lên đại hội võ lâm rồi. Cháu biết *câu ấy nghĩa là gì* rồi bà ạ." +.6s ~AT110@.4:-14
+can | BA.dung.cm | Bà không nói gì. Bà ăn miếng chả. Bà ăn chậm lắm. Rồi bà khen: "*Hôm nay chả ngon thế.*" ~AT437@4:-8 ~AT438@7:-10
+can | BA.noi.cm | {BA} Miếng ngon nhất là miếng được người ta gắp cho.
+trung! | BO.dung.vui@-.6 ME.dung.vui@0 MI.dung.vui@.6^tre=.66 | Thế là cả nhà học theo. Bố gắp cho mẹ. Mẹ gắp cho Mít. Mít gắp cho Bi. Bi gắp cho bố. Miếng chả cuối cùng đi *vòng quanh mâm sáu lượt*. ~AT254@3:-6 ~AT254@5:-6 ~AT254@7:-6 ~AT254@9:-6
+can! | DC375@0,0/.3*2 | Tới lượt thứ bảy, bố lỡ tay. Miếng chả *bay lên*. Cả nhà cùng nhìn. Cả nhà cùng... +.2s *ực*. ~AT138@3:-3 ~AT255@8:0
+trung! | %Tương,_chó_của_Bi@0*1.6 | *Hộp!* +.4s ~AT062@.4:-2 ~AT437@.8:-2 !!HỘP!
+can | BI.dung.xiu | Tương thì không cần luyện. ~AT443@.6:-4
+BC191 trung | TP026.vay.cm@-.4 NV167.vay.vui@.5 | [[ket:PHIM DÀI: NẾU BI… THÌ]] Ở nhà bạn, ai là người hay gắp cho người khác rồi bảo "ăn đi, no rồi"? Kể cho Bi nghe với. Đăng ký kênh, rồi xem tiếp phim bên cạnh nhé. +7s
