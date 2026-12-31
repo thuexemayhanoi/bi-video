@@ -1,0 +1,155 @@
+phim: 84
+ten: Nếu Phi Thuyền Đổ Xăng Ở Tiệm Bố Thì Cả Nhà Kẹt Ở Sao Hỏa
+tieude: Nếu Phi Thuyền Đổ Xăng Ở Tiệm Bố Thì Cả Nhà Kẹt Ở Sao Hỏa 🔩
+mota: Bố Bi sửa cái gì cũng thừa ra ba con ốc. Quạt vẫn quay, xe vẫn chạy nên chẳng ai để ý. Cho tới hôm bố sửa hộ một chiếc phi thuyền, cả nhà ngồi thử một vòng quanh làng rồi rơi xuống Sao Hỏa. Trong tay bố còn đúng ba con ốc, và một câu: hình như cái này quan trọng.
+tukhoa: sao hỏa hài, phi thuyền, nếu bi thì, bi đến rồi, phim hoạt hình 3d, hoạt hình hài hước, tiệm sửa xe, bố và con, xe tự hành, hoạt hình việt nam, phim dài hoạt hình, giả tưởng
+hashtag: #BiDenRoi #NeuBiThi #SaoHoa #HoatHinh3D
+ghim: Nhà bạn có cái gì sửa xong vẫn thừa ra vài con ốc mà vẫn chạy ngon không? 🔩😂
+bia: THỪA BA/CON ỐC
+bia_khung: BC188 trung | TP014.dung.nn@.0*1.15 DC369@1.5,-1.2*1.1
+bia_lech: .23
+bia_gan: 1.12
+# mo NH041
+BC188 rong+ | TP025.dung.nn@0 | [[nhan:Nhân vật tưởng tượng, giọng AI]] Đây là Sao Hỏa. Còn đây là *cả nhà Bi*. +.4s ~AT253@.3:-6 ~AT021@.4:-12
+trung | TP025.dung.bt@0 | Bố. Mẹ. Bà ngoại. Mít. Bi. Đủ năm người. Đủ cả nồi, cả chiếu. Mẹ đang tìm *chỗ phơi đồ*. ~AT442@7:-8
+can | TP014.dung.nn@0 | Cách nhà hơn một trăm triệu cây số. Và bố thì đang nhìn vào *lòng bàn tay mình*. ~AT446@6:-5
+trung! | DC370@0*1.6 | Trong lòng bàn tay bố có *ba con ốc*. +.4s ~AT430@.8:0 ~AT430@1.3:-2 ~AT430@1.8:-4
+BC189 can | BO.noi.ng | {BO} Hình như... cái này quan trọng.
+==! NẾU PHI THUYỀN ĐỔ XĂNG Ở TIỆM BỐ/THÌ… CẢ NHÀ KẸT Ở SAO HỎA
+== THỪA MÀ VẪN CHẠY
+# vd NH116
+XM~sang rong | BO.cui.vui@.3 =Xe_máy@-.7 =Hộp_đồ_nghề@1.1 | Bố Bi là thợ sửa xe giỏi nhất làng. Cái gì hỏng, đưa bố, bố tháo tung ra, bố lắp lại, *nó chạy*. Chỉ có một điều hơi lạ. ~AT429@.6:-4 ~AT429@7:-7
+trung | BO.dung.ng@-.3 DC370@.6*1.1 | Lắp xong, bao giờ cũng *thừa ra ba con ốc*. ~AT430@.8:-1 ~AT430@1.2:-3 ~AT430@1.6:-4
+NB~trua trung | BO.dung.vui@-.4 =Quạt_điện@.6*1.4 | Sửa cái quạt: thừa ba con. Quạt vẫn quay. Sửa cái nồi cơm: thừa ba con. Cơm vẫn chín. Sửa cái cửa: thừa ba con. *Cửa thì mở ra cả hai phía.* ~AT394@.5:-14 ~AT430@2.6:-6 ~AT149@13:-5
+can | ME.noi.nt | {ME} Thừa thế mà nó vẫn chạy được, là tại làm sao hả anh?
+can | BO.noi.sm | {BO} Tại người ta làm thừa. Anh lược bớt cho nó gọn.
+trung | TR.dung.so@.3 BO.dung.sm@-.5 | Năm ngoái bố sửa cái loa phường. Thừa ba con. Từ đấy cứ sáu giờ sáng, loa *tự quay về phía nhà bác trưởng thôn* mà kêu. Bác ấy bảo cũng tiện. ~AT177@5:-7 ~AT443@11:-7
+trung | BI.dung.nn@-.4 =Chồng_bát@.6/.2 | Ốc thừa bố bỏ hết vào một cái lọ dưa, để trên nóc tủ. Mười bảy năm. Bi đếm thử rồi. Được *bốn trăm mười hai con* thì Bi buồn ngủ. ~AT430@.6:-5 ~AT141@11:-6
+SN~chieu rong! | DC369@0*1.3 *bui | Thế rồi một buổi chiều, có một thứ rất to hạ xuống sân nhà Bi. Phơi quần áo thì vướng. *Rung cả chum nước.* ~AT044@.4:0 ~AT183@4:-3
+trung! | NV166.noi.gao@.3 BI.dung.nn@-.5 | Từ trong bước ra một ông áo tím, trán bóng lộn, tay nhìn đồng hồ, chân *nhịp nhịp nhịp*. ~AT432@4:-6 ~AT471@6:-8
+can | NV166.noi.gao | {PTC} Ở đây có sửa phi thuyền không? Nhanh lên, tôi trễ rồi!
+can | BO.nhin.bt | Bố lau tay vào cái giẻ. Bố nhìn từ trên xuống dưới. Bố gõ gõ vào vỏ tàu. Rồi bố hỏi một câu mà *mười bảy năm nay bố vẫn hỏi*. ~AT471@6:-4
+can | BO.noi.bt | {BO} Đổ đầy bình, hay năm mươi nghìn?
+trung | BO.cui.vui@-.3 DC369@.9,-.6*.9 | Bố làm suốt một đêm. Bi soi đèn pin. Bố hát. Tới gà gáy thì xong. Tàu sáng bóng. Còn thừa *đúng ba con ốc*. ~AT429@1:-5 ~AT448@4:-10 ~AT076@7:-6 ~AT430@11:-2
+can | BO.dung.sm | Bố bỏ luôn vào túi áo. *Theo thói quen.* +.3s ~AT430@.6:-3
+== CHẠY THỬ MỘT VÒNG
+# rac NH113
+SN~sang trung | NV166.nhin.gao@.4 BO.dung.sm@-.5 | Sửa xe thì phải chạy thử rồi mới giao. Đấy là *đạo đức nghề nghiệp*. Bố bảo ông khách cứ ngồi uống chè, bố chạy một vòng quanh làng rồi về ngay. ~AT435@9:-7
+can | NV166.noi.nn | {PTC} Một vòng... quanh làng ấy à?
+trung | ME.dung.vui@-.5 BA.dung.vui@.2 MI.dung.vui@.8^tre=.66 | Nghe thấy đi chơi thì cả nhà ra. Mẹ mang theo nồi bún, lỡ đói. Bà mang theo cái chiếu, lỡ mỏi. Mít mang con gấu. *Lỡ gấu buồn.* ~AT158@5:-6 ~AT439@11:-10
+can | BA.noi.sm | {BA} Đi một vòng thôi mà. Mang thêm cái ấm chè cho chắc.
+BC189 trung | BO.dapxe.ct@-.2 BI.dung.vui@.5 | Bố ngồi vào ghế lái. Bố tìm chỗ cắm chìa khóa. Không có. Bố tìm chân chống. Không có. Bố thấy *một cái cần gạt màu đỏ*. ~AT472@7:-5
+can | BI.noi.nt | Bi hỏi: "Bố ơi, bố lái cái này bao giờ chưa ạ?" Bố bảo: "Xe nào chả thế. *Vặn từ từ là được.*" ~AT168@7:-6
+trung! | BK244@0 | Và bố vặn. ~AT179@.2:3 ~AT074@.4:-2 !!VÙUUU!
+BC125 rong! | DC369@0,0,-60/.6*1.1 *lapl | Vòng quanh làng mất một giây. Vòng quanh nước mất hai giây. Tới giây thứ mười thì bà ngoại nhìn ra cửa sổ, bảo: "*Ơ, Trái Đất kìa.*" ~AT179@.3:-3 ~AT414@.4:-10
+BC189 can | ME.noi.gao | {ME} Anh! Phanh! Phanh lại!
+can | BO.dung.nn | Bố đạp. Chân bố đạp vào không khí. Phi thuyền *làm gì có phanh chân*. Mà phanh tay thì... bố nhớ mang máng là có một cái lò xo, bố thấy nó thừa. ~AT450@3:-4 ~AT442@10:-6
+can | BA.dung.bt | Bà ngoại thì vẫn bình tĩnh. Bà bảo hồi trẻ bà đi xe khách lên miền ngược, *còn xóc hơn thế này nhiều*. ~AT434@.4:-18 ~AT443@8:-7
+trung! | BA.lolung.nn@-.5 MI.lolung.vui@.4^tre=.66 | Tàu lộn một vòng. Bún bay lên trần. Chiếu bay lên trần. Mít bay lên trần và *thích lắm*. ~AT158@2:-4 ~AT469@5:-4
+BC188 rong! | HU122@0 DC369@.9,-.5*1.1 | Rồi có một tiếng *rầm*. Rồi có bụi đỏ. Rồi im. +.5s ~AT044@1:2 ~AT183@1.1:-1 ~AT442@4:-6
+BC189 can | MI.noi.vui^tre=.66 | {MI} Lại! Đi lại vòng nữa đi bố!
+== ỔN ĐỊNH CHỖ Ở
+# rac NH117
+BC188 rong | TP025.dung.bt@0 | Người ta đặt chân lên Sao Hỏa thì cắm cờ. Mẹ Bi đặt chân lên Sao Hỏa thì *đi tìm cái chổi*. ~AT253@.5:-9 ~AT443@8:-6
+BC189 trung | ME.quet.gi@0 | Mẹ quét. Quét ra một đống bụi đỏ. Quét xong nhìn lại, bụi vẫn đỏ. Mẹ quét từ sáng tới trưa thì hiểu ra là mình đang *quét cả một hành tinh*. ~AT048@.6:-8 ~AT443@11:-6
+can | ME.noi.gi | {ME} Bi! Ai cho con đi dép vào nhà? Nhìn cái sàn đỏ lòm này!
+trung | BA.ngoi.cm@-.3 MI.ngoi.vui@.4^tre=.66 | Bà ngoại trải chiếu. Bà bảo ở đâu có chiếu, có ấm chè, có người cãi nhau, thì *ở đó là nhà*. Bà rót chè. Chè rơi rất chậm. ~AT435@8:-6
+can | BI.dung.sm | [[so:Một ngày trên Sao Hỏa/24 GIỜ 39 PHÚT/dài hơn ngày ở nhà một chút/Nguồn: NASA JPL]] Bi thì phát hiện ra một điều tuyệt vời. Ngày ở đây *dài hơn ở nhà ba mươi chín phút*. Bi dùng cả ba mươi chín phút để ngủ. ~AT142@11:-5
+BC188 trung | TP014.nhay.vui@0 | Đi lại thì nhẹ bẫng. Bi nhảy một cái, qua luôn hòn đá. Nhảy cái nữa, *qua luôn chỗ định tới*. ~AT138@4:-5 ~AT138@7:-5 ~AT139@9:-4
+BC189 trung | BI.ngu.vui@0 | Mà điều sướng nhất thì Bi giữ kín trong lòng. Sao Hỏa *không có trường*. Không có trường thì không có bài tập. Bi đã ngủ ngon được đúng một đêm. ~AT167@4:-8 ~AT142@8:-7
+can! | DC373@0*1.6 | Sáng hôm sau, điện thoại hình reo. Trên màn hình là *thầy Nghiêm*. +.3s ~AT153@3:-3 ~AT446@6:-3
+LH~sang can | TN.noi.bt | {TN} Bi. Em nghỉ học ba hôm. Giấy xin phép đâu? Đọc thuộc bài thơ cho thầy.
+BC189 trung | BI.dung.so@-.3 =Sách_ôn_thi@.5/.3 | Bi toát mồ hôi. Rồi Bi chợt hiểu ra. Thầy hỏi một câu, *hai mươi phút sau mới nghe trả lời*. Hai mươi phút. Bi có quyển sách ngay bên cạnh. ~AT164@.6:-9 ~AT167@8:-6
+LH~sang trung | TN.dung.nn@.2 TI.ngoi.nn@-.7 | Hôm ấy Bi được điểm mười. Lần đầu tiên trong đời. Thầy Nghiêm ghi vào sổ, rồi thầy nhìn đồng hồ, rồi thầy *nhìn đồng hồ thêm một lần nữa*. ~AT161@5:-6 ~AT471@9:-8 ~AT443@11:-6
+BC190 trung | BI.cui.vui@-.4 DC371@.7*1.2 | Nồi bún ăn được hai hôm thì hết. Mẹ lục túi áo, thấy một nắm hạt rau muống. Mẹ *luôn luôn có hạt rau muống*. Cả nhà dựng một cái nhà kính. ~AT464@10:-8
+can | BI.noi.nt | Bi nói: "Ở lớp con học, phải là nhà bác học mới trồng được cây trên Sao Hỏa." +.2s ~AT443@.4:-14
+can | ME.noi.sm | {ME} Rau muống thì cần gì bác học. Vứt xuống là nó lên.
+BC190 trung! | ME.dung.vui@-.4 DC371@.6*1.5 | Ba hôm sau, nó lên thật. Nó lên xanh um. Nó bò ra cửa. Nó là sinh vật *thích nghi nhanh nhất nhà*. ~AT459@2:-6 ~AT457@6:-8
+BC189 trung | BO.dung.xiu@-.4 =Mâm_cơm@.6 | Bữa sáng rau muống luộc. Bữa trưa rau muống xào. Bữa tối, mẹ đổi món: *nước rau muống*. ~AT436@8:-6
+== TRỄ MƯỜI PHÚT
+# rac NH117
+BC189 trung | DC373@.5*1.3 BI.dung.nn@-.5 | Trên tàu có một cái điện thoại hình. Bi bấm số nhà. Đợi. Đợi nữa. Đợi *hai mươi phút* thì màn hình mới sáng lên. ~AT153@4:-5 ~AT432@6:-7 ~AT467@11:-6
+can | BI.dung.nt | [[so:Tín hiệu từ Trái Đất lên Sao Hỏa/5 ĐẾN 20 PHÚT/chỉ một chiều, tùy lúc gần hay xa/Nguồn: NASA]] Tại xa quá. Mình nói một câu, *mười phút sau* ở nhà mới nghe thấy. Người ta trả lời, mười phút nữa mới về tới đây. ~AT168@6:-9
+SN~chieu trung | HX.dung.bt@.2 =Quạt_điện@-.6*1.3 | Trên màn hình hiện ra cái sân nhà Bi. Và giữa sân, ông hàng xóm đang *khệ nệ bê cái quạt nhà Bi*. +.3s ~AT446@6:-3
+BC189 can! | ME.noi.gao | {ME} Ông kia! Bỏ cái quạt nhà tôi xuống! Bỏ xuống ngay!
+can | ME.dung.gi | Mẹ mắng rất hay. Mẹ mắng đủ ba đoạn, có mở bài, có kết luận. Mắng xong mẹ chống nạnh *đứng đợi*. Đợi hai mươi phút. ~AT432@8:-6
+SN~chieu trung | HX.dung.vui@-.3 =Quạt_điện@.6*1.3 | Trong hai mươi phút ấy, trên màn hình, ông hàng xóm đặt cái quạt vào hiên. Ông lau cánh quạt. Ông tưới cây. Ông *cho Tương ăn*. ~AT394@3:-14 ~AT464@6:-9 ~AT062@9:-6
+can | HX.noi.vui | {HX} Tôi mang quạt đi thay dây cho nhà bác, giờ xong rồi nhé!
+BC189 can | ME.dung.xiu | Mẹ tái mặt. Mẹ biết là câu mắng của mẹ *vẫn đang bay*. Nó bay qua trăm triệu cây số. Không ai chặn được nó nữa. ~AT021@4:-9 ~AT168@7:-4
+can | ME.noi.so | {ME} Bác ơi! Đừng nghe! Lát nữa có cái gì bay tới, bác bịt tai lại nhé!
+SN~chieu trung | HX.dung.xiu@0 | Nhưng câu xin lỗi thì chạy sau câu mắng. Màn hình hiện ra ông hàng xóm, đang cười, bỗng *đứng đờ ra*. Ông nghe. Đủ cả ba đoạn. ~AT252@4:-3 ~AT443@11:-6
+can | HX.noi.buon | {HX} Thì... thì tôi có làm gì đâu.
+BC189 can | ME.dung.buon | Rồi mãi mấy phút sau, mặt ông mới giãn ra. Từ đó cả nhà rút kinh nghiệm: ở xa nhau thì *nghĩ kỹ rồi hãy nói*. Vì lời đã bay thì đuổi không kịp. ~AT459@10:-7
+LH~chieu trung | TE.dung.vui@.4 TI.dung.vui@-.4 | Tí với Tèo thì gọi lên kể chuyện cười. Kể xong hai đứa ngồi im phăng phắc, *đợi Bi cười*. Đợi lâu quá, hai đứa cãi nhau xem chuyện ấy có buồn cười không. ~AT442@5:-7 ~AT443@11:-7
+can | TI.noi.bt | {TI} Hai mươi phút sau nó mới cười. Lúc ấy bọn tôi đang khóc.
+SN~toi trung | ON.dung.bt@-.4 NV166.ngoi.gao@.5 | Còn ông khách áo tím thì vẫn ngồi ở sân nhà Bi. Ông nội tiếp ông ấy. Chè hết ấm thứ chín. Chân ông ấy vẫn *nhịp nhịp nhịp*. ~AT471@7:-6 ~AT435@4:-9
+can | NV166.noi.gao | {PTC} Bảo là một vòng! Một vòng thôi mà!
+== XA CÁI CỜ LÊ
+# khung NH111
+BC189 trung | BO.cui.ct@-.2 =Hộp_đồ_nghề@.6*1.2 | Bố thì sửa. Từ sáng tới tối, bố chui trong bụng tàu. Tháo ra, lắp vào. Lắp xong bố đếm. *Thừa ba con ốc.* ~AT429@1:-4 ~AT430@9:-3
+trung | BO.dung.ng@-.3 DC370@.6*1.2 | Bố nhét ba con ấy vào ba cái lỗ gần nhất. Vừa khít. Bố mừng. Rồi bố nhìn xuống sàn. Có *ba con ốc khác*. ~AT429@3:-5 ~AT430@9:-2 ~AT443@10.5:-5
+can | BO.noi.ng | {BO} Lạ nhỉ. Ở nhà thì có cờ lê số mười. Để quên trên nóc tủ rồi.
+trung | BO.noi.ng@.3 MI.dung.nt@-.5^tre=.66 | Bố thử vặn bằng cái thìa. Bằng cái kẹp tóc của mẹ. Bằng *răng của con gấu*. Mít giật lại con gấu. Mít bảo gấu không phải thợ. ~AT158@2:-8 ~AT443@11:-7
+can | BI.dung.nt | Bi nghĩ tới cái cờ lê số mười. Nó dài có một gang tay. Mà bây giờ nó *ở xa hơn cả Mặt Trăng*. ~AT414@.4:-14 ~AT111@.4:-16
+BC188~dem trung | TP014.ngoi.buon@0 | Tối ấy Bi ra ngoài ngồi. Trên trời Sao Hỏa có một cái chấm sáng, nhỏ xíu, xanh xanh. Bi giơ ngón tay ra. *Che hết được cả nhà mình.* +.5s ~AT253@.5:-10 ~AT457@7:-10
+BC189 trung | BO.ngoi.buon@.4 BI.ngoi.buon@-.4 | Bố ngồi một mình trong khoang, tay cầm cái tua vít. Bố bảo: "Bi này. Mười bảy năm nay người ta khen bố sửa giỏi. Hay là bố *toàn làm thiếu* cho người ta?" ~AT438@.6:-8
+can | BO.dung.buon | Bố bảo cái cửa nhà mình mở được cả hai phía, không phải tại nó khéo. Là tại *bố quên cái then*. Bố biết lâu rồi. Bố ngại nói. ~AT149@3:-13 ~AT438@9:-9
+can | BI.dung.buon | Bi chưa nghe bố nói thế bao giờ. Bi muốn nói một câu gì đó thật hay. Mà Bi *chỉ biết ngồi sát vào*. +.5s ~AT110@.4:-15
+can | BO.noi.buon | {BO} Bố xin lỗi. Bố hứa một vòng, mà bố đưa cả nhà đi xa quá.
+# khung NH112
+BC188~chieu rong! | HU122@0 *bui | Hôm sau thì bão. Bão ở đây không có nước. Bão ở đây chỉ có cát. Cát đỏ *từ chân trời đứng dậy đi tới*. ~AT021@.3:0 ~AT253@.3:-2 ~AT131@.4:-6
+BC190~chieu trung! | ME.chay.so@-.5 BI.chay.so@.2 *gio | Nhà kính rung bần bật. Một tấm mái bật ra. Rồi hai tấm. Luống rau muống *bám đất chặt nhất nhà*, vậy mà cũng rạp xuống. ~AT447@3:-2 ~AT138@6:-4 ~AT021@.3:-2
+BC189 trung! | BO.quy.ct@.2 MI.om.so@-.5^tre=.66 *rung | Cửa khoang không chịu đóng. Nó thiếu ốc. Bố đứng dậy, ghé lưng vào cửa, chống hai chân. Bố *làm luôn cái chốt cửa*. ~AT449@2:-3 ~AT021@.3:-3
+can | ME.noi.so | {ME} Anh! Để em đỡ một tay!
+trung | BO.quy.ct@0 ME.quy.ct@-.6 BI.quy.ct@.6 *rung | Mẹ ghé vào. Bi ghé vào. Bà ngoại xách cái chiếu ra chèn dưới khe. Mít đặt con gấu lên trên cái chiếu. Cả nhà *làm bốn cái ốc rưỡi*, giữ cửa tới sáng. ~AT021@.4:-6 ~AT044@4:-10
+== MỘT CHIẾC XE THIẾU
+# khung NH041
+BC188~sang rong | TP025.dung.nn@0 | Sáng ra, gió lặng. Cả nhà bước ra ngoài. Quang cảnh khác hẳn. Bão đã thổi bay mất *một quả đồi*. ~AT253@.5:-12 ~AT446@8:-7
+trung | DC372@0*1.4 | Và ở chỗ quả đồi, có một thứ thò lên. Sáu bánh xe. Một cái cổ dài. Hai con mắt *bám đầy bụi*. ~AT131@.5:-14 ~AT430@4:-7
+trung | DC372@.5*1.3 TP014.nhin.nn@-.6 | Đó là một chiếc xe tự hành. Cũ lắm rồi. Ngày xưa ai đó gửi nó lên đây ngắm đá. Rồi nó đứng lại chỗ này, *không ai gọi nữa*. ~AT459@5:-10 ~AT111@.4:-16
+can | TP014.cui.nt | Gió thổi nhẹ một cái, nó kêu *lạch cạch, lạch cạch*. Bi phủi bụi cho nó. Bi cúi xuống xem nó kêu ở đâu. Rồi Bi thấy. ~AT430@2.4:-4 ~AT430@3.3:-4
+trung! | DC372@0*1.9 | Ở cái cổ nó, có *ba cái lỗ ốc trống*. +.6s ~AT446@1.6:-2
+can! | TP014.noi.gao | Bi hét: "*Bố ơi!*" ~AT182@.6:-4
+trung | TP025.chay.nn@0 *bui | Bố chạy tới. Bố nhìn ba cái lỗ. Bố nhìn vào lòng bàn tay mình. Tay bố run. Bố lắp một con. Lắp hai con. *Lắp con thứ ba.* ~AT053@.5:-5 ~AT430@8:-3 ~AT430@10:-3 ~AT429@12:-3
+trung! | DC370@-.8*1 DC372@.3*1.5 | Vừa khít. Không thừa. Không thiếu. +.8s ~AT429@1:-1 ~AT063@2:-6
+can | DC372@0*1.9 | *Bíp.* +.5s ~AT467@.2:-2 ~AT167@.8:-5
+rong! | DC372@0*1.4 TP014.nhay.vui@-.9 *lapl | Hai con mắt sáng lên. Cái cổ dài ngẩng dậy. Nó nhìn Bi. Nó nhìn bố. Nó *chạy một vòng quanh cả nhà*, như Tương lúc Bi đi học về. ~AT467@1:-4 ~AT167@.5:-4 ~AT138@9:-6
+BC189 can | MI.noi.vui^tre=.66 | {MI} Nó kêu bíp thì tên nó là Bíp! Bíp ơi, bắt tay nào!
+BC189 trung | DC372@.5*1.3 ME.dung.buon@-.5 | Trong máy của Bíp có bốn nghìn tấm ảnh. Tấm nào cũng là đá. Đá to, đá nhỏ, đá đứng một mình. Tấm cuối cùng thì chụp *cái bóng của chính nó*. ~AT166@.6:-14 ~AT111@7:-14
+can | ME.noi.buon | {ME} Khổ thân. Ở một mình lâu thế mà không ai gọi điện hỏi thăm.
+BC189 can | BO.noi.cm | {BO} Mười bảy năm nay, bố cứ tưởng ốc của bố là ốc thừa.
+# giai NH115
+BC188 trung | DC372@.4*1.4 TP014.dung.nn@-.6 | Trong bụng xe có một hộp đồ nghề. Trong hộp đồ nghề có đủ cả. Và nằm trên cùng là *một cái cờ lê số mười*. ~AT462@7:-2 ~AT429@8:-4
+BC189 trung | BO.cui.vui@-.3 BI.gat.vui@.5 | Bố làm ba ngày. Lần này bố không lược bớt. Con ốc nào bố cũng hỏi: "*Mày ở đâu ra?*" Rồi bố trả nó về đúng chỗ đó. ~AT429@.6:-3 ~AT429@4:-5 ~AT430@9:-6
+can | BI.dung.sm | Bi đứng bên đưa ốc. Bi thấy bố vừa làm vừa hát. Bài ấy bố hay hát ở tiệm. Chỉ có điều hôm nay bố *hát chậm hơn*. ~AT429@.6:-9 ~AT459@8:-9
+trung | DC369@-.6,-.3*1 DC372@.8*1.2 | Tàu thiếu hai cái bánh, xe tự hành cho mượn hai cái. Tàu thiếu một cái đèn, xe cho *một con mắt*. Mẹ lấy cái chiếu bịt chỗ thủng. ~AT134@.5:-9 ~AT459@8:-7
+can | BA.noi.ng | {BA} Chiếu của tôi đấy nhé. Về là tôi đòi lại.
+can | BO.dung.nn | Tới tối ngày thứ ba, bố đứng dậy, phủi tay. Cả nhà nín thở nhìn xuống sàn. Mít nằm hẳn xuống sàn mà nhìn. *Không có con ốc nào.* +.4s ~AT442@8:-5 ~AT439@10:-5
+can | MI.noi.nn^tre=.66 | {MI} Bố ơi... bố có ốm không?
+trung | BO.dung.vui@.3 MI.nhay.vui@-.4^tre=.66 | Bố cười. Bố bế bổng Mít lên. Ở Sao Hỏa Mít nhẹ, nên bố tung một cái, Mít bay lên rồi *mãi mới rơi xuống*. ~AT138@5:-6 ~AT469@7:-4
+== CẤT CÁNH
+# giai NH041
+BC188 rong! | HU123@0*1.2 | Mẹ nhổ một ít rau muống mang theo. Còn lại mẹ để đấy, cho người sau. Rồi con tàu chắp vá *rời mặt đất*. ~AT179@8:1 ~AT044@7.4:-2
+can | TP014.vay.buon@0 | Bi vẫy tay chào cái đồi không còn nữa. Chào ba mươi chín phút ngủ thêm. Lạ thật. Ở thì mong về. Về thì *lại thấy nhớ*. ~AT021@.5:-10 ~AT457@9:-10
+BC189 trung! | BK244@0 *rung | Bà ngoại ôm ấm chè. Mẹ ôm bà ngoại. Mít ôm gấu. Còn chiếc xe tự hành thì ngồi ở ghế phụ, thò cổ ra, *làm cái kính chắn gió*. ~AT021@.4:-4 ~AT467@9:-7
+can | BO.noi.ct | {BO} Cả nhà ngồi chắc chưa? Lần này có phanh rồi nhé!
+BC125 rong | DC369@0,0,-60/.6*1.1 *lapl | Chấm xanh to dần. To bằng hạt đỗ. To bằng quả bưởi. Rồi to bằng *cả một cái nhà*. ~AT414@.4:-9 ~AT459@8:-6
+SN~sang rong! | DC369@.4*1.3 *bui | Bố đạp phanh. Tàu đáp xuống sân. Nhẹ như người ta *đặt cái mâm xuống chiếu*. Chum nước không rung một giọt. ~AT155@1:-6 ~AT158@6:-8 ~AT464@10:-9
+trung | NV166.dung.nn@.4 ON.dung.cm@-.5 | Ông khách áo tím đứng bật dậy. Ông nhìn con tàu của ông. Có thêm hai cái bánh, có một con mắt, có *nửa cái chiếu*. Ông há miệng ra. Rồi ông ngậm lại. ~AT446@.6:-4 ~AT442@12:-6
+can | NV166.noi.gao | {PTC} Một vòng! Anh bảo tôi là một vòng!
+can | BO.noi.ng | {BO} Dạ... vòng hơi rộng ạ.
+trung | NV166.dung.nt@.3 BO.dung.ng@-.5 | Ông khách vặn thử ga. Tàu kêu êm ru. Ông gõ vào vỏ, chỗ nào cũng chắc. Ông bảo đi bao nhiêu hành tinh rồi, *chưa thợ nào lắp đủ ốc cho ông*. ~AT429@3:-8 ~AT471@5:-5 ~AT459@11:-7
+can | NV166.noi.vui | {PTC} Hết bao nhiêu? Năm mươi nghìn phải không? Thối lại cho tôi nhé!
+# ket NH110
+XM~sang trung | DC372@.6*1.2 BI.dung.cm@-.5 | Xe tự hành ở lại nhà Bi. Ông khách trả nó hai cái bánh với con mắt. Sáng nào nó cũng ra tiệm, đội khay ốc trên đầu, *đi theo bố*. ~AT467@8:-7 ~AT430@9:-7
+trung | DC372@.5*1.2 MI.dung.vui@-.4^tre=.66 | Mít dạy nó chụp ảnh. Bây giờ trong máy nó không có đá nữa. Có mẹ cầm chổi, có Tương ngáp, có *bà ngoại nhắm mắt cả ba mươi tấm*. ~AT166@3:-7 ~AT166@7:-9 ~AT469@11:-10
+trung | BO.dung.cm@-.3 =Chồng_bát@.5/.2 | Còn cái lọ dưa trên nóc tủ thì bố lấy xuống. Bố đổ hết ra bàn. Bố dựng một cái biển: "*Ốc thừa. Ai thiếu thì tới lấy.*" ~AT430@4:-3 ~AT430@4.6:-4 ~AT161@8:-6
+trung | HX.dung.cm@.3 NV080.dung.cm@-.7 | Cả làng tới. Ông hàng xóm cầm về ba con, *từ đấy cái quạt nhà ông hết rung*. Cô giáo cầm ba con. Ghế cô hết cọt kẹt. ~AT394@6:-14 ~AT430@3:-6 ~AT459@10:-9
+trung | TR.dung.ng@.4 BO.dung.cm@-.5 | Bác trưởng thôn cũng cầm ba con. Rồi loa phường thôi không rè nữa. Cả làng nghe rõ bác nói gì. *Có người lại tiếc cái hồi nó rè.* ~AT177@3:-8 ~AT443@11:-6
+can | BI.dung.nt | Tới chiều thì trong lọ còn đúng ba con. Bi hỏi bố ba con này của ai. Bố xoay xoay nó trong tay. Bố bảo: "*Cứ để đấy.*" ~AT430@.6:-6
+can | BO.noi.cm | {BO} Thừa ở chỗ này, thì thiếu ở chỗ kia. Rồi sẽ có người tới tìm.
+SN~toi trung | ME.ngoi.cm@.4 BI.ngoi.cm@-.4 *lapl | Tối, cả nhà ra sân ngồi, trên nửa cái chiếu. Trên trời có một chấm đo đỏ. Ở đó có *một luống rau muống nhà mình*. ~AT434@.5:-13 ~AT457@9:-9
+NB~toi trung! | ME.dung.nn@-.4 DC373@.6*1.2 | Đúng lúc ấy, cái điện thoại hình reo lên. Có tiếng quát từ Sao Hỏa vọng về. Tiếng quát của mẹ, *hôm mới tới*. Chắc nó đi lạc. ~AT153@.6:-3 ~AT252@6:-5
+can! | ME.noi.gao | {ME} Bi! Ai cho con đi dép vào nhà? Nhìn cái sàn đỏ lòm này!
+can | BI.dung.xiu | Bi nhìn xuống. Bi *đang đi dép trong nhà*. +.4s ~AT443@1.8:-3
+BC188 trung | TP014.vay.vui@-.3 DC372@.8*1.2 | [[ket:PHIM DÀI: NẾU BI… THÌ]] Nhà bạn có cái gì sửa xong vẫn thừa ra vài con ốc mà vẫn chạy ngon không? Kể cho Bi nghe với. Đăng ký kênh, rồi xem tiếp phim bên cạnh nhé. +7s
