@@ -1,0 +1,163 @@
+phim: 14
+ten: Nếu Bi Tức Lên Là Phình To Thì Cả Làng Thi Nhau Chọc Tức
+tieude: Nếu Bi Tức Lên Là Phình To Thì Cả Làng Thi Nhau Chọc Tức 😤
+mota: Bi ăn nhầm bát mắm tôm ủ bảy năm. Từ đó cứ tức một phần thì cao thêm một mét, da tím như mắm tôm. Làng có việc nặng là xếp hàng chọc Bi tức. Giấu dép, chê bún mẹ, bảo thứ Bảy học bù. Cho tới hôm có người bắt nạt Mít, và Bi tức thật.
+tukhoa: tức giận hài, phình to, siêu sức mạnh, nếu bi thì, bi đến rồi, phim hoạt hình 3d, hoạt hình hài hước, chuyện làng, anh em, hoạt hình việt nam, phim dài hoạt hình, giả tưởng
+hashtag: #BiDenRoi #NeuBiThi #TucGian #HoatHinh3D
+ghim: Khi bạn giận nhất, ai chỉ cần gọi một câu là bạn hết giận? 😤💚
+bia: CHỌC BI/TỨC ĐI
+bia_khung: BC124~sang trung | TP030.dung.gao@.0,-.6*1.5 HX.dung.sm@-1.2,.5*1.0
+bia_lech: .23
+bia_gan: 1.1
+# mo NH048
+CH~sang trung | TR.noi.vui@0 | [[nhan:Nhân vật tưởng tượng, giọng AI]] Sáu giờ sáng. Loa phường rè rè. Bác trưởng thôn hắng giọng. ~AT177@.5:-3 ~AT440@5:-3
+can | TR.noi.th | {TR} A lô! Kính mời cháu Bi ra sân đình, để tức giùm bà con một cái!
+BC088~sang trung | %Trâu_và_nghé@-.5 NV081.dung.nt@.7 | Có cái xe lúa bị *sa xuống mương*. Hai con trâu kéo không lên. ~AT020@3:-6 ~AT445@.4:-14
+BC124~sang rong | NV080.dung.vui@-.4 HX.dung.sm@.9 | Mười phút sau, trước sân đình đã có một hàng dài. Ai cũng cầm sẵn trong tay *một câu thật khó nghe*. ~AT433@.4:-9 ~AT432@8:-7
+can | HX.noi.sm | {HX} Bi này. Bác vừa ăn hết que kem trong tủ nhà cháu đấy.
+can | BI.dung.nn | Que kem ấy là que kem *vị dưa lưới*. Bi để dành từ thứ Hai. Bi còn dán giấy ghi tên. ~AT442@.6:-7 ~AT454@4:-9
+can | TE.noi.th | {TE} Để dành đấy! Để tao đọc giấy: "Của Bi. Cấm." Ha ha!
+trung! | TP030.dung.gao@-.3,-1.4*2 HX.dung.sm@1.0,.7 *rung | "*CÁI GÌ CƠ?!*" ~AT266@.1:1 ~AT268@.4:0 ~AT044@.6:-2 !!PHÌNH!
+==! NẾU BI TỨC LÊN LÀ PHÌNH TO/THÌ… CẢ LÀNG THI NHAU CHỌC TỨC
+== BÁT MẮM TÔM BẢY NĂM
+# vd NH117
+NB~trua trung | ON.dung.bt@.4 =Chum_nước@-.4*1 | Chuyện này là tại bát mắm tôm. Ông nội ủ nó dưới gốc khế, *bảy năm*. Năm thứ ba thì sét đánh trúng cái chum. Ông bảo thế thì càng ngon. ~AT149@5:-10 ~AT074@8:-2
+can | ON.noi.th | {ON} Không ai được đụng vào nhé. Để dành giỗ cụ.
+can | BI.dung.nt | Người lớn cứ bảo đừng đụng vào. Mà hễ bảo đừng, thì cái tay của Bi nó *lại nghe thành thử xem*. ~AT168@2:-8 ~AT444@7:-7
+trung | BI.an.vui@-.3 =Tô_bún@.5*1.3 | Bi tưởng là chè đậu đen. Bi ăn một thìa. Mặt Bi *co lại như quả táo tàu*. Rồi thôi. Chẳng có gì xảy ra. ~AT158@3:-6 ~AT442@8:-7
+can | ON.noi.nn | {ON} Đứa nào ăn mắm của ông mà không vắt chanh thế này?
+ST~chieu trung | TE.noi.vui@.4 BI.dung.nt@-.4 | Chiều hôm ấy, Tèo trêu Bi: "Hôm qua tao thấy mày chạy thi, *thua con ốc sên*." Bình thường thì Bi mặc kệ. Hôm nay, trong ngực Bi có gì đó sôi lên. ~AT469@6:-6 ~AT454@9:-5
+trung! | NL040@0*1.1 *lapl | Tay Bi tím lại. Tím đúng màu mắm tôm. Rồi Bi thấy *đỉnh đầu của Tèo*. Bi chưa bao giờ thấy đỉnh đầu của Tèo. ~AT266@.6:-1 ~AT446@6:-5
+trung | TP030.dung.nn@0,-.3*1.5 TE.dung.so@-1,.4 | Ba mét. Tức ba phần, cao *ba mét*. Tèo ngước lên, mồm há ra. Tèo nói rất nhỏ: "Tao đùa." ~AT044@.4:-5 ~AT442@7:-6
+can | TE.noi.so | {TE} Con ốc sên ấy... nó chạy cũng nhanh mà.
+trung | TI.dung.nn@.6 TP030.dung.ng@-.3,-.3*1.4 | Tí đi vòng quanh Bi một vòng, mất gần một phút. Tí gõ gõ vào ống chân. Tí hỏi câu thực tế nhất: "Thế giờ mày *ngồi bàn nào*?" ~AT471@6:-5 ~AT443@12:-6
+trung! | HU136@0*1.2 | Bi phì cười. *Phì... ì... ì.* Xẹp luôn. ~AT267@1:0 ~AT452@1.2:-3 ~AT469@.4:-6
+SN~chieu trung | ME.dung.nt@.4 BI.dung.ng@-.4 | Mẹ thì chỉ quan tâm một chuyện: sao cái áo *không rách*. Mẹ tự hào lắm. Mẹ bảo mẹ may rộng, để con mặc tới lớp chín. ~AT456@4:-14 ~AT459@8:-9
+can | BO.noi.sm | {BO} Nhà mình có người với tới nóc rồi. Bố đỡ phải mua thang.
+== TỨC GIÙM BÀ CON
+# rac NH048
+DL~sang trung! | TP030.dung.gao@.3,-.6*1.5 NV081.dung.vui@-.8 | Cái xe lúa dưới mương, Bi nhấc lên *bằng một tay*. Cả làng vỗ tay. Bà bán cá cho Bi con cá. Ông hàng xóm trả lại que kem. Hóa ra ông có ăn đâu. ~AT044@.6:-3 ~AT145@5:-4
+can | HX.noi.vui | {HX} Bác lấy ra nhìn thôi. Có mùi dưa lưới thật.
+can | BI.dung.sm | Lần đầu tiên, cái tính hay giận của Bi *có người khen*. ~AT462@2:-7
+trung | TR.dung.th@.3 =Bảng_thông_báo@-.6*1.3 | Hôm sau trước đình có tấm bảng. Tức nhẹ, hai mét: *hái xoài*. Tức vừa, năm mét: lợp mái. Tức to, mười mét: xin đặt lịch trước. ~AT161@.6:-8 ~AT471@4:-9
+trung | BO.dung.vui@.4 BI.dung.sm@-.4 | Bố làm cho Bi cái mũ có đèn nhấp nháy, để máy bay khỏi va. Mẹ khâu thêm vào gấu quần hai vòng nữa. Cả nhà *coi như con đi làm*. ~AT429@.6:-9 ~AT250@4:-7 ~AT459@10:-9
+CH~sang trung | NV080.dung.vui@0 | Vấn đề là phải chọc cho đúng. Chọc non quá thì Bi chỉ cao bằng cái cột cờ. Thế là cả làng *bắt đầu nghiên cứu*. ~AT433@.5:-12 ~AT443@11:-6
+can | BC.noi.th | {BC} Bún mẹ cháu nấu hơi nhạt đấy nhé!
+trung! | TP030.dung.gi@-.3,-1.4*1.9 BC.dung.nn@1.0,.7 *rung | Bốn mét. Vừa đủ gỡ con mèo trên mái chợ. ~AT266@.1:-1 ~AT268@.6:-4
+can | BC.noi.ng | {BC} Bác chê thế thôi, chứ sáng nào bác chả ăn hai bát.
+can | TI.noi.th | {TI} Phim mày đang xem ấy, cuối cùng thằng áo đỏ nó là bố thằng áo xanh!
+trung! | TP030.dung.gao@-.4,-1.8*2.4 TI.dung.nn@1.1,.8 *rung | Bảy mét. Vừa đủ *thay cái bóng đèn đường*. ~AT266@.1:0 ~AT268@.6:-2 ~AT472@4:-6
+trung | CG.noi.ng@.4 BI.dung.nt@-.4 | Cô giáo hiền quá, cô không biết chọc. Cô nghĩ cả buổi rồi cô bảo: "Bi ơi, bài văn của em... *cũng tạm*." Thế mà hiệu quả. Hai mét rưỡi. ~AT168@4:-9 ~AT266@11:-4
+SN~sang trung | MI.noi.nt@.4^tre=.66 BI.dung.nt@-.4 | Mít cũng muốn giúp. Mít nghĩ mãi. Mít bảo: "Anh Bi ơi, em... *em thích anh lắm*." Mít chọc dở quá. Bi thấp đi mười phân. ~AT459@7:-6 ~AT452@11:-7
+can | BI.dung.cm | Bi xoa đầu nó. Bi bảo thôi, em *đừng tham gia*. ~AT439@.6:-9
+trung | NV080.dung.nt@0 | Người ta truyền tay nhau một quyển sổ, ghi hết những thứ làm Bi tức. Trang một: đồ ăn. Trang hai: dép. Trang ba tới trang chín: *con nhà người ta*. ~AT160@2:-7 ~AT161@7:-8
+== HỘI THI CHỌC TỨC
+# rac NH115
+BC204 rong+ | NV080.dung.vui@.2 | Tới rằm, làng mở hẳn một hội thi. Có khán đài. Có trống. Có giải nhất là *một con lợn quay*. Ai chọc Bi cao nhất thì thắng. ~AT143@.5:-5 ~AT461@4:-8
+trung | NV082.nhay.vui@.3 BC.dung.vui@-.7 | Hàng quán bày kín. Người ta bán cả ống nhòm. Trẻ con *đội mũ tím*. Có ông ở tận huyện bên sang, mang theo cả ghế và sổ ghi chép. ~AT433@.4:-8 ~AT143@4:-8
+trung | DC395@.5*1.3 HP.dung.bt@-.5 | Thầy hiệu trưởng làm trọng tài, ngồi trên cái ghế cao, tay cầm thước dây. Thầy ra quy định: không được đụng tay chân. *Chỉ được dùng lời.* ~AT057@2:-6 ~AT471@8:-8
+can | BI.dung.ng | Bi đứng giữa vòng tròn vôi trắng. Người ta vỗ tay. Bi vẫy lại. Bi thấy mình *giống ngôi sao*. Hơi giống. ~AT145@3:-5 ~AT459@8:-9
+trung | TI.dung.vui@-.4 BI.dung.gi@.5 | Tí mở màn. Tí cầm ra một chiếc dép tổ ong. Chiếc *bên trái*. Tí bảo chiếc còn lại, tao giấu rồi. Đoán đi. ~AT225@4:-4 ~AT168@8:-6
+trung! | TP030.dung.gao@-.4,-1.6*2.1 TI.dung.nn@1.1,.8 *rung | *Năm mét!* ~AT266@.1:0 ~AT268@.5:-2 ~AT143@1:-4
+trung | TE.noi.th@-.4 BI.dung.gi@.5 | Bi xẹp xuống. Tới Tèo. Tèo mở hộp cơm của Bi ra trước mặt cả làng, bình tĩnh *ăn mất quả trứng*, rồi ợ. ~AT267@.6:-5 ~AT437@7:-4 ~AT444@9:-6
+trung! | TP030.dung.gao@-.4,-1.8*2.4 TE.dung.nn@1.1,.8 *rung | *Bảy mét rưỡi!* ~AT266@.1:0 ~AT268@.5:-1 ~AT144@1.4:-4
+can | TN.noi.bt | {TN} Thầy có một thông báo. Thứ Bảy này, lớp ta học bù.
+trung! | TP030.dung.gao@-.4,-2.2*2.8 TN.dung.nn@1.3,.8 *rung | *Chín mét!* Cả lớp Bi trên khán đài cũng tức, mà không cao lên được. ~AT266@.1:1 ~AT268@.5:0 ~AT044@.8:-3 ~AT144@2:-3
+can | ME.noi.sm | {ME} Con xem bạn Hoa nhà cô Lan kìa. Vừa ngoan vừa học giỏi, lại còn biết nấu cơm.
+can | BI.dung.nn | Cả khán đài *hít vào một hơi*. Ai cũng từng là con của mẹ mình. Ai cũng biết câu ấy nặng thế nào. ~AT144@.6:-5 ~AT442@5:-7
+trung! | TP030.dung.gao@-.5,-2.6*3.2 ME.dung.nn@1.5,.8 *chop | *MƯỜI BA MÉT!* Trọng tài hết thước dây. ~AT266@.1:2 ~AT268@.4:1 ~AT074@.6:-3
+trung | HX.dung.bt@.2 | Rồi tới lượt ông hàng xóm. Ông đi ra giữa sân. Ông khoanh tay. Ông *không nói gì cả*. Ông chỉ đứng đấy, nhìn Bi, và mỉm cười. ~AT053@2:-8 ~AT442@6:-6
+can | HX.dung.sm | Ông cứ cười. Một phút. Hai phút. *Ba phút.* +.4s ~AT471@2:-8 ~AT471@4:-8 ~AT471@6:-8
+trung! | TP030.dung.gao@-.5,-3*3.6 HX.dung.sm@1.7,.8 *chop | "*BÁC CƯỜI CÁI GÌ!*" ~AT266@.1:3 ~AT268@.3:2 ~AT044@.6:0 !!GRÀO!
+can | HX.noi.th | {HX} Kinh nghiệm cả đời đấy bà con ạ. Con lợn quay để tôi khiêng về.
+can | HP.noi.nn | {TN} Mười sáu mét! Kỷ lục của làng! Kỷ lục của... của cả môn này!
+== NGƯỜI TỈNH BƠ
+# lang NH111
+SN~dem trung | BI.ngoi.buon@0 *khuya | Đêm ấy Bi không ngủ được. Mười bảy lần trong một ngày. Người ta reo hò, rồi người ta về. Còn cái tức thì *ở lại với Bi*. ~AT434@.4:-9 ~AT438@9:-8
+trung | BI.dung.buon@-.3 %Tương,_chó_của_Bi@.4 *khuya | Tương mang dép lại cho Bi, thả xuống, vẫy đuôi. Bi gắt lên: "*Đi ra!*" Nói xong thì Bi giật mình. Tương có làm gì đâu. ~AT225@2:-7 ~AT062@4:-12 ~AT111@8:-14
+can | BI.dung.buon | Bi mới để ý. Lâu rồi, chẳng ai nói với Bi một câu tử tế. Gặp Bi là người ta *chọc*. Kể cả lúc không có việc gì. +.4s ~AT111@.4:-13
+NB~dem trung | ON.ngoi.bt@.4 BI.ngoi.buon@-.4 | Bi sang nhà ông nội. Ông pha chè. Ông rót cho Bi một chén, rót cho ông một chén. Còn một cái chén nữa, ông *úp xuống*. ~AT435@4:-6 ~AT158@11:-7
+can | BI.noi.buon | Bi bảo: "Ông ơi, cháu mệt quá. Ai cũng thích lúc cháu tức. *Lúc cháu không tức thì chẳng ai cần cháu.*" +.5s ~AT110@.5:-15
+can | ON.noi.bt | {ON} Cơn giận nó như ông khách. Nó tới gõ cửa. Mình đừng rót chè, thì nó ngồi một lúc nó về.
+can | BI.dung.nt | Bi hỏi nhỡ nó không về thì sao ạ. Ông bảo thì mình *đếm lá khế* cho hết giờ. Cây khế nhà ông có hai nghìn ba trăm lá. Ông đếm rồi. ~AT034@8:-8 ~AT444@12:-7
+can | BI.noi.nt | Bi hỏi hồi trẻ ông có hay giận không. Ông bảo ông đếm lá khế *từ hồi cây mới có mười hai lá*. ~AT444@8:-6
+BC204~sang trung | BI.dung.bt@0 | Hôm sau lại có việc. Cả làng lại xếp hàng. Bi đứng giữa sân, tay buông xuôi. Bi *hít vào một hơi*, rồi Bi nhìn lên cái cây. ~AT433@.5:-10 ~AT021@8:-10
+can | TE.noi.gao | {TE} Bi là đồ... đồ... đồ học giỏi!
+can | BI.noi.bt | "*Cảm ơn mày.*" ~AT443@1:-4
+can | TI.noi.th | {TI} Dép mày tao vứt xuống ao rồi!
+can | BI.noi.bt | "Ừ. *Mát chân.*" +.3s ~AT443@1.4:-4
+can | BC.noi.th | {BC} Bún mẹ cháu dạo này nhạt như nước ốc!
+can | BI.noi.bt | "Dạ. Bác cho thêm mắm vào là vừa ạ." ~AT443@2.6:-4
+trung | TN.dung.nt@.4 BI.dung.bt@-.4 | Thầy Nghiêm bảo học bù cả Chủ nhật. Bi bảo vâng ạ. Thầy bảo thêm cả hè. Bi bảo *em cũng nhớ trường*. Thầy lùi lại một bước. ~AT053@11:-6 ~AT443@11.6:-7
+can | TN.noi.nn | {TN} Em... em có sốt không? Để thầy gọi cho mẹ.
+trung! | HX.dung.gi@.3 BI.dung.bt@-.5 | Ông hàng xóm bước ra. Ông khoanh tay. Ông mỉm cười. Bi nhìn ông. Bi *cũng mỉm cười*. Một phút. Hai phút. Ba phút. ~AT471@8:-7 ~AT471@9:-7 ~AT471@10:-7
+can | HX.dung.gi | Mép ông hàng xóm giật giật. Tai ông đỏ lên. Khói *xì ra hai bên*. ~AT454@2:-4 ~AT267@5:-3
+can! | HX.noi.gao | {HX} Cháu cười cái gì! Bác hỏi cháu cười cái gì!
+can | BI.dung.cm | Bi rót cho ông một cốc nước. Bi bảo: "Bác *đừng rót chè cho nó*, lát nữa nó về ạ." ~AT435@.8:-6 ~AT443@7:-7
+trung | NV080.dung.gi@.3 BI.dung.sm@-.7 | Tới trưa thì cả làng tức. Người này tức người kia chọc dở. Người kia tức người này giành lượt. Chỉ có mỗi Bi là *mát rượi*. ~AT433@.5:-7 ~AT443@10:-6
+DL~trua trung | NV081.dung.ct@.4 NV080.dung.ct@-.6 | Cái cây đổ chắn đường thì vẫn nằm đấy. Người ta đứng nhìn nó một lúc. Rồi bốn mươi người cùng ghé vai, và nó *nhích đi*. Hóa ra cũng được. ~AT044@8:-4 ~AT143@11:-7
+can | TR.noi.nn | {TR} Ơ. Thế sao hôm nọ... mình không làm luôn thế này nhỉ?
+trung | BI.dung.cm@-.3 MI.dung.vui@.4^tre=.66 | Hôm ấy là hôm Bi vui nhất. Bi cao đúng *một mét hai*. Bi ngồi xem Mít vót nan diều. Chẳng ai gọi Bi đi đâu cả. ~AT434@.4:-11 ~AT459@6:-9
+== CÁNH DIỀU CỦA MÍT
+# khung NH112
+BC088~chieu trung | MI.chay.vui@-.2^tre=.66 =Con_diều@.6/.5*1.2 | Chiều hôm đó Mít mang diều ra đê. Con diều giấy, tự dán lấy, đuôi lệch một bên. Mít dán nó *mất ba buổi tối*. ~AT021@.5:-10 ~AT160@6:-9
+can | MI.noi.vui^tre=.66 | {MI} Bay cao vào nhé! Cao hơn anh Bi lúc tức cơ!
+trung! | NV178.dung.th@.4 MI.dung.so@-.5^tre=.66 | Có một đứa ở đâu tới. Cao kều. Nó giật lấy con diều. Nó giơ lên cao, cho Mít nhảy theo. Mít *không với tới*. ~AT160@4:-3 ~AT131@.6:-10
+can | MI.noi.buon^tre=.66 | {MI} Anh ơi, trả em đi. Em làm cho anh trai em xem mà.
+can | NV178.noi.th | {BNAT} Diều gì mà xấu thế này? Có bay được đâu.
+trung! | NV178.dung.sm@.4 MI.quy.khoc@-.4^tre=.66 *bui | Rồi có một tiếng *xoạc*. +.3s Con diều làm hai mảnh. Mít ngã xuống. ~AT456@1.8:2 ~AT139@4.6:-1
+trung | BI.dung.nn@0 | Bi đứng ở chân đê. Bi nhìn thấy hết. Bi nhớ lời ông nội. Bi hít vào một hơi. Bi đếm. *Một.* +.6s ~AT021@6:-9 ~AT034@8:-8
+can | BI.dung.gi | Bi *không đếm được tới hai*. +.5s ~AT063@1:-6 ~AT164@.5:-4
+trung | NV080.dung.nn@0 | Mấy người đi làm đồng về, trông thấy Bi tím lại. Họ mừng rỡ. Có người còn vỗ tay. Rồi họ nhìn mặt Bi. Và họ *thôi vỗ tay*. ~AT145@4:-5 ~AT442@9:-6 ~AT131@8:-12
+# giai NH113
+trung! | TP030.dung.gi@0,-.4*1.7 | Mọi khi Bi tức, Bi hét. Lần này thì Bi im. *Im không một tiếng.* Bi chỉ to lên. ~AT266@7:0 ~AT044@.5:-6
+BC124~bao rong! | TP030.dung.gi@-.4,-3.2*3.8 NV080.chay.so@1.5,1 *chop | Năm mét. Mười mét. Hai mươi mét. *Cao bằng cái đình.* Rồi cao hơn cái đình. Trời tối sầm lại. ~AT266@.1:3 ~AT074@5:1 ~AT131@.4:-3
+trung! | NV080.chay.so@.3 *rung | Một bước chân. Ngói rơi. Hai bước chân. Cây nghiêng. Không ai reo hò nữa. Người ta *bỏ chạy*. Con lợn quay cũng rơi. ~AT044@.6:3 ~AT130@1.2:0 ~AT044@3.4:3 ~AT447@2:-3 ~AT182@7:-5
+trung! | NV178.quy.so@.2 *rung | Thằng cao kều ngồi bệt dưới đất. Bây giờ nó *không cao tí nào*. Nó giơ hai tay che đầu. ~AT139@.6:-3 ~AT164@4:-4
+can | TR.noi.so | {TR} Bi ơi! Thôi cháu ơi! Bác không cần việc gì nữa đâu!
+can | TI.noi.khoc | {TI} Bi ơi! Tao trả mày dép này! Cả hai chiếc!
+trung! | ME.noi.gao@-.4 ON.dung.so@.4 *gio | Mẹ gọi. Ông gọi. Bi không nghe thấy. Tai Bi ở cao quá. Ở trên ấy, chỉ có tiếng gió, và *một màu tím*. ~AT021@.3:0 ~AT111@.5:-12
+can | TP030.dung.gi@0*1 | Ông khách ấy, lần này ông không gõ cửa. Ông *phá cửa mà vào*. Và ông ngồi vào đúng cái ghế của Bi. ~AT150@6:0 ~AT131@.4:-9
+can | TP030.dung.gi@0*1 | Bàn tay Bi giơ lên. To bằng cái chiếu. Bóng nó trùm xuống *cả con đê*. +.5s ~AT131@.4:-3 ~AT445@1:-4 ~AT442@6:-5
+== MỘT TIẾNG GỌI
+# khung NH110
+BC124~bao trung | MI.dung.buon@0^tre=.66 *gio | Dưới đất, có một đứa bé đứng dậy. Đầu gối nó xước. Nó nhìn lên. Nó không chạy. Nó hỏi ông hàng xóm: "Bác ơi... *bác bế cháu lên được không?*" ~AT021@.3:-4
+can | HX.dung.nt *gio | Ông hàng xóm nhìn nó. Ông vứt con lợn quay xuống. Ông ngồi xuống, *vỗ vào vai mình*. ~AT452@4:-6 ~AT048@7:-6
+trung! | HX.dung.ct@0 BO.dung.ct@-.7 MI.dung.ct@.1,0/1.75^tre=.66 *gio | Mít đứng lên vai ông hàng xóm. Ông đứng lên vai bố. Bố đứng lên vai bác trưởng thôn. Cả làng, hôm nay, *làm một cái thang*. ~AT448@3:-6 ~AT044@.5:-10 ~AT462@8:-9
+can | HX.noi.ct *gio | {HX} Bám chắc vào cổ áo bác! Đứt cúc cũng được! Bám vào!
+trung | TI.dung.ct@-.5 TE.dung.ct@.1 TN.dung.ct@.7 *gio | Tí với Tèo giữ chân thang. Thầy Nghiêm giữ Tí với Tèo. Hôm qua, mấy người này còn đứng xếp hàng *mỗi người một câu*. ~AT021@.3:-5 ~AT111@6:-14
+BC205 trung | MI.di.ct@0^tre=.66 *gio | Mít trèo lên tới vai Bi. Ở trên này gió to. Vai áo vàng rộng như *cái sân đình*. Mít bò. Bò tới chỗ cái tai. ~AT021@.3:-3 ~AT053@6:-10
+can | MI.dung.nt^tre=.66 *gio | Mít nghĩ xem nên nói gì. Ở dưới kia người ta gào tới khản cổ mà có ăn thua đâu. Mít nghĩ tới *mỗi buổi chiều ở nhà mình*. ~AT168@1:-8 ~AT457@9:-10
+can | MI.dung.cm^tre=.66 | Mít không hét. Mít ghé vào, và nói *như lúc nó nói thầm giờ ngủ trưa*. +.5s ~AT063@1:-7
+can | MI.noi.cm^tre=.66 | {MI} Anh Bi ơi. Em hết đau rồi. Về ăn cơm đi.
+BC124~bao can | TP030.dung.nn@0*1 | Bàn tay to bằng cái chiếu dừng lại. +.6s ~AT442@.6:-8 ~AT168@1:-10
+can | TP030.dung.buon@0*1 | Mắt Bi chớp một cái. Màu tím lùi dần. Bi nhìn thấy cái đê. Nhìn thấy ngói rơi. Nhìn thấy mẹ, *bé tí, đang giơ tay lên*. ~AT459@4:-6 ~AT110@.5:-14
+can | TP030.dung.buon@0*1 | Rồi Bi nhìn thấy bàn tay của mình. Nhìn thấy *cái ở dưới bàn tay ấy*. Bi rụt tay lại, nhanh như phải bỏng. +.4s ~AT446@5:-5 ~AT164@.6:-9
+trung! | HU136@0*1.3 *gio | *Phì... ì... ì... ì...* ~AT267@.2:2 ~AT452@.4:0 +1s
+BC124~chieu rong! | HU136@.4,-.5/.8*1 | Cao hai mươi mét thì xẹp hơi lâu. Bi bay vòng quanh cây đa. Bay qua nóc chợ. Bay ngang ông hàng xóm, *đánh rơi một chiếc dép*. ~AT179@.6:-1 ~AT267@.3:-3 ~AT225@9:-3
+trung | BI.ngoi.xiu@-.2 MI.ngoi.vui@.4^tre=.66 *bui | Rồi Bi rơi bịch vào đống rơm. Mít rơi ngay bên cạnh. Mít bảo: "*Lại đi anh!*" ~AT139@1.6:-1 ~AT034@2:-6 ~AT469@4:-5
+can | ME.om.khoc | Mẹ chạy tới, ôm cả hai đứa, cả rơm. Mẹ không mắng. Mẹ chỉ hỏi: "*Có đau ở đâu không con?*" Mẹ hỏi cả hai. ~AT053@.6:-5 ~AT110@5:-14
+== BÉ BẰNG NHAU
+# khung NH110
+BC088~chieu trung | BI.dung.nt@-.4 NV178.quy.so@.4 | Bi đi tới chỗ thằng cao kều. Nó vẫn ngồi đấy. Bi tưởng nó sẽ dữ lắm. Mà lại gần thì mắt nó *cũng đỏ hoe*. ~AT053@1:-8 ~AT111@.4:-15
+trung | BI.ngoi.nt@-.4 NV178.ngoi.buon@.4 | Bi ngồi xuống, cho *hai đứa cao bằng nhau*. Bi không nói gì. Bi đếm lá cỏ. Đếm tới bốn mươi thì thằng kia mới mở miệng. ~AT034@5:-9 ~AT063@7:-12
+can | NV178.noi.buon | {BNAT} Ở trường cũ ai cũng gọi tao là cái sào. Ngày nào cũng chọc. Tao tưởng... làm thế trước thì khỏi bị làm.
+can | BI.dung.buon | Bi im một lúc. Bị chọc cả ngày thì thế nào, *Bi biết*. Bi biết rõ hơn ai hết. +.4s ~AT438@4:-8
+can | BI.noi.ng | Bi bảo: "Tao xin lỗi. Tao làm mày sợ." Thằng kia ngẩng lên, *tròn xoe mắt*. Chắc chưa ai xin lỗi nó bao giờ. ~AT446@6:-7
+trung | MI.dung.nt@0^tre=.66 =Con_diều@.6*1.2 | Mít đưa cho nó một nửa con diều. Mít bảo: "Anh cao, anh *dán chỗ cao*. Em thấp, em dán chỗ thấp." ~AT160@2:-7 ~AT459@8:-8
+trung | NV178.dung.cm@.4 BI.dung.cm@-.3 =Con_diều@1.1/.8*1.1 | Con diều có một vệt hồ ở giữa, như cái sẹo. Lần này nó bay được. Có một đứa cao đứng cầm dây thì *diều lên nhanh lắm*. ~AT021@6:-8 ~AT462@9:-8
+can | MI.noi.vui^tre=.66 | {MI} Anh tên gì? Anh cao thế thì mai chơi với bọn em, hái ổi khỏi cần sào!
+BC124~sang trung | TR.dung.xiu@.3 NV080.dung.buon@-.6 | Hôm sau cả làng ra dọn ngói. Chẳng ai nói câu nào. Bác trưởng thôn gỡ tấm bảng ở sân đình xuống. Bác *gỡ từng cái đinh một*. ~AT448@4:-9 ~AT430@9:-8
+can | HX.dung.buon | Ông hàng xóm nhặt lên quyển sổ ghi những thứ làm Bi tức. Ông lật từ trang một tới trang chín. Rồi ông *xé, từng tờ một*. ~AT160@5:-7 ~AT456@8:-5
+can | TR.noi.ng | {TR} Cả làng lớn tướng, mà đi chọc một đứa trẻ con để đỡ việc. Bác xin lỗi cháu.
+trung | BI.dung.ng@-.4 TR.dung.cm@.4 | Bi cũng xin lỗi cả làng, về chỗ ngói. Bác trưởng thôn bảo ngói thì lợp lại được. Hôm ấy, bốn mươi người lợp ngói. *Không ai phải cao năm mét.* ~AT048@8:-7 ~AT459@11:-9
+BC204~sang rong | NV080.dung.vui@.2 *lapl | Tới rằm sau, làng lại mở hội thi. Vẫn khán đài ấy. Vẫn trống ấy. Chỉ đổi mỗi luật: ai *làm cho người khác hết giận nhanh nhất* thì thắng. ~AT461@4:-8 ~AT143@8:-6
+trung | HX.dung.sm@0 | Ông hàng xóm dự thi. Ông đi ra giữa sân. Ông khoanh tay. Ông mỉm cười. Lần này ông cười *hiền*. Ai cũng thấy rợn hết cả người. ~AT442@5:-7 ~AT131@8:-9 ~AT443@11:-5
+can | BI.noi.vui | Giải nhất về tay Mít. Mít chỉ dùng có *bốn chữ*. "Về ăn cơm đi." ~AT462@1:-5 ~AT145@3:-5
+can | HX.noi.ng | {HX} Giải của cháu to quá, bác khiêng hộ về cho. Bác chỉ xin cái tai.
+can | ON.noi.cm | {ON} Giận to mấy cũng không sao, cháu ạ. Miễn là có người gọi về.
+QB~toi trung | ME.noi.sm@.4 BI.dung.gi@-.4 | Còn Bi thì thỉnh thoảng vẫn tức. Trẻ con mà. Tối nay mẹ bảo: "Bi! Tivi tắt đi, *ra rửa bát*!" ~AT158@6:-6
+can | BI.dung.gi | Phim đang tới đoạn hay nhất. Cái đoạn mà *Tí chưa kịp kể trước*. ~AT442@.6:-8 ~AT454@3:-7
+trung! | TP030.dung.gi@-.4*1 ME.dung.sm@.6 | Bi tức. Bi tím. Bi cao thêm đúng *ba mươi phân*. ~AT266@1:-4 ~AT044@3:-10
+can | ME.noi.vui | {ME} Đấy. Vừa tầm cái chạn. Cất bát lên hộ mẹ luôn.
+SN~chieu trung | BI.vay.cm@-.4 MI.vay.vui@.4^tre=.66 | [[ket:PHIM DÀI: NẾU BI… THÌ]] Khi bạn giận nhất, ai chỉ cần gọi một câu là bạn hết giận? Kể cho Bi nghe với. Đăng ký kênh, rồi xem tiếp phim bên cạnh nhé. +7s
