@@ -1,0 +1,155 @@
+phim: 27
+ten: Nếu Ảo Thuật Gia Dạy Bi Thì Cái Mũ Nuốt Luôn Cả Lớp
+tieude: Nếu Ảo Thuật Gia Dạy Bi Thì Cái Mũ Nuốt Luôn Cả Lớp 🎩
+mota: Một ảo thuật gia đãng trí tặng Bi cái mũ không đáy. Cho cái gì vào cũng biến mất được, chỉ có điều gọi về thì không được. Bi biến mất đồng xu, bài kiểm tra, rồi lỡ tay biến mất luôn cả lớp. Muốn tìm về, Bi phải chui vào mũ, nơi có thành phố của mọi thứ từng biến mất.
+tukhoa: ảo thuật hài, cái mũ phép thuật, biến mất, nếu bi thì, bi đến rồi, phim hoạt hình 3d, hoạt hình hài hước, chuyện trường lớp, bạn bè, hoạt hình việt nam, phim dài hoạt hình, giả tưởng
+hashtag: #BiDenRoi #NeuBiThi #AoThuat #HoatHinh3D
+ghim: Trong đống đồ thất lạc của bạn, món nào bạn muốn tìm lại nhất? 🎩🧦
+bia: CẢ LỚP/ĐÂU RỒI?
+bia_khung: BC196 trung | TP027.dung.nn@-.25*1.15 DC382@1.0*1.2
+bia_lech: .23
+bia_gan: 1.12
+# mo NH044
+LH~sang rong | TP027.dung.vui@-.4 DC382@.6*1.1 | [[nhan:Nhân vật tưởng tượng, giọng AI]] Bi đang diễn ảo thuật ở lớp. Bi thò tay vào mũ. ~AT259@.3:-4
+trung | TP027.BK248.vui@0 | Lôi ra một cái khăn. Lôi ra một cái khăn nữa. Lôi ra một chiếc tất. Rồi Bi *túm được cái gì nằng nặng*. ~AT138@.8:-6 ~AT138@2.2:-6 ~AT138@3.6:-6
+trung! | TN.dung.nn@.3 TP027.dung.nn@-.5 *lapl | Bi lôi mạnh một cái. *Bụp.* Thầy Nghiêm. Tay còn cầm cốc trà. ~AT450@.8:-3 ~AT184@2:0
+can | TN.noi.nt | {TN} Bi. Lớp đâu?
+rong | TP027.dung.xiu@-.3 TN.dung.nt@.4 | Bi quay lại nhìn xuống lớp. Bốn mươi cái ghế. Quạt trần quay vù vù. *Không còn ai.* +.4s ~AT394@.3:-11 ~AT442@7:-4
+can | TP027.dung.ng@0 | Bi nhìn xuống cái mũ. Cái mũ *ợ một tiếng*. +.3s ~AT258@3.4:0 ~AT444@4.2:-6
+==! NẾU ẢO THUẬT GIA DẠY BI/THÌ… CÁI MŨ NUỐT LUÔN CẢ LỚP
+== ÔNG ẢO THUẬT ĐÃNG TRÍ
+# vd NH117
+BC196 rong | NV170.dung.vui@.2 | Tuần trước, trường Bi mời một ảo thuật gia về diễn. Ông giỏi lắm. Chỉ mắc mỗi cái tật là *đãng trí*. ~AT145@.6:-7 ~AT259@4:-7
+trung | NV170.dung.nn@0 DC383@.8*1.1 | Ông biến mất con chim bồ câu. Đẹp tuyệt. Cả trường chờ. Ông cũng chờ. Rồi ông hỏi hàng ghế đầu: "Tôi *đang làm gì dở ấy nhỉ*?" ~AT463@2:-4 ~AT442@7:-7 ~AT443@11:-5
+can | NV170.noi.vui | {ATG} Và bây giờ, tôi sẽ... tôi sẽ... Các cháu tên gì?
+ST~chieu trung | NV170.dung.xiu@.3 BI.dung.nt@-.5 | Diễn xong, ông đứng giữa sân trường, xoay mấy vòng. Ông tìm cái xe đạp. Hồi sáng ông *lỡ biến nó đi* cho đỡ phải khóa. ~AT179@4:-9 ~AT443@10:-6
+trung | NV170.dung.cm@.4 BI.dung.vui@-.4 | Bi dắt ông về nhà, cho ông ăn bát bún, vì ông cũng quên ăn trưa. Ông cảm động quá. Ông tháo cái mũ ra, *đội lên đầu Bi*. ~AT158@4:-7 ~AT462@9:-6
+trung! | DC382@0*1.6 | Đấy là một cái *mũ không đáy*. Cho cái gì vào cũng biến mất. Chỉ cần nói: "Úm ba la, ba ta cùng quên." ~AT258@4:-5 ~AT178@8:-5
+can | BI.noi.nt | Bi hỏi thế muốn gọi nó về thì nói gì ạ. Ông gãi đầu. Ông bảo ông có ghi ra giấy. Cẩn thận lắm. Rồi ông *cất tờ giấy vào chỗ kín nhất*. ~AT160@6:-8 ~AT168@9:-7
+can | NV170.noi.ng | {ATG} À, nhớ rồi! Ông cất nó... trong mũ.
+can | BI.dung.xiu | Bi nhìn cái mũ. Bi nhìn ông. Bi nghĩ người lớn nhiều khi *cũng buồn cười ngang trẻ con*. ~AT443@4:-7
+== BIẾN MẤT THÌ DỄ
+# rac NH044
+PN~toi trung | BI.ngoi.vui@-.3 DC382@.6*1 | Tối ấy Bi thử. Đồng xu một nghìn. Úm ba la. *Ực.* Mất thật. Bi thò tay vào mò mãi. Không thấy đồng xu. Bi mò ra được *một cái răng sữa*. ~AT162@3:-4 ~AT258@5:-1 ~AT443@13:-6
+can | MI.noi.nn^tre=.66 | {MI} Cái đấy không phải răng em nha!
+trung | BI.dung.sm@-.4 DC382@.6*1 | Bi nghĩ tới những thứ mà mình *không cần gọi về*. Bài kiểm tra toán ba điểm. Úm ba la. Ực. Đĩa mướp đắng. Ực. Cái chổi. Ực. ~AT258@8:-2 ~AT258@10.4:-3 ~AT258@12:-4
+can | BI.dung.sm | Trời ơi. Sao người ta lại gọi đây là ảo thuật. Đây là *cuộc sống trong mơ*. ~AT167@.6:-6
+trung | BI.dung.vui@-.4 =Đồng_hồ_báo_thức_biết_nói@.5/.3*1.3 | Sáng hôm sau, đồng hồ báo thức vừa kêu được nửa tiếng "re". Úm ba la. Ực. Bi *ngủ tiếp tới trưa*. ~AT153@3:-6 ~AT258@6:-2 ~AT142@8:-6
+QB~chieu trung | ME.dung.vui@.4 =Chồng_bát@-.5*1.5 | Mẹ có một chồng bát bẩn cao tới nách. Mẹ thở dài. Bi bảo mẹ cứ để con. Ực. Mẹ sung sướng quá, *ngồi xuống nghỉ được bảy phút*. ~AT438@4:-8 ~AT258@8:-1 ~AT158@.5:-8
+can | BO.noi.nt | {BO} Bi ơi, thế con có thấy cái áo bố treo ở đây không? Có tiền trong túi đấy.
+can | ME.noi.ng | {ME} Thế... tối nay nhà mình ăn cơm bằng cái gì hả con?
+CH~sang trung! | BI.dung.vui@-.4 NV080.dung.vui@.6 | Tiếng đồn lan ra cả chợ. Người ta xếp hàng. Bác này nhờ biến hộ *cái hóa đơn tiền điện*. Bác kia nhờ biến hộ cái cân, vì nó nói thật quá. ~AT433@.5:-10 ~AT258@7:-3 ~AT258@12:-4
+can | HX.noi.so | {HX} Cháu biến hộ bác tiếng ngáy với. Vợ bác bảo thế, chứ bác có ngáy đâu.
+can | BC.noi.th | {BC} Còn bác thì nhờ biến hộ cái ông khách hay trả giá!
+trung | TR.dung.th@.4 BI.dung.xiu@-.5 | Bác trưởng thôn nhờ biến mất cái ổ gà đầu làng. Bi làm luôn. Ổ gà mất. Chỗ đó giờ là *một cái hố to hơn*. ~AT258@7:-2 ~AT139@11:-6
+can | TR.noi.nn | {TR} Tôi bảo biến cái lỗ, sao cháu lại biến cái viền?
+trung | BI.dung.sm@-.4 %Tương,_chó_của_Bi@.5 | Chẳng ai đòi gọi cái gì về cả. Nên Bi *quên luôn cái tờ giấy*. Chỉ có Tương là cứ nhìn cái mũ, gầm gừ. Quả bóng của nó trong ấy. ~AT062@7:-7
+trung | BO.dung.nt@.4 BI.dung.sm@-.4 | Bố hỏi: "Thế mấy cái con biến đi rồi thì nó đi đâu?" Bi bảo: "Thì đi mất thôi bố." Bố gãi cằm, bảo bố đi sửa xe hai mươi năm, *chưa thấy cái gì mất hẳn bao giờ*. ~AT168@7:-9 ~AT459@13:-9
+== CẢ LỚP ƠI
+# rac NH112
+BC196 trung | TP027.dung.th@0 | Rồi tới buổi văn nghệ. Mẹ may cho Bi cái áo đuôi tôm. Đuôi hơi dài. Bi bước lên bục, cúi chào. *Đuôi áo quật vào mặt Bi.* ~AT145@8:-6 ~AT139@11:-8
+trung | TI.noi.nt@-.4 TE.dung.nt@.4 | Tí ngồi hàng đầu, khoanh tay. Tí bảo: "Biến đồng xu thì ai chả biến được. Có giỏi thì *biến cái gì to to* xem nào." ~AT444@9:-6
+can | TE.noi.vui | {TE} Biến cả lớp đi! Biến cả lớp cho khỏi học toán!
+trung | CO.dung.nt@.3 TP027.dung.nt@-.6 | Ở bàn cuối cùng, có một bạn gái giơ tay lên. Bạn ấy muốn nói gì đó. Bạn ấy nói nhỏ quá. *Chẳng ai nghe thấy.* Bi cũng không. ~AT440@5:-14 ~AT168@8:-9
+trung! | NV082.nhay.vui@0 | Cả lớp hò lên: "*Biến đi! Biến đi! Biến đi!*" ~AT143@.4:0 ~AT461@.6:-6
+can | TP027.dung.th@0 | Lúc ấy, có một tiếng nói nhỏ xíu trong đầu Bi bảo khoan đã. Mà tiếng vỗ tay thì *to hơn tiếng ấy nhiều*. ~AT145@6:-4 ~AT168@2:-8
+can! | TP027.noi.vui@0 | Bi giơ cái mũ lên: "Úm ba la, *ba ta cùng quên*!" ~AT178@2:-2
+trung! | HU127@0*1.5 *rung | ~AT258@.3:2 ~AT021@.2:0 ~AT179@.6:0 +1.6s !!ỰCCC!
+LH~sang rong | TP027.dung.vui@0 | Im. Bi cúi chào thật thấp. Bi chờ tiếng vỗ tay. +.6s Không có tiếng vỗ tay nào. Vì *không còn cái tay nào*. ~AT442@.3:-4 ~AT394@.5:-12
+can | TP027.dung.xiu@0 | Bi ngẩng lên. Trên bàn đầu còn cái bút của Tí, đang lăn. Lăn. Lăn. *Cạch.* +.4s ~AT448@7:-8 ~AT063@8:-8
+# khung NH112
+trung | TP027.BK248.so@0 | Bi thò cả hai tay vào mũ. Ra cái khăn. Ra chiếc tất. Ra cái ấm không nắp. Bi thò tới vai. Bi thò tới cổ. Rồi Bi *lôi ra được thầy Nghiêm*. ~AT138@2:-6 ~AT138@3.5:-6 ~AT184@11:-1
+can | TN.dung.nt | Thầy bảo thầy đang đứng ở phòng nước, vừa rót trà, thì có cái tay ở đâu thò ra *túm cổ áo thầy*. Thầy tưởng thầy hiệu trưởng. ~AT435@4:-9 ~AT443@11:-6
+can | TP027.noi.so@0 | Bi mếu máo kể hết. Thầy nghe. Thầy uống một ngụm trà. Thầy bảo: "Mười một giờ, *phụ huynh tới đón con*." ~AT436@4:-7 ~AT131@8:-9
+can | TP027.dung.khoc@0 | Bi tưởng tượng ra bốn mươi bà mẹ, đứng ở cửa lớp, *chống nạnh cùng một lúc*. Bi chưa sợ cái gì tới thế. ~AT131@.5:-9 ~AT164@4:-7
+can | TN.dung.nt | Thầy nhìn đồng hồ. Tám giờ mười lăm. ~AT471@.6:-3 ~AT432@3:-8
+can | TN.noi.bt | {TN} Còn hai tiếng bốn mươi lăm phút. Dư thời gian. Em đi rửa mặt đi đã.
+trung | NV170.dung.nn@.4 TP027.dung.so@-.5 | Bi chạy đi tìm ảo thuật gia. Ông đang đứng ở bến xe, hỏi mọi người *mình định đi đâu*. Bi hỏi cách gọi về. Ông nhăn trán nghĩ. ~AT053@.5:-6 ~AT443@7:-6
+can | NV170.noi.buon | {ATG} Có một câu. Ngắn thôi. Hồi trước ngày nào ta cũng nói. Lạ quá...
+can | NV170.dung.buon | Rồi ông nói nhỏ: "Mỗi lần biến đi một thứ, ta lại *quên mất một thứ*. Lâu rồi ta thấy thiếu cái gì đấy. Ta cứ đi tìm, mà không biết là tìm gì." ~AT111@.4:-14
+can | TP027.dung.nt@0 | Bi nghe mà thấy lành lạnh sau gáy. Vì Bi vừa phát hiện ra, Bi cũng đang quên. Bi *không nhớ sáng nay mẹ dặn gì*. ~AT131@.4:-14 ~AT111@6:-15
+LH~sang trung | TN.dung.ct@.4 TP027.dung.so@-.5 DC382@0,.3*1 | Thế là chỉ còn một cách. Phải có người chui vào mũ, *tìm cái tờ giấy*. Thầy Nghiêm cởi cà vạt ra, nối với dây cờ, buộc ngang bụng Bi. ~AT450@11:-6
+can | TN.noi.bt | {TN} Thầy giữ đầu này. Em giật ba cái là thầy kéo. Đi học về đúng giờ.
+trung! | HU127@0*1.4 | Bi bịt mũi. Bi nhắm mắt. Và Bi *nhảy vào mũ*. ~AT258@3:2 ~AT179@3.2:0
+== THÀNH PHỐ BIẾN MẤT
+# lang NH044
+BC195 rong! | TP027.dung.nn@0 *lapl | Bi rơi xuống một chỗ mềm mềm. Bi ngẩng lên. Trước mặt Bi là *cả một thành phố*. ~AT139@1:-5 ~AT167@4:-4 ~AT414@.4:-12
+trung | DC385@0*1.4 | Chỗ mềm mềm là một quả núi. Núi *tất lẻ*. Cao hơn cái đình. Hóa ra bao nhiêu chiếc tất trên đời, giặt xong mất một chiếc, nó đi về đây cả. ~AT457@3:-7
+trung | DC386@-.4*1.2 TP027.dung.nn@.6 | Có phố Bút Bi. Có phố Ô. Có hẳn một quảng trường toàn *chìa khóa*. Có một cái tháp cao, xây bằng nắp bút, vì nắp bút thì bao giờ cũng mất trước. ~AT430@7:-8 ~AT443@13:-7
+trung | TP027.di.nn@0 *lapl | Có cả một cái chợ bán lại những câu người ta định nói rồi quên mất. Bi đi ngang, nghe loáng thoáng: "*À, tôi đang định bảo gì ấy nhỉ...*" ~AT433@.5:-13 ~AT457@8:-9
+can | TP027.dung.cm@0 | Rồi Bi thấy nó. Viên bi ve màu xanh. Bi mất nó *năm lớp một*. Nó lăn tới, dừng lại cạnh dép của Bi. Như chưa có gì xảy ra. ~AT162@8:-7 ~AT459@9:-7
+can | TP027.noi.cm@0 | Bi thì thầm với viên bi: "Hồi ấy tao tìm mày ba hôm." Viên bi *sáng lên một tí*. ~AT167@5:-5
+trung | NV172.dung.bt@.3 TP027.dung.nn@-.5 | "Lấy số chờ!" Bi quay lại. Một con thỏ, mặc áo vest, cầm quyển sổ dày, *mặt không cười*. ~AT432@.4:-4 ~AT160@6:-6
+can | NV172.noi.bt | {THQ} Vào thành phố thì phải khai. Biến mất lúc nào, ai làm mất, có ai tìm không.
+can | TP027.noi.ng@0 | Bi bảo cháu không bị mất, cháu tự vào. Con thỏ gỡ kính, nhìn Bi. Ba trăm năm nay *chưa ai tự vào cả*. Trong sổ không có ô nào để ghi. ~AT160@7:-7 ~AT443@11:-6
+can | NV172.noi.nt | {THQ} Thôi được. Ta ghi là: đi lạc có chủ đích.
+can | TP027.noi.so@0 | Bi hỏi: "Chú có thấy lớp cháu đâu không ạ? Bốn mươi bạn. Ồn lắm." Con thỏ *thở dài một cái rất dài*. ~AT438@8:-3
+can | NV172.noi.xiu | {THQ} Cả thành phố đang yên. Tự nhiên sáng nay.
+can | NV172.dung.xiu | Con thỏ kể bọn trẻ đến có hai tiếng, mà thư viện tiếng cười hết sạch, còi báo cháy kêu bốn lần, và có đứa *hỏi nó có đẻ trứng không*. ~AT057@7:-8 ~AT443@11:-6
+BC195 trung! | NV082.nhay.vui@.2 *lapl | Và Bi nghe thấy tiếng lớp mình. Lớp mình đang trượt từ đỉnh núi tất xuống. Tí đội bảy cái ô. Tèo thì đang *thi bơi trong bể cục tẩy*. ~AT143@.4:-2 ~AT179@6:-6
+can | TI.noi.vui | {TI} Bi ơi! Ở đây không có bài tập! Bài tập biến mất nó cũng ở đây, nhưng chẳng ai bắt làm!
+can | TP027.dung.xiu@0 | Trên bức tường gần đó, người ta dán đầy bài kiểm tra ba điểm. Có tới *mười hai tờ của Bi*. ~AT160@4:-7 ~AT444@6:-5
+trung | TE.dung.vui@.4 TP027.dung.nn@-.4 | Tèo khoe Tèo vừa tìm thấy cái răng cửa. Tèo đánh rơi nó hồi mẫu giáo. Tèo *lắp thử vào*. Nó không vừa nữa. Tèo đứng ngẩn ra một lúc. ~AT430@6:-8 ~AT457@10:-10
+== CÒN CÓ NGƯỜI TÌM
+# khung NH111
+BC195 trung | NV172.dung.nt@.4 TP027.dung.nt@-.4 | Bi tìm được tờ giấy của ảo thuật gia, trong tủ "Giấy tờ quan trọng, cất kỹ quá". Trên đó có đúng *hai dòng*. ~AT160@2:-5 ~AT168@8:-7
+can | NV172.noi.bt | {THQ} Muốn đưa ai về, thì gọi tên người ấy. Rồi nói vì sao mình cần người ta.
+can | TP027.dung.nn@0 | Có thế thôi à? Con thỏ bảo có thế thôi. Nhưng nói cho có thì *cái mũ nó biết*. ~AT258@6:-7
+trung | DC385@.6*1.1 NV172.dung.bt@-.5 | Con thỏ chỉ núi tất. Nó bảo cả triệu chiếc ở đây, chiếc nào cũng về được. Chỉ là *chưa ai gọi*. Người ta mua luôn đôi mới cho nhanh. ~AT457@8:-9
+can | TP027.dung.nt@0 | Bi nhìn cái núi. Bi nghĩ tới ngăn kéo ở nhà. Bên này một triệu chiếc nằm đợi. Bên kia, chắc cũng *một triệu chiếc đang đợi*. ~AT111@.4:-15 ~AT459@9:-10
+# khung NH113
+trung! | TP027.noi.ct@-.4 TI.dung.nn@.4 | Bi hít một hơi: "Tí! Tao cần mày. Vì mày là đứa duy nhất *cười trước khi tao kể xong*." +.3s ~AT167@8:-4
+can | TI.noi.cm | {TI} Tại mày kể dở tới mức buồn cười!
+trung | TI.lui.vui^bay@0,0,20/.8 *lapl | Chân Tí nhấc khỏi mặt đất. Tí bay lên, xoay một vòng, và chui tọt qua cái lỗ tròn trên trời. *Bụp.* ~AT179@.6:-2 ~AT184@8:-3
+can | TP027.noi.ct@0 | "Tèo! Tao cần mày, vì không có mày thì *ai bị mắng cùng tao*?" Bụp. "Lớp trưởng! Tớ cần cậu, vì cậu nhắc bài nhỏ mà rõ." Bụp. ~AT184@5:-3 ~AT184@12:-3
+trung! | NV082.dung.vui@0 *lapl | Cứ thế. Bạn này vì hay cho mượn thước. Bạn kia vì *tiếng hắt hơi rất hay*. Bụp. Bụp. Bụp. Bi nói tới khản cả cổ. ~AT184@8:-3 ~AT184@8.8:-3 ~AT184@9.6:-3
+can | TP027.dung.cm@0 | Lạ lắm. Bi học với chúng nó bốn năm. Tới hôm nay phải nói ra, Bi mới biết là mình *cần nhiều người đến thế*. ~AT110@.4:-15
+LH~sang trung | TN.dung.ct@0 *bui | Trong lớp, thầy Nghiêm ngồi giữ sợi dây. Cứ một lúc lại có một đứa bắn ra khỏi mũ. Thầy *đánh dấu vào sổ*. Ba mươi bảy. Ba mươi tám. Ba mươi chín. ~AT184@3:-3 ~AT161@8:-6 ~AT184@10:-4
+can | TN.noi.nt | {TN} Thiếu một.
+can | TN.dung.nt | Thầy lật lại quyển sổ. Dò từ trên xuống. Ngón tay thầy dừng ở *dòng cuối cùng*. ~AT160@1:-7 ~AT168@5:-9
+# khung NH111
+BC195~toi trung | CO.ngoi.bt@.4 TP027.dung.nn@-.5 | Quảng trường im ắng hẳn. Chỉ còn một bạn gái, ngồi dưới gốc cột đèn, *tay ôm đầu gối*. Bạn ấy ngồi bàn cuối. Mới chuyển tới được hai tuần. ~AT063@.5:-9
+can | TP027.noi.ct@0 | Bi bước tới. Bi mở miệng ra. "..." +.6s Bi mở miệng ra lần nữa. Bi *không nhớ bạn ấy tên là gì*. +.5s ~AT442@3:-6 ~AT111@6:-13
+can | CO.noi.bt | {CO} Không sao đâu. Tớ quen rồi.
+can | TP027.dung.buon@0 | Bạn ấy cười. Bạn ấy bảo ở đây cũng được. Ở đây có nhiều thứ *người ta quên*, nên cũng đỡ buồn. Bạn ấy nói nhỏ lắm. ~AT111@.4:-14
+can | TP027.nhin.buon@0 | Bi thấy mặt mình nóng ran. Hai tuần. Bạn ấy đã cho Bi mượn bút chì ba lần. Bi *làm mất cả ba*. +.5s Khoan đã. ~AT446@10:-4
+trung! | TP027.chay.ct@0 *bui | Bi quay người, chạy. Chạy qua phố Bút Bi. Qua phố Cục Tẩy. Tới một con phố nhỏ, tít bên trong. *Phố Bút Chì.* ~AT053@.5:-3 ~AT138@1:-6
+trung | TP027.cui.ct@-.3 =Bút_chì@.4/.3*1.6 | Bi bới. Bi bới như Tương bới đất. Ngón tay Bi đen sì. Và rồi, dưới cùng, có một mẩu bút chì ngắn ngủn, *cắn nát cả đuôi*. ~AT448@1:-8 ~AT167@8:-4
+can | =Bút_chì@0/.4*2.2 | Trên thân bút, ai đó đã khắc tên rất cẩn thận. *Vì sợ lạc.* +.6s ~AT459@2:-6
+trung! | TP027.noi.gao@-.5 CO.dung.nn@.4 *lapl | "*Cốm!*" ~AT182@.1:-4
+can | TP027.noi.buon@0 | "Cốm! Tớ cần cậu! Vì... vì cả lớp có mỗi cậu cho tớ mượn bút *tới lần thứ ba*. Mà tớ thì còn nợ." +.4s ~AT110@.5:-14
+can | CO.noi.cm | {CO} ...Bốn lần chứ.
+can | TP027.dung.vui@0 | Bi vừa khóc vừa cười. Bi bảo ừ, bốn. Lần sau Bi *trả cả lãi*. ~AT439@.6:-7
+trung | CO.lui.vui^bay@0,0,20/.7 *lapl | Chân Cốm nhấc lên khỏi mặt đất. Bay lên mà vẫn còn cười. *Bụp.* ~AT179@1:-3 ~AT184@5:-3 ~AT459@.6:-6
+LH~sang can | TN.noi.cm | {TN} Bốn mươi.
+== NGƯỜI Ở LẠI LÂU NHẤT
+# khung NH110
+BC195~toi trung | NV171.dung.buon@.2 TP027.dung.nt@-.7 | Bi giật dây. Một cái. Hai cái. Rồi Bi dừng lại. Ở cuối phố có mấy người nữa, mờ mờ như sương. Họ đứng nhìn Bi, *không dám hỏi gì*. ~AT450@1:-6 ~AT063@7:-9
+can | NV172.noi.nt | {THQ} Người của các ông ảo thuật. Biến đi rồi, tới lúc gọi về thì người ta quên.
+trung | BL.dung.buon@0 | Có một bà tóc bạc, đeo cái nơ kim tuyến cũ, tay cầm nửa tấm vé. Bà bảo bà là phụ diễn. Bà vào đây *bốn mươi năm rồi*. ~AT111@.4:-14 ~AT160@4:-10
+can | BL.noi.buon | {BCT} Ông ấy bảo chờ một tí. Ông ấy hay quên, nhưng ông ấy đã bảo là chờ.
+can | TP027.dung.nn@0 | Bi nghe tới đó thì Bi hiểu. Hiểu cái ông đứng ở bến xe. Hiểu *ông ấy đang đi tìm cái gì*. +.4s ~AT446@7:-6
+trung! | TP027.noi.gao@0 | Bi không gọi được bà. Vì Bi không biết tên. Bi giật dây ba cái, rồi Bi hét lên cái lỗ tròn trên trời: "*Thầy ơi! Gọi ông ảo thuật tới đây!*" ~AT450@7:-4 ~AT182@8.4:-5
+LH~sang trung | NV170.dung.nn@.3 TN.dung.nt@-.5 | Ông ảo thuật cúi xuống nhìn vào mũ. Tối om. Rồi từ dưới sâu có tiếng một người đàn bà hỏi vọng lên: "*Ông ăn trưa chưa?*" +.6s ~AT063@5:-8
+can | NV170.dung.khoc | Bốn mươi năm, ngày nào cũng có người hỏi ông câu ấy. Rồi một hôm không còn ai hỏi nữa. Và ông *cứ quên ăn trưa từ hôm đó*. +.4s ~AT146@7:-10 ~AT110@.4:-14
+can | NV170.noi.khoc | {ATG} Lan! Lan ơi! Anh... anh cần em. Anh cần em nhắc cho anh nhớ!
+trung! | HU128@.5,-.5*1.1 BL.dung.cm@.4 NV170.dung.khoc@-.6 *lapl | *Bụp.* +.5s ~AT184@.2:-2 ~AT167@.6:-3
+trung | BL.dung.cm@.4 NV170.dung.cm@-.4 | Hai ông bà đứng giữa lớp học. Bà phủi vai áo cho ông. Bà bảo: "Có một tí mà *ông làm tôi đợi hết cả tóc đen*." ~AT459@1:-8 ~AT439@8:-10
+can | TN.dung.cm | Thầy Nghiêm quay mặt ra cửa sổ. Tay thầy *vẫn nắm sợi dây*, dù chẳng còn ai ở đầu kia nữa. ~AT438@4:-10
+== QUAY VỀ MỚI LÀ TÀI
+# ket NH110
+LH~trua trung! | NV082.dung.vui@.3 TP027.dung.vui@-.8 | Mười một giờ kém một phút, sợi dây kéo Bi lên. Mười một giờ, phụ huynh tới cửa. Trong lớp, bốn mươi đứa *ngồi khoanh tay ngay ngắn*. ~AT450@1:-4 ~AT154@6:-8
+can | BC.noi.nn | {BC} Trời đất, sao hôm nay lớp này ngoan thế? Mà sao đứa nào cũng đi tất lẻ thế này?
+trung | TN.dung.cm@.4 CO.dung.cm@-.4 | Thầy Nghiêm mở sổ, điểm danh lại một lượt. Thầy đọc chậm hơn mọi khi. Tới tên Cốm, *cả lớp cùng quay xuống*, chào một cái. ~AT161@.6:-9 ~AT459@9:-7
+can | CO.noi.vui | {CO} Dạ, có! Em đây ạ!
+can | TN.dung.cm | Cả lớp quay lại nhìn nhau. Hóa ra Cốm nói to *cũng được phết*. ~AT145@3:-9
+SN~chieu trung | NV170.dung.cm@.3 BL.dung.cm@.95 BI.dung.cm@-.5 | Chiều, Bi trả lại cái mũ. Ông ảo thuật đi xe đạp tới. Bà Lan ngồi sau, đọc tờ giấy cho ông nghe, mỗi ngày một lần. Ông cảm ơn Bi, đạp xe đi, và... *để quên cái mũ ở cổng*. ~AT157@.5:-13
+can | NV170.noi.cm | {ATG} Biến mất thì dễ, cháu ạ. Quay về mới là tài.
+trung | BO.dung.khoc@.4 BI.dung.vui@-.4 | Trong túi áo đuôi tôm, Bi mang về được một món. Chiếc tất kẻ sọc của bố. Bố nhìn nó. Bố chạy vào tủ, *lôi ra chiếc còn lại*. Bố giữ nó chín năm. ~AT138@8:-6 ~AT146@10:-12
+can | BO.noi.khoc | {BO} Bố biết mà. Bố biết thế nào nó cũng về.
+LH~sang trung | BI.dung.ng@-.4 CO.dung.vui@.4 =Bút_chì@.9/.4*1.1 | Hôm sau Bi trả Cốm ba cái bút chì mới. Cốm cho Bi mượn lại một cái. Bi *khắc tên Cốm lên thật to*, để đừng quên lần nữa. ~AT161@8:-7
+trung | NV082.dung.vui@0 | Rồi lớp Bi bày ra một trò mới. Mỗi sáng, mỗi đứa gọi tên một đứa khác, và nói vì sao cần nó. Hôm nào cũng có đứa *vờ biến mất để được gọi*. ~AT143@.5:-10 ~AT469@9:-6
+QB~toi trung! | ME.dung.vui@-.4 =Chồng_bát@.5*1.8 | Mà mọi thứ đã về, thì về cho đủ. Tối ấy, giữa quán bún, *bụp* một tiếng. Chồng bát bẩn hôm nọ. Cộng thêm *chồng của ba nhà bên cạnh*. ~AT184@6:-1 ~AT158@6.4:-1
+can! | ME.noi.gao | {ME} Bi! Ra đây rửa bát!
+can | ME.dung.nn | Không có tiếng trả lời. Mẹ nhìn quanh. Trên sàn nhà có một cái mũ đen. +.4s Cái mũ *ợ một tiếng*. ~AT258@7.4:-1 ~AT444@8.2:-6
+BC196 trung | TP027.vay.cm@-.4 NV172.vay.bt@.5 | [[ket:PHIM DÀI: NẾU BI… THÌ]] Trong đống đồ thất lạc của bạn, món nào bạn muốn tìm lại nhất? Kể cho Bi nghe với. Đăng ký kênh, rồi xem tiếp phim bên cạnh nhé. +7s
