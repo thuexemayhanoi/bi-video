@@ -48,6 +48,7 @@ can | NV157.dung.sm | Khách bảo ăn thế này mới vui. Ở chỗ họ, đ�
 trung | TP014.dung.xiu@-.4 NV157.dung.vui@.5 | Mỗi tội họ trả bằng đá. Mẹ đếm được một bao tải đá Mặt Trăng. Mẹ hỏi Bi đổi ra tiền thế nào. Bi bảo ở nhà người ta *để trong viện bảo tàng* ạ. ~AT465@5:-6 ~AT162@11:-12
 trung | DC354@.4*1.5 TP021.dung.th@-.5 | Mẹ thì xót nước dùng. Mẹ nghĩ ra cách. Mẹ thổi một cái bong bóng, nhét bún vào trong. Ăn thì cầm ống hút chọc một cái: *bụp*! Bún bong bóng, hai mươi nghìn một quả. ~AT451@9:-1
 can | TP021.noi.vui | {ME} Hôm nay bán được bốn trăm bát! Bằng cả tháng ở nhà!
+can | TP014.dung.xiu | Tối nào mẹ con cũng lau nhà. Quét bụi trăng thì bụi trăng *bay lên, đợi mình quét xong rồi rơi xuống*. Mẹ bảo thôi, coi như trang trí. ~AT085@4:-8 ~AT443@9:-7
 == CUỐN SỔ NỢ NGHÌN NĂM
 # rac NH117
 BC174 rong | NV156.dung.cg@.3 TP014.dung.nt@-.6 | Có một khách không đuổi theo bún bao giờ. Chú ngồi yên dưới gốc đa. Đợi bún *tự bay tới*. Chú tên là Cuội. ~AT034@.4:-8 ~AT437@9:-7
@@ -59,6 +60,7 @@ can | TP014.dung.nt | Ngày nào chú cũng ăn chịu. Ngày nào chú cũng c�
 can | TP021.noi.gi | {ME} Chú nợ quán tôi một nghìn hai trăm bát rồi đấy nhé!
 can | NV156.dung.th | Chú Cuội nghe xong thì chú tự hào lắm. Chú bảo xưa nay chưa ai *tin chú tới mức ấy*. ~AT444@6:-6
 can | TP021.dung.tinh | Mẹ biết thừa. Nhưng mẹ vẫn múc. Mẹ còn múc nhiều hơn người khác. Mẹ bảo Bi: "Chú ấy *ăn một mình mấy nghìn năm* rồi con ạ." +.4s ~AT111@.4:-16
+trung | NV156.an.sm@.4 TP014.ngoi.nt@-.4 | Chú ăn xong thì kể chuyện. Chuyện nào của chú cũng có con hổ. Mà lần nào kể, con hổ cũng *to thêm một tí*. Tới tối thứ sáu thì nó to bằng quả núi. ~AT443@11:-6
 BC173 trung! | SV038@.5*1.4 TP021.lui.nn@-.6 | Rồi một buổi sáng, ngay bên cạnh quán bún của mẹ mọc lên một quán khác. Biển to gấp đôi. Đèn sáng gấp ba. "*Bún Thỏ Ngọc. Giảm năm mươi phần trăm.*" ~AT462@.4:-5 ~AT446@8:-4
 can | SV038*1.3 | {THO} Mời vào! Mời vào! Bún chính chủ! Giã tay ba nghìn năm!
 can | TP021.dung.gi | Mẹ chống nạnh. Mẹ đã chạy lên tận Mặt Trăng, cách nhà gần *bốn trăm nghìn cây số*. Mà vẫn có người mở quán bún bên cạnh. ~AT444@9:-3
@@ -111,6 +113,7 @@ can | TP021.noi.khoc | {ME} Trời ơi. Đúng rồi. Đúng cái ngõ nhà mìn
 can | TP021.khoc.buon | Hai mẹ con đứng cách nhà bốn trăm nghìn cây số. Mà nhìn thấy *từng cái cổng*. +.7s ~AT110@.4:-13
 can | TP014.noi.khoc | Bi giơ ngón tay ra đếm. "Đèn này của ông hàng xóm. Đèn này của thầy. Cái đèn thấp nhất, *cái đèn cứ nhảy lên nhảy xuống ấy*, là của Mít." ~AT457@9:-7
 trung! | TP014.dung.tinh@-.5 NV156.dung.nn@.4 | Bi quệt nước mắt. Quả cầu nước mắt bay đi. Bi bảo: "Mình phải trả lời! *Phải cho Mít biết là mình thấy rồi!*" ~AT445@4:-5
+can | NV156.noi.vui | {CUOI} Để chú! Chú leo cây thì không ai bằng!
 BC173 rong! | NV157.chay.vui@.2 SV038@-1.1*1.3 TP021.chay.gao@1.1 HU112@0,.3 | Thỏ Ngọc bưng ra tất cả đèn của quán. Khách Mặt Trăng tháo ăng-ten, bật sáng lên. Mẹ đốt hết củi. Chú Cuội leo lên *ngọn đa cao nhất*. ~AT461@.4:-4 ~AT237@7:-20
 can | SV038*1.3 | {THO} Bật hết lên! Hôm nay tiền điện tôi chịu!
 trung! | DC353@0/.8*2 HU111@-.7/.9 HU111@.7/1.1 *lapl | Mẹ còn hắt hết cả nồi nước dùng lên trời. Nghìn quả bóng vàng óng, lơ lửng, quả nào cũng *có một ngọn đèn ở trong*. ~AT464@2:-2 ~AT167@5:-3 ~AT184@8:-6
@@ -127,6 +130,7 @@ can | NV156.dung.so | Chú Cuội rụt tay lại. Chú vuốt lại cái áo r�
 can | TP021.noi.cm | {ME} Trâu thì tính sau. Về ăn bát bún đã.
 BC125 rong! | NV156.ngoi.vui@0/.9^bay TP014.ngoi.vui@-.6/.8^bay TP021.ngoi.vui@.7/.8^bay *sao *la | Cây đa bay qua đêm tối. Bay qua sao. Bay qua một quả bóng nước dùng *hãy còn nóng*, lạc từ hôm khai trương. Bi với tay lấy luôn. ~AT179@.4:-6 ~AT184@8:-6
 can | NV156.nhin.nn/.6 | Chú Cuội bám chặt vào cành, một mắt nhắm, một mắt mở. Chú hỏi suốt dọc đường: "*Tới chưa? Tới chưa? Có đông không?*" ~AT168@4:-8
+can | TP021.noi.gi/.6 | {ME} Chú ngồi yên đi! Rung cả cây thế này thì đổ hết nước dùng của tôi!
 DL~dem trung! | MI.om.khoc@-.25 BI.om.khoc@.25 *lapl | Nó hạ xuống giữa ngõ, nhẹ như một cái lá. Mít chạy ra. Mít *không nói gì*, Mít đấm Bi một cái, rồi Mít ôm. ~AT190@6:-6 ~AT146@8:-10
 can | MI.noi.khoc | {MI} Bảo một tháng mà đi những một tháng hai ngày!
 trung | BO.dung.cm@.4 ME.dung.cm@-.4 | Bố đứng đằng sau. Bố hỏi mẹ: "Đi đường có mệt không?" Mẹ bảo: "Không." Bố cầm hộ mẹ cái nồi. *Tay kia bố cầm tay mẹ.* +.4s ~AT457@8:-7

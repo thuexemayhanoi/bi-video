@@ -1,0 +1,152 @@
+phim: 92
+ten: Nếu Sơn Tinh Dạy Bi Dời Núi Thì Dời Nhầm Nhà Hàng Xóm
+tieude: Nếu Sơn Tinh Dạy Bi Dời Núi Thì Dời Nhầm Nhà Hàng Xóm ⛰️
+mota: Bi học được phép vẫy tay dời đất, và vừa đuổi một con ruồi thì nhà ông hàng xóm đã nằm trên đỉnh núi. Rồi Thủy Tinh dâng nước tới tính sổ cũ, nước cao bao nhiêu núi cao bấy nhiêu, cả làng lên xuống như đi thang máy. Hóa ra hai vị thần giận nhau mấy nghìn năm chỉ vì tắc một khúc sông.
+tukhoa: sơn tinh thủy tinh, thần thoại việt nam, dời núi, nếu bi thì, bi đến rồi, phim hoạt hình 3d, hoạt hình hài hước, hàng xóm, bảo vệ môi trường, hoạt hình việt nam, phim dài hoạt hình, giả tưởng
+hashtag: #BiDenRoi #NeuBiThi #SonTinhThuyTinh #HoatHinh3D
+ghim: Bạn từng giận ai rất lâu mà sau đó quên luôn vì sao giận chưa? ⛰️🌊
+bia: DỜI NHẦM/NHÀ
+bia_khung: BC176 trung | BI.BK239.nn@-.35*1.1 HX.dung.gao@.8,-.2
+bia_lech: .23
+bia_gan: 1.12
+# mo NH037
+BC176~sang rong+ | HX.dung.bn@.2 *suong | [[nhan:Nhân vật tưởng tượng, giọng AI]] Sáu giờ sáng. Ông hàng xóm thức dậy, vươn vai, mở cửa sổ ra. Ông hít một hơi thật sâu. Không khí hôm nay *trong lành lạ thường*. ~AT149@5:-6 ~AT021@.4:-9
+can | HX.dung.nt | Ông nhìn xuống sân. Không thấy sân. Ông thấy mây. Ông thấy một con đại bàng *bay ngang tầm mắt*. Con đại bàng cũng nhìn ông. ~AT463@7:-5 ~AT442@10:-9
+trung | HX.dung.xiu@.2 =Cặp_sách@.9 | Ông từ từ mở cửa chính. Ông thò một chân ra. Ông rút chân lại. Ông *đóng cửa vào, khóa hai vòng*, ngồi xuống uống nước. ~AT150@9:-3
+can | HX.noi.xiu | {HX} Chắc tối qua mình ăn mắm nhiều quá.
+SN~sang trung! | BI.dung.ng@-.3 BO.dung.nn@.5 | Dưới chân núi, tít dưới chân núi, có một thằng bé đang giấu hai tay sau lưng. Cạnh nó là *một khoảng đất trống hình cái nhà*. ~AT443@9:-4
+can | BO.noi.nn | {BO} Bi. Nhà bác Tám đâu rồi con?
+==! NẾU SƠN TINH DẠY BI DỜI NÚI/THÌ… DỜI NHẦM NHÀ HÀNG XÓM
+== ÔNG THẦN TRONG HÒN NON BỘ
+# vd NH116
+SN~chieu trung | BO.dung.gi@-.5 HX.dung.gi@.5 | Phải nói trước chuyện này. Bố Bi với ông hàng xóm *không nói chuyện với nhau ba năm rồi*. Có gì cần nói thì nói với cái hàng rào. ~AT442@8:-8
+can | HX.noi.gi | {HX} Này hàng rào! Bảo nhà bên kia vặn cái đài nhỏ lại!
+can | BO.noi.gi | {BO} Hàng rào ơi! Nhắn bên ấy là đài nhà tôi hỏng rồi! Đấy là con tôi hát!
+trung | TI.dung.nt@-.5 BI.dung.nt@.4 | Cái hàng rào ấy khổ lắm. Ngày nào nó cũng phải nghe hai bên. Tí bảo nếu hàng rào biết nói thì *nó bỏ nhà đi lâu rồi*. ~AT448@8:-9
+can | BI.dung.nt | Bi hỏi vì sao giận. Bố bảo tại ông ấy. Ông ấy bảo tại bố. Còn tại *cái gì* thì cả hai đều đang nghĩ. ~AT443@8:-7
+can | ME.noi.nt | {ME} Hai ông này mà nhịn nói được thì tôi cũng nhịn được. Nhịn nấu cơm ấy.
+trung! | BI.day.gao@-.4 HU113@.6*.7 | Hôm ấy mẹ nhờ Bi dời hòn non bộ sang góc vườn, để lấy chỗ phơi rau. Bi đẩy. Nó không nhúc nhích. Bi đẩy bằng lưng. Bi đẩy bằng *lời lẽ*. ~AT048@8:-6 ~AT438@11:-7
+can | BI.noi.gi | Bi bảo hòn non bộ: "Mày dời đi cho tao nhờ!" Hòn non bộ nói: "*Hỏi han đàng hoàng xem nào.*" ~AT243@5:-5
+trung! | NV158.dung.nt@.4*1.05 BI.lui.nn@-.6 *bui | Cửa hang bé xíu trên hòn non bộ mở ra. Một ông tướng bước ra, tay cầm gậy, râu rậm, *đầu đội một cái tổ chim*. Bước ra tới đâu thì to tới đấy. ~AT044@2:-6 ~AT184@8:-6
+can | NV158.noi.th | {STINH} Ta là Sơn Tinh. Thần núi Tản. Đang ở nhờ đây.
+can | NV158.dung.ng | Thần bảo núi giờ người ta lên chụp ảnh đông quá, ngài không ngủ được. Ngài dọn về hòn non bộ này *từ Tết*. Yên tĩnh. Có cá vàng. ~AT015@6:-9
+can | NV158.noi.nt | {STINH} Có điều hôm qua ai đổ nước rửa bát vào hòn non bộ thế?
+can | BI.dung.ng | Bi nhìn sang cái chậu rửa bát của mẹ. Bi *đổi đề tài rất nhanh*. ~AT443@4:-6
+can | BI.dung.sm^tim | Sơn Tinh! Thần dời núi thật! Bi bái sư luôn, bái ba cái, trán đập vào chậu cây. Bi xin ngài dạy *dời đúng một hòn thôi*. ~AT048@8:-6
+BC090~sang trung | NV158.BK239.tinh@.4 BI.nhin.sm@-.5 | Thần dạy có một câu: "Đất nó cũng như con trâu. *Đừng kéo. Vẫy nó.*" Ngài giơ tay ra, vẫy một cái. Quả đồi đằng xa đứng dậy, chạy lại. ~AT243@8:-1 ~AT044@9:-5
+can | NV158.noi.th | {STINH} Thấy chưa? Nó mừng đấy. Nó vẫy đuôi đấy.
+trung! | NL029@0 | Bi vẫy. Hòn đá nhích. Bi vẫy nữa. Hòn đá lon ton đi theo. Bi sướng quá, vẫy cả hai tay. Hai gốc cây với một cái chuồng gà *chạy tới xếp hàng*. ~AT465@4:-4 ~AT076@10:-4
+can | NV158.noi.nt | {STINH} Nhớ kỹ. Vẫy thì phải nghĩ. Đừng có vẫy linh tinh.
+can | BI.dung.nt | Bi hỏi: "Lỡ vẫy tay chào người ta thì sao ạ?" Thần bảo: "Thì *chào bằng miệng*." ~AT444@7:-5
+can | BI.dung.th | Bi vâng. Rồi một *con ruồi* bay qua mặt Bi. ~AT443@4:-4 +.4s
+== ĐUỔI MỘT CON RUỒI
+# rac NH037
+LH~sang trung! | BI.vay.gi@-.3 =Chum_nước@.6*1.6 TN.lui.nn@1.2 *nuoc | Trong lớp có ruồi. Bi vẫy một cái. *Ùm!* Cái giếng làng mọc lên giữa lớp học. Có cả nước. Có cả *bà bán cá đang múc dở*. ~AT464@3.4:0 ~AT243@2:-5
+can | TE.noi.gao^song | {TE} Thầy ơi! Cho em đi tắm!
+can | BC.noi.nn | {BC} Ơ... thầy ơi, cho tôi hỏi đây là đâu?
+can | TN.dung.nt | Thầy Nghiêm nhìn cái giếng. Thầy nhìn bà bán cá. Thầy nâng kính lên, viết lên bảng: "*Bài hôm nay: nước ngầm.*" ~AT161@7:-6
+can | BC.dung.nt | Bà bán cá thấy cả lớp nhìn mình thì ngại. Bà múc cho mỗi đứa một gáo nước. Bà bảo: "Nước giếng này *pha chè ngon lắm*." ~AT435@6:-5
+trung | NO.dung.sm@.4 BI.dung.th@-.4 =Ô_che_mưa@1 | Bác nông dân nhờ Bi dời hộ một quả đồi ra che nắng cho ruộng. Bi vẫy. Quả đồi ra. Mát quá. Mát tới mức *lúa tưởng là mùa đông*, lúa không trổ nữa. ~AT243@6:-3 ~AT081@11:-9
+trung! | TI.chay.gao@-.4 TE.chay.gao@.3 =Quả_bóng_đá@.8 *bui | Bi dời sân bóng lại gần nhà. Gần quá, Tí sút một quả, bóng bay vào *nồi canh của mẹ*. Bi dời cái đê ra xa. Đê đi, nhưng mấy bác câu cá vẫn ngồi trên đê. ~AT190@8:-3 ~AT464@9:-3
+trung | %Trâu_và_nghé@.4 BI.vay.th@-.5 | Bi vẫy chào con trâu. Thôi chết. *Con trâu thì không đi. Cánh đồng đi.* Con trâu đứng nhìn theo cánh đồng, mồm vẫn nhai. ~AT243@5:-3 ~AT442@8:-8
+can | TR.noi.xiu | {TR} Bi ơi, bác tìm cái ủy ban từ sáng. Cháu để nó ở đâu rồi?
+can | BI.noi.ng | Bi lục trong đầu. Bi nhớ là có dời một cái nhà vàng vàng *để lấy chỗ đỗ xe đạp*. Bi xin bác cho Bi hai tiếng. ~AT443@7:-7
+can | BI.dung.ng | Bi bắt đầu hiểu ra một điều. Dời cái gì thì trên cái đó *cũng đang có người ở*. ~AT444@8:-4
+SN~chieu trung | BI.ngoi.buon@-.4 HX.noi.gi@.8 | Rồi tối thứ sáu, ông hàng xóm lại mắng sang hàng rào. Ông bảo cả làng này lộn xộn cũng tại nhà ấy, *tại thằng con nhà ấy*. ~AT444@.4:-12
+can | BI.dung.buon | Bi nằm trên giường, Bi ấm ức. Đúng lúc ấy, con ruồi quay lại. Nó đậu lên mũi Bi. Bi vẫy tay. Vừa vẫy, Bi vừa nghĩ: "*Đi chỗ khác đi!*"
+can | BI.dung.nn | Mà Bi không nghĩ tới con ruồi. +.6s ~AT243@2:0 ~AT044@2.6:-2
+BC176~dem rong! | DC356@0*1.6 HU113@0 *rung | Trong đêm, có tiếng đất đá rủ rỉ. Nhà ông hàng xóm nhấc móng lên. Nó rón rén đi qua vườn, *đi thẳng lên trên đỉnh núi*, ngồi xuống, tắt đèn. ~AT243@.4:0 ~AT465@6:-3 ~AT150@11:-6
+can | HX.ngu.nguu^zz | Trong nhà, ông hàng xóm trở mình một cái. Ông lẩm bẩm trong mơ: "Hàng rào ơi... *sao hôm nay gió thế*?" ~AT142@.4:-8
+trung | %Gà_trống_và_gà_mái@.4 =Dây_phơi@-.5 | Đi theo cái nhà còn có cái chuồng gà, cây nhãn, và một dây quần áo chưa rút. Mấy con gà *thức nguyên đêm*, vì chưa bao giờ được đi du lịch. ~AT016@.6:-9 ~AT215@8:-6
+== NƯỚC CAO, NÚI CAO
+# khung NH114
+BC176~sang trung! | BI.noi.ng@-.4 HX.dung.gi@.5 | Sáng ra, Bi trèo lên xin lỗi. Bi hứa vẫy bác xuống ngay. Bi vừa giơ tay lên thì trời... *sầm lại*. ~AT074@8:-1 ~AT018@6:-10
+BC178 trung! | HU114@.2 NV159.dung.gi@-.4*1.05 *mua *set | Từ dưới sông, một cột nước dựng đứng. Trên đỉnh cột nước có một ông tướng tóc xanh, áo xanh, *mặt cũng xanh*. Ông ấy nhìn quả núi, ông ấy nghiến răng. ~AT244@.4:0 ~AT074@5:-3
+can | MI.noi.nn | {MI} Mẹ ơi! Có chú nào đứng trên vòi nước kìa!
+can | NV159.noi.gao^song | {TTINH} Sơn Tinh! Ta biết ngươi ở đây! Có núi mới mọc là biết!
+can | BI.dung.xiu | Bi nhìn quả núi. Bi nhìn cái nhà. Bi nói rất nhỏ: "Dạ... quả này là *của cháu* ạ." ~AT443@7:-4
+can | NV159.dung.nt | Thủy Tinh nhìn Bi từ đầu tới chân. Ông hỏi: "Thế mày là *thần núi mới* à? Sao bé tí thế?" ~AT443@7:-6
+trung! | NV158.dung.gi@.5*1.05 NV159.dung.gi@-.5*1.05 *mua | Sơn Tinh bước ra từ hòn non bộ, chưa kịp cài khuy áo. Hai vị thần đứng nhìn nhau. *Mấy nghìn năm rồi.* Cả làng nín thở. ~AT460@6:-3 ~AT164@8:-9
+can | NV158.noi.gi | {STINH} Lại ông. Năm nào cũng tháng này. Ông không có việc gì làm à?
+can | NV159.noi.gi | {TTINH} Ông trả đây! Trả lại cho tôi!
+can | NV158.noi.nn | {STINH} Trả cái gì?
+can | NV159.dung.nn | Thủy Tinh há miệng. Ông ấy đứng im một lúc. Mưa cũng *đứng im theo*. Rồi ông quát: "Ông tự biết!" ~AT442@5:-5 ~AT074@10:-4
+can | BI.noi.nt | Bi quay sang hỏi Mít: "Hình như... *chú ấy quên rồi*." Mít gật đầu. Mít cũng hay thế. ~AT470@.4:-9
+trung! | HU114@-.6 HU113@.6 *mua *rung | Thế là đánh. Thủy Tinh dâng nước lên một thước. Sơn Tinh nâng núi lên một thước. Nước lên. *Núi lên.* Nước lên nữa. Núi lên nữa. ~AT244@4:-1 ~AT243@7:-1 ~AT244@9.5:-3
+rong! | NV080.dung.xiu@-.5 NV081.dung.xiu@.9 *mua *nuoc | Mà làng của Bi thì ở *đúng chính giữa*. Cả làng đi lên, đi xuống, đi lên, đi xuống. Như ở trong một cái thang máy, có ai đó cho trẻ con vào bấm nút. ~AT015@.4:-4 ~AT446@6:-5
+trung | HX.dung.xiu@.3 =Ghế_xoay@-.5 *mua | Ông hàng xóm thì vẫn ngồi trong nhà, trên đỉnh núi. Núi lên thì ông ù tai. Núi xuống thì ông nấc. Ông *lấy bút ghi vào sổ*, để mai bắt đền. ~AT441@7:-3 ~AT161@11:-8
+can | TR.noi.xiu | {TR} Tầng mấy rồi bà con? Ai xuống tầng một không?
+trung | ME.dung.gi@-.4 =Nồi_nước_dùng@.5 *nuoc | Mẹ giữ chặt cái nồi. Rau thì trôi. Dép thì trôi. Con Tương ngồi trong cái chậu, trôi qua cửa sổ, *sủa một cái chào cả nhà*. ~AT062@10:-4 ~AT464@3:-6
+can | ME.noi.gao^song | {ME} Hai ông kia! Đánh nhau thì ra chỗ khác mà đánh!
+can | NV158.noi.ng | {STINH} Bà ấy là thần gì mà dữ thế?
+can | BI.noi.th | Bi đáp: "Dạ, mẹ cháu ạ." Hai ông gật gù. Hai ông bảo thần ấy thì *ai cũng phải nể*. ~AT444@6:-6
+BC178~u trung | BK240@0*1.1 | Hai ông thần giật mình. Hai ông cúi mặt, lí nhí: "Dạ." Rồi hai ông quay lưng vào nhau, khoanh tay, *phồng má*. Y như Tí với Tèo hôm tranh nhau cái ghế. ~AT443@6:-4
+== VÌ SAO MÀ GIẬN
+# khung NH111
+BC090~u trung | MI.dung.nt@-.5 NV159.ngoi.gi@.4 | Mít là đứa nhỏ nhất ở đấy. Mít đi vòng ra trước mặt Thủy Tinh. Mít hỏi đúng một câu mà mấy nghìn năm nay *chưa ai dám hỏi*. ~AT442@8:-9
+can | MI.noi.nt | {MI} Chú ơi, sao chú giận bác ấy thế ạ?
+can | NV159.dung.nt^hoi | Thủy Tinh bảo: "Vì... vì ông ấy cưới vợ trước tôi mười phút." Mít hỏi: "Thế chú còn buồn không?" Ông nghĩ. Ông bảo: "*Không. Lâu quá rồi.*" ~AT459@10:-8
+can | MI.noi.nt | {MI} Thế cô ấy đâu rồi ạ?
+can | NV158.noi.cm | {STINH} Bà nhà tôi á? Bà ấy đang đi chợ với bà nhà ông ấy. Thân nhau lắm.
+can | MI.noi.nt | {MI} Thế sao năm nào chú cũng sang đánh ạ?
+can | NV159.noi.buon | {TTINH} Tại sông của ta... năm nào tới tháng này cũng đau.
+trung | NV159.noi.buon@.4 BI.dung.nn@-.4 | Ông kể: cứ tới mùa mưa là sông ông tức ngực. Nước về mà không có đường đi. Nó dồn lại, nó dâng lên, nó trào ra. Ông tưởng tại *núi nhà bên kia nó đè*. ~AT111@.4:-14 ~AT015@8:-12
+can | NV158.noi.buon | {STINH} Còn tôi thì tưởng ông ấy cố tình tạt nước vào nhà tôi.
+can | BI.dung.nt^hoi | Bi ngẩn ra. Tức ngực. Không có đường đi. Dồn lại, trào ra. Cái này Bi biết. *Cái cống sau nhà Bi* tháng nào cũng bị. ~AT444@8:-4
+can | BI.noi.tinh | Bi kéo tay hai ông: "Hai chú ơi, đi theo cháu. *Đi xem cái cống nhà chú.*" ~AT445@4:-7
+BC177~u rong+ | BI.lui.nn@-.6 NV159.dung.buon@.4 NV158.dung.nn@1 | Bi chạy xuống sông. Ba thầy trò đứng trên bờ nhìn xuống khúc cong. Lốp xe. Chai nhựa. Tủ lạnh hỏng. Bao rác chất lên bao rác. Con sông *không còn chỗ mà thở*. ~AT015@.6:-14 ~AT446@6:-4
+can | NV159.dung.buon | Thủy Tinh nhìn rất lâu. Ông thần dâng nước cao bằng trời, mà lúc ấy trông ông *bé lắm*. +.6s ~AT438@4:-8
+can | NV159.noi.buon | {TTINH} Tôi cứ tưởng... là tôi già rồi.
+can | MI.noi.buon | {MI} Chú không già đâu. Chú bị nghẹn thôi.
+trung | DC357@1.3,-.5*1.3 HX.dung.ng@-.3 | Cả làng cũng ra đứng trên bờ. Chẳng ai nói câu nào. Ai cũng nhận ra trong đống ấy *có một thứ của nhà mình*. Ông hàng xóm nhận ra cái ghế gãy. ~AT443@5:-9
+can | BO.dung.ng | Bố nhận ra bốn cái lốp. Lốp vá rồi. *Vá bằng tay bố.* +.4s ~AT438@4:-9
+== THI DỜI RÁC
+# giai NH115
+can | BI.noi.tinh | Bi biết hai ông thần này. Bảo hai ông làm hòa thì hai ông không chịu. Nhưng bảo hai ông *thi* thì hai ông sẽ thi tới chết. ~AT445@6:-6
+trung! | BI.dung.gao@0 NV158.dung.nt@.7 NV159.dung.nt@-.7 | Bi nhảy lên cái tủ lạnh, hô to: "Thi! *Ai dời được nhiều rác khỏi lòng sông hơn thì người đấy thắng!* Thắng là khỏi phải xin lỗi trước!" ~AT461@3:-3 ~AT057@11:-3
+can | NV158.noi.cg | {STINH} Ông già kia làm sao mà thắng được tôi.
+can | NV159.noi.cg | {TTINH} Ai già? Đứng yên đấy mà xem!
+trung! | NV158.BK239.gao@.5*1.05 HU113@-.5 *bui | Sơn Tinh vẫy tay. Đáy sông rùng mình, *nâng cả một đống lốp xe lên bờ*. Một trăm cái! Mít ngồi trên cành cây, gạch phấn: "Bác Núi, một điểm!" ~AT243@2:0 ~AT465@5:-3 ~AT165@11:-5
+trung! | NV159.BK239.gao@-.5*1.05 HU114@.5 *nuoc | Thủy Tinh xoay cổ tay. Nước cuộn lại thành cái muôi khổng lồ, *múc nguyên hai tấn chai nhựa* đổ lên xe rác. "Chú Nước, một điểm!" ~AT244@2:0 ~AT464@6:-2 ~AT165@11:-5
+can | MI.noi.gi | {MI} Bác Núi! Bác vừa giấu rác ra sau lưng! Trừ hai điểm!
+trung! | BI.BK239.gao@-.3 TI.cam.gao@.4 TE.cam.gao@.9 | Bi cũng vẫy. Bi dời được một cái giày rách, một cái gối, và một ông câu cá đang ngủ. Bi *dời ông ấy về chỗ cũ*. ~AT053@4:-5 ~AT142@8:-8
+trung | TR.dung.nn@-.4 =Bảng_thông_báo@.6 | Bác trưởng thôn thì tìm thấy *cái ủy ban*. Nó nằm dưới đống lốp. Bên trong anh văn thư vẫn đang ngồi đóng dấu. ~AT471@8:-3 ~AT446@4:-5
+rong! | NV080.cam.gao@-.8 NV081.cam.gao@.8 *gio | Rồi cả làng xuống. Người cầm vợt, người cầm thúng. Thầy Nghiêm cho cả lớp ra *học tiết thể dục*. Mẹ mang bún ra, nhưng ai nhặt đủ một bao thì mới được ăn. ~AT239@.4:-14 ~AT462@4:-5
+can | CO.noi.vui | {CO} Ơ kìa! Đây là đôi dép tôi mất năm ngoái! Vẫn còn tốt nguyên!
+can | ME.noi.gao^song | {ME} Bao nào buộc chưa chặt thì mang lại đây! Tôi nhìn thấy hết đấy!
+trung! | BO.day.gao@-.35 HX.day.gao@.35 =Tủ_lạnh@0,-.4*1.2 | Cái tủ lạnh thì nặng quá, một người không khiêng nổi. Bố túm một đầu. Đầu bên kia có người túm. Bố ngẩng lên. *Là ông hàng xóm.* ~AT048@4:-6 ~AT446@8:-6
+can | HX.noi.ng | {HX} Hàng rào ơi... nhắn bên kia là hô một hai ba nhé.
+can | BO.noi.ng | {BO} Ở đây làm gì có hàng rào.
+can | HX.dung.ng | Ông hàng xóm nhìn quanh. Ừ nhỉ. Ông hắng giọng. Ba năm rồi ông mới nói thẳng: "Thế thì... *một, hai, ba.*" +.5s ~AT440@4:-5 ~AT110@.4:-16
+rong | HU115@0*1.4 *lapl | Cái tủ lạnh bật lên! Nó là cái nút chai cuối cùng! Dòng sông rùng mình. Rồi nó thở ra một hơi dài, dài như đã *nín từ mấy nghìn năm*. Nước chảy! ~AT244@6:-2 ~AT015@7:-2 ~AT181@9:-3 !!THÔNG RỒI!
+BC178~chieu rong | HU115@-.4 *cauvong | Nước rút. Từ mái nhà xuống cửa sổ. Từ cửa sổ xuống bậc thềm. Nó đi hết ra biển, vừa đi vừa *hát ư ử*. Thủy Tinh đặt tay lên ngực. ~AT015@.4:-6 ~AT459@8:-7
+can | NV159.noi.nn | {TTINH} Ơ... nhẹ thế. Hết đau rồi.
+== HAI ÔNG GIÀ BÊN SÔNG
+# ket NH110
+SB~chieu trung | MI.dung.th@0 NV158.dung.so@.6 NV159.dung.so@-.6 | Mít cộng điểm. Bác Núi ba nghìn. Chú Nước ba nghìn. Bằng nhau. Mà Mít thì chưa học tới số to hơn ba nghìn, nên *cứ tới đấy là Mít dừng*. ~AT165@6:-7 ~AT443@11:-7
+can | NV158.dung.ng | Hòa thì ai phải xin lỗi trước? Hai ông thần nhìn nhau. Nhìn trời. Nhìn đất. Nhìn *con ốc bò dưới chân*. ~AT442@6:-7
+can | BI.dung.ct | Bi với Mít nín cười muốn vỡ bụng. Thần thì cũng là người lớn. Mà người lớn thì *ngại xin lỗi lắm*. Khó hơn cả dời núi. ~AT469@.5:-9 ~AT443@8:-6
+can | NV158.noi.ng | {STINH} Này... ông có biết đánh cờ không?
+can | NV159.noi.ng | {TTINH} Biết. Nhưng mấy nghìn năm nay có ai chơi cùng đâu.
+trung | NV158.ngoi.cm@.4 NV159.ngoi.cm@-.4 =Bàn_trà@0,.3 *lapl | Thế là hai ông ngồi xuống bờ sông. Ông Núi pha trà. Ông Nước lo nước. Nước vừa đủ sôi, trà vừa đủ ngấm. Hóa ra hai ông *hợp nhau phết*. ~AT435@6:-5 ~AT471@11:-7
+can | NV159.noi.ct | {TTINH} Biết thế này thì tôi sang chơi cờ từ đời Hùng Vương!
+can | BI.dung.cm | Bi đứng nhìn, Bi nghĩ: mấy nghìn năm đánh nhau, sách nào cũng chép. Mà cuối cùng chỉ vì *tắc một khúc sông*. ~AT459@7:-9
+SN~chieu trung! | BI.BK239.tinh@-.5 HU113@.6 HX.dung.so@1.2 | Giờ tới việc của Bi. Bi vẫy nhà ông hàng xóm về. Lần này Bi nghĩ rất kỹ. Bi nghĩ tới từng viên gạch. Cái nhà xuống núi, rón rén, *lùi vào chỗ cũ, xi nhan hẳn hoi*. ~AT243@5:-2 ~AT250@11:-5
+trung | HX.dung.nt@.5 BO.dung.nt@-.4 | Chỉ lệch có nửa mét. Lệch về phía nhà Bi. Nó đè đúng lên *cái hàng rào*. Hàng rào bẹp dí. ~AT448@6:-3
+can | BI.noi.xiu | Bi vội vàng: "Cháu xin lỗi! Để cháu vẫy lại ạ!" +.3s ~AT446@.4:-8
+can | HX.noi.nt | {HX} Thôi. Để thế.
+can | HX.noi.ng | {HX} Với lại... cái cống chung ấy, tắc ba năm nay rồi. Mai tôi với bác thông nhé.
+can | BO.dung.nn | Bố ngớ người. Cái cống. Ba năm. Nước bẩn tràn sang sân ông ấy. Nước bẩn tràn sang sân nhà mình. Hai nhà giận nhau. *Hóa ra là vì cái cống!* ~AT444@11:-3
+can | BO.noi.ct | {BO} Mai làm gì! Làm luôn bây giờ! Bi, lấy cho bố cái móc!
+trung | BO.quy.vui@-.35 HX.quy.vui@.35 | Hai ông nằm bò ra sân, móc cống tới tối mịt. Lấm lem như nhau. Móc ra được một thứ: *cái dép của Bi*, mất từ ba năm trước. ~AT464@6:-4 ~AT443@10:-3
+can | HX.noi.nt | {HX} Cái dép này... trông quen quen nhỉ?
+can | BI.dung.xiu | Bi từ từ... giấu hai tay ra sau lưng. ~AT442@1:-7 +.4s
+SN~sang trung | NV158.vay.vui@.5 BI.dung.buon@-.4 =Chum_nước@1.2 | Hôm chia tay, Sơn Tinh dọn ra ở cạnh bờ sông, cho gần ông bạn. Ngài dặn: "Phép ấy ta lấy lại nhé. *Cháu cứ dời bằng tay thôi.*" Bi gật. ~AT178@7:-6
+can | BI.noi.cm | Bi bảo: "Vâng. Dời bằng tay thì cháu *nhìn được xem có ai ở trên không* ạ." ~AT110@.4:-15
+can | NV158.noi.cm | {STINH} Thế là cháu học xong rồi đấy.
+SB~sang rong+ | NV158.ngoi.gi@.5 NV159.ngoi.gi@-.4 =Bàn_trà@.05,.4 | Năm ấy mùa mưa tới. Nước lên một tí, rồi nước xuống. Núi đứng yên. Bên bờ sông có hai ông cụ đánh cờ, ông áo xanh lá, ông áo xanh nước, *cãi nhau vì một con tốt*. ~AT015@.4:-9 ~AT471@11:-6
+SN~chieu trung! | HX.noi.gi@.5 BO.noi.gi@-.5 | Còn hai nhà thì không có hàng rào nữa. Thế nên bây giờ có gì hai ông *mắng thẳng nhau luôn*. Mắng xong thì sang ăn cơm. ~AT443@8:-5
+can | HX.noi.gao^song | {HX} Bác vặn cái đài nhỏ lại! À mà nhà có mắm không, cho tôi xin tí!
+can | BO.noi.gao^song | {BO} Đài nào! Con tôi đang hát! À mà mắm trên giá ấy, bác tự lấy đi!
+trung! | BI.lui.xiu@-.4 =Xe_máy@.5 | Rồi có một con ruồi bay qua. Cả nhà, cả ông hàng xóm, cả con Tương, đồng loạt nhào tới *giữ chặt tay Bi*. ~AT138@6:-3 ~AT182@7:-4
+SN~chieu trung | BI.dung.vui@-.4 MI.vay.vui@.4 | [[ket:PHIM DÀI: NẾU BI… THÌ]] Còn bạn, bạn từng giận ai rất lâu, rồi quên luôn vì sao giận chưa? Kể cho Bi với. Đăng ký kênh, rồi xem tiếp phim bên cạnh nhé. +7s

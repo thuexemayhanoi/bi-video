@@ -50,6 +50,7 @@ can | NV151.noi.nn | {BCT} Ông nhà này hát hay quá.
 BC167~dem trung | BI.di.bt@-.3 NV150.BK235.bt@.5,-.6 | Còn Bi, Bi cứ đi. Thây ma đi bên trái Bi. Thây ma đi bên phải Bi. Có một bác thây ma *nhắc Bi buộc dây giày*. ~AT237@.5:-8
 can | BI.dung.ng | Đi một lúc thì Bi nhận ra mình đang đi ở giữa đoàn. Đi thêm một lúc thì Bi đang đi... *đầu đoàn*. Vì họ nhường. ~AT443@9:-5
 trung | NV150.dung.nt@.3,-.6 BI.dung.nn@-.7 | Họ dừng lại, chụm đầu vào nhau, rên rỉ một hồi. Rồi bà cụ đại diện bước ra. Bà *đeo vào cổ Bi một vòng hoa cải*. ~AT237@2:-4 ~AT462@8:-9
+can | BI.dung.xiu | Bi hỏi trưởng đoàn thì phải làm gì. Bà cụ bảo chẳng phải làm gì cả. Chỉ cần *đi đằng trước, và đừng chạy*. Bi bảo thế thì cháu làm được cả đời. ~AT443@9:-6
 can | NV151.noi.cm | {BCT} Bao nhiêu làng, ai thấy chúng tôi cũng chạy. Cháu là người đầu tiên đi cùng.
 can | BI.dung.th | Thế là Bi thành *trưởng đoàn thây ma*. Lần đầu tiên trong đời Bi được làm trưởng một cái gì. ~AT462@4:-5
 == TIẾNG RÊN TRONG ĐÊM
@@ -78,6 +79,8 @@ trung | MI.noi.th@-.6 NV150.dung.ng@.3,-.4 | Mít phát số. Thây ma xếp hà
 can | MI.noi.th | {MI} Số mười hai! Bác nào số mười hai? Bác đeo cái tay lại đã!
 trung! | BK188@0 | Tin đồn chạy khắp nơi. Các đoàn khác cũng lê chân tới. Đoàn miền núi. Đoàn miền biển. Có một đoàn đi nhầm, họ là *đoàn khách du lịch*. ~AT237@4:-6 ~AT443@10:-6
 can | HX.noi.ng | {HX} Cho tôi một bát. Tôi thì... tôi người. Có phải xếp hàng không?
+can | MI.noi.nt | {MI} Có ạ! Bác lấy số đi! Số chín mươi tám!
+trung | HX.dung.xiu@-.4 NV150.dung.cm@.5,-.5 | Ông hàng xóm đứng vào cuối hàng. Bác thây ma đứng trước quay lại, nhường cho ông lên trên. Bác ấy bảo: "*Nhà bác có người đợi.*" ~AT237@7:-9 ~AT459@11:-10
 trung | BO.dung.bn@-.4 =Chồng_bát@.6*1.4 | Bố rửa bát tới lú cả người. Bố vừa rửa vừa ngáp, hai tay buông thõng, chân lê lê. Mẹ đưa nhầm cho bố *một cái vé số ba mươi*. ~AT141@4:-5 ~AT158@7:-6
 trung | NV151.an.cm@-.3 =Tô_bún@.5*1.5 | Rồi tới lượt bà cụ. Bà cầm đũa. Tay bà run. Bà húp một miếng nước dùng. Bà *đứng sững lại*. ~AT238@5:-2 ~AT063@9:-9
 trung! | HU108@0*1.2 | Một chút hồng hồng hiện lên trên má. Rồi trên trán. Rồi hai bàn tay. Màu xanh *tan ra như sương buổi sáng*. ~AT167@3:-5 ~AT457@7:-6
@@ -145,6 +148,7 @@ QB~sang trung | ME.dung.cm@-.4 =Tô_bún@.5*1.4 | Từ đó, mỗi năm có mộ
 can | BA.noi.cm | {BA} Đói bụng thì ăn là hết. Đói nhớ thì phải có người đợi, con ạ.
 ST~sang trung | BI.di.vui@-.4 TN.dung.cm@.5 | Còn Bi vẫn đi học tám trăm mét hết một tiếng rưỡi. Thầy Nghiêm không mắng nữa. Thầy hỏi: "Hôm nay trên đường *có gì hay không em?*" ~AT154@.4:-13
 can | BI.dung.sm | Bi kể. Bi kể hết tiết một. Cả lớp *quên cả kiểm tra*. ~AT143@3:-9
+can | TN.noi.cm | {TN} Mai em nhớ đi chậm hơn nữa nhé. Mai có tiết của thầy hiệu trưởng.
 DL~sang trung! | BO.chay.so@0 *bui | Chỉ có bố là chưa biết. Sáng hôm sau bố ngủ dậy muộn, bố hớt hải *chạy* ra tiệm. ~AT138@5:-3 ~AT053@6:-7
 can | BO.dung.nn | Bố chạy được mười bước thì thấy sau lưng có tiếng... +.3s *ư… ư… ư…* ~AT237@4.4:0
 can | NV152.noi.ng | {OCT} Bác ơi, xin lỗi, tôi để quên cái túi chè.

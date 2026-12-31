@@ -52,6 +52,7 @@ can | BI.dung.nn | Cái ghế này ngày nào Bi cũng ngồi. Bi vẫn chê nó
 trung! | BI.treo.tinh@0/.4 | Bi leo. Mỗi sợi chỉ là một bậc thang. Leo tới trưa thì tới lưng chừng ghế. Ở đấy có một cái hang. Trong hang có *ba đồng xu, một cái tăm, và nửa cái bánh quy*. ~AT162@10:-6
 can | BI.dung.sm | Nửa cái bánh quy ấy Mít tìm từ tháng trước, khóc cả buổi. Bi đứng dưới nó, nó to như *một cái mái nhà*. Bi ăn được đúng một góc. ~AT437@8:-4
 can | BI.dung.ng | Bi lấy bút, viết lên bánh: "*Của Mít. Bi chỉ ăn thử.*" Bi định bụng khi nào to lại thì mang ra trả. ~AT161@2:-7
+trung | %Rùa_nhỏ@.5*1.5 BI.dung.nn@-.5 | Trong hang còn có một ông kẹp tóc, một bà cúc áo, một cái bút mất nắp. Toàn những thứ *cả nhà tìm mãi không ra*. Hóa ra chúng nó sống cả ở đây. ~AT430@5:-7 ~AT443@11:-8
 trung | BI.run.so@0 *gio | Rồi Bi thấy lạnh. Đang tháng sáu. Ngoài kia ve kêu ran ran. Mà Bi rét, *răng đánh lập cập*. ~AT080@3:-10 ~AT471@8:-8
 BC091 trung nen=AT173 | TN.chi.bt@.6 | [[so:Thu nhỏ người lại 70 lần/NHẸ ĐI 350.000 LẦN/mà da chỉ bớt 5.000 lần, nên mất nhiệt rất nhanh/Nguồn: Michael LaBarbera, Đại học Chicago, 1996]] Cái này thầy Nghiêm giảng rồi, mà hôm ấy Bi ngủ. Người càng bé thì so với thân mình, *da càng nhiều*. Da nhiều thì hơi ấm bay đi hết.
 can nen=AT173 | TN.noi.nt | {TN} Cho nên con chuột chù phải ăn suốt ngày. Bi, em nhắc lại xem?
@@ -128,6 +129,7 @@ trung | BI.dung.cm@0 | Mẹ chìa bàn tay ra. Bi trèo lên ngón út. Bàn tay
 can | BI.noi.cm | Đi tới giữa lòng bàn tay thì Bi nằm xuống. Bi bảo, chẳng để cho ai nghe cả: "Nhà mình... *rộng thật*." +.6s ~AT459@7:-6
 trung! | BI.dung.nn@0*1.3 *lapl | *Phụt!* Bi to lên một đốt ngón tay. Bi tròn mắt. Bi nói tiếp: "Sân nhà mình rộng thật!" Phụt! "Cái sofa cao thật!" Phụt! "Cơm mẹ nấu nhiều món thật!" ~AT184@.1:-2 ~AT184@7:-3 ~AT178@10:-4
 trung! | BI.nhay.vui@-.3*1.2 ME.ngoi.nn@.7 *lapl | Bằng quả chuối! Bằng con mèo! Bằng cái ghế! Mẹ kêu: "Từ từ! Từ từ con! *Tay mẹ!*" Rầm. Hai mẹ con ngã lăn ra sân. ~AT183@8:-3 ~AT143@10:-6
+can | ME.noi.ct | {ME} Thôi! Đừng khen nữa! To quá là mẹ không có áo cho mặc đâu!
 trung | ME.om.cm@-.28 BI.om.khoc@.28 | Bi ôm mẹ. Bi thấy mẹ *vừa đúng một vòng tay*. Không rộng, không chật. +.6s ~AT457@4:-8
 can | BO.noi.xiu | {BO} Thế sáng hôm kia... cái sợi bún ấy...
 can | BO.dung.xiu | Bi gật đầu. Bố từ từ *đặt đôi đũa xuống*. Từ đó bố ăn bún rất chậm. Trước khi ăn, bố gõ vào thành bát ba cái, hỏi: "Có ai trong này không?" ~AT158@8:-3 ~AT471@10:-5
