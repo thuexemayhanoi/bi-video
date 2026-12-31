@@ -1,0 +1,150 @@
+phim: 79
+ten: Nếu Bi Làm Rách Thời Gian Thì Lính Xưa Đi Xe Buýt
+tieude: Nếu Bi Làm Rách Thời Gian Thì Lính Xưa Đi Xe Buýt 🕰️
+mota: Bi níu cái kim đồng hồ để chủ nhật đừng hết, và thời gian rách một đường dài như đũng quần. Rách chỗ nào thì thời đó rơi ra chỗ đó: lính đội nón dấu đi xe buýt, người tiền sử đi siêu thị, cướp biển lạc vào ao làng. Muốn vá lại thì phải nhờ tới hộp kim chỉ của bà ngoại.
+tukhoa: du hành thời gian, xuyên không, nếu bi thì, bi đến rồi, phim hoạt hình 3d, hoạt hình hài hước, bà ngoại, người tiền sử, cướp biển, hoạt hình việt nam, phim dài hoạt hình, giả tưởng
+hashtag: #BiDenRoi #NeuBiThi #DuHanhThoiGian #HoatHinh3D
+ghim: Nếu được níu lại một ngày, bạn sẽ níu ngày nào? 🕰️💛
+bia: LÍNH XƯA/ĐI XE BUÝT
+bia_khung: BC160 trung | NV144.dung.nn@.35*1.1 TA.noi.gi@-.75,.1 HU104@1.3,.5
+bia_lech: .23
+bia_gan: 1.15
+# mo NH032
+XB~sang rong+ | TA.dung.nt@-.5 NV144.dung.nt@.5 | [[nhan:Nhân vật tưởng tượng, giọng AI]] Bảy giờ sáng. Trên chuyến xe buýt số bảy, bác tài đang giải thích cho một ông khách. Giải thích tới *lần thứ mười hai* rồi. ~AT155@.5:-10
+can | TA.noi.gi | {TAI} Tôi nói lại nhé. Lên xe là phải mua vé.
+can | NV144.noi.gi | {LINH} Ta đi canh thành! Lính canh thành xưa nay không mua vé!
+can | TA.dung.nt | Bác tài nhìn ông khách. Đội nón dấu. Cầm ngọn giáo dài hai mét. Bác thở dài, chỉ lên tấm biển: *"Vật nhọn để dưới gầm ghế."* ~AT438@4:-5
+can | TA.noi.xiu | {TAI} Với lại chú ơi, con ngựa thì... phải gửi ngoài bến ạ.
+trung | NV144.ngoi.th@.4 TA.dung.xiu@-.6 | Ông lính lần trong thắt lưng ra một xâu tiền đồng. Tiền thật. Bốn trăm năm tuổi. Bác tài cầm xâu tiền, hỏi: "Có... *tiền lẻ* không ạ?" ~AT162@3:-4 ~AT443@11:-6
+==! NẾU BI LÀM RÁCH THỜI GIAN/THÌ… LÍNH XƯA ĐI XE BUÝT
+== NÍU CÁI KIM ĐỒNG HỒ
+# vd NH116
+PN~toi trung | BI.ngoi.buon@-.4 =Đồng_hồ_treo_tường@.7,-.4/1*1.6 | Chuyện bắt đầu từ tối chủ nhật. Tám giờ. Bi có một bài văn, hai bài toán, và một cảm giác *rất nặng trong bụng*. Ai có ngày thứ hai thì biết cảm giác đấy. ~AT471@.5:-12
+can | BI.dung.buon | Hai ngày nghỉ vừa rồi Bi có làm gì đâu. Bi nằm. Bi lăn. Bi định làm bài lúc ba giờ. Rồi bốn giờ. Rồi tự nhiên *trời tối*. ~AT018@7:-9
+can | ME.noi.gi | {ME} Bi! Mai thứ hai rồi đấy! Xong bài chưa con?
+trung! | BI.treo.gi@0/.3 =Đồng_hồ_treo_tường@.5,-.2/1*1.8 | Bi nhìn cái đồng hồ. Kim phút cứ nhích, nhích, nhích. Bi trèo lên ghế, hai tay *níu chặt lấy cái kim*. Bi bảo: "Đứng lại!" ~AT058@3:-8
+can! | BI.day.gao | Kim kéo tới. Bi kéo lui. Kim kéo tới. Bi kéo lui. Hai bên giằng co. Cái đồng hồ kêu răng rắc. Chủ nhật *căng ra như sợi dây thun*. ~AT450@8:-3 ~AT448@6:-7
+trung! | HU104@.3,.2/.4*1.4 BI.lui.nn@-.6 | Rồi... *roẹt*. +.8s ~AT233@.6:1 !!ROẸT!
+can | BI.dung.nn^hoi | Không khí trong phòng rách ra một đường. Dài bằng cánh tay. Mép vải tưa ra, lấp lánh. Trông y hệt *cái đũng quần của Tí* hôm nhảy xa. ~AT457@4:-7
+trung | HU104@.6,.1/.4*1.3 MI.dung.nt@-.5 | Mít thò đầu nhìn vào. Bên trong tối om, có mùi cỏ ướt, có tiếng trống từ rất xa. Mít thò tay vào. Mít rút ra được *một chiếc guốc gỗ*. ~AT154@7:-14
+can | MI.noi.nn | {MI} Anh ơi. Anh làm rách cái gì rồi?
+trung! | HU104@.4,-.2/.5*1.6 NV144.dung.nn@.4 BI.lui.so@-.7 *bui | Bi định bảo chẳng rách cái gì cả. Thì *bịch*! Từ trong đường rách rơi ra nguyên một ông lính, tay vẫn cầm giáo, mắt vẫn đang ngủ gật. ~AT139@4.6:0
+can | NV144.noi.gao^song | {LINH} Ai đấy! Thành đâu? Ai lấy mất cái thành của ta?
+trung | MI.dung.sm@-.4 NV144.dung.nt@.4 | Mít thì không sợ. Mít hỏi chú có đói không. Ông lính bảo quân lệnh như núi, không ăn khi đang canh gác. Rồi bụng ông *kêu một tiếng to hơn trống*. ~AT237@10:-3
+can | BI.dung.ng | Bi nghĩ rất nhanh. Bi chỉ ra ngoài cửa sổ, bảo: "Dạ, thành ở cuối phố ạ. Chú đi *xe số bảy*." ~AT142@7:-12
+trung | BI.dung.xiu@-.5 HU104@.5,.1/.4*1.4 | Bi lấy băng dính dán đường rách lại. Băng dính rơi vào trong. Bi lấy hồ. Lọ hồ cũng rơi vào trong. Từ bên trong có người *ném trả ra cái nắp*. ~AT140@11:-5
+== RÁCH CHỖ NÀO, THỜI ẤY RƠI RA
+# rac NH032
+PC~sang rong | HU104@-.7,-.6/.6*1.4 BI.di.so@.4 | Sáng hôm sau, đường rách không khép lại. Nó *dài thêm*. Từ phòng Bi nó chạy ra cửa sổ, qua hàng rào, dọc theo phố, như đường chỉ tuột. ~AT233@9:-4
+trung | NL024@0 | Bi với Mít chạy theo nó cả buổi thì hiểu ra luật. Đường rách đi qua chỗ nào, thì chỗ ấy *ngày xưa có gì*, cái đó rơi ra. ~AT457@8:-7
+can | MI.noi.nt | {MI} Thế chỗ siêu thị ngày xưa là cái gì hả anh?
+can | BI.dung.nt | Bi đoán chắc là ruộng. Mít bảo xưa hơn cơ. Bi đoán là rừng. Mít bảo *xưa hơn nữa cơ*. ~AT034@6:-9
+trung! | HU104@.4,-.3/.5*1.6 =Đống_rơm@-.7 | Nơi giếng làng, rơi ra ba cái gầu. Nơi trạm xá, rơi ra một ông thầy lang đang bắt mạch dở. Nơi sân bóng, rơi ra *một đội kéo co*, và họ vẫn đang kéo. ~AT139@3:-4 ~AT015@1:-8
+BC161~sang rong+ | NV145.dung.nn@.3*1.1 DC340@1.3 | Siêu thị mở cửa lúc tám giờ. Tám giờ một phút, có một vị khách bước vào, khoác da thú, đẩy theo một cái xe. *Bánh xe bằng đá.* ~AT192@.3:-6 ~AT465@8:-7
+can | NV145.dung.sm | Ông tiền sử nhìn dãy đèn. Ông nhìn quầy thịt. Thịt xếp sẵn, không phải đuổi. *Không con nào chạy.* Ông quỳ xuống khóc. ~AT146@9:-7
+can | NV145.noi.sm | {TIENSU} Nhiều... nhiều thịt! Nằm im! Tốt!
+trung! | NV145.lui.so@.3 =Tủ_lạnh@-.6 | Ông mở cái tủ đông. Hơi lạnh phả ra. Ông nhảy lùi ba mét. Ông tưởng người ta *nhốt cả mùa đông* ở trong đó. ~AT446@4:-5
+trung | NV145.dung.nt@.5 NVN.dung.nn@-.5 | Cô thu ngân bảo hết hai trăm nghìn. Ông tiền sử gật đầu, đặt lên quầy một hòn đá. Cô lắc đầu. Ông *đặt thêm hòn nữa*. ~AT465@7:-9 ~AT471@11:-7
+can | NVN.noi.nn | {NU} Dạ... anh có thẻ tích điểm không ạ?
+can | NV145.dung.th | Ông giơ bàn tay ra, úp lên màn hình, in luôn một bàn tay đỏ chót. Cô bảo: "Dạ, *được ạ*." Hôm ấy ông mua được một con gà và cái xe đẩy. ~AT165@7:-5
+BC160~trua rong+ | NV081.dung.nn@-1.2 HU104@.3,-.8/.8*2 NV144.dung.nt@1 | Tới trưa thì ngã tư rách một mảng to. Lính tráng, voi, cáng, võng rơi ra lộp bộp. Kẹt xe *từ thời Lê tới thời nay*. ~AT234@.5:-5 ~AT433@8:-6
+can | TA.noi.gao^song | {TAI} Con voi kia! Voi thì đi làn bên phải!
+can | TA.dung.nt | Con voi đứng yên. Con voi giơ vòi lên, chỉ vào tấm biển *"Đường một chiều"*. Hóa ra bác tài đi sai. ~AT442@3:-7 ~AT433@8:-6
+trung | TR.dung.xiu@-.5 NV144.dung.gi@.5 | Bác trưởng thôn cầm còi ra phân luồng. Đèn đỏ thì dừng. Có ông lính giơ khiên lên *đỡ cái đèn đỏ*, vì tưởng nó sắp bắn ra lửa. ~AT057@3:-8
+can | HX.noi.gao^song | {HX} Ai buộc con ngựa vào xe tôi thế này?
+can | TR.dung.th | Bác trưởng thôn mở sổ ra ghi: "Khách từ xa tới: một trăm bốn mươi người. Ngày tới: hôm nay. Ngày đi: *bốn trăm năm trước*." ~AT161@3:-7
+== QUAN HUYỆN XỬ VỤ ĐẬU XE
+# rac NH117
+trung! | HX.dung.gi@-.6 =Xe_máy@0,-.2 NV145.dung.gi@.7 | Chuyện to là chỗ đậu xe. Ông hàng xóm đậu ở gốc cây ấy hai mươi năm. Ông tiền sử bảo ông ấy đậu ở đấy *hai mươi nghìn năm*. ~AT443@11:-6
+can | NV145.noi.gi | {TIENSU} Đá này! Ta đặt! Ta đặt trước!
+CU~trua rong | QU.dung.th@0,-.8 HX.dung.gi@-.8 NV145.dung.gi@.8 | May quá, đường rách qua chỗ ủy ban lại rơi ra *cả một ông quan huyện*, còn nguyên bàn, nguyên trống. Ông quan ngồi xuống là xử luôn. ~AT461@7:-4
+can | QU.noi.th | {VUA} Bên nguyên khai trước! Bên bị đứng im!
+can | NV145.dung.nn | Ông tiền sử không biết "bên nguyên" là gì. Ông thấy ai cũng quỳ thì ông cũng quỳ. Quỳ xong ông thấy đau gối, ông *lấy đệm ghế của quan lót vào*. ~AT140@9:-8
+can | HX.dung.th | Ông hàng xóm chìa ra cái vé gửi xe. Ông tiền sử chìa ra một hòn đá, trên khắc *hình cái xe*. Hai bên đều có giấy tờ. ~AT160@2:-6 ~AT465@6:-8
+can | QU.dung.nt^hoi | Ông quan vuốt râu. Ông xem cái vé. Ông cắn thử hòn đá. Rồi ông phán: "Ai đến trước thì *đậu trước*. Ai có xe thì *đậu xe*." ~AT447@5:-9
+can | HX.noi.nn | {HX} Thưa quan, thế là ai được ạ?
+can | QU.noi.gao | {VUA} Là ta được! Lính đâu, buộc ngựa của ta vào đấy!
+trung | HX.dung.xiu@-.5 NV145.dung.xiu@.5 | Ông hàng xóm nhìn ông tiền sử. Ông tiền sử nhìn ông hàng xóm. Cách nhau hai mươi nghìn năm mà hai ông *hiểu nhau ngay lập tức*. ~AT438@7:-5 ~AT442@1:-9
+can | HX.noi.nt | {HX} Thôi. Vào nhà tôi làm chén nước.
+trung | HX.ngoi.cm@-.4 NV145.ngoi.sm@.4 =Bàn_trà@0,.3 | Ông tiền sử uống chén trà đầu tiên trong đời. Ông nhăn mặt. Ông gật gù. Ông chìa cái chén ra. Ông hàng xóm rót. Chẳng ai nói câu nào mà *ngồi tới chiều*. ~AT435@8:-5
+== CƯỚP BIỂN Ở AO LÀNG
+# rac NH032
+HO~chieu rong! | HU104@-.4,-.6/.5*1.8 NV146.dung.gao@.4*1.1 *nuoc | Đường rách chạy tới ao làng. *Ùm!* Một thuyền trưởng cướp biển rơi xuống ao. Ông ấy đứng dậy, vung móc sắt, nhìn quanh. Nước tới đầu gối. ~AT464@3.4:1
+can | NV146.noi.gao | {CBIEN} Đại dương này tên là gì? Khai mau!
+trung | NV146.dung.nt@-.4 =Bản_đồ@.6*1.3 | Ông mở bản đồ ra, dò mãi. Không có cái ao nào. Ông lấy bút, vẽ thêm vào một chấm, đặt tên là *"Đại Dương Rau Muống"*. ~AT161@5:-7
+can | CO.dung.nt | Bà bán rau đang rửa rổ, bảo: "Ao nhà bác Năm." Thuyền trưởng cả đời đi khắp bảy biển. *Chưa nghe biển này bao giờ.* ~AT081@8:-7
+trung | NV146.dung.gi@-.4 %Vịt@.6 | Ông đòi nộp châu báu. Người ta nộp cho ông một mớ rau muống, hai quả trứng vịt. Ông nếm thử rau muống. Ông *hỏi còn nữa không*. ~AT437@8:-7
+trung | NV146.dung.th@-.4 TI.dung.sm@.3 TE.dung.sm@.8 | Tí với Tèo xin làm cướp biển. Thuyền trưởng phân công: Tí chèo cái chậu. Tèo canh bờ. Kho báu là *cái hộp bánh của mẹ Tí*. ~AT464@7:-6
+can | TE.noi.gao^song | {TE} Báo cáo thuyền trưởng! Phía trước có... mẹ thằng Tí!
+trung! | ME.dung.gi@.4 NV146.chay.so@-.5 *nuoc | Bảy biển thì ông chưa thua ai. Ông thua *mẹ của Tí*, trong vòng mười giây, bằng một cái dép. ~AT138@5:-2 ~AT464@6:-3
+trung! | HU104@-.6,-.4/.5*1.4 NV147.nhay.ct@.4 | Rồi có một cú rách ngược. Lần này không phải ngày xưa. Là ngày sau. Rơi ra một con robot sơn hồng, *hai tay cầm hai cây kem*. ~AT233@.4:-2 ~AT165@7:-6
+can | NV147.noi.ct | {ROBOTB} Ôi! Hội hóa trang! Sao không ai báo tôi?
+can | NV147.dung.ct | Nó tưởng ai cũng mặc đồ hóa trang. Nó khen áo da thú đẹp. Nó khen nón dấu đẹp. Nó nhìn Bi rất lâu, rồi bảo: "Còn bạn hóa trang thành *người bị phạt* à?" ~AT444@10:-4
+can | NV147.noi.nn | {ROBOTB} Ủa, bạn đang phạm luật thời gian à? Ở chỗ tôi phạt nặng lắm đấy.
+can | BI.dung.ng | Bi cười không nổi. Vì robot nói đúng. Cả ngày nay Bi chưa dám nói với ai *cái này tại ai*. +.4s ~AT443@5:-7
+trung | NV144.noi.buon@.4 BI.dung.buon@-.5 | Ông lính nón dấu ngồi ở bến xe buýt, ôm cái nón. Ông bảo ở nhà ông có thằng con cũng cỡ Bi. Sáng nay nó *đợi ông về cho nó cái chong chóng*. ~AT111@.5:-14
+can | NV144.noi.buon | {LINH} Cái thành thì thôi cũng được. Ta chỉ muốn về nhà.
+== MỌI NGÀY DỒN LÀM MỘT
+# khung NH112
+ST~sang rong! | HU104@0,-1/1*3 NV082.dung.so@0 | Sáng thứ ba thì đường rách chạy tới trường. Và sáng thứ ba *không phải là thứ ba*. Nó là thứ ba, thứ sáu, mùng một Tết, với cả trung thu. *Cùng một lúc.* ~AT233@.4:0 ~AT058@8:-4
+LH~sang trung | TN.dung.xiu@-.3 =Bánh_sinh_nhật@.5 =Bánh_chưng@.9 | Thầy Nghiêm đọc thời khóa biểu: "Tiết một, kiểm tra học kỳ. Tiết một, nghỉ hè. Tiết một, *khai giảng*." Thầy tháo kính ra lau. Lau xong đọc vẫn thế. ~AT154@9:-6
+trung | CG.dung.nn@-.4 =Đèn_lồng_khổng_lồ@.6 *tuyet | Ngoài sân trường, một nửa đang rước đèn, một nửa đang chào cờ. Cô giáo cầm trống lắc, không biết *nên đánh trống tan học hay trống múa lân*. ~AT154@7:-7
+can | TN.noi.xiu | {TN} Các em... mở vở ra, đóng vở lại, và chúc mừng năm mới.
+trung! | TI.dung.nn@-.6 TE.dung.sm@.5 =Bánh_trung_thu@0 | Lúc đầu ai cũng thích. Ngày nào cũng là sinh nhật! Ngày nào cũng là Tết! Tèo ăn tám miếng bánh trong một phút. Rồi nó *già thêm tám tuổi*. ~AT018@8:-3
+can | TE.noi.so^gia | {TE} Bi ơi. Sao tao thấy đau lưng thế?
+QB~trua trung | ME.dung.so@-.4 =Nồi_nước_dùng@.6 | Ở quán, nồi nước dùng của mẹ vừa sôi, vừa nguội, *vừa chưa mua xương*. Mẹ đứng cầm cái muôi, không biết nên múc, hay nên đi chợ. ~AT454@3:-7
+can | BO.dung.so | Bố thì chào khách ba lần liền. "Chào bác. Chào bác. Chào bác." Mà cả ba lần là *cùng một lần*. ~AT345@4:-7
+QT~u rong! | HU104@0,-1.4/1.2*4 NV080.dung.so@-1 NV081.dung.so@1.1 *rung | Trên trời, đường rách há ra to bằng cái đình. Trong ấy có đủ mọi mùa. Tuyết rơi bên cạnh ve kêu. Mặt trời mọc bên cạnh mặt trời lặn. ~AT407@.2:-8 ~AT080@6:-10
+can | TR.noi.gao^song | {TR} Bà con bình tĩnh! Hôm nay là... hôm nay là hôm nào ấy nhỉ?
+trung | HX.dung.so@-.5 =Tờ_lịch@.5*1.6 | Người ta chạy đi xem lịch. Tờ lịch thì đủ ba trăm sáu mươi lăm con số *in chồng lên nhau*, đen kịt. Ông hàng xóm bảo: "Thế hôm nay thu tiền điện hay chưa?" ~AT160@4:-6
+can | ON.noi.tinh | {ON} Ngày mà dồn hết lại thì chẳng còn ngày nào nữa đâu.
+trung | ON.dung.buon@-.4 BI.dung.so@.5 | Ông nội chỉ lên trời. Những ngày ở mép vết rách đang nhạt dần. Sinh nhật Mít nhạt đi. Hôm cả nhà đi biển nhạt đi. *Chúng nó tuột ra như sợi chỉ.* ~AT457@8:-5
+can | MI.noi.buon | {MI} Anh ơi. Sao em không nhớ sinh nhật em nữa?
+can | BI.dung.buon | Bi đứng im. Rồi Bi hít một hơi, chạy thẳng vào bếp. Bi nói hết. Cái đồng hồ. Cái kim. Cái bài văn. Bi khóc: "*Tại con níu nó.*" ~AT146@11:-7 +.5s
+# lang NH111
+BE~chieu trung | BA.dung.cm@.4 BI.dung.buon@-.5 | Trong bếp chỉ có bà ngoại. Bà đang nhặt rau. Bà nghe hết. Bà không mắng. Bà lau tay, đứng dậy, hỏi đúng một câu: "Rách *đường thẳng hay đường chéo*?" ~AT457@10:-6
+== HỘP KIM CHỈ CỦA BÀ
+# giai NH032
+trung | BA.dung.tinh@-.3 DC338@.6*1.4 | Bà lấy trong tủ ra cái hộp bánh quy cũ. Mở ra thì không có bánh. Có kim, có chỉ, có một cái đê đồng. Bà bảo: *vải nào mà chẳng là vải*. ~AT012@4:-14 ~AT149@3:-9
+can | BA.noi.tinh | {BA} Bi, xỏ kim cho bà. Mắt bà kém rồi.
+can | BA.dung.cm | Bà bảo ngày xưa nhà nghèo, một cái áo bà vá cho ba đời mặc. Vá tới lúc *chẳng còn miếng nào là áo cũ* nữa. Mà nó vẫn là cái áo đó. ~AT457@7:-8
+trung! | BI.dung.tinh@-.4 DC338@.5*1.6 | Bi xỏ. Trượt. Xỏ lại. Trượt. Tay Bi run bần bật. Ngoài kia trời đang rách. Bà bảo: "Từ từ con. Vội là *lại rách thêm đấy*." ~AT168@.5:-9
+can | MI.noi.th | {MI} Để em giữ hai mép cho. Em giữ chặt lắm!
+can | BI.dung.nn | Sợi chỉ chui qua lỗ kim. Nó tự sáng lên. Bi chưa bao giờ để ý chỉ của bà *có màu vàng như thế*. ~AT167@4:-5
+QT~u rong! | BA.BK234.tinh@-.3 HU105@.6,.2/.6*1.5 | Bà bắc cái ghế nhựa ra giữa quảng trường. Bà ngửa cổ lên trời. Mũi thứ nhất. Mũi thứ hai. Thời gian *khép lại từng tí một*. ~AT457@5:-4 ~AT167@8:-7
+rong! | BO.cam.gao@-.8 TI.cam.gao@-.3 TE.cam.gao@.3 HX.cam.gao@.8 *gio | Bố, Tí, Tèo, ông hàng xóm, mỗi người nắm một mép trời, *kéo lại cho gần nhau*. Gió từ các thế kỷ thổi ra vù vù, lúc thì mùi rơm, lúc thì mùi biển. ~AT021@2:-5 ~AT450@8:-8
+trung! | HU105@0,.1/.5*2 NV147.dung.ct@-.8 NV146.dung.nn@.9 | Bà bảo ai của thời nào thì về thời nấy, bà khâu tới đâu là đóng cửa tới đấy. Khẩn trương lên! Cả quảng trường *xếp hàng lên tàu*. ~AT432@4:-7
+trung | NV145.om.cm@-.35 HX.om.cm@.35 | Ông tiền sử ôm ông hàng xóm. Ông để lại hòn đá, trên đó khắc thêm hình *hai cái chén*. Ông hàng xóm cất nó vào túi áo ngực. ~AT110@.5:-14
+can | HX.noi.buon | {HX} Chỗ đậu xe ấy... tôi giữ cho ông nhé.
+trung | NV146.dung.buon@-.4 CO.dung.cm@.5 | Thuyền trưởng cướp biển đi về tay không. À không, tay cầm mớ rau muống. Ông bảo đi khắp bảy biển, đây là *kho báu duy nhất mà người ta cho*. ~AT464@.4:-10
+can | NV147.dung.ct | Robot tương lai thì vẫy mãi không chịu đi. Nó ghé tai Bi, bảo ở chỗ nó người ta vẫn kể chuyện hôm nay. Kể cho trẻ con *trước giờ đi ngủ*. ~AT165@.4:-8
+trung | NV144.dung.cm@.4 BI.dung.cm@-.4 | Ông lính là người cuối cùng. Bi chạy vào nhà, chạy ra, dúi vào tay ông *cái chong chóng* của Mít. Mít gật đầu. Ông đội nón lên, đứng nghiêm chào. ~AT021@6:-9
+can | NV144.noi.cm | {LINH} Cho ta gửi tiền vé. Bác tài cứ giữ cả xâu.
+trung | TA.dung.cm@-.4 NV144.dung.cm@.4 | Bác tài đưa cho ông một tấm vé. Ghi rõ: một lượt, *về nhà*. Ông gấp nó lại, nhét vào thắt lưng, chỗ cất đồ quý. ~AT160@2:-7
+trung! | HU104@.4,-.2/.6*1.8 BA.dung.nn@-.5 | Còn đúng một lỗ nhỏ, bằng miệng bát, ở ngay hiên nhà bà. Bà đưa kim lên. Thì từ trong lỗ có tiếng *một đứa bé gái khóc*. ~AT146@9:-9 +.4s
+# lang NH111
+NB~chieu trung | ME.khoc.buon@.4^tre=.66 HU104@.9,-.5/.5*1.2 | Bà ghé mắt nhìn. Một cái sân. Một cây khế. Một con bé chừng sáu tuổi ngồi trên bậc thềm. Nó ngã. Cái quần của nó *rách toạc đầu gối*. ~AT146@4:-11
+can | ME.khoc.buon^tre=.66 | {NHI} Mẹ ơi... con làm rách quần mới rồi... mẹ đừng giận con...
+can | BA.dung.buon | Bà đứng im rất lâu. Cây kim trong tay bà run lên. Bi nhìn bà, rồi nhìn con bé. Con bé có cái nhíu mày *y hệt mẹ*. +.6s ~AT063@4:-12
+can | BI.dung.nn | Bi hiểu ra. Hôm ấy bà đi làm đồng về muộn. Bà kể rồi. Bà kể có một hôm bà về tới nhà, con bé đã ngủ, mặt còn vệt nước mắt. Bà *tiếc mãi cái buổi chiều đó*.
+trung | BA.quy.cm@-.35 ME.dung.nn@.4^tre=.66 DC339@1.1*1.1 | Bà thò tay qua cái lỗ. Bà bảo: "Ngồi yên nào." Bà lấy trong hộp ra một mụn vải đỏ, cắt hình trái tim. Bà vá cho nó. *Từng mũi, từng mũi.* ~AT457@6:-4 ~AT457@9:-5
+can | ME.dung.nn^tre=.66 | {NHI} Bà là ai thế ạ?
+can | BA.noi.cm | {BA} Bà là thợ vá đi ngang qua. Ngoan. Mẹ con không giận đâu.
+can | ME.noi.nt^tre=.66 | {NHI} Sao bà khóc thế ạ?
+can | BA.noi.cm | {BA} Bà bị kim đâm vào tay ấy mà.
+can | ME.dung.cm^tre=.66 | Con bé sờ sờ vào mụn vá. Nó hết khóc. Nó cười, *thiếu mất hai cái răng cửa*. Bà vuốt tóc nó một cái. Một cái thôi. ~AT469@5:-8 +.4s
+trung! | HU105@.3,.1/.4*1.6 BA.dung.cm@-.5 | Rồi bà khâu nốt ba mũi cuối cùng. Bà thắt nút. Bà cúi xuống, *cắn đứt sợi chỉ*. Tách. Trời xanh trở lại, không một vết sẹo. ~AT450@9:-6 ~AT181@11:-7
+== ĐÚNG MỘT MỤN VÁ
+# ket NH110
+SN~chieu rong | BI.dung.nn@-.6 MI.nhay.ct@0 BO.dung.vui@.6 | Đồng hồ chạy tích tắc. Thứ ba lại là thứ ba. Mít reo lên: em nhớ rồi! Sinh nhật em *Bi úp mặt vào bánh*! Cái ngày ấy thì quên cũng được mà. ~AT471@.4:-9 ~AT469@7:-7
+can | TE.noi.ct | {TE} Tao hết đau lưng rồi! Ơ, mà cái răng của tao đâu?
+PN~toi trung | BI.viet.tinh@-.4 =Bàn_nhựa@.3 =Đồng_hồ_treo_tường@.9,-.5/1*1.4 | Tối hôm đó Bi ngồi viết bài văn. Đề bài là: "Kể về ngày chủ nhật của em." Bi viết liền *bốn trang*. Thầy cho ba điểm. Thầy phê: *lạc đề, bịa nhiều*. ~AT161@2:-6 ~AT166@14:-5
+trung | ME.dung.cm@.4 =Túi_vải_to@-.4 | Mẹ thì lục tủ tìm áo ấm. Dưới đáy tủ có một cái quần trẻ con cũ xì. Ở đầu gối có một mụn vá. Đỏ. *Hình trái tim.* ~AT457@8:-4 +.5s
+can | ME.noi.nt | {ME} Mẹ ơi, cái này mẹ vá cho con hồi nào ấy nhỉ?
+can | ME.dung.nt^hoi | Mẹ bảo mẹ nhớ có một hôm mẹ ngã, mẹ khóc. Có một *bà thợ vá* đi ngang qua. Kể thì chẳng ai tin. Mẹ tưởng là mẹ nằm mơ. ~AT459@6:-6
+trung | BA.dung.cm@-.4 ME.dung.nn@.4 | Bà ngoại đang nhặt rau. Bà không ngẩng lên. Bà bảo: "Ừ. Bà ấy vá *khéo đấy*." Bi nhìn bà. Bà nháy mắt với Bi một cái. ~AT167@9:-7
+can | BI.dung.cm | Bi hỏi nhỏ: "Bà ơi, sao bà không níu ngày hôm ấy lại?" Bà xâu một mớ rau, bà bảo: "Níu thì nó rách. Còn *vá*, thì nó lành." +.6s
+trung | BI.om.cm@-.25 BA.om.cm@.25 | Bi ôm bà. Bi định níu lại lâu lâu. Rồi Bi nhớ ra, Bi *từ từ buông ra*. Buông ra thì mai lại được ôm nữa. ~AT457@4:-9
+PN~dem can | BI.nhin.nguu =Đồng_hồ_treo_tường@.7,-.4/1*1.5 | Mười giờ kém một phút. Kim phút nhích, nhích, nhích. Bi nằm trong chăn, Bi vẫy tay với nó: "Đi đi. *Mai gặp.*" ~AT471@1:-11 ~AT142@8:-12
+XB~sang trung | TA.dung.th@-.4 =Khung_ảnh@.5/.4*1.2 | Còn chuyến xe số bảy, trên kính có treo một xâu tiền đồng. Ai hỏi bác tài cũng bảo: "*Khách gửi.* Hôm nào khách lên thì trả lại." ~AT162@4:-7
+SN~chieu trung | BI.vay.vui@-.4 BA.vay.cm@.5 | [[ket:PHIM DÀI: NẾU BI… THÌ]] Nếu được níu lại một ngày, bạn sẽ níu ngày nào? Kể cho Bi nghe với. Đăng ký kênh, rồi xem tiếp phim bên cạnh nhé. +7s
