@@ -1,0 +1,43 @@
+# Lấy lại phim dài từ lượt dựng cũ, vá cảnh đã sửa kịch bản, nén AV1 cho nhẹ để tải lên YouTube. Chạy khi đẩy xuong/dai/nen-doi.txt lên nhánh phim-dai.
+# Mỗi dòng: <số phim> <id lượt dựng> [phần quay thêm]. Phim nén ở Artifacts (nen-XXX), giữ 5 ngày. Không ghi gì vào repo, không đăng YouTube.
+name: Vá và nén phim dài
+on:
+  push: {branches: [phim-dai], paths: [xuong/dai/nen-doi.txt]}
+permissions: {contents: read, actions: read}
+jobs:
+  ds:
+    runs-on: ubuntu-24.04-arm
+    outputs: {ds: '${{ steps.a.outputs.ds }}'}
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false, sparse-checkout: xuong/dai/nen-doi.txt, sparse-checkout-cone-mode: false}
+      - id: a
+        run: |
+          python3 - <<'P' >> "$GITHUB_OUTPUT"
+          import json, re
+          L = [re.match(r'(\d{3}) (\d+)(?: (\d))?\s*$', x) for x in open('xuong/dai/nen-doi.txt')]
+          print('ds=' + json.dumps([dict(phim=m[1], luot=m[2], them=m[3] or '') for m in L if m]))
+          P
+  va:
+    needs: ds
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 240
+    strategy: {fail-fast: false, matrix: {include: '${{ fromJSON(needs.ds.outputs.ds) }}'}}
+    env: {N: '${{ matrix.phim }}', L: '${{ matrix.luot }}', THEM: '${{ matrix.them }}', GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}'}
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - run: sh xuong/dai/cai-may.sh
+      - name: Vá phim ${{ matrix.phim }}
+        run: |
+          . ~/may.env; T=/tmp/tam; mkdir -p ra $T; gh run download $L -n tam-$N -D $T; tar xf $T/chu.tar -C $T
+          for i in 1 2 3 4 5 6 7 8; do gh run download $L -n phan-$N-$i -D $T/phan; done
+          bash xuong/dai/va.sh $N $T /tmp/phim.mp4 "$THEM" 2>&1 | tee ra/va.txt; sh xuong/dai/kiem.sh /tmp/phim.mp4 ra/bang.jpg | tee ra/kiem.txt; cp $T/phu-de.srt $T/seo.json $T/thumbnail.jpg ra/
+      - name: Nén
+        run: |
+          ffmpeg -v error -y -i /tmp/phim.mp4 -map 0:v:0 -map 0:a:0 -c:v libsvtav1 -preset 7 -crf 48 -g 240 -pix_fmt yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -c:a aac -b:a 160k -ar 48000 -movflags +faststart -metadata comment="Giong doc AI" ra/nen-$N.mp4 2>/tmp/loi.txt || { cat /tmp/loi.txt; exit 1; }
+          ls -l ra; ffprobe -v error -show_entries format=duration -of csv=p=0 ra/nen-$N.mp4
+      - uses: actions/upload-artifact@v4
+        with: {name: 'nen-${{ matrix.phim }}', path: ra, retention-days: 5, compression-level: 0}
