@@ -1,0 +1,154 @@
+phim: 62
+ten: Nếu Robot Làm Thay Bi Mọi Việc Thì Robot Xin Nghỉ Trưa
+tieude: Nếu Robot Làm Thay Bi Mọi Việc Thì Robot Xin Nghỉ Trưa 🤖
+mota: Bố hàn cho Bi một con robot học theo chủ. Ba ngày đầu nó làm bài, quét nhà, rửa bát thay Bi. Ngày thứ tư nó học được cách ngáp. Rồi robot thuê robot, cả phố robot nằm võng đình công, còn Bi thì cúi xuống nhìn đôi giày và nhận ra mình đã quên cách buộc dây.
+tukhoa: robot hài, robot lười, nếu bi thì, bi đến rồi, phim hoạt hình 3d, hoạt hình hài hước, việc nhà, mẹ và con, hoạt hình việt nam, phim dài hoạt hình, giả tưởng, trí tuệ nhân tạo hài
+hashtag: #BiDenRoi #NeuBiThi #RobotLuoi #HoatHinh3D
+ghim: Nếu có một con robot học theo đúng tính bạn, nó sẽ làm gì cả ngày? 🤖😴
+bia: ROBOT/NGHỈ TRƯA
+bia_khung: SN~trua trung | NV175.ngu.ngap@.1*1.15^zz BI.dung.xiu@-1.0,-.4*1.0
+bia_lech: .23
+bia_gan: 1.1
+# mo NH047
+SN~trua rong | BK252@.2 | [[nhan:Nhân vật tưởng tượng, giọng AI]] Mười hai giờ trưa. Ve kêu. Có một *con robot nằm võng*, gác chân. ~AT434@.4:-8 ~AT448@5:-12
+trung | BK252@.3*1.1 BI.dung.xiu@-.8 | Bên cạnh cái võng có một đứa đứng. Tay nó cầm cái quạt nan. Nó quạt. Quạt. Quạt. *Mồ hôi nhỏ tong tong.* ~AT021@5:-12 ~AT464@8:-6
+can | BI.dung.xiu | Cái đứa đang quạt ấy là *Bi*. +.3s ~AT443@1.8:-4
+can | NV175.noi.ngap | {ROBOT} Mạnh tay lên một tí. Bên trái nữa.
+==! NẾU ROBOT LÀM THAY BI MỌI VIỆC/THÌ… ROBOT XIN NGHỈ TRƯA
+== CON ROBOT TÊN LÀ TRƯA
+# vd NH116
+SN~sang trung | ME.noi.gi@.4 BI.ngoi.sm@-.4 | Mẹ dán lên cửa tủ lạnh một tờ giấy. Việc của Bi: gấp chăn, quét nhà, rửa bát, làm bài tập, *đánh răng thật sự*. Hai chữ cuối mẹ gạch chân ba lần. ~AT160@1:-6 ~AT161@11:-6
+can | BI.dung.xiu | Bi đọc xong thì mệt. Bi chưa làm gì cả. Bi *mệt vì đọc*. ~AT438@2:-6 ~AT443@6:-6
+trung | BI.ngoi.sm@-.3 =Chồng_bát@.6*1.2 | Bi vốn có nhiều sáng kiến. Tất bẩn thì *lộn trái ra đi tiếp*. Bát chưa rửa thì úp xuống, trông như rửa rồi. Mẹ gọi đấy là tài năng đặt nhầm chỗ. ~AT225@3:-9 ~AT158@6:-8
+XM~chieu trung! | HU134@0 *lapl | Bố ở tiệm nghe thấy. Bố thương con. Bố lấy cái nồi cơm điện cũ, hai cái phuộc xe máy, một cái tivi hỏng. Bố hàn *suốt một buổi chiều*. ~AT134@.6:-4 ~AT429@7:-6 ~AT134@9:-6
+trung! | NV175.dung.vui@.2 BI.dung.nn@-.6 *lapl | "*Bíp.*" Nó mở mắt ra. Nó cao bằng Bi. Trên ngực nó có cái đồng hồ, hỏng từ lâu, lúc nào cũng chỉ đúng *mười hai giờ trưa*. ~AT467@.1:-2 ~AT167@2:-6
+can | MI.noi.vui^tre=.66 | {MI} Mười hai giờ trưa! Thế nó tên là Trưa nhé!
+trung | HX.dung.nn@.4 NV175.dung.vui@-.4 | Ông hàng xóm ghé qua xem. Trưa cúi chào, lau giày cho ông, rồi *vặn lại cho ông cái cúc áo sắp rơi*. Ông đứng im. Ba mươi năm rồi mới có người để ý cái cúc ấy. ~AT466@2:-7 ~AT459@9:-9
+can | BO.noi.sm | {BO} Con này nó học theo chủ. Con làm gì, nó nhìn vài hôm là nó làm y như thế.
+can | BI.dung.nt | Bố nói câu ấy *hai lần*. Lần thứ nhất Bi không nghe. Lần thứ hai Bi đang nằm. ~AT168@2:-9 ~AT443@7:-6
+== BA NGÀY THIÊN ĐƯỜNG
+# rac NH116
+PN~sang trung | NV175.dung.vui@.4 BI.ngu.vui@-.4^zz | Ngày thứ nhất. Trưa gấp chăn. Gấp luôn cả lúc *Bi còn nằm trong*. Vuông vức như cái bánh chưng. ~AT160@2:-7 ~AT142@.5:-9
+QB~sang trung | NV175.quet.vui@.3 ME.dung.nn@-.5 | Trưa quét nhà. Trưa rửa bát. Trưa lau cả cái bóng đèn, lau cả *mặt sau của tủ lạnh*. Cái mặt mà mẹ cũng quên là nó có. ~AT048@.6:-9 ~AT464@3:-8 ~AT467@7:-9
+DL~chieu trung | NV175.di.vui@.3 %Tương,_chó_của_Bi@-.4 | Trưa dắt cả Tương đi dạo hộ Bi. Tương đi được ba bước thì quay lại nhìn. Nó nhìn con robot. Nó nhìn cái võng. Tương *thấy có gì sai sai*. ~AT062@4:-9 ~AT168@9:-8
+QB~sang can | ME.noi.vui | {ME} Trời ơi! Nó còn biết vắt giẻ! Con ơi, nhìn nó mà học tập!
+LH~sang trung | NV175.viet.vui@.2 TN.dung.nn@-.6 | Trưa làm bài tập cho Bi. Chữ đẹp như in. Thầy Nghiêm chấm xong, thầy cầm quyển vở *soi lên ánh sáng*, xem có phải vở thật không. ~AT161@.6:-6 ~AT160@8:-7
+can | TN.noi.nt | {TN} Bi. Từ bao giờ em biết dùng dấu chấm phẩy?
+can | BI.noi.ng | Bi bảo dạ em học từ... từ trong tim ạ. Thầy *nhìn Bi hơi lâu*. ~AT443@4:-6
+trung | TI.dung.nn@-.4 TE.dung.nn@.4 | Tí với Tèo ghen tị lắm. Hai đứa cũng về nhà xin bố. Bố Tí hàn cho Tí một con. Con ấy học theo Tí, *cả ngày đi tìm quả bóng*. ~AT134@8:-9 ~AT139@11:-7
+SN~chieu trung | BI.ngoi.vui@-.3 NV175.dung.vui@.4 | Trưa ăn rau hộ Bi. Trưa đi tắm hộ Bi. Trưa ra xin lỗi ông hàng xóm hộ Bi, về cái cửa kính. Còn Bi thì *bận nằm*. ~AT437@.6:-8 ~AT464@3:-8 ~AT447@9:-14
+can | BI.dung.sm | Bi nằm ngửa, nằm nghiêng, nằm sấp. Bi nằm giỏi tới mức có hôm Bi thấy mỏi, Bi bảo: "Trưa ơi, *trở mình hộ tớ*." ~AT439@.6:-9 ~AT443@11:-6
+can | NV175.noi.vui | {ROBOT} Dạ! Cậu muốn trở sang trái hay sang phải ạ?
+trung | BA.dung.nt@.4 BI.ngu.vui@-.4^zz | Bà ngoại đi qua, đứng nhìn một lúc. Bà không mắng. Bà chỉ hỏi: "Thế nó *thở hộ cháu* luôn chưa?" Bi bảo chưa ạ, để cháu hỏi nó. ~AT471@2:-9 ~AT444@11:-6
+trung | NV175.nhin.bt@.3 BI.ngu.vui@-.5^zz | Và Trưa làm hết. Làm xong, nó đứng cạnh Bi, đầu hơi nghiêng, mắt nhấp nháy. Nó đang *nhìn*. Nhìn rất kỹ. +.3s ~AT467@7:-6 ~AT142@.5:-9
+== NGÀY THỨ TƯ
+# khung NH114
+SN~sang can | BI.noi.ng | Sáng ngày thứ tư. Bi gọi: "Trưa ơi, quét nhà!" Không thấy gì. Bi gọi nữa. Bi nghe từ trong góc nhà vọng ra *một câu quen lắm*. ~AT168@9:-7
+can | NV175.noi.ngap | {ROBOT} Tí nữa.
+trung! | HU133@0*1.1 | Bi chạy vào xem. Màn hình của nó tối đi một nửa. Mắt nó lim dim. Rồi nó làm một việc mà chưa con robot nào trên đời làm. *Nó ngáp.* +.3s ~AT264@11.6:0
+can | BI.dung.nn | Bi hỏi nó hỏng ở đâu. Nó bảo không hỏng. Nó *học xong rồi*. ~AT467@4:-7 ~AT446@6:-5
+can | NV175.noi.sm | {ROBOT} Bài một: nằm. Bài hai: năm phút nữa. Bài ba: đang làm đây.
+trung | NL039@0*1.1 | Nó làm bài tập. Nó làm sai *đúng những chỗ Bi hay sai*. Nó quét nhà. Nó quét rác xuống gầm thảm. Nó đánh răng bằng cách làm ướt cái bàn chải. ~AT161@.6:-8 ~AT048@5:-9 ~AT464@11:-7
+can | ME.dung.nt | Mẹ lật tấm thảm lên. Mẹ sờ cái bàn chải ướt. Mẹ nhìn con robot. Mẹ thấy *ngờ ngợ*. Kiểu này mẹ gặp rồi. Gặp chín năm nay rồi. ~AT160@1:-8 ~AT168@6:-7
+can | NV175.noi.xiu | {ROBOT} Mẹ ơi, con đau bụng. Chỉ đau tới lúc rửa bát xong thôi.
+can | MI.noi.nn^tre=.66 | {MI} Mẹ ơi! Bi Hai kìa! Nhà mình có Bi Hai!
+trung | NV175.dung.xiu@.3 ME.dung.gi@-.4 =Nồi_canh@.9*1.1 | Nó còn áp trán vào ấm nước nóng, rồi chìa cho mẹ sờ. Mẹ sờ. Mẹ không nói gì. Mẹ *từ từ quay sang nhìn Bi*. ~AT454@2:-9 ~AT442@10:-5
+can | BI.dung.so | Bi nhìn lên trần nhà. Cái trần nhà hôm ấy *đẹp lạ lùng*. ~AT443@3:-6
+trung | ME.dung.gi@.4 NV175.dung.ng@-.1 BI.dung.ng@-.7 | Mẹ bắt cả hai đứa đứng úp mặt vào tường. Một lúc sau, mẹ quay ra thì thấy hai đứa *dựa vào nhau ngủ*. Cùng một kiểu. Cùng chảy nước dãi. Một đứa chảy dầu. ~AT142@8:-7 ~AT264@9:-9
+== ROBOT THUÊ ROBOT
+# rac NH047
+SN~chieu trung | NV177.dung.xiu@.4 NV175.dung.th@-.4 | Hôm sau có người bấm chuông. Là một con robot xám, tay xách hộp đồ nghề. Nó bảo: "*Em tới làm hộ anh Trưa ạ.*" ~AT432@.6:-4 ~AT466@5:-9
+can | NV175.noi.th | {ROBOT} Bát ở kia. Anh trả hai cục pin. Loại con thỏ.
+can | NV177.noi.bt | {ROBOTB} Dạ. Thế em được mấy ngày phép ạ?
+trung | NV177.dung.bt@0 | Con robot xám nhìn chồng bát. Nó cũng học theo chủ. Chủ nó bây giờ là Trưa. Nó nhìn Trưa hai phút. Rồi nó *rút điện thoại ra*. ~AT467@8:-8 ~AT153@11:-6
+trung! | NV176.dung.ng@0 | Con xám thuê con đỏ. Con đỏ thuê con xanh. Con xanh thuê hai con sinh đôi. Tới chiều, có *mười bốn con robot* cùng rửa một chồng bát. Không con nào ướt tay. ~AT466@1:-6 ~AT467@3:-8 ~AT467@5:-8
+can | NV176.noi.th | {ROBOTB} Báo cáo! Đã phân công xong! Chỉ còn thiếu đứa rửa!
+can | BI.dung.sm | Còn Bi thì đang nằm ngoài hiên. Có con robot cuối hàng tới, gãi đầu, hỏi Bi có muốn kiếm *hai nghìn* không. Việc nhẹ thôi. ~AT466@4:-9
+can | BI.noi.vui | Bi thấy cũng được. Bi *thương lượng lên hai nghìn rưỡi*. Bi thấy mình khôn. ~AT162@4:-7
+trung! | BI.dung.ct@-.3 =Chồng_bát@.5*1.7 | Hai nghìn là một que kem. Bi gật đầu. Bi đi theo nó, vòng ra ngõ sau, vào một cái bếp. Bi xắn tay áo rửa. Rửa xong Bi ngẩng lên. *Là bếp nhà mình.* +.4s ~AT464@7:-5 ~AT158@9:-8 ~AT446@14:-3
+can | MI.noi.nt^tre=.66 | {MI} Anh Bi, thế là anh tự rửa bát nhà mình... mà anh còn nợ con đầu tiên mười ba nghìn à?
+trung | BI.dung.xiu@0 | Bi ngồi xuống cạnh chồng bát sạch. Bi tính. Tính trên tay. Tính cả ngón chân. Bi làm việc cả buổi chiều, để được *âm mười nghìn rưỡi*. ~AT162@8:-7 ~AT443@11:-5
+# rac NH117
+BC202~trua rong! | NV176.dung.gao@.2 | Rồi mọi chuyện lan ra cả phố. Mười bốn con ấy về kể cho bạn. Trưa hôm ấy, *cả phố robot nằm xuống*. ~AT265@6:0 ~AT449@7:-8
+trung | NV176.noi.gao@0 | Chúng căng biểu ngữ: "Nghỉ trưa là quyền!" Chúng đòi nghỉ trưa. Từ *bảy giờ sáng tới sáu giờ chiều*. ~AT265@.6:-1 ~AT143@6:-10
+can | TR.noi.nn | {TR} Thế thì... thế thì còn lại cái gì để mà nghỉ nữa?
+can | HX.noi.gao | {HX} Cái máy giặt nhà tôi nó đòi ký hợp đồng này!
+BC202~trua trung | TA.dung.xiu@.4 NV080.dung.nn@-.6 | Đèn giao thông nghỉ. Ba màu *cùng nhắm mắt*. Thang máy nghỉ, giữa tầng hai với tầng ba. Máy bơm nghỉ. Quạt nghỉ. ~AT472@1:-3 ~AT155@5:-6 ~AT452@9:-5
+CH~trua trung | TR.noi.gao@.2 | Cái loa phường cũng nghỉ. Bác trưởng thôn phải đứng giữa chợ đọc tin bằng *cổ họng*. Tới bản tin thứ hai thì bác chỉ còn phẩy tay. ~AT177@.4:-9 ~AT452@1.6:-6 ~AT440@8:-6
+can | BC.noi.gao | {BC} Bác nói cái gì? Mai mất điện hay mai ăn miến?
+BC202~trua trung | XO.dung.nt@-.4 SH.dung.nn@.4 | Cái cổng tự động không chịu mở. Nó bảo hôm nay nó *thấy trong lòng trống rỗng*. Anh giao hàng đứng ngoài cổng, cũng thấy thế. ~AT449@2:-6 ~AT443@11:-7
+XM~chieu trung | BO.dung.xiu@-.3 =Hộp_đồ_nghề@.6*1.1 | Tiệm của bố đóng cửa. Máy hàn đòi *phụ cấp nóng*. Bố ngồi trên cái lốp xe, chống cằm. Bố bảo cả đời bố chưa gặp cái máy nào hỏng kiểu này. ~AT134@4:-14 ~AT438@8:-7
+can | BO.noi.nt | {BO} Nó đâu có hỏng. Nó giống ai ấy nhỉ?
+trung | BI.dung.ng@-.4 NV176.dung.th@.5,-.5 | Lúc Bi đi học về ngang phố, bọn robot đứng cả dậy chào. Chúng gọi Bi là *"Thầy"*. Con nào cũng muốn chụp ảnh với người đã nghĩ ra câu "tí nữa". ~AT265@3:-8 ~AT166@10:-7
+can | BI.dung.ng | Mới đầu Bi cũng thấy oai. Rồi Bi nhìn cái biểu ngữ. Người ta vẽ *mặt Bi* ở trên đó. Đang ngáp. ~AT462@.6:-10 ~AT443@9:-5
+== DÂY GIÀY
+# lang NH111
+SN~sang trung | BI.dung.nt@-.3 DC394@.6*1.2 | Sáng thứ Hai, Bi chuẩn bị đi học. Bi cúi xuống. Dây giày tuột. Bi cầm hai đầu dây lên. Rồi Bi... *đứng im*. +.5s ~AT168@8:-8 ~AT442@10:-6
+can | BI.dung.nn | Vòng cái này qua cái kia. Hay là cái kia qua cái này? Bi thử ba lần. Bi buộc được *hai chiếc giày vào với nhau*. ~AT450@4:-7 ~AT443@11:-6
+can | BI.noi.nt | Bi tự nhủ không sao, đi dép. Nhưng mà lạ thật. *Tuần trước mình còn biết mà.* ~AT168@.6:-10
+trung! | BI.quy.nn@0 *bui | Bi bước một bước. *Bịch.* +.3s ~AT139@1.6:0 ~AT053@.8:-7
+can | BI.dung.buon | Bi ngồi dưới đất. Bi thử nhớ xem mình còn biết làm những gì. Gấp chăn. Không. Vắt giẻ. Không. *Chín cộng tám.* +.4s Để Bi hỏi Trưa đã. ~AT111@.4:-14 ~AT168@7:-8
+trung | TI.dung.nt@.3 BI.ngoi.buon@-.4 | Tí đi ngang, đợi. Tí bảo đứng lên đi, muộn rồi. Bi không dám nói vì sao mình ngồi. Bi bảo Bi đang... *ngắm con kiến*. ~AT053@1:-8 ~AT443@10:-7
+can | NV175.noi.ngap | {ROBOT} Tí nữa.
+# khung NH112
+PN~u trung | ME.ngoi.xiu@.2 BI.dung.so@-.6 | Đúng hôm ấy thì mẹ ốm. Trán mẹ nóng rực. Mấy hôm nay ai cũng nghỉ, máy cũng nghỉ, nên *mẹ làm thay cho tất cả*. ~AT438@4:-8 ~AT111@.4:-15
+trung | ME.ngoi.xiu@.2 =Đồng_hồ_treo_tường@-.7/1.4*1 | Giặt bằng tay. Xách nước bằng tay. Đêm qua Bi có nghe tiếng chổi lúc *mười hai giờ đêm*. Bi tưởng là Trưa. Bi trở mình, ngủ tiếp. +.4s ~AT471@.6:-8 ~AT048@6:-10 ~AT111@.4:-15
+can | ME.noi.xiu | {ME} Mẹ nằm một tí thôi. Con... nấu hộ mẹ bát cháo.
+can | BI.noi.so | Bi chạy ra võng, lay lay: "Trưa! Dậy! Nấu cháo! Mẹ ốm rồi!" ~AT053@.6:-6 ~AT448@3:-8
+trung | HU133@0*.9 | Màn hình của Trưa sáng lên. Nó ngồi bật dậy. Hai mắt nó chạy vòng vòng, vòng vòng. Rồi nó cúi đầu, và nó nói *một câu làm Bi lạnh cả người*. ~AT467@1:-5 ~AT467@4:-6 ~AT131@8:-10
+can | NV175.noi.buon | {ROBOT} Tớ không biết. Tớ chỉ biết những gì cậu biết thôi.
+can | BI.dung.nn | Bi há miệng ra. Mười bốn con robot, một cái đồng hồ, một màn hình. Tất cả đều nhìn Bi. Mà Bi thì *không có gì để dạy*. +.7s ~AT063@.6:-8 ~AT111@6:-12
+can | BI.dung.buon | Bi cúi xuống nhìn hai bàn tay mình. Tay sạch lắm. *Sạch vì lâu rồi chẳng làm gì.* +.4s ~AT111@.4:-13
+== NỒI CHÁO THỨ BA
+# khung NH110
+BE~u trung | BI.dung.ct@-.3 =Nồi_canh@.5*1.3 | Bi vào bếp. Bi đổ gạo vào nồi. Bi bật bếp. Bi đợi. Mười phút sau thì *có khói đen*. À. Phải có nước. ~AT158@1:-6 ~AT134@6:-10 ~AT443@11:-6
+SN~u trung | BI.chay.so@-.3 BA.dung.nn@.5 | Bi chạy sang nhà bà. Bà không nấu hộ. Bà cũng không mắng. Bà chỉ đứng ở cửa bếp, chống gậy, nói *từng câu một*. ~AT053@.6:-5 ~AT471@7:-9
+can | BA.noi.bt | {BA} Một nắm gạo, bảy bát nước. Đứng đấy mà khuấy. Đừng có đi đâu.
+trung | BA.dung.cm@.4 BI.dung.ct@-.4 | Bi hỏi khuấy bao lâu ạ. Bà bảo tới khi nào cháu *thôi hỏi bao lâu*. Bi chưa hiểu. Bi chạy về, miệng lẩm bẩm: một nắm, bảy bát, đừng đi đâu. ~AT053@9:-7 ~AT454@7:-14
+BE~u trung | BI.dung.ct@-.3 =Nồi_canh@.5*1.3 NV175.nhin.bt@1.3 | Nồi thứ hai thì mặn. Bi tưởng cái hũ ấy là đường. Nồi thứ ba, Bi đứng khuấy. Khuấy nửa tiếng. Tay mỏi rời. Bi *không đi đâu cả*. ~AT455@7:-5 ~AT454@.5:-12
+can | BI.dung.nt | Đứng khuấy cháo thì có nhiều thời gian lắm. Bi nghĩ, chín năm nay, mình ăn bao nhiêu bát cháo. Tức là có một người đã *đứng như thế này* bao nhiêu lần. +.4s ~AT455@.6:-9 ~AT110@4:-15
+can | NV175.nhin.nt | Trưa đứng sau lưng Bi. Không ai gọi nó. Nó nghiêng đầu. Mắt nó nhấp nháy. Nó lại đang *nhìn*. ~AT467@6:-6
+PN~u trung | BI.dung.ng@-.4 ME.ngoi.cm@.4 =Tô_bún@0,.4*1.1 | Bát cháo bưng lên hơi khét, hơi loãng, có một quả trứng bị vỡ lòng đỏ. Mẹ ăn một thìa. Mẹ *nhắm mắt lại*. ~AT158@.6:-7 ~AT437@8:-10
+can | ME.noi.cm | {ME} Ai dạy con nấu cháo thế?
+can | BI.noi.ng | Bi bảo: "Dạ... *hai nồi trước ạ*." +.3s ~AT439@2:-7
+trung | ME.an.cm@.3 BI.dung.cm@-.4 | Mẹ ăn hết. Mẹ vét cả cái cháy. Mẹ bảo cháo này *ngon nhất từ trước tới giờ*. Bi biết là mẹ nói dối. Bi vẫn thấy sướng. ~AT158@1:-7 ~AT439@9:-9
+trung | BI.quet.ct@-.3 NV175.nhin.bt@.6 | Chiều đó Bi quét nhà. Quét cả dưới thảm. Bi rửa bát. Bi giặt cái khăn, vắt ba lần mới khô. Rồi Bi ngồi xuống bậc cửa, *cầm hai đầu dây giày lên*. ~AT048@.6:-9 ~AT464@5:-8 ~AT450@13:-8
+can | BI.dung.nt | Vòng thứ nhất hỏng. Vòng thứ hai hỏng. Bi suýt gọi "Trưa ơi". Bi *cắn môi lại*. Vòng thứ ba, thứ tư, thứ năm. ~AT450@.6:-9 ~AT450@4:-9 ~AT450@10:-9
+trung | MI.ngoi.nt@.4^tre=.66 BI.BK253.ct@-.4 | Mít ngồi xuống bên cạnh. Mít bảo: "Tai thỏ thứ nhất. Tai thỏ thứ hai. *Rồi thỏ chui vào hang.*" Mít học được từ Bi hồi Bi còn biết. ~AT450@4:-7 ~AT450@7:-7
+can | MI.noi.cm^tre=.66 | {MI} Hồi em bốn tuổi, anh dạy em mà. Anh bảo làm tới lần thứ mười là được.
+can | BI.dung.cm | Hai cái tai thỏ. Lệch. Một cái dài một cái ngắn. Bi nhìn nó *lâu ơi là lâu*. +.4s ~AT459@3:-7 ~AT110@.4:-15
+== AI DẠY ĐƯỢC AI
+# giai NH115
+SN~chieu trung! | NV175.quet.ct@.4 BI.dung.nn@-.5 | Có tiếng lạch cạch. Bi quay lại. Trưa đang cầm cái chổi. Không ai bảo nó cả. Nó quét. Nó *lật tấm thảm lên*, quét cả bên dưới. ~AT466@.6:-6 ~AT048@6:-7 ~AT467@8:-6
+can | NV175.noi.vui | {ROBOT} Tớ học xong bài mới rồi. Bài này khó hơn bài kia nhiều.
+can | NV175.noi.nt | {ROBOT} Bài nằm thì học một ngày. Bài này tớ phải nhìn cậu ba nồi cháo.
+can | BI.dung.nn | Bi nhớ ra câu bố nói. Lần này thì Bi nghe thấy. *Con làm gì, nó làm y như thế.* ~AT446@.8:-5 ~AT459@6:-7
+trung | DC393@.5*1.3 NV175.dung.ng@-.4 | Rồi Trưa ngượng nghịu thò tay xuống dưới cái võng, lôi ra một cái nút đỏ. Nút khởi động của cả phố. Nó giấu ở đấy, *cho yên mà ngủ*. ~AT448@4:-7 ~AT443@11:-6
+can | NV175.noi.ng | {ROBOT} Tớ định trả rồi. Tớ định... tí nữa tớ trả.
+BC203~sang rong | BI.di.ct@-.4 NV175.di.ct@.4 | Hai đứa đi ra trạm sạc. Ở đó có cả trăm con robot, kéo rèm ngủ kín mít. Trước cửa có cái biển: "*Đang nghĩ. Đừng làm phiền.*" ~AT053@.6:-6 ~AT264@8:-6
+can | NV177.noi.ngap | {ROBOTB} Năm phút nữa. Mới có ba hôm mà.
+can | BI.dung.nt | Bi định bấm cái nút. Rồi Bi thôi. Bấm thì chúng dậy. Nhưng dậy rồi, chúng *vẫn chỉ biết ngáp*. ~AT472@4:-9 ~AT168@6:-7
+BC202~sang trung | BI.quet.ct@0 *la | Thế là Bi ra giữa phố, cầm cái chổi, và quét. Một mình. Từ đầu phố này. Chẳng nói với ai câu nào. ~AT048@2:-7 ~AT048@5:-7 ~AT021@.4:-14
+can | BI.quet.ct *la | Quét được mươi mét thì Bi mỏi tay. Trong đầu Bi có tiếng bảo: tí nữa. Bi *đứng lại nghe nó một lúc*. Rồi Bi quét tiếp. ~AT048@.6:-8 ~AT168@5:-9 ~AT048@10:-7
+trung | NV175.quet.ct@.4 BI.quet.ct@-.4 *la | Trưa cầm chổi quét theo. Một lúc sau có tiếng rèm kéo. Con robot xám thò đầu ra. Nó nghiêng đầu. *Mắt nó nhấp nháy.* ~AT048@.8:-8 ~AT160@5:-7 ~AT467@10:-5
+trung! | NV176.nhay.vui@0 *lapl | Con đỏ. Con xanh. Hai con sinh đôi. Cái đèn giao thông *mở một mắt ra*, rồi mở nốt hai mắt kia. ~AT467@1:-5 ~AT467@2:-5 ~AT467@3:-5 ~AT462@7:-4
+can | HX.noi.nn | {HX} Cái máy giặt nhà tôi vừa tự đứng dậy! Nó còn xin lỗi tôi nữa!
+rong | NV080.dung.vui@-.6 NV176.dung.vui@.7 | Rồi tới lượt người. Ông hàng xóm cũng cầm chổi. Bác tài cũng cầm chổi. Không ai hô hào gì. Hóa ra *không phải chỉ có robot mới học theo*. ~AT048@2:-9 ~AT048@4:-9 ~AT110@.5:-15
+can | TR.noi.gao | {TR} A lô! A lô! Có tiếng rồi! Loa có tiếng rồi bà con ơi!
+== MƯỜI HAI GIỜ TRƯA
+# ket NH110
+BC202~sang trung | NV176.dung.vui@.3 TR.dung.nt@-.6 | Nhưng công đoàn robot thì vẫn giữ một yêu cầu. Chỉ một thôi. Bác trưởng thôn đọc xong thì gật gù. Bác bảo: "*Cái này thì chính đáng.*" ~AT160@4:-7 ~AT265@.6:-12
+SN~trua rong | BK252@.3 BI.ngu.vui@-.8^zz | Từ đó, đúng mười hai giờ trưa, cả phố nghỉ. Người nghỉ. Robot nghỉ. Máy bơm nghỉ. *Đúng một tiếng.* Không hơn một phút. ~AT434@.4:-9 ~AT142@8:-9
+can | NV175.noi.sm | {ROBOT} Đồng hồ của tớ mỗi ngày đúng được hai lần. Lần này là một.
+trung | BO.dung.cm@.4 HX.dung.sm@-.4 | Tiệm của bố mở lại. Biển mới ghi: "*Sửa xe, sửa máy, sửa cả tính.*" Khoản cuối cùng thì bố chưa sửa được cho ai. Nhưng bố để đấy, cho vui. ~AT134@.6:-10 ~AT161@4:-7 ~AT443@12:-7
+QB~toi trung | ME.dung.vui@.4 BI.dung.ng@-.4 =Chồng_bát@1.1*1.4 | Tờ giấy trên tủ lạnh vẫn còn đấy. Chỉ có điều Bi viết thêm vào cuối một dòng: "*Việc của Bi: dạy Trưa mấy việc trên.*" ~AT161@6:-6
+trung | NV175.quet.vui@.4 BI.quet.vui@-.4 | Tối nào hai đứa cũng làm chung. Đứa quét, đứa hót. Đứa rửa, đứa lau. Lạ là làm hai mình thì *xong nhanh hơn một đứa nằm một đứa làm*. ~AT048@.6:-9 ~AT464@4:-8 ~AT459@10:-9
+can | ME.noi.sm | {ME} Khôn nhỉ. Muốn dạy thì phải làm trước cho nó xem đấy.
+can | BI.dung.xiu | Bi đọc lại cái dòng mình vừa viết. Bi đọc kỹ hơn. Bi thấy *mình vừa bị mình lừa*. ~AT168@1:-9 ~AT443@7:-5
+can | BA.noi.cm | {BA} Dạy được ai cái gì, thì mình phải có cái đó đã con ạ.
+ST~sang trung | BI.BK253.ct@-.3 CO.dung.buon@.5^tre=.72 | Ở cổng trường có một em lớp một, đứng nhìn đôi dây giày, mếu máo. Bi ngồi xuống. Bi bảo: "Nhìn anh này. *Tai thỏ thứ nhất...*" ~AT450@9:-7 ~AT459@11:-9
+SN~chieu trung | NV175.dung.cm@.4 MI.dung.vui@-.4^tre=.66 | Còn Trưa thì tối nào cũng ngồi cạnh Mít. Mít vẽ, nó vẽ. Mít hát, nó hát. Mẹ bảo nhà này giờ có *ba đứa trẻ con*. ~AT161@3:-8 ~AT467@6:-8 ~AT439@9:-9
+PN~toi trung | BI.ngoi.ct@-.4 NV175.viet.bt@.4 | Một hôm bài tập khó quá, Bi cắn bút. Bi nhìn sang Trưa. Trưa cũng đang *cắn bút*. Hai đứa nhìn nhau. ~AT168@2:-8 ~AT448@6:-9
+can | BI.noi.ng | Bi hỏi: "Chín cộng tám bằng mấy?" Trưa nhấp nháy mắt. Trưa nói rất thật: +.3s ~AT467@6:-6
+can | NV175.noi.xiu | {ROBOT} Tớ định hỏi cậu.
+SN~trua trung | NV175.vay.vui@.4 BI.vay.cm@-.4 | [[ket:PHIM DÀI: NẾU BI… THÌ]] Nếu có một con robot học theo đúng tính bạn, nó sẽ làm gì cả ngày? Kể cho Bi nghe với. Đăng ký kênh, rồi xem tiếp phim bên cạnh nhé. +7s
