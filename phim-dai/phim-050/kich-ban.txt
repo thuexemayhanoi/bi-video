@@ -1,0 +1,155 @@
+phim: 50
+ten: Nếu Bố Bi Nhận Sửa Phép Thuật Thì Thảm Bay Về Nhà Có Thêm Còi
+tieude: Nếu Bố Bi Nhận Sửa Phép Thuật Thì Thảm Bay Về Nhà Có Thêm Còi 🧞
+mota: Trước tiệm sửa xe máy của bố, thảm bay, đèn thần và nồi phép xếp hàng chờ. Món nào bố sửa xong cũng chạy, có điều chạy theo kiểu bố: thảm có xi nhan, đèn thần đề bằng ắc quy, nồi phép uống xăng. Rồi hội phù thủy kéo tới kiện, đúng cái đêm cả bầu trời tắt phép.
+tukhoa: thảm bay, thần đèn, phép thuật, nếu bi thì, bi đến rồi, phim hoạt hình 3d, hoạt hình hài hước, sửa xe máy, phù thủy, gương thần, hoạt hình việt nam, phim dài hoạt hình
+hashtag: #BiDenRoi #NeuBiThi #ThamBay #HoatHinh3D
+ghim: Nhà bạn có món đồ nào bố sửa xong thì chạy "một kiểu rất riêng" không? 🧞🔧
+bia: THẢM BAY/CÓ CÒI
+bia_khung: BC157 trung | BO.dung.th@-.1*1.05 DC334@.85,.1*1.3 HU102@.3,.5
+bia_lech: .23
+bia_gan: 1.15
+# mo NH031
+BC157~toi rong+ | NV142@-1.2 NV141@.4 DC336@1.4 | [[nhan:Nhân vật tưởng tượng, giọng AI]] Tám giờ tối. Trước tiệm sửa xe máy của bố Bi có một hàng khách. Một ông thần đèn. Bốn bà phù thủy. Và một cái nồi đang *tự ho*. ~AT232@10:-6
+trung | BO.quy.tinh@-.4 DC334@.6*1.3 | Bố nằm dưới gầm một tấm thảm bay. Bố thò tay ra. Bi đưa cờ lê mười hai. Bố bảo: "Không phải. *Cờ lê phép.*" ~AT429@5:-3
+can | BO.dung.th | Bố chui ra, lau tay, vỗ vỗ vào tấm thảm. Bố bảo xong rồi đấy. Giờ thì chạy êm như ru. ~AT048@4:-7
+trung! | DC334@0/.5*1.5^bay HU102@.3,-.2 | Tấm thảm rùng mình. Nó bay lên. Nó xoay một vòng rất đẹp. Rồi nó... *bấm còi*. +.6s ~AT231@7.5:1
+can | NV141.dung.nn | {DEN} Thảm của tôi... kêu bíp bíp?
+==! NẾU BỐ BI NHẬN SỬA PHÉP THUẬT/THÌ… THẢM BAY VỀ NHÀ CÓ THÊM CÒI
+== KHÁCH LẠ LÚC NỬA ĐÊM
+# vd NH116
+XM~toi trung | BO.dung.th@-.4 =Hộp_đồ_nghề@.7 | Bố của Bi sửa được mọi thứ có bánh xe. Thứ không có bánh xe thì bố *lắp thêm bánh xe*, rồi sửa. ~AT429@3:-6
+trung | HX.dung.nt@-.5 BO.dung.tinh@.5 | Ông hàng xóm có lần mang cái ti vi tới. Sửa xong, xem được đủ kênh, mỗi tội muốn chuyển kênh thì phải *bóp phanh*. ~AT155@8:-6
+can | HX.noi.nt | {HX} Nhưng mà bền. Phải công nhận là bền.
+trung | =Nồi_cơm_điện_biết_nói@-.5*1.3 =Quạt_điện@.5*1.2 | Nồi cơm nhà bà bán rau, bố sửa xong thì nấu cơm rất ngon. Lúc cơm chín, nó *rú ga* lên hai cái để báo. ~AT156@7:-3
+can | ME.dung.nt | Mẹ có lần hỏi, sao đồ qua tay bố cứ phải thành cái xe máy. Bố suy nghĩ rất nghiêm túc. Bố bảo: "Vì xe máy thì *sửa được*." ~AT442@5:-9
+XM~dem trung | BO.ngu.nguu@-.5^zz *khuya | Đêm hôm ấy trời mưa. Bố gục trên ghế. Bỗng có tiếng gõ cửa. Mà lạ lắm, tiếng gõ ấy phát ra từ *trên nóc nhà*. ~AT151@6:-1 ~AT018@.2:-14
+trung! | BO.dung.nn@-.6 DC334@.6/.6*1.3^bay *mua | Bố mở cửa. Lơ lửng trước mặt bố là một tấm thảm, rách một góc, ướt như chuột lột. Trên tấm thảm có *một ông bố cũng không quen*. ~AT149@.8:-3
+can | NV141.dung.xiu^hoi | Ông ấy màu xanh, không có chân, tỏa khói. Ông bảo xe hỏng giữa đường. Cả vùng này chỉ còn mỗi *tiệm này sáng đèn*.
+can | BO.dung.nt | Bố nhìn tấm thảm. Bố nhìn ông xanh. Bố không hỏi ông là ai. Bố hỏi: "Bao lâu rồi *chưa thay dầu*?"
+trung | NV141.dung.ng@-.5 BO.dung.nt@.5 | Ông xanh ngẩn ra. Tấm thảm này một nghìn tuổi. Một nghìn năm nay chưa ai hỏi nó câu ấy. Tấm thảm *cụp hai góc lại*, trông tủi lắm. ~AT438@9:-6
+can | BO.noi.tinh | {BO} Để đấy. Sáng mai qua lấy.
+SN~sang trung! | DC334@0/.4*1.6^bay BO.dung.th@-1.1 | Sáng hôm sau, thảm bay vù vù. Khỏe như mới. Có điều nó có thêm hai cái xi nhan, một cái đèn pha, một cái gương, và *một cái còi*. ~AT231@9:-1
+can | NV141.noi.nn | {DEN} Tôi chỉ nhờ vá cái góc rách thôi mà?
+can | BO.noi.th | {BO} Khuyến mãi. Đi đêm phải có đèn chứ.
+trung! | DC334@0/.3*1.5^bay HX.lui.nn@-.9 | Thảm bay lượn qua đầu ông hàng xóm, tới ngã rẽ thì từ từ giảm tốc, xi nhan phải, *ngoái gương nhìn sau*, rồi mới quẹo. Cả làng chưa ai lái được cẩn thận như nó. ~AT250@6:-4
+can | MI.noi.ct | {MI} Bố ơi, nó đi giật lùi nó còn kêu "xe đang lùi" nữa!
+# rac NH031
+trung | NL023@0 | Từ đó cả nhà hiểu ra một luật. Phép nào qua tay bố thì cũng chạy lại được. Nhưng nó *chạy theo kiểu bố*. ~AT178@5:-4 ~AT452@8:-7
+== PHÒNG KHÁM CỦA NHỮNG MÓN PHÉP
+# rac NH117
+BC157~chieu rong+ | NV142@-1.2 DC337@.3 DC336@1.2 | Tiếng lành đồn xa. Trong giới phép thuật, người ta rỉ tai nhau: có một ông sửa được hết, lấy *giá vá săm*. Khách kéo tới kín cả ngõ.
+can | MI.dung.nt | Mít phải ngồi bàn phát số. Số mười bảy: ủng bảy dặm bị *mòn đế*. Số mười tám: đũa phép bị cong. Số mười chín: một chú đi nhầm, chú chỉ muốn vá săm. ~AT432@4:-7
+trung | BO.dung.th@-.4 DC336@.6*1.5 | Ca đầu tiên là một cái nồi phép. Nồi bảy trăm năm tuổi, đun mãi không sôi. Bố áp tai vào nghe. Bố bảo: *nghẹt xăng gió*. ~AT440@8:-8
+trung! | DC336@0*1.8 HU102@.1,.5 BO.dung.gao@-1.1 | Bố lắp cho nó cái bình con. Giật nổ. *Phành phành phành!* Nồi sôi ùng ục. Thuốc phép ra lò, thơm mùi hoa hồng, *pha chút mùi cây xăng*. ~AT232@3:0 ~AT454@6:-6
+can | NV142.noi.nn | {PTY} Nồi của tôi... uống xăng ạ?
+can | BO.noi.th | {BO} Hai lít nấu được ba mẻ. Tiết kiệm lắm.
+can | NV142.dung.ng | Bà phù thủy hỏi, thế lỡ hết xăng giữa rừng thì làm sao. Bố chỉ vào hông nồi. Ở đấy bố đã treo sẵn *một chai dự phòng*. ~AT435@8:-7
+trung | DC337@.3*1.5 TI.dapxe.gao@-.7 | Ca thứ hai là cây chổi bay hết phép. Bố không có phép để bơm. Bố lắp cho nó *bàn đạp*. Muốn bay thì đạp. Đạp càng nhanh bay càng cao. ~AT432@11:-3
+can | NV142.dung.xiu@0 | Bà phù thủy chủ cây chổi đạp thử một vòng quanh làng. Về tới nơi thì bà *sụt mất hai cân*. Bà bảo ưng. Các bà khác cũng đặt mỗi người một cây.
+trung | =Gậy_phép@.4*2 BO.dung.tinh@-.6 | Có một cây đũa phép cứ vẩy là lệch. Muốn biến ra hoa thì lại ra mưa. Bố kẹp nó vào ê tô, nắn cho thẳng, rồi *lắp giảm xóc*. Từ đó vẩy êm hẳn. ~AT429@7:-4 ~AT178@11:-7
+trung | NV143@.2*1.3 BO.dung.nt@-.8 | Ca thứ ba là một tấm gương thần. Gương này hỏi gì cũng nói thật. Nó bị mờ. Bố lấy giẻ lau xe lau cho nó, *lau rất kỹ*. ~AT438@8:-8
+can | ME.noi.ct | {ME} Gương kia ngự ở trên tường! Ai nấu bún ngon nhất vùng này?
+can | NV143*1.2 | {GUONG} Bún thì ngon. Nhưng sáng nay chồng bà ăn hai bát phở.
+trung! | ME.dung.gi@-.5^lua BO.lui.so@.6 | Cả nhà im phăng phắc. Hóa ra lau xong thì gương vẫn nói thật. Có điều nó *chỉ nói thật về bố*. ~AT442@.4:-2 ~AT350@3:-8
+can | NV143*1.2 | {GUONG} Quán phở đầu chợ. Có thêm quẩy.
+can | BO.noi.xiu | {BO} Cái này... anh sửa chưa xong.
+can | ME.noi.gi | {ME} Không. Cái này anh sửa xong rồi đấy. Sửa tốt lắm.
+trung | NV143@.6*1.2 BO.dung.xiu@-.5 | Bà chủ gương hỏi: ai đẹp nhất trần gian? Gương trả lời: "Ông thợ sửa xe hôm qua *làm mất cờ lê mười*, ông bảo tại con." ~AT444@9:-4
+can | BI.dung.gi | Bi đang đi tìm cái cờ lê ấy từ hôm qua. Bi *từ từ quay lại nhìn bố*. ~AT446@4:-5
+== THẦN ĐÈN ĐÒI BẢO HÀNH
+# rac NH117
+BC157~toi trung | NV141.dung.gi@-.5 DC335@.7*1.4 | Rồi ông thần đèn quay lại. Lần này ông cầm theo cái đèn. Ông bảo ông ngủ trong ấy một nghìn năm, giờ *không ra được nữa*. Kẹt nắp.
+trung | BO.dung.tinh@-.5 DC335@.6*1.5 | Bố xem một lúc. Bố lắc đầu. Bố bảo cọ cọ mà thần hiện ra là *đời cũ lắm rồi*. Đời mới người ta dùng đề. ~AT429@6:-5
+trung! | DC335@0*1.8 HU102@.1,.4 | Thế là đèn thần có bình ắc quy mười hai vôn. Ai muốn gọi thần thì khỏi cọ. *Bấm nút đề.* Xịch xịch xịch... phụt! ~AT228@8:-3
+can | NV141.noi.ng | {DEN} Oai nhỉ... Nhưng mà... hơi rung.
+can | BI.dung.sm | Bi xin bấm thử. Bi được ba điều ước! Bi nghĩ ngay ra điều đầu tiên: Bi muốn *một núi kem*.
+trung! | NV141.dung.th@.3 BI.dung.vui@-.7 HU102@.4,.3 | Ông thần đèn vung tay. Phép lóe lên. *Bùm!* Trước mặt Bi hiện ra... một núi *săm xe*. ~AT178@4:-2 ~AT183@5:-3
+can | MI.dung.xiu | Mít ngồi xuống, cầm lên một cái, ngửi ngửi. Mít bảo cái này *mùi dâu*. Hóa ra phép vẫn còn sót lại một tí. ~AT469@8:-8
+can | NV141.noi.nn | {DEN} Ơ kìa! Tôi ước kem mà? Sao ra săm?
+can | BO.noi.nt | {BO} Săm tốt đấy. Để đấy cho bố.
+can | BI.dung.xiu | Bi ước cái thứ hai. Bi muốn khỏi phải làm bài tập. *Bùm!* Trên bàn hiện ra quyển vở, làm xong hết rồi. Bằng *chữ của bố*. Sai năm bài trong sáu bài. ~AT178@4:-3 ~AT166@11:-5
+LH~sang can | TN.noi.nn | {TN} Bi này. Vì sao hai mươi ba cộng năm lại bằng... một cái bu-gi?
+BC157~toi trung | NV141.dung.gi@.5 BO.dung.tinh@-.5 | Ông thần đèn nổi giận. Ông đòi bảo hành. Bố lấy ra một tờ giấy nhàu. Trên giấy có ghi: "Bảo hành trọn đời. *Của thợ.*" ~AT160@7:-5
+can | NV141.dung.nt | Ông thần đèn nhẩm tính. Ông sống được mười nghìn năm. Bố thì năm nay bốn mươi. Ông bảo thế thì *ông thiệt quá*.
+can | BO.noi.tinh | {BO} Thế thì bác phải mong tôi sống lâu.
+can | NV141.dung.cm | Ông thần đèn im lặng khá lâu. Từ trước tới giờ ai cũng nhờ ông cho sống lâu. Chưa ai bảo ông *mong hộ* bao giờ. ~AT459@7:-6 +.4s
+== GIẤY TRIỆU TẬP
+# khung NH114
+XM~sang trung! | BO.dung.nn@-.4 =Loa_giấy@.6*1.5 | Một buổi sáng có con ngỗng đội mũ bay vào tiệm, thả xuống một tờ giấy triệu tập. Tờ giấy *tự cuộn lại thành cái loa*. ~AT463@2:-4 ~AT160@8:-2
+can | NV142.noi.gao^song | {PTY} Ông thợ sửa xe! Mời ông ra hầu tòa!
+can | ME.noi.so | {ME} Anh! Anh lại vặn thừa con ốc nào của người ta rồi?
+BC159~toi rong+ | NV142@0,-1.4 | Hội phù thủy họp phiên đặc biệt. Đèn chùm tự thắp. Ghế tự xếp. Ngồi giữa là bà chánh án, mũ của bà cao tới mức *phải khoét trần nhà*. ~AT471@8:-3
+trung | BO.dung.so@-.3 BI.dung.so@.3 MI.dung.nt@.8 | Bố đứng ở giữa, tay vẫn cầm cái giẻ. Bi với Mít đứng hai bên. Bố thì thầm: "Đứng thẳng lên con. *Người ta nhìn.*"
+can | NV142.noi.gi | {PTY} Nguyên đơn thứ nhất! Cây chổi có bàn đạp!
+trung | DC337@.5*1.4 NV142.dung.gi@-.6 | Bà phù thủy kể: bà bay đi dự tiệc, tới nơi thì mồ hôi ướt sũng, *phải xin đi tắm trước*. Người ta tưởng bà đi thi thể thao.
+trung | DC334@.5*1.4 NV142.dung.gi@-.6 | Nguyên đơn thứ ba là chủ cũ của tấm thảm. Ông ấy kể: đang bay qua đầu nhà vua thì thảm *bấm còi*. Nhà vua giật mình, rơi mất vương miện. ~AT231@8:-3
+trung | DC336@.5*1.4 NV142.dung.gi@-.6 | Nguyên đơn thứ hai: nồi phép. Nó nấu ra thuốc tàng hình, uống vào thì tàng hình thật. Nhưng ai cũng biết mình ở đâu, vì *mùi xăng*. ~AT452@9:-7
+trung | NV143@.3*1.4 BO.dung.xiu@-.7 | Tới lượt nhân chứng. Bà chánh án hỏi gương thần: "Bị cáo có cố ý làm hỏng phép không?" Cả phòng xử *nín thở*. ~AT464@.5:-14 ~AT164@8:-7
+can | BO.dung.so | Bi nhìn gương. Mít nhìn gương. Mẹ thì nhắm mắt lại, lẩm bẩm: "Đừng nói chuyện phở. *Đừng nói chuyện phở.*" ~AT438@8:-9
+can | NV143*1.2 | {GUONG} Không. Đêm nào ông ấy cũng thức tới hai giờ để sửa.
+can | NV143*1.2 | {GUONG} Có hôm ông ấy còn xin lỗi cái thảm.
+can | BO.dung.ng | Tai bố đỏ lên. Bố vò cái giẻ. Bi không biết chuyện ấy. *Chẳng ai biết chuyện ấy cả.* +.5s ~AT457@5:-7
+can | NV142.noi.gi | {PTY} Chăm chỉ không phải là lý do! Phép phải ra phép!
+trung | NV142.dung.gi@-.4 BO.dung.buon@.6 | Bà chánh án đọc bản án. Từ nay cấm bố đụng vào đồ phép. Và bố phải trả mọi món *về đúng như cũ*. Hạn chót: nửa đêm nay. ~AT471@3:-2
+can | BO.noi.buon | {BO} Thưa tòa... như cũ thì tôi không biết làm. Tôi chỉ biết làm cho nó chạy.
+can | NV142.noi.nt | {PTY} Chạy thôi thì chưa đủ. Bế mạc phiên tòa!
+BC157~dem trung | BO.dung.buon@-.4 DC334@.6 *khuya | Về tới tiệm, bố ngồi nhìn tấm thảm. Bố tháo cái còi ra. Tấm thảm *lắc đầu*. Bố tháo đèn pha. Tấm thảm quấn chặt lấy tay bố. ~AT438@9:-7
+can | BI.dung.buon | Bi bảo: "Bố ơi, con thấy nó thích kêu bíp bíp mà." Bố nói: "Nó thích thì cũng không được. *Người ta cần đồ của người ta.*" ~AT111@.5:-16
+== TRỜI TẮT PHÉP
+# khung NH112
+BC158~dem rong+ | NV142@0/1^bay | Mười một giờ đêm. Trời đầy sao băng, đầy phù thủy bay đi họp hội cuối năm. Bên dưới là biển. Bên trên là trăng. *Đông như giờ tan tầm.*
+trung! | HU103@0 NV142.dung.nn@.9 | Bỗng có một tiếng *phụt*. Rất khẽ. Như có ai rút phích cắm. Rồi từng ngôi sao tắt. Từng cây đũa tắt. ~AT472@1.5:0
+rong! | HU103@.6 NV142.nga.gao@0/1^bay *gio | Phép của cả vùng *hết sạch*! Chổi cắm đầu xuống. Quả cầu pha lê thành quả bóng nhựa. Bảy mươi hai phù thủy treo lơ lửng trên một đám mây, đám mây thì đang mỏng dần. ~AT446@2:-2 ~AT208@6:-4
+trung! | =Quả_bóng_đá@.5/.9 NV142.nga.nn@-.5/1^bay *gio | Có bà đang đọc dở câu thần chú, đọc tới chữ cuối cùng thì *quên mất vần*. Có bà vẩy đũa ba lần, chỉ ra được một tiếng "tịt". ~AT443@8:-4
+can | NV142.noi.gao^song | {PTY} Cứu với! Có ai không! Phép ai còn thì đưa đây!
+can nen=AT410 | NV141.dung.so | Ông thần đèn cũng tắt. Ông chỉ còn là một ông bác màu xanh, không có chân, *đứng cũng không đứng được*. ~AT443@5:-4
+XM~dem trung | NV143@.5*1.2 BO.dung.nn@-.5 | Ở tiệm, tấm gương mờ hẳn đi. Nó cố nói một câu cuối cùng: "Trên trời... có người... *đang rơi*." Rồi nó thành cái gương thường. ~AT446@9:-5
+can | MI.noi.so | {MI} Bố ơi! Trên kia toàn người là người!
+can | BO.dung.gi | Bố chạy ra sân. Bố nhìn lên. Rồi bố quay lại nhìn mấy món đồ trong tiệm. Tất cả đều im. Đồ phép mà, *hết phép là hết*. ~AT168@6:-6
+trung! | DC334@0*1.6 HU102@.4,.2 | Phành... Bi quay lại. Phành phành... Tấm thảm rùng mình một cái. *Bành bạch bành bạch!* Đèn pha sáng lên! ~AT228@.6:-3 ~AT229@7:-1
+can | BI.noi.gao^song | Bi hét lên: "Bố ơi! Nó chạy bằng xăng mà! Nó *đâu cần phép*!" ~AT445@.3:-8
+# giai NH115
+trung! | BO.dung.gao@-.5 DC334@.5/.2*1.5^bay DC337@1.2 | Đúng rồi! Phép thì tắt, chứ *xăng thì không tắt*! Bố nhảy lên thảm. Tí với Tèo nhảy lên chổi đạp. Mẹ ôm cái nồi, trong nồi còn hai lít! ~AT462@5:-6
+can | ME.noi.gao | {ME} Đi! Lái cẩn thận! Nhớ bật xi nhan!
+rong! nen=AT413 | BO.ngoi.gao@0/.9^bay DC334@0/.8*1.5^bay HU102@-.7,.6 *gio | Tấm thảm lao vút qua ngọn tre, qua mái đình, qua mây. Phía sau nó là một vệt khói, *nửa xanh nửa đen*. ~AT179@.5:-2 ~AT231@8:-2
+trung! | TI.dapxe.gao@-.5/.8^bay TE.dapxe.gao@.5/.8^bay *gio | Tí với Tèo đạp chổi theo sau, lưỡi thè ra. Tèo hét: "Lên dốc rồi!" Tí hỏi: "Trên trời *làm gì có dốc*?" Tèo bảo: "Có! Tao đang đạp đây!" ~AT432@1:-5
+# gay NH113
+rong! | NV142.nga.gao@0/1^bay DC334@-1.2/.6*1.4^bay | Đám mây vỡ! Bảy mươi hai phù thủy rơi như mưa. Bố bẻ lái sang trái, *nháy xi nhan trái*. Đỡ được ba bà. Sang phải, nháy xi nhan phải. Đỡ được năm bà! ~AT250@6:-4 ~AT208@.4:-4
+can | NV142.noi.nn | {PTY} Ông... ông còn nháy đèn làm gì? Đang rơi mà!
+can | BO.noi.tinh | {BO} Rẽ thì phải xin đường.
+can | NV142.dung.nn^bay | Bà phù thủy định cãi. Nhưng bà nhìn xuống dưới, thấy còn rất xa mới tới đất. Bà *thắt cái dây an toàn vào*. ~AT149@8:-9
+trung! | DC336@0/.7*1.6^bay ME.dung.gao@-.9/.7^bay HU102@.3,.9 | Nồi phép phành phạch bay lên, bụng to, sức khỏe, *chở một lúc hai mươi bà*. Mẹ đứng ở miệng nồi, thu vé: "Ai xuống bến đầu làng nào?" ~AT232@2:-1 ~AT193@8:-5
+can | TE.noi.gao^song | {TE} Còn chỗ! Còn chỗ! Bà nào nhẹ thì ngồi sau chổi cháu!
+trung! | TI.dapxe.gao@-.4/.8^bay NV142.ngoi.so@.4/.9^bay *gio | Tí chở hai bà, đạp cong cả lưng. Một bà ngồi sau vỗ vỗ vai Tí: "*Cố lên cháu!* Ngày xưa bà đi thi cũng hết phép giữa đường, chẳng ai chở." ~AT432@2:-4
+trung! | NV141.nga.gao@.5/1^bay BI.dung.gao@-.5/.8^bay DC335@-.2/.9 | Còn ông thần đèn! Ông rơi thẳng xuống biển. Bi ôm cái đèn, nhoài người ra, *bấm nút đề*. Xịch xịch... không nổ. Bấm nữa. Xịch xịch xịch... ~AT228@6:-2
+trung! | HU102@0/.6 NV141.dung.nn@.3/.6^bay DC335@-.4/.6*1.3 | *Phụt!* Ắc quy mười hai vôn hút ông vào đèn một cái *gọn lỏn*. Từ trong đèn có tiếng nói ra: "Ơ... sao trong này lại *có quạt máy*?" ~AT452@.2:0 ~AT437@7:-14
+can | BO.noi.th | {BO} Lắp thêm đấy. Ngủ cho mát.
+trung nen=AT413 | BO.dung.nt@-.4/.8^bay DC334@.3/.6*1.4^bay | Bố đếm. Bảy mươi. Bảy mươi mốt. Thiếu một bà. Bố quay đầu thảm lại, chui vào giữa đám mây tối om, *bật đèn pha*. ~AT250@9:-7
+trung! nen=AT413 | NV142.dung.xiu@.3/.9^bay HU102@-.5,.5 | Bà cuối cùng là bà chánh án. Bà bám vào đuôi một con diều, mũ thì bẹp dúm, tóc thì dựng ngược. Bà nhìn thấy *đèn pha*, bà bật khóc. ~AT146@9:-9
+can | BO.noi.tinh | {BO} Mời tòa lên xe ạ.
+rong+ | DC334@-.6/.8*1.4^bay DC336@.7/.7*1.4^bay HU102@0,.7 *sao | Đêm hôm ấy, ai nhìn lên trời cũng thấy một đoàn xe lạ. Không có một ngôi sao nào. Chỉ có đèn pha, xi nhan, và *tiếng còi bíp bíp chào nhau*. ~AT231@7:-3 ~AT433@9:-6
+== PHIÊN TÒA THỨ HAI
+# ket NH110
+BC157~sang rong+ | NV142.ngoi.bn@0 ME.dung.vui@-1.2 | Sáng ra, bảy mươi hai phù thủy ngồi kín tiệm sửa xe, quấn chăn, *húp bún*. Trong bún hôm ấy có rất nhiều hành. Mẹ bảo vừa rơi từ trên trời xuống thì phải ăn cho ấm. ~AT158@4:-4
+can | NV142.noi.ct | {PTY} Cho xin thêm bát nữa. Không hành thì... thôi, có hành cũng được.
+can | NV142.dung.ng | Bà chánh án đặt bát xuống. Bà tháo cái mũ cao ra. Không có mũ thì bà *thấp hơn Mít một tí*. Bà hắng giọng. ~AT440@9:-5
+can | NV142.noi.nt | {PTY} Tòa... tòa mở lại phiên hôm qua.
+trung | BO.dung.so@-.5 NV142.dung.nt@.5 | Bố lại đứng thẳng lên. Bố thú nhận: qua nửa đêm rồi, mà bố *chưa trả được món nào về như cũ*. ~AT442@8:-9
+can | NV142.noi.nt | {PTY} Phép của chúng tôi đẹp. Đẹp tới mức hỏng một cái là chết cứng.
+can | NV142.noi.cm | {PTY} Còn của ông thì xấu. Nhưng nó biết đường về nhà.
+can | NV142.dung.ct | Bà gõ cái muôi xuống bàn, vì *quên mang búa*. Bà tuyên án: cho giữ nguyên còi! Cả tiệm vỗ tay. Tấm thảm bấm còi *ba tiếng*. ~AT471@5:-2 ~AT145@7:-3 ~AT231@9:-2
+BC157~chieu trung | NV141.dung.th@-.5 BO.dung.nt@.5 DC335@1.1 | Tới chiều thì phép có lại. Ông thần đèn thổi khói phù phù, khỏe như xưa. Bố bảo: "Để tôi *tháo cái ắc quy ra trả bác*." ~AT167@4:-6
+can | NV141.noi.so | {DEN} Đừng! Bác cứ để đấy cho em!
+can | NV141.dung.cm | Ông bảo một nghìn năm nay ai cọ thì ông mới được ra. Từ hôm có cái nút, tối nào ông cũng *tự đề, tự ra ngoài hóng mát*. ~AT459@8:-7
+can | BO.noi.nt | {BO} Thế nhớ sạc nhé. Để cạn bình là hỏng ắc quy đấy.
+trung | BI.dung.sm@-.5 NV141.dung.ct@.5 | Bi sực nhớ: Bi còn một điều ước! Bi nghĩ rất lâu. Bi nhìn cái tay bố, *dầu mỡ dính tới khuỷu*. Bi ghé tai ông thần đèn. ~AT470@9:-8
+can | NV141.dung.nn | Ông thần đèn hỏi lại: "Chắc không? Chỉ thế thôi à?" Bi gật. Phép lóe lên một cái nhỏ xíu. Trên bàn hiện ra... *cái cờ lê mười*. ~AT178@8:-3
+can | BO.dung.cm | Bố cầm nó lên. Bố nhìn Bi. Bố bảo: "À... Hôm nọ bố bảo tại con. *Là tại bố đấy.*" +.7s ~AT457@8:-6
+trung | NV143@.6*1.3 BO.dung.ng@-.5 BI.dung.ct@-.1 | Tấm gương thần đứng trong góc hắng giọng. Bố giật mình: "Lại gì nữa?" Gương bảo: "Không. Tôi chỉ xác nhận là *ông ấy nói thật*." ~AT440@3:-4
+can | NV143*1.2 | {GUONG} Với lại sáng nay lại phở. Hai bát.
+trung! | ME.chay.gi@-.6 BO.chay.so@.6 *bui | Phép có thể tắt. Chứ mẹ thì *không bao giờ tắt*. ~AT138@.8:-2 ~AT443@4:-5
+trung | BO.dung.xiu@-.4 =Chồng_bát@.6*1.3 | Tối hôm đó bố rửa bát. Bố rửa được một lúc thì cái chậu *nổ máy*. Bố bảo bố đâu có động gì vào nó. ~AT229@7:-5 ~AT158@2:-6
+SN~chieu trung | BO.dung.th@-.4 DC334@.6*1.3 | Từ đó tiệm có thêm một tấm biển. Biển viết: "Nhận sửa phép. Sửa xong *không giống lúc đầu*. Nhưng chạy." ~AT429@4:-7
+can | BO.noi.cm | {BO} Hỏng theo kiểu của mình thì cũng là một kiểu chạy con ạ.
+trung | BI.vay.vui@-.5 DC334@.6/.4*1.4^bay | [[ket:PHIM DÀI: NẾU BI… THÌ]] Nhà bạn có món nào bố sửa xong thì chạy một kiểu rất riêng không? Kể cho Bi với. Đăng ký kênh, rồi xem tiếp phim bên cạnh nhé. +7s
