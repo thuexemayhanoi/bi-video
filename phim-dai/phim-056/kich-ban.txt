@@ -1,0 +1,155 @@
+phim: 56
+ten: Nếu Bi Nuôi Khủng Long Thì Cả Chợ Họp Dưới Bụng Nó
+tieude: Nếu Bi Nuôi Khủng Long Thì Cả Chợ Họp Dưới Bụng Nó 🦕
+mota: Bi đào khoai, đào nhầm lên một quả trứng khủng long. Nó nở, nó gọi Bi là mẹ, rồi một ngày nó ăn hết một vườn cây. Làng trụi hết bóng mát, cả chợ phải dọn vào họp dưới bụng nó. Tới mùa hạn, người ta muốn đem nó đi. Nhưng nó đã kịp để lại cho làng một thứ.
+tukhoa: khủng long hài, nuôi khủng long, nếu bi thì, bi đến rồi, phim hoạt hình 3d, hoạt hình hài hước, chuyện làng, trồng cây, hoạt hình việt nam, phim dài hoạt hình, giả tưởng, thú cưng
+hashtag: #BiDenRoi #NeuBiThi #KhungLong #HoatHinh3D
+ghim: Nếu nhà bạn có một con khủng long hiền, bạn sẽ nhờ nó làm việc gì đầu tiên? 🦕🌳
+bia: KHỦNG LONG/CHE CHỢ
+bia_khung: BC199~sang rong | SV047@.3,-.6*1.9 BI.dung.vui@-.7,.4*1.2
+bia_lech: .23
+bia_gan: 1.1
+# mo NH045
+LH~sang rong | TN.noi.bt@-.6 SV047@.7,-1.1*.9 | [[nhan:Nhân vật tưởng tượng, giọng AI]] Thầy Nghiêm đang giảng bài thì có một cái đầu *thò vào cửa sổ*. ~AT130@.4:-8 ~AT149@4:-8
+trung | SV047@.2,-.7*1.1 TN.dung.nn@-.7 | Cái đầu to bằng cái bàn giáo viên. Nó nhìn thầy. Nó nhìn cả lớp. Nó nhìn lên tường. Rồi nó *há miệng ra*. ~AT063@.6:-10
+trung! | DC390@0*1.2 | *Rào rào rào.* +.5s ~AT260@.1:1
+can | TN.dung.nt | Thầy Nghiêm bước tới xem cái thời khóa biểu. Thầy đẩy kính lên. ~AT471@3:-8
+can | TN.noi.bt | {TN} Nó ăn mất thứ Năm rồi.
+can | TI.noi.nn | {TI} Thầy ơi, thế là... tuần này không có thứ Năm ạ?
+trung! | NV082.nhay.vui@0 | Cả lớp im một giây. Rồi cả lớp *nhảy lên bàn*. ~AT442@.3:-6 ~AT143@2.4:1 ~AT145@3:-2
+==! NẾU BI NUÔI KHỦNG LONG/THÌ… CẢ CHỢ HỌP DƯỚI BỤNG NÓ
+== CỦ KHOAI BIẾT KÊU
+# vd NH045
+BC088~chieu trung | BI.BK191.vui@-.3 =Xẻng@.5*1.2 | Hai tháng trước, Bi ra ruộng đào khoai. Đào được củ thứ ba thì cái xẻng kêu *cộp*. ~AT048@2:-8 ~AT471@5:-2
+trung! | DC387@.2*1.3 BI.dung.nn@-.7 | Củ khoai này to bằng cái chum. Màu xanh. Có đốm. Bi gõ một cái. Bên trong *gõ lại một cái*. +.3s ~AT151@5:-5 ~AT151@7.4:-2
+can | BI.noi.nn | Bi nghĩ hay là khoai có sâu. Bi ghé miệng vào, hỏi: "Ai đấy?" Bên trong im một lúc, rồi *gõ hai cái*. ~AT151@8:-3 ~AT151@8.5:-3 ~AT443@9.4:-8
+SN~chieu trung | ME.dung.vui@.4 DC387@-.4*1.2 | Bi lăn nó về nhà. Mẹ đi một vòng quanh quả trứng. Mẹ không hỏi trứng con gì. Mẹ hỏi một câu *thực tế hơn nhiều*. ~AT465@1:-6
+can | ME.noi.nt | {ME} Cái này ốp la được bao nhiêu người ăn nhỉ?
+can | BO.noi.sm | {BO} Để anh đi mượn cái chảo của đình.
+trung | BI.ngoi.so@0 DC387@.6*1 | Bi ôm chặt quả trứng. Bi bảo mẹ cho con *ấp thử một đêm*. Bi quấn chăn cho nó. Bi ngồi lên trên. Và Bi, đương nhiên, ngủ quên. ~AT439@1:-9 ~AT142@11:-7
+trung | MI.dung.nt@.5^tre=.66 BI.ngu.vui@-.3^zz | Nửa đêm Mít dậy uống nước, thấy anh mình ngồi ngủ trên một quả trứng to đùng, miệng còn kêu *cục cục*. Mít nghĩ một lúc. Mít đi ngủ tiếp. ~AT141@.6:-10 ~AT443@10:-6
+PN~sang trung! | SV046@0*1.3 *lapl | *Rắc.* Sáng ra có cái gì ươn ướt liếm vào mũi Bi. ~AT448@.2:-1 ~AT464@3:-6 ~AT076@1.6:-12
+can | SV046@0*1.8 | Một con khủng long. Bé bằng con mèo. Trên đầu còn đội nửa cái vỏ trứng. Nó nhìn Bi. Nó kêu một tiếng. Bi *dịch được ngay*. ~AT167@6:-6 ~AT261@8:-14
+can | BI.noi.nn | Bi quay sang mẹ: "Mẹ ơi. Nó gọi con là... *mẹ*." +.3s ~AT443@4:-5
+can | ME.dung.xiu | Mẹ ngồi phịch xuống. Mẹ chưa kịp già đã *lên chức bà*. ~AT139@.6:-6 ~AT444@5:-6
+trung | MI.dung.vui@-.4^tre=.66 SV046@.4*1.1 | Mít đặt tên cho nó là *Su Su*. Vì nó xanh, và vì nó sần sùi. Bố bảo tên ấy hay. Ăn vào mát. ~AT469@3:-7
+can | BA.noi.cm | {BA} Cổ dài thế kia thì khéo cảm lạnh. Để bà đan cho nó cái khăn.
+trung | BA.dung.xiu@0 | Bà đan. Một cuộn len. Năm cuộn len. Tới cuộn thứ mười hai thì *Su Su lại dài thêm một khúc nữa*. Bà bảo thôi, để bà đan áo cho cái cột đình. ~AT018@2:-9 ~AT443@11:-6
+can | MI.noi.th^tre=.66 | {MI} Su Su! Ngồi! Su Su! Bắt tay! ... Mẹ ơi, nó ăn mất cái khăn mặt rồi!
+trung | BI.dung.sm@-.4 SV046@.5*1.2 | Bi làm mẹ thì cũng ra dáng lắm. Bi dặn nó đi chơi phải xin phép. Ăn xong phải lau miệng. Nói tới đâu, Bi *giật mình tới đó*. Vì nghe giống mẹ quá. ~AT440@.5:-12 ~AT444@12:-6
+can | ME.dung.sm | Mẹ đứng ở cửa bếp nghe hết. Mẹ *không nói gì, chỉ cười*. Đời có những lúc sướng như thế. ~AT469@4:-7
+== MỘT NGÀY MỘT VƯỜN
+# rac NH117
+SN~sang trung | NL037@0*1.2 | Bữa đầu tiên, Su Su ăn hết một mớ rau muống. Bữa thứ hai, hết *luống rau muống*. Bữa thứ ba, hết luống, hết cả cái giàn. ~AT260@1:-3 ~AT260@7:-3
+trung | SV046@.4*1.6 %Tương,_chó_của_Bi@-.5 | Tuần thứ nhất, nó bằng Tương. Tương dắt nó đi chơi, dạy nó *sủa vào người đưa thư*. ~AT062@3:-6 ~AT261@7:-12
+can | SH.noi.so | {NAM} Nhà này... nuôi chó giống gì lạ thế ạ?
+rong | SV047@.4,-.4*.9 BI.dung.nn@-.7 | Tuần thứ hai, nó bằng con trâu. Tuần thứ ba, nó *bằng cái nhà*. Tương vẫn dắt nó đi chơi. Tương nghĩ mình dạy khéo. ~AT130@5:-8 ~AT443@10:-6
+trung | SV047@.4,-.4*1.1 ME.dung.so@-.7 | Tắm cho nó thì cần sáu cái chổi, bốn cái thang, và nửa cái ao. Tắm xong, nó *rùng mình một cái*. Thế là cả làng cũng được tắm. ~AT464@3:-4 ~AT021@9:-3 ~AT464@10:-1
+NB~dem trung | BO.ngu.xiu@0^zz *rung | Ban đêm nó ngáy. Nó ngáy một cái, bát trong chạn đi *ba phân sang bên phải*. Tới sáng thì cái chạn nhà Bi ở ngoài sân. ~AT142@.6:1 ~AT158@4:-4 ~AT044@.6:-6
+SN~sang trung | %Gà_trống_và_gà_mái@-.5 SV047@.6,-.5*1.1 | Nó to thế, mà nó sợ đúng một thứ. Nó sợ *con gà trống nhà ông nội*. Gà gáy một tiếng là nó chui đầu vào chuồng lợn. ~AT076@4:-3 ~AT130@7:-6
+can | BI.dung.nn | [[so:Khủng long cổ dài nặng 70 tấn/GẦN 400 KG LÁ KHÔ/mỗi ngày, tính theo mức cao nhất/Nguồn: Hummel và cộng sự, 2008]] Cô giáo bảo loài cổ dài ngày xưa ăn khỏe lắm. Bi về nhìn cái vườn. Bi thấy *khoa học nói đúng*. ~AT168@8:-9
+DL~sang rong | SV047@.2,-.8*1.4 HX.dung.gi@-.8 *la | Nó ăn cây ổi. Nó ăn cây xoan. Nó ăn cả hàng cây cảnh ông hàng xóm uốn *mười hai năm*. Nó ăn rất lễ phép. Ăn xong nó cúi đầu. ~AT260@1:-1 ~AT034@.5:-8
+can | HX.noi.gao^song | {HX} Con rồng của tôi! Con phượng của tôi! Nó ăn cả con phượng rồi!
+can | HX.dung.gi | Con rồng với con phượng là hai cái cây. Ông tỉa từ hồi *Bi còn chưa ra đời*. Ông nhìn hai cái gốc. Ông không nói thêm được câu nào. ~AT438@10:-7
+trung | BO.dung.ng@-.4 HX.dung.gi@.4 | Bố sang xin lỗi, mang theo nải chuối. Đi được nửa đường thì nải chuối *biến mất trong không khí*. Từ phía trên có tiếng nhai. ~AT260@8:-2
+DL~sang trung | DC389@.1*1.5 BI.dung.xiu@-.8 | Mà ăn vào thì phải... Sáng nào ngoài đầu làng cũng có thêm *một quả đồi nhỏ*. Còn ấm. ~AT044@3:-4 ~AT452@5:-6 ~AT443@8:-6
+can | BI.noi.xiu | Mẹ đưa cho Bi cái xẻng. Mẹ bảo: "Con là mẹ nó. *Thì con đi mà xúc.*" ~AT444@6:-6
+trung | BI.cui.xiu@-.3 DC389@.6*1.2 | Bi xúc từ sáng tới trưa. Xúc xong quay lại thì Su Su vừa ăn trưa xong. Bi hiểu vì sao hồi Bi bé, mẹ hay *ngồi thở dài một mình*. ~AT048@1:-7 ~AT438@12:-7
+BC199~sang rong | TR.dung.nn@.3 | Tới cuối tháng, bác trưởng thôn đi một vòng quanh làng. Bác nhìn trái. Bác nhìn phải. Cả làng *không còn một cái lá nào*. ~AT053@1:-9 ~AT021@8:-9
+can | TR.noi.xiu | {TR} Nhìn từ đây thấy được cả huyện bên cạnh.
+can | HX.noi.nt | {HX} Huyện bên cạnh họ cũng đang nhìn mình kìa bác.
+== CHỢ DƯỚI BỤNG
+# rac NH045
+BC199~trua trung | NV080.dung.xiu@0 | Không còn cây thì không còn bóng mát. Mà tháng Sáu thì nắng *nứt cả gạch*. Bà bán cá ngồi một lúc, cá chín một mặt. ~AT394@.4:-18 ~AT443@10:-6
+rong | SV047@0,-.6*1.7 | Giữa cái chợ trắng xóa nắng ấy, chỉ có đúng *một chỗ râm*. Nó hình bầu dục. Nó có bốn cái cột. Và nó đang nhai. ~AT260@10:-3 ~AT167@4:-9
+trung | BC.di.nn@0 | Bà bán cá nhìn trước nhìn sau, bê cái thúng, nhích vào một tí. Nhích thêm tí nữa. Bà thở ra một tiếng: "*Mát.*" ~AT053@3:-8 ~AT439@9:-4
+BC197 rong+ | BI.dung.vui@0 | Mười phút sau thì *cả chợ ở dưới bụng Su Su*. Hàng cá chân trái trước. Hàng rau chân phải trước. Hàng thịt đứng xa cái đuôi ra một tí. ~AT433@.4:-7
+can | BC.noi.gao | {BC} Cá tươi đây! Chợ có mái che đây! Mái tự đi theo mình luôn đây!
+trung | TR.noi.th@.2 NV080.dung.vui@-.7 | Bác trưởng thôn ra nội quy. Một, không nấu lẩu dưới bụng. Hai, không cù. Ba, thấy đuôi giơ lên thì *di tản có trật tự*. ~AT161@.6:-9 ~AT057@9:-6
+BC197 trung | HX.dung.sm@.3 BO.dung.vui@-.4 | Ông hàng xóm hết giận. Ông kê cái ghế xếp, đọc báo, đúng chỗ rốn. Ông bảo chỗ ấy *có gió*. ~AT160@3:-8 ~AT021@8:-11
+trung | NV080.dung.nn@0 | Lâu lâu trên đầu có tiếng ầm ầm. Người mới tới thì chạy đi cất thóc. Người quen thì bảo: "Không phải sấm đâu. *Nó đói đấy.*" ~AT237@2:3 ~AT044@2.2:-4 ~AT443@9:-6
+trung | HA.dung.vui@-.3 CK.dung.vui@.4 | Tháng ấy trong làng có đám cưới. Rạp thì đắt. Thế là người ta mượn Su Su. Cô dâu chú rể đứng dưới bụng, *mời nó ăn luôn cái cổng hoa*. ~AT462@4:-5 ~AT145@8:-6 ~AT260@11:-4
+DL~sang trung! | BK249@0 | Bi thì đi học bằng cổ. Trèo lên đầu, ngồi xuống, và *trượt*. Vèo một cái là tới cổng trường. Cả lớp xếp hàng đòi đi nhờ. ~AT179@4:-2 ~AT143@7:-5
+can | TE.noi.gao | {TE} Cho tao đi khứ hồi!
+SN~chieu trung | ME.dung.vui@-.5 SV047@.6,-.6*1.2 | Mẹ phơi quần áo dọc sống lưng nó. Phơi được cho *cả bốn nhà*. Mẹ bảo con này khô nhanh hơn dây thép. ~AT459@4:-9
+can | MI.noi.vui^tre=.66 | {MI} Mẹ ơi, nó hắt hơi, bay mất cái quần của bố rồi!
+trung | DC391@.4*1.3 DC388@-.6*1.1 | Bố làm cho nó cái vòng cổ bằng lốp xe tải. Chim chóc mất tổ thì kéo nhau lên lưng nó ở. Bố bắc luôn *cái thang cho chim non*. ~AT429@1:-7 ~AT463@7:-5
+CH~sang trung | TR.noi.vui@0 | Bác trưởng thôn thích lắm. Bác treo cái loa phường lên đầu Su Su. Từ đấy cả vùng nghe rõ. Có điều loa *đi đâu thì tin đi đấy*. ~AT177@4:-5 ~AT443@11:-6
+BC197 trung! | NV080.chay.so@0 *bui | Chỉ phải cái, hôm nào Su Su ngứa mũi thì... +.3s *Hắt xì!* +.4s Hôm ấy cả chợ bán ở *làng bên*. ~AT344@4.2:3 ~AT021@4.4:1 ~AT443@8:-5
+can | BC.noi.nn | {BC} Thôi thì mở rộng thị trường!
+can | BI.dung.sm | Hồi ấy vui lắm. Bi cứ tưởng *sẽ vui như thế mãi*. ~AT434@.4:-12 ~AT168@4:-10
+== BA NGƯỜI ÁO TRẮNG
+# khung NH112
+BC199~trua rong | SV047@.5,-.8*1.5 *bui | Rồi mùa hạn tới. Hai tháng không một giọt mưa. Đất nứt ra thành từng miếng, *như cái bánh đa*. ~AT448@6:-5 ~AT394@.4:-16
+trung | BO.dung.ct@-.3 NV081.dung.buon@.5 | Ruộng khô. Ao khô. Người ta đào cái giếng mới, đào mười hai thước, chỉ thấy *toàn cát*. Bố vứt cái xẻng xuống, lau mồ hôi, lại nhặt lên đào tiếp. ~AT048@4:-7 ~AT438@9:-8
+trung | ON.nhin.buon@0 | Ông nội đứng bên cái giếng. Thả gầu xuống. Gầu chạm đáy, kêu *cạch*. Ông bảo hồi trước cây giữ nước cho mình. Giờ cây hết rồi. ~AT464@4:-16 ~AT471@5:-3
+NB~toi trung | NV080.dung.buon@0 | Cả làng họp. Không ai nói to. Người ta chỉ nhìn ra cửa sổ, nơi có *hai con mắt hiền khô* đang nhìn vào. ~AT111@.4:-14
+can | HX.noi.buon | {HX} Tôi cũng quý nó. Nhưng mà... mình lấy gì cho nó ăn đây?
+can | ME.noi.buon | {ME} Nó cũng là con cháu trong làng rồi. Sao mà đuổi được.
+trung | TR.dung.buon@.3 | Bác trưởng thôn cởi mũ ra, đội lại, rồi lại cởi ra. Cả đời bác đọc loa, chưa bao giờ bác *không biết phải đọc gì*. ~AT438@2:-8 ~AT177@7:-16
+DL~trua trung | NV173.dung.vui@0 | Sáng hôm sau có ba người mặc áo trắng tới. Một người đo. Một người ghi. Một người *khóc vì vui quá*. ~AT160@4:-8 ~AT439@7:-7
+can | NV173.noi.vui | {NKH} Cho chúng tôi xin nó nhé? Trên thành phố có nhà kính, có cỏ, có điều hòa!
+trung | TR.dung.nt@.4 BI.dung.so@-.4 | Bác trưởng thôn nhìn Bi. Cả làng nhìn Bi. Bi nhìn xuống đất. Bi biết thừa là *người ta nói đúng*. +.4s ~AT168@.6:-9 ~AT111@6:-14
+can | BI.noi.buon | Bi bảo: "Cho cháu... cho cháu *một đêm nữa* được không ạ?" ~AT438@4:-9
+can | NV173.noi.nt | {NKH} Ừ. Bọn chú chờ được. Hồi bé... chú cũng nuôi một con mèo.
+SN~dem trung | BI.ngoi.buon@-.4 SV047@.6,-.5*1.1 *khuya | Đêm ấy Bi mang cho Su Su nắm rau cuối cùng trong nhà. Nó ngửi. Nó *không ăn*. Nó lấy mũi, đẩy nắm rau về phía Bi. +.4s ~AT053@8:-10 ~AT110@.5:-15
+can | BI.noi.buon | Bi đẩy lại cho nó. Nó đẩy lại cho Bi. Nắm rau đi qua đi lại *năm lần*, héo cả lá. ~AT053@2:-12 ~AT457@7:-11
+can | BI.dung.nn | Bi mới để ý. Mấy hôm nay Su Su có nhai gì đâu. Ban ngày nó chỉ đứng yên một chỗ, giữa chợ, *từ sáng tới tối*. ~AT446@2:-7
+can | BI.dung.buon | Nó đứng yên, vì nó mà đi thì *người ta lại nắng*. +.7s ~AT111@.4:-12 ~AT457@4:-9
+can | BI.om.khoc | Bi ôm lấy cái chân to như cái cột đình. Bi khóc. Bi bảo: "Mày ngốc lắm. Mày là khủng long mà. *Mày phải ăn chứ.*" ~AT146@3:-7
+trung | SV047@.3,-.6*1.2 BI.ngoi.buon@-.6 *khuya | Su Su cúi cái cổ dài xuống, khoanh một vòng quanh Bi, như ngày còn bé nó vẫn khoanh quanh cái gối. Rồi nó *ngáy, nhưng ngáy rất khẽ*. ~AT142@9:-10 ~AT110@.4:-14
+== NHỮNG DẤU CHÂN
+# lang NH111
+BC199~sang trung | BI.chay.so@0 | Sáng ra, sân nhà trống không. *Su Su đi rồi.* Đi từ lúc nửa đêm. Nó đi nhẹ tới mức cả làng không ai thức giấc. ~AT053@.6:-6 ~AT063@3:-7
+can | BI.dung.buon | Trên bậc cửa có một nắm rau. *Nắm rau tối qua.* Nó để lại cho Bi. +.5s ~AT111@.4:-11
+rong | BI.nhin.buon@0 *suong | Bảy mươi tấn, mà nó đi nhẹ. Trên đường chỉ còn *một hàng dấu chân*. Mỗi cái to bằng cái ao con. ~AT130@.5:-16 ~AT111@.4:-15
+can | NV173.dung.buon | Ba người áo trắng ngồi xuống bậc cửa. Người hay khóc *lại khóc*. ~AT146@3:-8
+can | MI.noi.khoc^tre=.66 | {MI} Nó còn chưa mang theo cái chăn.
+trung | %Tương,_chó_của_Bi@0*1.3 | Tương chạy ra đầu làng, sủa. Sủa đúng cái kiểu hồi trước nó dạy Su Su. Sủa xong nó *đứng nghiêng tai chờ*. +.5s ~AT062@1:-3 ~AT062@2.4:-4 ~AT063@8:-6
+trung | BI.di.buon@0 | Bi đi theo dấu chân. Tới cái thứ nhất, Bi ngồi xuống. Bi định khóc thêm một tí. Thì Bi nghe thấy *một tiếng động rất nhỏ*. ~AT053@.6:-7 ~AT464@8:-12
+can! | BI.dung.nn *nuoc | *Tí tách.* +.4s Dưới đáy dấu chân có nước. Đất nứt đã bao lâu, giếng đào không tới. Mà bảy mươi tấn dẫm một cái thì *tới*. ~AT464@.2:-3 ~AT464@1:-5 ~AT459@8:-6
+trung | ON.dung.nn@.4 BI.dung.nn@-.4 *nuoc | Ông nội chạy ra. Ông vốc một ngụm. Ông nếm. Ông *ngồi luôn xuống bờ dấu chân*, cười móm mém. ~AT436@4:-7 ~AT464@2:-6
+can | ON.noi.cm | {ON} Nước mạch. Ngọt lắm, bà con ơi!
+# giai NH115
+DL~sang trung | DC389@0*1.4 BI.dung.nn@-.9 | Rồi Mít kéo áo Bi. Mít chỉ vào mấy quả đồi nhỏ ở đầu làng. Cái chỗ mà cả tháng nay ai đi qua cũng *bịt mũi*. ~AT439@.6:-10 ~AT443@9:-8
+can | MI.noi.nn^tre=.66 | {MI} Anh ơi. Phân nó... mọc tóc.
+can | HX.noi.nn | {HX} Ối giời... Cái cây này... cái lá này tôi quen lắm!
+trung! | HU129@0*.8 *lapl | Không phải tóc. Là *mầm*. Xanh non. Chi chít. Hàng trăm, hàng nghìn cái. ~AT167@2:-3 ~AT457@4:-5
+can | BI.dung.nn | Su Su ăn ổi, ăn luôn cả hạt. Ăn nhãn, ăn luôn cả hạt. Bao nhiêu hạt của cả làng, nó *cất hộ trong bụng*. Rồi nó gửi lại, có kèm phân bón. ~AT459@7:-7 ~AT444@13:-6
+rong! | HU129@0*1.2 *mua | Và trời đổ mưa. ~AT074@.3:-1 ~AT464@.8:-3 ~AT018@2:-7 +1.2s
+== RỪNG CÓ HÀNG CÓ LỐI
+# giai NH045
+BC198 rong+ | NV080.dung.nn@0 | Mùa mưa qua, cả làng mở cửa ra thì *không nhận ra làng mình*. Rừng. Rừng non mọc quanh làng, cao quá đầu người. ~AT463@4:-6 ~AT434@.4:-10
+trung | HX.dung.nn@.3 *la | Ông hàng xóm đứng trước cổng. Ở đó có mười hai cái cây con, mọc thẳng hàng. Lá giống lắm. Ông sờ một cái. Ông *run cả tay*. ~AT034@4:-9 ~AT459@10:-8
+can | HX.noi.khoc | {HX} Con của con phượng nhà tôi đây mà...
+can | BO.dung.cm | Bố mang nải chuối sang. Lần này đi hết cả đường, nải chuối *vẫn còn nguyên*. Hai người ngồi ăn, không ai nói gì. ~AT437@7:-9 ~AT438@10:-10
+trung | ON.dung.cm@.4 BA.dung.cm@-.4 *la | Bà ngoại tìm thấy một cây thị. Cả vùng tưởng *mất giống bốn mươi năm rồi*. Chắc hạt nó nằm đâu dưới đất, Su Su ăn cỏ, ăn nhầm. ~AT459@5:-8
+can | BA.noi.cm | {BA} Ăn của làng, mà trả lại làng cả một khu rừng. Con cái nhà ai mà ngoan thế.
+trung | NV173.dung.vui@0 *la | Ba người áo trắng đo từng cái cây. Người hay khóc khóc to nhất từ trước tới nay. Họ *không xin mang đi đâu nữa*. ~AT160@3:-8 ~AT439@6:-6
+DL~sang rong | BI.di.ct@0 *la | Rồi Bi nhận ra một điều. Rừng không mọc lung tung. Cây non mọc thành một hàng. Hàng ấy ra khỏi làng, và *đi mãi về phía mấy quả đồi*. ~AT167@4:-6 ~AT021@9:-10
+trung | BI.di.ct@-.4 %Tương,_chó_của_Bi@.4 *la | Bi đi theo. Tương đi theo Bi. Qua một quả đồi. Qua hai quả đồi. Đi tới đâu cũng xanh. Mỗi cái cây như một *câu nhắn để lại*. ~AT053@.6:-8 ~AT062@5:-10
+can | BI.noi.cm *la | Bi vừa đi vừa đếm: cây ổi này là hôm nó ăn vườn bà Tư. Cây nhãn này là hôm nó ăn đám giỗ. Hóa ra nó *nhớ hết từng bữa*. ~AT034@2:-9 ~AT459@11:-8
+can | BI.di.xiu *la | Tới quả đồi thứ hai thì Bi mỏi chân. Bi ngồi xuống dưới một cái cây non. Có bóng râm. Bé thôi, *vừa đúng một đứa ngồi*. ~AT438@4:-9 ~AT457@8:-10
+BC199~chieu rong! | SV047@.4,-1*1.7 *lapl | Qua quả đồi thứ ba thì hết cây. Đất ở đây trọc lốc, nắng chói. Giữa đất trọc có *một cái bóng râm hình bầu dục*. +.4s ~AT130@5:-7 ~AT167@8:-4
+can | BI.noi.gao | "*Su Su!*" +.3s ~AT182@.1:-4
+trung! | SV047@.3,-.5*1.5 | Cái cổ dài quay lại. Nó kêu một tiếng, *vang qua cả ba quả đồi*. Bi vẫn dịch được ngay. ~AT261@2:2 ~AT044@.4:-8
+trung! | HU130@0 *bui | Rồi bảy mươi tấn ấy *nhảy chân sáo*. Ba quả đồi cùng nảy lên một nhịp. ~AT044@1:2 ~AT130@.6:-2 ~AT044@3.4:1
+trung | BI.om.khoc@-.4 SV047@.5,-.4*1.2 | Nó chạy tới. Đất rung. Bi ôm lấy cái mũi to bằng cái bàn giáo viên. Nó liếm một cái, Bi *ướt từ đầu tới chân*. ~AT130@.4:-3 ~AT464@7:-3 ~AT439@8:-5
+== MỖI NĂM VỀ MỘT LẦN
+# ket NH110
+BC199~chieu trung | BI.dung.cm@-.4 NV081.dung.vui@.5 | Dưới bụng nó là chợ của *một làng khác*. Làng này cũng không có cây. Người ta kể nó tới được mấy hôm, chẳng ai nỡ đuổi. ~AT433@.4:-12
+trung | EB.dung.vui@.4 SV047@-.5,-.6*1.1 | Có một thằng bé đứng ôm chân nó, nhìn Bi, mặt lo lo. Nó hỏi: "Anh ơi... *anh tới đòi nó về à?*" ~AT168@6:-7
+can | BI.dung.buon | Bi muốn nói ừ lắm. Bi nhìn mảnh đất trọc. Bi nhìn mấy cái thúng nằm trong bóng râm. Bi lắc đầu: "Không. Anh tới *dặn em cách tắm cho nó*." +.4s ~AT110@.5:-14
+can | BI.dung.cm | Bi hiểu rồi. Su Su đâu có bỏ nhà. Nó *đi làm*. ~AT459@3:-7 ~AT444@4:-7
+BC198 trung | BI.vay.cm@-.4 SV047@.6,-.8*1.4 | Từ đấy, làng nào trụi cây thì Su Su tới. Đứng che nắng cho người ta. Ăn. Rồi đi. Đi tới đâu, *rừng mọc tới đấy*. ~AT130@.6:-10 ~AT457@9:-8
+trung | NV173.di.vui@0 *la | Theo sau nó bao giờ cũng có ba người áo trắng, mỗi người một cái xẻng. Họ bảo đấy là *công trình khoa học lớn nhất đời họ*. ~AT053@.6:-8 ~AT048@6:-9 ~AT443@10:-6
+BC197 rong+ | NV080.dung.vui@0 | Mỗi năm một lần, vào đúng tháng Sáu, đất rung nhè nhẹ. Cả làng Bi bê thúng ra đường. *Chợ lại họp dưới bụng Su Su.* ~AT130@3:-5 ~AT433@6:-6
+can | BC.noi.vui | {BC} Vào đây! Vào đây cho mát! Hôm nay giảm giá, con cháu nó về!
+can | HX.noi.vui | {HX} Từ từ! Từ từ hẵng ăn! Mười hai cây kia là của tôi! Còn lại thì tùy!
+SN~sang trung | ME.dung.cm@.4 SV047@-.6,-.7*1.2 | Mẹ lại phơi quần áo lên lưng nó. Mẹ vỗ vỗ vào cổ nó, bảo: "Đi đâu thì đi. *Cuối tuần gọi điện cho bà.*" ~AT048@5:-7 ~AT459@8:-8
+trung | SV047@.4,-.6*1.3 MI.dung.vui@-.5^tre=.66 | Mỗi lần về, nó lại to hơn một tí. Mà cứ nghe con gà trống gáy là nó vẫn *chui đầu vào chuồng lợn*. Cái chuồng thì không to hơn. ~AT076@6:-4 ~AT448@8:-3 ~AT443@11:-6
+LH~sang rong | TN.noi.bt@.4 TI.ngoi.vui@-.8 | Còn lớp Bi thì sướng nhất. Từ cái hôm ấy tới giờ, lớp Bi *không có thứ Năm*. Thứ Tư xong là tới thứ Sáu. ~AT143@6:-6
+ST~sang trung | BI.dung.nn@-.5 DC390@.6,-.2*.7 *la | Cho tới một hôm, ở góc sân trường, có một cái cây non trổ cành. Trên cành cao nhất có vướng *một mẩu giấy*. Còn nguyên. ~AT160@7:-6 ~AT168@9:-6
+can | TN.noi.cm | {TN} À. Thứ Năm đây rồi. Mai cả lớp đi học nhé.
+can! | TI.noi.gao | {TI} Su Su ơi là Su Su!
+BC198 trung | BI.vay.cm@-.5 SV047@.6,-.6*1.3 | [[ket:PHIM DÀI: NẾU BI… THÌ]] Nếu nhà bạn có một con khủng long hiền, bạn sẽ nhờ nó làm việc gì đầu tiên? Kể cho Bi nghe với. Đăng ký kênh, rồi xem tiếp phim bên cạnh nhé. +7s
