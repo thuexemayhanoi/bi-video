@@ -28,3 +28,5 @@ Bảng này do máy đọc thư mục mà viết ra. "Dài" là độ dài thậ
 | 20 | 002 | Nếu Bi Biết Tàng Hình Thì Cả Làng Chỉ Thấy Đôi Dép Tổ Ong | có | có | có | có | 10:11 |
 
 Đã dựng xong 20/20 phim lô 1. Video MP4 gửi riêng, không nằm trong repo.
+
+Đã lên lịch cả 20 phim trên kênh Bi Đến Rồi: 20:00 mỗi ngày từ 31/12/2026 đến 19/01/2027. Ngày, tiêu đề, link từng phim: `lich-dang.csv`. Lô sau đăng tiếp từ 20/01/2027.

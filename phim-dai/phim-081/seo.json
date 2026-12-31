@@ -113,5 +113,9 @@
   "ten": "Nếu Bi… Thì… | Phim hoạt hình 3D hài hước dài 10 phút Bi Đến Rồi",
   "link": "https://www.youtube.com/playlist?list=PLKXcura9-ebU"
  },
- "lich_dang": "2027-01-17T20:00:00+07:00"
+ "lich_dang": "2027-01-17T20:00:00+07:00",
+ "youtube": {
+  "video_id": "AvC6IPfucXU",
+  "link": "https://youtu.be/AvC6IPfucXU"
+ }
 }
