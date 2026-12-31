@@ -11,7 +11,7 @@ bia_lech: .23
 bia_gan: 1.15
 # mo NH030
 BC155 rong+ | NV084@0,-2.2 | [[nhan:Nhân vật tưởng tượng, giọng AI]] Hội thi giáp sắt toàn huyện. Khán đài chật kín. Trống nổi lên. Khói trắng phun ra từ hai bên cánh gà. ~AT461@3:-5 ~AT445@7:-6
-trung! | TP020.dung.th@0*1.1 *bui | Từ trong khói, một bộ giáp *lừng lững* bước ra. Bằng sắt. Có đèn pha. Có khói đen. Mặt đất rung lên theo từng bước chân. ~AT466@4:-2
+trung! | TP020.di.th@0*1.1 *bui | Từ trong khói, một bộ giáp *lừng lững* bước ra. Bằng sắt. Có đèn pha. Có khói đen. Mặt đất rung lên theo từng bước chân. ~AT466@4:-2
 can | TP020.dung.gi^than | Bộ giáp dừng lại giữa sân. Nó đưa mắt nhìn khắp khán đài. Cả huyện *nín thở*. Nó từ từ đưa tay xuống hông... ~AT164@4:-8
 trung! | DC328@0*1.6 | *Cạch.* Dựng chân chống. +.9s ~AT429@.1:-3
 can | TP020.dung.ngap | Đứng nghỉ. ~AT141@.3:-4 ~AT442@1.2:-5 +1.4s
@@ -41,7 +41,7 @@ can | HX.noi.gao^song | {HX} Nhà này lại nướng cái gì đấy!
 trung | TP020.dung.nn@0*1.1 HU100@0,-.2 | Bố đọc hướng dẫn sử dụng. Số một để đi bộ. Số hai để chạy. Số ba để bay. Không có số bốn, vì *số bốn bị gãy răng*.
 trung! | TP020.dung.so@0/.9*1.1^bay HU100@0,-.2/.4 | Bi vào số ba. Bi bay lên! Một gang tay... một mét... hai mét! Hai mét là hết. *Đứng nguyên ở đấy*, phành phạch như cái máy tuốt lúa. ~AT229@1:-2
 can | MI.noi.ct | {MI} Cao bằng cái dây phơi rồi! Anh ơi, lấy hộ em cái quần!
-trung | TP020.nga.nn@0*1.1 *bui | Muốn xuống thì trả về số không. Mà số không thì *rơi thẳng*. Hai mét thôi, nhưng Bi cũng kịp nghĩ lại về cả cuộc đời. ~AT183@7:-4
+trung! | TP020.BK223.nn@0/.5*1.1^bay *gio | Muốn xuống thì trả về số không. Mà số không thì *rơi thẳng*. Hai mét thôi, nhưng Bi cũng kịp nghĩ lại về cả cuộc đời. ~AT183@7:-4
 can | TP020.dung.xiu | Bi ngồi trong cái hố hình bộ giáp. Bi hỏi bố dây an toàn đâu. Bố chỉ vào *cái đai lưng của bố*. ~AT430@5:-5
 trung | TP020.lui.nn@0*1.1 DC331@1.1 | Bi xoay sang trái, vai trái *tự nháy xi nhan*. Xoay sang phải, vai phải nháy. Bi lùi lại, thì có tiếng cô gái nào đó nói: "Xe đang lùi, xin chú ý." ~AT250@2:-4 ~AT433@9:-5
 can | BO.noi.th | {BO} An toàn là trên hết con ạ.
@@ -91,9 +91,9 @@ trung! | NV140.dung.bt@.5/1.4*1.15^bay *gio | Trọng tài thổi còi. Giáp tr
 trung | TP020.nhay.gi@0*1.1 | Còn Bi thì đạp. Phát thứ ba. Phát thứ tư. Phành... phạch. Khán đài bắt đầu cười. Có người còn *đếm hộ*. ~AT228@1:-3 ~AT143@5:-5
 can | NV139.dung.th | Anh kỹ sư giơ máy tính bảng cho mọi người xem: độ cao ba nghìn mét, bốn nghìn mét. Rồi anh gõ nút "hạ xuống". Anh gõ lại. Rồi anh gõ *bằng cả hai tay*. ~AT467@7:-4
 can | NV139.noi.so | {KSU} Nó... nó không nghe! Mất sóng rồi! Trên đấy không có sóng!
-rong! nen=AT414 | NV140.nga.so@.2/1.6*.6^bay *gio | Trên cao, giáp trắng vẫn bay. Lên nữa. Lên nữa. Loa của nó vẫn phát nhạc êm dịu. Còn bên trong thì có tiếng một thằng bé *khóc*. ~AT146@8:-1
-can | DT.dung.khoc | {NAM} Mẹ ơi! Con muốn xuống! Con không muốn thắng nữa!
-rong | NV080.dung.so@-1.1 NV139.quy.kh@.4 NV081.dung.so@1.6 | Cả sân im bặt. Mười một bộ giáp nhìn nhau. Không bộ nào bay quá ngọn cây. Anh kỹ sư ngồi thụp xuống. Giáp của anh không hỏng. Nó chỉ... *không biết quay về*. ~AT446@1:-4
+MA~chieu rong! nen=AT414 | NV140.lolung.so@.2/.8*1^bay *gio | Trên cao, giáp trắng vẫn bay. Lên nữa. Lên nữa. Loa của nó vẫn phát nhạc êm dịu. Còn bên trong thì có tiếng một thằng bé *khóc*. ~AT146@8:-1
+MA~chieu can nen=AT414 | DT.dung.khoc | {NAM} Mẹ ơi! Con muốn xuống! Con không muốn thắng nữa!
+BC155~chieu rong | NV080.dung.so@-1.1 NV139.quy.kh@.4 NV081.dung.so@1.6 | Cả sân im bặt. Mười một bộ giáp nhìn nhau. Không bộ nào bay quá ngọn cây. Anh kỹ sư ngồi thụp xuống. Giáp của anh không hỏng. Nó chỉ... *không biết quay về*. ~AT446@1:-4
 == CẢ XÓM ĐẨY ĐỀ
 # giai NH113
 trung! | TP020.dung.gi@0*1.1 BO.chay.so@-1.2^di-.8 | Bi quay lại nhìn bố. Bố đã nhảy qua hàng rào từ lúc nào. Tay bố run. Bố cầm cái kìm, đưa ra sau lưng Bi. *Tách.* Bố cắt sợi dây. ~AT450@11:-1
@@ -106,19 +106,19 @@ can | TE.noi.gao^song | {TE} Đẩy đề! Đẩy cho nó nổ!
 trung! | TI.day.gao@-1.3 TE.day.gao@-.7 BO.day.gao@-.1 TP020.chay.gao@.8*1.1 *bui | Tèo đẩy. Tí đẩy. Bố đẩy. Rồi ông hàng xóm nhảy xuống, rồi bà bán rau, bà bán cá, rồi *cả cái khán đài*. Hơn trăm người, đẩy một thằng bé chạy vòng quanh sân. ~AT182@3:-2
 can | HX.noi.gao^song | {HX} Vào số hai! Vào số hai rồi nhả ra! Trời ơi, thằng này!
 trung! | TP020.chay.gao@0*1.1 HU100@0,-.2 *bui | Một vòng. Hai vòng. Phành... phành phành... *BÀNH BẠCH BÀNH BẠCH!* ~AT229@4:1 ~AT181@6:-3 !!NỔ RỒI!
-rong! nen=AT171 | TP020.BK186.gao@0/1.2*1.1^bay HU100@0,-.2/.7 *gio | Số một. Số hai. Số ba! Bi vọt lên. Hai mét. Mười mét. Một trăm mét! Khói đen vẽ một đường ngoằn ngoèo lên trời, *như ai lấy bút chì gạch*. ~AT179@2:-1
-can nen=AT171 | TP020.dung.so^bay | Càng lên càng lạnh. Ốc kêu lách cách. Cái giỏ xe rơi mất. Cái gương rơi mất. Cái chắn bùn cũng rơi. Bi lẩm bẩm: "*Chắc cái này không cần.*" ~AT430@3:-2 ~AT430@6:-3
-trung! nen=AT171 | NV140.nga.so@.6/1.1*1.05^bay TP020.dung.gao@-.5/1*1.1^bay | Kia rồi! Bi tóm được chân giáp trắng. Giáp trắng nói bằng ba thứ tiếng rằng nó *vẫn ổn*. ~AT164@.5:-5 ~AT230@6:-3
-can | TP020.noi.gao | Bi hét to: "Kha ơi! Tớ đây! Giáp *xi nhan* đây!" Trong giáp có tiếng sụt sịt: "Cậu... cậu rẽ vào quán bún à?" Bi bảo: "Ừ! Đi cùng không?" ~AT146@5:-9
-trung! nen=AT171 | TP020.dung.gi@-.4/1*1.1^bay NV140.nga.so@.5/1.1*1.05^bay HU101@.05,.2/1 | Bi kéo xuống. Giáp trắng kéo lên. Nó khỏe hơn. Bi nhìn quanh xem có cái nút tắt nào không. Không có. Đồ xịn quá, *không có chỗ nào để vặn*. ~AT445@3:-4
-can | TP020.dung.nt^hoi | Bi nghĩ tới bố. Bố bảo máy nào cũng thế, muốn nó dừng thì *cho nó ngửi mùi xăng cũ*. Bi quay cái ống xả sang bên kia.
-trung! nen=AT171 | NV140.nga.nn@.5/1.1*1.05^bay HU100@.4,.2/.8 | *Phụt!* Khói đen phủ kín giáp trắng. Cảm biến của nó nhìn thấy bụi. Nó hốt hoảng. Nó sạch sẽ quá mà. Nó nói: "Phát hiện vết bẩn. *Tắt máy để vệ sinh.*" ~AT452@7:-2
-can | NV140.dung.xiu | *Tắt máy.* Ở độ cao bốn nghìn mét. +.8s ~AT472@.2:-1
-trung! nen=AT414 | TP020.om.gao@-.2/1*1.1^bay NV140.nga.xiu@.4/1*1.05^bay *gio | Giờ thì rơi! Bi ôm chặt cả bộ giáp trắng, vào số một, bóp phanh, bóp còi, bật xi nhan. Bật *tất cả những gì có thể bật*. ~AT433@4:-1 ~AT155@6:-3 ~AT057@1:-3
-can nen=AT171 | TP020.dung.so^bay | Mây mù trắng xóa. Bi không thấy đường. Không biết đâu là trên, đâu là dưới. Rồi Bi nghe thấy một tiếng. Từ dưới rất xa, *có tiếng gõ*. Coong. Coong. Coong. ~AT429@11:-4 +.4s
+MA~chieu rong! | TP020.BK186.gao@0/1*1.2^bay HU100@0,-.2/.5 *gio | Số một. Số hai. Số ba! Bi vọt lên. Hai mét. Mười mét. Một trăm mét! Khói đen vẽ một đường ngoằn ngoèo lên trời, *như ai lấy bút chì gạch*. ~AT179@2:-1
+MA~chieu can! | TP020.run.so@0/.6^bay *gio | Càng lên càng lạnh. Ốc kêu lách cách. Cái giỏ xe rơi mất. Cái gương rơi mất. Cái chắn bùn cũng rơi. Bi lẩm bẩm: "*Chắc cái này không cần.*" ~AT430@3:-2 ~AT430@6:-3
+MA~chieu trung! | NV140.lolung.so@.55/.9*1.05^bay TP020.dung.gao@-.45/.7*1.1^bay^nghieng | Kia rồi! Bi tóm được chân giáp trắng. Giáp trắng nói bằng ba thứ tiếng rằng nó *vẫn ổn*. ~AT164@.5:-5 ~AT230@6:-3
+MA~chieu can | TP020.noi.gao@0/.6^bay | Bi hét to: "Kha ơi! Tớ đây! Giáp *xi nhan* đây!" Trong giáp có tiếng sụt sịt: "Cậu... cậu rẽ vào quán bún à?" Bi bảo: "Ừ! Đi cùng không?" ~AT146@5:-9
+MA~chieu trung! | TP020.day.gi@-.45/.8*1.1^bay NV140.nhay.so@.55/1*1.05^bay HU101@.05,.2/1 | Bi kéo xuống. Giáp trắng kéo lên. Nó khỏe hơn. Bi nhìn quanh xem có cái nút tắt nào không. Không có. Đồ xịn quá, *không có chỗ nào để vặn*. ~AT445@3:-4
+MA~chieu can | TP020.dung.nt@0/.6^bay^hoi | Bi nghĩ tới bố. Bố bảo máy nào cũng thế, muốn nó dừng thì *cho nó ngửi mùi xăng cũ*. Bi quay cái ống xả sang bên kia.
+MA~chieu trung! | NV140.run.nn@.4/.8*1.05^bay HU100@.3,.2/.6 TP020.dung.cg@-.6/.8*1^bay | *Phụt!* Khói đen phủ kín giáp trắng. Cảm biến của nó nhìn thấy bụi. Nó hốt hoảng. Nó sạch sẽ quá mà. Nó nói: "Phát hiện vết bẩn. *Tắt máy để vệ sinh.*" ~AT452@7:-2
+MA~chieu can | NV140.dung.xiu@0/.7^bay | *Tắt máy.* Ở độ cao bốn nghìn mét. +.8s ~AT472@.2:-1
+MA~chieu trung! nen=AT414 | TP020.om.gao@-.2/1*1.1^bay NV140.BK215.xiu@.4/1*1.05^bay *gio | Giờ thì rơi! Bi ôm chặt cả bộ giáp trắng, vào số một, bóp phanh, bóp còi, bật xi nhan. Bật *tất cả những gì có thể bật*. ~AT433@4:-1 ~AT155@6:-3 ~AT057@1:-3
+MA~chieu can | TP020.nhin.so@0/.6^bay *suong | Mây mù trắng xóa. Bi không thấy đường. Không biết đâu là trên, đâu là dưới. Rồi Bi nghe thấy một tiếng. Từ dưới rất xa, *có tiếng gõ*. Coong. Coong. Coong. ~AT429@11:-4 +.4s
 BC155~chieu trung | BO.dung.gao@0 DC330@.9 | Bố đứng giữa sân, lấy cờ lê *gõ vào cái bình xăng*. Bố không biết con ở đâu. Bố chỉ biết con nhận ra tiếng này. Tối nào ở nhà chẳng nghe. ~AT429@.5:-2 ~AT429@4:-2
-trung! nen=AT171 | TP020.BK186.cm@0/1*1.1^bay HU100@0,-.2/.5 *gio | Bi lái theo tiếng gõ. Trái một chút. Vai trái nháy đèn. Phải một chút. Vai phải nháy đèn. Bộ giáp cũ *biết đường về nhà*. ~AT250@3:-5 ~AT115@8:-14
-BC155~chieu trung! | TP020.nga.xiu@0*1.1 DC328@.9 *bui *rung | *Rầm!* Bụi tung mù mịt. Bụi tan. Giữa sân, bộ giáp đứng xiêu vẹo, trên tay bế một bộ giáp trắng. Và một cái chân thò ra... *Cạch.* Dựng chân chống. ~AT183@.1:-1 ~AT429@11:-2 !!TỚI NƠI!
+MA~chieu trung! | TP020.BK186.cm@0/.8*1.2^bay HU100@0,-.2/.4 *gio | Bi lái theo tiếng gõ. Trái một chút. Vai trái nháy đèn. Phải một chút. Vai phải nháy đèn. Bộ giáp cũ *biết đường về nhà*. ~AT250@3:-5 ~AT115@8:-14
+BC155~chieu trung! | TP020.quy.xiu@-.1*1.1 DC328@.9 *bui *rung | *Rầm!* Bụi tung mù mịt. Bụi tan. Giữa sân, bộ giáp đứng xiêu vẹo, trên tay bế một bộ giáp trắng. Và một cái chân thò ra... *Cạch.* Dựng chân chống. ~AT183@.1:-1 ~AT429@11:-2 !!TỚI NƠI!
 rong | NV080.votay.ct@-1.3 NV084@0,-2.2 NV081.nhay.ct@1.4 *phao | Cả huyện vỡ òa. Mọi người ôm nhau. Có bác ôm nhầm cái cột. Bác bán kem *phát kem miễn phí*, rồi bác nhớ ra là mình chưa bán được cái nào. ~AT145@.2:-2 ~AT462@2:-3
 can | HX.noi.gao^song | {HX} Tôi đẩy đấy! Cú cuối cùng là tôi đẩy đấy!
 == KHÔNG BỎ CON GIỮA ĐƯỜNG

@@ -100,10 +100,10 @@ can | BI.dung.buon | Bi bảo: "Bố ơi, con thấy nó thích kêu bíp bíp m
 # khung NH112
 BC158~dem rong+ | NV142@0/1^bay | Mười một giờ đêm. Trời đầy sao băng, đầy phù thủy bay đi họp hội cuối năm. Bên dưới là biển. Bên trên là trăng. *Đông như giờ tan tầm.*
 trung! | HU103@0 NV142.dung.nn@.9 | Bỗng có một tiếng *phụt*. Rất khẽ. Như có ai rút phích cắm. Rồi từng ngôi sao tắt. Từng cây đũa tắt. ~AT472@1.5:0
-rong! | HU103@.6 NV142.nga.gao@0/1^bay *gio | Phép của cả vùng *hết sạch*! Chổi cắm đầu xuống. Quả cầu pha lê thành quả bóng nhựa. Bảy mươi hai phù thủy treo lơ lửng trên một đám mây, đám mây thì đang mỏng dần. ~AT446@2:-2 ~AT208@6:-4
-trung! | =Quả_bóng_đá@.5/.9 NV142.nga.nn@-.5/1^bay *gio | Có bà đang đọc dở câu thần chú, đọc tới chữ cuối cùng thì *quên mất vần*. Có bà vẩy đũa ba lần, chỉ ra được một tiếng "tịt". ~AT443@8:-4
+BC158~dem rong! | HU103@.6 NV142.run.gao@0/1^bay *gio | Phép của cả vùng *hết sạch*! Chổi cắm đầu xuống. Quả cầu pha lê thành quả bóng nhựa. Bảy mươi hai phù thủy treo lơ lửng trên một đám mây, đám mây thì đang mỏng dần. ~AT446@2:-2 ~AT208@6:-4
+BC158~dem trung! | =Quả_bóng_đá@.6/.9 NV142.nhay.nn@-.3/1^bay *gio | Có bà đang đọc dở câu thần chú, đọc tới chữ cuối cùng thì *quên mất vần*. Có bà vẩy đũa ba lần, chỉ ra được một tiếng "tịt". ~AT443@8:-4
 can | NV142.noi.gao^song | {PTY} Cứu với! Có ai không! Phép ai còn thì đưa đây!
-can nen=AT410 | NV141.dung.so | Ông thần đèn cũng tắt. Ông chỉ còn là một ông bác màu xanh, không có chân, *đứng cũng không đứng được*. ~AT443@5:-4
+BC158~dem can | NV141.run.so@0/.4^bay | Ông thần đèn cũng tắt. Ông chỉ còn là một ông bác màu xanh, không có chân, *đứng cũng không đứng được*. ~AT443@5:-4
 XM~dem trung | NV143@.5*1.2 BO.dung.nn@-.5 | Ở tiệm, tấm gương mờ hẳn đi. Nó cố nói một câu cuối cùng: "Trên trời... có người... *đang rơi*." Rồi nó thành cái gương thường. ~AT446@9:-5
 can | MI.noi.so | {MI} Bố ơi! Trên kia toàn người là người!
 can | BO.dung.gi | Bố chạy ra sân. Bố nhìn lên. Rồi bố quay lại nhìn mấy món đồ trong tiệm. Tất cả đều im. Đồ phép mà, *hết phép là hết*. ~AT168@6:-6
@@ -112,17 +112,17 @@ can | BI.noi.gao^song | Bi hét lên: "Bố ơi! Nó chạy bằng xăng mà! N�
 # giai NH115
 trung! | BO.dung.gao@-.5 DC334@.5/.2*1.5^bay DC337@1.2 | Đúng rồi! Phép thì tắt, chứ *xăng thì không tắt*! Bố nhảy lên thảm. Tí với Tèo nhảy lên chổi đạp. Mẹ ôm cái nồi, trong nồi còn hai lít! ~AT462@5:-6
 can | ME.noi.gao | {ME} Đi! Lái cẩn thận! Nhớ bật xi nhan!
-rong! nen=AT413 | BO.ngoi.gao@0/.9^bay DC334@0/.8*1.5^bay HU102@-.7,.6 *gio | Tấm thảm lao vút qua ngọn tre, qua mái đình, qua mây. Phía sau nó là một vệt khói, *nửa xanh nửa đen*. ~AT179@.5:-2 ~AT231@8:-2
-trung! | TI.dapxe.gao@-.5/.8^bay TE.dapxe.gao@.5/.8^bay *gio | Tí với Tèo đạp chổi theo sau, lưỡi thè ra. Tèo hét: "Lên dốc rồi!" Tí hỏi: "Trên trời *làm gì có dốc*?" Tèo bảo: "Có! Tao đang đạp đây!" ~AT432@1:-5
+BC087~dem rong! | BO.ngoi.gao@0/1.3^bay DC334@0/1.1*1.6^bay HU102@-.8,.8 *gio | Tấm thảm lao vút qua ngọn tre, qua mái đình, qua mây. Phía sau nó là một vệt khói, *nửa xanh nửa đen*. ~AT179@.5:-2 ~AT231@8:-2
+BC158~dem trung! | TI.dapxe.gao@-.5/.8^bay TE.dapxe.gao@.5/.8^bay *gio | Tí với Tèo đạp chổi theo sau, lưỡi thè ra. Tèo hét: "Lên dốc rồi!" Tí hỏi: "Trên trời *làm gì có dốc*?" Tèo bảo: "Có! Tao đang đạp đây!" ~AT432@1:-5
 # gay NH113
-rong! | NV142.nga.gao@0/1^bay DC334@-1.2/.6*1.4^bay | Đám mây vỡ! Bảy mươi hai phù thủy rơi như mưa. Bố bẻ lái sang trái, *nháy xi nhan trái*. Đỡ được ba bà. Sang phải, nháy xi nhan phải. Đỡ được năm bà! ~AT250@6:-4 ~AT208@.4:-4
-can | NV142.noi.nn | {PTY} Ông... ông còn nháy đèn làm gì? Đang rơi mà!
-can | BO.noi.tinh | {BO} Rẽ thì phải xin đường.
+BC158~dem rong! | NV142.nhay.gao@.1/1.1^bay DC334@-1.2/.6*1.6^bay *gio | Đám mây vỡ! Bảy mươi hai phù thủy rơi như mưa. Bố bẻ lái sang trái, *nháy xi nhan trái*. Đỡ được ba bà. Sang phải, nháy xi nhan phải. Đỡ được năm bà! ~AT250@6:-4 ~AT208@.4:-4
+BC158~dem can | NV142.run.nn@0/.6^bay | {PTY} Ông... ông còn nháy đèn làm gì? Đang rơi mà!
+BC158~dem can | BO.noi.tinh@0/.5^bay | {BO} Rẽ thì phải xin đường.
 can | NV142.dung.nn^bay | Bà phù thủy định cãi. Nhưng bà nhìn xuống dưới, thấy còn rất xa mới tới đất. Bà *thắt cái dây an toàn vào*. ~AT149@8:-9
 trung! | DC336@0/.7*1.6^bay ME.dung.gao@-.9/.7^bay HU102@.3,.9 | Nồi phép phành phạch bay lên, bụng to, sức khỏe, *chở một lúc hai mươi bà*. Mẹ đứng ở miệng nồi, thu vé: "Ai xuống bến đầu làng nào?" ~AT232@2:-1 ~AT193@8:-5
 can | TE.noi.gao^song | {TE} Còn chỗ! Còn chỗ! Bà nào nhẹ thì ngồi sau chổi cháu!
 trung! | TI.dapxe.gao@-.4/.8^bay NV142.ngoi.so@.4/.9^bay *gio | Tí chở hai bà, đạp cong cả lưng. Một bà ngồi sau vỗ vỗ vai Tí: "*Cố lên cháu!* Ngày xưa bà đi thi cũng hết phép giữa đường, chẳng ai chở." ~AT432@2:-4
-trung! | NV141.nga.gao@.5/1^bay BI.dung.gao@-.5/.8^bay DC335@-.2/.9 | Còn ông thần đèn! Ông rơi thẳng xuống biển. Bi ôm cái đèn, nhoài người ra, *bấm nút đề*. Xịch xịch... không nổ. Bấm nữa. Xịch xịch xịch... ~AT228@6:-2
+BC158~dem trung! | NV141.nhay.gao@.5/1^bay BI.dung.gao@-.5/.8^bay DC335@-.2/.8 *gio | Còn ông thần đèn! Ông rơi thẳng xuống biển. Bi ôm cái đèn, nhoài người ra, *bấm nút đề*. Xịch xịch... không nổ. Bấm nữa. Xịch xịch xịch... ~AT228@6:-2
 trung! | HU102@0/.6 NV141.dung.nn@.3/.6^bay DC335@-.4/.6*1.3 | *Phụt!* Ắc quy mười hai vôn hút ông vào đèn một cái *gọn lỏn*. Từ trong đèn có tiếng nói ra: "Ơ... sao trong này lại *có quạt máy*?" ~AT452@.2:0 ~AT437@7:-14
 can | BO.noi.th | {BO} Lắp thêm đấy. Ngủ cho mát.
 trung nen=AT413 | BO.dung.nt@-.4/.8^bay DC334@.3/.6*1.4^bay | Bố đếm. Bảy mươi. Bảy mươi mốt. Thiếu một bà. Bố quay đầu thảm lại, chui vào giữa đám mây tối om, *bật đèn pha*. ~AT250@9:-7
