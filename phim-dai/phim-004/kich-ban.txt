@@ -1,0 +1,141 @@
+phim: 4
+ten: Nếu Bi Bé Bằng Con Kiến Thì Bát Bún Thành Cái Hồ Bơi
+tieude: Nếu Bi Bé Bằng Con Kiến Thì Bát Bún Thành Cái Hồ Bơi 🐜
+mota: Bi chê nhà chật, chê phòng bé, chê một câu thì người co lại một nửa, tới lúc chỉ còn bằng con kiến. Bát bún thành hồ bơi, ghế sofa thành dãy núi, sân sau thành cả một vương quốc. Bi được kiến bầu làm vua, đánh nhau vì một hạt cơm, và chỉ có chữ xấu mới cứu được Bi về nhà.
+tukhoa: tí hon, thu nhỏ, bé bằng con kiến, nếu bi thì, bi đến rồi, phim hoạt hình 3d, hoạt hình hài hước, vương quốc kiến, hoạt hình việt nam, phim dài hoạt hình, giả tưởng, phim gia đình
+hashtag: #BiDenRoi #NeuBiThi #TiHon #HoatHinh3D
+ghim: Nếu bé bằng con kiến một ngày, bạn sẽ đi thám hiểm chỗ nào trong nhà trước? 🐜🍜
+bia: BƠI TRONG/BÁT BÚN
+bia_khung: BC169 trung | BI.boi.vui@-.35,.3/.15*1.2 DC349@1,-.4*1.5
+bia_lech: .23
+bia_gan: 1.1
+# mo NH035
+BC169 rong+ | DC348@0*1.6 BI.ngoi.so@0/.35 | [[nhan:Nhân vật tưởng tượng, giọng AI]] Giữa một cái hồ màu vàng óng, có một chiếc thuyền. Thuyền bằng inox. Trên thuyền có một thằng bé đang chèo *bằng cọng hành*. ~AT404@.4:-6 ~AT464@6:-5
+trung! | DC349@.4,-.3*1.6 BI.lui.so@-.6 *nuoc | Mặt hồ sủi lên. Một con gì trắng toát, dài ngoằng, trồi lên, *quẫy một cái*. Nó không có mắt. Nó không có mồm. Nó là... một sợi bún. ~AT464@4:0 ~AT446@6:-4
+can | BI.nhin.so | Bi nhìn lên trời. Từ trên trời, hai cái cột khổng lồ đang từ từ hạ xuống. Dài, vàng, *rất quen*. ~AT445@2:-6
+thap! | BO.dung.sm@.2,-3*2.6 BI.nhay.gao@-.5,.6*.6 | Đôi đũa! Bố đang chuẩn bị *ăn sáng*! ~AT240@1.4:-2 !!BỐ ƠI!
+can | BI.noi.gao | Bi hét to hết cỡ: "Bố ơi! Đừng húp! *Con ở trong này!*" Trên cao, bố nhìn vào bát, bố bảo: "Hôm nay bún kêu à?" ~AT240@7:-6
+can | BO.noi.nt | {BO} Em ơi, bún này nó cứ gọi anh là bố.
+==! NẾU BI BÉ BẰNG CON KIẾN/THÌ… BÁT BÚN THÀNH CÁI HỒ BƠI
+== NHÀ GÌ MÀ CHẬT
+# vd NH116
+PN~chieu trung | BI.dung.gi@-.4 MI.dung.nt@.5 =Hộp_đồ_nghề@1.1 | Chuyện là hôm trước Bi rất bực. Phòng Bi ngủ chung với Mít. Đồ chơi của Mít để sang bên Bi. Chân của Bi *thò sang bên Mít*. ~AT443@8:-7
+can | BI.noi.gi | Bi bảo với mẹ: nhà thằng Tí có hai tầng. Nhà cái Cốm có ban công. Còn nhà mình thì... "*Nhà gì mà chật thế!*" ~AT444@8:-6
+can | MI.noi.th | {MI} Em thấy vừa mà. Em xếp hai mươi con gấu vẫn đủ chỗ.
+can | ME.noi.nt | {ME} Chê ít thôi con. Chê nhiều là người bé lại đấy.
+can | BI.dung.nt | Người lớn hay nói mấy câu như thế. Bi không tin. Bi chê tiếp cho bõ. ~AT442@4:-9
+trung! | BI.dung.nn@0*.7 =Tủ_quần_áo@.8 | "Phòng bé như cái lỗ mũi!" *Hắt xì!* Bi thấy cái quần tự nhiên rộng ra. Hay là cái tủ... vừa *cao lên một tí* nhỉ? ~AT344@2:-1 ~AT178@2.6:-6
+can | BI.dung.gi | Bi chẳng để ý. "Cái giường thì ngắn!" Hắt xì. "Cái cửa sổ thì bé!" Hắt xì. "Cơm thì có mỗi *ba món*!" ~AT344@3:-3 ~AT344@5.6:-3
+trung! | BI.dung.nn@0*.35 =Bàn_nhựa@.6*1.4 | Hắt xì! +.3s Bi nhìn lên. Bi đang đứng *dưới gầm bàn*. Mà Bi đang đứng thẳng. ~AT344@.1:-1 ~AT446@4:-5
+can | BI.dung.xiu | Bi sợ quá, Bi định nói: thôi con không chê nữa. Nhưng cái miệng nó quen rồi. Nó buột ra một câu: "*Nhà gì mà chán!*" ~AT166@8:-5
+trung! | NL027@0 | *Hắt xì!* Một nửa. Một nửa nữa. Lại một nửa nữa. Bi co lại, co lại, tới lúc cái cúc áo rơi dưới đất *trông như cái mâm*. ~AT344@.1:0 ~AT184@2:-5
+can | BI.dung.nn | Rồi thôi. Yên lặng. Bi đứng giữa sàn nhà. Bi cao đúng... *bằng một con kiến*. Bi biết, vì có một con kiến đang đứng ngay cạnh, nó nhìn Bi, nó so vai. ~AT239@9:-7
+trung | NV154@.4*1 BI.dung.ng@-.5 | Con kiến ấy cao hơn Bi một cái đầu. Tính cả râu. Nó vỗ vai Bi một cái, *kiểu như người lớn an ủi trẻ con*, rồi nó đi làm tiếp. ~AT239@.4:-9
+== CÁI HỒ VÀNG ÓNG
+# rac NH035
+BC169 trung | BI.dung.sm@-.4 =Chum_nước@.7 | Cái dở là người bé đi một trăm lần, mà *ham ăn thì giữ nguyên cỡ*. Bi ngửi thấy mùi bún. Bi trèo lên bàn, mất đúng bốn mươi phút. ~AT237@.5:-9
+can | BI.treo.tinh/.3 | Mà trên chân bàn có bao nhiêu là thứ. Có vết bút chì mẹ đo chiều cao cho Bi hồi ba tuổi. Hồi ấy Bi *cao bằng chín mươi lần bây giờ*. ~AT161@3:-9
+trung! | BI.nhay.sm@-.3/.3 *nuoc | Bi đứng trên thành bát, nhìn xuống. Nước dùng vàng óng. Mỡ hành nổi từng đảo. Khói bay như sương. Bi lấy đà... *Ùm!* ~AT464@8:0
+trung | BI.boi.vui@0/.15 HU110@1 | Ấm quá! Thơm quá! Bi bơi ngửa. Bi há miệng ra là có nước dùng. Bi nghĩ: *thế này thì bé cũng được*. ~AT015@.4:-9 ~AT436@5:-6
+trung | BI.dung.th@0 HU110@.9*1.2 | Bi còn trèo lên một lát chanh, nằm phơi nắng. Bi đội một cọng rau mùi làm ô. Bi thấy mình *như đi nghỉ mát*. Khu này lại không mất vé vào cửa. ~AT184@8:-9
+trung! | DC349@.3,-.2*1.7 BI.cam.gao@-.5 *nuoc | Bi túm lấy một sợi bún, định ăn. Sợi bún to bằng cái cột đình. Sợi bún *kéo Bi đi một vòng quanh bát*. ~AT464@6:-1 ~AT450@4:-5
+trung! | BO.an.sm@.4,-3*2.6 BI.chay.gao@-.5,.6*.6 | Rồi trời tối sầm. Đôi đũa hạ xuống. Bố *gắp trúng sợi bún có Bi*. ~AT240@.4:-4 ~AT131@.3:-12
+can | BI.nhin.so | Bi bay lên. Qua tầng khói. Qua tầng mùi quế. Bi nhìn thấy hàm răng của bố. Cái nào cái nấy *to như cánh cửa*. ~AT168@2:-4 ~AT445@5:-6
+trung! | BI.nhay.gao@0/.8^bay *gio | Còn cách một gang tay thì mẹ gọi: "Anh! Hôm nay thứ mấy?" Bố ngẩng lên. Sợi bún *trượt khỏi đũa*. ~AT185@8:-3
+BC170 trung! | BI.quy.xiu@0 *bui | Bi rơi xuống đùi bố. Bi lăn xuống đầu gối. Bi bật lên một cái thảm. Bi nằm dang tay dang chân, ướt sũng, *trên người còn dính một lá mùi*. ~AT139@.5:-3 ~AT450@4:-3 ~AT464@9:-6
+can | BO.noi.nt | {BO} Bún hôm nay... hình như có vị của con mình.
+can | ME.noi.nt | {ME} Anh ăn thì nhìn vào bát đi. Bi đâu rồi, sao chưa dậy ăn sáng?
+== DÃY NÚI PHÒNG KHÁCH
+# rac NH035
+BC170 rong+ | BI.nhin.nn@0 | Bi đứng dậy, nhìn quanh. Trước mặt Bi là một dãy núi màu xanh, cao chót vót, có hai ngọn đồi đỏ. Bi mất một lúc mới nhận ra. Đấy là *cái ghế sofa*. ~AT021@.4:-10
+can | BI.dung.nn | Cái ghế này ngày nào Bi cũng ngồi. Bi vẫn chê nó thấp. Bi chưa từng biết, nhìn từ dưới lên, nó *có cả tuyết trên đỉnh*. Tuyết ấy là bụi. ~AT204@7:-9
+trung! | BI.treo.tinh@0/.4 | Bi leo. Mỗi sợi chỉ là một bậc thang. Leo tới trưa thì tới lưng chừng ghế. Ở đấy có một cái hang. Trong hang có *ba đồng xu, một cái tăm, và nửa cái bánh quy*. ~AT162@10:-6
+can | BI.dung.sm | Nửa cái bánh quy ấy Mít tìm từ tháng trước, khóc cả buổi. Bi đứng dưới nó, nó to như *một cái mái nhà*. Bi ăn được đúng một góc. ~AT437@8:-4
+can | BI.dung.ng | Bi lấy bút, viết lên bánh: "*Của Mít. Bi chỉ ăn thử.*" Bi định bụng khi nào to lại thì mang ra trả. ~AT161@2:-7
+trung | BI.run.so@0 *gio | Rồi Bi thấy lạnh. Đang tháng sáu. Ngoài kia ve kêu ran ran. Mà Bi rét, *răng đánh lập cập*. ~AT080@3:-10 ~AT471@8:-8
+BC091 trung nen=AT173 | TN.chi.bt@.6 | [[so:Thu nhỏ người lại 70 lần/NHẸ ĐI 350.000 LẦN/mà da chỉ bớt 5.000 lần, nên mất nhiệt rất nhanh/Nguồn: Michael LaBarbera, Đại học Chicago, 1996]] Cái này thầy Nghiêm giảng rồi, mà hôm ấy Bi ngủ. Người càng bé thì so với thân mình, *da càng nhiều*. Da nhiều thì hơi ấm bay đi hết.
+can nen=AT173 | TN.noi.nt | {TN} Cho nên con chuột chù phải ăn suốt ngày. Bi, em nhắc lại xem?
+can | BI.dung.xiu | Đấy là chuyện tuần trước. Bi đứng lên, trả lời: "Dạ, tại nó... *tham ăn* ạ." Bây giờ thì Bi muốn xin lỗi con chuột chù. ~AT443@6:-6
+BC170 trung | DC351@.5*1.5 BI.dung.tinh@-.4 | Bi nhặt được một sợi tóc của mẹ. Bi lấy hai cái gai xương rồng làm kim. Bi đan được *một cái áo len*. Hơi rộng. Nhưng mà thơm mùi dầu gội. ~AT457@4:-6
+can | BI.an.sm | Mặc áo len giữa tháng sáu, Bi ngồi ăn. Ăn vụn bánh. Ăn vụn khoai. Vừa nuốt xong lại đói. Bi hiểu ra vì sao kiến *lúc nào cũng tha đồ ăn*. ~AT437@3:-5
+trung! | =Quạt_điện@.6,-.6*2.4 BI.lui.so@-.5 *gio | Đúng lúc ấy, có ai đó bấm một cái nút. *Tạch.* Trên cao, ba cái cánh khổng lồ bắt đầu quay. ~AT472@4:-3 ~AT021@6:-1
+trung! | BI.nhay.gao@0/1^bay *gio *la | Quạt điện! *Số ba!* Bi bay qua dãy núi xanh. Bi bay qua hồ nước uống dở của bố. Bi bay ra cửa sổ, áo len phồng lên như cái dù. ~AT179@1.4:0 ~AT182@4:-4 !!SỐ BA!
+== RỪNG SAU NHÀ
+# rac NH035
+BC171~chieu rong+ | BI.ngoi.xiu@0 | Bi rơi vào một khu rừng. Cây nào cũng xanh, cũng thẳng, *cũng không có cành*. Bi nằm một lúc mới hiểu: Bi đang ở bãi cỏ sau nhà. ~AT405@.3:-6 ~AT139@1:-4
+can | BI.nhin.nn | Cái bãi cỏ ấy Bi bước ba bước là hết. Bi vẫn chê nó bé, không đá bóng được. Bây giờ Bi đi từ sáng tới giờ, *chưa ra khỏi cái bóng của cái chổi*. ~AT034@8:-9
+trung! | BI.chay.so@-.3 HU110@.6/1.2*1.4 *nuoc | Rồi trời mưa. Mưa to bằng quả bưởi. Rơi trúng ai là người ấy *ngã lăn quay*. Bi núp dưới một cái nấm, đợi tạnh. Hóa ra là mẹ đang tưới cây. ~AT464@3:-3 ~AT464@5:-4
+trung! | SV037@.4*1.6 BI.lui.so@-.6 | Có tiếng loạt soạt. Một con bọ ngựa cao lừng lững bước ra. Nó giơ hai càng lên. Bi nhắm mắt. Nó hỏi: "*Đi đâu em? Đi chợ hả?*" ~AT463@.5:-9 ~AT443@11:-3
+can | BI.noi.ng | Bi bảo cháu không có tiền. Chú bọ ngựa bảo không sao, trả bằng vụn bánh cũng được. *Hai vụn thì có mũ bảo hiểm.* ~AT443@9:-6
+trung! | SV037@0*1.8 BI.xemay.vui@0/1.0 *gio | Hóa ra là bọ ngựa ôm. Chạy khỏe, giá rẻ, *bao cả qua vũng nước*. Bi nhảy lên. Cỏ rẽ sang hai bên vù vù. ~AT138@6:-3 ~AT226@.5:-8
+can | BI.noi.nn | Bi hỏi: "Chú ơi, ở đây rộng cỡ nào ạ?" Bọ ngựa bảo: "Chú chạy ở đây ba năm rồi. *Chưa đi hết cái sân này.*" ~AT034@6:-9
+trung | NV154@.4,-.3*1.3 BI.dung.nn@-.7 | Giữa đường thì gặp một đoàn quân. Đi đều tăm tắp. Khiêng một cái bánh đa vỡ, to như cái *mái đình*. Đoàn quân dừng lại. Chúng nó nhìn Bi. ~AT239@.4:-1
+can | NV154*1.4 | {KLINH} Báo cáo! Phát hiện một sinh vật lạ! Sáu chân... mất bốn!
+can | BI.dung.ng | Bi bảo cháu có mỗi hai chân từ bé rồi ạ. Cả đoàn kiến nhìn nhau. Chúng nó *thương quá*. Có con lau nước mắt bằng râu. ~AT146@8:-12
+BC172 rong+ | NV153.dung.th@.3*1.2 NV154@-1,-.5 BI.dung.nn@-.5 | Bi được đưa vào cung điện. Cột vàng. Đèn sáng. Trên ngai là kiến chúa, đội mũ, cầm quạt. Chỗ này Bi biết. Chỗ này là *dưới cái chậu cây mà Bi hay đá*. ~AT406@.3:-6
+can | NV153.noi.th | {KCHUA} Ngươi từ đâu tới?
+can | BI.noi.ng | Bi chỉ lên trần: "Dạ cháu ở... tầng trên ạ." +.4s ~AT444@3:-4
+can | NV153.lui.nn | Cả cung điện quỳ xuống. Từ nghìn đời nay, kiến vẫn kể với nhau rằng *tầng trên* có thần. Thần hay làm rơi cơm. ~AT446@.5:-4 ~AT044@2:-10
+can | NV153.noi.nn | {KCHUA} Thưa thần... sao thần hay đá vào nóc nhà chúng tôi thế ạ?
+can | BI.dung.xiu | Bi đỏ mặt tía tai. Bi xin lỗi. Bi hứa từ nay không đá chậu cây nữa. Cả cung điện vỗ tay, *mỗi người vỗ sáu cái một lần*. ~AT145@8:-5
+# khung NH115
+trung | DC352@0/1.9*.9 BI.dung.th@0 NV154@1,-.4 | Thế là Bi được bầu làm vua. Vương miện dát hạt vừng. Ngai là cái nắp chai. Việc của vua là ngồi, và *chỉ chỗ nào có cơm rơi*. Việc này thì Bi giỏi. ~AT462@.6:-3
+can | BI.dung.sm | Làm vua cũng có cái khổ. Kiến họp *lúc bốn giờ sáng*. Kiến không nghỉ trưa. Kiến không có chủ nhật. Bi hỏi mấy giờ thì đi ngủ, cả triều đình cười ồ lên. ~AT143@11:-6
+== CHIẾN TRANH HẠT CƠM
+# khung NH114
+BC170~toi trung! | DC350@0*1.8 NV154@-1,-.3 | Tối hôm đó Mít ăn cơm, làm rơi một hạt. Dưới đất nghe *uỳnh* một tiếng. Cả vương quốc reo lên. Một hạt! Đủ ăn cả tháng! ~AT183@4.5:-1 ~AT144@7:-6
+trung! | NV155.dung.gi@.5*1.3 BI.dung.so@-.5 | Nhưng từ sau chân tủ lạnh, một bóng đen bước ra. Râu dài. Áo giáp nâu bóng. Tướng gián! Phía sau hắn là *cả một binh đoàn dép không đập trúng*. ~AT131@.3:-10 ~AT461@6:-4
+can | BI.dung.ng | Bi nhận ra vài người trong số đó. Nhất là cái ông có *vết dép tổ ong* trên lưng. Ông ấy cũng nhận ra Bi. ~AT131@.3:-14 ~AT446@8:-7
+can | NV155.noi.gi | {GIAN} Hạt cơm này rơi ở phía ta! Của ta!
+can | NV154*1.4 | {KLINH} Rơi ở giữa! Rơi ở giữa mà!
+trung | NV155.dung.gi@.6*1.2 NV154@-.7,-.2*1.2 DC350@0*1.2 | Hai bên dàn trận. Một bên hai nghìn kiến. Một bên năm chục gián. Ở giữa là hạt cơm, *hãy còn nóng*. Ai cũng nhìn vua. Bi nuốt nước bọt. ~AT460@.4:-4 ~AT168@7:-7
+trung! | BI.dung.gao@-.4 NV154@.5,-.2*1.3 *bui | Bi hô: "Xung phong!" Kiến xung phong. Gián xung phong. Hai bên giằng co, kéo qua, kéo lại. Hạt cơm lăn tới đâu, *chiến trường chạy theo tới đấy*. ~AT462@1.4:-3 ~AT239@5:-1 ~AT180@7:-3
+trung! | NV155.nhay.gao@.4*1.2 BI.chay.so@-.4 *bui | Đánh tới nửa đêm thì cả hai bên mệt lử. Đang đánh thì đói. Mà đói thì phải ăn. Mà ăn thì phải *đánh thắng đã*. ~AT237@7:-5
+can | NV155.noi.gi | {GIAN} Tạm nghỉ! Nghỉ mười phút! Ai ăn vụng là hèn!
+can | BI.dung.tinh | Bi trèo lên hạt cơm. Bi nhớ mẹ. Ở nhà, mỗi lần Bi với Mít tranh nhau cái gì, mẹ chẳng hỏi ai trước ai sau. Mẹ *bẻ đôi*. ~AT457@8:-6
+can | BI.noi.tinh | Bi hét: "Nghe đây! *Nhà này đủ rộng cho tất cả!*" +.3s Nói xong, Bi thấy người hơi ngứa ngứa. ~AT178@6:-5
+trung! | BI.dung.nn@0*1.25 DC350@.9*1.2 | Cái áo len bỗng chật một tí. Bi nhìn xuống. Bi *vừa cao lên*. Chỉ một tí thôi, bằng nửa hạt vừng. ~AT184@1:-7 ~AT167@6:-5
+can | NV155.dung.ng | Tướng gián buông râu xuống. Hắn lí nhí hỏi: "Thật ra... chúng tôi *có được mời ăn cùng bao giờ đâu*." ~AT438@.4:-8
+can | NV154*1.4 | {KLINH} Thì... các anh có hỏi bao giờ đâu.
+trung | NV155.ngoi.cm@.4 BI.ngoi.cm@-.4 DC350@0,-.4*1.3 | Đêm ấy, dưới gầm bàn, kiến ngồi một bên, gián ngồi một bên. Hạt cơm ở giữa. Ăn mãi *không hết*. ~AT437@5:-6 ~AT110@.4:-15
+== CÓ AI THẤY BI ĐÂU KHÔNG
+# khung NH111
+thap | ME.noi.so@-.6,-1.6*3 BO.dung.so@.7,-1.7*3 | Rồi mặt đất rung lên. Trên cao có tiếng ù ù, trầm trầm, chậm chậm, như sấm ở xa. Bi phải nghe rất kỹ mới hiểu. Đấy là *tiếng của mẹ*. ~AT240@.5:-1 ~AT044@.3:-6
+can | ME.noi.so | {ME} Anh ơi... Bi vẫn chưa về à?
+can | BI.nhin.buon | Cả nhà đi tìm Bi hai ngày rồi. Bố đi khắp phố. Mít tìm trong tủ, gọi vào từng cái giày. Trên bàn vẫn để *một bát cơm úp lồng bàn*. ~AT438@8:-9
+can | BI.noi.gao^song | Bi lấy hết hơi, hét: "Mẹ ơi! Con ở đây! *Con ở dưới này!*" Tiếng của Bi bay lên được tới... mắt cá chân của mẹ. ~AT443@8:-8
+trung | %Tương,_chó_của_Bi@.5*2.2 BI.lui.nn@-.6*.6 | Chỉ có Tương là nghe thấy. Nó dí cái mũi ướt to bằng cái ô tô xuống. Nó hít. Bi *bị hút lên một nửa lỗ mũi*. Rồi nó hắt hơi. ~AT062@.5:-6 ~AT344@10:-2
+trung! | HU110@0/.6*1.6 BI.lui.buon@-.7 *nuoc | Rồi từ trên cao, một quả cầu nước rơi xuống, vỡ òa ngay cạnh Bi. Ấm. Và mặn. Bi ướt từ đầu tới chân. Bi *biết ngay nó là cái gì*. +.7s ~AT464@4:-3 ~AT111@.4:-13
+can | BI.khoc.buon | Bi ngồi xuống. Nhà này rộng quá. Rộng tới mức mẹ đứng ngay đây, mà *Bi đi cả đêm cũng không tới*. ~AT146@8:-10
+trung | NV153.dung.buon@.4*1.1 BI.ngoi.buon@-.4 | Kiến chúa ngồi xuống cạnh vua. Bà bảo: "Bọn ta không nói to được. Nhưng bọn ta *đứng thành hàng* thì giỏi lắm." ~AT239@.4:-8
+# giai NH035
+SN~dem trung! | "CỨU"@0,-.3/.7 NV154@0,.2*1.1 BI.dung.tinh@-1.4*.8 | Hai nghìn con kiến ra sân gạch. Bi đứng chỉ huy. Con này sang trái. Con kia nằm ngang. Chúng nó xếp thành một chữ thật to: *CỨU*! ~AT239@.5:0 ~AT460@8:-4
+SN~sang trung | "CUA"@.2/.6*1.3 MI.dung.nt@-.9 | Sáng ra, Mít đi ngang qua. Mít dừng lại. Mít cúi xuống nhìn hàng kiến. Mít đánh vần: "Cờ... u... a. *Cua!*" ~AT166@8:-3
+can | MI.noi.vui | {MI} Mẹ ơi! Kiến nó xin con cua!
+trung! | =Xô_cá@.4*1.5 BI.chay.gao@-.5*.8 *bui | Mít tốt bụng lắm. Mít chạy vào bếp, mang ra *một con cua sống*, thả ngay giữa chữ. Hai nghìn con kiến tan hàng. Vua cũng chạy. ~AT140@6:-3 ~AT182@7:-4 ~AT442@.4:-10
+can | BI.dung.xiu | Thầy Nghiêm phê vào vở Bi từ lớp một: "*Chữ xấu. Dấu thiếu. Coi chừng có ngày khổ.*" Hôm nay là cái ngày đó. ~AT161@.5:-8 ~AT154@9:-9
+trung! | "8I"@0,-.3/.7 NV154@0,.2*1.1 BI.dung.gao@-1.4*.8 | Xếp lại! Lần này Bi cho xếp chữ "BI". Nhưng kiến mệt rồi, có con ngủ gật, *chữ B cong thành số 8*, chữ I thì ngã lăn ra. ~AT239@.5:-1 ~AT142@8:-7
+can | MI.dung.nt^hoi | Mít nhìn hàng kiến. Mít nghiêng đầu sang trái. Mít nghiêng đầu sang phải. Chữ xấu. Chữ xấu kinh khủng. *Chữ xấu quen quen.* +.5s ~AT438@.5:-10
+trung | TN.noi.nt@.5 MI.dung.nt@-.4 | Thầy Nghiêm vừa hay tới thăm. Thầy cúi xuống xem. Thầy rút bút đỏ ra theo thói quen, định sửa. Rồi thầy khựng lại: "*Nét này tôi chấm bốn năm nay rồi.*" ~AT446@9:-6
+can | MI.lui.nn | Mít chạy vào nhà, lôi quyển vở của Bi ra, đặt xuống cạnh. Giống hệt! Kiến làm sao mà viết xấu được như thế! *Chỉ có một người thôi!* ~AT446@5:-3 ~AT160@2:-7
+can | MI.noi.gao^song | {MI} Mẹ ơi! Bố ơi! Chữ của anh Bi! Anh Bi ở đây!
+== NHÀ MÌNH RỘNG THẬT
+# ket NH110
+thap | ME.quy.buon@-.5,-1.5*2.6 MI.quy.sm@.7,-1.4*2.6 BI.vay.khoc@0,.9*.6 | Mẹ quỳ xuống. Mẹ dí sát mặt xuống sân gạch. Giữa đám kiến có một chấm vàng vàng, bé tí, mặc áo len, đang *vẫy vẫy cả hai tay*. ~AT240@.5:-7 ~AT168@6:-9
+can | ME.noi.khoc | {ME} Bi... Sao con gầy thế này?
+can | MI.noi.khoc | {MI} Anh ơi em xin lỗi vì con cua!
+trung | BI.dung.cm@0 | Mẹ chìa bàn tay ra. Bi trèo lên ngón út. Bàn tay mẹ rộng như cái sân đình. Chỗ nào cũng có đường. Bi đi theo một đường, từ ngón út tới cổ tay, *mất cả một buổi sáng*. ~AT110@.4:-13
+can | BI.noi.cm | Đi tới giữa lòng bàn tay thì Bi nằm xuống. Bi bảo, chẳng để cho ai nghe cả: "Nhà mình... *rộng thật*." +.6s ~AT459@7:-6
+trung! | BI.dung.nn@0*1.3 *lapl | *Phụt!* Bi to lên một đốt ngón tay. Bi tròn mắt. Bi nói tiếp: "Sân nhà mình rộng thật!" Phụt! "Cái sofa cao thật!" Phụt! "Cơm mẹ nấu nhiều món thật!" ~AT184@.1:-2 ~AT184@7:-3 ~AT178@10:-4
+trung! | BI.nhay.vui@-.3*1.2 ME.ngoi.nn@.7 *lapl | Bằng quả chuối! Bằng con mèo! Bằng cái ghế! Mẹ kêu: "Từ từ! Từ từ con! *Tay mẹ!*" Rầm. Hai mẹ con ngã lăn ra sân. ~AT183@8:-3 ~AT143@10:-6
+trung | ME.om.cm@-.28 BI.om.khoc@.28 | Bi ôm mẹ. Bi thấy mẹ *vừa đúng một vòng tay*. Không rộng, không chật. +.6s ~AT457@4:-8
+can | BO.noi.xiu | {BO} Thế sáng hôm kia... cái sợi bún ấy...
+can | BO.dung.xiu | Bi gật đầu. Bố từ từ *đặt đôi đũa xuống*. Từ đó bố ăn bún rất chậm. Trước khi ăn, bố gõ vào thành bát ba cái, hỏi: "Có ai trong này không?" ~AT158@8:-3 ~AT471@10:-5
+PN~toi trung | BI.dung.cm@-.4 MI.dung.vui@.4 =Gấu_bông@1.1 | Phòng của Bi thì vẫn thế. Vẫn cái giường ấy, cái cửa sổ ấy. Nhưng tối nay Bi nằm, Bi thấy nó *thênh thang*. Bi bảo Mít: "Để đồ chơi sang bên anh đi, còn khối chỗ." ~AT020@.5:-13
+can | BI.dung.ng | Rồi Bi chui xuống ghế sofa, lấy ra nửa cái bánh quy, đưa cho Mít. Mít soi lên đèn. Ở góc bánh có *dòng chữ bé xíu xiu*. Mít đọc không ra. ~AT160@4:-9
+can | MI.noi.nn | {MI} Anh nói thật không? Anh có bị bé đi nữa không đấy?
+BE~toi trung | BI.cui.cm@0 =Bát_đũa@.6 | Từ hôm ấy, tối nào ăn cơm xong, Bi cũng đánh rơi một hạt. Đúng một hạt. Ở góc bếp, *đúng vạch giữa*. ~AT471@6:-10
+SN~sang trung | "CÁM_ƠN"@.3,-.3/.8 NV154@.3,.2*1.1 MI.dung.nt@-1.2 | Sáng ra, trên sân gạch, có một hàng kiến xếp rất ngay ngắn. Chúng nó xếp chữ: "*CÁM ƠN*". ~AT239@.5:-2 ~AT167@7:-6
+can | MI.noi.nt | {MI} Cờ ám cám... Lờ... Cám lợn?
+trung! | BI.chay.gao@-.4 MI.chay.vui@.4 *bui | "Mít! Đừng! *Đừng mang con lợn ra đây!*" ~AT138@1:-3 ~AT443@4:-4
+SN~chieu trung | BI.vay.vui@-.4 MI.vay.vui@.4 | [[ket:PHIM DÀI: NẾU BI… THÌ]] Nếu bé bằng con kiến một ngày, bạn sẽ đi thám hiểm chỗ nào trong nhà trước? Kể cho Bi với. Đăng ký kênh, rồi xem tiếp phim bên cạnh nhé. +7s
