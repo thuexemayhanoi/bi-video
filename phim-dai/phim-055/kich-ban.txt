@@ -1,0 +1,151 @@
+phim: 55
+ten: Nếu Đoàn Thây Ma Đuổi Theo Bi Thì Bi Còn Đi Chậm Hơn
+tieude: Nếu Đoàn Thây Ma Đuổi Theo Bi Thì Bi Còn Đi Chậm Hơn 🧟
+mota: Đoàn thây ma chỉ đuổi người chạy. Mà Bi thì xưa nay chưa chạy bao giờ. Họ vượt qua mặt Bi, ngoái lại nhìn ái ngại, rồi bầu luôn Bi làm trưởng đoàn. Hóa ra tiếng rên trong đêm chỉ là tiếng bụng đói, và mỗi bát bún của mẹ trả lại cho họ một ký ức.
+tukhoa: thây ma hài, zombie hài hước, nếu bi thì, bi đến rồi, phim hoạt hình 3d, hoạt hình hài hước, quán bún đêm, chuyện làng, phim ấm áp, hoạt hình việt nam, phim dài hoạt hình, giả tưởng
+hashtag: #BiDenRoi #NeuBiThi #ThayMaHai #HoatHinh3D
+ghim: Món ăn nào chỉ cần ngửi mùi là bạn nhớ ngay một người? 🍜💚
+bia: CHẬM HƠN/THÂY MA
+bia_khung: BC167~dem trung | BI.di.bn@-.15*1.1 NV150.BK235.nn@1.1,-.5*1
+bia_lech: .23
+bia_gan: 1.15
+# mo NH034
+BC167~dem rong+ | NV150.BK235.buon@.2,-.8 | [[nhan:Nhân vật tưởng tượng, giọng AI]] Nửa đêm. Đường làng đầy sương xanh. Từ trong sương, một đoàn thây ma đi ra. Chân lê. Tay giơ. Miệng rên: *ư… ư… ư…* ~AT237@9.5:-3
+can | BI.di.so | Phía trước họ có một thằng bé. Nó đang đi. Nó không ngoái lại. Đoàn thây ma *mỗi lúc một gần*. ~AT168@.5:-5 ~AT131@.3:-14
+can | NV152.BK235.buon | Có bác đi lê lâu quá, *mòn cả gót giày bên trái*. Bác đi hơi nghiêng. ~AT053@2:-5
+trung! | BI.di.so@0 NV150.BK235.gao@.3,-1.1 | Mười bước. Năm bước. Một bàn tay xanh lè đưa tới vai Bi. *Ba. Hai. Một…* ~AT445@4:-3
+rong | BK236@0*1.4 | …Rồi đoàn thây ma *vượt qua mặt Bi*. +.6s ~AT443@1.6:-1
+can | NV151.dung.nt | Đi được một quãng, bà cụ thây ma ngoái lại nhìn Bi. Nhìn rất ái ngại. Bà ấy *chờ*. ~AT442@6:-6
+can | NV151.noi.nt | {BCT} Cháu có đau chân không cháu?
+==! NẾU ĐOÀN THÂY MA ĐUỔI THEO BI/THÌ… BI CÒN ĐI CHẬM HƠN
+== ĐỨA ĐI CHẬM NHẤT LÀNG
+# vd NH116
+DL~sang rong | BI.di.bt@-.4 %Ốc_biết_phép@.5 | Bi là đứa đi chậm nhất làng. Không phải tại lười. Tại trên đường có *nhiều thứ phải nhìn* quá. ~AT434@.5:-14
+can | BI.nhin.sm | Này là con ốc sên. Này là vệt nắng. Này là cái cúc áo ai làm rơi. Từ nhà tới trường tám trăm mét, Bi đi *một tiếng rưỡi*. ~AT018@9:-8
+trung | BI.di.sm@-.4 CO.dung.cm@.5 | Đi chậm nên cả làng quen Bi. Bi biết nhà nào sáng nay kho cá. Bi biết con chó nhà ai mới đẻ. Bi biết bà bán rau *đau cái chân bên nào*. ~AT081@.5:-12 ~AT020@6:-12
+ST~sang can | TN.noi.nn | {TN} Bi! Giờ này mới tới? Giờ này là giờ ra về rồi!
+trung | TI.chay.gao@-.6 TE.chay.gao@0 BI.di.bt@.8 | Thi chạy, Bi về nhất. Nhất từ dưới lên. Người ta tháo dây đích cất đi rồi, *Bi vẫn đang chạy*. ~AT057@.5:-6 ~AT145@9:-10
+can | TE.noi.ct | {TE} Bi ơi, lần sau mày xuất phát từ hôm trước nhé!
+can | ME.noi.gi | {ME} Con đi nhanh lên một tí thì con mất cái gì hả con?
+can | BI.dung.nt^hoi | Bi nghĩ. Bi bảo: "Mất con ốc sên ạ." Mẹ *không cãi được*. ~AT443@6:-6
+CH~chieu trung | TR.noi.so@-.4 DC235@.7 | Thế rồi một chiều, loa phường rè rè. Bác trưởng thôn đọc, giọng run run: "Đêm nay... có đoàn thây ma... *đi qua làng ta*." ~AT177@4:-4 ~AT446@11:-5
+trung! | NV080.chay.so@-.8 NV081.chay.so@.8 *bui | Cả chợ chạy. Người bỏ rau, người bỏ cá. Có bác chạy quên cả dép. Có đôi dép *chạy quên cả bác*. ~AT138@.5:-4 ~AT464@3:-6 ~AT225@8:-3
+trung | BO.dung.nn@-.4 =Xe_máy@.5 | Bố chèn cửa bằng cái xe máy. Mẹ chèn cửa bằng bao gạo. Mít chèn cửa bằng *con gấu bông*, rồi dặn nó: "Mày hung dữ lên nhé." ~AT048@3:-5 ~AT150@.4:-5
+can | HX.noi.gao^song | {HX} Đóng cửa! Đóng cửa lại! Ai hỏi thì bảo tôi đi vắng!
+can | TR.noi.so | {TR} Còn một dòng nữa! Bà con ơi, còn một dòng nữa cơ mà!
+can | TR.dung.xiu | Chẳng ai nghe. Dòng cuối cùng ghi thế này: "Xin bà con lưu ý. *Họ chỉ đuổi người chạy.*" +.4s ~AT444@8:-4
+== VƯỢT MẶT
+# rac NH034
+DL~dem trung! | TI.chay.so@-.5 TE.chay.so@.5 *khuya | Tối ấy ba đứa đi học thêm về muộn. Sương xanh tràn ra đường. Tí nhìn thấy trước. Tí hét. Tèo hét. Hai đứa *phóng như tên bắn*. ~AT182@6:-7 ~AT138@9:-3
+can | TE.noi.gao^song | {TE} Bi! Chạy đi! Chạy!
+can | BI.di.bt | Bi cũng định chạy. Bi vừa nhấc chân lên thì thấy *một con đom đóm*. Bi dừng lại xem. ~AT167@5:-8 ~AT442@9:-8
+BC167~dem trung | NL026@0 | Thế là đoàn thây ma đuổi theo Tí với Tèo. Hai đứa chạy, họ đuổi. Hai đứa mệt, đứng lại thở. Họ *cũng đứng lại thở*. ~AT237@7:-4
+trung | TI.dung.nn@-.6 NV152.dung.ng@.4 | Tí bước một bước. Cả đoàn bước một bước. Tí rút chân lại. Cả đoàn rút chân lại. Tí hỏi: "Các bác... *đuổi cháu làm gì ạ?*" ~AT442@6:-7
+can | NV152.noi.ng | {OCT} Thì... thấy cháu chạy, nên bác chạy theo.
+trung | TE.dung.nn@-.5 NV152.dung.nt@.4 | Tèo bảo người ta chạy vì sợ các bác. Ông lão ngẩn ra. Ông quay lại nhìn đằng sau mình. Ông tưởng *đằng sau có cái gì ghê lắm*. ~AT446@9:-5
+can | NV152.noi.nt | {OCT} Cháu có biết người ta chạy đi đâu không?
+trung! | HX.chay.so@-.4 NV151.BK235.nn@.5 *bui | Ông hàng xóm thì chạy quanh nhà mình sáu vòng. Bà cụ thây ma đuổi theo sáu vòng. Tới vòng thứ bảy, bà *trả ông chiếc dép ông làm rơi*. ~AT225@6:-3 ~AT138@.6:-5
+can | HX.dung.nn | Ông hàng xóm cầm chiếc dép. Ông nói cảm ơn theo thói quen. Rồi ông nhớ ra là mình đang sợ. Ông *hét bù một tiếng*. ~AT182@9:-4
+can | NV151.noi.nn | {BCT} Ông nhà này hát hay quá.
+BC167~dem trung | BI.di.bt@-.3 NV150.BK235.bt@.5,-.6 | Còn Bi, Bi cứ đi. Thây ma đi bên trái Bi. Thây ma đi bên phải Bi. Có một bác thây ma *nhắc Bi buộc dây giày*. ~AT237@.5:-8
+can | BI.dung.ng | Đi một lúc thì Bi nhận ra mình đang đi ở giữa đoàn. Đi thêm một lúc thì Bi đang đi... *đầu đoàn*. Vì họ nhường. ~AT443@9:-5
+trung | NV150.dung.nt@.3,-.6 BI.dung.nn@-.7 | Họ dừng lại, chụm đầu vào nhau, rên rỉ một hồi. Rồi bà cụ đại diện bước ra. Bà *đeo vào cổ Bi một vòng hoa cải*. ~AT237@2:-4 ~AT462@8:-9
+can | NV151.noi.cm | {BCT} Bao nhiêu làng, ai thấy chúng tôi cũng chạy. Cháu là người đầu tiên đi cùng.
+can | BI.dung.th | Thế là Bi thành *trưởng đoàn thây ma*. Lần đầu tiên trong đời Bi được làm trưởng một cái gì. ~AT462@4:-5
+== TIẾNG RÊN TRONG ĐÊM
+# rac NH117
+trung | NV152.noi.bt@.4 BI.dung.nt@-.4 | Làm trưởng đoàn thì phải biết tiếng. Bi học. "Ư" là xin chào. "Ư ư" là rẽ trái. Còn "*ư ư ư*" thì nói suốt đêm, mà Bi hỏi, chẳng ai giải thích. ~AT237@9:-3
+can | BI.ngoi.nt | Bi nằm xuống, áp tai vào nghe cho kỹ. Tiếng ấy không ra từ miệng. Nó ra từ *thấp hơn*. Nó ra từ... ~AT237@5:-1
+can | NV152.dung.ng | …*bụng*. +.5s ~AT237@.3:1 !!ĐÓI!
+can | NV152.noi.ng | {OCT} Xin lỗi cháu. Từ hồi mất trí nhớ tới giờ, chưa ăn gì.
+trung | BI.dung.nn@-.5 NV150.dung.ng@.4,-.5 | Bao nhiêu năm nay cả vùng sợ mất ngủ vì tiếng rên trong đêm. Hóa ra là tiếng của *mấy chục cái bụng*. Chẳng ai chịu đứng lại mà nghe cho hết. ~AT146@9:-12
+BC124~dem trung | DC347@.4*1.4 TR.dung.th@-.6 *khuya | Trong lúc ấy bác trưởng thôn đang phục kích ở sân đình. Bác đào một cái hố, phủ lá chuối. Mồi nhử là *một củ hành*. Bác đọc ở đâu đó. ~AT434@.4:-10
+trung! | TR.lui.nn@-.4 BI.di.bt@.5 | Có tiếng lê chân. Bác nín thở. Ra đầu tiên lại là Bi. Bi đi vòng qua cái hố, vì Bi đi chậm nên *thấy nó từ xa*. ~AT168@2:-6
+can | BI.noi.bt | Bi bảo: "Bác ơi, mấy bác này đói thôi ạ. Bác cho cháu xin *củ hành*." ~AT443@5:-7
+trung! | TR.chay.so@-.3^di=.8 DC347@.6*1.4 *bui | Bác trưởng thôn quay người, chạy. Chạy đúng ba bước. *Ụp.* ~AT139@3.4:0 ~AT045@.5:-20
+can | NV150.dung.nt@0 | Cả đoàn thây ma đứng quanh miệng hố, nhìn xuống. Họ *thò tay xuống kéo bác lên*. Một người phủi áo cho bác. ~AT237@.5:-9 ~AT048@8:-8
+can | TR.noi.ng | {TR} Dạ... dạ tôi cảm ơn các... các vị.
+can | TR.dung.nt | Bác trưởng thôn đứng nghĩ một lúc. Rồi bác lấy cái biển "Bẫy thây ma", bác *lật mặt sau*, viết: "Coi chừng hố. Mời đi lối này." ~AT161@6:-6
+QB~toi trung | ME.lui.so@-.6 BI.dung.ng@.4 | Nửa đêm có tiếng gõ cửa quán. Mẹ mở. Mẹ thấy Bi. Mẹ thấy đằng sau Bi. Mẹ thấy *đằng sau của đằng sau Bi*. ~AT151@.6:-1 ~AT446@7:-5
+can | BI.noi.ng | Bi nói rất nhanh, sợ mẹ ngất: "Mẹ ơi, đây là các bạn con. Các bạn con *chưa ăn tối*." +.4s ~AT237@6:-3
+can | ME.dung.nt | Mẹ nhìn Bi. Mẹ nhìn hai mươi khuôn mặt xanh lè. Rồi có một thứ trong người mẹ mạnh hơn nỗi sợ. Đó là cái tính *không chịu được khi thấy người ta đói*. ~AT459@8:-9
+can | ME.noi.gi | {ME} Trời đất ơi, sao gầy hết cả thế này? Ngồi xuống! Rửa tay chưa?
+trung | NV150.dung.ng@.3,-.5 ME.dung.tinh@-.6 | Cả đoàn thây ma xếp hàng ở vòi nước, *giơ hai tay cho mẹ xem*. Có bác giơ nhầm cả bàn chân. Mẹ bắt rửa lại từ đầu. ~AT015@1:-6 ~AT443@8:-6
+== QUÁN BÚN MỘT GIỜ SÁNG
+# rac NH034
+BC166~dem rong+ | NV150.dung.vui@-.4 ME.dung.vui@1.2 | Một giờ sáng, làng Bi có quán bún đêm đầu tiên. Mẹ treo cái biển: "*Phục vụ cả ngày lẫn đêm, cả sống lẫn...*" Mẹ gạch chữ cuối đi. ~AT158@.4:-6 ~AT161@10:-6
+trung | MI.noi.th@-.6 NV150.dung.ng@.3,-.4 | Mít phát số. Thây ma xếp hàng ngay ngắn. Không ai chen. Không ai xô. Mít bảo đây là hàng khách *lịch sự nhất* mà Mít từng phát số. ~AT432@4:-6
+can | MI.noi.th | {MI} Số mười hai! Bác nào số mười hai? Bác đeo cái tay lại đã!
+trung! | BK188@0 | Tin đồn chạy khắp nơi. Các đoàn khác cũng lê chân tới. Đoàn miền núi. Đoàn miền biển. Có một đoàn đi nhầm, họ là *đoàn khách du lịch*. ~AT237@4:-6 ~AT443@10:-6
+can | HX.noi.ng | {HX} Cho tôi một bát. Tôi thì... tôi người. Có phải xếp hàng không?
+trung | BO.dung.bn@-.4 =Chồng_bát@.6*1.4 | Bố rửa bát tới lú cả người. Bố vừa rửa vừa ngáp, hai tay buông thõng, chân lê lê. Mẹ đưa nhầm cho bố *một cái vé số ba mươi*. ~AT141@4:-5 ~AT158@7:-6
+trung | NV151.an.cm@-.3 =Tô_bún@.5*1.5 | Rồi tới lượt bà cụ. Bà cầm đũa. Tay bà run. Bà húp một miếng nước dùng. Bà *đứng sững lại*. ~AT238@5:-2 ~AT063@9:-9
+trung! | HU108@0*1.2 | Một chút hồng hồng hiện lên trên má. Rồi trên trán. Rồi hai bàn tay. Màu xanh *tan ra như sương buổi sáng*. ~AT167@3:-5 ~AT457@7:-6
+can | NV151.noi.nn^da=#f3c9a5 | {BCT} Tôi... Tôi tên là Tư. Tôi bán trầu ở gốc đa.
+can | NV151.dung.cm^da=#f3c9a5 | Bà nói xong, bà bịt miệng lại, như sợ cái tên nó *bay đi mất lần nữa*. +.6s ~AT438@5:-9
+# lang NH111
+can | NV151.khoc.buon^da=#f3c9a5 | Rồi bà khóc. Bà khóc hu hu, bát bún vẫn cầm trên tay. Bà bảo bà có đứa cháu, bà hứa đi chợ về mua cho nó *cái bánh đa*. ~AT146@1:-6
+trung | NV150.dung.buon@.2,-.4 ME.dung.buon@-.9 | Người này ăn xong thì nhớ ra cái cổng nhà. Người kia nhớ ra tiếng vợ gọi. Quán bún một giờ sáng, người ngồi húp bún, người *ngồi khóc*. ~AT238@.6:-8 ~AT146@6:-10
+can | ME.dung.buon | Mẹ đứng cầm cái muôi. Mẹ hỏi Bi: "Con ơi. Hay là mẹ... *mẹ đừng nấu nữa*?" ~AT111@.4:-14
+== VÁN CỜ BA MƯƠI LĂM NĂM
+# khung NH111
+can | BI.dung.buon | Bi cũng không biết. Đói thì khổ. Mà nhớ thì cũng khổ. Bi ngồi xuống cạnh ông lão thây ma, ông ấy chưa ăn. Ông đang *sợ cái bát bún*. ~AT438@8:-9
+can | NV152.dung.so | Bát bún bốc khói. Mùi hành. Mùi quế. Ông quay mặt đi. Ông bảo mùi này *quen quá*, quen thì ông sợ. ~AT238@.5:-16
+trung | NV152.noi.buon@.4 BI.ngoi.buon@-.4 | Ông bảo: "Bác quên hết rồi, nhẹ lắm cháu ạ. Chỉ là đêm nào bác cũng thấy thiếu thiếu. Như *đi chơi quên khóa cửa*." ~AT457@6:-9
+can | BI.dung.nt | Bi nghĩ rất lâu. Bi thì nghĩ cũng chậm. Bi bảo: "Bác ơi, thế lỡ có người *vẫn đang đợi bác ở nhà* thì sao?" +.5s ~AT459@7:-7
+trung | NV152.an.bt@.2 =Tô_bún@-.5*1.4 | Ông nhìn Bi. Ông nâng bát lên. Ông húp một hơi. Hết sạch, *không chừa cọng hành*. ~AT238@4:0
+trung! | NV152.dung.nn^da=#f0c49c@0 HU109@.3 | Má ông hồng lên. Mắt ông mở to. Tay ông tự giơ lên, cầm một quân cờ vô hình, *hạ xuống bàn cái cộp*. ~AT167@1:-6 ~AT471@8:-1
+can | NV152.noi.gao^da=#f0c49c | {OCT} Chiếu! Đang chiếu tướng! Tôi đang chiếu tướng thằng Lưỡng mà!
+can | BI.lui.nn | Bi đứng bật dậy. Nhanh nhất từ trước tới nay. "Bác ơi! Lưỡng là... là tên *ông nội cháu*!" ~AT446@3:-4
+NB~dem trung | ON.ngoi.bt@.4 =Bàn_trà@-.2,.3 | Ở nhà ông nội có một bàn cờ phủ vải đỏ. Ba mươi lăm năm nay không cho ai đụng vào. Bụi thì ông lau, chứ quân cờ *ông không xê đi một li*. ~AT471@.5:-13
+trung | NV152.dung.ng^da=#f0c49c@-.6 ON.dung.nn@.5 | Cửa mở. Hai ông đứng nhìn nhau. Một ông tóc bạc trắng. Một ông áo rách, còn vương sương. Lâu lắm. *Chẳng ai nói gì.* +.9s ~AT149@.4:-6
+can | ON.noi.gi | {ON} Ông đi mua chè mà đi lâu thế?
+can | NV152.noi.ng^da=#f0c49c | {OCT} Tôi... tôi lạc đường. Nhưng tôi mua được rồi đây này.
+can | NV152.dung.cm^da=#f0c49c | Ông móc trong túi áo rách ra một gói chè. Ba mươi lăm năm rồi. Mốc xanh. Ông nội cầm lấy, *pha luôn*. ~AT160@3:-6 ~AT435@8:-4
+can | BI.dung.nn | Bi định nói chè ấy mốc rồi. Nhưng Bi nhìn ông nội. Ông nhấp một ngụm, mắt nhắm lại. Ông gật đầu: "*Ừ. Đúng loại tôi dặn.*" ~AT436@7:-9
+trung | ON.ngoi.cm@.45 NV152.ngoi.cm^da=#f0c49c@-.45 =Bàn_trà@0,.3 | Hai ông ngồi xuống. Ông nội giở tấm vải đỏ ra. Ông bảo: "Đến lượt tôi. *Tôi nghĩ xong nước này từ lâu rồi.*" Cộp. ~AT471@11:-2
+can | BI.dung.cm | Bi đứng ở cửa. Bi không nhớ là mình khóc từ lúc nào. Bi chỉ biết, nhớ thì có đau thật. Nhưng *quên thì chẳng ai được ngồi xuống cả*. +.5s ~AT110@.4:-14
+== NGƯỜI ĐI SAU CÙNG
+# khung NH112
+BC166~dem trung | ME.dung.so@-.5 =Nồi_nước_dùng@.5 | Ba giờ sáng, nồi nước dùng còn đúng một bát. Mà mẹ đếm khách, *còn đúng một người*. Người ấy đứng ở cuối hàng, mãi ngoài đầu ngõ. ~AT454@.5:-9
+trung | HA.BK235.buon^da=#a5b58a@.4 *suong | Một anh thây ma đi chậm lắm. Chậm hơn cả đoàn. Cứ đi một bước, anh lại *ngoái ra sau một cái*. ~AT237@8:-9
+can | BI.dung.nn | Bi nhìn anh ấy đi. Bi thấy quen quen. Hóa ra trên đời có người *đi chậm bằng Bi*. ~AT167@6:-9
+trung | BI.di.cm@-.4 HA.di.buon^da=#a5b58a@.4 | Bi ra đón. Hai người đi cạnh nhau. Từ đầu ngõ vào quán có ba mươi mét. Đi hết *mười lăm phút*. Mẹ phải hâm lại bát bún hai lần. ~AT018@7:-8 ~AT454@11:-10
+trung | HA.an.bt^da=#a5b58a@.2 =Tô_bún@-.5*1.4 | Anh ăn xong. Má không hồng lên. Anh chẳng nhớ ra gì cả. Anh cúi đầu cảm ơn, đứng dậy, *lại quay ra đầu ngõ*. ~AT238@.6:-5 ~AT443@4:-9
+can | ME.dung.buon | Mẹ nếm lại nước dùng. Mẹ thêm tí mắm. Mẹ bảo: "Lạ nhỉ. *Hay là mẹ nấu chưa tới?*" ~AT435@4:-10
+can | NV151.dung.buon^da=#f3c9a5 | Bà Tư nhìn theo. Bà bỗng "à" lên một tiếng. Bà bảo: "Thằng Khoan! *Nó là thằng Khoan!*" ~AT446@4:-5
+BC168 trung | HA.dung.cm@.4 NV083.di.bt@-.6 | Bà kể ngày xưa trong làng có anh Khoan. Đi đâu anh cũng đi sau cùng. Ai giục, anh bảo: "*Khoan. Còn người chưa tới.*" ~AT403@.3:-10
+rong | NV080.di.so@-.6 HA.di.bt@1.1 *suong | Rồi có một đêm sương xanh tràn về. Cả làng dắt nhau đi. Ai cũng đi nhanh. Chỉ có anh đi chậm, vì anh phải *đếm*. Đếm xem có đủ người không. ~AT402@.3:-8
+can | HA.nhin.buon | Anh đếm thiếu một. Anh quay lại tìm. Người ta bảo thôi, đi đi. Anh bảo khoan. Rồi sương khép lại. *Anh vẫn đang tìm.* +.6s ~AT111@.4:-13
+BC167~dem trung | HA.BK235.buon^da=#a5b58a@.4 BI.dung.buon@-.5 *suong | Ba mươi lăm năm, ngày nào anh cũng đi sau cùng, cũng ngoái lại. Anh quên cả tên mình. Mà *cái ngoái lại* thì anh không quên. ~AT237@.5:-12
+can | HA.dung.buon^da=#a5b58a | Thế nên bát bún không có tác dụng gì với anh. Vì anh *có đói đâu*. Anh đang đi tìm người. ~AT443@4:-10
+can | BI.noi.buon | Bi chạy lại. Ừ, Bi chạy. Bi nắm tay anh, hỏi: "Anh Khoan ơi, anh *thiếu ai*?" +.4s
+can | HA.noi.buon^da=#a5b58a | {NAM} Thiếu... một đứa. Bé lắm. Nó đi chậm.
+trung | MI.dung.nt@-.6 ME.dung.nn@.4 | Đúng lúc đó có tiếng dép sau lưng. Mẹ đi ra, tay còn cầm cái muôi. Mẹ nghe hết. Mẹ đứng sững lại. *Cái muôi trong tay mẹ rung rung.* ~AT053@2:-6
+can | ME.noi.buon | {ME} Đêm ấy... em dừng lại nhặt con ốc sên.
+can | ME.dung.buon | Mẹ kể hồi ấy mẹ sáu tuổi. Mẹ là đứa *đi chậm nhất làng*. Ai cũng giục. Chỉ có một người cứ đứng lại chờ mẹ. ~AT111@.4:-15
+can | BI.lui.nn | Bi quay phắt lại nhìn mẹ. Đứa đi chậm nhất làng? *Mẹ á?* Mẹ vờ nhìn đi chỗ khác. ~AT444@6:-6
+can | ME.noi.cm | {ME} Anh Khoan. Em về tới nhà rồi. Về lâu rồi. Anh đếm đi, đủ rồi đấy.
+# giai NH110
+trung | HA.dem.cm@-.35^da=#e6b184 ME.dung.cm@.45 *lapl | Anh Khoan nhìn mẹ. Anh giơ ngón tay lên. Anh đếm thầm. Tới người cuối cùng, *anh cười*. Màu xanh trên mặt anh tan ra, từ từ, đúng kiểu của anh. ~AT167@7:-4 ~AT459@10:-7
+can | HA.noi.cm | {NAM} Đủ rồi. Thế thì mình đi được rồi, bà con ơi.
+== ĐI CHẬM ĐỂ TIỄN
+# ket NH110
+BC167~sang rong | HU109@-.4 NV150.dung.cm^da=#f0c49c@.3,-.5 | Gần sáng, sương xanh loãng dần. Đoàn khách phải lên đường. Phía cuối con đường hiện ra *một cái làng cũ*, có cây đa, có khói bếp. ~AT403@.4:-8 ~AT076@9:-10
+trung | NV151.om.cm^da=#f3c9a5@.4 ME.om.cm@-.3 | Bà Tư ôm mẹ. Bà xin mẹ công thức nước dùng. Mẹ ghi ra giấy, ghi thiếu một dòng. Mẹ bảo: "Dòng ấy *sang năm bác về cháu bày*." ~AT161@6:-7
+can | NV151.dung.cm^da=#f3c9a5 | Bi chạy vào nhà lấy cho bà *một cái bánh đa*. Bánh đa vừng, to bằng cái nón. Bà cất vào trong áo, sợ vỡ. Bà bảo cháu bà chắc thích lắm. ~AT437@.8:-20 ~AT459@8:-8
+trung | HX.dung.ng@.4 NV150.dung.cm^da=#efae7c@-.4,-.4 | Ông hàng xóm đứng ở cổng, dúi cho mỗi người một đôi dép. Ông bảo dép cũ thôi. *Còn nguyên tem.* ~AT225@3:-6
+trung | ON.dung.cm@.4 NV152.dung.cm^da=#f0c49c@-.4 | Ván cờ vẫn chưa xong. Ông nội phủ lại tấm vải đỏ. Ông bảo: "Thua thì cũng phải về mà thua nhé. *Tôi không tính là bỏ cuộc đâu.*" ~AT048@4:-9
+rong+ | NV080.di.cm@-1 BI.di.cm@0 NV150.di.cm^da=#f0c49c@1,-.6 | Cả làng ra tiễn. Hôm ấy không ai chạy. Bác trưởng thôn không chạy. Ông hàng xóm không chạy. Cả con đường toàn người *đi chậm*, đi thật chậm. ~AT110@.5:-13
+can | TN.noi.cm | {TN} Hôm nay thầy cho cả lớp đi học muộn.
+trung | HA.dung.cm@.4 BI.dung.cm@-.4 | Anh Khoan vẫn đi sau cùng. Tới đầu làng, anh ngoái lại. Theo thói quen. Lần này anh thấy *đông đủ cả*. Anh giơ tay lên chào. ~AT021@9:-11
+rong | HU109@0 *lapl | Rồi sương tan hết. Trên đường chỉ còn nắng, và một con ốc sên. Bi *ngồi xuống xem nó đi*. +.6s ~AT076@4:-9
+trung | ME.ngoi.cm@.35 BI.ngoi.cm@-.35 %Ốc_biết_phép@0,.5*.7 | Mẹ cũng ngồi xuống. Hai mẹ con ngồi xem một con ốc sên đi hết một viên gạch. Chẳng ai giục ai. Mẹ bảo: "Thôi. *Cứ đi như con đi ấy.*" +.5s ~AT459@9:-7
+QB~sang trung | ME.dung.cm@-.4 =Tô_bún@.5*1.4 | Từ đó, mỗi năm có một đêm, quán bún nhà Bi mở tới sáng. Trên bàn ngoài cùng lúc nào cũng để sẵn một bát, *cho người tới muộn nhất*. ~AT158@7:-5
+can | BA.noi.cm | {BA} Đói bụng thì ăn là hết. Đói nhớ thì phải có người đợi, con ạ.
+ST~sang trung | BI.di.vui@-.4 TN.dung.cm@.5 | Còn Bi vẫn đi học tám trăm mét hết một tiếng rưỡi. Thầy Nghiêm không mắng nữa. Thầy hỏi: "Hôm nay trên đường *có gì hay không em?*" ~AT154@.4:-13
+can | BI.dung.sm | Bi kể. Bi kể hết tiết một. Cả lớp *quên cả kiểm tra*. ~AT143@3:-9
+DL~sang trung! | BO.chay.so@0 *bui | Chỉ có bố là chưa biết. Sáng hôm sau bố ngủ dậy muộn, bố hớt hải *chạy* ra tiệm. ~AT138@5:-3 ~AT053@6:-7
+can | BO.dung.nn | Bố chạy được mười bước thì thấy sau lưng có tiếng... +.3s *ư… ư… ư…* ~AT237@4.4:0
+can | NV152.noi.ng | {OCT} Bác ơi, xin lỗi, tôi để quên cái túi chè.
+DL~chieu trung | BI.vay.cm@-.4 NV151.vay.cm@.5 | [[ket:PHIM DÀI: NẾU BI… THÌ]] Món ăn nào chỉ cần ngửi mùi là bạn nhớ ngay một người? Kể cho Bi nghe với. Đăng ký kênh, rồi xem tiếp phim bên cạnh nhé. +7s
