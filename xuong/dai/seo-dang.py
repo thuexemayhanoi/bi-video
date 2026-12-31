@@ -1,5 +1,5 @@
 """Hoàn thiện seo.json trước khi đăng: đuôi tiêu đề có từ khóa, link danh sách phát, thẻ thêm, lịch đăng.
-    python3 xuong/dai/seo-dang.py 2027-01-01 18:00 051 012 061 …     mỗi ngày một phim theo thứ tự đưa vào
+    python3 xuong/dai/seo-dang.py 2026-12-31 20:00 012 051 061 …     mỗi ngày một phim theo thứ tự đưa vào
 Chạy lại nhiều lần vẫn ra một kết quả."""
 import sys, json, pathlib, datetime
 G = pathlib.Path(__file__).resolve().parents[2] / 'phim-dai'; ngay = datetime.date.fromisoformat(sys.argv[1]); gio = sys.argv[2]
