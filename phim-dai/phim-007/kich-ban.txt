@@ -6,13 +6,13 @@ tukhoa: bay lùi, siêu năng lực hài, nếu bi thì, bi đến rồi, phim h
 hashtag: #BiDenRoi #NeuBiThi #BayLui #HoatHinh3D
 ghim: Nếu được bay, bạn muốn nhìn thấy chỗ mình sắp tới, hay nhìn thấy người đứng vẫy mình ở nhà? 🪶💚
 bia: BAY LÙI/KẸT XE
-bia_khung: BC185~sang trung | BI.lui.cuoi^bay@-.2,0,20/.5*1.2 SV039@1.2,-.9*1
+bia_khung: BC185~sang trung | BI.lui.vui^bay@-.2,0,20/.5*1.2 SV039@1.2,-.9*1
 bia_lech: .23
 bia_gan: 1.12
 # mo NH040
-LH~sang rong | TN.noi.bt@-.6 BANG:Tập_làm_văn | [[nhan:Nhân vật tưởng tượng, giọng AI]] Thầy Nghiêm đang giảng bài thì có một *cái lưng* bay vào lớp. +.4s ~AT179@4:-4
-trung! | BI.lui.cm^bay@-.3,0,20/.5 | Đúng rồi. Một cái lưng. Nó bay vào bằng cửa trước. Theo sau cái lưng là hai cái tai. Theo sau hai cái tai là *mặt của Bi*. ~AT138@2:-5 ~AT443@10:-6
-can | BI.BK186.cm@0 | Bi khoanh tay, cúi đầu, lễ phép: "Em chào thầy ạ." Rồi Bi *bay luôn ra cửa sau*. ~AT179@6:-3
+LH~sang rong | TN.noi.bt@-.6 =Bảng_đen@.6,-.5*1.3 | [[nhan:Nhân vật tưởng tượng, giọng AI]] Thầy Nghiêm đang giảng bài thì có một *cái lưng* bay vào lớp. +.4s ~AT179@4:-4
+trung! | BI.lui.cm^bay@-.3,0,200/.5 | Đúng rồi. Một cái lưng. Nó bay vào bằng cửa trước. Theo sau cái lưng là hai cái tai. Theo sau hai cái tai là *mặt của Bi*. ~AT138@2:-5 ~AT443@10:-6
+can | BI.lui.cm^bay@0,0,20/.3 | Bi khoanh tay, cúi đầu, lễ phép: "Em chào thầy ạ." Rồi Bi *bay luôn ra cửa sau*. ~AT179@6:-3
 can | TN.dung.nn | Thầy Nghiêm cầm viên phấn, đứng im. Thầy đếm thầm trong đầu: một, hai, ba. +.5s Ngoài trời có tiếng: ~AT442@4:-6
 BC185~sang trung! | SV039@.2,-.3*1.2 BI.lui.nn^bay@-.7,0,30/.4 | "*QUÀNG QUẠC QUẠC QUẠC!*" ~AT081@.3:0 ~AT184@.9:-2 ~AT463@1.5:-2 !!RẦM!
 trung | HU121@0*1.2 | Lông vịt rơi lả tả xuống sân trường, *như tuyết*. ~AT457@.6:-8
@@ -23,10 +23,10 @@ LH~sang can | TN.noi.bt | {TN} Các em ghi đề bài: Tả một người... kh
 BC088~chieu rong | BI.chay.vui@-.4 MI.chay.vui@.4^tre=.66 | Chuyện bắt đầu ở bờ đê, vào một buổi chiều có gió. Ai từng thả diều cũng biết: muốn diều lên thì phải *chạy giật lùi*. ~AT021@.5:-10
 trung | BI.lui.vui@-.3 DC368@.8,-.8/.7*.9 | Vì chạy tới thì không nhìn thấy diều. Chạy lùi, mắt mới dán được vào nó. Bi lùi một bước, diều nhích lên một tí. Bi lùi *thêm mười bước*. ~AT053@4:-6 ~AT021@.4:-10
 can | MI.noi.vui^tre=.66 | {MI} Lên rồi! Anh Bi ơi, lùi nữa đi! Lùi nữa!
-trung! | BI.lui.cuoi@0 | Bi lùi nữa. Lùi qua bụi cỏ may. Lùi qua con trâu. Lùi qua *mép đê* lúc nào không biết. ~AT053@1:-5 ~AT138@7:-6
+trung! | BI.lui.vui@0 | Bi lùi nữa. Lùi qua bụi cỏ may. Lùi qua con trâu. Lùi qua *mép đê* lúc nào không biết. ~AT053@1:-5 ~AT138@7:-6
 can | MI.dung.nn^tre=.66 | Mít há hốc miệng. Vì dưới chân anh Bi bây giờ *không có gì cả*. +.4s ~AT063@4:-6
 MA~chieu trung | BI.lui.nn^bay@0,0,20/.8 *gio | Bi nhìn xuống. Thấy hai chiếc dép của mình. Dưới hai chiếc dép là ngọn tre. Bi *đang bay*. ~AT179@.6:-4 ~AT167@8:-4
-can | BI.BK186.cuoi@0 | Bi sướng quá, Bi hét lên: "*Bi bay được rồi!*" Rồi Bi quay người lại, duỗi thẳng tay ra đằng trước cho giống trong phim. ~AT462@3:-7
+can | BI.BK186.vui@0 | Bi sướng quá, Bi hét lên: "*Bi bay được rồi!*" Rồi Bi quay người lại, duỗi thẳng tay ra đằng trước cho giống trong phim. ~AT462@3:-7
 trung | BI.dung.nn@0 | Vừa quay lại thì... *bịch*. +.3s Bi ngồi giữa ruộng khoai. ~AT139@1.6:0 ~AT452@.8:-5
 BC088~chieu trung | BI.lui.ng^bay@-.3,0,0/.5 MI.dung.nt@.7^tre=.66 | Thử lại. Lùi thì bay. Tiến thì rơi. Quay ngang thì *lắc lư như cái võng*. Mít ngồi đếm: Bi rơi tất cả mười một lần. ~AT139@5:-6 ~AT139@7:-10
 can | MI.noi.nt^tre=.66 | {MI} Em hiểu rồi. Phép của anh nó bị... may ngược.
@@ -34,19 +34,21 @@ can | BI.nhin.sm | Vậy đó. Người ta có siêu năng lực, bay vèo vèo 
 SN~chieu trung | BI.lui.vui^bay@-.4,0,20/.6 ME.dung.nn@.6 | Chiều ấy Bi bay về nhà ăn cơm. Mẹ đang nhặt rau thì thấy một cái mông từ trên trời *hạ dần xuống mâm*. ~AT179@.6:-6 ~AT446@7:-6
 can | ME.noi.gi | {ME} Bi! Ai dạy con vào nhà bằng cái kiểu ấy hả?
 can | BO.nhin.ng | Bố thì đi vòng quanh Bi ba vòng, sờ cằm. Bố không hỏi vì sao con bay được. Bố hỏi: "Thế con có *số tiến* không?" ~AT443@8:-5
+can | BI.dung.ng | Bi lắc đầu. Bố gật gù ra chiều hiểu lắm. Bố bảo xe máy ở tiệm thì ngược lại, chỉ có số tiến, *không có số lùi*. Nhà mình thế là đủ bộ. ~AT429@7:-10 ~AT444@11:-6
 == KHÔNG BIẾT PHÍA TRƯỚC LÀ GÌ
 # rac NH117
-BC185~sang rong | BI.lui.cuoi^bay@0,0,20/.6 | [[nhac:ĐỪNG LÀM THEO Ở NHÀ!]] Bay lùi thì sướng thật. Gió thổi mát gáy. Chỉ có một điều hơi phiền. Đó là Bi *không bao giờ biết phía trước có gì*. ~AT021@.5:-10 ~AT444@12:-5
+BC185~sang rong | BI.lui.vui^bay@0,0,20/.6 | [[nhac:ĐỪNG LÀM THEO Ở NHÀ!]] Bay lùi thì sướng thật. Gió thổi mát gáy. Chỉ có một điều hơi phiền. Đó là Bi *không bao giờ biết phía trước có gì*. ~AT021@.5:-10 ~AT444@12:-5
 trung! | SV039@.3,-.3*1.1 BI.lui.nn^bay@-.7,0,30/.4 | Bảy giờ sáng, Bi tông vào *đàn vịt trời*. Đàn vịt đang bay hình chữ V. Sau khi gặp Bi, chúng bay thành *chữ X*. ~AT081@3:-3 ~AT184@2.5:-4
 can | SV039@0*1.3 | {NU} Đi đứng kiểu gì đấy? Chúng tôi xếp cái chữ này từ hôm kia cơ đấy!
 BC187~sang trung! | BI.BK223.nn@0 *gio | Bảy giờ mười, Bi mắc vào dây phơi. Bi bay tiếp thêm một đoạn, trên người có thêm hai cái áo, một cái khăn trải bàn, và *quần đùi ông hàng xóm*. ~AT450@1.2:-2 ~AT138@4:-6
 can | HX.noi.gao^song | {HX} Quần tôi! Quần tôi đang bay kìa bà con ơi!
 SN~sang trung | HX.chay.gao@-.4 TR.dung.nn@.6 *bui | Cả làng ngẩng lên. Chẳng ai nhìn thấy Bi. Cả làng chỉ thấy một cái quần đùi hoa *bay giật lùi* qua nóc đình. ~AT144@3:-6
-can | TR.noi.gao^loa | {TR} A lô! Ai nhặt được cái quần đang bay, đề nghị trả về cho chủ cũ!
+can | TR.noi.gao | {TR} A lô! Ai nhặt được cái quần đang bay, đề nghị trả về cho chủ cũ!
 ST~sang trung | BI.lui.vui^bay@-.3,0,20/.5 =Loa_giấy@.8/.4 | Tám giờ kém năm, Bi tông vào cột cờ. Bi quay lại, *xin lỗi cái cột*. Rồi lùi tiếp, và tông vào *đúng cái cột ấy*. ~AT184@2.4:-2 ~AT184@8.6:0
-can | TI.noi.cuoi | {TI} Bi ơi, mày bay kiểu ấy thì ngồi xe buýt còn hơn!
-trung | BI.dung.xiu@-.4 TE.dung.cuoi@.5 | Tới trưa, trên trán Bi không có vết nào. Mặt Bi vẫn đẹp. Còn *sau gáy* thì có bốn cục u, xếp thành hàng ngay ngắn. ~AT443@9:-6
+can | TI.noi.vui | {TI} Bi ơi, mày bay kiểu ấy thì ngồi xe buýt còn hơn!
+trung | BI.dung.xiu@-.4 TE.dung.vui@.5 | Tới trưa, trên trán Bi không có vết nào. Mặt Bi vẫn đẹp. Còn *sau gáy* thì có bốn cục u, xếp thành hàng ngay ngắn. ~AT443@9:-6
 can | TE.noi.nt | {TE} Đội cái nồi đi! Đội ngược ấy!
+can | BI.dung.nt | Nghe thì tức. Nhưng nghĩ lại, người ta đội mũ bảo hiểm thì bao giờ cũng lo cái trán. Đời Bi thì phải lo *phía sau*. ~AT443@9:-8
 QB~trua trung | BI.dung.xiu@-.3 ME.dung.nt@.5 =Nồi_canh@1.1*1.2 | Chiều hôm đó Bi đi bay, sau gáy buộc một *cái nồi canh*. Mẹ dặn đi dặn lại: hỏng người thì mẹ xoa dầu, chứ hỏng nồi thì mẹ *không có cái khác*. ~AT158@4:-5 ~AT444@11:-6
 == XI NHAN TRÊN TRỜI
 # rac NH040
@@ -57,38 +59,42 @@ can | BI.dung.ng | Bi lục túi. Có viên bi, có nửa cái kẹo. Chú chim 
 trung | SV040@.4*1.2 BI.dung.xiu@-.6 | Chú chim lấy lông vịt ra ghi biên bản. Lỗi một: đi lùi. Lỗi hai: chở theo quần. Lỗi ba: rẽ mà *không xi nhan*. ~AT161@2:-4 ~AT168@9:-6
 can | SV040@0*1.6 | {MC} Nói thế thôi chứ... cháu tôi hôm qua bị anh lùi trúng. Nó mới tập bay.
 can | BI.dung.buon | Bi hết cười. Từ sáng tới giờ Bi chỉ nghĩ tới *cái gáy của Bi*. Bi chưa nghĩ tới người đứng sau cái gáy. +.4s ~AT111@.4:-14
-XM~chieu trung | BO.boi.vui@.3 DC366@-.7*1.2 =Hộp_đồ_nghề@1.1 | Bi về kể với bố. Bố không nói gì. Bố xắn tay áo, lôi trong góc tiệm ra *hai cái gương xe máy*. ~AT429@6:-3 ~AT430@9:-6
+XM~chieu trung | BO.cui.vui@.3 DC366@-.7*1.2 =Hộp_đồ_nghề@1.1 | Bi về kể với bố. Bố không nói gì. Bố xắn tay áo, lôi trong góc tiệm ra *hai cái gương xe máy*. ~AT429@6:-3 ~AT430@9:-6
 trung | BI.dung.xiu@0 DC366@-.8*1 DC367@.8*1.1 | Gương chiếu hậu gắn hai bên vai. Xi nhan gắn ở khuỷu tay, trái vàng phải vàng. Rồi bố gắn thêm vào lưng Bi một cái loa, tháo từ *xe chở rác*. ~AT429@1:-5 ~AT250@6:-3
 can | BO.noi.th | {BO} Thử lùi một cái cho bố nghe nào.
 trung! | BI.lui.nn^bay@0,0,20/.5 | Bi vừa nhấc chân khỏi đất thì sau lưng vang lên: "*Bi đang lùi! Xin chú ý! Bi đang lùi! Xin chú ý!*" ~AT177@2.8:-5 ~AT250@3.4:-6
-can | ME.cuoi.cuoi | Mẹ cười tới nỗi phải *bám vào cái cột*. ~AT469@.4:-3
+can | ME.ngoi.vui | Mẹ cười tới nỗi phải *bám vào cái cột*. ~AT469@.4:-3
 BC185~sang rong | BI.lui.vui^bay@-.4,0,20/.5 SV039@.8,-.6*.9 | Từ hôm ấy, vịt nghe loa thì dạt sang hai bên. Dây phơi trong làng treo thêm mảnh vải đỏ. Còn Bi, muốn rẽ trái thì *nháy tay trái*. Lịch sự lắm. ~AT250@.5:-6 ~AT177@3:-12
 can | SV040@0*1.6 | {MC} Thế mới là người có văn hóa. Đi đi. Cẩn thận con chuồn chuồn!
-can | BI.BK186.cm@0 | Nhìn trong gương, Bi thấy đường phía trước. Nhìn bằng mắt, Bi thấy đường phía sau. Bi nghĩ bụng: hóa ra bay lùi *cũng chẳng khác gì ai*. ~AT459@9:-8
+trung | MI.dung.vui@-.5^tre=.66 BI.lui.vui^bay@.4,0,20/.4 | Mít xin đi nhờ một vòng. Mít ngồi trên lưng Bi, tức là ngồi *đằng trước*. Mít làm hoa tiêu. Mít hô: "Bên trái có con bò!" ~AT020@8:-6 ~AT250@5:-8
+can | BI.lui.ng^bay@0,0,20/.4 | Bi hỏi bên trái của ai. Mít bảo bên trái của Mít. Bi mất ba giây để *đổi trái thành phải*. Con bò thì không có ba giây. ~AT168@5:-8 ~AT184@9.4:-2 ~AT443@11:-6
+can | BI.lui.sm^bay@0,0,20/.3 | Nhìn trong gương, Bi thấy đường phía trước. Nhìn bằng mắt, Bi thấy đường phía sau. Bi nghĩ bụng: hóa ra bay lùi *cũng chẳng khác gì ai*. ~AT459@9:-8
 == KẸT XE TẦNG MÂY
 # rac NH117
 BC185~sang trung | SV040@-.6 SV039@.6,-.5 | Chỉ có điều Bi quên mất một chuyện. Chim chóc trên trời, từ lúc sinh ra tới giờ, *chưa con nào được soi gương*. +.3s ~AT442@8:-5
 trung! | BI.lui.nn^bay@0,0,20/.4 HU121@.8*.8 | Con sẻ đầu tiên bay ngang, thấy trong gương có một con sẻ đẹp trai quá. Nó dừng lại, vuốt lông. Con thứ hai dừng lại *xem con thứ nhất làm gì*. ~AT463@2:-5 ~AT446@6:-8
 can | SV039@0*1.2 | Đàn vịt thì xếp hàng. Mỗi vị được soi *đúng một phút*. Có vị soi xong lại vòng ra sau, xếp hàng tiếp. ~AT081@.6:-6 ~AT432@5:-8
 rong+ | SV039@-.9,-.4*.9 SV040@.8*1 BI.lui.xiu^bay@0,0,20/.5 | Tới mười giờ thì ngã tư trên trời *tắc cứng*. Vịt kêu, sẻ kêu, quạ kêu. Con cò đứng giữa đường, một chân, đọc báo. ~AT433@3:-6 ~AT081@5:-6 ~AT463@8:-5
-trung | BK184@0 | Diều giấy vướng vào diều vải. Máy bay giấy của lớp Bi lượn vòng vòng chờ chỗ đậu. Một quả bóng bay *đi từ hội chợ năm ngoái* giờ mới tới đây. ~AT473@4:-5 ~AT451@9:-8
+can | HX.nhin.nn | Ông hàng xóm nhìn lên, chép miệng. Ông bảo trông y như *cầu vượt lúc tan tầm*. Chỉ khác là không ai bán bánh mì. ~AT433@4:-10 ~AT444@9:-6
+trung | DC368@-.6,0/.4 BI.lui.xiu^bay@.6,0,20/.4 | Diều giấy vướng vào diều vải. Máy bay giấy của lớp Bi lượn vòng vòng chờ chỗ đậu. Một quả bóng bay *đi từ hội chợ năm ngoái* giờ mới tới đây. ~AT473@4:-5 ~AT451@9:-8
 can | SV040@0*1.7 | {MC} Lùi lại! Tất cả lùi lại! Không, anh Bi thì đừng lùi! Anh tiến lên đi! À quên...
 CH~trua trung | TR.noi.so@-.4 DC235@.7 | Dưới đất, trời đang nắng bỗng tối sầm. Bác trưởng thôn chạy ra loa: "Bà con cất thóc! *Trời sắp mưa... mưa chim!*" ~AT177@.4:-6 ~AT446@9:-5
 trung! | HX.dung.nn@0 *bui | Ông hàng xóm đang phơi lại cái quần. Ông ngẩng lên. Từ trên cao rơi xuống một giọt gì đó. Trúng quần. Ông lại *mang quần đi giặt*. ~AT452@7:-3 ~AT443@10:-5
-ST~chieu trung | TI.noi.th@-.4 TE.dung.cuoi@.4 | Kẹt suốt ba tiếng thì Bi phải tháo gương ra, đám đông mới chịu tan. Tí bảo: "Mày thấy chưa. *Có biết bay cũng chẳng để làm gì.*" ~AT432@.5:-14
+ST~chieu trung | TI.noi.th@-.4 TE.dung.vui@.4 | Kẹt suốt ba tiếng thì Bi phải tháo gương ra, đám đông mới chịu tan. Tí bảo: "Mày thấy chưa. *Có biết bay cũng chẳng để làm gì.*" ~AT432@.5:-14
 can | BI.dung.xiu | Bi không cãi. Vì Bi cũng đang nghĩ thế. ~AT443@.5:-10
 == THUA CẢ CÁI DIỀU
 # khung NH111
 BC088~chieu rong+ | NV080.dung.vui@-.9 TI.chay.vui@.2 TE.chay.vui@.9 | Chủ nhật, làng mở hội diều. Có thi diều đẹp, diều to, và có một giải mới: *thi bay với diều*. Vì cả làng có đúng một người biết bay. ~AT143@.4:-8 ~AT462@8:-9
 trung | BI.lui.ct^bay@-.4,0,20/.5 DC368@.7,-.5/.4*.8 | Bi hồi hộp lắm. Bi gội đầu từ sáng. Còi thổi. Diều vút lên. Bi nháy xi nhan, nhìn gương trái, nhìn gương phải, nhìn *sau lưng xem có ai không*... ~AT057@3.4:-1 ~AT250@5:-5
-can | TR.noi.nn^loa | {TR} Diều đã về đích! Còn cháu Bi thì... cháu Bi vẫn đang nhường đường!
+can | TR.noi.nn | {TR} Diều đã về đích! Còn cháu Bi thì... cháu Bi vẫn đang nhường đường!
 trung | NV084@0,-2.2 | Cả bờ đê cười. Cười hiền thôi. Nhưng trên trời thì *nghe rõ lắm*. ~AT143@.6:-2
 MA~chieu trung | BI.lui.buon^bay@0,0,20/.6 | Bi bay về cuối cùng. Loa sau lưng cứ kêu: "Bi đang lùi. Xin chú ý." Bi với tay ra đằng sau, *tắt nó đi*. +.6s ~AT177@4:-10 ~AT472@9:-5
-SB~chieu trung | ON.ngoi.bt@.4 BI.ngoi.buon@-.4 | Tối ấy Bi ngồi với ông nội ở bến sông. Bi bảo: "Ông ơi, ai người ta cũng tiến. Chỉ có cháu là *cứ đi ngược*." ~AT020@.5:-12
+SB~chieu trung | ON.ngoi.bt@.4 BI.ngoi.buon@-.4 | Chiều ấy Bi ngồi với ông nội ở bến sông. Bi bảo: "Ông ơi, ai người ta cũng tiến. Chỉ có cháu là *cứ đi ngược*." ~AT020@.5:-12
 can | ON.nhin.bt | Ông nội không trả lời ngay. Ông chỉ ra ngoài sông. Có một người đang chèo thuyền thúng về. Ông hỏi: "Cháu xem *bác ấy quay mặt về phía nào*?" ~AT464@3:-9
 can | BI.nhin.nn | Bi nhìn. Bác ấy ngồi quay lưng lại bến. Bác ấy cũng *đang đi lùi*. ~AT446@7:-6
 can | ON.noi.bt | {ON} Chèo kiểu ấy khỏe tay. Mà vẫn về đúng bến, chưa trật bao giờ.
 trung | ON.noi.cm@.4 BI.ngoi.nt@-.4 | Ông bảo hồi trẻ ông cũng chèo. Muốn đi cho thẳng thì đừng cố ngoái cổ. Hãy chọn một thứ ở phía sau, *thứ mình không muốn mất hút*, rồi cứ nhìn nó mà đi. ~AT459@12:-7
+can | ON.noi.bt | {ON} Cái mốc phải là cái mình thương. Chứ chọn con trâu, nó đi chỗ khác thì hỏng.
 can | BI.dung.nt | Bi hỏi: "Thế hồi đó ông nhìn cái gì ạ?" Ông cười. Ông bảo: "Ông nhìn *bà cháu đứng trên bờ*." +.5s ~AT110@.4:-15
 trung | BI.dung.ng@-.3 %Chim_sẻ@.6/.4 | [[so:Loài chim biết bay lùi thật sự/CHIM RUỒI/có số lùi, như lời một bài viết khoa học/Nguồn: National Geographic, 2017]] Ông còn kể trên đời có loài chim ruồi, bé bằng ngón tay, *bay lùi giỏi lắm*. Bi nghe mà thấy ấm cả gáy. ~AT463@4:-8
 == MÍT Ở CUỐI SỢI DÂY
@@ -104,6 +110,7 @@ trung | SV039@-.4,-.4 SV040@.7 *gio | Đàn vịt bay ra trước. Chúng vỗ c
 can | SV040@0*1.6 *gio | {MC} Không vào được! Gió cát thế này, ai mà nhìn được đường!
 trung! | BI.dung.so@0 *gio | Bi đứng trên đê. Tay Bi run. Rồi Bi nhớ ra một chuyện. Gió tạt vào mặt thì phải nhắm mắt. Nhưng Bi thì *có bao giờ bay bằng mặt đâu*. +.4s ~AT164@.5:-6 ~AT446@11:-3
 can | BI.lui.ct@0 *gio | Bi quay lưng lại cơn lốc. Bi buộc cái nồi canh vào gáy. Bi bật loa. Và Bi *lùi*. ~AT158@3:-5 ~AT472@5:-4 ~AT179@7:0
+trung | ME.dung.so@-.4 BO.dung.so@.4 *gio | Mẹ hét: "Bi! Quay lại!" Mà Bi *đang quay mặt lại* rồi còn gì. Bi nhìn mẹ. Bi gật đầu một cái. Rồi cát che mất Bi. +.4s ~AT021@.4:-1 ~AT168@8:-3
 # giai NH115
 BC186~bao rong! | BI.lui.ct^bay@0,0,20/.5 *gio | "*Bi đang lùi! Xin chú ý! Bi đang lùi! Xin chú ý!*" ~AT177@.2:-1 ~AT021@.3:-1 ~AT461@.4:-8
 trung | BI.lui.ct^bay@-.2,0,20/.4 HU121@.9*.7 *gio | Cát quất vào lưng, vào nồi, kêu lộp bộp. Một cái chậu bay qua. Một con gà bay qua, *mặt rất ngạc nhiên*. Bi cứ lùi, mắt mở to. ~AT158@2:-3 ~AT076@6:-4 ~AT021@.3:-2
@@ -115,14 +122,14 @@ can | MI.dung.nn^bay@0^tre=.66 *gio | Mít mở một mắt. Rồi mở nốt m�
 BC186~bao trung | BI.lui.ct^bay@-.4,0,20/.4 DC368@.7,-.4/.4 *gio | Giờ thì phải về. Bi vừa lùi vừa kéo dây. Người khác bay về thì phải quay lưng lại với Mít. Còn Bi thì *nhìn thấy em suốt*. ~AT450@3:-5 ~AT021@.3:-3
 can | BI.dung.so^bay@0 *gio | Dây chùng thì Bi kéo. Dây căng thì Bi nới. Mít trượt tay một cái, Bi *biết ngay*. Chỉ còn một chuyện Bi không biết. Đó là *nhà ở hướng nào*. +.4s ~AT168@11:-3
 can | BI.nhin.so^bay@0 *gio | Gương vỡ rồi. Đằng sau lưng Bi chỉ toàn tiếng gió. Bi nhớ ông nội bảo cứ nhìn thứ mình không muốn mất. Bi nhìn Mít. Rồi Bi nghe thấy *một tiếng quen lắm*. ~AT447@.5:-4 ~AT063@9:-5
-BC088~bao trung! | BO.noi.gao^loa@0 *gio | Bố đứng trên đê, tay cầm loa, tay vẫy vẫy. Bố làm cái việc bố làm cả đời ở *cửa tiệm sửa xe*. ~AT057@6:-3 ~AT177@.6:-8
-can | BO.noi.gao^loa *gio | {BO} Lùi! Lùi! Lùi! Trả lái! Sang trái tí nữa! Lùi thẳng!
+BC088~bao trung! | BO.noi.gao@0 *gio | Bố đứng trên đê, tay cầm loa, tay vẫy vẫy. Bố làm cái việc bố làm cả đời ở *cửa tiệm sửa xe*. ~AT057@6:-3 ~AT177@.6:-8
+can | BO.noi.gao *gio | {BO} Lùi! Lùi! Lùi! Trả lái! Sang trái tí nữa! Lùi thẳng!
 trung! | NV080.noi.gao@-.6 ME.vay.gao@.4 *gio | Mẹ hô theo. Rồi bác trưởng thôn hô. Rồi cả đê hô. Hai trăm người, một giọng: "*Lùi! Lùi! Lùi!*" ~AT143@6:0 ~AT461@.4:-6
 can | HX.noi.gao^song *gio | {HX} Coi chừng cột điện! Cột điện bên phải! Ối, quần tôi!
 BC186~bao trung | SV040@-.7*1.1 BI.lui.ct^bay@.3,0,20/.4 *gio | Chim sẻ bay sát tai Bi, quay lưng lại gió như Bi, thổi còi từng nhịp. Đàn vịt cũng *bắt chước quay lưng lại*. Lần đầu tiên trong đời, vịt bay lùi. ~AT057@3:-4 ~AT081@7:-4 ~AT463@.5:-5
-trung! | SV039@.6,-.5*1.1 BI.lui.cuoi^bay@-.5,0,20/.4 *gio | Chúng xếp thành hình chữ V. Một chữ V *ngược*. Che gió cho sợi dây diều. ~AT462@2:-5 ~AT081@4:-5
+trung! | SV039@.6,-.5*1.1 BI.lui.vui^bay@-.5,0,20/.4 *gio | Chúng xếp thành hình chữ V. Một chữ V *ngược*. Che gió cho sợi dây diều. ~AT462@2:-5 ~AT081@4:-5
 BC088~bao trung! | BI.lui.nn^bay@-.2,0,20/.5 BO.dung.gao@.8 *gio | "Lùi nữa! Tí nữa! Tí nữa thôi! *Dừng!*" ~AT155@4:-3
-trung | BI.ngoi.nn@-.3 BO.om.cuoi@.3 *bui | Bi ngồi phịch xuống, đúng ngay trên đôi dép của mình. *Không lệch một phân.* Cái nồi canh thì móp. ~AT139@.8:-1 ~AT158@5:-4
+trung | BI.ngoi.nn@-.3 BO.om.vui@.3 *bui | Bi ngồi phịch xuống, đúng ngay trên đôi dép của mình. *Không lệch một phân.* Cái nồi canh thì móp. ~AT139@.8:-1 ~AT158@5:-4
 can | ME.om.khoc@-.1 MI.om.khoc@.35^tre=.66 | Cánh diều đáp xuống sau, nhẹ như không. Mẹ ôm Mít. Mẹ ôm chặt quá, *ôm luôn cả cái diều*. +.4s ~AT146@.6:-8 ~AT439@5:-6
 can | MI.noi.cm^tre=.66 | {MI} Em có sợ đâu. Tại lúc nào mở mắt ra em cũng thấy anh Bi mà.
 == MIỄN CÒN NHÌN THẤY NHAU
@@ -130,9 +137,10 @@ can | MI.noi.cm^tre=.66 | {MI} Em có sợ đâu. Tại lúc nào mở mắt ra 
 BC088~chieu rong+ | NV080.dung.vui@-.9 BI.dung.xiu@0 TR.noi.vui@.9 *lapl | Gió tan. Nắng lên lại. Bác trưởng thôn trao cho Bi cái cúp hội diều. Trên cúp ghi: "*Giải nhất. Hạng mục lùi.*" ~AT462@2:-4 ~AT145@7:-5
 trung | HX.dung.ng@.4 BI.dung.cm@-.4 | Ông hàng xóm đi tới, nhìn cái nồi móp, nhìn Bi. Ông cởi cái quần đang vắt trên vai, dúi vào tay Bi: "Cháu cầm lấy. *Buộc làm cờ hiệu.*" ~AT225@.5:-14 ~AT444@11:-5
 BC185~sang trung | SV040@0*1.4 | Trên trời thì mở thêm một làn đường mới, kẻ vạch bằng khói bếp. Biển đề: "*Làn dành cho người đi lùi*." Vịt trời xếp hàng đi thử. ~AT057@2:-7 ~AT081@8:-8
-XM~sang trung | BO.boi.vui@-.4 BI.dung.cm@.5 DC366@1.1*.8 | Bố gò lại cái nồi cho mẹ. Rồi bố làm cho Bi một cái gương mới. Nhưng Bi xoay nó đi. Bi bảo: "Con *nghe tiếng bố* là được rồi ạ." ~AT429@1:-6 ~AT459@9:-8
+trung | SV039@0,-.3*1.2 BI.dung.cm@-1 | Mỗi năm, tới mùa bay về phương Nam, đàn vịt lại bay ngang làng Bi. Ngang qua nhà Bi thì cả đàn *quay lưng lại, bay lùi một đoạn*. Để chào. ~AT081@.6:-8 ~AT463@6:-7 ~AT459@11:-9
+XM~sang trung | BO.cui.vui@-.4 BI.dung.cm@.5 DC366@1.1*.8 | Bố gò lại cái nồi cho mẹ. Rồi bố làm cho Bi một cái gương mới. Nhưng Bi xoay nó đi. Bi bảo: "Con *nghe tiếng bố* là được rồi ạ." ~AT429@1:-6 ~AT459@9:-8
 can | BO.dung.cm | Bố quay mặt vào trong tiệm, tìm cái cờ lê. Tìm lâu lắm. Cái cờ lê thì đang *ở trên tay bố*. +.4s ~AT438@7:-7
-ST~sang trung | TI.lui.vui@-.6 TE.lui.cuoi@0 BI.dung.sm@.7 | Ở trường, giờ ra chơi, cả lớp thi chạy lùi. Tí tông vào Tèo. Tèo tông vào cái cột cờ. Cái cột cờ *đã quen rồi*. ~AT184@5:-3 ~AT184@7:-3 ~AT143@8:-6
+ST~sang trung | TI.lui.vui@-.6 TE.lui.vui@0 BI.dung.sm@.7 | Ở trường, giờ ra chơi, cả lớp thi chạy lùi. Tí tông vào Tèo. Tèo tông vào cái cột cờ. Cái cột cờ *đã quen rồi*. ~AT184@5:-3 ~AT184@7:-3 ~AT143@8:-6
 can | TN.noi.bt | {TN} Bi, em đọc lại bài văn: Tả một người không biết nhìn đường.
 can | BI.dung.cm | Bi đứng lên. Bi đọc: "Người ấy không nhìn thấy đường. Người ấy *nhìn thấy em*." +.6s ~AT110@.4:-14
 can | TN.dung.cm | Thầy Nghiêm gật đầu, viết lên bảng. Viết xong thầy ra cửa đứng một lúc. Thầy bảo là *bụi phấn*. ~AT161@2:-7 ~AT438@8:-9
