@@ -200,7 +200,16 @@ CHUNG = {  # nhạc dùng chung, cùng cách viết
 'NH005': (134, .04, 'G', 'oan', 4, '1 4 7 1', '4 5 4 1', '5-5-7_5- 4-3-1--- 7-7-A_7- 5-4-1---', 'nguyet', 'xy', 'chay ngat tuba', 'vo', 'keng', 'chat'),
 'NH006': (104, .06, 'A', 'lyd', 4, '1 2 6 2', '3 6 2 5', '3_5_A_B_ 6___4_2_ 3_6_A___ 4_2_6___', 'glo', 'sao', 'rai hop bass', 'diu', 'lap', 'gian'),
 'NH007': (96, 0, 'D', 'dur', 4, '1 5 6 4', '2 6 4 5', '5_6_A___ 7_5_2___ A_6_3_5_ 6_____--', 'sao', 'ken', 'don day tuba', 'nang', 'dong', 'nang'),
-'NH019': (80, 0, 'E', 'lyd', 4, '1 2 6 3', '4 2 1 5', '1___5___ 6_____B_ A___6___ 7_______', 'ma', 'day', 'nen nem bass', 'khong', 'lap', 'gian')}
+'NH019': (80, 0, 'E', 'lyd', 4, '1 2 6 3', '4 2 1 5', '1___5___ 6_____B_ A___6___ 7_______', 'ma', 'day', 'nen nem bass', 'khong', 'lap', 'gian'),
+# bổ sung khi làm lô 2
+'NH110': (72, 0, 'F', 'dur', 4, '1 5 6 4', '4 5 3 6', '5___6_5_ 3_____2_ 1_2_3_5_ 6_______', 'piano', 'vio', 'rai kal bass', 'khong', 'lap', 'gian'),
+'NH111': (66, 0, 'D', 'oan', 4, '1 4 5 1', '4 1 7 5', '5___4_2_ 1_____2_ 4_5_7_5_ 4_______', 'bau', 'piano', 'nen day bass', 'khong', 'lap', 'gian'),
+'NH112': (120, 0, 'A', 'mol', 4, '1 1 6 5', '4 4 5 5', '1-1-1-2- 3-3-3-2- 6-6-5-4- 5-5-5-5-', 'pizz', 'ngat', 'chay ngat bass', 'tich', 'keng', 'nang'),
+'NH113': (160, 0, 'E', 'mol', 4, '1 7 6 5', '4 1 2 5', '1231 5-5- 7127 4-4- 6716 3-3- 5432 5-5-', 'xy', 'ken', 'chay pizz tuba', 'chay', 'vut', 'nang'),
+'NH114': (96, .18, 'C', 'mol', 4, '1 4 1 5', '6 4 2 5', '1---3-2- 1---5--- 4---3-2- 7-5-----', 'pizz', 'bason', 'ump pizz tuba', 'ron', 'nac', 'dao'),
+'NH115': (104, 0, 'G', 'dur', 4, '1 6 4 5', '6 4 1 5', '5-5_6_A_ B_A_6___ 5_6_A_C_ B_______', 'ken', 'sao', 'don day tuba', 'nang', 'dong', 'nang'),
+'NH116': (84, .24, 'Bb', 'dur', 4, '1 6 2 5', '4 3 2 5', '3__5__6_ 5_3_2___ 4__6__A_ 7_6_5___', 'uku', 'huyt', 'rai uku bass', 'lofi', 'giot', 'gian'),
+'NH117': (116, .2, 'D', 'mix', 4, '1 7 4 1', '4 1 5 5', '1-3-5-5- 6-5---3- 4-4-3-2- 1---5---', 'kazoo', 'tuba', 'ump uku tuba', 'hai', 'nac', 'chat')}
 NC['servo_'] = lambda f, d: H.servo(max(.12, min(d, .3)), f, f * 1.5, int(f)) * 1.1; TO['servo_'] = .5
 def soan(r, dai=16):
     bpm, sw, kh, tg, ph, PA, PB, m, l1, l2, de, tro, nh, kb = r; k = Khuc(bpm, sw, kh, tg, ph, dai); n = k.n; PA, PB = ([int(x) for x in p.split()] for p in (PA, PB)); kieu, nd, tr = de.split(); tr = None if tr == '-' else tr; L = k.doc(m); A = k.bam(L, PA); B = k.bam(bien(A, n, kb), PB); K = 4 * ph

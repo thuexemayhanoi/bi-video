@@ -1,0 +1,101 @@
+"""Tiếng bổ sung khi làm lô 2 (AT394 trở đi): tiếng nền riêng cho các bối cảnh mới và tiếng động đời thường còn thiếu.
+Cùng cách làm với hieu_dai.py: tổng hợp bằng công thức, không dùng mẫu ngoài."""
+from hieu_dai import *
+import hieu_dai as HD
+def chuongBe(q, f=(1318, 1568, 1760, 2093)): return gloc(R(q).choice(f), 1.4)
+def ngua(q): return tron(1.5, *[(go_(q + i, 520 if i % 2 else 430, .07), t, 1.) for i, t in enumerate((0, .13, .36, .49, .72, .85, 1.08))])
+def bip(q, f=(880, 1175, 1568), d=.08): return np.sin(PI2 * R(q).choice(f) * T(d)) * hinh(int(d * SR), .004, .02)
+def chanSat(q, f=150): return tron(.7, (sat(f * R(q).uniform(.9, 1.1), .4, q, .6), 0, .8), (trongDa(62, .35, .5), 0, .9))
+def soi_(q): return giot(R(q).uniform(160, 460), R(q).uniform(.05, .12), R(q).uniform(1.5, 2.2))
+def cuaSat(d=2.2, sd=0): r = R(sd); return tron(d + .5, *[(sat(r.uniform(300, 620), .12, i, .2), t, r.uniform(.4, 1.), r.uniform(-.4, .4)) for i, t in enumerate(np.linspace(0, d, 40) ** 1.02)], (loc(nhieu(d, sd), 300, 5000) * hinh(int(d * SR), .1, .1) * .8, 0, .5), (sat(160, .8, 9, 1.), d, 1.2), (trongDa(70, .5, .6), d, .8))
+def kinhVo(sd=0): return tron(2.4, (loc(nhieu(.3, sd), 1800, 14000) * tat(.3, .12, .0004) * 3, 0, 1.), *lap(lambda q: keng(R(q).uniform(2400, 6800), R(q).uniform(.1, .5), q, .6), 34, 1.6, .5, .02, sd + 3, .9))
+def tho(d=1.3, sd=0, f=(900, 420)): return xi_hoi(d, 300, 3600, ((0, 0), (.18, 1), (.6, .5), (1, 0)), sd) * .7 + np.pad(giong(duong(d * .8, [(0, 230), (.3, 210), (1, 130)]), [(0, 'h' if False else 'a'), (1, 'ơ')], .95, .7, .12, sd) * hinh(int(d * .8 * SR), .08, .4) * .22, (0, int(d * SR) - int(d * .8 * SR)))
+def vo2(q): return loc(R(q).standard_normal(int(.05 * SR)), 900, 6000) * tat(.05, .03, .0006) * 2.
+NEN = {
+'Nền xưởng máy giữa đêm': lambda s: s.de(.040, 26).u(100, .010).rai(lambda q: sat(R(q).uniform(320, 760), .3, q, .5), 7, .07, 1, .35).rai(HD.N.banhCoc, 7, .24, .8, .2).rai(lambda q: lachTach(q), 18, .05).rai(lambda q: servo(.4, 130, 260, q), 2, .06),
+'Nền bãi thi huyện có loa': lambda s: s.nguoi(34, .30, 2800, 0, .45).on(250, 3000, .012, .3, 3).gio(.012).rai(lambda q: tuyt(.3), 2, .03).rai(lambda q: phan(1.0, 9, q), 4, .06).rai(lambda q: trongDa(92, .4, .6), 6, .06, 1, .4).rai(lambda q: bandien(noi('reo%d' % (q % 7)), 500, 2600, 2.) * .5, 2, .10, 1, .5),
+'Nền tiệm sửa phép': lambda s: s.quat(.014).chim(3, .04).rai(lambda q: chuongBe(q), 9, .045, 1.4, .6).rai(lambda q: sat(R(q).uniform(400, 900), .25, q, .4), 6, .06, .8, .25).rai(soi_, 26, .05, .5).rai(lambda q: vut(.7, 900, 4200, 2.2, .6, q), 3, .04, 1.2, .5),
+'Nền phiên xử rì rầm': lambda s: s.nguoi(22, .26, 1900, -2, .5).on(80, 420, .016, .2, 2).rai(lambda q: ho(q), 3, .07, 1, .4).rai(giaySot, 5, .05, .8, .3).rai(lambda q: go_(q, 260, .1), 3, .08, 1.2, .4),
+'Nền siêu thị': lambda s: s.quat(.020).nguoi(16, .20, 2600, 1, .4).rai(lambda q: bip(q, (1760, 1865), .09), 12, .030, 1, .2).rai(lambda q: loc(nhieu(1.2, q), 400, 3000) * hinh(int(1.2 * SR), .3, .4) * .8, 4, .04).rai(lambda q: gloc(R(q).choice([784, 988, 1175]), 1.6), 3, .035, 2, .5).u(100, .006),
+'Nền ngã tư mọi thời đại': lambda s: s.xe(3, .12).nguoi(18, .22, 2600).rai(ngua, 4, .14, .8, .2).rai(lambda q: coi(.2, R(q).choice([400, 480])), 4, .05).rai(lambda q: servo(.5, 160, 380, q), 4, .07).rai(lambda q: gam(.8, (80, 120, 80), .7, q), 2, .06, 1, .3).rai(lambda q: dong(R(q).choice([220, 294]), 2., 2.), 2, .05, 1.5, .4),
+'Nền trong vết rách thời gian': lambda s: s.demAm([147, 220, 294], .014).on(200, 900, .020, .9, 3).rai(lambda q: nguocLai(chuongBe(q))[0], 9, .05, 1.8, .7).rai(lambda q: noi('thoi%d' % (q % 6), -2) * .5, 3, .05, 2, .8).rai(lambda q: moc(1700, .06, [(1, 1, .03), (2.3, .5, .02)], q, 1.), 22, .04, 1, .6),
+'Nền quán ăn đêm': lambda s: s.de(.022, 18).nguoi(12, .18, 2200, -2, .3).cach(10, .05).rai(soi_, 40, .05, .3).rai(lambda q: hup(R(q).uniform(.4, .8), q, R(q).uniform(.8, 1.2)), 6, .09, 1, .15).on(1500, 7000, .006, .4, 5),
+'Nền đường làng sương đêm': lambda s: s.de(.030, 24).ech(9, .08).gio(.014).rai(lambda q: song(duong(.5, [(0, 360), (.3, 430), (1, 380)]), (1, .2)) * hinh(int(.5 * SR), .08, .2) * .5, 3, .08, 1.6, .5).rai(lambda q: lay('chó2')[0][:int(.6 * SR)], 1, .03, 2, .7),
+'Nền làng trong ký ức': lambda s: s.chim(7, .05).gio(.012).demAm([262, 330, 392, 494], .010).rai(lambda q: chuongGio(q), 2, .05, 1.8, .6).rai(lambda q: dayBat(R(q).choice([392, 440, 523, 587, 659]), 1.6, .4, 1.4), 7, .04, 1.4, .6).rai(lambda q: gaMai(q), 2, .03, 1, .5),
+'Nền trong bát bún nóng': lambda s: s.nuoc(.035, .7).rai(soi_, 70, .10, .8).on(60, 300, .030, .4, 2).rai(lambda q: voNuoc(q), 7, .09, 1, .3).rai(lambda q: xi_hoi(1.2, 1200, 6000, sd=q), 3, .04),
+'Nền cánh rừng cỏ': lambda s: s.on(200, 1600, .020, .7, 3).rai(lambda q: ong(1.6)[0], 3, .05, .9, .2).rai(lambda q: deMen(.5, 2900), 12, .05, .8).rai(lambda q: HD.N.chuotChay(q), 6, .06).rai(lambda q: trongDa(40, 1., .1, 1.3), 3, .10, 1, .3).rai(lambda q: loc(giaySot(q), 600, 4000), 9, .07),
+'Nền cung điện tổ kiến': lambda s: s.on(60, 260, .024, .3, 2).rai(lambda q: tron(.7, *[(loc(nhieu(.02, q + i), 3000, 11000) * tat(.02, .012, .0004) * 2.6, i * .045, .7) for i in range(14)])[0], 14, .10, 1, .4).rai(lambda q: kenD(float(R(q).choice([523, 659, 784])), .4), 2, .03, 1.4, .5).rai(lambda q: giot(R(q).uniform(600, 1200), .1, 1.8), 6, .06, 1.2, .5),
+'Nền Mặt Trăng yên ắng': lambda s: s.u(55, .012, (1, .4, .2)).demAm([294, 440, 587], .012).rai(lambda q: hopNhac(q), 8, .05, 1.8, .7).rai(lambda q: loc(thoLon(q), 100, 900), 3, .07, .2, .2),
+'Nền dòng sông và đá lăn': lambda s: s.nuoc(.055, .8).on(60, 420, .040, .4, 3).rai(lambda q: moc(R(q).uniform(120, 340), .3, [(1, 1, .09), (2.6, .7, .05)], q, 1.2), 12, .10, 1, .3).rai(lambda q: voNuoc(q), 9, .09, 1, .2).chim(2, .03),
+'Nền trung tâm phi hành': lambda s: s.u(120, .014).on(300, 1400, .014, .5, 2).rai(lambda q: bip(q, (988, 1319, 1976), .16), 24, .050, 1.).rai(lambda q: bandien(noi('bodam', R(q).integers(-3, 3)), 700, 2600, 3.)[:int(1.6 * SR)] * .5, 2, .05, 1, .4).rai(lambda q: servo(.5, 150, 330, q), 4, .06).nguoi(12, .20, 2400),
+'Nền khoang tên lửa': lambda s: s.u(48, .030, (1, .6, .3, .2)).on(90, 520, .026, .2, 2).rai(lambda q: bip(q, (1318, 1760, 2093), .05), 12, .020, .8, .2).rai(lambda q: xi_hoi(.6, 2000, 9000, sd=q), 4, .06).rai(lambda q: sat(R(q).uniform(500, 900), .2, q, .3), 3, .04),
+'Nền bãi phóng bình minh': lambda s: s.gio(.030).chim(4, .05).rai(lambda q: xi_hoi(2.2, 600, 5000, sd=q), 5, .08, 1, .2).u(50, .012).rai(lambda q: bandien(noi('demnguoc', -1), 400, 2400, 2.)[:int(1.2 * SR)] * .4, 1, .04, 2, .8).rai(lambda q: phan(1.1, 8, q), 5, .06),
+'Nền phòng trực bộ đàm đêm': lambda s: s.quat(.012).de(.012, 10).on(1200, 5200, .012, .7, 4).rai(lambda q: bip(q, (988, 1318), .1), 6, .030, 1, .3).rai(lambda q: loc(nhieu(.5, q), 700, 3600) * hinh(int(.5 * SR), .02, .1) * .6, 7, .05).dongho(.014),
+'Nền ngã tư trên trời': lambda s: s.gio(.050).chim(8, .07).rai(lambda q: vit(q), 8, .06, 1, .3).rai(lambda q: tuyt(.25), 5, .025, 1, .4).rai(lambda q: phan(.8, 14, q), 6, .06).on(1800, 7000, .008, .8, 4),
+'Nền trong cơn lốc': lambda s: s.on(80, 520, .060, .8, 3).on(500, 2600, .040, .9, 4).on(2500, 9000, .014, .9, 5).rai(lambda q: gioD(1.8, (300, 1300, 500), 3., 1., q)[0], 9, .12, 1.).rai(lambda q: moc(R(q).uniform(300, 900), .2, [(1, 1, .06), (2.4, .6, .04)], q, 1.), 7, .06, 1),
+'Nền nhà kính trồng rau': lambda s: s.quat(.016).rai(lambda q: giot(R(q).uniform(500, 1500), R(q).uniform(.05, .1), 1.8), 30, .09, 1, .35).nuoc(.012).u(80, .008).rai(lambda q: xi_hoi(.9, 2500, 9000, sd=q), 4, .05),
+'Nền tiệc trăm mâm': lambda s: s.nguoi(44, .34, 3200, 0, .35).cach(26, .08).rai(lambda q: hup(R(q).uniform(.4, .7), q), 7, .07, 1).rai(lambda q: noi('cuoil%d' % (q % 10), 0) * .5, 5, .10, 1, .3).on(700, 5000, .008, .3, 4).chim(2, .03),
+'Nền tửu lầu': lambda s: s.nguoi(26, .28, 2800, -1, .4).cach(12, .06).rai(lambda q: tranhLuot(q), 3, .05, 1.4, .4).rai(lambda q: buoc(q, 'go'), 14, .08, 1, .2).rai(lambda q: nuocRot(1.0, q), 3, .06),
+'Nền bếp trong tai con muỗi': lambda s: s.u(110, .016, (1, .7, .5, .3)).rai(lambda q: muoi(1.8, R(q).uniform(420, 560), q), 8, .10, 1.).on(60, 380, .034, .5, 2).rai(lambda q: loc(noi('khonglo', -9), 40, 700)[:int(1.6 * SR)], 3, .16, 1.2, .5).rai(lambda q: trongDa(46, .9, .2, 1.4), 4, .14, 1, .4),
+'Nền thành phố trong mũ': lambda s: s.nguoi(14, .18, 1900, 3, .7).demAm([220, 277, 330], .010).rai(lambda q: loxo(.6, R(q).uniform(180, 320)), 5, .04, 1, .6).rai(lambda q: chuongBe(q, (1047, 1319, 1568)), 7, .035, 1.6, .7).rai(lambda q: ngua(q), 2, .06, 1, .6).rai(giaySot, 5, .05, 1, .4),
+'Nền hậu trường sân khấu': lambda s: s.nguoi(18, .22, 1700, 4, .5, 'lop', 9).quat(.010).rai(lambda q: buoc(q, 'go'), 12, .09, 1, .3).rai(lambda q: HD.N.cotket(q, .6, 60, 130), 3, .06, 1, .4).rai(lambda q: loc(giaySot(q), 200, 2200), 5, .08),
+'Nền chợ dưới bụng khủng long': lambda s: s.nguoi(30, .30, 2700, 0, .5).on(26, 110, .070, .9, 2).rai(lambda q: thoLon(q) * 1.4, 4, .22, .2, .4).rai(lambda q: trongDa(38, 1.1, .2, 1.4), 5, .16, .6, .3).rai(gaMai, 3, .05).cach(6, .04),
+'Nền làng nắng hạn': lambda s: s.ve(.022).gio(.022).rai(lambda q: loc(nhieu(1.4, q), 1500, 7000) * hinh(int(1.4 * SR), .4, .6) * .5, 6, .05).rai(lambda q: gay(q), 7, .05).rai(lambda q: HD.N.cotket(q, .8, 50, 110), 2, .05),
+'Nền rừng non nhiều chim': lambda s: s.chim(20, .10).gio(.016).on(1500, 6500, .010, .8, 4).nuoc(.010).rai(lambda q: ong(1.2)[0], 2, .03, .8),
+'Nền trước cửa nhà ngày dài': lambda s: s.xe(4, .10).chim(6, .06).gio(.010).rai(lambda q: moc(R(q).uniform(900, 1300), .5, [(1, 1, .3), (2.7, .5, .2)], q, .3), 2, .04, 1, .4).rai(lambda q: buoc(q, 'dat'), 8, .06, 1).rai(lambda q: lay('chó2')[0][:int(.5 * SR)] * .5, 1, .04, 1.4, .5).dongho(.012),
+'Nền phòng thi im phăng phắc': lambda s: s.quat(.018).dongho(.030).rai(viet, 9, .06, .7).rai(giaySot, 5, .05).rai(ho, 2, .06, 1, .4).rai(lambda q: HD.N.cotket(q, .4, 90, 170), 3, .04),
+'Nền phố robot': lambda s: s.u(70, .012).rai(lambda q: servo(R(q).uniform(.3, .7), R(q).uniform(110, 200), R(q).uniform(260, 520), q), 18, .09, 1, .25).rai(lambda q: bip(q, (660, 880, 1320), .07), 16, .026, 1, .3).rai(chanSat, 6, .06, 1, .3).xe(1, .06),
+'Nền phố bảy giờ sáng': lambda s: s.xe(4, .12).chim(9, .09).nguoi(9, .14, 2400).rai(lambda q: chuongXe(q), 3, .05, .8).rai(lambda q: HD.N.gaMai(q)[:int(1.6 * SR)], 1, .05, 1.4, .5).cach(4, .04),
+'Nền bưu điện làng': lambda s: s.quat(.020).dongho(.022).rai(giaySot, 12, .07).rai(lambda q: moc(190, .3, [(1, 1, .09), (2.3, .8, .05)], q, 2.) * .8, 8, .12, 1, .3).nguoi(4, .10, 1900).rai(lambda q: moc(2100, 1., [(1, 1, .7), (2.7, .5, .3)], q, .2), 2, .04, 1, .4),
+}
+def hopNhac(q): import nhac_dai as M; return M.hopnhac(float(R(q).choice([587, 659, 880, 988, 1175, 1319])), 1.)
+def tranhLuot(q=0, L=(294, 330, 392, 440, 523, 587, 659, 784, 880, 1047)): return tron(2.4, *[(dayBat(f, 1.6, .5, 1.3, i), i * .055, .55) for i, f in enumerate(L if q % 2 == 0 else L[::-1])])[0]
+def nuocRot(d=1.6, sd=0): return tron(d + .2, (cong_huong(nhieu(d, sd), [(duong(d, [(0, 420), (1, 1150)]), 7, 1.2), (duong(d, [(0, 1300), (1, 2900)]), 8, .5)]) * hinh(int(d * SR), .05, .12), 0, .9), *lap(soi_, int(26 * d), d, .5, 0, sd))[0]
+def chuongXe(q=0): return tron(1.6, *[(moc(2350, .8, [(1, 1, .5), (1.51, .6, .35), (2.7, .5, .2)], i, .5), t, .8) for i, t in enumerate((0, .09, .18, .42, .51, .60))])[0]
+H = {
+'Tiếng vặn cờ lê cóc cách': lambda: tron(2.6, *[(HD.N.banhCoc(i * 13), i * .62, 1., (-1) ** i * .2) for i in range(3)], *[(cach_(i, 900 + 120 * i), i * .62 + .46, .9) for i in range(3)], (sat(520, .4, 3, .7), 1.95, .7)),
+'Tiếng ốc vít rơi leng keng': lambda: tron(2.8, *[(keng(3100 * (1 + .04 * R(i).uniform(-1, 1)), .22, i, .4), t, g, (i % 3 - 1) * .3) for i, (t, g) in enumerate(((0, 1.), (.34, .8), (.60, .65), (.80, .5), (.95, .42), (1.06, .36), (1.15, .3), (1.22, .26)))], (loc(rang(duong(1.2, [(0, 38), (1, 14)]), 40, .3), 1800, 9000) * hinh(int(1.2 * SR), .02, .5) * .22, 1.25, .8)),
+'Tiếng kéo phéc mơ tuya': lambda: tron(1.0, (loc(rang(duong(.75, [(0, 60), (.5, 150), (1, 230)]), 60, .15), 1400, 9000) * hinh(int(.75 * SR), .02, .03) * .4 + loc(nhieu(.75, 2), 2000, 9000) * hinh(int(.75 * SR), .02, .03) * .5, 0, 1.), (cach_(3, 1900), .74, .6)),
+'Tiếng chuông xe đạp kính coong': lambda: chuongXe(1),
+'Tiếng còi ô tô bóp bóp': lambda: tron(1.5, (coi(.16, 392) + 0, 0, 1.), (coi(.55, 392), .26, 1.)),
+'Tiếng chuông đồng hồ điểm giờ': lambda: vang(tron(6.6, *[(dong(233, 3., 2.6), i * .85, .7) for i in range(7)], *[(cach_(i, 700), i * .85 - .02 if i else 0, .25) for i in range(7)]), 1.6, .25),
+'Tiếng rót nước': lambda: nuocRot(2.2, 3),
+'Tiếng uống nước ừng ực': lambda: tron(2.2, *[(nuot(200 + 14 * i), i * .33, 1.) for i in range(5)], (tho(.7, 4), 1.55, .8)),
+'Tiếng nhai rau ráu': lambda: tron(2.4, *[(nhaiR(i, 900, 9000, .15), i * .27, 1.2, (-1) ** i * .2) for i in range(8)], *[(gay_(i, .08), i * .27 + .02, .5) for i in range(8)]),
+'Tiếng thở dài': lambda: tron(1.7, (tho(1.5, 3), 0, 1.)),
+'Tiếng thở phào nhẹ nhõm': lambda: tron(D_(noi('phu0')) + .3, (noi('phu0', 2), 0, 1.), (xi_hoi(1., 600, 4200, sd=5), .05, .4)),
+'Tiếng hắng giọng': lambda: tron(1.6, (ho(3), 0, 1.), (giong(duong(.4, [(0, 150), (1, 120)]), [(0, 'ơ'), (1, 'm')], .9, .9, .1, 2) * hinh(int(.4 * SR), .02, .1) * .5, .75, .9)),
+'Tiếng nấc cụt': lambda: tron(2.6, *[(nac(1.25, 300 + 20 * i), t, 1.) for i, t in enumerate((0, 1.0, 1.9))]),
+'Tiếng dế kêu lúc im phắc': lambda: vang(tron(3.4, *[(deMen(.42, 4350), t, .9, .25) for t in (.1, .62, 1.6, 2.12)], (loc(nhieu(3.3, 3), 200, 900) * .05, 0, .5)), 1.4, .25),
+'Tiếng kèn xịt thất vọng': lambda: vang(tron(2.9, *[(kenD(f, d), t, .8) for t, f, d in ((0, 311, .42), (.46, 294, .42), (.92, 277, .42))], (kenD(262, 1.2) * (1 + .3 * np.sin(PI2 * 6 * np.arange(len(kenD(262, 1.2))) / SR)), 1.38, .9)), .9, .2),
+'Tiếng trống chốt câu đùa': lambda: vang(tron(1.8, (snare(.2, 1), 0, .9), (trongDa(110, .3, .5), .17, 1.), (trongDa(70, .5, .5), .42, 1.), (loc(nhieu(1.1, 4), 4000, 15000) * tat(1.1, .8, .001) * 1.6, .43, .8)), .8, .18),
+'Tiếng dâng lên hồi hộp': lambda: tron(3.2, (np.vstack([cong_huong(nhieu(3., c), [(duong(3., [(0, 200), (1, 5200)]), 3, 1.5)]) for c in (2, 3)]) * duong(3., [(0, 0), (.85, 1), (.98, 1), (1, 0)]), 0, 1.), (song(duong(3., [(0, 90), (1, 720)]), (1, .5, .35, .2)) * duong(3., [(0, 0), (.95, 1), (1, 0)]), 0, .22), *[(trongDa(80 + 3 * i, .2, .5), 3. * (1 - .86 ** i), .35 + .03 * i) for i in range(16)]),
+'Tiếng hụp xuống trầm': lambda: vang(tron(2.4, (np.sin(pha(duong(2.1, [(0, 130), (.25, 60), (1, 30)]))) * tat(2.1, 1.7, .004), 0, 1.4), (loc(nhieu(.5, 2), 60, 900) * tat(.5, .3, .003) * 2, 0, .6)), 1.4, .2),
+'Tiếng kính vỡ loảng xoảng': lambda: vang(kinhVo(4), .6, .12),
+'Tiếng gỗ gãy rắc': lambda: tron(1.5, *[(gay_(i, .16), t, 1.2) for i, t in enumerate((0, .07, .11, .30))], (moc(240, .4, [(1, 1, .1), (2.3, .7, .05), (4.2, .5, .03)], 2, 2.2), .30, 1.), (trongDa(95, .3, .6), .32, .8), *lap(gay_, 7, .8, .3, .45, 5)),
+'Tiếng cửa sắt kéo rầm': lambda: vang(cuaSat(2.2, 3), .8, .16),
+'Tiếng dây thun bật tưng': lambda: tron(1.2, (song(duong(1., [(0, 180), (.05, 420), (.3, 300), (1, 250)]) * (1 + .05 * np.sin(PI2 * 22 * T(1.))), (1, .6, .45, .3, .2)) * tat(1., .7, .002), 0, 1.), (vo2(3), 0, .8)),
+'Tiếng bong bóng nổ bép': lambda: vang(tron(.8, (loc(nhieu(.09, 3), 500, 11000) * tat(.09, .03, .0002) * 4, 0, 1.2), (trongDa(210, .1, .6), 0, .6), (phan(.4, 26, 3, 700, 5000), .06, .25)), .5, .15),
+'Tiếng xẹp lốp xì hơi': lambda: tron(3., (xi_hoi(2.6, 1400, 9000, ((0, 0), (.02, 1), (.5, .7), (1, 0)), 3), 0, 1.), (song(duong(2.6, [(0, 980), (.6, 620), (1, 240)]) * (1 + .03 * np.sin(PI2 * 21 * T(2.6))), (1, .3)) * duong(2.6, [(0, 0), (.1, .5), (.8, .7), (1, 0)]), 0, .16)),
+'Tiếng bơm xe phì phò': lambda: tron(3.4, *[y for i in range(4) for y in ((xi_hoi(.36, 500, 4200, ((0, 0), (.3, 1), (1, .2)), i), i * .8, 1.), (sat(300, .1, i, .2), i * .8 + .36, .5), (xi_hoi(.25, 1200, 6000, ((0, 0), (.3, .6), (1, 0)), i + 5), i * .8 + .42, .5))]),
+'Tiếng nồi nước sôi reo': lambda: tron(3.8, *lap(soi_, 90, 3.5, .7, 0, 3, .6), (loc(nhieu(3.6, 4), 1500, 8000) * duong(3.6, [(0, .1), (1, 1)]) * .3, 0, .7), *lap(lambda q: sat(R(q).uniform(700, 1000), .08, q, .14), 16, 3.4, .22, .3, 7)),
+'Tiếng thìa khuấy cốc': lambda: tron(2.2, *[(keng(2900 + 180 * (i % 3), .14, i, .3), i * .17, .7, np.sin(i) * .4) for i in range(11)], (keng(2500, .5, 20, .8), 1.95 - .05, .8)),
+'Tiếng xé giấy': lambda: tron(1.1, (loc(nhieu(.8, 3), 1100, 11000) * np.repeat(R(5).uniform(.1, 1, 420), 92)[:int(.8 * SR)] ** 1.6 * duong(.8, [(0, .3), (.9, 1), (1, 0)]) * 3, 0, 1.)),
+'Tiếng chuông gió ký ức': lambda: vang(tron(4., *[(gloc(f, 2.2), t, .5, p) for t, f, p in ((0, 1319, -.5), (.35, 1760, .3), (.8, 1568, .6), (1.3, 2093, -.3), (1.9, 1319, .2), (2.4, 1976, -.6))]), 2.6, .45),
+'Tiếng đàn tranh lướt lên': lambda: vang(tranhLuot(0), 1.6, .3),
+'Tiếng sáo ngắn bâng khuâng': lambda: vang(tron(4.4, *[(HD.kenD(f, .1) * 0 + 0, 0, 0.) for f in ()], *[(__import__('nhac').sao(f, d), t, 1., .1) for t, f, d in ((0, 587, .9), (.9, 659, .45), (1.35, 784, 1.2), (2.6, 659, 1.5))]), 2.2, .38),
+'Tiếng chiêng mở trận': lambda: vang(tron(5., (dong(118, 4.8, 4.4), 0, 1.), (loc(nhieu(3., 3), 900, 7000) * duong(3., [(0, 0), (.12, .5), (1, 0)]), .02, .28), (trongDa(66, .8, .6), 0, .7)), 2.4, .32),
+'Tiếng trống dồn trước trận': lambda: vang(tron(4.4, *[(trongDa(88 + (i % 2) * 14, .3, .6, 1.6, i % 5), 3.6 * (1 - .91 ** i) / (1 - .91 ** 30), .45 + .018 * i, (i % 2) * .4 - .2) for i in range(30)], (trongDa(62, .8, .8), 3.75, 1.3), (dong(196, 1.6, 1.4), 3.75, .4)), 1.2, .22),
+'Tiếng kèn báo thắng ngắn': lambda: vang(tron(2.8, *[(kenD(f, d), t, .75, p) for t, f, d, p in ((0, 392, .16, -.2), (.18, 392, .16, -.2), (.36, 392, .16, -.2), (.54, 523, .5, 0), (1.06, 466, .24, .2), (1.32, 523, 1.1, 0), (1.32, 659, 1.1, .3), (1.32, 392, 1.1, -.3))]), 1.2, .25),
+'Tiếng đàn chim vỗ cánh': lambda: tron(3., *lap(phatVai, 24, 2.4, .8, 0, 4, .9), (gioD(2.6, (400, 900, 500), 2., .7, 2), 0, .5), *lap(lambda q: chim(1, q), 7, 2.4, .25, .1, 6, .9)),
+'Tiếng nước rơi tõm': lambda: vang(tron(1.6, (giot(260, .16, 2.4), .03, 1.2), (voNuoc(5), 0, 1.), (giot(620, .08, 1.7), .35, .4), (giot(780, .07, 1.7), .55, .3)), .8, .18),
+'Tiếng đá lăn xuống dốc': lambda: tron(4., *lap(lambda q: moc(R(q).uniform(110, 420), .25, [(1, 1, .08), (2.6, .7, .05), (4.9, .4, .03)], q, 1.7), 34, 3.5, 1., 0, 6, .7), (np.vstack([loc(nhieu(3.8, 8 + c, 'nau'), 30, 240) * 3 for c in (0, 1)]) * duong(3.8, [(0, .3), (.5, 1), (1, 0)]), 0, .7)),
+'Tiếng bước chân sắt': lambda: vang(tron(3.6, *[(chanSat(i, 150 + 20 * (i % 2)), i * .7, 1., (-1) ** i * .25) for i in range(5)], *[(servo(.3, 130, 300, i), i * .7 + .28, .5, (-1) ** i * .25) for i in range(4)]), .7, .15),
+'Tiếng máy đo bíp dồn dập': lambda: tron(3.6, *[(np.sin(PI2 * (900 + 22 * i) * T(.05)) * hinh(int(.05 * SR), .002, .015), 3.2 * (1 - .92 ** i) / (1 - .92 ** 32), .45) for i in range(32)], (np.sin(PI2 * 1650 * T(.4)) * hinh(int(.4 * SR), .004, .05), 3.2, .4)),
+'Tiếng bộ đàm xẹt tắt': lambda: tron(1.1, (loc(nhieu(.55, 3), 700, 4200) * hinh(int(.55 * SR), .005, .01) * 1.2, 0, .9), (np.sin(PI2 * 2100 * T(.12)) * hinh(int(.12 * SR), .003, .02), .58, .5), (cach_(4, 1600), .72, .6)),
+'Tiếng trẻ con cười khúc khích': lambda: vang(tron(2.6, *[(noi('mit', c), t, .8, p) for c, t, p in ((3, 0, -.4), (6, .4, .5), (1, .75, .1))]), .7, .15),
+'Tiếng cả đám suỵt': lambda: tron(1.8, *[(xi_hoi(R(i).uniform(.7, 1.1), 2600 + 300 * i, 9500, ((0, 0), (.1, 1), (.8, .7), (1, 0)), i), .05 + R(i).uniform(0, .25), .5, R(i).uniform(-.9, .9)) for i in range(7)]),
+'Tiếng gõ mõ cốc cốc': lambda: vang(tron(3., *[(moc(620, .4, [(1, 1, .14), (2.1, .4, .07), (3.4, .2, .04)], i, 1.2), 2.6 * (1 - .84 ** i) / (1 - .84 ** 12), .9) for i in range(12)]), .9, .2),
+'Tiếng cầu dao sập tối om': lambda: vang(tron(3., (cach_(2, 500), 0, 1.3), (trongDa(70, .4, .8), .02, 1.), (rang(duong(2.4, [(0, 100), (.2, 92), (1, 18)]), 26, .8) * hinh(int(2.4 * SR), .01, .9), .06, .3), (loc(nhieu(2.4, 3), 100, 1500) * duong(2.4, [(0, .8), (1, 0)]), .06, .4)), 1.1, .2),
+'Tiếng phi cơ giấy lướt': lambda: tron(2.4, (giaySot(2), 0, .5), (gioD(1.7, (350, 1100, 260), 4., .9, 5), .4, .9), (phan(1.6, 32, 3, 500, 2600), .4, .35), (vo2(4), 2.1, .8), (go_(3, 240, .08), 2.1, .5)),
+}

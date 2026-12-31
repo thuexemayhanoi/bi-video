@@ -17,7 +17,7 @@ def lam(d):
     t0 = time.time(); vong = False
     try:
         if d['ma'][:2] == 'AT':
-            import hieu_dai as H
+            import hieu_dai as H, hieu_lo2 as H2; H.NEN_DAI.update(H2.NEN); H.H.update(H2.H)
             if d['ten'] in H.NEN_DAI: s = nen.Nen(int(d['ma'][2:])); H.NEN_DAI[d['ten']](s); v = H.VANG_DAI.get(d['ten']); x = s.xong(*v) if v else s.x; muc, vong = -27., True
             else: x = H.H[d['ten']](); muc = -16.
         else:

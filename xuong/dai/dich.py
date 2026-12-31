@@ -15,6 +15,7 @@ for m, d in DM.items():
 VAI_NOI = json.loads((G / 'xuong/dai/giong-vai.json').read_text('utf8'))['vai']
 Loi = S.Loi; am = S.am; sach = S.sach; FPS = 30
 CHO = {1: [(0, 0)], 2: [(-.62, 0), (.62, 0)], 3: [(-1.05, .05), (0, -.15), (1.05, .05)], 4: [(-1.55, 0), (-.52, .15), (.52, .15), (1.55, 0)], 5: [(-1.95, -.1), (-.98, .15), (0, -.2), (.98, .15), (1.95, -.1)]}
+NENMOI = json.loads((G / 'xuong/dai/nen-canh.json').read_text('utf8'))['nen']
 NENCU = {d['ten'].split('Tiếng nền: ')[1]: m for m, d in DM.items() if d['ten'].startswith('Tiếng nền: ')}
 NGHI = (.36, .42)   # khoảng thở sau một khối kể, sau một câu thoại
 NHAC = {'mo': 'NH001', 'ket': 'NH008'}
@@ -100,7 +101,7 @@ def doc(f, dong=None):
             r = C[i - 1] if q['muon'] == 'truoc' else C[i + 1]; q['muon_dong'] = r['dong']; q.update(json.loads(json.dumps({k: r[k] for k in ('canh', 'ma', 'troi', 'den', 'mon', 'nen') if k in r}))); q['phu'] = [p for p in r['phu'] if p not in ('rung',)]; q['may'] = {'kieu': 'rong', 'dich': []}
             if q['muon'] == 'sau': q['nhac'] = C[i + 1]['nhac']; q['doan'] = C[i + 1]['doan']; q['mon'] = [o for o in q['mon'] if o['loai'] != 'chu']
     for q in C:
-        if 'nen' not in q and q.get('ma') in S.SET: q['nen'] = NENCU.get(S.SET[q['ma']])
+        if 'nen' not in q and q.get('ma') in S.SET: q['nen'] = NENCU.get(S.SET[q['ma']]) or NENMOI.get(q['ma'])
         co = any(o['loai'] == 'nv' for o in q['mon'])
         for o in q['mon']:
             if o['loai'] == 'hieu' and o['ma'][:2] == 'HU' and co and not o.pop('ep', 0): o['kn'] = True
