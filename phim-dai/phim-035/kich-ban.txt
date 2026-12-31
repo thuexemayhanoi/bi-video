@@ -1,0 +1,150 @@
+phim: 35
+ten: Nếu Bi Bái Sư Phái Cái Chổi Thì Mới Biết Mẹ Là Chưởng Môn
+tieude: Nếu Bi Bái Sư Phái Cái Chổi Thì Mới Biết Mẹ Là Chưởng Môn 🧹
+mota: Bi trốn quét sân để đi học võ, ai ngờ môn võ ấy là quét sân. Mười tám thế quét, lá bay thành rồng, rồi phái Máy Hút Bụi tới thách đấu và hút sạch cả làng, sạch tới mức chẳng còn dấu vết của ai. Chỉ còn một người cứu được phái Chổi: vị chưởng môn đời thứ chín, người mà ngày nào cũng gọi Bi về ăn cơm.
+tukhoa: võ thuật hài, kiếm hiệp hài hước, phái cái chổi, mẹ là số một, nếu bi thì, bi đến rồi, phim hoạt hình 3d, hoạt hình hài hước, chổi lông gà, hoạt hình việt nam, phim dài hoạt hình, giả tưởng
+hashtag: #BiDenRoi #NeuBiThi #VoThuatHai #HoatHinh3D
+ghim: Mẹ bạn có "tuyệt chiêu" nào chỉ cần giơ lên là cả nhà ngồi ngay ngắn không? 🧹👩
+bia: MẸ LÀ/CHƯỞNG MÔN
+bia_khung: BC179 trung | NV162.dung.gi@-.15*1.15 TP001.quy.nn@.85,.2*.9
+bia_lech: .23
+bia_gan: 1.12
+# mo NH038
+BC180~chieu rong+ | TP001.BK241.gi@0 *la | [[nhan:Nhân vật tưởng tượng, giọng AI]] Giữa sân đình phủ kín lá vàng, có một cao thủ. Áo vải. Khăn đỏ. Trong tay là *một cây chổi*. ~AT245@7:-3 ~AT034@.4:-8
+trung! | HU116@0*1.4 *la | Cao thủ xoay người. Chổi rít lên. Lá dưới đất cuộn lại, bay lên, xoắn vào nhau, thành *một con rồng*! Có đầu, có đuôi, có cả râu! ~AT245@3:0 ~AT226@6:-3
+can | TP001.dung.th | Con rồng lượn một vòng trên mái đình. Nó gầm một tiếng không ra tiếng. Rồi nó... +.4s *rơi xuống*. ~AT034@8.5:-2
+rong | TP001.dung.xiu@0 *la | Từng chiếc lá, *rơi lại đúng chỗ cũ*. ~AT443@1.6:-2 +.6s
+can | NV161.noi.nt | {TLC} Đẹp đấy. Giờ thì quét đi.
+can | TP001.noi.xiu | Bi nói nhỏ: "Sư phụ... con *vừa quét xong* mà." ~AT438@3:-7
+==! NẾU BI BÁI SƯ PHÁI CÁI CHỔI/THÌ… MỚI BIẾT MẸ LÀ CHƯỞNG MÔN
+== TRỐN QUÉT SÂN ĐI HỌC VÕ
+# vd NH116
+SN~sang trung | ME.noi.gi@.5 BI.dung.buon@-.4 =Chổi@0,.2*1.2 *la | Trên đời Bi ghét nhất hai việc. Việc thứ nhất là quét sân. Việc thứ hai là *quét lại*, vì mẹ bảo quét thế này mà gọi là quét à. ~AT034@.4:-14 ~AT444@11:-5
+trung | BI.quet.bn@-.3 %Gà_trống_và_gà_mái@.6 *la | Cách quét của Bi là thế này. Lá ở giữa sân thì đẩy ra mép. Lá ở mép thì đẩy sang nhà ông hàng xóm. Còn lại thì *đứng lên trên*, cho khỏi nhìn thấy. ~AT245@2:-8 ~AT442@10:-8
+can | HX.noi.gao^song | {HX} Lá nhà ai đấy! Lá nhà tôi hình tròn cơ mà!
+can | ME.noi.gi | {ME} Bi! Góc kia còn nguyên! Con quét cho ai xem thế?
+can | BI.noi.gi | Bi ấm ức lắm. Bi bảo mẹ: "Con là người sẽ đi học võ! Người học võ *không cầm chổi*!" ~AT444@7:-6
+can | ME.dung.nt | Mẹ nhìn Bi một lúc. Khóe miệng mẹ hơi nhếch lên. Mẹ bảo: "Ờ. *Thế đi học đi.*" Lúc ấy Bi không để ý cái nhếch miệng đó. ~AT442@4:-8
+BC180~sang trung | NV161.quet.bt@.4 BI.di.nt@-.6 *la | Bi vứt chổi, đi tìm thầy. Ra tới đình thì gặp một ông cụ râu dài tới bụng, đang quét lá. Ông quét rất chậm. Quét tới đâu, *gió đi theo tới đấy*. ~AT245@8:-6
+trung! | NV161.quet.bt@.3 %Mèo_mướp@-.5 *gio *la | Có một chiếc lá định rơi. Nó thấy cụ, nó *bay ngược trở lên cành*, đợi cụ đi qua rồi mới dám rơi tiếp. ~AT034@2:-9 ~AT184@5:-7
+can | BI.noi.nt | Bi đứng xem một lúc, Bi thấy sốt ruột thay. Bi bảo: "Cụ ơi, sao cụ không đợi lá rụng hết rồi quét *một thể*?" ~AT443@6:-6
+can | NV161.noi.cm | {TLC} Thế con có đợi đói hết đời rồi ăn một thể không?
+can | BI.noi.nn | Bi hỏi: "Cụ quét bao lâu rồi mà chưa xong ạ?" Cụ bảo: "*Bốn mươi năm.*" ~AT443@6:-6
+can | NV161.noi.bt | {TLC} Quét xong thì lá lại rụng. Cho nên mới có việc mà làm.
+trung! | %Ong@.5/1*1.4 NV161.BK241.tinh@-.3 | Đúng lúc đó một tổ ong rơi từ cây đa xuống, ngay trên đầu Bi. Cụ không ngẩng lên. Cụ *đưa ngang cây chổi*. Tổ ong bay vèo về chỗ cũ, không vỡ một mắt. ~AT245@8:0 ~AT138@9:-3
+can | BI.dung.sm^tim | Bi quỳ sụp xuống. Bi vái ba cái. "Sư phụ! Đấy là môn võ gì ạ?" Cụ vuốt râu: "*Phái Cái Chổi.*" ~AT460@8:-3 +.4s
+can | BI.dung.xiu | Bi vừa mới vứt một cái ở nhà. ~AT443@.8:-3
+can | NV161.noi.nt | {TLC} Con có mang chổi theo không?
+can | BI.noi.ng | Bi bảo: "Dạ có ạ. Con... *để quên ở nhà* ạ. Để con chạy về lấy." ~AT443@4:-6 ~AT053@8:-6
+== MƯỜI TÁM THẾ QUÉT
+# luyen NH038
+BC179~sang rong+ | TP022@.3,-.5 NV161.dung.th@-.9 DC360@1.4 | Võ đường phái Chổi. Mười tám loại chổi treo trên tường. Chổi đót, chổi rơm, chổi xể, *chổi cọ bồn cầu*. Mỗi cây một công phu. Riêng cây cuối thì để riêng. ~AT460@.4:-4 ~AT471@9:-6
+trung | NV161.noi.th@.5 TP001.dung.tinh@-.4 | Mười tám thế quét. Thế thứ nhất: *Gãi Lưng Cho Đất*. Thế thứ hai: Đuổi Gà Qua Ngõ. Thế thứ ba: Tìm Đồng Xu Dưới Gầm Tủ. ~AT245@2:-5 ~AT076@7:-9 ~AT162@11:-5
+trung | TP022@.2,-.5 TP001.dung.tinh@-1 | Thế thứ bảy: Quét Mà Như Không Quét. Thế thứ tám, *Không Quét Mà Như Quét*. Thế này thì Bi giỏi sẵn rồi, không phải học. ~AT245@2:-6 ~AT443@10:-5
+can | NV161.noi.nt | {TLC} Còn thế thứ mười tám, thì chỉ chưởng môn mới biết.
+can | TP001.dung.sm | Bi hỏi thế ấy tên là gì. Cả võ đường nhìn nhau. Rồi một sư huynh thì thầm, giọng run run: "*Mẹ Đếm Tới Ba.*" ~AT131@.4:-13 ~AT446@8:-4
+trung! | NL030@0 | Bi tập. Sáng quét. Trưa quét. Tối quét. Bi quét *nhiều hơn cả đời Bi cộng lại*. Mà lạ, chẳng ai mắng, mà Bi vẫn quét. ~AT245@1:-3 ~AT245@3:-3 ~AT245@5:-3
+trung | TP001.ngoi.bn@-.4 TP022@.6,-.5 | Buổi tối, cả võ đường ngồi *vá chổi*. Ai cũng kể ngày xưa mình trốn quét nhà thế nào. Hóa ra cả phái, *không ai không từng trốn*. ~AT457@4:-9 ~AT143@11:-8
+can | TP001.dung.nt^hoi | Bi hỏi vì sao phải học quét trước rồi mới học đánh. Trưởng lão bảo: "Đánh thì ai chẳng biết. *Dọn sau khi đánh* mới là khó." ~AT444@9:-6
+trung | TP001.BK241.vui@-.4 %Chim_sẻ@.6/.8 *la | Dần dần Bi nghe được tiếng chổi. Quét vội thì nó kêu "xoẹt". Quét giận thì nó kêu "roẹt". Quét mà lòng yên, thì nó kêu "*sàn... sạt...*", nghe buồn ngủ lắm. ~AT245@4:-4 ~AT245@7:-3 ~AT245@11:-8
+trung! | TP001.BK241.gao@0 *gio *la | Tháng thứ hai, Bi quét một cái là lá bay lên. Tháng thứ ba, lá xếp thành hàng. Tháng thứ tư, lá bay thành rồng. *Rồng rơi lại đúng chỗ cũ.* ~AT245@4:-1 ~AT034@9:-4 ~AT443@11:-5
+trung! | TP001.BK241.gao@-.4 *bui *rung | Có hôm Bi hăng quá. Bi quét mạnh một cái vào góc sân. *Rầm!* Cả bức tường đình nằm ra. Rất phẳng. *Và rất sạch.* ~AT245@6:0 ~AT183@7:0
+can | TR.noi.nn | {TR} Tường của tôi đâu?
+can | TP001.noi.ng | Bi chỉ xuống đất: "Dạ nó đây ạ. Cháu *quét gọn vào một chỗ* rồi ạ." ~AT443@6:-5
+can | NV161.noi.nt | {TLC} Đấy là thế thứ mười chín. Phái ta không có thế thứ mười chín.
+trung | TP001.quy.xiu@-.4 TR.dung.nt@.5 | Bi xây lại tường mất hai tuần. Xây xong, bác trưởng thôn đi quanh một vòng, gõ gõ, gật gù. Bác bảo tường mới *thẳng hơn tường cũ*. Bác hỏi hôm nào Bi rảnh, quét hộ nốt bức bên kia. ~AT048@2:-6 ~AT443@12:-5
+can | NV161.noi.cm | {TLC} Thấy chưa? Phá mất một giây. Dựng lại mất hai tuần. Nhớ lấy.
+trung | DC361@.4*1.4 NV161.dung.buon@-.5 | Một tối, trưởng lão mở cái tủ khóa. Trong tủ có một tấm lệnh bài, *hình cái ki hốt rác*. Cụ bảo đấy là của chưởng môn đời thứ chín. ~AT149@3:-7 ~AT457@9:-7
+can | NV161.noi.buon | {TLC} Người ấy giỏi nhất phái. Rồi một hôm, người ấy đi lấy chồng.
+can | TP001.noi.nn | Bi trố mắt: "Lấy chồng thì thôi làm cao thủ ạ?" Trưởng lão lắc đầu: "Không. Lấy chồng rồi thì *mới gặp đối thủ thật*." ~AT444@9:-5
+can | NV161.dung.buon | Từ đó không ai biết chưởng môn ở đâu. Chỉ biết tuyệt chiêu của người ấy: *giơ lên, không cần đánh*. Cả giang hồ ngồi xuống. ~AT063@7:-9 +.4s
+== PHÁI MÁY HÚT BỤI
+# khung NH114
+BC180~u rong! | NV160.dung.th@0 *gio *la | Rồi một chiều, từ xa có tiếng *ù ù*. Lá trên sân đứng dậy hết. Chúng nó run rẩy. Rồi chúng nó bay về một phía, như bị ai gọi tên. ~AT246@3:-3 ~AT131@.3:-13
+trung! | DC359@.5*1.7 NV160.dung.cg@-.4 | Một người áo tím bước vào, tay kéo cái vòi. Đằng sau hắn là một cái máy màu đỏ, to bằng cái ô tô, *hai mắt sáng quắc*. Phái Máy Hút Bụi! ~AT246@6:-1 ~AT461@.4:-5
+can | NV160.noi.cg | {MHB} Thời nào rồi mà còn quét? Một nút bấm là xong.
+can | NV161.noi.nt | {TLC} Thế cái máy của cậu có biết hôm qua ai ngồi ở gốc cây này không?
+can | NV160.noi.cg | {MHB} Biết để làm gì?
+trung! | HU117@.3 TP022.dung.nn@-.6 | Hắn bấm nút. *Vù!* Sạch bong cái sân mà trưởng lão quét bốn mươi năm. Sạch cả lá. Sạch cả ghế. Sạch luôn *bộ râu của trưởng lão*. ~AT246@1.6:1 ~AT452@9:-3
+can | NV161.dung.xiu | Trưởng lão sờ cằm. Cụ im lặng. Bốn mươi năm nuôi râu, *hai giây hút râu*. ~AT443@6:-4
+can | TP001.noi.gao | Bi hét: "Trả râu cho sư phụ tao!" +.2s ~AT182@.3:-8
+trung! | TP001.BK241.gao@-.5 DC359@.6*1.6 *gio | Bi xông lên! Thế thứ nhất! Vù, mất cái khăn. Thế thứ hai! Vù, mất đôi dép. Thế thứ ba! Bi nhìn xuống tay. Bi đang cầm *một cái cán không*. ~AT245@1:-1 ~AT246@3:-1 ~AT246@6:-1 ~AT446@10:-4
+trung | TP022.lui.so@0 *gio | Các sư huynh xông lên. Người mất chổi. Người mất giày. Có một sư huynh *mất cả bài đang học thuộc*, đứng ngẩn ra, không nhớ mình tên gì. ~AT246@2:-3 ~AT443@10:-5
+can | NV160.noi.ct | {MHB} Từ hôm nay làng này theo phái ta! Sạch! Sạch! Sạch!
+trung | DC362@.4*1.4 TP001.dung.buon@-.5 | Hắn dựng ngay giữa sân một tấm bia đá nhỏ. Trên bia khắc: "*Nơi an nghỉ của hạt bụi cuối cùng.*" Hắn còn thắp cho nó một nén hương. Rồi hút luôn nén hương. ~AT471@3:-4 ~AT246@12:-3
+can | NV160.noi.th | {MHB} Ngày mai ta hút tới đường làng. Ngày kia tới từng nhà.
+== TÌM CHƯỞNG MÔN
+# khung NH112
+BC179~toi trung | NV161.noi.buon@.4 TP001.dung.buon@-.4 *khuya | Võ đường trống trơn. Trưởng lão, bây giờ nhẵn nhụi, bảo Bi: "Chỉ còn một cách. *Đi tìm chưởng môn đời thứ chín.*" ~AT460@8:-5
+can | TP001.noi.nt | Bi hỏi trông người ấy thế nào ạ. Cụ bảo cụ quên mặt rồi. Cụ chỉ nhớ *ba dấu hiệu*. ~AT442@6:-8
+can | NV161.dung.buon | Cụ thở dài. Quên mặt cao thủ nhất phái, cụ xấu hổ lắm. Tại hồi ấy, cả bọn *toàn cúi đầu*, có ai dám ngẩng lên nhìn đâu. ~AT438@.4:-7
+trung | NV161.noi.tinh@.4 | Một: ngón tay cái có vết chai. Hai: đứng ở đầu ngõ gọi một tiếng, *cuối ngõ cũng phải chạy về*. Ba: nhìn cái sàn nhà là biết ai vừa đi qua. ~AT165@.6:-8 ~AT182@7:-10 ~AT165@11:-8
+PC~sang trung! | TP001.chay.tinh@-.3 LS.dung.th@.6 | Bi đi tìm. Bi gặp anh lực sĩ, tay chai cả mười ngón, mà gọi thì *khàn cả tiếng*. Không phải. ~AT053@1:-6 ~AT166@8:-5
+CH~sang trung! | CS.mua.th@.4 TP001.dung.nt@-.5 | Bi gặp cô ca sĩ. Cô gọi một tiếng, *vỡ ba cái cốc*. Nhưng tay cô mềm như bánh đúc. Không phải. ~AT447@6:-3 ~AT166@10:-5
+trung | TP001.dung.sm@-.4 BV.dung.th@.5 | Bi gặp bác bảo vệ. Bác nhìn sàn là biết ai đi qua thật. Mà bác *biết là tại bác xem camera*. ~AT444@8:-5
+trung | TP001.dung.xiu@-.4 TB.ngoi.th@.5 | Bi hỏi cả người bán chiếu, cả thầy bói. Thầy bói bấm tay, bảo người Bi tìm *đang ở rất gần nồi nước dùng*. Bi cảm ơn thầy, rồi đi hỏi hàng phở. ~AT471@6:-7 ~AT443@11:-5
+QB~trua trung | TP001.ngoi.buon@-.4 ME.quet.bt@.6 | Bi về quán, chán nản, nằm bò ra bàn. Mẹ đang lau nhà. Mẹ không quay lại. Mẹ bảo: "Vừa ở đình về, đi qua chợ, *dẫm phải vỏ quýt* đúng không?" ~AT442@6:-8
+can | TP001.noi.buon | Bi thở dài: "Vâng." Rồi Bi nằm tiếp. Bi còn đang bận *đi tìm chưởng môn*. ~AT438@1:-6 ~AT443@6:-7
+can | ME.noi.nt | {ME} Ăn cơm chưa? Thay cái áo ra mẹ giặt. Ngón chân sao thế kia?
+can | TP001.dung.buon | Bi bảo mẹ đừng hỏi nữa, con đang có *việc giang hồ rất lớn*. Mẹ "ờ" một tiếng. Mẹ lau tiếp chỗ chân Bi vừa giẫm. ~AT245@8:-10
+can | MI.dung.nt | Mít nhìn Bi. Mít nhìn mẹ. Mít nhìn cái *chổi lông gà* treo sau cửa bếp. Mít định nói gì đó. Mẹ đưa cho Mít một miếng chả. Mít thôi. ~AT442@7:-7 ~AT437@11:-7
+== SẠCH QUÁ
+# lang NH111
+PC~u rong+ | DC359@-.6*1.6 NV160.dung.th@.5 *gio | Trong lúc ấy, phái Máy Hút Bụi hút cả làng. Đường sạch. Tường sạch. Cây sạch lá. Làng của Bi bóng loáng như *cái bát chưa ai ăn*. ~AT246@.5:-4
+can | NV160.noi.ct | {MHB} Đẹp chưa! Có thấy một dấu chân nào không?
+trung | HX.dung.nt@-.4 =Cửa_gỗ@.5*1.2 | Ông hàng xóm đứng trước cửa nhà mình, đi qua, đi lại. Ông *không nhận ra*. Vết sơn tróc hình con vịt mà ông vẫn dùng để nhớ nhà, mất rồi. ~AT442@6:-7
+trung | BL.ngoi.buon@-.3 =Ghế_nhựa@.5 | Bà cụ cuối ngõ ngồi nhìn bậc thềm. Trên bậc thềm trước có một vết lõm, ngày xưa ông cụ nhà bà hay ngồi. Bây giờ nó phẳng lì. *Bà không biết ngồi vào đâu.* ~AT438@8:-9
+trung | TN.dung.buon@-.4 =Bảng_đen@.5 | Ở trường, cái bàn thứ ba mất hết chữ khắc. Tên của các anh các chị học từ hai mươi năm trước. Thầy Nghiêm vẫn hay đọc lại, *mỗi lần nhớ học trò*. ~AT161@.4:-14 ~AT438@9:-8
+can | TE.noi.buon | {TE} Thưa thầy, chỗ em khắc tên em với cái kẹo cao su cũng mất rồi.
+PK~u trung | TP001.dung.nn@-.4 MI.dung.khoc@.4 | Bi chạy về nhà. Mít đang khóc trước bức tường. Bức tường trắng tinh. Trên đó, từng năm một, mẹ vẫn vạch bút chì *đo chiều cao của hai anh em*. ~AT146@3:-7
+can | MI.noi.khoc | {MI} Em mất hết rồi. Em ba tuổi, em bốn tuổi, em năm tuổi. Mất hết rồi.
+can | TP001.dung.buon | Bi sờ lên tường. Nhẵn. Bi chợt nhớ ra, hồi trước mẹ quét nhà, bao giờ cũng *quét vòng qua bức tường ấy*. Rất nhẹ. +.6s ~AT245@8:-10
+can | TP001.noi.nt | Bi hỏi Mít: "Vết cào ở chân cửa cũng mất rồi à?" Vết ấy là hồi Tương mới về, còn bé xíu, *đêm nào cũng cào cửa đòi vào ngủ cùng*. ~AT062@6:-9
+can | TP001.dung.nn^hoi | Quét nhẹ. Nhìn sàn là biết ai đi qua. Đứng đầu ngõ gọi, cuối ngõ phải chạy về. Vết chai ở ngón cái... Bi *từ từ quay đầu* về phía bếp. ~AT446@10:-3 ~AT464@11:-20
+== GIƠ LÊN, KHÔNG CẦN ĐÁNH
+# giai NH115
+BC180~chieu rong! | NV160.dung.cg@.4 DC359@1.1*1.5 TP022.quy.so@-.8 *gio | Ở sân đình, trưởng phái Máy Hút Bụi vặn nút lên mức cao nhất. Hắn bảo hôm nay hút nốt *cái mái đình*. Ngói bắt đầu rung lên cầm cập. ~AT246@4:0 ~AT447@10:-5
+can | HX.noi.so | {HX} Anh ơi, thế... thế anh có hút nhầm tôi không?
+trung! | TP001.chay.gao@0 *gio *la | Bi lao tới, dang tay chắn trước máy. Gió giật Bi trượt đi từng bước. Một bước. Hai bước. Bi sắp *bị hút vào trong ống*. ~AT246@.4:0 ~AT168@6:-4
+trung! | TI.cam.gao@-.7 TE.cam.gao@-.2 TP001.day.gao@.3 *gio | Tí túm áo Bi. Tèo túm áo Tí. Con Tương *cắn đuôi quần Tèo*. Cả một dãy người bay phần phật như dây cờ. ~AT246@.4:-2 ~AT062@4:-6 ~AT182@6:-6
+can | NV160.noi.ct | {MHB} Còn ai nữa không? Phái Chổi các ngươi hết người rồi à?
+BE~chieu can | ME.dung.gi | Ở quán bún, mẹ nhìn đồng hồ. Sáu giờ rồi. Cơm nguội rồi. Bi chưa về. Mẹ tháo tạp dề. Mẹ với tay ra sau cánh cửa, *lấy một thứ*. ~AT471@5:-8 ~AT464@.4:-20
+BC180~chieu rong! | NV162.di.gi@0,-.6*1.1 *la | Cuối con đường, bụi dạt ra hai bên. Có một người đang đi tới. Không vội. Mỗi bước, *lá trên cây tự rụng xuống xin lỗi*. ~AT053@3:-1 ~AT053@4.5:-1 ~AT460@8:-3
+can | TI.noi.so | {TI} Chết rồi! Tao cũng muốn về ăn cơm!
+trung | NV162.dung.gi@0*1.1 | Người ấy dừng lại giữa sân. Áo vải nâu đỏ. Tóc búi. Người ấy không nói gì. Người ấy chỉ... *giơ cây chổi lông gà lên*. +.5s ~AT063@7:-4
+can | NV162.noi.tinh | {ME} Một.
+trung! | BK242@0 | *Rụp!* ~AT048@.1:0 !!NGỒI XUỐNG!
+rong | BK242@0 | Cả sân đình ngồi xuống. Thẳng lưng. Khoanh tay. Môn sinh phái Chổi ngồi. Môn sinh phái Máy ngồi. Trưởng thôn ngồi. Con gà cũng ngồi. *Cái máy tự tắt.* ~AT472@11:-2 ~AT442@1:-7
+can | NV162.dung.gi | Mẹ mới đếm tới một. Từ thời khai sơn lập phái tới nay, *chưa ai nghe được tới hai*. ~AT444@4:-5
+can | TP001.quy.nn | Bi há hốc mồm. "M... mẹ?" ~AT446@.3:-5
+can | NV161.khoc.buon | {TLC} Chưởng môn! Hai mươi năm rồi!
+can | NV162.noi.gi | {ME} Chưởng môn cái gì? Mấy giờ rồi mà chưa về ăn cơm?
+can | NV161.noi.ng | {TLC} Dạ... dạ em về ngay ạ.
+trung | NV162.dung.nt@-.4 NV160.quy.so@.4 | Mẹ đi tới trước mặt trưởng phái Máy Hút Bụi. Hắn cúi gằm. Mẹ nhìn hắn. Mẹ nheo mắt. Mẹ hỏi: "*Thằng Hùng con bà Sáu* đấy phải không?" ~AT442@5:-7 ~AT443@10:-3
+can | NV160.noi.khoc | {MHB} Dạ... dạ cháu chào cô.
+can | TP001.dung.xiu | Bi nhìn mẹ. Tay cái có vết chai. Đấy là vết của *hai mươi năm thái hành*. Bi muốn tự gõ vào đầu mình một cái. ~AT443@8:-5
+can | NV162.noi.nt | {ME} Hồi bé sang nhà cô ăn bún suốt. Giờ to đầu, về làng không chào ai à?
+can | NV160.dung.khoc | Người đàn ông cao một mét tám khoanh tay lại, *lí nhí như đứa lớp một*. Hắn bảo hồi bé nhà hắn bừa lắm, bạn bè đến chơi cứ cười. Nên hắn ghét bụi. Ghét lắm. +.4s ~AT111@.4:-15
+trung | NV162.ngoi.cm@-.35 NV160.ngoi.buon@.35 | Mẹ ngồi xuống cạnh hắn. Mẹ hạ cây chổi xuống. Mẹ bảo: "Dọn nhà là để *người ta ở cho dễ*. Chứ dọn tới lúc chẳng còn thấy ai ở, thì dọn cho ai?" ~AT459@10:-6
+trung | BL.dung.cm@.4 NV160.dung.ng@-.4 | Bà cụ cuối ngõ bước ra, tay cầm cái ghế nhựa. Bà bảo: "Cháu ơi, cháu hút được thì cháu *có nhả ra được không*? Bà xin lại cái vết lõm." ~AT110@.4:-15
+can | NV160.dung.nn | Hắn ngẩng lên. Hắn nhìn cái làng bóng loáng. Đúng là *sạch thật*. Và đúng là chẳng thấy ai. ~AT438@5:-7
+trung! | DC359@0*1.7 HU117@.3 *lapl *la | Hắn mở cái nắp máy ra. *Ùa!* Lá bay ra. Ghế bay ra. Mấy trăm đôi dép. Tấm biển ủy ban. Và một bộ râu, bay một vòng, *đậu đúng vào cằm trưởng lão*. ~AT246@2:-4 ~AT225@6:-3 ~AT167@10:-3
+== CHƯỞNG MÔN ĐỜI THỨ MƯỜI
+# ket NH110
+PK~toi trung | ME.dung.tinh@-.4 MI.dung.cm@.2 BI.dung.cm@.7 | Tối ấy, mẹ lấy bút chì, vạch lại lên tường. Bi ba tuổi, tới đây. Mít bốn tuổi, tới đây. Mẹ chẳng cần nhìn. Mẹ *thuộc từng phân*. ~AT161@3:-5 ~AT161@7:-6
+can | MI.noi.nt | {MI} Mẹ ơi, sao năm ngoái anh Bi thấp hơn năm kia?
+can | ME.noi.ct | {ME} Năm kia nó kiễng chân.
+can | BI.noi.cm | Bi hỏi: "Mẹ ơi, sao mẹ giỏi thế mà mẹ không đi thi đấu giang hồ?" ~AT459@.4:-14
+can | ME.noi.cm | {ME} Đấu với hai đứa mày là hết ngày rồi. Giang hồ nào bằng.
+can | BI.dung.nn | Bi ngẫm nghĩ. Mười mấy năm nay, chưa bao giờ mẹ đánh Bi cái nào. Mẹ chỉ *giơ lên*. Tuyệt chiêu thật thì không cần đánh. ~AT460@8:-7
+SN~sang trung | ME.dung.th@.4 BI.quy.sm@-.4 DC361@0,.4 | Sáng hôm sau, mẹ gọi Bi ra sân. Mẹ cầm tấm lệnh bài hình cái ki. Mẹ bảo: "Từ hôm nay, con là *chưởng môn đời thứ mười*." ~AT462@8:-3
+can | BI.dung.sm^tim | Bi run lên vì sung sướng. Bi giơ hai tay đón lấy tuyệt học của môn phái. Mẹ đặt vào tay Bi... ~AT445@4:-6
+trung | BI.dung.xiu@-.3 =Chổi@.4,.2*1.4 *la | ...*một cây chổi*. +.5s ~AT443@.6:-1
+can | ME.noi.cm | {ME} Cái sân đấy. Góc kia vẫn còn nguyên từ hôm nọ.
+trung! | BI.quet.tinh@0 *la | Bi nhìn cái góc. Bi nhìn cây chổi. Bi xoay cổ tay. Thế thứ nhất, Gãi Lưng Cho Đất. Sân sạch. Mà Bi quét *vòng qua tổ kiến*, vòng qua dấu chân của Mít. ~AT245@5:-3 ~AT245@8:-6
+can | ME.dung.cm | Mẹ đứng trên hiên, khoanh tay nhìn. Khóe miệng mẹ hơi nhếch lên. Lần này thì Bi *nhìn thấy*. ~AT110@.4:-14
+trung | TI.dung.vui@-.4 TE.dung.vui@.4 =Chổi@0,.2*1.2 | Tí với Tèo đi qua, thấy hay, xin vào phái. Bi vuốt cằm, dù cằm chưa có gì. Bi bảo: "*Có mang chổi theo không?*" ~AT440@6:-6
+trung | NV160.dung.ng@.4 =Tô_bún@-.4*1.3 | Anh Hùng thì mở lại phái. Phái bây giờ tên là "*Hút Vừa Vừa*". Trưa nào anh cũng sang ăn bún. Ăn xong tự rửa bát. ~AT238@.4:-10 ~AT158@9:-6
+SN~toi trung! | BO.ron.so@0 *khuya | Còn bố, đêm hôm ấy bố đi xem bóng đá về muộn. Bố xách dép, đi rón rén qua sân. Trong bóng tối, có một thứ gì đó... *từ từ giơ lên*. ~AT446@10:-3 ~AT168@6:-7
+can | BO.ngoi.xiu | *Rụp.* Bố ngồi xuống. Thẳng lưng. Khoanh tay. ~AT048@.1:-1
+SN~chieu trung | BI.vay.vui@-.4 ME.dung.cm@.5 | [[ket:PHIM DÀI: NẾU BI… THÌ]] Mẹ bạn có tuyệt chiêu nào chỉ cần giơ lên là cả nhà ngồi ngay ngắn không? Kể cho Bi với. Đăng ký kênh, rồi xem tiếp phim bên cạnh nhé. +7s

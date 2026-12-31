@@ -1,0 +1,149 @@
+phim: 26
+ten: Nếu Phi Hành Gia Dạy Bi Thì Bi Đậu Vì Ngáy Trong Tên Lửa
+tieude: Nếu Phi Hành Gia Dạy Bi Thì Bi Đậu Vì Ngáy Trong Tên Lửa 🚀
+mota: Bi chỉ có đúng một tài: ngủ được ở mọi nơi. Ai ngờ trung tâm phi hành đang tìm người bình tĩnh nhất, và giữa một nghìn học viên giỏi, chỉ có ghế quay của Bi phát ra tiếng ngáy. Nhưng tới đêm trước ngày phóng, lần đầu tiên trong đời, Bi không ngủ được.
+tukhoa: phi hành gia, tên lửa, vũ trụ, nếu bi thì, bi đến rồi, phim hoạt hình 3d, hoạt hình hài hước, ước mơ, ngủ gật, hoạt hình việt nam, phim dài hoạt hình, giả tưởng
+hashtag: #BiDenRoi #NeuBiThi #PhiHanhGia #HoatHinh3D
+ghim: Bạn từng nhường cho ai một thứ mà mình cũng rất muốn chưa? 🚀📻
+bia: NGÁY TRONG/TÊN LỬA
+bia_khung: BC182 trung | TP014.ngu.nguu@-.2*1.15^zz HU119@.6,.2/.6 NV163.dung.gao@1,-.4
+bia_lech: .23
+bia_gan: 1.12
+# mo NH039
+BC181~sang rong+ | DC363@.3*1.6 NV163.dung.gao@-.8 | [[nhan:Nhân vật tưởng tượng, giọng AI]] Trung tâm huấn luyện phi hành. Cái ghế ly tâm đang quay. Quay nhanh tới mức người ngồi trong đó *chỉ còn là một vệt*. ~AT248@2:-2
+trung! | NV165.run.so@.2 *gio | Hai mươi học viên giỏi nhất nước. Người hét. Người khóc. Người gọi mẹ. Có người gọi *mẹ của người bên cạnh*. ~AT182@1:-3 ~AT146@5:-8
+can | NV163.dung.nt | Nhưng trong tai nghe của huấn luyện viên có một tiếng rất lạ. Đều đều. Trầm trầm. Phát ra từ *ghế số mười ba*. ~AT142@8:-4
+trung! | TP014.ngu.nguu@0^zz HU119@.3,.2/.4 | +.3s *Khò… khò… khò…* ~AT142@.1:0 +.6s
+can | NV163.noi.nn | {HLV} Nó... nó đang ngủ à?
+==! NẾU PHI HÀNH GIA DẠY BI/THÌ… BI ĐẬU VÌ NGÁY TRONG TÊN LỬA
+== ĐỨA NGỦ ĐƯỢC Ở MỌI NƠI
+# vd NH116
+LH~sang trung | BIH.ngu.nguu@-.3^zz TN.dung.gi@.6 | Bi có đúng một cái tài. Bi *ngủ được ở mọi nơi*. Ngủ ngồi. Ngủ đứng. Ngủ lúc thầy đang hỏi bài, và ngủ luôn cả lúc trả lời. ~AT142@.5:-7 ~AT471@8:-9
+trung | BIH.ngu.nguu@.3^zz TI.dung.nt@-.4 | Bạn cùng bàn của Bi là Tí. Tí phải học cách lật trang sách hộ Bi, chấm mực hộ Bi. Có lần Tí *giơ tay phát biểu hộ Bi*, bằng tay của Bi. ~AT160@6:-8 ~AT143@11:-9
+can | TN.noi.gi | {TN} Bi! Thầy vừa hỏi em câu gì?
+can | BIH.noi.bn^zz | Bi mắt vẫn nhắm, đáp: "Dạ... mười hai ạ." Thầy Nghiêm giở sách ra xem. *Đúng là mười hai.* ~AT165@9:-6 ~AT446@6:-9
+trung! | BI.ngu.nguu@.2^zz TI.cam.gao@-.5 TE.cam.gao@-.9 *bui | Thi kéo co, Bi ngủ gật giữa dây. Hai đội kéo mãi không ai thắng, vì Bi *không nghiêng về bên nào*. ~AT142@.4:-6 ~AT450@4:-5
+can | TE.noi.gao | {TE} Bên nào có thằng Bi thì tao không chơi nữa đâu!
+XB~sang trung | BI.ngu.nguu@-.4^zz TA.dung.nt@.6 | Đi xe buýt, Bi ngủ một giấc qua ba tỉnh. Bác tài phải gửi Bi về *theo đường bưu điện*, có dán tem. ~AT142@.4:-6 ~AT471@8:-6
+can | TA.noi.nt | {TAI} Nhà mình lần sau viết địa chỉ lên trán cháu nó giúp tôi nhé.
+can | ME.noi.gi | {ME} Ngủ suốt thế thì sau này làm được cái gì hả con?
+can | BI.dung.buon | Câu ấy Bi nghe nhiều rồi. Bi cũng tự hỏi. Người ta có đứa chạy nhanh, có đứa vẽ đẹp. Còn Bi thì... *ngáp đẹp*. ~AT141@9:-5
+PC~sang trung | BI.dung.sm@-.4 =Bảng_thông_báo@.5*1.3 | Rồi một hôm Bi thấy tờ giấy dán ở đầu phố. "Tuyển người. Có ghế nằm. *Có túi ngủ.* Ăn uống tại chỗ." Bi tưởng cửa hàng chăn gối tuyển người. ~AT160@4:-7 ~AT167@7:-7
+can | BI.noi.sm | Bi nghĩ bụng: trời ơi, trên đời lại có cái nghề *sinh ra để cho mình* thế này sao. ~AT459@.4:-14
+can | BI.dung.sm^tim | Bi đăng ký luôn. Bi không đọc dòng cuối cùng. Dòng cuối cùng ghi: "*Trung tâm Phi hành xã ta.*" ~AT161@2:-7 ~AT444@8:-4
+== MỘT NGHÌN NGƯỜI GIỎI
+# luyen NH039
+BC181~sang rong+ | NV165.dung.th@.4 NV163.dung.gi@-.8 TP014.dung.nn@1.3 | Sáng hôm ấy có một nghìn người tới. Người biết lái máy bay. Người biết sáu thứ tiếng. Người *nín thở được bảy phút*. Bi thì mang theo cái gối. ~AT409@.4:-5 ~AT464@11:-14
+trung | NV165.dung.nt@.4 TP014.dung.bt@-.6 | Người ta hỏi nhau tập luyện mấy năm rồi. Người bảo mười năm. Người bảo mười hai năm. Bi bảo: "Em tập *từ hồi trong nôi* ạ." ~AT443@10:-6
+can nen=AT409 | NV163.noi.th | [[so:Có khóa tuyển phi hành gia/10 NGƯỜI/được chọn trong hơn 8.000 người nộp đơn/Nguồn: NASA, tháng 9 năm 2025]] {HLV} Ở Mỹ, hơn tám nghìn người xin, lấy có mười. Xã ta khó hơn. Lấy một.
+trung | NV164.dung.vui@.4 TP014.dung.bt@-.4 | Đứng cạnh Bi là một chị. Chị tên Lam. Trong túi áo chị có một cái *máy bay giấy cũ*, gập từ hồi chị năm tuổi. ~AT473@6:-5
+can | NV164.noi.vui | {CHI} Chị mơ bay từ bé. Còn em, sao em tới đây?
+can | TP014.noi.ng | Bi thật thà: "Em tưởng ở đây *bán chăn*." +.3s ~AT443@3:-5
+can | NV164.dung.ct | Chị Lam cười phá lên. Cả tuần nay chị căng như dây đàn, đấy là lần đầu tiên chị cười. Chị bảo: "Em đứng cạnh chị nhé. *Đứng cạnh em chị thấy đỡ sợ.*" ~AT469@.4:-8
+trung! | DC363@0*1.8 NV165.lui.xiu@.9,-.4 | Vòng một. Ghế quay. Quay tới mức mắt nhìn thấy gáy. Một nghìn người vào, bốn trăm người ra bằng cáng. Bi ra... *bằng cách lật người sang bên kia*. ~AT248@2:-2 ~AT142@11:-3
+trung | NV163.dung.nt@.4 TP014.ngu.nguu@-.3^zz | Ông phải vỗ vai ba lần. Bi mở mắt ra, hỏi: "Tới bến rồi hả bác?" Ông ghi vào sổ một dòng, *gạch chân hai lần*. ~AT048@2:-9 ~AT161@8:-6
+can | NV163.noi.nn | {HLV} Nhịp tim... năm mươi hai? Người ta đứng yên còn cao hơn thế!
+can | TP014.dung.bn | Bi hỏi năm mươi hai là cao hay thấp ạ. Ông bảo con rùa thì cao hơn em một tí. Bi gật gù: "*Con rùa sống lâu lắm đấy ạ.*" ~AT443@10:-6
+trung | DC364@.4*1.5 TP014.an.sm@-.4 | Vòng hai. Ăn trên vũ trụ. Bún đóng túi, hút bằng ống. Người thì sặc, người thì phun. Bi thì *hút một hơi*, rồi hỏi còn vị mắm tôm không. ~AT436@6:-4 ~AT237@9:-9
+can | NV163.noi.nt | {HLV} Không có mắm tôm trên vũ trụ. Mở nắp ra là cả tàu phải nhảy dù.
+trung! | TP014.BK243.bn@-.2/.6 NV165.nhay.so@.9,-.4/.5 | Vòng ba. Sửa máy khi đang lộn ngược. Ai cũng rơi cờ lê, máu dồn lên mặt. Bi thì quen rồi. Ở nhà Bi *toàn ngủ kiểu thò đầu xuống đất*. ~AT429@4:-5 ~AT430@6:-3
+can | TP014.noi.bt | Bi vặn xong con ốc cuối cùng, ngáp, rồi hỏi: "Con ốc này *thừa* ạ?" Hóa ra cả ba mươi năm nay người ta vẫn lắp thừa một con. ~AT429@.6:-5 ~AT446@9:-6
+trung! | DC365@.4*1.4 TP014.dung.bn@-.5 *chop | Vòng bốn là vòng khó nhất. Nửa đêm, đang ngủ, còi báo động hú lên. Đèn đỏ chớp. Loa hét: "Tên lửa gặp sự cố! *Tên lửa gặp sự cố!*" ~AT467@4:-1 ~AT446@5:-3
+trung! | NV165.chay.so@.2 *chop *bui | Cả phòng nhảy dựng lên. Người mặc nhầm áo. Người bấm nhầm nút. Người chạy ra ngoài, rồi nhớ ra *đang ở ngoài vũ trụ thì chạy đi đâu*. ~AT467@.3:-4 ~AT182@2:-5
+can | TP014.dung.bn^zz | Bi mở một mắt. Bi nghe tiếng còi. Bi nghĩ một lúc. Bi hỏi: "*Tới giờ cơm chưa ạ?*" ~AT141@.4:-5 +.5s
+can | NV163.dung.nn | Huấn luyện viên đánh rơi cái bút. Ba mươi năm làm nghề, ông đi tìm đúng một câu như thế. Bình tĩnh. Rõ ràng. *Có mục tiêu.* ~AT430@2:-5 ~AT462@10:-5
+trung | NV165.dung.xiu@.3 TP014.di.bn@-.6 | Hóa ra còi chỉ là còi thử. Bi đi ra nhà ăn, ngồi vào bàn, đợi. Người khác thì ngày mai xin về. Có người bảo: "Tôi *thua một cái bụng đói*." ~AT053@3:-9 ~AT438@11:-7
+== CHỊ LAM RUN TAY
+# lang NH111
+BC181~chieu trung | NV164.dung.th@.4 TP014.dung.bt@-.4 NV165.vay.buon@1.4,-.8 | Một nghìn người còn một trăm. Một trăm còn mười. Mười còn hai. Hai người cuối cùng là chị Lam, và *thằng bé mang gối*. ~AT461@7:-6
+can | NV165.dung.buon | Tối nào cũng có người xếp va li. Họ bắt tay chị Lam: "Cố lên nhé." Họ bắt tay Bi: "Ngủ ngon nhé." Họ *nói thật lòng cả hai câu*. ~AT456@3:-10
+can | NV164.dung.tinh | Chị Lam giỏi lắm. Chị thuộc cả trăm cái nút. Chị nhắm mắt cũng tháo được cái động cơ. Chị chỉ có *một điều dở*. ~AT429@5:-7
+trung! | DC365@.5*1.4 NV164.run.so@-.4 | Cứ lúc còi hú là tay chị run. Tay chị run là vì chị sợ. Chị không sợ chết. Chị sợ... *không được bay*. ~AT467@1:-6 ~AT168@4:-6
+can | NV164.noi.buon | {CHI} Năm năm rồi chị thi. Năm nào cũng trượt đúng vòng này.
+can | NV164.noi.buon | {CHI} Chị muốn quá. Muốn tới mức chị không thở được.
+trung | TP014.ngoi.bt@-.4 NV164.ngoi.buon@.4 *khuya | Bi thì không biết khuyên ai bao giờ. Bi chỉ biết mỗi một việc. Bi vỗ vỗ xuống sàn, bảo: "Chị nằm xuống đây. *Em dạy chị ngủ.*" ~AT048@7:-9
+can | NV164.noi.nt | {CHI} Ngủ... mà cũng phải dạy à?
+can | TP014.noi.bn | Bi bảo ngủ dễ lắm. Đừng nghĩ tới trời. Nghĩ tới cái gì gần gần. Nghĩ tới nồi bún của mẹ em. Nó sôi. Nó sôi lăn tăn. *Lục… bục… lục… bục…* ~AT454@9:-9
+can | NV164.nhin.cm | Chị Lam nhắm mắt. Hai cái vai chị từ từ hạ xuống. Tay chị thôi run. Lần đầu tiên từ hồi năm tuổi, chị *thở được một hơi dài*. ~AT439@8:-6
+trung | TP014.ngu.nguu@-.4^zz NV164.dung.cm@.4 | Chị mở mắt ra, định cảm ơn. Thì thầy giáo đã *ngủ mất rồi*. ~AT142@4:-5 ~AT469@6:-12
+trung | NV164.chi.vui@.4 TP014.dung.nn@-.4 DC365@1.3 | Đổi lại, chị dạy Bi các nút. Nút xanh là gió. Nút vàng là đèn. Nút đỏ to nhất thì đừng có đụng. Bi học lơ mơ, nửa ngủ nửa thức. Mà lạ, học thế *lại nhớ rất dai*. ~AT165@4:-7 ~AT165@6:-7
+trung | NV164.chi.vui@.4 TP014.dung.nt@-.4 =Bút_chì@0,.3 | Cứ thế ba tháng. Ngày thì chị học ngủ. Đêm thì Bi học nút. Hai chị em ngồi trên nóc nhà ăn, chia nhau *một túi bún*, hai cái ống hút. ~AT436@9:-8 ~AT110@.4:-17
+can | TP014.noi.nt | Bi hỏi: "Lên đấy có gì mà chị thích thế?" Chị nghĩ mãi. Chị bảo: "Chị muốn xem... *nhà mình nhìn từ xa thì thế nào*." ~AT110@.4:-15 +.4s
+can | NV164.noi.cm | {CHI} Bố chị bảo, nhà chị có cái đèn trước hiên. Đi đâu nhìn thấy đèn là biết đường về.
+# khung NH114
+trung | NV163.dung.tinh@0 =Hợp_đồng@.6*1.3 | Ngày công bố kết quả. Chỉ có một ghế. Huấn luyện viên đọc rất to: "Người được bay... nhịp tim năm mươi hai... *ghế số mười ba!*" ~AT164@1:-6 ~AT462@8:-3
+trung! | TP014.dung.nn@-.4 NV164.votay.vui@.4 *phao | Bi được bay! Cả trung tâm vỗ tay. Chị Lam vỗ tay to nhất. Chị cười, chị xoa đầu Bi. Rồi chị bảo chị *đi rửa mặt một lúc*. ~AT145@.6:-3 ~AT459@9:-9
+can | TP014.dung.bt | Chị đi rửa mặt rất lâu. Lúc chị về, mắt đỏ. Chị bảo tại *xà phòng ở đây cay*. +.5s ~AT443@5:-10
+can | TP014.dung.nt | Bi nhớ ra là ở đây *làm gì có xà phòng*. Người ta rửa tay bằng cồn. Bi không nói. Bi thấy trong bụng có cái gì nằng nặng. ~AT111@.4:-16
+== ĐÊM KHÔNG NGỦ ĐƯỢC
+# lang NH111
+BE~toi rong | ME.dung.tinh@-.6 BO.dung.th@.1 MI.dung.buon@.7 | Ở nhà, cả nhà chuẩn bị cho Bi. Mẹ đóng ba trăm sáu mươi lăm túi bún. Bố cho mượn cái cờ lê mười. Đi một chuyến là *đúng một năm*. ~AT160@6:-8 ~AT429@9:-7
+can | TR.noi.gao^song | {TR} Loa! Loa! Xã ta có người bay lên trời! Đề nghị bà con tối nay không phơi quần áo!
+can | ME.noi.cm | {ME} Lên đấy có lạnh thì mặc áo vào. Đừng có ngủ mà đạp chăn ra.
+can | ME.dung.buon | Trên đấy *làm gì có dưới mà đạp xuống*. Mẹ biết. Mẹ vẫn dặn. Mẹ gấp cái chăn mỏng của Bi làm tư, mở ra, rồi gấp lại. ~AT457@9:-9
+can | MI.dung.buon | Mít thì ngồi ở góc nhà, đếm trên đầu ngón tay. Mít đếm xong thì hỏi: "Một năm là *bao nhiêu lần đi ngủ* hả anh?" ~AT438@8:-9
+can | MI.noi.buon | {MI} Tối em đi ngủ, ai ngáy cho em nghe?
+can | BI.dung.buon | Bi định đùa một câu. Mà Bi *không nghĩ ra câu nào*. ~AT443@.6:-16
+PN~dem trung | BIN.ngoi.buon@0 *khuya | Đêm trước ngày phóng, Bi nằm xuống. Bi nhắm mắt lại. Bi đợi. Mười giờ. Mười một giờ. Một giờ. *Bi vẫn thức.* ~AT471@4:-9 ~AT471@6:-9 ~AT471@8:-8
+can | BIN.dung.so | Bi hoảng quá. Từ bé tới giờ có bao giờ thế đâu! Bi nằm nghiêng. Bi nằm sấp. Bi kê đầu xuống đất. *Không ăn thua.* ~AT168@.4:-9 ~AT443@8:-5
+can | BIN.noi.buon | Bi thử nghĩ tới nồi bún của mẹ. Nó sôi. Lục bục. Lục bục. Rồi Bi nghĩ: *một năm nữa mới được ngửi lại*. Thế là Bi tỉnh như sáo. ~AT454@3:-10
+trung | BIN.nhin.buon@-.4 MIN.ngu.nguu@.4^zz | Bi nằm nghe. Tiếng bố ho. Tiếng mẹ tắt đèn bếp. Tiếng Mít nghiến răng. Tiếng Tương gãi tai. Trước giờ Bi có nghe thấy đâu. Vì cứ nghe là *Bi ngủ mất*. ~AT440@2:-12 ~AT472@4:-12
+can | BIN.dung.nn^hoi | Lúc ấy Bi mới hiểu. Bi ngủ được ở mọi nơi, không phải vì Bi giỏi. Mà vì ở đâu Bi cũng biết... *cả nhà đang ở gần*. +.7s ~AT459@8:-8
+== MƯỜI, CHÍN, TÁM
+# khung NH112
+BC183~sang rong+ | NV084@.3,-2.4 NV163.dung.tinh@-1 | Bãi phóng, lúc mặt trời mọc. Tên lửa cao bằng ba cái đình chồng lên nhau. Cả xã ra xem. Bác bán kem *bán được từ năm giờ sáng*. ~AT411@.4:-4 ~AT193@9:-8
+can | HX.noi.nt | {HX} Nó mà ngáy trên đấy thì tôi ở dưới này có được yên không?
+BC182 trung | TP014.ngoi.so@0 DC365@.9*1.2 | Trong khoang, Bi thắt dây an toàn. Tim Bi đập thình thịch. Đồng hồ hiện lên: *một trăm bốn mươi*. Huấn luyện viên gõ gõ vào màn hình. ~AT168@3:-2 ~AT467@8:-6
+can | NV163.noi.nn | {HLV} Bi! Tim em làm sao thế? Ngủ đi em!
+can | TP014.noi.so | Cả đời Bi, lần đầu tiên có người lớn *van xin Bi ngủ*. Mà Bi thì không ngủ được. ~AT443@6:-6
+can | TP014.nhin.buon | Bi nhìn qua ô cửa tròn. Bi thấy mẹ. Bi thấy bố kiệu Mít trên vai. Và ở tít ngoài hàng rào, có một người đứng một mình, tay cầm *cái máy bay giấy*. ~AT063@9:-8
+BC183~sang can | NV164.dung.cm | Chị Lam đang cười. Chị vẫy tay chào Bi. Rồi chị phóng cái máy bay giấy lên. Nó bay được mười mét. *Nó rơi xuống ngay chân tên lửa.* ~AT473@6:-2 ~AT443@10:-9
+can | TP014.dung.buon | Bi nhìn cái máy bay giấy nằm trên nền xi măng. Nó bé xíu. Hai mươi năm rồi, *nó mới tới gần được từng ấy*. ~AT111@.4:-14
+BC182 trung! | TP014.dung.tinh@0 *chop | Mười! Chín! Tám! Bi nhìn cả trăm cái nút. Chị dạy rồi. Xanh là gió. Vàng là đèn. Còn cái nút ghi chữ "KHOAN", chị bảo... *chỉ bấm khi thật cần*. ~AT247@.3:-2 ~AT445@4:-6
+can! | TP014.nem.gao | Bảy! Sáu! Năm! *Bụp!* ~AT472@2.4:1 !!KHOAN!
+rong | NV163.lui.nn@-.4 NV165.lui.nn@.6 | Im lặng. Cả bãi phóng im lặng. Cửa khoang từ từ mở ra. Một thằng bé mặc đồ phi hành đi xuống, *kéo lê cái gối*. ~AT149@5:-3 ~AT053@8:-7
+can | NV163.noi.nn | {HLV} Bi! Em đi đâu đấy? Em quên cái gì à?
+can | TP014.noi.tinh | Bi quay lại, gật đầu: "Dạ. Em *để quên một người* ạ." +.4s ~AT459@5:-7
+BC183~sang trung | TP014.noi.cm@-.4 NV164.dung.nn@.4 | Bi đi thẳng ra hàng rào. Bi nhặt cái máy bay giấy, phủi bụi, đưa cho chị. Bi bảo: "Chị ơi. *Ghế của chị đấy.*" +.6s ~AT110@.4:-13
+can | NV164.noi.so | {CHI} Không được đâu. Chị... tay chị run. Em biết mà.
+can | NV164.noi.buon | {CHI} Với lại em cũng muốn đi mà. Em thắng chị cơ mà.
+can | TP014.noi.cm | Bi gãi đầu: "Em muốn đi một tí. Chị muốn đi *cả đời*. Em ngủ dậy là em hết tiếc." ~AT443@8:-9
+can | TP014.noi.tinh | Bi bảo: "Chị cứ run. Em ngồi ở dưới này. Em *ngồi nghe máy*. Chị run thì chị gọi em." ~AT459@8:-6
+can | NV163.noi.gi | {HLV} Không được! Quy định là... Nhịp tim cô ấy... Này!
+can | ME.noi.gao^song | {ME} Quy định gì! Nghe con tôi nói đi! Nó tỉnh cả đêm mới nghĩ ra đấy!
+trung! | NV164.ngoi.so@-.2 DC365@.8*1.2 *chop | Đếm lại từ đầu! Mười! Chín! Chị Lam ngồi trong ghế. Hai tay chị run bần bật. Tim một trăm sáu mươi. Huấn luyện viên đưa tay lên *định hủy*. ~AT247@1.4:-2 ~AT168@5:-3 ~AT467@7:-5
+BC184~sang can | TP014.noi.bn | Rồi trong tai nghe của chị có một giọng nói. Đều đều. Trầm trầm. Hơi ngái ngủ: "Chị ơi. Nhà em có nồi bún. Nó đang sôi. *Lục… bục… lục… bục…*" ~AT468@1:-6 ~AT454@11:-9
+BC182 can | NV164.dung.cm | Một trăm bốn mươi. Một trăm. Tám mươi. Chị nhắm mắt lại. *Năm mươi hai.* ~AT471@2:-9 ~AT471@4:-9 ~AT165@6:-4 +.4s
+# giai NH115
+BC183~sang rong! | HU118@0*1.5 *rung *bui | Ba! Hai! Một! *PHÓNG!* Mặt đất gầm lên! Lửa phụt ra như một mặt trời thứ hai! Tên lửa nhấc mình, chậm, rồi nhanh, rồi thành *một ngôi sao ban ngày*! ~AT247@.2:-3 ~AT411@3:-2 ~AT183@3.4:0 ~AT179@6:-1 !!PHÓNG!
+rong | NV084@0,-2.2 NV163.khoc.sm@-.9 *phao | Cả xã hò reo. Huấn luyện viên khóc. Còn thằng bé ngồi bên bộ đàm thì thở ra một hơi, rồi... +.3s *khò…* ~AT145@.4:-3 ~AT142@9:-2
+== MỖI ĐÊM MỘT CUỘC GỌI
+# ket NH110
+BC184~dem trung | TP014.ngoi.bn@0 *khuya | Từ đó, tối nào Bi cũng ngồi ở phòng trực. Chín giờ là bộ đàm kêu rè rè. Có hôm chị kể chuyện trên trời. Có hôm Bi kể *chuyện con Tương ăn vụng*. ~AT468@6:-5 ~AT412@.4:-6
+can | NV164.noi.vui | {CHI} Phòng trực ơi! Hôm nay chị bay qua đầu em ba lần đấy! Có thấy không?
+can | TP014.noi.bn | Bi bảo: "Có ạ. Lần thứ hai chị *bay hơi lệch*." ~AT468@.4:-9
+BC182 trung | NV164.BK243.vui@0/.5 HU119@.9/.6 | Chị bảo trên này một ngày thấy *mười sáu lần mặt trời mọc*. Bi bảo thế thì ngủ kiểu gì, đang ngủ lại phải dậy ăn sáng mười sáu bữa. ~AT249@.4:-10 ~AT143@9:-9
+trung | MI.noi.sm@-.4 TP014.ngoi.bt@.4 | Mít cũng hay tới ngồi ké. Mít hỏi: "Chị ơi, trên đấy có gặp ông trăng không?" Chị bảo có. Ông trăng *hỏi thăm Mít đã đánh răng chưa*. ~AT468@.4:-9 ~AT469@11:-7
+BC184~dem can | TP014.dung.nt | Có hôm chẳng ai có chuyện gì. Hai chị em cứ bật máy để đấy, *nghe nhau thở*. Thế cũng là gọi điện. ~AT412@.4:-6 ~AT439@6:-11
+# gay NH114
+BC182 trung! | NV164.dung.so@0 *chop | Rồi một đêm, đèn đỏ. Còi hú. Lần này không phải thi. Trong khoang tối om, *không khí đang mỏng dần*. ~AT467@2:-1 ~AT472@6:-3 ~AT131@.4:-13
+can | NV164.noi.so | {CHI} Bi! Bi ơi! Chị không thấy gì hết! Tay chị... tay chị...
+BC184~dem trung | TP014.lui.so@0 *chop | Bi bật dậy. Ở trung tâm lúc ấy không có ai, chỉ có Bi. Huấn luyện viên ở cách đó hai mươi cây số. Tim Bi *cũng bắt đầu chạy*. ~AT168@6:-3 ~AT053@1:-9
+can | TP014.dung.tinh | Bi hít một hơi. Bi nhìn xuống. Chị dạy rồi. Dạy lúc nửa ngủ nửa thức. *Xanh là gió. Vàng là đèn.* ~AT439@1:-6 ~AT459@7:-7
+can | TP014.noi.bn | Bi ghé sát vào máy. Bi hỏi, giọng y như mọi ngày: "Chị ơi. *Tới giờ cơm chưa ạ?*" +.6s ~AT468@2:-7
+BC182 can | NV164.dung.nn | Trong bóng tối, chị Lam sững lại. Rồi chị... *phì cười*. Giữa vũ trụ. Một mình. Chị cười ra nước mắt. ~AT469@5:-10
+can | NV164.noi.cm | {CHI} Chưa. Chưa tới. Nút nào hả em?
+BC184~dem can | TP014.noi.tinh | "Nút xanh trước chị ạ. Bên trái, hàng thứ ba. Từ từ. *Vội là bấm nhầm sang quạt máy đấy.*" ~AT468@.3:-8
+can | NV164.noi.tinh | {CHI} Xanh. Bên trái. Hàng ba. Chị thấy rồi.
+BC182 trung! | DC365@.4*1.4 NV164.dung.vui@-.5 *lapl | Tạch. Gió về! Tạch. *Đèn sáng!* Còi im bặt. Chị Lam ngồi thụp xuống sàn, ôm lấy cái bộ đàm như ôm một người. ~AT472@.1:-1 ~AT021@.6:-8 ~AT472@1.8:-1 ~AT181@3:-7
+BC184~dem can | TP014.dung.xiu | Ở dưới này, Bi cũng ngồi thụp xuống. Áo ướt đẫm. Hóa ra bình tĩnh không phải là không sợ. Là *sợ mà vẫn nói chậm*. +.5s ~AT439@.6:-6 ~AT459@8:-7
+BC183~chieu rong! | NV164.chay.vui@.3 TP014.dung.nn@-.6 NV084@0,-2.4 *phao | Một năm sau, tên lửa hạ cánh. Chị Lam bước ra. Chị chạy qua huấn luyện viên. Chạy qua ông chủ tịch. Chạy qua *cả đội kèn đồng*. ~AT411@.4:-7 ~AT462@7:-4
+can | NV164.noi.vui | {CHI} Phòng trực đâu rồi? Phòng trực của tôi đâu rồi?
+BC184~toi trung | TP014.ngu.nguu@-.3^zz NV164.dung.cm@.5 | Bi đang ngủ gục trên bàn trực, một tay vẫn đặt trên cái bộ đàm. Chị không gọi. Chị cởi áo khoác, *đắp lên cho Bi*. +.5s ~AT142@.4:-9 ~AT457@9:-8
+can | NV164.noi.cm | {CHI} Nhà mình nhìn từ xa... có một cái đèn không bao giờ tắt em ạ.
+BC181~sang rong | TP014.ngoi.th@-1 NV165.ngu.nguu@.3^zz NV163.dung.tinh@1.5 | Từ đó trung tâm mở thêm một môn. Môn này do Bi dạy. Hai mươi học viên giỏi nhất nước, *nằm thẳng hàng*, đắp chăn. ~AT142@6:-5
+can | TP014.noi.th | Bi đi giữa hai hàng, tay chắp sau lưng, nghiêm nghị: "Em kia. Nghĩ tới nồi bún của em đi. *Lửa nhỏ thôi.*" ~AT053@1:-8 ~AT443@9:-6
+can | NV163.noi.tinh | {HLV} Trật tự! Ai còn thức? Ai còn thức giơ tay lên!
+PN~dem trung | BIN.ngu.nguu@-.35^zz MIN.dung.cm@.4 | Còn Mít, tối nào cũng nằm nghe anh ngáy. Mít bảo có người bay lên, có người ngồi lại nghe máy. Còn em, *em nghe cái máy này là đủ*. ~AT142@.4:-6 ~AT020@3:-14
+can | MIN.dung.nguu^zz | Khò. +.3s Khò. ~AT142@.1:-6
+SN~chieu trung | BI.vay.vui@-.4 NV164.vay.vui@.5 | [[ket:PHIM DÀI: NẾU BI… THÌ]] Bạn từng nhường cho ai một thứ mà mình cũng rất muốn chưa? Kể cho Bi nghe với. Đăng ký kênh, rồi xem tiếp phim bên cạnh nhé. +7s

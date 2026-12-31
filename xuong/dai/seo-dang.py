@@ -7,7 +7,9 @@ DS = {'ten': 'Nếu Bi… Thì… | Phim hoạt hình 3D hài hước dài 10 ph
 THEM = ['phim hoạt hình hài hước', 'hoạt hình 3d hài', 'phim hoạt hình dài', 'phim hoạt hình việt nam', 'phim hoạt hình hay', 'nếu thì']
 dai = lambda s: len(s.encode('utf-16-le')) // 2
 for i, n in enumerate(sys.argv[3:]):
-    f = G / f'phim-{n}/seo.json'; d = json.loads(f.read_text('utf8')); t = d['tieu_de'].split(' Phim Hài 3D')[0].split(' | ')[0].strip()
+    f = G / f'phim-{n}/seo.json'
+    if not f.exists(): print(n, 'chưa dựng'); continue
+    d = json.loads(f.read_text('utf8')); t = d['tieu_de'].split(' Phim Hài 3D')[0].split(' | ')[0].strip()
     for duoi in (' | Phim Hoạt Hình 3D Hài Hước', ' | Hoạt Hình 3D Hài Hước', ' | Hoạt Hình 3D Hài'):
         if dai(t + duoi) <= 98: d['tieu_de'] = t + duoi; break
     else: raise SystemExit(f'{n}: tiêu đề dài quá')
