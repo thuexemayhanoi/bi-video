@@ -15,7 +15,7 @@
 
 Tên đầy đủ của từng mã: [danh-muc.json](danh-muc.json).
 
-## Kho phim dài: thêm 1.768 món cho 100 phim 16:9
+## Kho phim dài: thêm 1.856 món cho 100 phim 16:9
 
 Danh sách và điểm từng món: [danh-muc-dai.json](danh-muc-dai.json), [qa-dai.csv](qa-dai.csv), hoặc trang "Tài sản mới" trong [file Excel](../phim-dai/BI_DEN_ROI_100_PHIM_DAI.xlsx). Tên không trùng với kho cũ.
 
@@ -29,8 +29,10 @@ Danh sách và điểm từng món: [danh-muc-dai.json](danh-muc-dai.json), [qa-
 | Năng lực (skill) | NL001–103 | 103 | 8,2 | [1](bang/dai-NL-1.jpg) |
 | Hiệu ứng | HU048–253 | 206 | 8,4 | [1](bang/dai-HU-1.jpg) · [2](bang/dai-HU-2.jpg) |
 | Động tác, máy quay, khung chữ | BK181–325 | 145 | 8,2 | [1](bang/dai-BK-1.jpg) · [2](bang/dai-BK-2.jpg) |
-| Tiếng | AT169–393 | 225 | 8,0 | [tệp](am/dai) |
-| Nhạc | NH001–109 | 109 | 8,0 | [tệp](am/dai) |
+| Tiếng | AT169–473 | 305 | 8,0 | [tệp](am/dai) |
+| Nhạc | NH001–117 | 117 | 8,0 | [tệp](am/dai) |
+
+AT394–473 (80 tiếng) và NH110–117 (8 bài nhạc tình huống) là phần bổ sung khi làm lô 2.
 
 Điểm hình do Claude chấm bằng mắt trên ảnh mẫu. Điểm tiếng và nhạc là điểm máy, tối đa 8, vì **chưa có người nghe**. Máy đo độ lớn, đỉnh, lặng đầu, cân hai tai, mối nối vòng, độ giống nhau giữa các bản, và cho một mô hình nghe thử xem có nhận ra đúng loại tiếng không.
 

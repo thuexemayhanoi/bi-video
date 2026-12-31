@@ -52,6 +52,9 @@ for l in range(1,11):
         add('K',f'Nhạc chủ đề phim {n}: {I[n][9].capitalize()}',False,n,None,l)
 assert len({r[0] for r in rows})==len(rows) and not {r[0] for r in rows}&set(KHO)
 assert len({r[1].lower() for r in rows})==len(rows)
+# món bổ sung khi làm lô 2 (chỉ có tiếng và nhạc): bo-sung.json gồm [mã, tên, loại, lô, dùng cho]
+rows+=[[m,t,l,'Dùng chung',d,'Bắt buộc',lo_,'Chưa dựng'] for m,t,l,lo_,d in json.load(open('bo-sung.json',encoding='utf8'))]
+assert len({r[0] for r in rows})==len(rows) and len({r[1].lower() for r in rows})==len(rows)
 lai=collections.defaultdict(list)
 for n in sorted(F):
     for m in dict.fromkeys(F[n]['lai']): lai[m].append(n)

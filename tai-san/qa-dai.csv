@@ -224,6 +224,86 @@ AT390,Âm thanh,Tiếng Tương ra lệnh,30,Bắt buộc,8.0,máy đo; chưa c�
 AT391,Âm thanh,Tiếng thì thầm chồng lớp,5,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT391.ogg
 AT392,Âm thanh,Tiếng nước rỉ dưới đất,5,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT392.ogg
 AT393,Âm thanh,Tiếng muỗi nói giọng chua,5,Đa dạng,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT393.ogg
+AT394,Âm thanh,Nền xưởng máy giữa đêm,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT394.ogg
+AT395,Âm thanh,Nền bãi thi huyện có loa,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT395.ogg
+AT396,Âm thanh,Nền tiệm sửa phép,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT396.ogg
+AT397,Âm thanh,Nền phiên xử rì rầm,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT397.ogg
+AT398,Âm thanh,Nền siêu thị,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT398.ogg
+AT399,Âm thanh,Nền ngã tư mọi thời đại,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT399.ogg
+AT400,Âm thanh,Nền trong vết rách thời gian,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT400.ogg
+AT401,Âm thanh,Nền quán ăn đêm,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT401.ogg
+AT402,Âm thanh,Nền đường làng sương đêm,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT402.ogg
+AT403,Âm thanh,Nền làng trong ký ức,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT403.ogg
+AT404,Âm thanh,Nền trong bát bún nóng,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT404.ogg
+AT405,Âm thanh,Nền cánh rừng cỏ,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT405.ogg
+AT406,Âm thanh,Nền cung điện tổ kiến,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT406.ogg
+AT407,Âm thanh,Nền Mặt Trăng yên ắng,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT407.ogg
+AT408,Âm thanh,Nền dòng sông và đá lăn,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT408.ogg
+AT409,Âm thanh,Nền trung tâm phi hành,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT409.ogg
+AT410,Âm thanh,Nền khoang tên lửa,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT410.ogg
+AT411,Âm thanh,Nền bãi phóng bình minh,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT411.ogg
+AT412,Âm thanh,Nền phòng trực bộ đàm đêm,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT412.ogg
+AT413,Âm thanh,Nền ngã tư trên trời,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT413.ogg
+AT414,Âm thanh,Nền trong cơn lốc,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT414.ogg
+AT415,Âm thanh,Nền nhà kính trồng rau,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT415.ogg
+AT416,Âm thanh,Nền tiệc trăm mâm,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT416.ogg
+AT417,Âm thanh,Nền tửu lầu,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT417.ogg
+AT418,Âm thanh,Nền bếp trong tai con muỗi,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT418.ogg
+AT419,Âm thanh,Nền thành phố trong mũ,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT419.ogg
+AT420,Âm thanh,Nền hậu trường sân khấu,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT420.ogg
+AT421,Âm thanh,Nền chợ dưới bụng khủng long,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT421.ogg
+AT422,Âm thanh,Nền làng nắng hạn,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT422.ogg
+AT423,Âm thanh,Nền rừng non nhiều chim,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT423.ogg
+AT424,Âm thanh,Nền trước cửa nhà ngày dài,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT424.ogg
+AT425,Âm thanh,Nền phòng thi im phăng phắc,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT425.ogg
+AT426,Âm thanh,Nền phố robot,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT426.ogg
+AT427,Âm thanh,Nền phố bảy giờ sáng,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT427.ogg
+AT428,Âm thanh,Nền bưu điện làng,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT428.ogg
+AT429,Âm thanh,Tiếng vặn cờ lê cóc cách,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT429.ogg
+AT430,Âm thanh,Tiếng ốc vít rơi leng keng,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT430.ogg
+AT431,Âm thanh,Tiếng kéo phéc mơ tuya,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT431.ogg
+AT432,Âm thanh,Tiếng chuông xe đạp kính coong,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT432.ogg
+AT433,Âm thanh,Tiếng còi ô tô bóp bóp,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT433.ogg
+AT434,Âm thanh,Tiếng chuông đồng hồ điểm giờ,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT434.ogg
+AT435,Âm thanh,Tiếng rót nước,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT435.ogg
+AT436,Âm thanh,Tiếng uống nước ừng ực,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT436.ogg
+AT437,Âm thanh,Tiếng nhai rau ráu,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT437.ogg
+AT438,Âm thanh,Tiếng thở dài,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT438.ogg
+AT439,Âm thanh,Tiếng thở phào nhẹ nhõm,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT439.ogg
+AT440,Âm thanh,Tiếng hắng giọng,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT440.ogg
+AT441,Âm thanh,Tiếng nấc cụt,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT441.ogg
+AT442,Âm thanh,Tiếng dế kêu lúc im phắc,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT442.ogg
+AT443,Âm thanh,Tiếng kèn xịt thất vọng,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT443.ogg
+AT444,Âm thanh,Tiếng trống chốt câu đùa,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT444.ogg
+AT445,Âm thanh,Tiếng dâng lên hồi hộp,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT445.ogg
+AT446,Âm thanh,Tiếng hụp xuống trầm,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT446.ogg
+AT447,Âm thanh,Tiếng kính vỡ loảng xoảng,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT447.ogg
+AT448,Âm thanh,Tiếng gỗ gãy rắc,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT448.ogg
+AT449,Âm thanh,Tiếng cửa sắt kéo rầm,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT449.ogg
+AT450,Âm thanh,Tiếng dây thun bật tưng,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT450.ogg
+AT451,Âm thanh,Tiếng bong bóng nổ bép,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT451.ogg
+AT452,Âm thanh,Tiếng xẹp lốp xì hơi,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT452.ogg
+AT453,Âm thanh,Tiếng bơm xe phì phò,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT453.ogg
+AT454,Âm thanh,Tiếng nồi nước sôi reo,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT454.ogg
+AT455,Âm thanh,Tiếng thìa khuấy cốc,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT455.ogg
+AT456,Âm thanh,Tiếng xé giấy,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT456.ogg
+AT457,Âm thanh,Tiếng chuông gió ký ức,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT457.ogg
+AT458,Âm thanh,Tiếng đàn tranh lướt lên,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT458.ogg
+AT459,Âm thanh,Tiếng sáo ngắn bâng khuâng,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT459.ogg
+AT460,Âm thanh,Tiếng chiêng mở trận,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT460.ogg
+AT461,Âm thanh,Tiếng trống dồn trước trận,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT461.ogg
+AT462,Âm thanh,Tiếng kèn báo thắng ngắn,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT462.ogg
+AT463,Âm thanh,Tiếng đàn chim vỗ cánh,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT463.ogg
+AT464,Âm thanh,Tiếng nước rơi tõm,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT464.ogg
+AT465,Âm thanh,Tiếng đá lăn xuống dốc,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT465.ogg
+AT466,Âm thanh,Tiếng bước chân sắt,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT466.ogg
+AT467,Âm thanh,Tiếng máy đo bíp dồn dập,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT467.ogg
+AT468,Âm thanh,Tiếng bộ đàm xẹt tắt,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT468.ogg
+AT469,Âm thanh,Tiếng trẻ con cười khúc khích,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT469.ogg
+AT470,Âm thanh,Tiếng cả đám suỵt,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT470.ogg
+AT471,Âm thanh,Tiếng gõ mõ cốc cốc,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT471.ogg
+AT472,Âm thanh,Tiếng cầu dao sập tối om,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT472.ogg
+AT473,Âm thanh,Tiếng phi cơ giấy lướt,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/AT473.ogg
 BC087,Bối cảnh,Toàn cảnh làng và thị trấn từ trên cao,chung,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC087.webp
 BC088,Bối cảnh,Bờ đê và cánh đồng mùa lũ,chung,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC088.webp
 BC089,Bối cảnh,Trường quay truyền hình huyện,chung,Bắt buộc,9.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/BC089.webp
@@ -1328,6 +1408,14 @@ NH106,Bài nhạc,Nhạc chủ đề phim 78: Ngủ 100 năm,78,Đa dạng,8.0,m
 NH107,Bài nhạc,Nhạc chủ đề phim 89: Trời hôm nay đẹp nhỉ,89,Đa dạng,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/NH107.ogg
 NH108,Bài nhạc,Nhạc chủ đề phim 30: Ai dắt ai?,30,Đa dạng,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/NH108.ogg
 NH109,Bài nhạc,Nhạc chủ đề phim 5: Muỗi nói xấu bi,5,Đa dạng,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/NH109.ogg
+NH110,Bài nhạc,Nhạc đoàn tụ ấm áp,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/NH110.ogg
+NH111,Bài nhạc,Nhạc lắng lòng đàn bầu,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/NH111.ogg
+NH112,Bài nhạc,Nhạc hồi hộp chờ kết quả,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/NH112.ogg
+NH113,Bài nhạc,Nhạc rượt đuổi dồn dập,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/NH113.ogg
+NH114,Bài nhạc,Nhạc rình rập lén lút,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/NH114.ogg
+NH115,Bài nhạc,Nhạc hào hùng cả làng,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/NH115.ogg
+NH116,Bài nhạc,Nhạc nhàn nhã buổi trưa,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/NH116.ogg
+NH117,Bài nhạc,Nhạc tình huống ngớ ngẩn,chung,Bắt buộc,8.0,máy đo; chưa có người nghe,ĐẠT,tai-san/am/dai/NH117.ogg
 NL001,Năng lực,Mặc áo nào điều khiển người đó,51,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL001.webp
 NL002,Năng lực,"Vươn tay, bám tường kiểu nhầy",51,Bắt buộc,8.0,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL002.webp
 NL003,Năng lực,Bám tường và nhả tơ bún,12,Bắt buộc,7.5,mắt + máy đo,ĐẠT,tai-san/anh-mau/NL003.webp

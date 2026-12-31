@@ -30,7 +30,7 @@ can | ME.noi.gi | {ME} Câu nói của mẹ.
 ```
 
 - Bối cảnh: mã hai ba chữ (SN, QB, LH, DL, PC…) hoặc `BCxxx`; sau dấu `~` là trời: sang trua chieu toi dem bao.
-- Góc máy: rong trung can thap cao xa nghieng; thêm `!` để máy động mạnh hơn.
+- Góc máy: rong trung can gan thap cao xa nghieng; thêm `!` để máy động mạnh hơn. `gan` là cận nửa trên của con vật hay món đồ, dùng khi cảnh không có người (`can` chỉ cận mặt người).
 - Món trong khung: `VAI.động_tác.nét_mặt@x,z/y*cỡ`, đạo cụ `DCxxx` hoặc `=Tên_đồ`, con vật `%Tên`, hiệu ứng `HUxxx`, `NLxxx`, `SVxxx`, `BKxxx`.
 - `{VAI}` ở đầu lời là câu do vai đó nói. `~ATxxx@giây:dB` là tiếng động. `!!CHỮ TO` là chữ bật giữa khung.
 - Thẻ: `[[so:tên/số/nghĩa/Nguồn: …]]` cho số liệu có nguồn, `[[nhac:…]]` cho lời nhắc an toàn, `[[nhan:…]]` cho nhãn AI, `[[ket:…]]` cho màn kết 7 giây chừa chỗ gắn màn hình kết thúc.

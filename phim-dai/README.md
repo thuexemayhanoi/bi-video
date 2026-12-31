@@ -1,7 +1,7 @@
 # 100 phim dài "Nếu Bi… Thì…" (16:9, 12–18 phút)
 
 - `BI_DEN_ROI_100_PHIM_DAI.xlsx`: 100 chủ đề, thống kê tài sản, thứ tự làm theo 10 lô, nguồn số liệu và lưu ý bản quyền.
-- Cả 1.768 món mới đã dựng xong và chấm QA, thấp nhất 7/10. Ảnh mẫu và tệp tiếng nằm ở `../tai-san` (xem [README](../tai-san/README.md)).
+- Cả 1.856 món mới (gồm 88 tiếng và nhạc bổ sung ở lô 2) đã dựng xong và chấm QA, thấp nhất 7/10. Ảnh mẫu và tệp tiếng nằm ở `../tai-san` (xem [README](../tai-san/README.md)).
 - `phim-XXX/`: mỗi phim một thư mục, gồm `kich-ban.txt`, và khi dựng xong thì có `phu-de.srt`, `thumbnail.jpg`, `seo.json`.
 - [TIEN-DO.md](TIEN-DO.md): phim nào đã xong.
 - Cách viết kịch bản và dựng phim: [xuong/dai](../xuong/dai/README.md).
