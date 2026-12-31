@@ -29,7 +29,7 @@ can | BO.noi.sm | {BO} Để anh đi mượn cái chảo của đình.
 trung | BI.ngoi.so@0 DC387@.6*1 | Bi ôm chặt quả trứng. Bi bảo mẹ cho con *ấp thử một đêm*. Bi quấn chăn cho nó. Bi ngồi lên trên. Và Bi, đương nhiên, ngủ quên. ~AT439@1:-9 ~AT142@11:-7
 trung | MI.dung.nt@.5^tre=.66 BI.ngu.vui@-.3^zz | Nửa đêm Mít dậy uống nước, thấy anh mình ngồi ngủ trên một quả trứng to đùng, miệng còn kêu *cục cục*. Mít nghĩ một lúc. Mít đi ngủ tiếp. ~AT141@.6:-10 ~AT443@10:-6
 PN~sang trung! | SV046@0*1.3 *lapl | *Rắc.* Sáng ra có cái gì ươn ướt liếm vào mũi Bi. ~AT448@.2:-1 ~AT464@3:-6 ~AT076@1.6:-12
-can | SV046@0*1.8 | Một con khủng long. Bé bằng con mèo. Trên đầu còn đội nửa cái vỏ trứng. Nó nhìn Bi. Nó kêu một tiếng. Bi *dịch được ngay*. ~AT167@6:-6 ~AT261@8:-14
+gan | SV046@0 | Một con khủng long. Bé bằng con mèo. Trên đầu còn đội nửa cái vỏ trứng. Nó nhìn Bi. Nó kêu một tiếng. Bi *dịch được ngay*. ~AT167@6:-6 ~AT261@8:-14
 can | BI.noi.nn | Bi quay sang mẹ: "Mẹ ơi. Nó gọi con là... *mẹ*." +.3s ~AT443@4:-5
 can | ME.dung.xiu | Mẹ ngồi phịch xuống. Mẹ chưa kịp già đã *lên chức bà*. ~AT139@.6:-6 ~AT444@5:-6
 trung | MI.dung.vui@-.4^tre=.66 SV046@.4*1.1 | Mít đặt tên cho nó là *Su Su*. Vì nó xanh, và vì nó sần sùi. Bố bảo tên ấy hay. Ăn vào mát. ~AT469@3:-7

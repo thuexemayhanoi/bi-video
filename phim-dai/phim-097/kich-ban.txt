@@ -1,0 +1,158 @@
+phim: 97
+ten: Nếu Bi Đổi Xác Với Tương Thì Tương Được Điểm 10
+tieude: Nếu Bi Đổi Xác Với Tương Thì Tương Được Điểm 10 🐶
+mota: Bi ước được sướng như con Tương. Sáng dậy, Bi nằm trong xác Tương, còn Tương thì đeo cặp đi học. Tương lên bảng làm đúng hết, được chọn đi thi học sinh giỏi. Còn Bi ở nhà canh cổng, và phát hiện ra làm chó một ngày nghĩa là đợi một người, suốt một ngày.
+tukhoa: đổi xác, hoán đổi, chó đi học, nếu bi thì, bi đến rồi, phim hoạt hình 3d, hoạt hình hài hước, chó và chủ, tình bạn, hoạt hình việt nam, phim dài hoạt hình, giả tưởng
+hashtag: #BiDenRoi #NeuBiThi #DoiXac #HoatHinh3D
+ghim: Ai là người hay ngóng giờ bạn về nhất? Kể tên cho Bi nghe với 🐶💚
+bia: CHÓ/ĐIỂM 10
+bia_khung: LH~sang trung | TP028.dung.vui@-.1*1.15 TN.dung.nn@1.4,-1*1.0
+bia_lech: .23
+bia_gan: 1.12
+# mo NH046
+DL~sang rong | TP029.dung.xiu@-.2 *la | [[nhan:Nhân vật tưởng tượng, giọng AI]] Bảy giờ sáng. Trên đường làng có một *con chó đang thở dài*. ~AT438@5:-3 ~AT434@.4:-12
+gan | TP029.dung.buon@0 | Nó đi bằng hai chân sau. Nó lắc đầu. Trông nó như người *vừa quên làm bài tập*. ~AT053@1:-8 ~AT443@6:-7
+trung! | TP028.chay.vui@0 *bui | Còn đằng kia, có một thằng bé. Thằng bé rất vui. Thằng bé đang *đuổi theo một cái xe máy*. ~AT062@5:-3 ~AT138@4:-5
+can | XO.noi.so | {NAM} Ơ kìa cháu ơi! Cháu cần gì cháu nói! Sao cháu lại sủa bác?
+trung | TP029.dung.xiu@-.4 TP028.dung.vui@.5 | Con chó kia là *Bi*. +.3s Còn thằng bé kia là *Tương*. ~AT443@2:-6 ~AT444@5:-5
+==! NẾU BI ĐỔI XÁC VỚI TƯƠNG/THÌ… TƯƠNG ĐƯỢC ĐIỂM 10
+== SƯỚNG NHƯ CHÓ
+# vd NH116
+PN~toi trung | BI.ngoi.xiu@-.4 %Tương,_chó_của_Bi@.5,.3 | Tối hôm trước, Bi ngồi học bảng cửu chương. Tương nằm dưới gầm bàn, cằm gác lên hai chân. Tối nào cũng thế, *bốn năm nay rồi*. ~AT160@2:-9 ~AT062@7:-14
+can | BI.noi.xiu | Bi lẩm bẩm: "Bảy nhân tám... bảy nhân tám bằng... *bốn mươi mấy ấy nhỉ*." ~AT168@6:-8
+gan | %Tương,_chó_của_Bi@0 | Tương đập đuôi xuống sàn. *Cộp, cộp, cộp.* Tới chỗ ấy là nó đập. Bi tưởng nó đuổi ruồi. ~AT471@2:-3 ~AT471@2.6:-3 ~AT471@3.2:-3
+trung | BI.dung.buon@-.3 %Tương,_chó_của_Bi@.5 | Mai kiểm tra. Bi nhìn Tương. Bi bảo: "Mày thì sướng. Cả ngày ăn, ngủ, gãi tai. *Tao mà được làm mày một ngày thôi*..." ~AT438@.6:-8 ~AT457@11:-8
+gan | %Tương,_chó_của_Bi@0 | Tương ngẩng lên. Tương cũng nhìn Bi. Mắt nó long lanh. Hình như nó cũng đang *ước một điều gì đó*. ~AT167@7:-6
+trung! | HU131@0 *lapl | Ngoài cửa sổ có ngôi sao băng đi ngang. Nó nghe thấy hai điều ước cùng một lúc. Nó *chiều cả hai*. ~AT179@1:-4 ~AT178@7:-2
+PN~sang gan | TP029.dung.bt@0 | Sáng ra, Bi thấy ngứa tai. Bi gãi. Gãi xong Bi mới để ý là mình *vừa gãi bằng chân*. +.4s ~AT076@.4:-10 ~AT442@8:-6
+gan! | TP029.dung.nn@0 | Bi hét lên. Nó ra thành: "*Gâu!*" ~AT062@2:0
+trung | TP028.BK250.vui@.3 TP029.dung.nn@-.6 | Trên giường, có một thằng Bi đang nằm ngửa, bốn chân giơ lên trời. Thằng Bi ấy lật người lại, nhìn Bi, và *vẫy cái mông*. ~AT225@6:-9 ~AT443@10:-6
+can | TP028.noi.vui@0 | {TUO} Cậu ơi! Cậu ơi! Tôi có tay này! Tay! Nhìn này, có hẳn mười ngón!
+trung | TP028.dung.nn@.3 TP029.dung.xiu@-.5 | Tương thử đứng bằng hai chân. Đi được ba bước thì đâm vào tủ. Bi thử đi bằng bốn chân. Đi được ba bước thì *chân sau vượt chân trước*. ~AT184@5:-4 ~AT139@11:-4
+gan | TP029.dung.so@0 | Bi bảo hôm nay có bài kiểm tra. Mày cứ ngồi yên. Đừng nói gì. Đừng liếm ai. Tương *gật đầu lia lịa*, chẳng nghe chữ nào. ~AT168@2:-9 ~AT443@10:-6
+can | ME.noi.gi | {ME} Bi! Dậy đi học! Ngày nào cũng phải gọi ba lần!
+trung! | TP028.chay.vui@.2 ME.dung.nn@-.5 *bui | Mẹ mới gọi được nửa lần thì đã có người lao ra, *ngồi thẳng dưới chân mẹ*, mắt sáng rỡ. Mẹ đánh rơi cái muôi. ~AT138@3:-3 ~AT158@9:-4
+can | ME.dung.nt | Mẹ sờ trán nó. Mẹ gãi gãi đầu nó. Nó nhắm tịt mắt lại, *chân phải tự nhiên đạp đạp*. ~AT053@7:-8 ~AT444@9:-7
+can | MI.noi.nt^tre=.66 | {MI} Hôm nay anh Bi lạ lắm. Anh ăn xong tự liếm sạch bát.
+== TƯƠNG LÊN BẢNG
+# rac NH046
+DL~sang trung | TP028.di.vui@.3 TP029.di.so@-.4 | Bi lo quá, Bi chạy theo tới trường. Dọc đường, Tương dừng lại chào từng người, bằng cách *ngửi từng người*. ~AT053@.6:-8 ~AT443@8:-6
+can | BC.noi.nn | {BC} Ơ... ừ, chào cháu. Hôm nay cháu bị sổ mũi à?
+trung | TP028.dung.vui@.3 %Mèo_mướp@-.6 | Rồi Tương thấy con mèo mướp. Người ta đi học thì không ai đuổi mèo. Tương *run lên vì cố nhịn*. Bi thấy thương quá. ~AT164@6:-6 ~AT062@8:-14
+LH~sang trung | TP028.ngoi.vui@0 | Vào lớp, Tương ngồi thẳng lưng. Tương nhìn thầy Nghiêm. Nhìn *không chớp mắt*. Thầy đi sang trái, đầu Tương quay sang trái. Thầy sang phải, đầu sang phải. ~AT053@7:-8 ~AT053@10:-8
+can | TN.dung.nn | Hai mươi năm đi dạy, thầy Nghiêm chưa thấy học sinh nào *chú ý nghe giảng tới thế*. Thầy đứng thẳng lên một tí. Thầy vuốt lại tóc. ~AT459@6:-8
+can | TN.noi.bt | {TN} Bi. Bảy nhân tám?
+trung | TP028.dung.vui@0 | Bi ở ngoài cửa sổ, bịt mắt lại bằng hai chân trước. Cả lớp nín thở. Tương đứng lên. ~AT168@1:-7 ~AT442@7:-7
+can! | TP028.noi.vui@0 | {TUO} Năm mươi sáu!
+trung! | NV082.dung.nn@0 | *Đúng.* Thầy hỏi câu nữa. Đúng. Câu nữa. Đúng nốt. Cả lớp quay ra nhìn xem có ai nhắc không. ~AT166@.3:-2 ~AT166@2:-3 ~AT166@3.4:-3 ~AT144@5:-5
+gan | TP029.dung.nn@0 | Bi há hốc mõm. Bốn năm nay, tối nào Bi cũng đọc bảng cửu chương thành tiếng. Mà dưới gầm bàn thì có *một đứa nằm nghe hết*. ~AT446@.6:-4 ~AT459@8:-7
+can | TE.noi.nn | {TE} Ê Tí... thằng Bi nó bị làm sao thế? Nó làm tao sợ.
+trung | TN.dung.cm@.4 TP028.nhay.vui@-.5 *lapl | Thầy viết lên bài kiểm tra một con số. Số một. Và *số không*. Tương sướng quá, chạy quanh lớp ba vòng. ~AT161@1:-3 ~AT462@5:-2 ~AT138@8:-4
+can | TN.noi.bt | {TN} Em... em ngồi xuống. Ngồi! ... Giỏi lắm.
+trung | TN.nem.bt@.4 TP028.dung.vui@-.5 | Đằng cuối lớp có đứa nói chuyện, thầy ném viên phấn. Tương phóng ra, đớp gọn, rồi *mang về đặt vào tay thầy*. Hơi ướt. ~AT138@5:-3 ~AT464@10:-7
+ST~sang trung! | TP028.chay.vui@.3 TI.dung.nn@-.6 *bui | Giờ ra chơi, Tí đá bóng. Tương bắt được. *Bằng miệng.* Tí đá xa hơn. Tương chạy đi, mang bóng về, đặt xuống chân Tí, đứng đợi. ~AT139@2:-4 ~AT138@4:-5 ~AT053@9:-6
+can | TI.noi.vui | {TI} Bi ơi! Hôm nay mày chơi hay gấp mười lần! Mày ăn gì thế?
+can | TP028.noi.th@0 | {TUO} Xương!
+LH~sang trung | CG.dung.nn@.4 TP028.ngoi.vui@-.4 | Tiết văn, cô giáo ra đề: "Tả người em yêu quý nhất." Cả lớp cắn bút. Tương viết kín *bốn trang*. Dòng nào cũng bắt đầu bằng chữ "Cậu". ~AT161@6:-6 ~AT459@10:-8
+can | CG.dung.khoc | Cô đọc tới trang thứ ba thì cô phải ra ngoài một lúc. Cô bảo là *bụi phấn*. Dạo này trường Bi nhiều bụi phấn quá. ~AT146@6:-13 ~AT443@12:-7
+== MỘT NGÀY LÀM CHÓ
+# rac NH116
+BC200~sang trung | TP029.ngoi.vui@0*1.45 | Còn Bi thì về nhà. Không bài tập. Không ai mắng. Bi nằm dài trên nền gạch mát, ngửa bụng phơi nắng. Bi nghĩ: *đây rồi, thiên đường*. ~AT434@.4:-11 ~AT439@12:-7
+trung | HU132@0 *lapl | [[so:Mũi chó có/TỚI 300 TRIỆU/đầu thu mùi, mũi người chỉ khoảng 6 triệu/Nguồn: PetMD, PBS NOVA]] Rồi Bi hít một hơi. Trời ơi. Cả thế giới *hiện ra bằng mùi*. Có màu. Có hình. Có cả giờ. ~AT021@6:-9 ~AT167@8:-4
+gan | TP029.dung.nn@0 | Cái ghế này có mùi bố, từ sáng. Cái cổng này có mùi con mèo mướp, *từ hôm qua, rất láo*. Còn cái tủ bếp thì có mùi một bí mật. ~AT168@11:-7
+trung | BO.an.so@0 | Bi lần theo. Bố đang đứng sau cánh cửa, ăn vụng miếng giò mẹ để dành cúng rằm. Bố nhìn con chó. Con chó *nhìn bố*. +.4s ~AT437@6:-4 ~AT442@10:-6
+can | BO.noi.so | {BO} Suỵt. Tương ngoan. Bố cho một nửa. Đừng mách ai nhé.
+gan | TP029.an.vui@0 | Bi ăn nửa miếng giò. Bi nghĩ làm chó đúng là *biết nhiều hơn người ta tưởng*. ~AT437@.6:-5
+trung | HX.di.bt@.4 TP029.dung.nt@-.5 | Ông hàng xóm đi ngang, mặt vẫn cau có như mọi khi. Nhưng ông có mùi *nước mắt*. Trong túi áo ông có mùi một bức thư. Mùi ở xa lắm. ~AT053@.6:-9 ~AT111@6:-14
+gan | TP029.dung.buon@0 | Bi chưa bao giờ biết là ông ấy cũng khóc. Bi đi theo ông một đoạn. Ông cúi xuống, *vỗ đầu Bi một cái*. ~AT459@9:-8
+# lang NH111
+BC200~trua trung | TP029.ngoi.bt@0*1.45 | Mười giờ. Bi hết việc. Bố ra tiệm. Mẹ ra quán. Mít đi học. Nhà không còn ai. Bi nằm xuống trước cửa, và Bi bắt đầu *đợi*. ~AT471@.6:-9 ~AT063@9:-8
+gan | TP029.dung.nt@0 | Có tiếng xe. Tai Bi dựng lên. Không phải. Có tiếng dép. Bi chạy ra cổng. *Không phải.* Bi quay lại, nằm xuống đúng cái chỗ ấy. ~AT157@.4:-9 ~AT225@4:-7 ~AT053@7:-9
+gan | TP029.dung.nn@0 | Bi mới để ý. Viên gạch trước cửa bị mòn. Lõm xuống. *Vừa khít một con chó nằm.* +.5s ~AT111@.4:-13
+trung | TP029.dung.so@0*1.45 *mua | Rồi trời sầm lại, sấm nổ một cái. Tai chó nghe sấm to *gấp mấy lần tai người*. Bi chui tọt vào gầm giường. Mọi khi, Bi hay cười Tương chuyện này. ~AT074@1.4:3 ~AT131@3:-9
+gan | TP029.dung.buon@0 | Mười một giờ. Mười hai giờ. Nắng đi từ bậc cửa bên này sang bậc cửa bên kia. Hồi còn là người, Bi *chưa bao giờ biết buổi sáng lại dài thế*. ~AT018@1:-9 ~AT457@9:-10
+trung | ME.dung.cm@.4 TP029.dung.vui@-.4 | Trưa mẹ tạt về năm phút, đổ cho bát cơm. Mẹ gãi đầu Bi, bảo: "Trông nhà nhé." Rồi mẹ lại đi. Năm phút ấy, Bi *ngồi nhớ lại suốt hai tiếng*. ~AT158@4:-6 ~AT149@9:-9 ~AT457@12:-10
+BC200~chieu trung! | TP028.chay.vui@.3 TP029.nhay.vui@-.4 | Bốn giờ rưỡi. Có tiếng dép tổ ong, lẹt xẹt, từ mãi đầu ngõ. Và Bi thấy *cái đuôi của mình tự vẫy*. Bi không bảo nó. ~AT225@3:-4 ~AT053@6:-7 ~AT167@8:-4
+gan | TP029.dung.cm@0 | Bi chạy ra. Bi nhảy lên. Bi quên luôn là mình *định hỏi chuyện điểm mười*. ~AT138@1:-5 ~AT439@5:-6
+== HỌC SINH GIỎI
+# khung NH111
+QB~toi trung | TP028.ngoi.vui@-.3 ME.dung.khoc@.5 | Tối hôm đó mẹ đọc cái tin nhắn của thầy Nghiêm. Mẹ đọc hai lần. Rồi mẹ lấy cái tạp dề *lau mắt*. ~AT153@.6:-8 ~AT146@7:-11
+can | ME.noi.khoc | {ME} Bốn năm nay... thầy chưa bao giờ nhắn cho mẹ mà không có chữ "phiền chị".
+can | MI.noi.nn^tre=.66 | {MI} Thế con có phải học giỏi theo không ạ?
+can | TP028.noi.ng@0 | {TUO} Dạ... cho con xin thêm miếng xương được không ạ?
+trung | BO.dung.vui@.4 TP028.an.vui@-.4 =Đĩa_bánh@1.0*1.3 | Bố gắp cho nó cái đùi gà. Mẹ gắp cho nó miếng chả. Người ta chọn nó *đi thi học sinh giỏi huyện*. Mít nhìn anh, mắt tròn xoe. ~AT158@3:-6 ~AT254@4:-9
+gan | TP029.dung.buon@0 | Bi nằm dưới gầm bàn. Bi nghe thấy hết. Bi nghe mẹ cười. Tiếng cười ấy, Bi *chưa làm cho mẹ có được bao giờ*. +.5s ~AT111@.4:-13
+trung | ME.dung.cm@.3 TP029.dung.nn@-.5 | Lúc rửa bát, mẹ nói một mình, chẳng biết có ai nghe. Mẹ bảo: "Điểm mười thì vui. Mà sao hôm nay mẹ *cứ nhớ cái thằng ba điểm*, nhỉ?" +.4s ~AT464@.5:-12 ~AT110@6:-15
+gan | TP029.dung.nt@0 | Bi nghĩ một điều mà Bi không dám nghĩ to. Hay là... *cứ để thế này*? +.4s ~AT168@6:-8 ~AT063@6.4:-9
+SN~dem trung | TP028.ngoi.bt@.4 TP029.ngoi.buon@-.4 *khuya | Đêm, hai đứa ra hiên ngồi. Tương vẫn chưa quen cái ghế, nên Tương ngồi xổm. Bi bảo: "Mày làm Bi *giỏi hơn tao*." ~AT434@.4:-9
+can | TP028.noi.nt@0 | {TUO} Đâu có. Cậu thuộc hết mà. Cậu chỉ sai mỗi chỗ bảy nhân tám thôi.
+can | TP028.dung.cm@0 | Tương bảo tới chỗ ấy tôi đập đuôi, *nhắc cậu*. Bốn năm rồi. Cậu cứ tưởng tôi đuổi ruồi. ~AT471@5:-5 ~AT471@5.6:-5 ~AT471@6.2:-5
+gan | TP029.dung.nn@0 | Bi không nói được gì. Một lúc lâu sau Bi mới hỏi: "Thế hôm nọ, sao băng ấy. *Mày ước cái gì?*" ~AT457@7:-8
+can | TP028.dung.nt@0 | Tương gãi tai. Gãi bằng tay, còn hơi vụng. Tương bảo: "*Để mai tôi kể.*" ~AT444@6:-8
+gan | TP029.dung.cm@0 | Rồi hai đứa ngồi im nghe dế. Có một đứa ngồi xổm, có một đứa ngồi ghế. *Chẳng biết đứa nào là đứa nào nữa.* ~AT434@.4:-6
+== CHIẾC XE CÓ CHẤN SONG
+# khung NH112
+BC201~sang rong | TP028.ngoi.ct@0 | Sáng hôm sau, Tương đi thi. Phòng thi có hai mươi cái bàn, hai mươi học sinh giỏi, và một người *ngồi rất thẳng*. ~AT154@.4:-7 ~AT161@9:-9
+SN~sang trung | TP029.dung.nn@-.3 =Bút_chì@.5/.3*1.4 | Ở nhà, Bi phát hiện ra cái hộp bút. Tương *để quên trên bàn*. Đi thi mà không có bút! Bi ngoạm lấy, phóng ra đường. ~AT446@3:-5 ~AT138@9:-2
+DL~sang trung! | TP029.chay.ct@0*1.45 *bui | Bi vội quá. Bi quên mất một thứ. Cái vòng cổ. Hôm qua Bi thấy nó vướng, Bi *tháo ra để trên tủ*. ~AT138@.4:-4 ~AT131@8:-9
+trung | NV174.dung.bt@-.3 DC392@.8*1.1 | Ở đầu làng có một chú đội mũ, đang ngồi cạnh một chiếc xe. Xe có chấn song. Việc của chú là *đón những con chó đi lạc*. ~AT131@4:-8
+can | NV174.noi.nt | {BAT} Không vòng cổ. Miệng ngậm hộp bút. Đi lạc mà vẫn hiếu học ghê.
+gan | TP029.lui.so@0 | Bi lùi một bước. Chú tiến một bước. Bi định bảo chú nhầm rồi. Nhưng miệng Bi *đang bận ngậm hộp bút*. ~AT053@.6:-6 ~AT168@3:-6
+trung! | DC392@.2*1.5 | *Sập.* ~AT449@.1:1
+gan! | TP029.noi.gao@0 | Bi kêu: "Chú ơi, cháu là người mà! Cháu tên là Bi! Nhà cháu ở ngay kia!" Chú nghe thấy: "*Gâu gâu gâu! Gâu gâu! Gâu!*" ~AT062@6:-2 ~AT062@7.5:-2 ~AT062@9:-1
+trung | DC392@.5*1.4 TP029.dung.so@-.6 | Trong lồng có ba con nữa. Một con chó con, đang run. Một con lông xù. Và một con già lắm, nằm yên, *mắt nhìn ra đường*. ~AT131@.4:-14 ~AT053@5:-14
+gan | TP029.dung.buon@0 | Con chó già bảo ngày xưa chủ nó dặn: đợi ở bến xe nhé. *Hai năm rồi.* Nó sợ nhất là lúc chủ về, thì nó lại không ở đấy. +.6s ~AT111@.4:-12
+gan | TP029.noi.buon@0 | Bi muốn nói chắc chủ ông quên rồi. Bi không nói được. Vì hôm qua, có một ngày thôi, mà Bi *hiểu thế nào là đợi*. +.4s ~AT111@.4:-13
+can | NV174.noi.bt | {BAT} Bốn đứa ngồi yên nào. Mình lên thành phố.
+# khung NH113
+BC201 trung | TP028.dung.ct@0 | Trong phòng thi, Tương đang viết. Viết bằng ngón tay chấm mực, vì không có bút. Còn *đúng một câu nữa thôi*. ~AT161@2:-5 ~AT471@7:-8
+can | TP028.dung.nt@0 | Tự nhiên Tương dừng lại. Tương thấy *sốt ruột*. Tai người thì nghe kém quá. Mũi người thì chẳng ngửi được gì. Cậu ấy ở đâu, Tương không biết. ~AT164@2:-5 ~AT168@7:-6
+can | TP028.nhin.so@0 | Làm chó thì lúc nào cũng biết cậu ở đâu. Làm người thì... *phải nhớ mà lo*. Tương nhìn ra cửa sổ. ~AT111@.4:-14 ~AT438@7:-9
+ST~sang trung! | DC392@0*1.4 *bui | Một chiếc xe chấn song chạy ngang cổng trường. Qua khe hở có *một mẩu đuôi*. Tương nhận ra cái đuôi ấy. Đương nhiên. Đuôi của mình mà. ~AT157@.4:-3 ~AT446@6:-2
+BC201~sang can! | TP028.noi.gao@0 | {TUO} Cậu ơi!
+trung! | TP028.chay.gao@0 *bui | Tương *nhảy qua cửa sổ*. ~AT447@.4:-5 ~AT138@.6:0 ~AT179@.5:-3
+can | CG.noi.nn | {CG} Em kia! Còn mười lăm phút nữa cơ mà!
+== CẢ ĐỜI ĐUỔI XE
+# khung NH115
+DL~trua rong! | TP028.chay.ct@.2 DC392@-.9,-.6*1 *bui | Chiếc xe chạy nhanh. Tương chạy bằng hai chân. Hai chân thì chậm quá. Thế là Tương *chống tay xuống đất*. ~AT157@.3:-4 ~AT053@2:-3
+trung! | TP028.BK250.ct@0 *bui | Cả làng thấy thằng Bi phóng qua chợ bằng bốn chân. Chưa ai từng thấy cái gì như thế. Nó *vượt cả xe ôm*. ~AT138@.4:-2 ~AT143@4:-6 ~AT044@.6:-12
+can | TR.noi.nn | {TR} A lô! Cháu Bi nhà ta đang dẫn đầu! Dẫn đầu cuộc gì thì tôi chưa rõ!
+trung! | ME.dung.nn@.4 TP028.BK250.ct@-.5 *bui | Nó phóng qua cửa quán bún. Mẹ đang bưng bát. Mẹ nhìn theo, há miệng. Mẹ bảo khách: "Dạ, cháu nhà em... *đang thi học sinh giỏi*." ~AT138@.8:-3 ~AT443@11:-5
+trung! | TP028.BK250.gao@0 *gio | Cả đời Tương đuổi theo xe máy. Ngày nào cũng đuổi. Ai cũng cười, ai cũng hỏi nó *đuổi để làm gì*. Giờ thì Tương biết rồi. ~AT021@.4:-4 ~AT462@9:-3
+trung! | TP028.dung.gao@-.4 NV174.dung.nn@.4 *bui | *Kééét.* Chiếc xe dừng lại. Tương đứng chắn ngang đường, thở hồng hộc, *lưỡi thè ra*. ~AT155@.2:0 ~AT053@4:-8
+can | NV174.noi.nn | {BAT} Trời đất! Cháu chạy bằng gì mà kịp xe chú thế?
+can | TP028.noi.ct@0 | {TUO} Chú ơi! Trong xe chú có cậu... có con chó của cháu!
+can | NV174.noi.nt | {BAT} Của cháu à? Lấy gì làm bằng? Nó có đeo vòng cổ đâu.
+trung | TP028.dung.nt@-.4 DC392@.6*1.2 | Tương nghĩ. Tương chưa bao giờ phải nói dài. Tương nhìn cái lồng, rồi Tương bảo: "Chú cứ để cháu gọi. *Gọi một cái là nó quay lại.*" ~AT168@1:-8
+# giai NH110
+can | TP028.noi.cm@0 | Rồi Tương gọi. Gọi đúng cái tên mà bốn năm nay, chiều nào về tới ngõ, *Bi cũng gọi*: "*Tương ơi!*" +.4s ~AT063@.6:-7 ~AT110@6:-13
+gan | TP029.dung.khoc@0 | Trong lồng, Bi quay lại. Không phải vì Bi là Tương. Mà vì tới bây giờ Bi mới biết, được gọi tên như thế thì *trong ngực nó thế nào*. +.5s ~AT164@.5:-7 ~AT459@11:-7
+gan | TP029.nhay.vui@0 | Và cái đuôi *vẫy*. Vẫy tới nỗi cả cái lồng lắc theo. ~AT449@3:-5 ~AT439@4:-7
+can | NV174.dung.cm | Chú bắt chó gỡ mũ ra. Chú làm nghề này mười năm. Chú bảo: "Ừ. Thế thì *đúng là của cháu* rồi." ~AT449@8:-4
+can | TP028.noi.cm@0 | {TUO} Dạ không. Cháu mới là của nó.
+trung! | HU131@0*1.2 *lapl | Cửa lồng mở. Hai đứa lao vào nhau, trán cộc vào trán. Có hai cái gì đó *sáng lên, và đổi chỗ*. ~AT449@.4:-4 ~AT184@5:-3 ~AT178@6:-1
+trung | BI.ngoi.cm@-.3 %Tương,_chó_của_Bi@.4*1.1 | Bi nhìn xuống tay mình. Mười ngón. Bi nhìn Tương. Tương lại là một con chó, đuôi đập xuống đường, *cộp, cộp, cộp*. ~AT471@8:-3 ~AT471@8.6:-3 ~AT471@9.2:-3
+can | BI.noi.khoc | Bi hỏi: "Thế mày ước cái gì? Mày bảo hôm nay kể mà." Tương chỉ kêu một tiếng: "*Gâu.*" Nhưng Bi vẫn còn nhớ tiếng chó. ~AT062@8:-3
+can | BI.dung.khoc | Nó bảo: "Tôi ước được biết, *ban ngày cậu đi đâu*." +1s ~AT111@.4:-10 ~AT146@5:-11
+trung | BI.om.khoc@-.1 %Tương,_chó_của_Bi@.3 | Bi ôm lấy cổ nó. Bốn năm. Sáng nào Bi cũng đi ra khỏi cổng, và *chưa một lần nào kể cho nó nghe*. +.5s ~AT110@.4:-13 ~AT439@4:-8
+== GIỜ VUI NHẤT
+# ket NH110
+DL~chieu trung | NV174.dung.cm@.4 BI.dung.cm@-.5 DC392@1.1,-.4*.9 | Chú bắt chó mở luôn cả ba cửa còn lại. Chú vẽ ba tờ giấy, dán khắp vùng: "*Có đứa đang đợi. Ai là người nó đợi?*" ~AT449@2:-5 ~AT161@5:-6
+trung | HX.dung.khoc@0 | Tờ thứ ba dán được mười phút thì có người chạy tới. Là *ông hàng xóm*. Tay ông cầm bức thư. Con trai ông đi làm xa hai năm, hỏi thăm con chó để ở bến xe. ~AT053@3:-6 ~AT146@9:-9
+can | HX.noi.khoc | {HX} Vàng... Vàng ơi, về nhà ông ở đã, rồi thằng Hải nó về.
+can | BI.dung.cm | Con chó già đứng dậy. Hai năm rồi nó mới đứng dậy nhanh thế. Nó ngửi bức thư. Nó *nằm xuống trên chân ông*. ~AT053@2:-9 ~AT459@8:-8
+LH~sang trung | TN.dung.nt@.4 BI.dung.ng@-.4 | Bài thi của Bi thiếu một câu cuối, lại viết bằng ngón tay. Được *giải khuyến khích*. Thầy Nghiêm hỏi sao em bỏ dở. Bi bảo em có việc nhà. ~AT160@2:-8 ~AT462@7:-7
+can | TN.noi.cm | {TN} Ừ. Việc ấy cũng quan trọng.
+trung | ME.dung.cm@.4 BI.dung.ng@-.4 | Mẹ thì đợi cái tin nhắn mới của thầy. Tin nhắn có hai chữ "phiền chị". Mẹ đọc xong, mẹ thở ra một cái, rồi mẹ *cười*. Mẹ bảo: "Đây rồi. Con tôi đây rồi." ~AT153@4:-8 ~AT439@10:-8
+PN~toi trung | BI.ngoi.nt@-.4 %Tương,_chó_của_Bi@.5,.3 | Tối, Bi học bài. "Bảy nhân tám... bằng..." Dưới gầm bàn: *cộp, cộp, cộp*. Bi cười. Bi viết vào vở: năm mươi sáu. ~AT471@7:-3 ~AT471@7.6:-3 ~AT471@8.2:-3 ~AT161@11:-6
+can | BI.noi.cm | Bi cúi xuống gầm bàn: "Cảm ơn nhé." Rồi Bi *cho nó nửa cái bánh*. Nửa to hơn. ~AT437@5:-6
+ST~chieu trung! | TI.noi.vui@.4 BI.chay.vui@-.4 | Bây giờ cứ trống tan trường là Bi chạy. Tí rủ đá bóng, Bi bảo để mai. Tèo rủ ăn kem, Bi bảo *mua mang về*. ~AT154@.4:-4 ~AT053@3:-6
+can | BI.dung.cm | Bi chạy hết phố chợ, hết con dốc, hết hàng tre. Bi *dậm dép thật to*. Để có đứa nghe thấy từ xa. ~AT225@.6:-3 ~AT225@3:-4 ~AT225@6:-5
+can | TE.noi.nt | {TE} Mày vội cái gì? Nhà mày có ai đâu mà vội.
+BC200~chieu trung | %Tương,_chó_của_Bi@.3*1.2 BI.chay.vui@-.4 | Bi không trả lời. Bi biết năm phút của Bi, ở nhà có một đứa nó tính là *nửa buổi*. ~AT225@.6:-6 ~AT459@6:-7
+can | BA.noi.cm | {BA} Có người coi giờ mình về là giờ vui nhất trong ngày. Thế là giàu rồi con ạ.
+trung | BI.ngoi.cm@-.3 %Tương,_chó_của_Bi@.3 | Bi ngồi xuống bậc cửa, đúng cạnh cái viên gạch lõm. Bi kể cho Tương nghe *cả ngày hôm nay mình đi đâu*. Kể hết. Không sót chỗ nào. +.4s ~AT434@.4:-12 ~AT110@4:-16
+DL~chieu trung | XO.di.bt@.5 BI.dung.nt@-.4 | Rồi có một cái xe máy chạy ngang. Tương nhìn cái xe. Bi cũng nhìn cái xe. Chân Bi *tự nhiên nhấp nhổm*. +.3s ~AT157@1:-4 ~AT442@8:-7
+trung! | BI.BK250.vui@-.3 %Tương,_chó_của_Bi@.5*1.1 *bui | Hai đứa nhìn nhau. +.3s Rồi *cả hai cùng đuổi*. ~AT062@3:-2 ~AT138@3:-3
+can | XO.noi.so | {NAM} Lại nữa à?!
+BC200~chieu trung | BI.vay.cm@-.4 %Tương,_chó_của_Bi@.4*1.1 | [[ket:PHIM DÀI: NẾU BI… THÌ]] Ai là người hay ngóng giờ bạn về nhất? Kể tên cho Bi nghe với. Đăng ký kênh, rồi xem tiếp phim bên cạnh nhé. +7s

@@ -63,8 +63,8 @@ def doc(f, dong=None):
                 if t.startswith('lech'): q['lech'] = float(t[4:]); continue
                 if t.startswith('nen='): q['nen'] = t[4:]; continue
                 if t in ('lia', 'xoay'): q['may']['bay'] = {'lia': 'Máy bay lướt toàn cảnh', 'xoay': 'Máy xoay vòng lúc cao trào'}[t]; continue
-                k = re.match(r'^(rong|trung|can|thap|cao|xa|nghieng)(\d*)([-+<>!]*)$', t)
-                if k: q['may']['kieu'] = k[1]; q['may']['dich'] = [int(x) - 1 for x in k[2]]; q['di2'] = k[3]; continue
+                k = re.match(r'^(rong|trung|can|gan|thap|cao|xa|nghieng)(\d*)([-+<>!]*)$', t)
+                if k: q['may'].update({'kieu': 'can', 'gan': 1} if k[1] == 'gan' else {'kieu': k[1]}); q['may']['dich'] = [int(x) - 1 for x in k[2]]; q['di2'] = k[3]; continue
                 s, *z = t.split('~'); g = s.split(':')[0]
                 if g not in S.SET: raise Loi(f'bối cảnh hoặc góc máy lạ: {t}')
                 nha = g in S.NHA and s != 'NX:hoa'; moi = g[:2] == 'BC' and g[2:].isdigit()
@@ -193,7 +193,8 @@ def tach(q, i, het):
         if j:
             m.pop('vong', None); m['dich'] = []
             if nv: ai = q['noi'] if q.get('noi') in nv and j % 2 else nv[(i + j) % len(nv)]; m['kieu'], m['dich'] = (('can', [ai]) if k0 != 'can' else ('trung', [])) if j % 2 else (('trung', []) if k0 != 'trung' else ('thap', []))
-            else: m['kieu'] = ('thap', 'rong', 'trung')[(j - 1) % 3] if k0 != 'thap' else ('trung', 'rong')[(j - 1) % 2]
+            else: m['kieu'] = ('trung', 'can')[(j - 1) % 2] if q['may'].get('gan') else ('thap', 'rong', 'trung')[(j - 1) % 3] if k0 != 'thap' else ('trung', 'rong')[(j - 1) % 2]
+            if m['kieu'] == 'can': m['gan'] = 1  # con vật, đồ vật cũng được cận
         R.append((a, m))
     return R
 def main(thu, tam=None):

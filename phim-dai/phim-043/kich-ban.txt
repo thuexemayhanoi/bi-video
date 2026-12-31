@@ -28,7 +28,7 @@ PN~toi trung | BI.ngoi.ngap@0 | Mai lại có bài kiểm tra. Bi ngáp. Bi ngh�
 can! | BI.noi.gao | "*Cạp!*" ~AT081@.1:0
 trung! | HU126@0*1.1 *lapl | Bụp. ~AT257@.1:1 ~AT178@.4:-4
 trung | SV041@0*1.3 | Bi nhìn xuống. Thấy hai bàn chân màu cam. Thấy một cái bụng vàng, *rất nhiều lông*. Bi há miệng định hét. ~AT463@4:-7
-can! | SV041@0*1.7 | Nó ra: "Cạp cạp cạp cạp *cạp*!" ~AT081@.6:-1 ~AT081@1.5:0
+gan! | SV041@0 | Nó ra: "Cạp cạp cạp cạp *cạp*!" ~AT081@.6:-1 ~AT081@1.5:0
 trung | DC379@0*1.4 | Mặt sau quyển sách có in luật. Dòng một: kêu đúng con nào, *thành con nấy*. Dòng hai: kêu sai thì biến sai. Dòng ba thì bị xé mất nửa. ~AT160@.6:-8 ~AT168@11:-6
 PN~toi trung | MI.dung.nt@.4^tre=.66 SV041@-.4*1.1 | Mít thò đầu vào phòng. Mít nhìn con vịt, nhìn cái cặp, nhìn đôi dép tổ ong dưới sàn. Mít hỏi: "*Anh Bi à?*" ~AT149@.4:-8
 trung! | HU126@0*1 *lapl | Bụp. Bi lại là Bi. Trên tóc còn dính *một cọng lông*. ~AT257@.1:0 ~AT457@2:-8
@@ -39,13 +39,13 @@ DL~sang trung | SV041@0*1.1 *nuoc | Sáng hôm sau trời mưa. Đường làng 
 can | TE.noi.nn | {TE} Ê, con vịt kia! Cho tao đi nhờ với!
 LH~sang trung | DC380@-.4*1.2 SV041@.6*1 | Vịt đi học thì được nhiều thứ. Không phải chải đầu. Không phải buộc dây giày. Thầy hỏi bài, vịt *cạp*. Cạp thì ai dám bảo là sai. ~AT081@10:-4
 can | TN.noi.nt | {TN} Bảy nhân tám?
-can | SV041@0*1.6 | "Cạp." ~AT081@.1:-2
+gan | SV041@0 | "Cạp." ~AT081@.1:-2
 can | TN.dung.nt | Thầy nghĩ rất lâu. Thầy viết vào sổ: "*Phát âm rõ. Có tiến bộ.*" ~AT161@3:-5 ~AT443@6:-6
 LH~sang trung | CG.dung.vui@.4 SV041@-.5*1.1 | Tiết hai, cô giáo dạy hát. Cả lớp hát, con vịt cạp theo. Cô khen con vịt *vào đúng nhịp*. Cô bảo cả lớp ngồi im, để bạn vịt đơn ca. ~AT081@4:-3 ~AT145@11:-7
 can | CG.noi.vui | {CG} Bạn vịt có năng khiếu. Mai cô cho vào đội văn nghệ nhé!
 ST~sang trung | TI.chay.vui@-.6 TE.chay.vui@.7 SV041@0,.2*1 | Giờ ra chơi, Tí với Tèo tranh nhau xem ai được cõng vịt. Cốm thì cho vịt *nửa cái bánh mì*. Ngày thường có ai cho Bi cái gì đâu. ~AT143@.5:-6 ~AT437@8:-6
 can | TI.noi.nt | {TI} Vịt ngoan thế này. Giá mà thằng Bi được bằng nửa con vịt!
-can! | SV041@0*1.7 | Con vịt *lườm* Tí. ~AT081@.5:-6 ~AT443@1.2:-6
+gan! | SV041@0 | Con vịt *lườm* Tí. ~AT081@.5:-6 ~AT443@1.2:-6
 trung | SV041@-.4*1.1 HP.dung.nn@.5 | Thầy hiệu trưởng đi kiểm tra, dừng lại trước con vịt. Thầy hỏi lớp này có mấy học sinh. Thầy Nghiêm bảo: "Dạ, *ba mươi chín rưỡi*." ~AT053@.6:-7 ~AT443@11:-6
 LH~trua trung! | TN.noi.bt@.5 BI.dung.nn@-.4 *lapl | Cuối giờ, thầy gọi: "Bi! Trực nhật!" Bụp một cái. Bi đứng giữa lớp, tay cầm cái chổi, *mỏ vẫn còn chu ra*. ~AT257@3:0 ~AT144@4:-6
 can | BI.dung.xiu | Bi định nói "vâng ạ". Bi nói thành "*cạp ạ*". Rồi Bi thấy hơi là lạ. Đi về nhà, Bi cứ lạch bạch, hai bàn chân *chụm vào nhau*. ~AT256@4:-3 ~AT053@8:-6
@@ -77,14 +77,14 @@ BC088~sang trung | SV043@0*1.3 | Bi thành một con *trâu*. To như cái cổn
 trung | NV081.dung.vui@.7 SV043@-.4*1.1 | Bác nông dân mừng lắm. Con trâu nhà bác hôm nay ốm. Bác bảo: "Trâu ở đâu mà *khôn thế, tự ra tới tận ruộng*!" ~AT459@4:-9
 can | NV081.noi.vui | {NAM} Vắt! Vắt! Đi thẳng nào, trâu ngoan!
 trung | SV043@0*1.2 *bui | Bi cày. Cày từ bảy giờ sáng. Một sào. Hai sào. Ba sào. Bi muốn nói là cháu có tiết toán. Mà Bi *chỉ nói được một chữ*. ~AT018@3:-9 ~AT020@11:-2
-can | SV043@0*1.6 | "Ọ... ò." ~AT020@.1:-2
+gan | SV043@0 | "Ọ... ò." ~AT020@.1:-2
 trung | SV043@-.3*1.2 NV081.dung.cm@.7 | Trưa, bác nông dân vỗ cổ Bi, cho uống nước, lấy khăn lau lưng cho Bi. Bác thì *chưa uống ngụm nào*. Bi nhìn bác. Bi cày thêm một sào nữa. ~AT464@3:-8 ~AT048@1:-8 ~AT110@8:-17
-can | SV043@0*1.6 | Đây là lần đầu tiên Bi hiểu vì sao bát cơm ở nhà *phải ăn cho hết*. Bi hiểu bằng cả bốn cái chân. ~AT459@4:-10 ~AT020@9:-8
+gan | SV043@0 | Đây là lần đầu tiên Bi hiểu vì sao bát cơm ở nhà *phải ăn cho hết*. Bi hiểu bằng cả bốn cái chân. ~AT459@4:-10 ~AT020@9:-8
 BC088~chieu trung! | TR.noi.gao@.5 BI.ngoi.xiu@-.4 | Mãi chiều, bác trưởng thôn đứng trên đê gọi: "Bi ơi! Mẹ tìm kìa!" Bụp. Bi ngồi giữa ruộng, *vai còn đeo cái ách*. ~AT257@5:0 ~AT438@7:-5
 can | NV081.dung.nn | Bác nông dân há hốc miệng. Rồi bác xấu hổ quá, bác cho Bi cả một rổ khoai, và *trả công theo giá trâu*. ~AT446@.6:-5 ~AT162@8:-6
 BE~toi trung | BI.ngoi.ngap@0 | Tối về tới bếp thì Bi mệt lắm rồi. Bi ngáp một cái. Lúc ngáp, mũi Bi tịt, nó kêu *vo vo*. Bi chỉ kịp nghĩ: thôi chết. ~AT141@4:-4 ~AT256@7:-5
 BC194 rong! | SV044@0,0/.6*1.2 | Cái bếp bỗng to như *cái sân vận động*. Bi có sáu cái chân, một cái vòi, và một nỗi sợ. ~AT257@.2:-1 ~AT463@2:-6 ~AT131@6:-12
-can | SV044@0,0/.6*1.7 | Nhìn từ dưới lên, hạt cơm to như cái thúng. Nhìn từ trên xuống, bố chỉ còn là *một cái đỉnh đầu*. Trên đỉnh đầu bố có cái xoáy, tròn vo. ~AT463@.6:-9 ~AT444@11:-7
+gan | SV044@0,0/.6*1.7 | Nhìn từ dưới lên, hạt cơm to như cái thúng. Nhìn từ trên xuống, bố chỉ còn là *một cái đỉnh đầu*. Trên đỉnh đầu bố có cái xoáy, tròn vo. ~AT463@.6:-9 ~AT444@11:-7
 SN~toi can! | HX.noi.gi | {HX} Bà con cho tôi hỏi, con muỗi nào vừa đốt tôi mà nó xin lỗi thế?
 trung! | DC381@.4*1.5 SV044@-.6,0/.6*1 | Nỗi sợ ấy có hình bầu dục, có lưới điện. Và nó nằm *trong tay mẹ*. ~AT131@.5:-9 ~AT472@5:-3
 can! | ME.noi.gi | {ME} Có con muỗi! Đứng yên đấy cho mẹ!
@@ -118,29 +118,29 @@ SN~dem trung | BI.dung.xiu@0 *mua | Đêm ấy Bi lên cơn cảm. Mũi tịt, h
 can! | BI.noi.gao *rung | "Hắt... ò... ó... ọ... *BÒ!*" ~AT344@.2:0 ~AT076@.9:-3 ~AT020@1.8:-1
 trung! | HU126@0*1.3 *chop | ~AT257@.1:3 ~AT074@.5:-2 +1.2s
 trung! | SV045@0*1.3 *mua | Đầu gà. Mình trâu. Bốn cái móng, một cái mào. *Kêu sai tới mức không có con nào như thế cả.* ~AT131@.4:-8 ~AT076@4:-7
-can | SV045@0*1.7 *mua | Và lần này có một chuyện khác nữa. Bi đứng đó, giữa mưa. Bi cố nhớ xem mình là ai. Bi *không nhớ ra*. +.5s ~AT111@.4:-13 ~AT063@9:-8
+gan | SV045@0 *mua | Và lần này có một chuyện khác nữa. Bi đứng đó, giữa mưa. Bi cố nhớ xem mình là ai. Bi *không nhớ ra*. +.5s ~AT111@.4:-13 ~AT063@9:-8
 DL~dem trung! | NV080.chay.so@.6 SV045@-.6*1.1 *mua | Nó đi ra đường. Người ta trông thấy nó. Người ta chạy. Bác trưởng thôn đọc loa, *đọc nhầm cả sang bản tin năm ngoái*. ~AT138@4:-4 ~AT177@6:-6 ~AT182@3:-6
 can | HX.noi.so | {HX} Yêu quái! Gà nhà ai nuôi mà nó thành thế kia hả trời!
-can | SV045@0*1.6 *mua | Nó cũng sợ. Người ta chạy thì nó cũng chạy. Nó chạy cùng chiều với người ta, nên người ta *lại càng chạy*. ~AT138@3:-6 ~AT044@4:-5
+gan | SV045@0 *mua | Nó cũng sợ. Người ta chạy thì nó cũng chạy. Nó chạy cùng chiều với người ta, nên người ta *lại càng chạy*. ~AT138@3:-6 ~AT044@4:-5
 SN~dem trung | SV045@-.3*1.2 *mua | Nó không biết đi đâu. Chân nó thì biết. Bốn cái móng cứ tự đi, qua cây đa, qua cái ao, rẽ trái, rồi *dừng lại trước một cái cổng*. ~AT053@3:-6 ~AT459@11:-10
-can | SV045@0*1.7 *mua | Trong cửa sổ có ánh đèn vàng. Có mùi nước dùng. Có tiếng ai đó đang hát ru. Nó đứng nhìn. Nó thấy *ấm ở đâu đó*, mà không biết là ở đâu. ~AT457@3:-9 ~AT110@4:-17
+gan | SV045@0 *mua | Trong cửa sổ có ánh đèn vàng. Có mùi nước dùng. Có tiếng ai đó đang hát ru. Nó đứng nhìn. Nó thấy *ấm ở đâu đó*, mà không biết là ở đâu. ~AT457@3:-9 ~AT110@4:-17
 trung! | ME.dung.so@.4 BO.dung.so@.9 SV045@-.7*1.1 *mua | Cửa mở. Mẹ cầm cái chổi. Bố cầm cái cờ lê. Mẹ hét: "*Đi ra! Đi ra ngay!*" ~AT149@.2:-3 ~AT182@3:-8
-can | SV045@0*1.7 *mua | Nó há mỏ ra. Nó muốn gọi. Có một tiếng gì đó, ngắn thôi, mà lúc nào sợ nó cũng gọi. Nó nghĩ mãi. Nó *không tìm thấy tiếng ấy đâu*. +.6s ~AT111@.4:-12
+gan | SV045@0 *mua | Nó há mỏ ra. Nó muốn gọi. Có một tiếng gì đó, ngắn thôi, mà lúc nào sợ nó cũng gọi. Nó nghĩ mãi. Nó *không tìm thấy tiếng ấy đâu*. +.6s ~AT111@.4:-12
 trung | ME.nhin.so@.4 MI.khoc.so@-.3^tre=.66 *mua | Mẹ nhìn quanh. Giọng mẹ lạc đi. Trời mưa thế này, mà cái giường của Bi trống không. Mẹ gọi vào màn mưa: "*Bi ơi! Bi!*" ~AT164@.5:-9
-can | SV045@0*1.6 *mua | Con vật nghe thấy hết. Mà nó *không biết đấy là tên mình*. Nên chẳng có tiếng bụp nào cả. +.8s ~AT111@.4:-12 ~AT438@5:-10
+gan | SV045@0 *mua | Con vật nghe thấy hết. Mà nó *không biết đấy là tên mình*. Nên chẳng có tiếng bụp nào cả. +.8s ~AT111@.4:-12 ~AT438@5:-10
 can | BO.noi.so *mua | {BO} Em ở nhà! Anh đi tìm con. Con vật kia, tránh ra!
 == ĐÔI DÉP TỔ ONG
 # khung NH110
 SN~dem trung | %Tương,_chó_của_Bi@0*1.4 *mua | Cả nhà chỉ có một đứa không sợ. Tương chui qua chân mẹ, đi ra giữa sân. Mũi Tương hít một cái. Hít hai cái. Rồi *đuôi Tương vẫy*. ~AT062@6:-7 ~AT053@4:-8
-can | %Tương,_chó_của_Bi@0*1.8 | Tương chạy vụt vào nhà. Có tiếng lục cục trong gầm giường. Tương chạy ra, miệng tha *một chiếc dép tổ ong*. ~AT138@.6:-4 ~AT225@6:-4
+gan | %Tương,_chó_của_Bi@0 | Tương chạy vụt vào nhà. Có tiếng lục cục trong gầm giường. Tương chạy ra, miệng tha *một chiếc dép tổ ong*. ~AT138@.6:-4 ~AT225@6:-4
 trung | SV045@-.4*1.1 %Tương,_chó_của_Bi@.6*1.1 *mua | Nó đặt chiếc dép xuống trước mặt con vật. Chạy vào. Tha nốt chiếc kia. Rồi Tương *nằm xuống bên cạnh*, gối đầu lên cái móng trâu. ~AT225@2:-4 ~AT225@5:-4 ~AT459@8:-7
 can | MI.noi.nn^tre=.66 *mua | {MI} Mẹ ơi... Tương nó chỉ nằm như thế với một người thôi.
-can | SV045@0*1.6 *mua | Con vật nhìn đôi dép. Nó không nhớ gì cả. Nhưng cái chân nó thì nhấc lên. Nó xỏ vào chiếc bên trái. Rồi xỏ vào chiếc bên phải. *Xỏ ngược.* +.5s ~AT225@7:-3 ~AT442@11:-6
+gan | SV045@0 *mua | Con vật nhìn đôi dép. Nó không nhớ gì cả. Nhưng cái chân nó thì nhấc lên. Nó xỏ vào chiếc bên trái. Rồi xỏ vào chiếc bên phải. *Xỏ ngược.* +.5s ~AT225@7:-3 ~AT442@11:-6
 can | ME.dung.nn *mua | Cái chổi trong tay mẹ rơi xuống. Trên đời này chỉ có một đứa, chín năm nay, mẹ dặn mỗi sáng, mà *lúc nào cũng đi dép trái sang phải*. +.6s ~AT448@1:-6 ~AT110@6:-13
 # giai NH110
 trung | ME.di.khoc@.3 SV045@-.5*1.1 *mua | Mẹ đi ra giữa mưa. Mẹ không cầm ô. Mẹ đưa tay vuốt lên cái mào đỏ, ướt sũng. ~AT053@1:-8
 can | ME.noi.khoc | {ME} Con lại đi dép ngược rồi. Bi ạ.
-can | SV045@0*1.7 *mua | Con vật đứng im. Có một thứ gì đó, ở rất sâu, *vừa trở mình*. +.5s ~AT168@.6:-10 ~AT063@3:-8
+gan | SV045@0 *mua | Con vật đứng im. Có một thứ gì đó, ở rất sâu, *vừa trở mình*. +.5s ~AT168@.6:-10 ~AT063@3:-8
 trung! | HU126@0*1.2 *lapl | *Bụp.* +.6s ~AT257@.1:0 ~AT167@.6:-4 ~AT459@1:-6
 can | BI.dung.khoc@0 *lapl | Và cái tiếng nó tìm mãi, tự nhiên nằm ngay ở đầu lưỡi. Ngắn thôi. "*Mẹ!*" +.5s ~AT146@5:-8
 trung | ME.om.khoc@.2 BI.om.khoc@-.2 | Mẹ ôm Bi. Bố ôm cả hai mẹ con. Mít ôm chân bố. Tương thì đi ra góc sân, *tè một cái*, vì nó nhịn từ nãy. ~AT439@.6:-8 ~AT464@9:-10 ~AT444@10:-7
