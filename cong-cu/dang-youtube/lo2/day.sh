@@ -1,0 +1,3 @@
+#!/bin/bash
+# day.sh 051 "ghi chú": đẩy kịch bản lên main và cho máy GitHub dựng
+cd /home/claude/thuexemayhanoi/bi-video; echo "$1" > xuong/dai/hang-doi.txt; date +"# %d/%m/%Y %H:%M:%S" >> xuong/dai/hang-doi.txt; git add -A; git commit -qm "$2"; git push -q origin HEAD:main 2>&1 | grep -v remote; git push -q -f origin HEAD:phim-dai 2>&1 | grep -v remote; git log --oneline | head -1; sleep 6; gh api "repos/thuexemayhanoi/bi-video/actions/runs?branch=phim-dai&per_page=1" --jq '.workflow_runs[0]|"\(.id) \(.status)"' | tee /tmp/r; sed -i "/^$1 /d" /home/claude/bi-dai/luot.txt 2>/dev/null; echo "$1 $(cut -d' ' -f1 /tmp/r)" >> /home/claude/bi-dai/luot.txt

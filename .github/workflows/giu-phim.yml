@@ -1,0 +1,15 @@
+# Lượt dựng phim dài nào xong thì chép các gói nen-N (phim đã nén, phụ đề, ảnh bìa, SEO) sang một gói giữ 45 ngày,
+# để chưa kịp tải lên kênh cũng không mất. Tên gói: giu-<mã lượt>, bên trong mỗi phim một thư mục nen-N.
+name: Giữ phim đã dựng
+on:
+  workflow_run: {workflows: ['Dựng phim dài Bi Đến Rồi'], types: [completed]}
+permissions: {actions: read}
+jobs:
+  giu:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 20
+    steps:
+      - uses: actions/download-artifact@v4
+        with: {pattern: 'nen-*', path: ra, run-id: '${{ github.event.workflow_run.id }}', github-token: '${{ github.token }}'}
+      - uses: actions/upload-artifact@v4
+        with: {name: 'giu-${{ github.event.workflow_run.id }}', path: ra, retention-days: 45, compression-level: 0, if-no-files-found: warn}
