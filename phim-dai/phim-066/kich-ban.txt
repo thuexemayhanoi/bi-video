@@ -1,0 +1,153 @@
+phim: 66
+ten: Nếu Bố Chế Xe Máy Bay Thì Chỉ Bay Được Khi Hỏng
+tieude: Nếu Bố Chế Xe Máy Bay Thì Chỉ Bay Được Khi Hỏng 🛵
+mota: Bi là đứa đụng đâu hỏng đấy, cả nhà phải dán giấy "Cấm Bi sờ". Cho tới hôm bố chế xong chiếc xe máy bay: đang chạy tốt thì nó nằm đất, vừa hỏng là nó vọt lên trời. Từ đó Bi thành kỹ sư trưởng khoa Làm Hỏng, đi học bằng đường mây, bị ông trăng thổi còi, và phải cứu một chiếc xe xịn hết pin giữa trời.
+tukhoa: xe máy bay, bố và con, nếu bi thì, bi đến rồi, phim hoạt hình 3d, hoạt hình hài hước, chế xe, ông trăng, đường trên mây, hoạt hình việt nam, phim dài hoạt hình, giả tưởng
+hashtag: #BiDenRoi #NeuBiThi #XeMayBay #HoatHinh3D
+ghim: Bạn có "cái dở" nào mà có hôm lại hóa ra rất được việc không? 🛵☁️
+bia: HỎNG/LÀ BAY
+bia_khung: BC163 trung | DC341@.35,.2/.45*1.7^bay BI.nhay.gao@-.75/.3*1.05 HU106@.35,.2
+bia_lech: .23
+bia_gan: 1.12
+# mo NH033
+BC163~sang rong+ | DC341@0/.3*1.7^bay HU107@-.9,-.3 | [[nhan:Nhân vật tưởng tượng, giọng AI]] Sáu giờ rưỡi sáng. Trên trời, giữa hai đám mây, có một cái xe máy đang bay. Nó khục khục. Nó xì khói. Nó *kêu như sắp chết tới nơi*. ~AT235@8:-2
+trung | BO.ngoi.gao@-.2,-.15,40/0.9^bay DC341@-.2,0,40/0.1*1.6^bay ME.dung.so@.95/.3^bay *gio | Ngồi trên xe là cả nhà Bi. Bố lái. Mẹ ôm bố. Mít ôm mẹ. Bi ngồi cuối, tay cầm một thứ *vừa rụng ra từ cái xe*. ~AT430@8:-3
+can | ME.noi.so | {ME} Anh ơi! Nó kêu to lắm! Hay là nó sắp hỏng?
+can | BO.noi.gao | {BO} Không! Nó sắp tốt! Tốt là rơi đấy!
+can | MI.noi.gao | {MI} Rơi đi bố! À nhầm! Hỏng đi bố!
+trung! | BI.nem.gao@0/.4^bay *gio | Bố quay lại, hét: "Bi! *Đập thêm phát nữa!*" Bi đập. Bụp! Cái xe rụng luôn ống xả, rồi vọt lên cao thêm mười mét. ~AT190@4:-2 ~AT156@6:-1 !!BỤP!
+==! NẾU BỐ CHẾ XE MÁY BAY/THÌ… CHỈ BAY ĐƯỢC KHI HỎNG
+== CẤM BI SỜ
+# vd NH116
+PK~chieu trung | BI.dung.ng@-.3 =Tivi@.7 =Quạt_điện@1.2 | Phải kể từ đầu. Đầu tiên là chuyện hai bàn tay của Bi. Nó không hư. Nó chỉ... *đụng đâu hỏng đấy*. ~AT166@8:-5
+trung! | BI.lui.nn@-.4 =Quạt_điện@.5 *bui | Bi sờ cái quạt, cái quạt rụng cánh. Bi sờ cái khóa cửa, cả nhà ngủ ngoài hiên. Bi chỉ *nhìn* cái bình hoa thôi, nó cũng nứt. ~AT140@3:-5 ~AT447@10:-4
+can | BI.dung.buon | Mà Bi có cố ý đâu. Bi sờ nhẹ lắm. Bi sờ như sờ con gà con. Thế mà đồ vật cứ nhìn thấy Bi là *tự buông tay ra*. ~AT430@8:-6
+trung | HX.dung.so@.5 BI.dung.ng@-.5 | Ông hàng xóm thấy Bi đi qua là dắt xe vào nhà. Quán net thấy Bi thì tự cúp điện. Ở lớp, thầy Nghiêm cho Bi viết bằng *phấn gãy sẵn*, đỡ mất công. ~AT472@7:-7
+can | TN.noi.nt | {TN} Bi này. Em đứng yên đấy. Đừng chạm vào bảng. Bảng mới.
+can | ME.noi.gi | {ME} Cái ấm thứ tư trong tháng rồi đấy con!
+trung | =Tủ_lạnh@-.4 =Nồi_cơm_điện_biết_nói@.4 ME.dung.tinh@1.1 | Thế là mẹ viết giấy, dán khắp nhà. Tủ lạnh: cấm Bi sờ. Nồi cơm: cấm Bi sờ. Mít thấy hay, Mít cũng *dán một tờ lên trán mình*. ~AT161@2:-7 ~AT160@7:-6
+can | MI.noi.cg | {MI} Em còn mới. Em chưa hỏng chỗ nào cả.
+can | BI.dung.buon | Bi cười theo. Rồi Bi đút hai tay vào túi quần. Bi để chúng nó ở trong đấy *cả ngày*. Ở trong túi thì chúng nó chẳng làm hại được ai. +.5s ~AT128@.5:-15
+XM~chieu trung | BO.dung.th@-.6 DC341@.4*1.6 | Trong khi đó, ngoài tiệm, bố có một giấc mơ. Bố muốn chế một cái *xe máy biết bay*. Để đi chợ khỏi kẹt đường. Bố làm sáu tháng. ~AT429@8:-5
+trung | BO.dung.sm@-.6 DC341@.4*1.6 | Hai cánh bằng tôn. Hai cánh quạt trần. Một cái ghế đủ cho bốn người. Mẹ khâu cho nó cái áo mưa. Bố bảo nó là *đứa con thứ ba*. ~AT048@3:-7
+can | HX.noi.nt | {HX} Sáu tháng mà cái quạt nhà tôi bác vẫn chưa trả đấy nhé.
+SN~sang rong | DC341@.2*1.7 BO.dung.th@-.8 NV080.dung.nn@1.2 | Ngày bay thử, cả xóm ra xem. Bố đội mũ. Bố nổ máy. Tiếng máy êm như ru. Đèn sáng. Cánh quay tít. Chiếc xe... *đứng im*. ~AT156@6:-2 ~AT443@12:-5
+can | BO.dung.nn | Bố vặn hết ga. Nó đứng im. Bố vỗ về nó. Nó đứng im. Bố xuống, bố chạy đẩy. Nó *lăn rất êm* ra tới đầu ngõ, rồi dừng lại xi nhan. ~AT250@9:-7
+can | HX.noi.th | {HX} Thế là xe máy có cánh. Quạt cũng mát đấy.
+can | TR.dung.nt | Bác trưởng thôn đo chiều cao bay được. Bác nằm rạp xuống đất, nhắm một mắt. Bác đọc: "Không phẩy... *không*." Bác ghi vào sổ rất cẩn thận. ~AT161@9:-6
+trung | BO.ngoi.buon@-.5 DC341@.4*1.6 | Người ta về hết. Bố ngồi xuống bậc thềm. Bố không nói gì. Sáu tháng trời. Con ốc nào cũng chặt. Chỗ nào cũng *hoàn hảo*. ~AT438@5:-7
+trung | BI.ron.tinh@-.6 DC341@.4*1.6 | Bi thương bố quá. Bi muốn an ủi cái xe một tí. Bi rút một tay ra khỏi túi. Bi *xoa xoa cái yên*. Chỉ xoa thôi. ~AT464@8:-14
+can | BI.dung.so | Keng. +.4s Một con ốc rơi ra. Rồi cái gương. Rồi cả cái yếm xe đổ xuống. Bi *đứng chết trân*. ~AT430@.1:0 ~AT140@4:-3
+trung! | HU106@.3 DC341@.3/1*1.7^bay BI.lui.nn@-.6 *bui | *Bụp!* Phành! Khục khục khục! Chiếc xe rùng mình, xì khói đen kịt, rồi... vọt thẳng lên trời! ~AT190@.1:0 ~AT235@2:0 ~AT179@6:-2 !!BAY RỒI!
+can | BO.noi.gao^song | {BO} Bi! Con vừa làm gì đấy?
+can | BI.noi.so | Bi mếu máo: "Con xin lỗi bố! Con làm *hỏng mất rồi*!" Bố nhìn lên trời. Bố nhìn Bi. Mắt bố sáng như cái đèn pha. ~AT446@5:-8
+can | BO.noi.sm | {BO} Làm lại phát nữa cho bố xem!
+can | HX.noi.gao^song | {HX} Bay được thì quay lại trả tôi cái cánh quạt!
+== KỸ SƯ TRƯỞNG KHOA LÀM HỎNG
+# rac NH033
+XM~toi trung | NL025@0 | Hai bố con thử cả đêm thì ra luật. Xe chạy tốt thì *nằm đất*. Xe vừa hỏng một cái là nó *vọt lên trời*. Hỏng ít bay thấp. Hỏng nhiều bay cao. ~AT167@4:-7
+trung | BO.dung.nt@-.5 DC234@.6 | Bố viết công thức lên bảng. Lỏng một con ốc: ngang ngọn cây. Tuột xích: ngang mái đình. Xì lốp sau: rẽ trái. *Rụng tay lái: cầu nguyện.* ~AT161@3:-7
+trung | BI.dung.th@-.5 DC343@.6*1.4 | Mà hỏng thì phải hỏng cho khéo. Hỏng quá tay là tan. Hỏng non tay là rơi. Cả nhà nhìn nhau. Rồi cả nhà *từ từ quay sang nhìn Bi*. ~AT446@9:-6
+trung | =Hộp_đồ_nghề@-.5*1.3 DC343@.5*1.4 | Thợ khác có một hộp đồ nghề để sửa. Nhà Bi có thêm *hộp thứ hai*, để phá. Trong ấy có ốc trờn ren, bu-gi ướt, và một viên sỏi rất vừa cái lỗ xăng. ~AT429@3:-6 ~AT430@10:-6
+can | BO.noi.tinh | {BO} Từ hôm nay con là kỹ sư trưởng. Khoa Làm Hỏng.
+can | BI.dung.sm^tim | Bi đứng ngẩn ra. Bi hỏi lại hai lần. Rồi Bi rút tay ra khỏi túi. *Cả hai tay.* Trông chúng nó trắng bệch, vì lâu không được ra nắng. ~AT459@5:-8
+trung! | BI.nem.vui@-.4 DC341@.4/.5*1.6^bay MI.dung.gao@-1 | Tập luyện bắt đầu. Bố hô: "Lên năm mét!" Bi búng nhẹ cái chắn bùn. Cạch. Đúng năm mét! Bố hô: "Rẽ phải!" Bi *thở vào cái xi nhan*. Rẽ phải! ~AT430@5:-3 ~AT250@11:-5
+can | MI.noi.ct | {MI} Anh ơi, anh làm hỏng đẹp quá!
+trung! | DC341@.2/.5*1.6^bay BI.nem.gao@-.6 | [[nhac:ĐỪNG LÀM THEO Ở NHÀ!]] Bi luyện ngày luyện đêm. Bi học được cách làm lỏng *đúng nửa vòng ren*. Bi học được tiếng xích sắp tuột. Bi biết con ốc nào hay dỗi, con ốc nào dễ tính. ~AT430@5:-4 ~AT429@9:-6
+can | BI.dung.khoc | Mười năm nay chưa ai nói với Bi câu ấy. Bi phải *quay mặt đi một tí*. +.5s ~AT459@.4:-10
+SN~sang trung | ME.dung.nt@.4 DC341@-.4*1.6 | Mẹ thì hỏi câu của mẹ: thế lúc muốn xuống thì làm thế nào? Bố bảo dễ lắm. Muốn xuống thì *sửa*. Vặn lại một con ốc, xuống năm mét. ~AT429@9:-5
+can | ME.noi.nt | {ME} Tức là đang ở trên trời, anh sửa, thằng Bi phá?
+can | BO.noi.th | {BO} Đúng. Xe này chạy bằng sức của hai bố con.
+== KẸT XE TRÊN MÂY
+# rac NH033
+BC163~sang rong! | BO.ngoi.vui@0,-.15,40/1.0^bay DC341@0,0,40/0.2*1.6^bay HU106@0,-.3 *gio | Sáng thứ hai, Bi đi học bằng đường trời. Không đèn đỏ. Không ổ gà. Từ nhà tới trường mất *hai phút*. Nếu không kẹt xe. ~AT235@.4:-4 ~AT179@6:-6
+trung! | SV036@0,.2*1.6 BO.ngoi.nn@-1,-.15,40/0.9^bay DC341@-1,0,40/0.1*1.6^bay | Kẹt xe! Phía trước là một đàn cò trắng, bay thành hàng, *rất đúng làn*, và rất chậm. Bố bấm còi. Cả đàn quay lại nhìn. ~AT155@7:-3 ~AT463@.3:-6
+can | BO.noi.gao^song | {BO} Các bác cò ơi! Cho cháu nó đi học với!
+trung | SV036@.2,.2*1.6 BI.dung.ng@-.8 | Con cò đầu đàn không nói gì. Nó chỉ cái biển treo ở mép mây: *"Đường ưu tiên cho cò. Đã dùng bốn nghìn năm."* ~AT442@4:-7
+trung | SV036@.1,.1*1.5 MI.vay.vui@-.8 | Đi sau đàn cò ba cây số thì Bi trễ học. Bi xin giấy xác nhận. Con cò cuối hàng rút một cái lông, ký vào vở Bi *một nét rất đẹp*. ~AT161@8:-6
+can | TN.noi.nn | {TN} Lý do đi muộn... "Kẹt cò"?
+BC165~sang trung | BO.dung.vui@-.5 DC341@.5*1.5 | Đường trời cũng có trạm xăng. Người ta bơm vào bình một thứ trắng trắng. Bố hỏi xăng gì. Họ bảo: "*Mây chín mươi lăm.*" Rẻ, mà thơm mùi mưa. ~AT453@3:-5
+can | MI.noi.sm | {MI} Cho con một cốc uống luôn được không ạ?
+BC163~dem trung! | NV148@.3*1.4 BO.ngoi.nn@-.8,-.15,40/0.9^bay DC341@-.8,0,40/0.1*1.6^bay *sao | Chiều về muộn, trời tối. Bỗng có tiếng còi. *Toét!* Một ông tròn vo, vàng ươm, đội mũ kê-pi, giơ gậy ra chặn đường. ~AT236@4:1
+can | NV148.noi.nt | {TRANG} Chào anh. Tôi là trăng. Đang làm nhiệm vụ.
+can | NV148.noi.nt | {TRANG} Anh cho kiểm tra: xe anh có hỏng hóc gì không?
+can | BO.noi.so | {BO} Dạ... hỏng nhiều lắm ạ.
+trung | NV148.dung.nn@.3*1.3 BO.dung.th@-.7 | Ông trăng cầm đèn soi. Mất gương. Mất yếm. Xích thì tuột. Lốp thì xẹp. Ống xả buộc bằng *dây thun buộc rau*. Ông toát mồ hôi. ~AT452@6:-6
+can | NV148.noi.nn | {TRANG} Xe thế này mà anh cũng dám bay à?
+can | BI.noi.th | Bi đáp ngay: "Dạ thưa chú, xe này mà *sửa thì mới nguy hiểm* ạ!" ~AT444@6:-4
+trung | NV148.dung.xiu@.3*1.3 DC345@-.4*1.5 | Ông trăng ghi biên bản. Lỗi một: chở bốn. Lỗi hai: không đội mũ. Ông phát luôn cho mỗi người một cái *mũ có cánh*. Đẹp quá, Mít xin phạt thêm. ~AT161@2:-6
+can | NV148.noi.cm | {TRANG} Đi chậm thôi. Đoạn này hay có sao băng.
+trung | NV148.dung.nt@.3*1.3 MI.dung.nt@-.6 | Mít hỏi chú trăng ơi, sao chú khi tròn khi khuyết. Ông trăng hạ giọng, bảo tại *lương trả theo tuần*. Cuối tháng thì ông gầy. ~AT443@9:-6
+== XE HÃNG XỊN
+# khung NH114
+BC163~chieu trung! | DC342@.5/.3*1.8^bay NV149.dung.th@.3/.5 BO.ngoi.nn@-.8,-.15,40/0.9^bay DC341@-.8,0,40/0.1*1.6^bay *gio | Rồi trên đường trời xuất hiện một chiếc xe khác. Trắng bóng. Không cánh quạt. Không tiếng động. Nó lướt ngang qua, *không làm rung một sợi mây*. ~AT230@6:-3 ~AT138@.6:-4
+can | NV149.noi.th | {VDX} Ồ! Cái gì đây? Bác chở đồng nát ạ?
+trung | NV149.dung.th@.4 DC342@-.5*1.6 | Anh ấy là nhà vô địch. Xe của anh là xe hãng, đời mới nhất, chạy pin. Nó tự lái, tự đỗ, tự khen chủ. Nó nói: "*Anh lái hay quá.*" ~AT165@9:-5
+can | BO.dung.nt | Bố nhìn cái xe hãng, bố hỏi mở máy ra xem được không. Anh kia cười, bảo xe này *không có chỗ mở*. Hỏng thì vứt, mua cái mới. Bố nghe xong bố xoa cái xe của bố. ~AT048@12:-8
+can | NV149.noi.cg | {VDX} Đua không bác? Tới đám mây kia thôi!
+trung! | BO.ngoi.gao@-.5,-.15,40/1.0^bay DC341@-.5,0,40/0.2*1.6^bay DC342@.7/.6*1.6^bay *gio | Đua luôn! Xe hãng vọt đi, êm ru. Xe bố khục khục, khục khục, bám theo. Bi đập một cái. *Vượt!* Bi đập cái nữa. *Vượt xa!* ~AT235@4:-2 ~AT190@7:-3 ~AT190@9:-3
+trung! | BO.ngoi.nn@0,-.15,40/1.1^bay DC341@0,0,40/0.3*1.6^bay *gio | Đang dẫn đầu thì bố ngứa tay. Bố thấy con ốc lỏng. Bố không chịu được. Bố *vặn chặt lại*. Thế là xe chạy êm ru... và rơi. ~AT429@8:-3 ~AT446@11:-4
+can | BI.noi.gao^song | Bi hét: "Bố ơi, đừng sửa! *Đừng sửa!*" Mà bố là thợ. Bố thấy ốc lỏng thì như người ta thấy ghế đổ. Bố phải dựng lên. ~AT146@.3:-14
+trung! | BI.nem.gao@0/.3^bay HU106@0,-.1/.1 *gio | Còn cách ngọn tre đúng một gang tay thì Bi giật được cái nắp bình xăng ra. Bụp! Xe *vọt ngược trở lên*. Ngọn tre rụng mất ba cái lá. ~AT190@7:-1 ~AT179@8:-3
+can | NV149.noi.cg | {VDX} Bác lái hay đấy! Lái kiểu gì mà như... thả diều thế!
+BC164~chieu rong+ | NV084@0,-2.2 NV149.dung.th@.6 BO.dung.so@-.6 | Tháng ấy có hội thi sửa xe toàn quốc. Bố với Bi đi thi. Đề thi có một câu thôi: "Sửa xe *cho tốt*, rồi bay một vòng quanh sân." ~AT461@.4:-6
+trung | BO.quy.tinh@-.3 DC341@.5*1.5 | Bố sửa. Trời ơi, bố sửa đẹp lắm. Ốc nào ra ốc nấy. Máy nổ như hát. Giám khảo cho mười điểm, mười điểm, *mười điểm*. ~AT429@3:-4 ~AT145@10:-6
+trung! | DC341@0*1.7 NV138.dung.nn@.9,-.5 | Rồi tới phần bay. Xe bố nổ máy, êm ru... và *đứng im*. Xe tốt quá mà. Một phút. Hai phút. Khán đài bắt đầu xì xào. ~AT443@7:-4
+can | BO.dung.xiu | Bố vặn ga, bố toát mồ hôi. Bố nói nhỏ với cái xe: "Hỏng đi con. *Một tí thôi mà.*" Nhưng nó đang khỏe quá, nó chỉ nháy đèn chào khán giả. ~AT250@10:-7
+can | BI.dung.tinh | Bi biết phải làm gì. Bi chạy ra, giơ tay lên, định búng một cái. Đúng một cái thôi. Thì có tiếng *còi trọng tài*. ~AT057@10:0
+can | NV149.noi.gao^song | {VDX} Khoan! Thằng bé kia đang phá xe! Tôi nhìn thấy!
+trung | BI.dung.so@0 NV138.dung.gi@.9,-.4 | Cả sân nhìn vào hai bàn tay Bi. Giám khảo mở luật ra. Luật ghi rõ: *cấm làm hỏng xe trong khi thi sửa xe*. Bố bị loại. ~AT166@11:-3
+can | NV149.noi.th | {VDX} Có đôi tay như thế thì ở nhà cho lành em ạ.
+can | BI.dung.buon | Bi không nói gì. Bi nhìn xuống. Rồi Bi từ từ *đút hai tay vào túi*. Kéo khóa lại. +.7s ~AT111@.4:-14 ~AT456@6:-9
+can | BO.dung.buon | Bố định nói gì đó. Nhưng mà loa đã gọi tên người khác. Hai bố con dắt chiếc xe ra góc sân. Chiếc xe *lăn êm ru*, nghe mà tức. ~AT438@8:-8
+== HẾT PIN GIỮA TRỜI
+# khung NH112
+rong! | DC342@.2/1.6*1.8^bay NV084@0,-2.2 *phao | Nhà vô địch vào bay biểu diễn. Mỗi vòng đẹp hơn một vòng. Anh bay cao dần, cao dần. Cả sân ngửa cổ. Pháo hoa nổ. Chẳng ai để ý *cái đèn đỏ bé xíu* trên xe. ~AT144@6:-6 ~AT467@13:-4
+MA~chieu trung! | NV149.dung.nn@-.3/.6^bay DC342@.5/.4*1.6^bay | Xe nói: "Anh lái hay quá." Rồi xe nói: "*Pin còn một phần trăm.*" Rồi xe nói: "Chúc anh ngủ ngon." Rồi xe không nói gì nữa. +.4s ~AT472@11:-1
+can! | NV149.noi.so | {VDX} Ơ? Này! Dậy đi! Anh vẫn đang ở trên này mà!
+can | NV149.dung.so^bay | Anh bấm nút gọi tổng đài. Tổng đài nói: "Để được hỗ trợ, *xin mời quý khách mang xe tới cửa hàng gần nhất*." ~AT153@2:-6
+trung! | DC342@.2/.5*1.6 NV149.om.so@-.4/.5 *gio | Chiếc xe rơi xuống một đám mây, kẹt lại ở đấy. Đám mây thì mỏng. Mà gió thì mạnh. Mỗi cơn gió qua lại *mang đi một miếng mây*. ~AT021@4:-3 ~AT448@9:-10
+BC164~chieu rong! | NV080.dung.so@-1 NV138.dung.so@.9 | Cả sân thi có hai trăm thợ giỏi nhất nước. Hai trăm cái cờ lê. Sửa cái gì cũng được. Mà không ai có một cái xe *bay được tới đó*. ~AT144@.5:-8
+can | TR.noi.gao^song | {TR} Có ai có cái thang nào... dài bốn cây số không?
+can | BO.dung.gi | Bố chạy tới cái xe của mình. Bố nắm con ốc, vặn ngược ra. Vặn được nửa vòng thì tay bố *tự vặn chặt lại*. Bố thử lại. Nó lại vặn chặt. ~AT429@7:-3 ~AT429@10:-3
+can | BO.noi.so | {BO} Bố... bố không làm hỏng được. Tay bố không biết làm thế.
+trung | BO.quy.tinh@-.35 BI.dung.buon@.4 | Bố đi tới chỗ Bi. Bố quỳ xuống. Bố kéo cái khóa túi quần ra. Bố cầm lấy hai bàn tay của Bi, *lôi ra ngoài*. ~AT456@7:-8
+can | BO.noi.tinh | {BO} Cả nước này có hai trăm người biết sửa. Nhưng chỉ có mình con là làm được cái này.
+can | BI.noi.buon | Bi hỏi: "Lỡ con làm hỏng *hẳn* thì sao bố?" Bố bảo: "Thì có bố ngồi ngay đằng trước." +.6s ~AT459@7:-7
+# giai NH115
+trung! | BI.nem.gao@-.4 DC341@.4*1.7 HU106@.4 *bui | Bi hít một hơi. Bi xòe hai bàn tay. Và Bi... *sờ*! Bụp! Bụp! Bụp! Gương rơi! Yếm rơi! Xích tuột! Chiếc xe gầm lên sung sướng! ~AT190@5:0 ~AT190@6:0 ~AT190@7:0 ~AT235@9:-1 !!HỎNG ĐI!
+MA~chieu rong! | BO.ngoi.gao@0,-.15,40/1.3^bay DC341@0,0,40/0.5*1.6^bay HU106@0,-.2 *gio | Hai bố con lao thẳng lên trời, để lại sau lưng một vệt khói đen và *rất nhiều phụ tùng*. Dưới sân, hai trăm ông thợ chạy đi nhặt hộ. ~AT179@.3:-1 ~AT430@6:-4
+trung! | BO.ngoi.gao@-.5,-.15,40/1.2^bay DC341@-.5,0,40/0.4*1.6^bay NV148@.7/.8*1.2 | Ông trăng đứng sẵn ở ngã tư mây, một tay chặn đàn cò, một tay vẫy vẫy: "*Đi đi! Cho đi! Đường ưu tiên!*" ~AT236@5:-2 ~AT463@2:-6
+trung! | DC342@.6/.4*1.5 NV149.dung.khoc@.2/.4 BO.ngoi.gao@-.8,-.15,40/1.2^bay DC341@-.8,0,40/0.4*1.6^bay | Kia rồi! Đám mây chỉ còn bằng cái chiếu. Nhà vô địch ôm cái xe trắng, mặt còn trắng hơn. Bi quăng sợi dây. Móc! *Kéo!* ~AT450@10:-2 ~AT146@4:-9
+can | NV149.noi.khoc | {VDX} Xe em... xe em nặng lắm! Pin bốn trăm cân!
+can | BO.noi.gao | {BO} Nặng mấy cũng kéo! Ngồi yên, đừng có nhúc nhích!
+trung! | BO.ngoi.gao@-.4,-.15,40/1.1^bay DC341@-.4,0,40/0.3*1.6^bay DC344@.7/.4*1.4 *gio | Xe bố chùng xuống. Khục... khục... Nặng quá! Tụt dần. Tụt dần. Bố hét: "Bi! Hỏng *nữa đi con*!" ~AT235@2:-1 ~AT467@7:-6
+can! | BI.nem.gao@0/.4^bay *gio | Bi đập cái phanh. Lên một tí. Bi giật cái đèn. Lên một tí. Bi bẻ cái còi, giật cái yên. Hết. Chẳng còn gì để hỏng. *Chỉ còn đúng cái máy.* ~AT448@1:-2 ~AT430@4:-2 ~AT168@9:-5
+can | BO.dung.tinh | Cái máy ấy là bố làm sáu tháng. Đứa con thứ ba của bố. Bi nhìn bố. Bố không quay lại. Bố chỉ *gật đầu*. +.6s ~AT111@.4:-15
+trung! | BI.nem.gao@-.3/.4^bay HU106@.3,.1/.3 HU101@.3,.2/.4 | Bi đặt tay lên cái máy. Nó nóng hổi, nó run run. Bi thì thầm: "Xin lỗi nhé. *Bay hộ tớ một chuyến.*" Rồi Bi sờ. ~AT168@2:-7
+rong! | HU106@0,-.1/.2 BO.ngoi.gao@0,-.15,40/1.6^bay DC341@0,0,40/0.8*1.6^bay DC342@.9/.5*1.3^bay *phao *rung | *BÙM!* Hỏng hẳn! Hỏng nát! Hỏng chưa từng có! Chiếc xe kéo theo cả xe hãng, cả nhà vô địch, vọt lên tới *tận trên mây*! ~AT183@.1:0 ~AT179@1.5:0 ~AT462@4:-4 !!HỎNG HẲN!
+can | NV149.noi.gao^song | {VDX} Cao quá! Cao quá rồi! Giờ xuống kiểu gì?
+trung | BO.quy.tinh@-.4/.4^bay BI.cam.tinh@.4/.4^bay | Muốn xuống thì phải sửa. Bố lấy cái cờ lê ra. Bi giơ từng con ốc cho bố. Bố vặn một con, xe xuống năm mét. Bi *khẽ nới ra một tí*, xe chậm lại. ~AT429@8:-3 ~AT429@11:-3
+trung | BO.dung.cm@-.4/.4^bay BI.dung.cm@.4/.4^bay *sao | Một tay sửa, một tay phá. Một tay sửa, một tay phá. Hai bố con chẳng nói câu nào. Chiếc xe đi xuống *êm như một cái lá*. ~AT457@6:-6 ~AT110@.4:-14
+trung | NV148.dung.cm@.5/.8*1.2 SV036@-.5/.3*1.3 | Ông trăng đi bên cạnh, soi đèn cho hai bố con vặn ốc. Đàn cò bay phía sau, nhặt được con ốc nào thì *ngậm mang lại* con ấy. ~AT463@8:-8
+BC164~chieu trung! | DC341@-.3*1.6 DC342@.8*1.5 HU106@-.3 | Đúng lúc hai bánh chạm đất, bố vặn xong con ốc cuối cùng. Máy nổ êm ru. Xe *xi nhan phải*, rồi tự đỗ vào đúng vạch. ~AT250@8:-4 ~AT145@11:-1
+== HAI TAY MỚI ĐỦ MỘT CÁI XE
+# ket NH110
+rong | NV084@0,-2.2 NV138.votay.ct@.8 BO.dung.ng@-.4 BI.dung.ng@0 *phao | Cả sân vỗ tay. Ban giám khảo họp gấp ba phút. Họ mở luật ra, gạch dòng "cấm làm hỏng", viết thêm: "*trừ khi hỏng đúng lúc*." ~AT145@.2:-3 ~AT161@8:-6
+trung | NV149.dung.ng@.4 BI.dung.nt@-.4 | Nhà vô địch đi tới. Lần này anh không đeo kính râm. Anh nhìn hai bàn tay của Bi, nhìn lâu lắm. Anh gãi đầu, anh *chìa tay mình ra*. ~AT442@9:-9
+can | NV149.noi.ng | {VDX} Em... em bắt tay anh một cái được không?
+can | BI.dung.ng | Bi bắt tay anh. Rắc. *Cái đồng hồ của anh rơi ra.* Cả hai nhìn xuống. Rồi cả hai cùng cười. ~AT430@3:-1 ~AT143@7:-6
+can | NV149.noi.ct | {VDX} Kệ nó! Anh nhờ bố em sửa!
+can | BO.dung.cm | Bố thì đã mở được cái xe hãng ra rồi. Bố tìm thấy cái ốc giấu dưới tem. Bố bảo: "Đấy, *xe nào mà chẳng có chỗ mở*. Chịu khó tìm là thấy." ~AT429@5:-5
+SN~chieu trung | ME.dung.cm@-.4 =Tủ_lạnh@.5 | Về nhà, mẹ đi một vòng, bóc hết những tờ giấy "Cấm Bi sờ". Bóc cả tờ trên trán Mít. Mẹ dán tờ mới: "*Bi sờ nhẹ thôi nhé.*" ~AT456@5:-4
+can | BI.dung.cm | Bi đọc tờ giấy ấy. Bi đọc đi đọc lại, như người ta đọc *giấy khen*. ~AT110@.3:-14
+XM~toi trung | BO.dung.cm@-.5 BI.dung.cm@.1 DC341@.9*1.4 | Tối ấy, bố lắp lại cái máy. Bi hỏi: "Bố ơi, sao trời cho con đôi tay này nhỉ?" Bố lau từng con ốc, bố nghĩ một lúc. ~AT429@8:-7
+can | BO.noi.cm | {BO} Chắc tại trời thấy bố cứ vặn chặt quá.
+can | BO.noi.cm | {BO} Nên phải có một đứa, nới ra cho bố.
+trung | BO.dung.cm@-.35 BI.dung.vui@.35 | Hai bố con giơ tay ra so. Tay bố chai, dính dầu. Tay Bi bé, dính dầu y hệt. Đặt cạnh nhau, trông giống *một bộ đồ nghề đủ đôi*. +.4s ~AT459@8:-7
+SN~sang trung | MI.dung.sm@-.4 BI.dung.vui@.3 =Tủ_lạnh@1 | Sáng ra, trời nóng, Bi muốn uống nước. Bi nhìn tờ giấy. Bi mở tủ lạnh, *nhẹ thôi*. Thật nhẹ. Đúng như mẹ dặn. ~AT149@6:-8
+can | MI.dung.nn | Cạch. +.6s ~AT430@.1:0
+trung! | =Tủ_lạnh@.2/1*1.2^bay BI.lui.nn@-.6 HU106@.2 *bui | *Bụp!* Phành phành phành! ~AT190@.1:0 ~AT229@.8:-1 !!Ơ KÌA!
+can | ME.noi.gao^song | {ME} Bi ơi! Trong đấy còn nồi thịt kho!
+rong | =Tủ_lạnh@.1/1.6*1.1^bay BO.nhay.sm@-.6 ME.chay.so@.6 | Mẹ chạy theo cái tủ lạnh. Còn bố thì đứng giữa sân, ngửa cổ lên, hai mắt lại sáng như đèn pha. Bố lẩm bẩm: "*Hóa ra là tủ lạnh…*" ~AT179@.5:-5 ~AT167@9:-7
+trung | BI.vay.vui@-.4 DC341@.6*1.4 | [[ket:PHIM DÀI: NẾU BI… THÌ]] Còn bạn, bạn có cái dở nào mà có hôm lại rất được việc không? Kể cho Bi nghe với. Đăng ký kênh, rồi xem tiếp phim bên cạnh nhé. +7s
