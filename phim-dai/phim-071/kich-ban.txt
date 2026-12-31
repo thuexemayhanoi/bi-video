@@ -1,0 +1,172 @@
+phim: 71
+ten: Nếu Bi Kẹt Mãi Trong Một Ngày Thứ Hai Thì Thuộc Lòng Cả Làng
+tieude: Nếu Bi Kẹt Mãi Trong Một Ngày Thứ Hai Thì Thuộc Lòng Cả Làng ⏰
+mota: Sáng nào Bi mở mắt ra cũng là thứ Hai. Lần đầu Bi hoảng. Lần ba mươi Bi được mười điểm. Lần một nghìn Bi biết ai sắp vấp, ai sắp rơi trứng, trong lọ có bao nhiêu hạt gạo. Chỉ có một ông cụ ngồi ở bưu điện là Bi chưa hỏi tên bao giờ.
+tukhoa: vòng lặp thời gian, kẹt trong một ngày, thứ hai, nếu bi thì, bi đến rồi, phim hoạt hình 3d, hoạt hình hài hước, chuyện làng, phim ấm áp, hoạt hình việt nam, phim dài hoạt hình, giả tưởng
+hashtag: #BiDenRoi #NeuBiThi #VongLapThoiGian #HoatHinh3D
+ghim: Hôm nay bạn đã để ý tới ai mà mọi ngày bạn vẫn đi ngang qua? ⏰💚
+bia: LẠI/THỨ HAI
+bia_khung: BC206~sang trung | BI.dung.gao@-.45*1.2 DC396@.8,-.3*1.1
+bia_lech: .23
+bia_gan: 1.1
+# mo NH049
+BC206~sang rong+ | DC396@.7 BI.di.bt@-.6 | [[nhan:Nhân vật tưởng tượng, giọng AI]] Bảy giờ hai phút, sáng thứ Hai. Bi đi qua gốc ổi đầu phố. Bi *không thèm nhìn lên*. ~AT076@.5:-12 ~AT053@4:-8
+can | BI.BK254.bt | Bi chỉ giơ một tay ra. Một quả ổi rơi xuống, *vào đúng lòng bàn tay*. ~AT138@2:-7 ~AT184@3:-4
+can | TI.noi.nn | {TI} Ơ! Sao mày biết nó rơi?
+trung | TI.di.vui@.4 BI.dung.bt@-.4 | Bi bảo: "Đứng im đấy. Bước nữa là vấp." Tí cười. Tí bước tới. *Tí vấp.* ~AT444@5:-7 ~AT139@7:-2
+trung | HX.dung.nn@.4 BI.di.bt@-.5 | Bi không ngoái lại, Bi chỉ đếm: "Bác hàng xóm. Rổ trứng. Ba, hai, một." *Choang!* ~AT471@3:-7 ~AT158@6.6:-1
+can | HX.noi.nn | {HX} Cháu... cháu là thầy bói đấy à?
+rong | HU138@0 BI.dung.bt@0 | Bi không phải thầy bói. Chỉ là cái sáng thứ Hai này, Bi đã sống… *ba trăm lần rồi*. +.6s ~AT445@.5:-6 ~AT446@6:-5
+==! NẾU BI KẸT MÃI TRONG THỨ HAI/THÌ… THUỘC LÒNG CẢ LÀNG
+== THỨ HAI ĐẦU TIÊN
+# vd NH116
+PN~sang trung | BI.ngu.xiu@0 | Lần đầu tiên thì nó cũng chỉ là một ngày thứ Hai bình thường. Nghĩa là *dở*. ~AT142@.4:-9 ~AT269@3.4:-5
+can | ME.noi.bt | {ME} Bi ơi! Sáu giờ rồi! Thứ Hai rồi con ơi!
+trung | BI.di.xiu@0 | Thứ Hai là cái ngày mà cái gối nó dính vào má. Bi đánh răng bằng mắt nhắm. Bi đi *hai chiếc dép của hai người khác nhau*. ~AT225@7:-6
+SN~sang can | TR.noi.vui | {TR} A lô, a lô! Hôm nay là thứ Hai! Chúc bà con đầu tuần phấn khởi!
+trung | BI.dung.xiu@-.3 %Tương,_chó_của_Bi@.4 | Bi chẳng phấn khởi. Con Tương cũng không. *Cái cây trong chậu cũng không.* ~AT438@2:-8 ~AT062@4:-14
+BC206~sang trung | DC396@.5 BI.di.xiu@-.3 | Bảy giờ hai phút, Bi đi qua gốc ổi đầu phố. *Cộp.* Quả ổi rơi trúng đỉnh đầu Bi. ~AT184@4.6:0 ~AT444@6:-6
+trung | TI.dung.vui@.4 BI.dung.nguu@-.4 | Tí cười Bi. Cười được ba giây thì *Tí vấp hòn gạch*. ~AT143@.5:-9 ~AT139@4:-2
+trung | HX.dung.nn@0 | Bác hàng xóm quay ra xem ai ngã. Thế là bác *buông luôn rổ trứng*. ~AT158@4:-1 ~AT439@.4:-8
+LH~sang can | TN.noi.vui | {TN} Cất hết sách vở! Kiểm tra mười lăm phút!
+can | BI.viet.so | Bi được *ba điểm*. Một điểm vì viết đúng tên. Một điểm vì viết đúng ngày. Một điểm vì *thầy thương*. ~AT161@.5:-6 ~AT443@8:-6
+SN~mua trung | BI.dung.xiu@0 | Năm giờ chiều trời đổ mưa. Đúng lúc Bi *vừa phơi xong đôi giày*. ~AT074@.4:-6 ~AT442@5:-8
+PN~dem trung | BI.ngoi.xiu@0 *khuya | Tối, Bi leo lên giường, kéo chăn qua đầu. Bi tự nhủ: "Thôi. Ngày thứ Hai nào thì cũng phải hết." +.4s ~AT438@3:-8
+can | BI.ngu.bt *khuya | *Ngày thứ Hai này thì không.* +.5s ~AT270@.4:-2 ~AT131@1:-10
+== LẠI THỨ HAI
+# rac NH117
+PN~sang can | ME.noi.bt | {ME} Bi ơi! Sáu giờ rồi! Thứ Hai rồi con ơi!
+trung | BI.dung.nn@-.4 ME.dung.nt@.4 | Bi dụi mắt: "Mẹ ơi, hôm qua là thứ Hai rồi mà." Mẹ sờ trán Bi. Mẹ bảo: "*Không sốt. Dậy.*" ~AT446@1:-7 ~AT443@7:-6
+SN~sang can | TR.noi.vui | {TR} A lô, a lô! Hôm nay là thứ Hai! Chúc bà con đầu tuần phấn khởi!
+BC206~sang trung | DC396@.5 BI.dung.so@-.3 | Bi đi rón rén. Bảy giờ hai phút. *Cộp.* Trúng đúng cái chỗ hôm qua. ~AT168@.4:-9 ~AT184@4:0
+trung | TI.noi.ct@.4 BI.dung.so@-.4 | Bi hét: "Tí! Coi chừng, hôm qua mày vấp ở đây rồi!" Tí bảo hôm qua chủ nhật, *Tí ngủ tới trưa*. Rồi Tí vấp. ~AT182@.6:-12 ~AT139@9:-2
+LH~sang can | TN.noi.vui | {TN} Cất hết sách vở! Kiểm tra mười lăm phút!
+can | BI.viet.nt | Vẫn đúng cái đề ấy. Từng câu, từng chữ. Và Bi vẫn được *ba điểm*. Bi có nghĩ là nó hỏi lại đâu. ~AT161@1:-7 ~AT443@6:-5
+NB~chieu trung | ON.ngoi.nt@.4 BI.noi.so@-.4 | Bi chạy sang hỏi ông nội. Ông nghe xong, gật gù rất lâu. Ông bảo già như ông thì *ngày nào mà chẳng là thứ Hai*. ~AT168@4:-9 ~AT443@8:-7
+PN~dem trung | BI.ngoi.so@0 *khuya | Tối hôm đó Bi không ngủ. Bi ngồi canh, mở mắt to bằng cái chén. Mười một giờ. Hai giờ. Năm giờ năm mươi chín… ~AT471@.4:-8 ~AT445@6:-6
+PN~sang can! | NL041@0*1 | *Tách.* Bi nằm trên giường. Chăn kéo qua đầu. Chuông kêu. ~AT270@.1:0 ~AT269@2:-5
+can | ME.noi.bt | {ME} Bi ơi! Sáu giờ rồi! Thứ Hai rồi con ơi!
+trung | BI.dung.gi@0 | Lần thứ tư, Bi giấu cái đồng hồ vào chum gạo. Lần thứ năm, Bi *xé tờ lịch*. Sáng ra tờ lịch lại lành nguyên. ~AT160@6:-5 ~AT270@8:-6
+SN~sang trung | =Đồng_hồ_treo_tường@.4*1.2 BI.quy.sm@-.4 | Lần thứ sáu, Bi ngồi thương lượng với cái đồng hồ. Bi hứa cho nó hai cái kẹo. Cái đồng hồ *không ăn kẹo*. ~AT471@.4:-7 ~AT443@8:-6
+DL~sang trung | BI.chay.so@0 | Lần thứ bảy, Bi chạy một mạch sang tận làng bên. Bi hỏi một bác đang cày: "Bác ơi, làng bác hôm nay *thứ mấy*?" ~AT053@.4:-5 ~AT439@4:-8
+can | NO.noi.bt | {NAM} Thứ Hai chứ thứ mấy. Bên cháu khác à?
+can | BI.di.xiu | Bi đi bộ về. Mười hai cây số. Đi về tới nhà thì tối, *ngủ một giấc, lại thứ Hai*. ~AT053@.4:-9 ~AT270@6:-6
+SN~sang trung | BO.noi.bt@.4 BI.dung.xiu@-.4 | Lần thứ chín, Bi xin mẹ: "Mai mẹ đừng gọi con nữa nhé." Sáng hôm sau mẹ quên, tất nhiên. Mà mẹ không quên thì *cũng còn có bố*. ~AT443@8:-6
+== LẦN THỨ BA MƯƠI
+# vd NH116
+BC206~sang trung | BI.di.nt@-.3 DC396@.6 | Lần thứ mười, Bi đội cái nồi khi đi qua gốc ổi. Lần thứ mười lăm, Bi *bước sang bên phải*. ~AT184@4:-3 ~AT437@8:-7
+can | BI.BK254.sm | Lần thứ hai mươi, Bi mới nghĩ ra là có thể *giơ tay ra đỡ*. Ổi chín. Ngọt lắm. Hai mươi lần rồi giờ Bi mới biết. ~AT184@4:-5 ~AT165@6:-9
+LH~sang can | TN.noi.nn | {TN} Bi! Em được… mười điểm? Khoan. Để thầy ngồi xuống đã.
+trung | =Bài_kiểm_tra@.5*1.3 BI.dung.sm@-.4 | Lần thứ ba mươi, Bi được mười điểm. Bi thú thật: "Em có giỏi đâu ạ. Em chỉ *làm đi làm lại ba mươi lần*." ~AT462@.4:-7 ~AT160@5:-9
+can | TN.noi.cm | {TN} Thì người ta gọi cái đấy là học đấy em.
+can | BI.dung.nn | Bi giật mình. Hóa ra bấy lâu nay Bi bị cho đi học mà *không ai báo trước*. ~AT446@.4:-6 ~AT444@5:-7
+SN~mua trung | BI.dung.sm@0 | Năm giờ chiều. Bi nhìn trời, thong thả cất giày vào nhà. Bi búng tay. *Mưa.* ~AT470@3.6:-4 ~AT074@4.4:-3
+SN~sang trung | TR.noi.vui@.4 BI.noi.vui@-.4 | Bi còn thuộc cả bài loa phường. Bác trưởng thôn nói tới đâu, Bi *nói theo tới đó*. Kể cả chỗ bác ho. ~AT177@.3:-8 ~AT440@7:-4
+== THUỘC LÒNG CẢ LÀNG
+# rac NH114
+BC206~sang rong+ | BI.BK255.bt@0 | Lần thứ một trăm. Bi bước ra phố như người *bước ra sân khấu*. ~AT461@.4:-8 ~AT433@.3:-12
+can | BI.BK254.bt | Tay trái đỡ quả ổi. ~AT184@.8:-2
+trung | BI.quet.bt@-.4 TI.di.vui@.5 | Chân phải gạt hòn gạch. Tí bước qua. *Tí không vấp.* Tí còn chẳng biết là có hòn gạch. ~AT048@1:-6 ~AT470@4:-5
+trung | BI.lui.bt@-.4 HX.dung.nn@.4 | Bi lùi hai bước, hứng gọn rổ trứng sau lưng. *Không vỡ một quả nào.* Mười một giây, xong hết cả phố. ~AT437@4:-4 ~AT145@7:-8
+can | HX.noi.nn | {HX} Trời ơi! Mười năm nay sáng nào tôi cũng... à không. Hôm nay tôi mới suýt rơi thôi mà.
+QB~sang trung | ME.dung.nn@.4 BI.dung.bt@-.4 | Khách chưa kịp ngồi, Bi đã đọc: "Bàn hai không hành. Bàn ba nhiều ớt. Bàn năm *quên mang ví*." Bàn năm sờ túi. Quên thật. ~AT158@.4:-11 ~AT444@9:-6
+NB~chieu trung | ON.ngoi.nn@.45 BI.ngoi.bt@-.45 =Bàn_trà@0,.3 | Lần thứ hai trăm, Bi thắng cờ ông nội *sau chín nước*. Ông tháo kính ra lau. Ông đeo vào. Ông vẫn thua. ~AT471@4:-2 ~AT442@7:-8
+can | ON.noi.nt | {ON} Mày học cờ của ai thế hả cháu?
+can | BI.noi.cm | Bi bảo: "Của ông ạ. *Ông dạy cháu hai trăm ván rồi.*" Ông bảo ông nhớ là mới có một ván thôi. ~AT459@6:-9
+CH~sang can | BC.noi.nn | {BC} Bi! Sao mày biết bác định bán đắt hơn hai nghìn?
+PN~sang trung | BI.ngu.sm@0 | Lần thứ bốn trăm mười hai, Bi ngủ cả ngày. Lần thứ bốn trăm mười ba, *cũng thế*. ~AT142@.5:-6 ~AT443@6:-7
+SN~chieu trung | BI.ngoi.sm@-.3 %Tương,_chó_của_Bi@.4 | Lần thứ năm trăm, Bi học xong tiếng của con Tương. Hóa ra nó chỉ nói đi nói lại *đúng một câu*: "Cái gì đấy? Cho tao với!" ~AT062@.6:-9 ~AT062@4:-10 ~AT444@9:-6
+PN~sang trung | DC397@.5 BI.ngoi.nt@-.4 | Rồi Bi hết việc. Bi đếm gạo. Đếm mất bốn mươi ngày thứ Hai. Trong chum nhà Bi có *một triệu hai trăm ba mươi tư nghìn năm trăm sáu mươi bảy hạt*. ~AT158@.5:-12 ~AT018@6:-9
+can | ME.noi.gi | {ME} Thế con đếm xong thì con vo gạo hộ mẹ chưa?
+BC124~sang rong | NV080.dung.vui@.7 BI.dung.sm@-.5 | Lần thứ một nghìn, cả làng kéo tới sân đình. Người ta bảo thằng Bi biết hết. Người ta hỏi, Bi đáp, *chưa ai kịp hỏi hết câu*. ~AT143@.4:-9 ~AT471@6:-8
+can | TR.noi.vui | {TR} Bi ơi! Thế mai trời có mưa không cháu?
+can | BI.dung.nn | Bi mở miệng ra. Rồi Bi ngậm lại. Lần đầu tiên sau một nghìn ngày, *Bi không biết trả lời*. +.4s ~AT442@1:-4 ~AT063@3:-10
+rong | NV080.dung.nn@.6 BI.dung.buon@-.5 | Cả sân đình im lặng. Người ta cứ tưởng câu ấy là *câu dễ nhất*. ~AT442@.3:-7 ~AT034@2:-12
+can | BI.noi.buon | "Mai ạ? Cháu không biết. Cháu… *chưa bao giờ được tới đó*." +.7s ~AT111@.4:-14
+== KHÔNG AI NHỚ
+# khung NH111
+BE~sang trung | BI.quet.sm@-.4 ME.dung.nn@.5 | Có một lần thứ Hai, Bi quyết định tặng mẹ một ngày thật đẹp. Bi dậy trước mẹ. Bi nấu cơm. Bi quét nhà, *quét cả gầm tủ*. ~AT447@.4:-9 ~AT459@8:-9
+PK~toi trung | ME.om.khoc@.2 BI.dung.cm@-.4 | Bi gấp quần áo. Bi sửa cái quạt. Tối, Bi bóp vai cho mẹ. Mẹ ôm Bi. *Mẹ khóc.* ~AT434@.4:-14 ~AT110@4:-14
+can | ME.noi.khoc | {ME} Mẹ sẽ nhớ ngày hôm nay suốt đời.
+PN~dem can | BI.dung.cm *khuya | Đêm ấy Bi đi ngủ mà trong bụng ấm. Bi nghĩ, thứ Hai mà như thế này thì *có thêm vài cái cũng được*. ~AT459@.6:-10 ~AT454@6:-12
+PN~sang can | ME.noi.bt | {ME} Bi ơi! Sáu giờ rồi! Thứ Hai rồi con ơi! +.6s
+trung | BI.dung.buon@-.4 ME.dung.bt@.4 | Bi chạy ra. Bi nhìn mẹ thật kỹ. Bi hỏi: "Mẹ có nhớ hôm qua không?" Mẹ bảo: "*Hôm qua con ngủ tới trưa chứ gì.*" ~AT111@.4:-14 ~AT457@9:-9
+can | BI.dung.buon | Bi gật đầu. Bi bảo vâng. Cái ngày đẹp nhất ấy, giờ cả làng chỉ có *mỗi Bi giữ*. +.6s ~AT110@.4:-14
+SN~chieu trung | MI.dung.vui@.35^tre=.66 BI.dung.cm@-.4 | Chiều nào Mít cũng tết cho Bi một cái vòng cỏ. Mít tết *cả buổi chiều*. Sáng nào ngủ dậy, cổ tay Bi cũng trống không. ~AT459@.6:-10 ~AT442@9:-9
+BC206~sang trung | TI.di.vui@.5 BI.dung.buon@-.5 | Bi đỡ cho Tí khỏi vấp đúng một nghìn lần. Tí chưa cảm ơn lần nào. Tí *có biết đâu mà cảm ơn*. ~AT048@2:-9 ~AT434@.3:-14
+rong | HU138@0 BI.dung.buon@0 | Bi nhìn quanh. Cả phố đầy những vết chân của Bi. Toàn những hôm nay cũ. Chẳng cái nào *thành được hôm qua*. +.5s ~AT021@.4:-10
+trung | BI.ngoi.buon@-.2 DC396@.6 | Sáng ấy Bi ngồi bệt xuống vỉa hè. Bảy giờ hai phút. *Cộp.* Bi chẳng buồn né. Tí vấp. Trứng vỡ. *Kệ.* ~AT184@5:-1 ~AT139@7.6:-5 ~AT158@8.6:-5
+== ÔNG CỤ Ở BƯU ĐIỆN
+# luyen NH111
+can | BI.ngoi.nt | Bi ngồi đấy. Không làm gì cả. Mà không làm gì thì *mắt nó mới rảnh*. +.3s ~AT063@.5:-11 ~AT457@4:-10
+BC207~sang rong | NV179.ngoi.buon@0 | Bên kia đường là bưu điện làng. Trong bưu điện có một ông cụ. Khăn len đỏ. Ngồi một mình, *hai tay đặt trên đầu gối*. ~AT471@.4:-13
+can | NV179.ngoi.buon | Bi biết ai sắp vấp. Bi biết trong chum có bao nhiêu hạt gạo. Vậy mà ông cụ này, *Bi không biết tên*. ~AT111@.4:-14
+can | NV179.dung.bt | Trong tay ông là lá thư tháng trước. Ông đọc nhiều quá, *nếp gấp mòn cả ra*, chữ ở giữa không còn nữa. ~AT160@.6:-7 ~AT459@6:-12
+can | BI.dung.buon | Hơn một nghìn lần Bi đi ngang qua đây. Ông không vấp. Ông không đánh rơi cái gì. *Ông chỉ ngồi.* Nên Bi có thấy ông đâu. +.4s ~AT442@9:-9
+trung | BI.ngoi.nt@-.4 NV179.ngoi.buon@.35 | Bi vào, ngồi xuống bên cạnh. Bi hỏi: "Ông ơi, *ông đợi ai ạ*?" ~AT149@.4:-8
+can | NV179.noi.cm | {OTH} Ông đợi thư. Thằng con ông đi tàu biển. Nó bảo thứ Hai sẽ có thư.
+can | BI.dung.nt | Bi hỏi ông đợi lâu chưa. Ông bảo: "Có lâu đâu cháu. *Mới từ sáng nay.*" +.5s ~AT442@8:-8
+trung | BI.ngoi.bt@-.4 NV179.ngoi.bt@.35 | Hai ông cháu ngồi cả ngày. Người ta vào gửi quà, mua tem. Lần nào cửa mở, ông cũng *ngẩng lên*. Rồi lại cúi xuống. ~AT149@3:-7 ~AT149@7:-8 ~AT018@5:-10
+BC207~chieu can | NV179.dung.buon | Năm giờ, người ta đóng cửa. Không có thư. Ông gấp cái khăn lại, gấp *rất vuông*. ~AT154@.5:-14 ~AT438@5:-9
+BC206~toi trung | NV179.di.buon@.4 BI.di.nt@-.4 *khuya | Bi đi theo ông. Ông ra tới cái đồng hồ đầu phố, rút trong túi ra một chùm chìa khóa. Hóa ra năm mươi năm nay, *ông là người lên dây cót cho nó*. ~AT053@.4:-8 ~AT270@9:-3
+can | NV179.noi.buon *khuya | {OTH} Thôi. Đợi giúp ông thêm một hôm nay nữa nhé.
+can | NV179.dung.cm *khuya | Ông không nói với Bi. *Ông nói với cái đồng hồ.* Kít. Kít. Kít. +.4s ~AT270@4:-1
+can! | BI.dung.nn *khuya | Bi đứng sững lại. Thêm một hôm nay nữa. Tối nào ông cũng xin như thế. Và cái đồng hồ, *nó thương ông, nó nghe lời*. ~AT446@.4:-5 ~AT166@4:-6
+trung | BI.dung.buon@-.4 NV179.dung.buon@.4 *khuya | Bi định bảo: "Ông ơi, ông đừng lên dây nữa." Nhưng Bi nhìn cái lưng ông. Bi nghĩ, nếu là Bi đợi, *thì Bi cũng xin thêm một hôm*. ~AT111@.4:-14 ~AT457@9:-10
+can | BI.dung.ng *khuya | Vậy thì chỉ còn một cách. Phải tìm cho ra *lá thư*. ~AT451@.5:-6 ~AT048@4:-7
+== LÁ THƯ
+# rac NH113
+BC207~sang trung | SH.noi.so@.4 BI.dung.ng@-.4 | Sáng thứ Hai tiếp theo, Bi chặn anh đưa thư. Anh lục túi. Anh lục mũ. Anh lục cả *tất*. ~AT160@4:-6 ~AT464@6:-7
+can | SH.noi.so | {NAM} Có thư của ông mà! Anh để trên cùng, đi qua phố thì gió thổi mất!
+CH~sang trung | BI.chay.ng@0 | Bi tìm trong chợ. Bi tìm dưới gầm xe bánh mì. Bi tìm trong mồm con Tương. *Không có.* Có một chiếc dép. ~AT053@.4:-6 ~AT225@8:-4
+trung | BI.lui.nn@-.4 HX.dung.gi@.4 | Bi ngửa cổ hỏi cả tổ chim trên mái nhà bác hàng xóm. Bác hỏi cháu tìm gì. Bi bảo tìm ngày mai ạ. Bác bảo: "*Ngày mai mà lại ở trên mái nhà tao à?*" ~AT464@.6:-8 ~AT444@11:-6
+BC206~sang trung | NV080.dung.nt@.5 BI.noi.ng@-.7 | Bi nhờ cả làng. Mà sáng nào cũng phải kể lại từ đầu, vì sáng nào cũng chẳng ai nhớ. *Bốn mươi buổi sáng, bốn mươi lần kể.* ~AT018@5:-9
+trung | HX.noi.ng@-.6 BC.noi.ng@.0 TR.noi.ng@.6 | Và cả bốn mươi lần, chưa cần nghe hết, *ai cũng bỏ việc đấy*: "Thư của ông cụ à? Để bác tìm với!" ~AT181@6:-10 ~AT110@.4:-15
+can | BI.dung.cm | Cái này thì Bi không đoán trước được. Bi tưởng lần thứ hai mươi thì phải có người *kêu bận chứ*. ~AT459@5:-8
+can | TI.noi.ng | {TI} Để tao chạy trước cho! Mày tả lại cái phong bì xem nào!
+can | BI.noi.nt | Bi hỏi lại anh đưa thư: "Anh ơi, gió thổi lúc *mấy giờ*?" ~AT168@1:-8
+can | SH.noi.nt | {NAM} Bảy giờ hai phút. Đúng lúc anh đi qua gốc ổi đầu phố.
+can! | BI.dung.nn | Bảy giờ hai phút. *Gốc ổi.* +.6s ~AT446@.2:-2 ~AT442@2:-6
+BC206~sang trung | DC396@.5 BI.dung.nn@-.4 | Cả nghìn lần Bi đỡ quả ổi ấy. Mà chưa một lần nào Bi ngước lên, hỏi xem *vì sao nó rơi*. +.4s ~AT164@.4:-7 ~AT166@7:-7
+# giai NH112
+rong | BI.dung.ng@-.3 DC396@.6 | Sáng hôm sau. Bảy giờ một phút. Bi đứng dưới gốc ổi. Bi không giơ tay. Bi *ngửa mặt lên*. ~AT471@.4:-6 ~AT445@4:-6
+can *gio | BI.nhin.nt | Gió nổi lên. Từ đầu phố, một cái phong bì bay tới, lộn hai vòng, *đập vào cành ổi*. ~AT021@.2:-3 ~AT034@3:-6 ~AT184@6.6:-6
+can | BI.dung.vui | *Cộp.* Quả ổi rơi trúng trán Bi. Bi cười toe toét. Chưa bao giờ Bi thích bị ổi rơi vào đầu *đến thế*. ~AT184@.1:0 ~AT465@2:-7
+trung | HX.dung.ng@.4 TI.dung.ng@-.4 | Phong bì mắc tít trên cao. Tí chạy đi bê thang. Bác hàng xóm giữ thang. Bác còn cẩn thận *đặt rổ trứng xuống đất trước*. ~AT048@6:-6 ~AT438@9:-9
+can | HX.noi.ng | {HX} Từ từ thôi! Bác giữ chắc rồi! Lấy được chưa cháu?
+trung | =Lá_thư@.4*1.4 BI.dung.vui@-.4 | Lấy được rồi! *Lấy được rồi!* ~AT462@.2:-4 ~AT181@.8:-5
+can | HX.dung.nn | Bác hàng xóm mừng quá, bác giơ hai tay lên trời. Rồi bác nhìn xuống. Rổ trứng *còn nguyên*. Bác không quen lắm. ~AT145@.4:-8 ~AT444@8:-7
+BC207~sang trung! | BI.chay.vui@-.4 NV179.dung.nn@.5 | Bi chạy ào vào bưu điện. Cửa mở. Ông cụ ngẩng lên. Lần này, *ông không phải cúi xuống nữa*. ~AT149@1.4:-3 ~AT442@5:-7
+can | NV179.dung.khoc | Tay ông run. Ông xoay ngang xoay dọc lá thư. Ông quên kính ở nhà. Ông chìa cho Bi: "*Cháu đọc hộ ông với.*" ~AT160@2:-5 ~AT110@.4:-14
+trung | =Lá_thư@.45*1.5 BI.noi.ng@-.4 | Bi đọc: "Bố ơi. Con về trên chuyến tàu *thứ Ba*. Bố đừng ngồi đợi ở bưu điện, lạnh lắm. Bố ở nhà, con về với bố." +.6s ~AT459@.6:-10
+can | NV179.dung.nn | Ông cụ không nói gì. Ông nhìn ra cái đồng hồ. Bi cũng nhìn ra cái đồng hồ. *Thứ Ba.* +.6s ~AT471@.4:-7 ~AT063@3:-10
+can | NV179.noi.khoc | {OTH} Hóa ra nó chỉ đợi mỗi ngày mai. Mà ông thì cứ giữ ngày mai lại.
+can | BI.noi.cm | Bi bảo: "Ông ơi, thế thì tối nay ông cháu mình *cho nó chạy nhé*?" ~AT459@.6:-9
+BC206~toi trung | NV179.dung.cm@.4 BI.dung.cm@-.4 *khuya | Tối ấy, hai ông cháu cùng ra đầu phố. Ông cầm chùm chìa khóa. Ông áp bàn tay lên cái đồng hồ, như người ta *vỗ vai một người bạn*. ~AT048@8:-9 ~AT111@.4:-15
+can | NV179.noi.cm *khuya | {OTH} Cảm ơn đằng ấy nhé. Đợi thế đủ rồi. Mình đi tiếp thôi.
+PN~dem trung | BI.ngoi.so@0 *khuya | Bi về giường. Bi không dám ngủ. Bi tự dặn, nếu mai vẫn là thứ Hai, thì Bi lại chạy đi lấy thư. *Lấy bao nhiêu lần cũng được.* +.5s ~AT471@.4:-9 ~AT166@6:-7
+== THỨ…
+# ket NH110
+PN~sang can | BI.ngu.bt | Chuông kêu. Bi nhắm tịt mắt. ~AT269@.3:-4 ~AT442@2.6:-7
+can | ME.noi.bt | {ME} Bi ơi! Sáu giờ rồi! +.9s
+can | ME.noi.cm | {ME} Thứ Ba rồi con ơi!
+trung | BI.om.khoc@-.1 ME.dung.nn@.4 | Bi nhảy khỏi giường, ôm chầm lấy mẹ. Mẹ sờ trán Bi. Mẹ bảo: "*Không sốt.* Thế sao lại thích thứ Ba?" ~AT462@.1:-5 ~AT053@.4:-6 ~AT443@7:-7
+SN~sang can | TR.noi.vui | {TR} A lô, a lô! Hôm nay... ơ, tờ giấy của tôi đâu rồi?
+can | BI.dung.cm | Bi đứng nghe loa phường. Bi không biết câu sau là gì. Chưa bao giờ Bi thấy cái loa phường *hay đến thế*. ~AT177@.4:-10 ~AT459@5:-8
+BC206~sang trung | BI.nhin.nt@0 | Bảy giờ hai phút. Bi đứng dưới gốc ổi. Không có gì rơi cả. Bảy giờ ba phút… ~AT445@3:-8 ~AT076@.4:-11
+trung | TI.dung.nn@.4 BI.chay.nn@-.4 | *Uỵch.* Tí vấp ở chỗ khác. Bi chẳng báo trước được. Bi chỉ kịp chạy lại, kéo Tí dậy. ~AT139@.2:-1 ~AT053@5:-6
+can | TI.noi.vui | {TI} Cảm ơn mày nhé!
+can | BI.dung.khoc | Hơn một nghìn ngày. Đây là lần đầu tiên *có người nhớ* là Bi đã đỡ. +.5s ~AT110@.3:-13
+SB~sang rong | HA.di.vui@.5 NV179.dung.khoc@-.4 | Chín giờ, có một chuyến tàu cập bến. Một chú vai khoác ba lô nhảy lên bờ. Ông cụ đứng đợi, *khăn len đỏ, đeo kính hẳn hoi*. ~AT464@.4:-11 ~AT433@3:-12
+trung | HA.om.khoc@.2 NV179.dung.khoc@-.4 | "Bố!" Hai bố con ôm nhau. Chú bảo chú cứ sợ thư đi lạc. Ông cụ nhìn sang Bi. Ông *nháy mắt*. ~AT053@.4:-6 ~AT110@1:-13
+can | NV179.noi.vui | {OTH} Lạc sao được. Có người mang tới tận tay. Đúng giờ lắm.
+LH~sang can | TN.noi.bt | {TN} Bi! Bài tập thứ Ba của em đâu?
+can | BI.dung.nn | Bi có hơn một nghìn ngày. *Hơn một nghìn ngày.* Mà Bi quên mất là thứ Ba có bài tập. ~AT442@.3:-4 ~AT444@6:-5
+can | TN.dung.cm | Thầy cho Bi một điểm viết đúng tên, một điểm viết đúng ngày. Bi nhìn cái ngày Bi vừa viết: *thứ Ba*. Chữ đẹp nhất trong đời Bi. ~AT161@.6:-7 ~AT459@8:-9
+PK~toi trung | ME.dung.nn@.4 BI.quet.cm@-.4 | Tối thứ Ba, Bi lại quét nhà, gấp quần áo, bóp vai cho mẹ. Lần này *vụng hơn*, vì chưa tập trước. ~AT447@.4:-9 ~AT459@6:-9
+PN~sang can | ME.noi.cm | {ME} Bi ơi, thứ Tư rồi! Mà hôm qua con ngoan thế, mẹ nhớ mãi.
+SN~chieu trung | MI.dung.vui@.35^tre=.66 BI.dung.cm@-.4 | Trên cổ tay Bi có một cái vòng cỏ. Nó héo rồi. *Bi không tháo ra.* +.4s ~AT110@.4:-14 ~AT459@4:-8
+BC206~sang trung | BI.di.cm@-.4 BL.dung.cm@.4 | Từ đó sáng nào Bi cũng đi chậm lại một tí. Bi chào một người Bi chưa biết tên. Ngày nào cũng giống ngày nào, *cho tới khi mình để ý một người*. +.6s ~AT076@.4:-11 ~AT457@9:-9
+trung | DC396@.5 BI.dung.cm@-.3 | Thứ Năm. Bi đang mải chào. *Cộp.* ~AT184@3:0
+can | BI.noi.vui | Trúng đầu! Bi *không hề đoán được*! Bi sướng quá! ~AT462@.3:-6 ~AT143@3:-8
+SN~chieu trung | BI.vay.cm@-.4 NV179.dung.vui@.4 | [[ket:PHIM DÀI: NẾU BI… THÌ]] Hôm nay bạn đi ngang qua ai mà chưa hỏi tên? Kể cho Bi nghe với. Đăng ký kênh, rồi xem tiếp phim bên cạnh nhé. +7s
