@@ -98,5 +98,11 @@ jobs:
         run: |
           mkdir -p ra; test $(ls phan/phan-*.mp4 | wc -l) = $PHAN; python3 xuong/dai/ghep.py tam noi ra/phim-${{ matrix.phim }}.mp4 phan/phan-*.mp4
           sh xuong/dai/kiem.sh ra/phim-${{ matrix.phim }}.mp4 ra/bang.jpg | tee ra/kiem.txt; cp tam/thumbnail.jpg tam/phu-de.srt tam/seo.json tam/giong.json tam/nhat-ky.txt ra/
+      - name: Nén bản tải lên YouTube (AV1)
+        run: |
+          mkdir -p nen; ffmpeg -v error -y -i ra/phim-${{ matrix.phim }}.mp4 -map 0:v:0 -map 0:a:0 -c:v libsvtav1 -preset 9 -crf 48 -g 240 -pix_fmt yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -c:a aac -b:a 160k -ar 48000 -movflags +faststart -metadata comment="Giong doc AI" nen/${{ matrix.phim }}.mp4
+          cp ra/kiem.txt ra/bang.jpg ra/thumbnail.jpg ra/phu-de.srt ra/seo.json ra/giong.json ra/nhat-ky.txt nen/; ls -l nen
+      - uses: actions/upload-artifact@v4
+        with: {name: 'nen-${{ matrix.phim }}', path: nen, retention-days: 5, compression-level: 0}
       - uses: actions/upload-artifact@v4
         with: {name: 'phim-${{ matrix.phim }}', path: ra, retention-days: 5, compression-level: 0}
