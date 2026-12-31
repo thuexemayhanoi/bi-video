@@ -1,0 +1,141 @@
+phim: 82
+ten: Nếu Bi Lên Mặt Trăng Bán Bún Thì Sợi Bún Bay Mất
+tieude: Nếu Bi Lên Mặt Trăng Bán Bún Thì Sợi Bún Bay Mất 🌕
+mota: Hai mẹ con Bi mở quán bún trên Mặt Trăng: khách nhảy qua đầu nhau, nước dùng thành quả bóng trôi đi mất, chú Cuội ăn chịu nghìn năm, còn Thỏ Ngọc mở quán ngay bên cạnh. Bán đắt hàng rồi thì Bi mới nhìn thấy Trái Đất, bé bằng một viên bi, và cả nhà mình ở trong đó.
+tukhoa: mặt trăng, chú cuội, thỏ ngọc, trung thu, nếu bi thì, bi đến rồi, phim hoạt hình 3d, hoạt hình hài hước, bán bún, hoạt hình việt nam, phim dài hoạt hình, giả tưởng, vũ trụ
+hashtag: #BiDenRoi #NeuBiThi #MatTrang #HoatHinh3D
+ghim: Đi xa nhà, bạn nhớ nhất thứ gì đầu tiên? 🌕🍜
+bia: BÚN/BAY MẤT
+bia_khung: BC173 trung | TP014.BK238.gao@-.1/.2*1.1 DC353@.9,.1/.6*1.2 HU112@0
+bia_lech: .23
+bia_gan: 1.12
+# mo NH036
+BC173 rong+ | TP021.dung.th@-.5 TP014.dung.bt@.4 DC354@1.3,-.3 | [[nhan:Nhân vật tưởng tượng, giọng AI]] Có một quán bún rất vắng tiếng ồn. Không xe cộ. Không còi. Không cả gió. Vì quán ấy nằm ở *trên Mặt Trăng*. ~AT407@.4:-5 ~AT241@5:-9
+trung | TP021.dung.th@-.4 =Tô_bún@.5*1.5 | Mẹ Bi múc một muôi nước dùng. Chan vào bát. Rất gọn, rất đẹp, hai mươi năm tay nghề. Nước dùng rời khỏi cái muôi... rồi *đi chỗ khác*. ~AT435@4:-6 ~AT184@9:-5
+trung! | DC353@.2/.7*1.5 TP014.lui.nn@-.6 HU111@.4 | Nó thành một quả bóng tròn vo. Nó lơ lửng. Nó lượn qua mặt Bi. Trong quả bóng có *đủ cả hành lẫn chanh*. ~AT184@.4:-3 ~AT167@7:-7
+trung! | TP014.BK238.gao@-.2/.2 DC353@.8,.1/.9*1.2 | Bi nhảy lên chộp. Bi trượt. Quả bóng trôi ra cửa, bay thẳng về phía *Trái Đất*. ~AT179@1:-5 ~AT443@6:-3
+can | TP021.noi.gi | {ME} Bi! Bát ấy chưa trả tiền!
+can | TP014.noi.gao | Bi hét: "Nhưng mà nó *đang về nhà mình* mẹ ơi!" ~AT241@3:-10
+==! NẾU BI LÊN MẶT TRĂNG BÁN BÚN/THÌ… SỢI BÚN BAY MẤT
+== CHỖ NÀO CHƯA AI BÁN BÚN
+# vd NH116
+QB~chieu trung | ME.ngoi.buon@-.4 =Bàn_nhựa@.5 | Chuyện là quán của mẹ dạo này ế. Đầu ngõ mở thêm một quán bún. Cuối ngõ mở thêm hai. Giữa ngõ có người bán bún *trên xe đẩy, có loa*. ~AT193@8:-6
+can | ME.dung.xiu | Có hôm cả buổi trưa chỉ có một khách. Khách ấy là con Tương. Nó ăn xong, nó vẫy đuôi, *nó không có ví*. ~AT062@6:-7
+can | ME.noi.buon | {ME} Trên đời này không biết còn chỗ nào chưa có ai bán bún nhỉ?
+SN~dem trung | BI.nhin.sm@-.4 =Kính_viễn_vọng@.5 *sao | Mẹ hỏi chơi thôi. Nhưng Bi thì nghĩ thật. Bi nghĩ tới tối. Rồi Bi ngửa cổ lên. Trên kia có một chỗ rất rộng, rất sáng, và *chưa có biển hiệu nào*. ~AT442@6:-8 ~AT167@11:-5
+can | BI.noi.sm | Bi chỉ lên trời: "Mẹ ơi! *Chỗ kia kìa!*" ~AT462@3:-7
+can | ME.noi.nt | {ME} Chỗ đấy... tiền thuê mặt bằng bao nhiêu nhỉ?
+trung! | BO.dung.th@-.5 DC369@.6*1.3 | Bố thì chỉ hỏi một câu: "Mang theo mấy cái cờ lê?" Bố có một quả tên lửa vá dở để ngoài vườn. Bố bảo nó đi được. *Đi thôi, chứ về thì bố chưa thử.* ~AT429@5:-5
+can | BO.noi.th | {BO} Lên thì phải có tên lửa. Xuống thì cứ thả tay ra là xuống thôi.
+can | ME.noi.nt | {ME} Thế ai trông nhà? Ai trông con Mít?
+trung | BO.dung.cm@.4 MI.dung.buon@-.3 | Thế là chia đôi. Bố với Mít ở lại. Mẹ với Bi đi. Mẹ bảo đi một tháng thôi, bán lấy vốn rồi về. Mít gật đầu. Mít *không nói gì*, tay cứ xoắn cái vạt áo. ~AT438@9:-8
+can | MI.dung.buon | Mít chỉ dúi vào ba lô của Bi một viên bi ve. Màu xanh, có vân trắng. Mít bảo: "*Cho anh mượn thôi đấy.*" ~AT462@.4:-22 ~AT459@8:-9
+trung! | DC369@0/.3*1.5 HU118@0 *bui *rung | Mười! Chín! Tám! Bố đếm bằng loa kẹo kéo. Mẹ ôm nồi nước dùng. Bi ôm rổ hành. Ba! Hai! Một! *Đi!* ~AT247@.4:-3 ~AT411@6:-3 ~AT179@9:0 !!ĐI!
+== NHẢY MỘT CÁI SÁU LẦN CAO
+# rac NH036
+BC173 rong! | TP014.BK237.vui@0/.8 HU112@0,.3 | Mặt Trăng êm lắm. Bi nhảy một cái cho biết. Bi lên. Lên nữa. Lên nữa. Rồi Bi *đứng ở trên đó một lúc*, đủ để đọc hết cái biển hiệu. ~AT179@3:-6 ~AT184@8:-8
+can | TP014.dung.sm/.6 | Bi thử ngã. Ngã cũng thích. Ngã sấp mặt mà có đủ thời gian để *nghĩ xem nên kêu "ái" hay kêu "ối"*. ~AT184@5:-6 ~AT140@9:-9
+trung nen=AT171 | NL028@0 | [[so:Trên Mặt Trăng/NHẢY CAO GẤP 6 LẦN/vì sức hút chỉ bằng một phần sáu Trái Đất/Nguồn: Space.com]] Ở đây sức hút chỉ bằng một phần sáu ở nhà. Nhảy *cao gấp sáu*. Rơi thì chậm rì rì. Muốn ngã một cái cho đau cũng phải đợi. ~AT167@4:-8
+can | TP021.dung.nt | Mẹ thì không nhảy. Mẹ đứng yên. Mẹ bước một bước, mẹ *trôi qua luôn cái bếp*. ~AT184@5:-5 ~AT158@7:-6
+trung | DC355@.4*1.5 TP021.dung.th@-.5 | May là bố có gửi theo hai đôi giày. Đế bằng chì, bố tháo từ bình ắc quy cũ. Đi vào là hết bay. Mỗi tội mỗi bước *kêu như voi*. ~AT466@8:-2 ~AT466@9.4:-3
+trung! | TP021.dung.gao@-.3 =Chồng_bát@.6*1.4 HU111@.6/.6 | Rửa bát trên Mặt Trăng mới gọi là rửa bát. Bọt xà phòng bay lên thành một đám mây. Bát bay theo bọt. Mẹ *đứng câu bát bằng cái vợt bắt ve*. ~AT158@7:-3 ~AT451@4:-6
+BC173 rong | NV157.dung.nn@.3 TP014.dung.th@-.8 | Khai trương! Khách Mặt Trăng kéo tới. Họ tròn tròn, họ có râu ăng-ten, họ lịch sự. Họ chưa thấy sợi bún bao giờ. Họ *cúi chào nó*. ~AT462@.4:-6 ~AT193@7:-7
+can | NV157.noi.nt | {KTR} Xin hỏi... con này có cắn không ạ?
+can | TP021.noi.th | {ME} Không! Con này hiền! Phải húp thật nhanh vào!
+trung! | TP014.BK238.gao@-.3/.3 =Tô_bún@.6 | Vấn đề là sợi bún. Ở nhà, sợi bún nằm trong bát. Ở đây, sợi bún *có ý kiến riêng*. Nó bò ra khỏi bát, nó thẳng lưng lên, nó bay. ~AT450@6:-4 ~AT184@9:-5
+trung! | NV157.nhay.gao@0/.7 HU111@.6/.8 *lapl | Khách đuổi theo bún. Khách nhảy qua đầu nhau. Ông này húp phải bún của ông kia, cách nhau *ba mét, trên không*. Tiếng húp xì xụp khắp nơi. ~AT238@2:-3 ~AT143@8:-6
+can | NV157.dung.sm | Khách bảo ăn thế này mới vui. Ở chỗ họ, đồ ăn xưa nay *nằm yên một chỗ*, buồn lắm. ~AT167@5:-8
+trung | TP014.dung.xiu@-.4 NV157.dung.vui@.5 | Mỗi tội họ trả bằng đá. Mẹ đếm được một bao tải đá Mặt Trăng. Mẹ hỏi Bi đổi ra tiền thế nào. Bi bảo ở nhà người ta *để trong viện bảo tàng* ạ. ~AT465@5:-6 ~AT162@11:-12
+trung | DC354@.4*1.5 TP021.dung.th@-.5 | Mẹ thì xót nước dùng. Mẹ nghĩ ra cách. Mẹ thổi một cái bong bóng, nhét bún vào trong. Ăn thì cầm ống hút chọc một cái: *bụp*! Bún bong bóng, hai mươi nghìn một quả. ~AT451@9:-1
+can | TP021.noi.vui | {ME} Hôm nay bán được bốn trăm bát! Bằng cả tháng ở nhà!
+== CUỐN SỔ NỢ NGHÌN NĂM
+# rac NH117
+BC174 rong | NV156.dung.cg@.3 TP014.dung.nt@-.6 | Có một khách không đuổi theo bún bao giờ. Chú ngồi yên dưới gốc đa. Đợi bún *tự bay tới*. Chú tên là Cuội. ~AT034@.4:-8 ~AT437@9:-7
+can | NV156.noi.th | {CUOI} Ghi sổ cho chú nhé!
+trung | TP021.noi.nt@-.4 NV156.dung.ng@.4 =Sổ_nợ_giấc_mơ@0,.3 | Mẹ hỏi chú bao giờ thì trả. Chú bảo để chú *bán xong đàn trâu đã*. Mẹ nhìn quanh. Mặt Trăng làm gì có con trâu nào. ~AT443@7:-6
+can | NV156.noi.cg | {CUOI} Thì nó đi ăn cỏ. Đi hơi lâu.
+can | TP014.noi.nt | Bi hỏi: "Lâu là bao lâu ạ?" Chú bấm đốt tay, bấm hết mười ngón, chú *mượn thêm tay của Bi*. ~AT443@8:-6
+can | TP014.dung.nt | Ngày nào chú cũng ăn chịu. Ngày nào chú cũng có một lý do. Hôm thì ví để quên. Hôm thì tay đau. Có hôm chú bảo *hôm nay là hôm qua*. ~AT443@9:-6
+can | TP021.noi.gi | {ME} Chú nợ quán tôi một nghìn hai trăm bát rồi đấy nhé!
+can | NV156.dung.th | Chú Cuội nghe xong thì chú tự hào lắm. Chú bảo xưa nay chưa ai *tin chú tới mức ấy*. ~AT444@6:-6
+can | TP021.dung.tinh | Mẹ biết thừa. Nhưng mẹ vẫn múc. Mẹ còn múc nhiều hơn người khác. Mẹ bảo Bi: "Chú ấy *ăn một mình mấy nghìn năm* rồi con ạ." +.4s ~AT111@.4:-16
+BC173 trung! | SV038@.5*1.4 TP021.lui.nn@-.6 | Rồi một buổi sáng, ngay bên cạnh quán bún của mẹ mọc lên một quán khác. Biển to gấp đôi. Đèn sáng gấp ba. "*Bún Thỏ Ngọc. Giảm năm mươi phần trăm.*" ~AT462@.4:-5 ~AT446@8:-4
+can | SV038*1.3 | {THO} Mời vào! Mời vào! Bún chính chủ! Giã tay ba nghìn năm!
+can | TP021.dung.gi | Mẹ chống nạnh. Mẹ đã chạy lên tận Mặt Trăng, cách nhà gần *bốn trăm nghìn cây số*. Mà vẫn có người mở quán bún bên cạnh. ~AT444@9:-3
+can | TP014.noi.nn | Bi thì thầm: "Mẹ ơi, bạn ấy có *hai cái tai*, chắc nghe thấy hết đấy ạ." ~AT470@.4:-8
+trung! | TP021.dung.gao@-.6 SV038@.6*1.3 NV157.dung.nn@0,-.6 | Thế là chiến tranh. Mẹ tặng thêm hành. Thỏ tặng thêm giá. Mẹ tặng trà đá. Thỏ *tặng luôn cái ghế*. Khách đứng giữa, quay đầu qua, quay đầu lại. ~AT461@.4:-5 ~AT158@6:-5
+trung | NV157.dung.xiu@.3 SV038@-1*1.2 | Có vị khách ăn miễn phí mười bát bên này, mười bát bên kia. Tới chiều thì vị ấy nặng tới mức *không cần giày chì nữa*. ~AT466@9:-4 ~AT237@5:-8
+trung | TP014.ron.nt@-.4 SV038@.5*1.3 | Mẹ cử Bi sang do thám. Bi giả làm khách. Bi ăn thử một miếng. Sợi bún của Thỏ... trắng muốt, dai, *thơm mùi gạo mới*. Bi ăn hết cả bát. ~AT238@8:-5
+can | TP014.noi.ng | Bi về báo cáo: "Mẹ ơi... bún của bạn ấy ngon. Nhưng nước dùng thì *nhạt như nước ốc*." ~AT443@7:-6
+can | TP021.dung.nt^hoi | Mẹ không nói gì. Mẹ nhìn sang bên kia. Thỏ cũng đang nhìn sang bên này. Thỏ đang *nếm trộm nước dùng của mẹ*. ~AT446@7:-6
+trung | TP021.noi.nt@-.5 SV038@.5*1.3 | Hai bên nhìn nhau một lúc. Mẹ bảo: "Bún của cô, nước của tôi." Thỏ bảo: "*Lãi chia đôi.*" Mẹ bảo: "Rửa bát chia đôi nữa." ~AT471@9:-5
+can | SV038*1.3 | {THO} Giã bún thì được. Rửa bát thì... Thôi được.
+can | TP021.dung.cm | Thỏ Ngọc chìa cái chày ra. Mẹ chìa cái muôi ra. Hai bên cụng nhau một cái, *coi như ký hợp đồng*. ~AT471@6:-3
+rong! | NV157.votay.ct@.2 SV038@-1*1.2 TP021.dung.vui@1.3 *phao | Từ đó Mặt Trăng chỉ còn đúng một quán bún. Đông tới mức khách phải đứng xếp hàng *theo chiều cao*, người nọ lơ lửng trên đầu người kia. ~AT145@.4:-4 ~AT462@3:-6
+== VIÊN BI XANH
+# lang NH111
+BC174 trung | TP014.ngoi.buon@0 *sao | Khách về hết, Bi hay ra ngồi ở gốc đa. Trên trời đen có một cái chấm xanh. Tròn, bóng, có vân trắng. Bằng đúng *viên bi* mà Bi vẫn chơi. ~AT407@.4:-6
+can | TP014.noi.nn | Bi hỏi chú Cuội: "Cái gì đẹp thế chú?" Chú không trả lời ngay. Chú ngắt một cái lá đa. Chú bảo: "*Nhà cháu đấy.*" +.7s ~AT034@8:-9
+can | TP014.dung.nn | Bi đứng dậy. Bi giơ ngón tay cái lên, nhắm một mắt. Ngón tay che kín viên bi. Bố ở trong đó. Mít ở trong đó. *Cả nhà mình nằm gọn sau ngón tay cái.* ~AT459@10:-7
+can | TP014.dung.buon | Bi vội vàng hạ tay xuống. Bi sợ đè phải ai. +.5s ~AT443@3:-14
+can | TP014.noi.buon | Bi lấy viên bi ve của Mít ra, giơ lên cạnh Trái Đất. Hai viên *to bằng nhau*. Bi cầm viên của Mít chặt hơn. ~AT457@8:-9
+trung | TP021.dung.buon@-.4 =Điện_thoại@.5*1.4 | Mẹ thì ngày nào cũng gọi về. Mà Mặt Trăng xa quá, sóng lúc được lúc mất. Tiếng của bố rè rè: "Ở nhà... ổn... Mít nó... *hỏi*..." Rồi tắt. ~AT249@6:-4 ~AT468@11:-4
+can | TP021.dung.buon | Mẹ cầm cái điện thoại một lúc lâu. Mẹ bảo Bi: "Hôm nay bán được sáu trăm bát." Mẹ nói rất to. Rồi mẹ *quay đi lau cái bàn sạch bong*. ~AT438@9:-9
+trung | NV157.dung.buon@.4 TP021.dung.buon@-.5 | Khách Mặt Trăng hỏi sao hôm nay nước dùng mặn thế. Mẹ bảo mẹ *lỡ tay*. ~AT435@.6:-10
+trung | TP014.dung.khoc@-.3 HU111@.5/.5 | Đêm ấy Bi khóc. Mà ở đây khóc cũng khổ. Nước mắt không chảy xuống. Nó tròn lại, nó lơ lửng quanh mặt, như *một đàn cá con*. Lau mãi không hết. ~AT146@.6:-8 ~AT184@6:-9
+trung | NV156.ngoi.buon@.4 TP014.dung.buon@-.4 | Chú Cuội ngồi cạnh, giơ cái lá đa ra hứng. Chú bảo khóc một mình thì nước mắt nó cứ bay quanh. Có người ngồi cạnh thì nó *mới chịu rơi xuống*. ~AT184@10:-8
+can | TP014.noi.buon | Bi hỏi mẹ: "Mẹ ơi, dưới kia có ai nhìn thấy mình không?" ~AT111@.4:-15
+can | TP021.noi.buon | {ME} Xa thế này... chắc chẳng ai thấy đâu con.
+== RẰM THÁNG TÁM
+# khung NH112
+BC174 trung | NV156.dung.buon@.4 TP014.ngoi.nt@-.4 =Tờ_lịch@1.2 | Sáng hôm sau chú Cuội xé tờ lịch. Hôm nay là *rằm tháng Tám*. Chú vo tờ lịch lại, đá nó một cái. Tờ lịch bay luôn vào vũ trụ. ~AT456@3:-5
+can | NV156.noi.buon | {CUOI} Ngày này hằng năm chú toàn ngủ sớm.
+can | TP014.noi.nn | Bi ngạc nhiên lắm. "Sao lại ngủ ạ? Hôm nay ở nhà cháu là *ngày của chú* mà!" ~AT446@4:-7
+can | NV156.dung.nn | Chú Cuội quay phắt lại. Chú hỏi: "Ngày của ai?" Bi kể. Rằm tháng Tám, trẻ con cả nước rước đèn, ngửa cổ lên trời, tìm cái gốc đa, *tìm chú*. ~AT063@5:-10 ~AT154@9:-13
+can | NV156.noi.buon | {CUOI} Tìm... tìm chú ấy à? Năm nào cũng tìm à?
+can | NV156.dung.khoc | Mấy nghìn năm nay chú cứ tưởng dưới đó người ta *quên chú rồi*. Nên chú không dám nhìn xuống. Chú toàn quay lưng lại mà nằm. +.6s ~AT146@7:-11
+can | TP014.noi.vui | Bi kể thêm: nhà cháu còn có bài kể về chú, dài lắm, ai cũng thuộc. Chú nuốt nước bọt. Chú hỏi: "*Trong ấy có kể chuyện... đàn trâu không?*" ~AT443@10:-6
+trung! | NV156.dung.vui@.3 =Kính_viễn_vọng@-.4*1.3 TP014.nhay.vui@-1.1/.3 | Bi lôi chú dậy. Bi dựng ống nhòm. "Chú nhìn đi! Trời sắp tối ở nhà cháu rồi đấy! *Sắp lên đèn rồi!*" ~AT445@4:-6
+BC175 rong+ | TP014.dung.nt@-.9 TP021.dung.nt@.9 | Trái Đất từ từ quay. Phía tối hiện ra. Bi tìm. Đen thui. Biển cũng đen, núi cũng đen, thành phố thì lấp lánh, nhưng chỗ nào cũng lấp lánh giống nhau. *Đâu là nhà mình?* ~AT112@.4:-14 ~AT168@10:-9
+can | TP014.dung.buon | Bi căng mắt. Một phút. Năm phút. Bi định bảo thôi. Rồi ở một góc rất bé, có một chấm sáng... *nháy lên*. +.4s ~AT443@.4:-14 ~AT167@8:-3
+# giai NH110
+DL~dem trung! | MI.dung.gao@-.5 =Đèn_ông_sao@.4*1.4 BO.dung.gao@1.2 *sao | Vì ở dưới ấy có Mít. Mít xách cái đèn ông sao đi gõ cửa từng nhà. Mít bảo: "Bác ơi, bác cho mẹ cháu với anh cháu *mượn cái đèn một lúc*." ~AT151@6:-4
+can | MI.noi.buon | {MI} Mẹ với anh cháu bán bún ở trên kia. Trên kia tối lắm bác ạ.
+can | MI.noi.buon | {MI} Anh cháu chữ thì xấu, nhưng mắt thì tinh lắm.
+trung | HX.dung.th@-.4 =Đèn_lồng_khổng_lồ@.6 | Bác bảo vệ mang ra cái đèn pin. Thầy Nghiêm mang ra cái đèn bàn. Bà bán cá mang cái đèn câu mực. Ông hàng xóm bảo: "Tôi thì tôi chỉ *tiện tay thôi nhé*." ~AT149@3:-9
+trung | TI.dung.vui@-.5 TE.dung.vui@.3 =Đèn_ông_sao@1 | Tí mang đèn xe đạp. Tèo không có đèn. Tèo mang *cái nồi inox*, đứng cạnh cái đèn của Tí, xoay cho nó phản chiếu ra. ~AT432@1:-6 ~AT158@6:-6
+rong! | NV080.dung.gao@-1 =Đèn_ông_sao@0,-.3/.3*1.6 NV081.dung.gao@1 *lapl | Cả làng ra ngõ, đứng thành hàng từ đầu ngõ tới cuối ngõ. Bác trưởng thôn cầm loa: "Giơ lên! *Một, hai, ba!* Tắt! Một, hai, ba! Giơ lên!" ~AT182@6:-3 ~AT457@9:-6
+can | TR.noi.gao^song | {TR} Nhà ông Bảy lệch hàng! Nhích sang trái! Để trên kia người ta nhìn cho thẳng!
+BC175 trung! | TP014.nhay.khoc@-.4/.3 TP021.lui.khoc@.5 *lapl | "Mẹ ơi! Kia! Kia kìa!" Một vệt sáng cong cong, bé như sợi chỉ. Cong đúng cái chỗ có *cây cột điện nhà mình*. Đó là ngõ nhà mình! ~AT462@1:-3 ~AT459@7:-7
+can | TP021.noi.khoc | {ME} Trời ơi. Đúng rồi. Đúng cái ngõ nhà mình rồi con ơi.
+can | TP021.khoc.buon | Hai mẹ con đứng cách nhà bốn trăm nghìn cây số. Mà nhìn thấy *từng cái cổng*. +.7s ~AT110@.4:-13
+can | TP014.noi.khoc | Bi giơ ngón tay ra đếm. "Đèn này của ông hàng xóm. Đèn này của thầy. Cái đèn thấp nhất, *cái đèn cứ nhảy lên nhảy xuống ấy*, là của Mít." ~AT457@9:-7
+trung! | TP014.dung.tinh@-.5 NV156.dung.nn@.4 | Bi quệt nước mắt. Quả cầu nước mắt bay đi. Bi bảo: "Mình phải trả lời! *Phải cho Mít biết là mình thấy rồi!*" ~AT445@4:-5
+BC173 rong! | NV157.chay.vui@.2 SV038@-1.1*1.3 TP021.chay.gao@1.1 HU112@0,.3 | Thỏ Ngọc bưng ra tất cả đèn của quán. Khách Mặt Trăng tháo ăng-ten, bật sáng lên. Mẹ đốt hết củi. Chú Cuội leo lên *ngọn đa cao nhất*. ~AT461@.4:-4 ~AT237@7:-20
+can | SV038*1.3 | {THO} Bật hết lên! Hôm nay tiền điện tôi chịu!
+trung! | DC353@0/.8*2 HU111@-.7/.9 HU111@.7/1.1 *lapl | Mẹ còn hắt hết cả nồi nước dùng lên trời. Nghìn quả bóng vàng óng, lơ lửng, quả nào cũng *có một ngọn đèn ở trong*. ~AT464@2:-2 ~AT167@5:-3 ~AT184@8:-6
+DL~dem rong+ | MI.nhin.nn@-.4 BO.nhin.nn@.5 *sao | Ở dưới ngõ, Mít ngửa cổ. Mít thấy ông trăng đêm nay lạ lắm. Ông trăng *chớp chớp*. Ông trăng nháy mắt với Mít. ~AT112@.4:-13 ~AT167@7:-3 +.4s
+can | MI.noi.vui | {MI} Bố ơi! Anh Bi trả lời rồi!
+can | BO.dung.cm | Bố không nói gì. Bố cứ đứng ngửa cổ lên, tay cầm cái đèn pin, *bấm tắt, bấm bật*, bấm mãi, cho tới lúc hết pin. ~AT472@7:-8 ~AT472@9:-8
+== CÂY ĐA BAY VỀ
+# ket NH110
+BC174 trung | NV156.dung.tinh@.4 TP021.dung.nn@-.4 =Sổ_nợ_giấc_mơ@0,.3 | Chú Cuội cầm quyển sổ nợ ra, đặt trước mặt mẹ. Chú bảo chú trả. Chú không có tiền. Chú chỉ có *một cái cây*. ~AT160@4:-6
+can | NV156.noi.tinh | {CUOI} Cây này hồi trước nó bay từ dưới ấy lên. Chắc nó vẫn nhớ đường về.
+trung! | NV156.day.gao@-.6 HU112@0,.2 *rung *la | Chú vỗ vào gốc đa ba cái. Rễ cây bật lên. Lá rung ào ào. Cả cây đa *từ từ nhấc mình* khỏi Mặt Trăng, như một ông cụ đứng dậy. ~AT044@3:-3 ~AT448@5:-6 ~AT179@8:-3
+can | TP014.noi.nn | Bi nắm lấy tay chú: "Chú về với cháu đi. *Về ăn trung thu.*" ~AT110@.4:-15
+can | NV156.dung.so | Chú Cuội rụt tay lại. Chú vuốt lại cái áo rách. Chú hỏi rất khẽ: "Lỡ người ta thấy chú... người ta *đòi trâu* thì sao?" ~AT443@8:-6
+can | TP021.noi.cm | {ME} Trâu thì tính sau. Về ăn bát bún đã.
+BC125 rong! | NV156.ngoi.vui@0/.9^bay TP014.ngoi.vui@-.6/.8^bay TP021.ngoi.vui@.7/.8^bay *sao *la | Cây đa bay qua đêm tối. Bay qua sao. Bay qua một quả bóng nước dùng *hãy còn nóng*, lạc từ hôm khai trương. Bi với tay lấy luôn. ~AT179@.4:-6 ~AT184@8:-6
+can | NV156.nhin.nn/.6 | Chú Cuội bám chặt vào cành, một mắt nhắm, một mắt mở. Chú hỏi suốt dọc đường: "*Tới chưa? Tới chưa? Có đông không?*" ~AT168@4:-8
+DL~dem trung! | MI.om.khoc@-.25 BI.om.khoc@.25 *lapl | Nó hạ xuống giữa ngõ, nhẹ như một cái lá. Mít chạy ra. Mít *không nói gì*, Mít đấm Bi một cái, rồi Mít ôm. ~AT190@6:-6 ~AT146@8:-10
+can | MI.noi.khoc | {MI} Bảo một tháng mà đi những một tháng hai ngày!
+trung | BO.dung.cm@.4 ME.dung.cm@-.4 | Bố đứng đằng sau. Bố hỏi mẹ: "Đi đường có mệt không?" Mẹ bảo: "Không." Bố cầm hộ mẹ cái nồi. *Tay kia bố cầm tay mẹ.* +.4s ~AT457@8:-7
+rong! | NV082.nhay.sm@-.7 NV156.dung.ng@.5 *phao | Còn chú Cuội thì đứng nấp sau cây đa. Bọn trẻ con nhìn thấy. Im phăng phắc. Rồi chúng nó hét lên cùng một lúc: "*Chú Cuội!*" ~AT181@7:0 ~AT144@8.5:-3
+can | NV156.dung.khoc | Chẳng ai đòi trâu cả. Chúng nó chỉ hỏi chú ăn bánh nướng hay bánh dẻo. ~AT469@6:-8
+trung | NV156.dung.vui@.3 TE.dung.nt@-.5 | Tèo hỏi chú có đúng là chú hay nói dối không. Chú bảo: "Không. *Chưa bao giờ.*" Cả bọn cười lăn ra đường. ~AT143@8:-4 ~AT469@9:-5
+QB~toi trung | NV156.an.sm@.4 ME.dung.cm@-.4 =Tô_bún@.8 | Đêm ấy quán bún của mẹ đông nghịt. Bún nằm yên trong bát. Nước dùng nằm yên trong nồi. Chú Cuội ăn một miếng, chú bảo: "Ừ. Ở dưới này *cái gì cũng ở lại với mình nhỉ*." ~AT238@4:-6
+can | ME.dung.cm | Sáng ra chú phải về, vì trăng không thể thiếu người trông. Chú để lại trên bàn *một đồng tiền*. Đồng tiền đầu tiên sau mấy nghìn năm. ~AT162@8:-4
+SN~dem trung | BI.ngoi.cm@-.35 MI.ngoi.cm@.35 =Đèn_ông_sao@1.1 *sao | Bi ngồi ngoài sân, ngửa cổ. Bi giơ ngón tay cái lên, nhắm một mắt. Che vừa kín ông trăng. Lần này Bi *không vội hạ tay xuống*. Người ấy quen rồi. ~AT110@.4:-14
+can | BI.noi.cm | Bi bảo Mít: "Hồi ở nhà, anh chẳng biết nhà mình ở đâu. Đi tít lên kia, *anh mới thấy*." +.5s
+BC173 trung! | SV038@.3*1.4 NV157.dung.sm@-.7 | Trên cung trăng, Thỏ Ngọc vẫn bán bún, có điều nước dùng thì vẫn nhạt. Thỏ viết lên bảng: "*Nước ngon về vào rằm tháng sau.*" ~AT161@5:-7
+SN~dem trung | BI.vay.vui@-.4 MI.vay.vui@.4 *sao | [[ket:PHIM DÀI: NẾU BI… THÌ]] Còn bạn, đi xa nhà, bạn nhớ nhất thứ gì đầu tiên? Kể cho Bi nghe với. Đăng ký kênh, rồi xem tiếp phim bên cạnh nhé. +7s
