@@ -35,9 +35,11 @@ jobs:
           . ~/may.env; T=/tmp/tam; mkdir -p ra $T; gh run download $L -n tam-$N -D $T; tar xf $T/chu.tar -C $T
           for i in 1 2 3 4 5 6 7 8; do gh run download $L -n phan-$N-$i -D $T/phan; done
           bash xuong/dai/va.sh $N $T /tmp/phim.mp4 "$THEM" 2>&1 | tee ra/va.txt; sh xuong/dai/kiem.sh /tmp/phim.mp4 ra/bang.jpg | tee ra/kiem.txt; cp $T/phu-de.srt $T/seo.json $T/thumbnail.jpg ra/
-      - name: Nén
+      - uses: actions/upload-artifact@v4
+        with: {name: 'goc-${{ matrix.phim }}', path: /tmp/phim.mp4, retention-days: 5, compression-level: 0}
+      - name: Nén   # máy ARM nén SVT-AV1 rất chậm (preset 7 mất gần 1 giờ), nên để preset 11
         run: |
-          ffmpeg -v error -y -i /tmp/phim.mp4 -map 0:v:0 -map 0:a:0 -c:v libsvtav1 -preset 7 -crf 48 -g 240 -pix_fmt yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -c:a aac -b:a 160k -ar 48000 -movflags +faststart -metadata comment="Giong doc AI" ra/nen-$N.mp4 2>/tmp/loi.txt || { cat /tmp/loi.txt; exit 1; }
+          ffmpeg -v error -y -i /tmp/phim.mp4 -map 0:v:0 -map 0:a:0 -c:v libsvtav1 -preset 11 -crf 47 -g 240 -pix_fmt yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -c:a aac -b:a 160k -ar 48000 -movflags +faststart -metadata comment="Giong doc AI" ra/nen-$N.mp4 2>/tmp/loi.txt || { cat /tmp/loi.txt; exit 1; }
           ls -l ra; ffprobe -v error -show_entries format=duration -of csv=p=0 ra/nen-$N.mp4
       - uses: actions/upload-artifact@v4
         with: {name: 'nen-${{ matrix.phim }}', path: ra, retention-days: 5, compression-level: 0}
